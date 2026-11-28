@@ -1,0 +1,14 @@
+% Reader-level typography; no changes to authorial TeX or formula spelling.
+\setlength{\emergencystretch}{8em}
+\tolerance=3000
+\hfuzz=0pt
+\vfuzz=0pt
+\raggedbottom
+\widowpenalty=500
+\clubpenalty=500
+
+\newcommand{\EGAReaderParagraphSettings}[1]{\def\EGAThis{#1}\def\EGATarget{18.5.3}\ifx\EGAThis\EGATarget\raggedright\fi}
+
+\makeatletter
+\newcommand{\EGAReaderReserve}{\if@nobreak\else\Needspace{3\baselineskip}\fi}
+\makeatother

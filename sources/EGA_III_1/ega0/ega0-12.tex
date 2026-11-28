@@ -1,1667 +1,1280 @@
-\section{Suplemento sobre a cohomologia de feixes}
-\label{section:0.12}
+\section{Complementos sobre a cohomologia dos feixes}
+\label{section:0.12-fr}
 
-\subsection{Cohomologia de feixes de módulos sobre espaços anelados}
-\label{subsection:0.12.1}
+\subsection{Cohomologia dos feixes de módulos sobre os espaços anelados}
+\label{subsection:0.12.1-fr}
 
 \begin{env}[12.1.1]
-\label{0.12.1.1}
-\oldpage[0\textsubscript{III}]{49}
-Seja $(X,\sh{O}_X)$ um espaço anelado.
-Lembremos que, para todo $\sh{O}_X$-módulo $\sh{F}$, define-se a
-cohomologia $\HH^\bullet(X,\sh{F})$, que é um funtor cohomológico universal
-(T, 2.2) da categoria $\cat{C}(X)$ de
-$\sh{O}_X$-módulos na categoria de grupos abelianos; é o funtor derivado
-do funtor exato à esquerda
-\[
-  \sh{F}\longmapsto\Gamma(X,\sh{F}).
-\]
-O funtor $\HH^\bullet(X,\sh{F})$ é isomorfo
+\label{0.12.1.1-fr}
+Seja $(X,\mathcal O_X)$ um espaço anelado. Recordemos que, para todo
+$\mathcal O_X$-Módulo $\mathcal F$, define-se a \emph{cohomologia}
+$H^\bullet(X,\mathcal F)$, que é um \emph{funtor cohomológico universal}
+(T, 2.2) da categoria $\boldsymbol{C}(X)$ dos $\mathcal O_X$-Módulos na categoria
+dos grupos abelianos; é o funtor derivado do funtor exato à esquerda
+$\mathcal F\to\Gamma(X,\mathcal F)$. O funtor $H^\bullet(X,\mathcal F)$
+é isomorfo
 \oldpage[0\textsubscript{III}]{50}
-à restrição à categoria $\cat{C}(X)$ do funtor cohomológico
-definido do mesmo modo sobre a categoria de feixes de grupos abelianos
-em $X$ (G, II, 7.2.1).
+à restrição à categoria $\boldsymbol{C}(X)$ do funtor cohomológico definido do
+mesmo modo na categoria dos \emph{feixes de grupos abelianos} sobre $X$
+(G, II, 7.2.1).
 \end{env}
 
 \begin{env}[12.1.2]
-\label{0.12.1.2}
-Ponhamos $A=\Gamma(X,\sh{O}_X)$.
-Como todo elemento de $A$ define um endomorfismo do grupo abeliano
-$\Gamma(X,\sh{F})$, define por funtorialidade um endomorfismo do
-$\delta$-funtor $\HH^\bullet(X,\sh{F})$.
-Estes endomorfismos dotam cada $\HH^p(X,\sh{F})$ de uma
-estrutura de $A$-módulo, e o operador de conexão $\partial$ é
-$A$-linear.
-Além disso, para quaisquer dois inteiros não negativos $p,q$ e quaisquer dois
-$\sh{O}_X$-módulos $\sh{F},\sh{G}$, existe um homomorfismo de
-$A$-módulos, chamado \emph{produto cup},
+\label{0.12.1.2-fr}
+Ponhamos $A=\Gamma(X,\mathcal O_X)$. Como todo elemento de $A$ define um
+endomorfismo do grupo abeliano $\Gamma(X,\mathcal F)$, ele define por
+funtorialidade um endomorfismo de $\partial$-funtor de
+$H^\bullet(X,\mathcal F)$; esses endomorfismos definem sobre cada um dos
+$H^p(X,\mathcal F)$ uma estrutura de $A$-\emph{módulo}, e o operador $\partial$
+é $A$-linear. Além disso, para dois inteiros positivos quaisquer $p$, $q$,
+e dois $\mathcal O_X$-Módulos $\mathcal F$, $\mathcal G$, tem-se um
+homomorfismo de $A$-módulos, chamado \emph{produto cup}
 \[
-\label{0.12.1.2.1}
+\label{0.12.1.2.1-fr}
 \tag{12.1.2.1}
-  \HH^p(X,\sh{F})\otimes_A\HH^q(X,\sh{G})
-  \longrightarrow
-  \HH^{p+q}\bigl(X,\sh{F}\otimes_{\sh{O}_X}\sh{G}\bigr)
+H^p(X,\mathcal F)\otimes_A H^q(X,\mathcal G)
+\longrightarrow H^{p+q}(X,\mathcal F\otimes_{\mathcal O_X}\mathcal G)
 \]
-(G, II, 6.6).
-Estes homomorfismos fazem da soma direta $S$ dos
-$\HH^p(X,\sh{O}_X)$, para $p\geq0$, uma $A$-álgebra graduada
-anticomutativa, e da soma direta dos $\HH^p(X,\sh{F})$ um
-$S$-módulo graduado.
+(G, II, 6.6). Esses homomorfismos fazem da soma direta $S$ dos
+$H^p(X,\mathcal O_X)$ (para $p\geq0$) uma $A$-\emph{álgebra graduada
+anticomutativa} e da soma direta dos $H^p(X,\mathcal F)$ um $S$-\emph{módulo
+graduado}.
 
-Para todo recobrimento aberto $\mathfrak{U}$ de $X$, denotaremos sempre
-por $\check{\mathrm{C}}^\bullet(\mathfrak{U},\sh{F})$ (contrariamente a
-(G, II, 5.1)) o complexo de cocadeias alternadas do nervo de
-$\mathfrak{U}$ com valores no sistema de coeficientes
-$\Gamma(U_\alpha,\sh{F})$.
-Está claro que
-$\check{\mathrm{C}}^\bullet(\mathfrak{U},\sh{F})$ é um
-$A$-módulo graduado, de modo que os grupos de cohomologia
-$\check{\HH}^p(\mathfrak{U},\sh{F})$ deste complexo estão dotados de
-uma estrutura de $A$-módulo.
-Além disso, as aplicações canônicas
-\[
-  \check{\HH}^p(\mathfrak{U},\sh{F})
-  \longrightarrow
-  \HH^p(X,\sh{F})
-\]
-(G, II, 5.4) são $A$-lineares.
+Para toda \emph{cobertura aberta} $\mathfrak U$ de $X$, designaremos
+sempre por $C^\bullet(\mathfrak U,\mathcal F)$ (contrariamente a
+(G, II, 5.1)) o complexo das cocadeias \emph{alternadas} do nervo de
+$\mathfrak U$ com valores no sistema de coeficientes
+$\Gamma(U_\sigma,\mathcal F)$. É claro que
+$C^\bullet(\mathfrak U,\mathcal F)$ é um $A$-\emph{módulo graduado}, portanto os
+grupos de cohomologia $H^p(\mathfrak U,\mathcal F)$ desse complexo
+são munidos de uma estrutura de $A$-\emph{módulo}; além disso, as aplicações
+canônicas
+$H^p(\mathfrak U,\mathcal F)\to H^p(X,\mathcal F)$
+(G, II, 5.4) são $A$-\emph{lineares}.
 \end{env}
 
 \begin{env}[12.1.3]
-\label{0.12.1.3}
-Seja $(X',\sh{O}_{X'})$ um segundo espaço anelado, e seja
+\label{0.12.1.3-fr}
+Seja $(X',\mathcal O_{X'})$ um segundo espaço anelado, e seja
 $f=(\psi,\theta)$ um morfismo de $X'$ em $X$.
-Ponhamos $A'=\Gamma(X',\sh{O}_{X'})$; o $\psi$-morfismo $\theta$
-define canonicamente um homomorfismo de anéis $A\to A'$.
-Seja $\sh{F}$ um $\sh{O}_X$-módulo e $\sh{F}'$ um
-$\sh{O}_{X'}$-módulo.
-Para todo $f$-morfismo $u:\sh{F}\to\sh{F}'$
-\sref[0\textsubscript{I}]{0.4.4.1}, veremos que se pode definir,
-para todo $p\geq0$, um dihomomorfismo
+
+Ponhamos $A'=\Gamma(X',\mathcal O_{X'})$; o $\psi$-morfismo $\theta$ define
+canonicamente um homomorfismo de anéis $A\to A'$. Sejam $\mathcal F$ um
+$\mathcal O_X$-Módulo, $\mathcal F'$ um $\mathcal O_{X'}$-Módulo; para todo
+\emph{$f$-morfismo} $u:\mathcal F\to\mathcal F'$
+(\hyperref[0.4.4.1-fr]{\textbf{0}\textsubscript{I}, 4.4.1}), veremos que se
+pode definir, para todo $p\geq0$, um \emph{di-homomorfismo}
 \[
-\label{0.12.1.3.1}
+\label{0.12.1.3.1-fr}
 \tag{12.1.3.1}
-  u_p:\HH^p(X,\sh{F})\longrightarrow\HH^p(X',\sh{F}').
+u_p:H^p(X,\mathcal F)\longrightarrow H^p(X',\mathcal F').
 \]
 
-Com efeito, como $\psi^*$ é exato na categoria de feixes de grupos
-abelianos sobre $X$, o funtor
+Com efeito, como $\psi^*$ é exato na categoria dos feixes de grupos
+abelianos sobre $X$, $\mathcal F\leadsto H^\bullet(X',\psi^*(\mathcal F))$ é um
+$\partial$-funtor nessa categoria, e sabe-se que se tem um homomorfismo
+canônico de $\partial$-funtores
 \[
-  \sh{F}\longmapsto\HH^\bullet(X',\psi^*(\sh{F}))
-\]
-é um $\delta$-funtor sobre dita categoria, e sabe-se que existe um
-homomorfismo canônico de $\delta$-funtores
-\[
-\label{0.12.1.3.2}
+\label{0.12.1.3.2-fr}
 \tag{12.1.3.2}
-  \HH^\bullet(X,\sh{F})
-  \longrightarrow
-  \HH^\bullet(X',\psi^*(\sh{F}))
+H^\bullet(X,\mathcal F)\longrightarrow H^\bullet(X',\psi^*(\mathcal F))
 \]
-determinado de maneira única pela condição de que, em grau $0$, reduz-se
-ao homomorfismo canônico
+unicamente determinado pela condição de se reduzir ao homomorfismo
+canônico $\Gamma(X,\mathcal F)\to\Gamma(X',\psi^*(\mathcal F))$ em grau
+0 (T, 3.2.2). Além disso, todo elemento de $A$ determina um endomorfismo $\mu$
+de $\Gamma(X,\mathcal F)$ e um endomorfismo $\mu'$ de
+$\Gamma(X',\psi^*(\mathcal F))$ tais que o diagrama
 \[
-  \Gamma(X,\sh{F})
-  \longrightarrow
-  \Gamma(X',\psi^*(\sh{F}))
-\]
-(T, 3.2.2).
-Além disso, todo elemento de $A$ determina um endomorfismo $\mu$ de
-$\Gamma(X,\sh{F})$ e um endomorfismo $\mu'$ de
-$\Gamma(X',\psi^*(\sh{F}))$ tal que o diagrama
-\[
-\label{0.12.1.3.3}
+\label{0.12.1.3.3-fr}
 \tag{12.1.3.3}
-  \xymatrix{
-    \Gamma(X,\sh{F})\ar[r]\ar[d]_\mu
-      & \Gamma(X',\psi^*(\sh{F}))\ar[d]^{\mu'}\\
-    \Gamma(X,\sh{F})\ar[r]
-      & \Gamma(X',\psi^*(\sh{F}))
-  }
+\xymatrix{
+\Gamma(X,\mathcal F)\ar[r]\ar[d]_\mu
+&\Gamma(X',\psi^*(\mathcal F))\ar[d]^{\mu'}\\
+\Gamma(X,\mathcal F)\ar[r]
+&\Gamma(X',\psi^*(\mathcal F))
+}
 \]
-é comutativo.
 \oldpage[0\textsubscript{III}]{51}
-Pela propriedade de unicidade para prolongar morfismos de funtores
-cohomológicos universais (T, 2.2), obtêm-se prolongações únicas de
-$\mu$ e $\mu'$ à cohomologia que fazem comutativos os diagramas
-análogos a \sref{0.12.1.3.3}.
-Assim, \sref{0.12.1.3.2} é um homomorfismo de $A$-módulos.
-
-Observemos agora que
+é comutativo; pela propriedade de unicidade da extensão dos morfismos
+para os funtores cohomológicos universais (T, 2.2), deduzem-se daí
+extensões únicas de $\mu$ e $\mu'$ à cohomologia que tornam comutativos
+os diagramas análogos a (\hyperref[0.12.1.3.3-fr]{12.1.3.3}), o que
+significa que (\hyperref[0.12.1.3.2-fr]{12.1.3.2}) é um homomorfismo de
+$A$-\emph{módulos}. Notemos agora que se tem
+$f^*(\mathcal F)=\psi^*(\mathcal F)
+\otimes_{\psi^*(\mathcal O_X)}\mathcal O_{X'}$,
+e que se tem, portanto, um di-homomorfismo canônico
+$\psi^*(\mathcal F)\to f^*(\mathcal F)$ do
+$\psi^*(\mathcal O_X)$-Módulo $\psi^*(\mathcal F)$ no
+$\mathcal O_{X'}$-Módulo $f^*(\mathcal F)$. Por funtorialidade, deduz-se dele,
+portanto, um di-homomorfismo funtorial
 \[
-  f^*(\sh{F})
-  =
-  \psi^*(\sh{F})
-  \otimes_{\psi^*(\sh{O}_X)}
-  \sh{O}_{X'},
-\]
-e, portanto, que existe um dihomomorfismo canônico
-\[
-  \psi^*(\sh{F})\longrightarrow f^*(\sh{F})
-\]
-do $\psi^*(\sh{O}_X)$-módulo $\psi^*(\sh{F})$ no
-$\sh{O}_{X'}$-módulo $f^*(\sh{F})$.
-Por funtorialidade, obtém-se, pois, um dihomomorfismo funtorial
-\[
-\label{0.12.1.3.4}
+\label{0.12.1.3.4-fr}
 \tag{12.1.3.4}
-  \HH^p(X',\psi^*(\sh{F}))
-  \longrightarrow
-  \HH^p(X',f^*(\sh{F})),
+H^p(X',\psi^*(\mathcal F))\longrightarrow H^p(X',f^*(\mathcal F))
 \]
-sendo $A$ e $A'$ os anéis correspondentes.
-Compondo este dihomomorfismo com \sref{0.12.1.3.2}, obtém-se um
-dihomomorfismo canônico, funtorial em $\sh{F}$,
+sendo os anéis correspondentes $A$ e $A'$; compondo esse
+di-homomorfismo com (\hyperref[0.12.1.3.2-fr]{12.1.3.2}), obtém-se um
+di-homomorfismo canônico \emph{funtorial} em $\mathcal F$
 \[
-\label{0.12.1.3.5}
+\label{0.12.1.3.5-fr}
 \tag{12.1.3.5}
-  \theta_p:\HH^p(X,\sh{F})
-  \longrightarrow
-  \HH^p(X',f^*(\sh{F})).
+\theta_p:H^p(X,\mathcal F)\longrightarrow H^p(X',f^*(\mathcal F)).
 \]
 
-Finalmente, por funtorialidade, o homomorfismo
-$u^\sharp:f^*(\sh{F})\to\sh{F}'$ dá um homomorfismo de
-$A'$-módulos
-\[
-  \HH^p(X',f^*(\sh{F}))
-  \longrightarrow
-  \HH^p(X',\sh{F}'),
-\]
-que, composto com \sref{0.12.1.3.5}, dá
-\sref{0.12.1.3.1}.
+Finalmente, por funtorialidade, deduz-se do homomorfismo
+$u^\sharp:f^*(\mathcal F)\to\mathcal F'$ um homomorfismo de $A'$-módulos
+$H^p(X',f^*(\mathcal F))\to H^p(X',\mathcal F')$, que, composto com
+(\hyperref[0.12.1.3.5-fr]{12.1.3.5}), dá
+(\hyperref[0.12.1.3.1-fr]{12.1.3.1}).
 
-Seja $f'=(\psi',\theta'):X''\to X'$ um segundo morfismo de espaços
-anelados, e seja $f''=f\circ f'$ o morfismo composto.
-Levando em conta a compatibilidade do funtor $\psi'^*$ com os
-produtos tensoriais \sref[0\textsubscript{I}]{0.4.3.3}, verifica-se
-imediatamente que o composto do dihomomorfismo
-\[
-  \HH^p(X',f^*(\sh{F}))
-  \longrightarrow
-  \HH^p\bigl(X'',f'^*(f^*(\sh{F}))\bigr)
-\]
-com \sref{0.12.1.3.5} é o dihomomorfismo correspondente
-\[
-  \HH^p(X,\sh{F})
-  \longrightarrow
-  \HH^p(X'',f''^*(\sh{F})).
-\]
+Seja $f'=(\psi',\theta'):X''\to X'$ um segundo morfismo de espaços anelados,
+$f''=f\circ f'$ o morfismo composto. Levando em conta a comutatividade do funtor
+$\psi'^*$ e do produto tensorial
+(\hyperref[0.4.3.3-fr]{\textbf{0}\textsubscript{I}, 4.3.3}), verifica-se imediatamente que o
+composto do di-homomorfismo
+$H^p(X',f^*(\mathcal F))\to H^p(X'',f'^*(f^*(\mathcal F)))$ e de
+(\hyperref[0.12.1.3.5-fr]{12.1.3.5}) é o di-homomorfismo correspondente
+$H^p(X,\mathcal F)\to H^p(X'',f''^*(\mathcal F))$.
 \end{env}
 
 \begin{env}[12.1.4]
-\label{0.12.1.4}
-Pode-se dar uma definição direta do homomorfismo
-\sref{0.12.1.3.2} como segue.
-Tomemos uma resolução injetiva
-$\sh{L}^\bullet=(\sh{L}^i)$ de $\sh{F}$ constituída por feixes de
-grupos abelianos sobre $X$.
-Como o funtor $\psi^*$ é exato,
-$\psi^*(\sh{L}^\bullet)$ é uma resolução de $\psi^*(\sh{F})$
-constituída por feixes sobre $X'$.
-Se $\sh{L}'^\bullet=(\sh{L}'^i)$ é uma resolução injetiva de
-$\psi^*(\sh{F})$ na categoria de feixes de grupos abelianos sobre
-$X'$, existe um morfismo
+\label{0.12.1.4-fr}
+Uma definição direta do homomorfismo
+(\hyperref[0.12.1.3.2-fr]{12.1.3.2}) pode ser obtida da seguinte maneira:
+considera-se uma resolução injetiva $\mathcal L^\bullet=(\mathcal L^i)$ de
+$\mathcal F$ formada de feixes de grupos abelianos sobre $X$; como o
+funtor $\psi^*$ é exato, $\psi^*(\mathcal L^\bullet)$ é uma \emph{resolução}
+de $\psi^*(\mathcal F)$ formada de feixes sobre $X'$. Se
+$\mathcal L'^\bullet=(\mathcal L'^i)$ é uma resolução injetiva de
+$\psi^*(\mathcal F)$ na categoria dos feixes de grupos abelianos sobre
+$X'$, há, portanto, um morfismo
+$\psi^*(\mathcal L^\bullet)\to\mathcal L'^\bullet$ de complexos de feixes
+de grupos abelianos, compatível com as aumentações (M, V, 1.1.\emph{a)}), bem
+determinado a menos de homotopia. Deduzem-se dele homomorfismos
 \[
-  \psi^*(\sh{L}^\bullet)\longrightarrow\sh{L}'^\bullet
+\Gamma(X,\mathcal L^\bullet)\longrightarrow
+\Gamma(X',\psi^*(\mathcal L^\bullet))\longrightarrow
+\Gamma(X',\mathcal L'^\bullet)
 \]
-de complexos de feixes de grupos abelianos, compatível com os
-aumentos (M, V, 1.1.a), e determinado salvo homotopia.
-Obtêm-se assim homomorfismos
-\[
-  \Gamma(X,\sh{L}^\bullet)
-  \longrightarrow
-  \Gamma(X',\psi^*(\sh{L}^\bullet))
-  \longrightarrow
-  \Gamma(X',\sh{L}'^\bullet)
-\]
-de complexos de grupos abelianos.
-Seu composto, ao passar à cohomologia, dá um morfismo de
-$\delta$-funtores
-\[
-  \HH^\bullet(X,\sh{F})
-  \longrightarrow
-  \HH^\bullet(X',\psi^*(\sh{F}));
-\]
-como coincide com \sref{0.12.1.3.2} em grau $0$, é idêntico a ele
-(T, 2.2).
+de complexos de grupos abelianos, cujo composto, por passagem à
+cohomologia, dá um morfismo de $\partial$-funtores
+$H^\bullet(X,\mathcal F)\to H^\bullet(X',\psi^*(\mathcal F))$; como ele
+coincide com (\hyperref[0.12.1.3.2-fr]{12.1.3.2}) em grau 0, é-lhe
+idêntico (T, 2.2).
 
-Consideremos agora um recobrimento aberto
-$\mathfrak{U}=(U_\alpha)$ de $X$, e seja
-$\mathfrak{U}'=(f^{-1}(U_\alpha))$ o recobrimento aberto por imagens inversas
-de $X'$.
-Para todo subconjunto aberto $V$ de $X$, os homomorfismos canônicos
+Consideremos agora uma \emph{cobertura aberta}
+$\mathfrak U=(U_\alpha)$ de $X$, e seja
+$\mathfrak U'=(f^{-1}(U_\alpha))$ a cobertura aberta de $X'$, imagem
+inversa de $\mathfrak U$. Os homomorfismos canônicos
+$\Gamma(V,\mathcal F)\to\Gamma(f^{-1}(V),f^*(\mathcal F))$ para todo aberto
+$V$ de $X$ definem imediatamente (cf. G, II, 5.1) um homomorfismo de complexos
+$C^\bullet(\mathfrak U,\mathcal F)\to
+C^\bullet(\mathfrak U',f^*(\mathcal F))$, de onde homomorfismos
+canônicos
 \[
-  \Gamma(V,\sh{F})
-  \longrightarrow
-  \Gamma(f^{-1}(V),f^*(\sh{F}))
-\]
-definem imediatamente (cf.\ G, II, 5.1) um homomorfismo de complexos
-\[
-  \check{\mathrm{C}}^\bullet(\mathfrak{U},\sh{F})
-  \longrightarrow
-  \check{\mathrm{C}}^\bullet(\mathfrak{U}',f^*(\sh{F})),
-\]
-e, portanto, homomorfismos canônicos
-\[
-\label{0.12.1.4.1}
+\label{0.12.1.4.1-fr}
 \tag{12.1.4.1}
-  \theta_p:
-  \check{\HH}^p(\mathfrak{U},\sh{F})
-  \longrightarrow
-  \check{\HH}^p(\mathfrak{U}',f^*(\sh{F})).
+\theta_p:H^p(\mathfrak U,\mathcal F)
+\longrightarrow H^p(\mathfrak U',f^*(\mathcal F)).
 \]
 
 \oldpage[0\textsubscript{III}]{52}
-Além disso, existem diagramas comutativos
+Além disso, têm-se diagramas comutativos
 \[
-\label{0.12.1.4.2}
+\label{0.12.1.4.2-fr}
 \tag{12.1.4.2}
-  \xymatrix{
-    \check{\HH}^p(\mathfrak{U},\sh{F})
-      \ar[r]^-{\theta_p}\ar[d]
-      & \check{\HH}^p(\mathfrak{U}',f^*(\sh{F}))\ar[d]\\
-    \HH^p(X,\sh{F})
-      \ar[r]_-{\theta_p}
-      & \HH^p(X',f^*(\sh{F})),
-  }
+\xymatrix{
+H^p(\mathfrak U,\mathcal F)\ar[r]^{\theta_p}\ar[d]
+&H^p(\mathfrak U',f^*(\mathcal F))\ar[d]\\
+H^p(X,\mathcal F)\ar[r]_{\theta_p}
+&H^p(X',f^*(\mathcal F))
+}
 \]
-onde as setas verticais são os homomorfismos canônicos de
-(G, II, 5.2).
-Para demonstrar a comutatividade de \sref{0.12.1.4.2}, consideremos o
-complexo de feixes de cocadeias alternadas de $\sh{F}$ relativo a
-$\mathfrak{U}$,
-$\sh{C}^\bullet(\mathfrak{U},\sh{F})$, para o qual
+onde as setas verticais são os homomorfismos canônicos de (G, II, 5.2).
+Para estabelecer a comutatividade de
+(\hyperref[0.12.1.4.2-fr]{12.1.4.2}), consideremos o complexo de feixes de
+cocadeias (alternadas) de $\mathcal F$ relativas a $\mathfrak U$,
+$\mathcal C^\bullet(\mathfrak U,\mathcal F)$, tal que
+$\Gamma(X,\mathcal C^\bullet(\mathfrak U,\mathcal F))=
+C^\bullet(\mathfrak U,\mathcal F)$ (G, II, 5.2). Os homomorfismos
+canônicos $\Gamma(V,\mathcal F)\to
+\Gamma(f^{-1}(V),\psi^*(\mathcal F))$ definem então um $\psi$-morfismo
+$\mathcal C^\bullet(\mathfrak U,\mathcal F)\to
+\mathcal C^\bullet(\mathfrak U',\psi^*(\mathcal F))$, e tem-se, com as
+notações acima, um diagrama comutativo
 \[
-  \Gamma\bigl(X,\sh{C}^\bullet(\mathfrak{U},\sh{F})\bigr)
-  =
-  \check{\mathrm{C}}^\bullet(\mathfrak{U},\sh{F})
+\xymatrix{
+\Gamma(X,\mathcal C^\bullet(\mathfrak U,\mathcal F))\ar[rr]\ar[d]&
+&\Gamma(X',\mathcal C^\bullet(\mathfrak U',\psi^*(\mathcal F)))\ar[d]\\
+\Gamma(X,\mathcal L^\bullet)\ar[r]
+&\Gamma(X',\psi^*(\mathcal L^\bullet))\ar[r]
+&\Gamma(X',\mathcal L'^\bullet)
+}
 \]
-(G, II, 5.2).
-Os homomorfismos canônicos
+que, passando à cohomologia, dá diagramas comutativos
 \[
-  \Gamma(V,\sh{F})
-  \longrightarrow
-  \Gamma(f^{-1}(V),\psi^*(\sh{F}))
+\xymatrix{
+H^p(\mathfrak U,\mathcal F)\ar[r]\ar[d]
+&H^p(\mathfrak U',\psi^*(\mathcal F))\ar[d]\\
+H^p(X,\mathcal F)\ar[r]
+&H^p(X',\psi^*(\mathcal F))
+}
 \]
-definem então um $\psi$-morfismo
+onde as setas verticais são os homomorfismos canônicos de (G, II, 5.2).
+Basta então combinar esses diagramas com os diagramas comutativos
 \[
-  \sh{C}^\bullet(\mathfrak{U},\sh{F})
-  \longrightarrow
-  \sh{C}^\bullet(\mathfrak{U}',\psi^*(\sh{F})),
-\]
-e, com a notação precedente, existe um diagrama comutativo
-\[
-  \xymatrix{
-    \Gamma\bigl(X,\sh{C}^\bullet(\mathfrak{U},\sh{F})\bigr)
-      \ar[r]\ar[d]
-      & \Gamma\bigl(X',
-          \sh{C}^\bullet(\mathfrak{U}',\psi^*(\sh{F}))\bigr)\ar[d]\\
-    \Gamma(X,\sh{L}^\bullet)\ar[r]
-      & \Gamma(X',\psi^*(\sh{L}^\bullet))\ar[r]
-      & \Gamma(X',\sh{L}'^\bullet).
-  }
-\]
-Ao passar à cohomologia, obtêm-se diagramas comutativos
-\[
-  \xymatrix{
-    \check{\HH}^p(\mathfrak{U},\sh{F})\ar[r]\ar[d]
-      & \check{\HH}^p(\mathfrak{U}',\psi^*(\sh{F}))\ar[d]\\
-    \HH^p(X,\sh{F})\ar[r]
-      & \HH^p(X',\psi^*(\sh{F})),
-  }
-\]
-onde as setas verticais são os homomorfismos canônicos de
-(G, II, 5.2).
-Basta combinar estes diagramas com os diagramas comutativos
-\[
-  \xymatrix{
-    \check{\HH}^p(\mathfrak{U}',\psi^*(\sh{F}))\ar[r]\ar[d]
-      & \check{\HH}^p(\mathfrak{U}',f^*(\sh{F}))\ar[d]\\
-    \HH^p(X',\psi^*(\sh{F}))\ar[r]
-      & \HH^p(X',f^*(\sh{F})),
-  }
+\xymatrix{
+H^p(\mathfrak U',\psi^*(\mathcal F))\ar[r]\ar[d]
+&H^p(\mathfrak U',f^*(\mathcal F))\ar[d]\\
+H^p(X',\psi^*(\mathcal F))\ar[r]
+&H^p(X',f^*(\mathcal F))
+}
 \]
 \oldpage[0\textsubscript{III}]{53}
-que provêm do homomorfismo
-$\psi^*(\sh{F})\to f^*(\sh{F})$ e da funtorialidade dos
-homomorfismos canônicos de (G, II, 5.2), para obter a comutatividade
-de \sref{0.12.1.4.2}.
+que provêm do homomorfismo $\psi^*(\mathcal F)\to f^*(\mathcal F)$
+e do caráter funtorial dos homomorfismos canônicos de (G, II, 5.2),
+para obter a comutatividade de
+(\hyperref[0.12.1.4.2-fr]{12.1.4.2}).
 
-Observemos que se
-$A=\Gamma(X,\sh{O}_X)$ e $A'=\Gamma(X',\sh{O}_{X'})$, então
-\sref{0.12.1.4.1} é um dihomomorfismo de módulos correspondente aos
-anéis $A$ e $A'$.
-Existe para \sref{0.12.1.4.1} uma propriedade de transitividade com respeito
-a um composto de dois morfismos, análoga à de
-\sref{0.12.1.3.5}.
-Finalmente, nas definições precedentes, em lugar de uma resolução
-injetiva $\sh{L}^\bullet$ de $\sh{F}$, poder-se-ia ter partido igualmente
-de uma resolução tal que
-\[
-  \HH^p(X,\sh{L}^i)=0
-  \qquad\text{para todo $i$ e todo $p>0$}
-\]
-(G, II, 4.7.1).
+Notar-se-á que, se $A=\Gamma(X,\mathcal O_X)$,
+$A'=\Gamma(X',\mathcal O_{X'})$, o homomorfismo (12.1.4.1) é um
+di-homomorfismo de módulos
+correspondente aos anéis $A$ e $A'$. Tem-se uma propriedade de
+\emph{transitividade} de (\hyperref[0.12.1.4.1-fr]{12.1.4.1}) para o composto de
+dois morfismos, análoga à transitividade de
+(\hyperref[0.12.1.3.5-fr]{12.1.3.5}). Finalmente, notemos que, nas definições
+precedentes, em vez de uma resolução injetiva $\mathcal L^\bullet$ de
+$\mathcal F$, se poderia igualmente ter partido de uma resolução tal que
+$H^p(X,\mathcal L^i)=0$ para todo $i$ e todo $p>0$ (G, II, 4.7.1).
 \end{env}
 
 \begin{env}[12.1.5]
-\label{0.12.1.5}
-Sejam $\sh{F},\sh{G},\sh{H}$ três $\sh{O}_X$-módulos, e consideremos
-um $\sh{O}_X$-homomorfismo
+\label{0.12.1.5-fr}
+Sejam $\mathcal F$, $\mathcal G$, $\mathcal K$ três
+$\mathcal O_X$-Módulos, e consideremos um $\mathcal O_X$-homomorfismo
+$u:\mathcal F\otimes_{\mathcal O_X}\mathcal G\to\mathcal K$, que dá para
+a cohomologia homomorfismos
 \[
-  u:\sh{F}\otimes_{\sh{O}_X}\sh{G}\longrightarrow\sh{H},
-\]
-que dá, em cohomologia, os homomorfismos
-\[
-\label{0.12.1.5.1}
+\label{0.12.1.5.1-fr}
 \tag{12.1.5.1}
-  \HH^p(X,\sh{F})\otimes_A\HH^q(X,\sh{G})
-  \longrightarrow
-  \HH^{p+q}(X,\sh{H})
+H^p(X,\mathcal F)\otimes_A H^q(X,\mathcal G)
+\longrightarrow H^{p+q}(X,\mathcal K)
 \]
-deduzidos do produto cup \sref{0.12.1.2.1}.
-Demonstraremos que, sob as hipóteses e com a notação de
-\sref{0.12.1.3}, os diagramas
+deduzidos do produto cup (\hyperref[0.12.1.2.1-fr]{12.1.2.1}). Mostremos que, com
+as hipóteses e notações de (\hyperref[0.12.1.3-fr]{12.1.3}), se têm
+diagramas comutativos
 \[
-\label{0.12.1.5.2}
+\label{0.12.1.5.2-fr}
 \tag{12.1.5.2}
-  \xymatrix@C=10pt{
-    \HH^p(X,\sh{F})\otimes_A\HH^q(X,\sh{G})
-      \ar[r]\ar[d]
-      & \HH^{p+q}(X,\sh{H})\ar[d]\\
-    \HH^p(X',f^*(\sh{F}))\otimes_{A'}
-      \HH^q(X',f^*(\sh{G}))
-      \ar[r]
-      & \HH^{p+q}(X',f^*(\sh{H}))
-  }
+\xymatrix@C=10pt{
+H^p(X,\mathcal F)\otimes_A H^q(X,\mathcal G)\ar[r]\ar[d]
+&H^{p+q}(X,\mathcal K)\ar[d]\\
+H^p(X',f^*(\mathcal F))\otimes_{A'}H^q(X',f^*(\mathcal G))\ar[r]
+&H^{p+q}(X',f^*(\mathcal K))
+}
 \]
-são comutativos, onde as setas verticais provêm dos
-homomorfismos canônicos \sref{0.12.1.3.5}.
-
-Lembremos para isso que \sref{0.12.1.5.1} pode ser obtido a partir das
-resoluções canônicas (G, II, 4.3)
-$\sh{L}^\bullet,\sh{M}^\bullet,\sh{N}^\bullet$ de
-$\sh{F},\sh{G},\sh{H}$ respectivamente, que estão constituídas por
-$\sh{O}_X$-módulos, e da aplicação linear
+onde as setas verticais provêm dos homomorfismos canônicos
+(\hyperref[0.12.1.3.5-fr]{12.1.3.5}). Para isso, recordemos que
+(\hyperref[0.12.1.5.1-fr]{12.1.5.1}) pode ser obtido partindo das resoluções
+\emph{canônicas} (G, II, 4.3) $\mathcal L^\bullet$, $\mathcal M^\bullet$,
+$\mathcal N^\bullet$ de $\mathcal F$, $\mathcal G$, $\mathcal K$
+respectivamente (que são formadas de $\mathcal O_X$-Módulos), da aplicação
+linear $\mathcal L^\bullet\otimes_{\mathcal O_X}\mathcal M^\bullet
+\to\mathcal N^\bullet$ de complexos de $\mathcal O_X$-Módulos correspondente
+a $u$, que fornece um homomorfismo de complexos de $A$-módulos
+$\Gamma(X,\mathcal L^\bullet)\otimes_A\Gamma(X,\mathcal M^\bullet)
+\to\Gamma(X,\mathcal N^\bullet)$, e passando à cohomologia dos
+homomorfismos
+$H^p(\Gamma(X,\mathcal L^\bullet))\otimes_A
+H^q(\Gamma(X,\mathcal M^\bullet))
+\to H^{p+q}(\Gamma(X,\mathcal N^\bullet))$
+(G, II, 6.6). Ora, tem-se evidentemente um diagrama comutativo
 \[
-  \sh{L}^\bullet\otimes_{\sh{O}_X}\sh{M}^\bullet
-  \longrightarrow
-  \sh{N}^\bullet
-\]
-de complexos de $\sh{O}_X$-módulos correspondente a $u$.
-Esta aplicação proporciona um homomorfismo de complexos de $A$-módulos
-\[
-  \Gamma(X,\sh{L}^\bullet)\otimes_A\Gamma(X,\sh{M}^\bullet)
-  \longrightarrow
-  \Gamma(X,\sh{N}^\bullet),
-\]
-e, portanto, ao passar à cohomologia, homomorfismos
-\[
-  \HH^p\bigl(\Gamma(X,\sh{L}^\bullet)\bigr)
-  \otimes_A
-  \HH^q\bigl(\Gamma(X,\sh{M}^\bullet)\bigr)
-  \longrightarrow
-  \HH^{p+q}\bigl(\Gamma(X,\sh{N}^\bullet)\bigr)
-\]
-(G, II, 6.6).
-Existe claramente um diagrama comutativo
-\[
-\label{0.12.1.5.3}
+\label{0.12.1.5.3-fr}
 \tag{12.1.5.3}
-  \xymatrix@C=8pt{
-    \Gamma(X,\sh{L}^\bullet)\otimes_A
-      \Gamma(X,\sh{M}^\bullet)
-      \ar[r]\ar[d]
-      & \Gamma(X,\sh{N}^\bullet)\ar[d]\\
-    \Gamma(X',\psi^*(\sh{L}^\bullet))
-      \otimes_{\Gamma(X',\psi^*(\sh{O}_X))}
-      \Gamma(X',\psi^*(\sh{M}^\bullet))
-      \ar[r]
-      & \Gamma(X',\psi^*(\sh{N}^\bullet)).
-  }
+\xymatrix@C=8pt{
+\Gamma(X,\mathcal L^\bullet)\otimes_A\Gamma(X,\mathcal M^\bullet)
+\ar[r]\ar[d]
+&\Gamma(X,\mathcal N^\bullet)\ar[d]\\
+\Gamma(X',\psi^*(\mathcal L^\bullet))
+\otimes_{\Gamma(X',\psi^*(\mathcal O_X))}
+\Gamma(X',\psi^*(\mathcal M^\bullet))\ar[r]
+&\Gamma(X',\psi^*(\mathcal N^\bullet))
+}
 \]
 \oldpage[0\textsubscript{III}]{54}
-Ao passar à cohomologia, obtêm-se diagramas comutativos
+que dá, passando à cohomologia, diagramas comutativos
 \[
-\label{0.12.1.5.4}
+\label{0.12.1.5.4-fr}
 \tag{12.1.5.4}
-  \xymatrix@C=7pt{
-    \HH^p(X,\sh{F})\otimes_A\HH^q(X,\sh{G})
-      \ar[r]\ar[d]
-      & \HH^{p+q}(X,\sh{H})\ar[d]\\
-    \HH^p\bigl(\Gamma(X',\psi^*(\sh{L}^\bullet))\bigr)
-      \otimes_{\Gamma(X',\psi^*(\sh{O}_X))}
-      \HH^q\bigl(\Gamma(X',\psi^*(\sh{M}^\bullet))\bigr)
-      \ar[r]
-      & \HH^{p+q}\bigl(\Gamma(X',\psi^*(\sh{N}^\bullet))\bigr).
-  }
+\xymatrix@C=7pt{
+H^p(X,\mathcal F)\otimes_A H^q(X,\mathcal G)\ar[r]\ar[d]
+&H^{p+q}(X,\mathcal K)\ar[d]\\
+H^p(\Gamma(X',\psi^*(\mathcal L^\bullet)))
+\otimes_{\Gamma(X',\psi^*(\mathcal O_X))}
+H^q(\Gamma(X',\psi^*(\mathcal M^\bullet)))\ar[r]
+&H^{p+q}(\Gamma(X',\psi^*(\mathcal N^\bullet))).
+}
 \]
-Mas como
-$\psi^*(\sh{L}^\bullet)$,
-$\psi^*(\sh{M}^\bullet)$, e
-$\psi^*(\sh{N}^\bullet)$
-são resoluções de
-$\psi^*(\sh{F})$,
-$\psi^*(\sh{G})$, e
-$\psi^*(\sh{H})$ respectivamente, existe um diagrama comutativo
-(G, II, 6.6.1)
+
+Mas, como $\psi^*(\mathcal L^\bullet)$, $\psi^*(\mathcal M^\bullet)$ e
+$\psi^*(\mathcal N^\bullet)$ são \emph{resoluções} de
+$\psi^*(\mathcal F)$, $\psi^*(\mathcal G)$, $\psi^*(\mathcal K)$
+respectivamente, tem-se um diagrama comutativo (G, II, 6.6.1)
 \[
-\label{0.12.1.5.5}
+\label{0.12.1.5.5-fr}
 \tag{12.1.5.5}
-  \xymatrix@C=7pt{
-    \HH^p\bigl(\Gamma(X',\psi^*(\sh{L}^\bullet))\bigr)
-      \otimes_{\Gamma(X',\psi^*(\sh{O}_X))}
-      \HH^q\bigl(\Gamma(X',\psi^*(\sh{M}^\bullet))\bigr)
-      \ar[r]\ar[d]
-      & \HH^{p+q}\bigl(\Gamma(X',\psi^*(\sh{N}^\bullet))\bigr)
-        \ar[d]\\
-    \HH^p(X',\psi^*(\sh{F}))
-      \otimes_{\Gamma(X',\psi^*(\sh{O}_X))}
-      \HH^q(X',\psi^*(\sh{G}))
-      \ar[r]
-      & \HH^{p+q}(X',\psi^*(\sh{H})).
-  }
+\xymatrix@C=7pt{
+H^p(\Gamma(X',\psi^*(\mathcal L^\bullet)))
+\otimes_{\Gamma(X',\psi^*(\mathcal O_X))}
+H^q(\Gamma(X',\psi^*(\mathcal M^\bullet)))\ar[r]\ar[d]
+&H^{p+q}(\Gamma(X',\psi^*(\mathcal N^\bullet)))\ar[d]\\
+H^p(X',\psi^*(\mathcal F))
+\otimes_{\Gamma(X',\psi^*(\mathcal O_X))}
+H^q(X',\psi^*(\mathcal G))\ar[r]
+&H^{p+q}(X',\psi^*(\mathcal K))
+}
 \]
-Finalmente, por funtorialidade, existe um diagrama comutativo
+
+Finalmente, por funtorialidade, tem-se um diagrama comutativo
 \[
-\label{0.12.1.5.6}
+\label{0.12.1.5.6-fr}
 \tag{12.1.5.6}
-  \xymatrix@C=7pt{
-    \HH^p(X',\psi^*(\sh{F}))
-      \otimes_{\Gamma(X',\psi^*(\sh{O}_X))}
-      \HH^q(X',\psi^*(\sh{G}))
-      \ar[r]\ar[d]
-      & \HH^{p+q}(X',\psi^*(\sh{H}))\ar[d]\\
-    \HH^p(X',f^*(\sh{F}))\otimes_{A'}
-      \HH^q(X',f^*(\sh{G}))
-      \ar[r]
-      & \HH^{p+q}(X',f^*(\sh{H})).
-  }
+\xymatrix@C=7pt{
+H^p(X',\psi^*(\mathcal F))
+\otimes_{\Gamma(X',\psi^*(\mathcal O_X))}
+H^q(X',\psi^*(\mathcal G))\ar[r]\ar[d]
+&H^{p+q}(X',\psi^*(\mathcal K))\ar[d]\\
+H^p(X',f^*(\mathcal F))\otimes_{A'}H^q(X',f^*(\mathcal G))\ar[r]
+&H^{p+q}(X',f^*(\mathcal K))
+}
 \]
-Combinando os três diagramas \sref{0.12.1.5.4},
-\sref{0.12.1.5.5} e \sref{0.12.1.5.6}, obtém-se o diagrama
-comutativo desejado \sref{0.12.1.5.2}.
+e, por combinação dos três diagramas
+(\hyperref[0.12.1.5.4-fr]{12.1.5.4}),
+(\hyperref[0.12.1.5.5-fr]{12.1.5.5}) e
+(\hyperref[0.12.1.5.6-fr]{12.1.5.6}), obtém-se o diagrama comutativo
+(\hyperref[0.12.1.5.2-fr]{12.1.5.2}) procurado.
 \end{env}
 
-\begin{remark}[12.1.6]
-\label{0.12.1.6}
 \oldpage[0\textsubscript{III}]{55}
-Com a notação de \sref{0.12.1.3}, suponhamos que existe um
-diagrama comutativo
+\begin{remark}[12.1.6]
+\label{0.12.1.6-fr}
+Com as notações de (\hyperref[0.12.1.3-fr]{12.1.3}), suponhamos que se
+tenha um diagrama comutativo
 \[
-\label{0.12.1.6.1}
+\label{0.12.1.6.1-fr}
 \tag{12.1.6.1}
-  \xymatrix{
-    0\ar[r] & \sh{F}\ar[r]^r\ar[d]_u
-      & \sh{G}\ar[r]^s\ar[d]_v
-      & \sh{H}\ar[r]\ar[d]_w & 0\\
-    0\ar[r] & \sh{F}'\ar[r]_{r'}
-      & \sh{G}'\ar[r]_{s'}
-      & \sh{H}'\ar[r] & 0,
-  }
+\xymatrix{
+0\ar[r]&\mathcal F\ar[r]^r\ar[d]_u
+&\mathcal G\ar[r]^s\ar[d]_v
+&\mathcal H\ar[r]\ar[d]_w&0\\
+0\ar[r]&\mathcal F'\ar[r]_{r'}
+&\mathcal G'\ar[r]_{s'}
+&\mathcal H'\ar[r]&0
+}
 \]
-onde $r,s$ são homomorfismos de $\sh{O}_X$-módulos,
-$r',s'$ são homomorfismos de $\sh{O}_{X'}$-módulos,
-$u,v,w$ são $f$-morfismos, e as linhas são exatas.
-Segue-se que o diagrama
+onde $r$, $s$ são homomorfismos de $\mathcal O_X$-Módulos, $r'$, $s'$ são
+homomorfismos de $\mathcal O_{X'}$-Módulos, $u$, $v$, $w$ são $f$-morfismos,
+e as linhas são \emph{exatas}. Deduz-se então dele um diagrama comutativo
 \[
-\label{0.12.1.6.2}
+\label{0.12.1.6.2-fr}
 \tag{12.1.6.2}
-  \xymatrix@C=6pt{
-    \cdots\ar[r]
-      & \HH^p(X,\sh{F})\ar[r]\ar[d]_{u_p}
-      & \HH^p(X,\sh{G})\ar[r]\ar[d]_{v_p}
-      & \HH^p(X,\sh{H})\ar[r]^-\partial\ar[d]_{w_p}
-      & \HH^{p+1}(X,\sh{F})\ar[r]\ar[d]_{u_{p+1}}
-      & \cdots\\
-    \cdots\ar[r]
-      & \HH^p(X',\sh{F}')\ar[r]
-      & \HH^p(X',\sh{G}')\ar[r]
-      & \HH^p(X',\sh{H}')\ar[r]_-\partial
-      & \HH^{p+1}(X',\sh{F}')\ar[r]
-      & \cdots
-  }
+\xymatrix@C=6pt{
+\ldots\ar[r]&H^p(X,\mathcal F)\ar[r]\ar[d]_{u_p}
+&H^p(X,\mathcal G)\ar[r]\ar[d]_{v_p}
+&H^p(X,\mathcal H)\ar[r]^\partial\ar[d]_{w_p}
+&H^{p+1}(X,\mathcal F)\ar[r]\ar[d]_{u_{p+1}}&\ldots\\
+\ldots\ar[r]&H^p(X',\mathcal F')\ar[r]
+&H^p(X',\mathcal G')\ar[r]
+&H^p(X',\mathcal H')\ar[r]_\partial
+&H^{p+1}(X',\mathcal F')\ar[r]&\ldots
+}
 \]
-é comutativo.
-Com efeito, \sref{0.12.1.6.1} se fatora como
+
+Com efeito, (\hyperref[0.12.1.6.1-fr]{12.1.6.1}) decompõe-se em
 \[
-  \xymatrix@R=14pt{
-    0\ar[r] & \sh{F}\ar[r]\ar[d]
-      & \sh{G}\ar[r]\ar[d]
-      & \sh{H}\ar[r]\ar[d] & 0\\
-    0\ar[r] & \psi^*(\sh{F})\ar[r]\ar[d]
-      & \psi^*(\sh{G})\ar[r]\ar[d]
-      & \psi^*(\sh{H})\ar[r]\ar[d] & 0\\
-    0\ar[r] & \sh{F}'\ar[r]
-      & \sh{G}'\ar[r]
-      & \sh{H}'\ar[r] & 0,
-  }
+\xymatrix@R=14pt{
+0\ar[r]&\mathcal F\ar[r]\ar[d]
+&\mathcal G\ar[r]\ar[d]
+&\mathcal H\ar[r]\ar[d]&0\\
+0\ar[r]&\psi^*(\mathcal F)\ar[r]\ar[d]
+&\psi^*(\mathcal G)\ar[r]\ar[d]
+&\psi^*(\mathcal H)\ar[r]\ar[d]&0\\
+0\ar[r]&\mathcal F'\ar[r]
+&\mathcal G'\ar[r]
+&\mathcal H'\ar[r]&0
+}
 \]
-onde a linha intermediária é exata
-\sref[0\textsubscript{I}]{0.3.7.2}.
-Basta então utilizar o fato de que \sref{0.12.1.3.2} é um
-homomorfismo de $\delta$-funtores e que os
-$\HH^p(X',\sh{F}')$ formam um $\delta$-funtor em $\sh{F}'$.
+onde a linha do meio é \emph{exata}
+(\hyperref[0.3.7.2-fr]{\textbf{0}\textsubscript{I}, 3.7.2}), e basta utilizar o
+fato de que (\hyperref[0.12.1.3.2-fr]{12.1.3.2}) é um homomorfismo de
+$\partial$-funtores e de que os $H^p(X',\mathcal F')$ formam um
+$\partial$-funtor em $\mathcal F'$.
 \end{remark}
 
 \begin{env}[12.1.7]
-\label{0.12.1.7}
-Com as hipóteses e a notação de \sref{0.12.1.3}, consideremos agora o
-caso
+\label{0.12.1.7-fr}
+Sendo as hipóteses e notações as de
+(\hyperref[0.12.1.3-fr]{12.1.3}), consideremos agora o caso em que
+$\mathcal F=f_*(\mathcal F')=\psi_*(\mathcal F')$; veremos que o
+di-homomorfismo definido em (\hyperref[0.12.1.3-fr]{12.1.3})
 \[
-  \sh{F}=f_*(\sh{F}')=\psi_*(\sh{F}').
+\label{0.12.1.7.1-fr}
+\tag{12.1.7.1}
+H^p(X,f_*(\mathcal F'))\longrightarrow H^p(X',\mathcal F')
 \]
-Veremos que o dihomomorfismo definido em \sref{0.12.1.3},
-\[
-  \HH^p(X,f_*(\sh{F}'))\longrightarrow\HH^p(X',\sh{F}'),
-  \tag{12.1.7.1}
-  \label{0.12.1.7.1}
-\]
-pode ser obtido (salvo um automorfismo de $\HH^p(X',\sh{F}')$) como um
-homomorfismo de bordo de uma sucessão espectral para o funtor composto
-\[
-  \sh{F}'\leadsto\Gamma(X,\psi_*(\sh{F}'))
-\]
-(T, 2.4).
-A descrição de \sref{0.12.1.7.1} dada em \sref{0.12.1.4} mostra
-aqui que este homomorfismo pode ser obtido como segue.
-Tomemos resoluções injetivas $\sh{L}^\bullet$ e
-${\sh{L}'}^\bullet$ de $\psi_*(\sh{F}')$ e $\sh{F}'$,
-respectivamente, e depois um homomorfismo de complexos
-\[
-  v:\psi^*(\sh{L}^\bullet)\longrightarrow{\sh{L}'}^\bullet
-\]
-``acima'' do homomorfismo canônico
-$\psi^*(\psi_*(\sh{F}'))\to\sh{F}'$.
+pode ser obtido (a menos de um automorfismo de $H^p(X',\mathcal F')$) como
+\emph{homomorfismo de borda de uma sequência espectral} do funtor composto
+$\mathcal F'\leadsto\Gamma(X,\psi_*(\mathcal F'))$ (T, 2.4). A descrição
+do homomorfismo (\hyperref[0.12.1.7.1-fr]{12.1.7.1}) dada em
+(\hyperref[0.12.1.4-fr]{12.1.4}) mostra aqui que se pode obter esse
+homomorfismo da seguinte maneira: consideram-se resoluções injetivas
+$\mathcal L^\bullet$ e $\mathcal L'^\bullet$ de $\psi_*(\mathcal F')$ e de
+$\mathcal F'$ respectivamente, depois toma-se um homomorfismo de complexos
+$v:\psi^*(\mathcal L^\bullet)\to\mathcal L'^\bullet$ «acima» do
+homomorfismo canônico $\psi^*(\psi_*(\mathcal F'))\to\mathcal F'$;
 \oldpage[0\textsubscript{III}]{56}
-Observemos em seguida que
+nota-se em seguida que se tem
+$\Gamma(X',\mathcal L'^\bullet)=\Gamma(X,\psi_*(\mathcal L'^\bullet))$ e
+que o homomorfismo composto
 \[
-  \Gamma(X',{\sh{L}'}^\bullet)
-  =\Gamma(X,\psi_*({\sh{L}'}^\bullet))
-\]
-e que o homomorfismo composto
-\[
-  \Gamma(X,\sh{L}^\bullet)
-  \longrightarrow\Gamma(X',\psi^*(\sh{L}^\bullet))
-  \xrightarrow{\Gamma(v)}\Gamma(X',{\sh{L}'}^\bullet)
+\Gamma(X,\mathcal L^\bullet)\longrightarrow
+\Gamma(X',\psi^*(\mathcal L^\bullet))
+\xrightarrow{\Gamma(v)}\Gamma(X',\mathcal L'^\bullet)
 \]
 não é senão
 \[
-  \Gamma(v^\flat):
-  \Gamma(X,\sh{L}^\bullet)
-  \longrightarrow\Gamma(X,\psi_*({\sh{L}'}^\bullet))
-  \tag{12.1.7.2}
-  \label{0.12.1.7.2}
+\label{0.12.1.7.2-fr}
+\tag{12.1.7.2}
+\Gamma(v^\flat):\Gamma(X,\mathcal L^\bullet)
+\longrightarrow\Gamma(X,\psi_*(\mathcal L'^\bullet))
 \]
-\sref[0\textsubscript{I}]{0.3.7.1}; e \sref{0.12.1.7.1} se
-obtém passando à cohomologia em \sref{0.12.1.7.2}.
-
-Por outro lado, as sucessões espectrais para o funtor composto
+(\hyperref[0.3.7.1-fr]{\textbf{0}\textsubscript{I}, 3.7.1}), e
+(\hyperref[0.12.1.7.1-fr]{12.1.7.1}) obtém-se por passagem à cohomologia
+em (\hyperref[0.12.1.7.2-fr]{12.1.7.2}). Por outro lado, as sequências espectrais
+do funtor composto $\mathcal F'\leadsto\Gamma(X,\psi_*(\mathcal F'))$
+obtêm-se considerando uma resolução injetiva de Cartan-Eilenberg
+$\mathcal M^{\bullet\bullet}=(\mathcal M^{ij})$ do complexo
+$\psi_*(\mathcal L'^\bullet)$ na categoria dos feixes de grupos
+abelianos sobre $X$; as sequências espectrais em questão são as do bicomplexo
+$\Gamma(X,\mathcal M^{\bullet\bullet})$ (que são birregulares, pois
+$\mathcal M^{ij}=0$ para $i<0$ ou $j<0$). Ora, a primeira sequência espectral
+desse bicomplexo \emph{degenera}, pois os feixes
+$\psi_*(\mathcal L'^i)$ são flácidos (G, II, 3.1.1), portanto
+$H_{\mathrm{II}}^q(\Gamma(X,\mathcal M^{i,\bullet}))
+=H^q(\psi_*(\mathcal L'^i))=0$ para $q>0$ (G, II, 4.4.3); têm-se, portanto,
+homomorfismos de borda \emph{bijetivos} (\hyperref[0.11.1.6-fr]{11.1.6})
 \[
-  \sh{F}'\leadsto\Gamma(X,\psi_*(\sh{F}'))
+\label{0.12.1.7.3-fr}
+\tag{12.1.7.3}
+'E_2^{i0}=H^i(H_{\mathrm{II}}^0(\Gamma(X,\mathcal M^{\bullet\bullet})))
+\longrightarrow H^i(\Gamma(X,\mathcal M^{\bullet\bullet}))
 \]
-são obtidas tomando uma resolução injetiva de Cartan--Eilenberg
+e sabe-se (\hyperref[0.11.3.4-fr]{11.3.4}) que esse homomorfismo provém,
+por passagem à cohomologia, da aumentação
 \[
-  \sh{M}^{\bullet\bullet}=(\sh{M}^{ij})
+\label{0.12.1.7.4-fr}
+\tag{12.1.7.4}
+\Gamma(X,\psi_*(\mathcal L'^\bullet))
+\longrightarrow\Gamma(X,\mathcal M^{\bullet\bullet})
 \]
-do complexo $\psi_*({\sh{L}'}^\bullet)$ na categoria de
-feixes de grupos abelianos sobre $X$.
-As sucessões espectrais em questão são as do bicomplexo
-$\Gamma(X,\sh{M}^{\bullet\bullet})$; são birregulares, pois
-$\sh{M}^{ij}=0$ para $i<0$ ou $j<0$.
-Ora, a primeira sucessão espectral deste bicomplexo degenera, pois
-os feixes $\psi_*({\sh{L}'}^i)$ são flácidos (G, II, 3.1.1), e
-portanto
+a qual provém, por sua vez, da aumentação
+$\eta:\psi_*(\mathcal L'^\bullet)\to\mathcal M^{\bullet\bullet}$. Por outro
+lado, para a segunda sequência espectral, têm-se homomorfismos de borda
 \[
-  \HH_\mathrm{II}^q
-    \bigl(\Gamma(X,\sh{M}^{i,\bullet})\bigr)
-  =\HH^q\bigl(\psi_*({\sh{L}'}^i)\bigr)=0
-  \qquad(q>0)
+\label{0.12.1.7.5-fr}
+\tag{12.1.7.5}
+''E_2^{i0}=H^i(H_{\mathrm I}^0(\Gamma(X,\mathcal M^{\bullet\bullet})))
+\longrightarrow H^i(\Gamma(X,\mathcal M^{\bullet\bullet}))
 \]
-(G, II, 4.4.3).
-Por conseguinte, existem homomorfismos de bordo bijetivos
-\sref{0.11.1.6}
-\[
-  {}'E_2^{i0}
-  =\HH^i\!\left(
-      \HH_\mathrm{II}^0
-        \bigl(\Gamma(X,\sh{M}^{\bullet\bullet})\bigr)
-    \right)
-  \longrightarrow
-  \HH^i\bigl(\Gamma(X,\sh{M}^{\bullet\bullet})\bigr),
-  \tag{12.1.7.3}
-  \label{0.12.1.7.3}
-\]
-e sabemos por \sref{0.11.3.4} que este homomorfismo provém, ao passar
-à cohomologia, do aumento
-\[
-  \Gamma(X,\psi_*({\sh{L}'}^\bullet))
-  \longrightarrow\Gamma(X,\sh{M}^{\bullet\bullet}),
-  \tag{12.1.7.4}
-  \label{0.12.1.7.4}
-\]
-que, por sua vez, provém do aumento
-\[
-  \eta:\psi_*({\sh{L}'}^\bullet)
-  \longrightarrow\sh{M}^{\bullet\bullet}.
-\]
-
-Por outro lado, para a segunda sucessão espectral, existem homomorfismos
-de bordo
-\[
-  {}''E_2^{i0}
-  =\HH^i\!\left(
-      \HH_\mathrm{I}^0
-        \bigl(\Gamma(X,\sh{M}^{\bullet\bullet})\bigr)
-    \right)
-  \longrightarrow
-  \HH^i\bigl(\Gamma(X,\sh{M}^{\bullet\bullet})\bigr),
-  \tag{12.1.7.5}
-  \label{0.12.1.7.5}
-\]
-que provêm, por \sref{0.11.3.4}, ao passar à cohomologia, do
+provenientes (\hyperref[0.11.3.4-fr]{11.3.4}), por passagem à cohomologia, do
 homomorfismo de complexos
+$Z_{\mathrm I}^0(\Gamma(X,\mathcal M^{\bullet\bullet}))
+\to\Gamma(X,\mathcal M^{\bullet\bullet})$. Ora, como $\psi_*$ é exato à
+esquerda, a sequência
 \[
-  Z_\mathrm{I}^0
-    \bigl(\Gamma(X,\sh{M}^{\bullet\bullet})\bigr)
-  \longrightarrow\Gamma(X,\sh{M}^{\bullet\bullet}).
+0\longrightarrow\psi_*(\mathcal F')\longrightarrow
+\psi_*(\mathcal L'^0)\longrightarrow\psi_*(\mathcal L'^1)
 \]
-Como $\psi_*$ é exato à esquerda, a sucessão
+é exata; por definição de uma resolução de Cartan-Eilenberg
+(\hyperref[0.11.4.2-fr]{11.4.2}), pode-se, portanto, tomar
+$B_{\mathrm I}^0(\mathcal M^{\bullet\bullet})=0$,
+$Z_{\mathrm I}^0(\mathcal M^{\bullet\bullet})=\mathcal L^\bullet$; como o
+diagrama
 \[
-  0\longrightarrow\psi_*(\sh{F}')
-  \longrightarrow\psi_*({\sh{L}'}^0)
-  \longrightarrow\psi_*({\sh{L}'}^1)
-\]
-é exata.
-Pela definição de uma resolução de Cartan--Eilenberg
-\sref{0.11.4.2}, podemos tomar, portanto,
-\[
-  B_\mathrm{I}^0(\sh{M}^{\bullet\bullet})=0,
-  \qquad
-  Z_\mathrm{I}^0(\sh{M}^{\bullet\bullet})=\sh{L}^\bullet.
-\]
-Como o diagrama
-\[
-  \xymatrix@C=50pt@R=24pt{
-    \sh{L}^0\ar[r]^{i^0}
-      & \sh{M}^{00}\\
-    \psi_*(\sh{F}')\ar[u]^\varepsilon
-      \ar[r]_{\varepsilon'}\ar[ur]^{\varepsilon''}
-      & \psi_*({\sh{L}'}^0)\ar[u]_{\eta^0}
-  }
+\xymatrix@C=50pt@R=24pt{
+\mathcal L^0\ar[r]^{i^0}&\mathcal M^{00}\\
+\psi_*(\mathcal F')\ar[u]^\varepsilon
+\ar[r]_{\varepsilon'}\ar[ur]^{\varepsilon''}
+&\psi_*(\mathcal L'^0)\ar[u]_{\eta^0}
+}
 \]
 é comutativo, a injeção de complexos
-$i:\sh{L}^\bullet\to\sh{M}^{\bullet\bullet}$ é compatível com os
-aumentos $\varepsilon$ e $\varepsilon''$.
-Existem, pois, dois homomorfismos de complexos de $\sh{L}^\bullet$
-em $\sh{M}^{\bullet\bullet}$,
+$i:\mathcal L^\bullet\to\mathcal M^{\bullet\bullet}$ é compatível com as
+aumentações $\varepsilon$ e $\varepsilon''$. Têm-se assim dois
+homomorfismos de complexos de $\mathcal L^\bullet$ em
+$\mathcal M^{\bullet\bullet}$
 \[
-  \xymatrix@C=52pt@R=22pt{
-    \sh{L}^\bullet\ar[r]^i\ar[dr]_{v^\flat}
-      & \sh{M}^{\bullet\bullet}\\
-    & \psi_*({\sh{L}'}^\bullet)\ar[u]_\eta
-  }
+\xymatrix@C=52pt@R=22pt{
+\mathcal L^\bullet\ar[r]^i\ar[dr]_{v^\flat}
+&\mathcal M^{\bullet\bullet}\\
+&\psi_*(\mathcal L'^\bullet)\ar[u]_\eta
+}
 \]
 \oldpage[0\textsubscript{III}]{57}
-compatíveis com os aumentos $\varepsilon$ e
-$\varepsilon''$.
-Como $\sh{L}^\bullet$ é uma resolução injetiva e
-$\sh{M}^{\bullet\bullet}$ está constituído por feixes injetivos, segue-se
-de (M, V, 1.1(a)) que estes dois homomorfismos são homotópicos.
-O mesmo vale, portanto, para os dois homomorfismos correspondentes
-\[
-  \Gamma(X,\sh{L}^\bullet)
-  \longrightarrow\Gamma(X,\sh{M}^{\bullet\bullet}),
-\]
-e, ao passar à cohomologia, dão por conseguinte o mesmo
-homomorfismo.
-Em outras palavras, temos demonstrado que o homomorfismo de bordo
-\sref{0.12.1.7.5}, escrito
-\[
-  \HH^p(X,\psi_*(\sh{F}'))
-  \longrightarrow\HH^p\bigl(\Gamma(X,\sh{M}^{\bullet\bullet})\bigr),
-\]
-é o composto de \sref{0.12.1.7.1} e
-\sref{0.12.1.7.3}, estando este último escrito
-\[
-  \HH^p(X',\sh{F}')
-  \longrightarrow\HH^p\bigl(\Gamma(X,\sh{M}^{\bullet\bullet})\bigr)
-\]
-e tendo-se visto que é um isomorfismo.
-Isto demonstra a asserção.
+compatíveis com as aumentações $\varepsilon$ e $\varepsilon''$; como
+$\mathcal L^\bullet$ é uma \emph{resolução} injetiva e
+$\mathcal M^{\bullet\bullet}$ é formada de feixes injetivos, resulta de
+(M, V, 1.1 \textit{a)}) que esses dois homomorfismos são \emph{homotópicos}; o mesmo
+ocorre, portanto, com os dois homomorfismos correspondentes
+$\Gamma(X,\mathcal L^\bullet)\to\Gamma(X,\mathcal M^{\bullet\bullet})$, e,
+passando à cohomologia, obtém-se, portanto, o \emph{mesmo} homomorfismo; em
+outros termos, mostrou-se de fato que o homomorfismo de borda
+(\hyperref[0.12.1.7.5-fr]{12.1.7.5}), que se escreve
+$H^p(X,\psi_*(\mathcal F'))\to H^p(\Gamma(X,\mathcal M^{\bullet\bullet}))$
+é composto de (\hyperref[0.12.1.7.1-fr]{12.1.7.1}) e de
+(\hyperref[0.12.1.7.3-fr]{12.1.7.3}), que se escreve
+$H^p(X',\mathcal F')\to H^p(\Gamma(X,\mathcal M^{\bullet\bullet}))$ e que se
+viu ser um \emph{isomorfismo}; de onde nossa afirmação.
 \end{env}
 
 \subsection{Imagens diretas superiores}
-\label{subsection:0.12.2}
+\label{subsection:0.12.2-fr}
 
 \begin{env}[12.2.1]
-\label{0.12.2.1}
-Sejam $(X,\sh{O}_X)$ e $(Y,\sh{O}_Y)$ dois espaços anelados, e seja
-$f=(\psi,\theta)$ um morfismo de $X$ em $Y$.  Esse morfismo define o funtor imagem
-direta
-\[
-  f_*:\cat{C}(X)\longrightarrow\cat{C}(Y),
-\]
-que é além disso idêntico à restrição a $\cat{C}(X)$ do
-funtor $\psi_*$ definido sobre a categoria de feixes de grupos abelianos
-em $X$.
-Este último funtor é aditivo e exato à esquerda; e como todo feixe de
-grupos abelianos sobre $X$ é isomorfo a um subfeixe de um feixe injetivo
-de grupos abelianos, definem-se os funtores derivados à direita
-\[
-  \sh{F}\longmapsto\RR^p\psi_*(\sh{F})
-\]
-de $\psi_*$.  Os $\RR^p\psi_*(\sh{F})$ são feixes de grupos abelianos
-sobre $Y$, e os $\RR^p\psi_*$ formam um funtor cohomológico universal
-(T, 2.3).
+\label{0.12.2.1-fr}
+Sejam $(X,\mathcal O_X)$, $(Y,\mathcal O_Y)$ dois espaços anelados,
+$f=(\psi,\theta)$ um morfismo de $X$ em $Y$, que define o funtor
+\emph{imagem direta}
+$f_*:\boldsymbol{C}(X)\longrightarrow\boldsymbol{C}(Y)$,
+idêntico, aliás, à restrição a $\boldsymbol{C}(X)$ do funtor $\psi_*$ definido
+na categoria dos feixes de grupos abelianos sobre $X$. Este último
+funtor é aditivo e exato à esquerda, e, como todo feixe de grupos
+abelianos sobre $X$ é isomorfo a um subfeixe de um feixe \emph{injetivo} de
+grupos abelianos, definem-se os \emph{funtores derivados} à direita
+$\mathcal F\leadsto R^p\psi_*(\mathcal F)$ do funtor $\psi_*$; os
+$R^p\psi_*(\mathcal F)$ são feixes de grupos abelianos sobre $Y$, e
+os $R^p\psi_*$ formam um \emph{funtor cohomológico universal} (T, 2.3).
 
-Além disso, $\RR^p\psi_*(\sh{F})$ é o feixe associado ao
-pré-feixe
-\[
-  V\longmapsto\HH^p(f^{-1}(V),\sh{F})
-\]
-(T, 3.7.2).
-Suponhamos agora que $\sh{F}$ é um $\sh{O}_X$-módulo.
-Então $\HH^p(f^{-1}(V),\sh{F})$ está dotado naturalmente da estrutura
-de $\Gamma(f^{-1}(V),\sh{O}_X)$-módulo, e portanto da de
-$\Gamma(V,\psi_*(\sh{O}_X))$-módulo; o homomorfismo
-\[
-  \theta:\sh{O}_Y\longrightarrow\psi_*(\sh{O}_X)
-\]
-dota-o então da estrutura de
-$\Gamma(V,\sh{O}_Y)$-módulo.
-Para as estruturas assim definidas, a restrição de um subconjunto aberto
-$V$ a um subconjunto aberto $V'\subset V$ define um dihomomorfismo.  Isto
-define, portanto, sobre todo $\RR^p\psi_*(\sh{F})$ a estrutura de um
-$\sh{O}_Y$-módulo.  Denotamos este $\sh{O}_Y$-módulo por
-$\RR^p f_*(\sh{F})$; assim, $\RR^p f_*$ fica definido como um funtor
-aditivo de $\cat{C}(X)$ em $\cat{C}(Y)$.
-
-Além disso, os $\RR^p f_*$ formam um $\delta$-funtor.  Com efeito, se
-\[
-  0\longrightarrow\sh{F}'\longrightarrow\sh{F}
-  \longrightarrow\sh{F}''\longrightarrow0
-\]
-é uma sucessão exata de $\sh{O}_X$-módulos, a descrição precedente
-dos $\RR^p\psi_*$ e da estrutura de $\sh{O}_Y$-módulo sobre
-$\RR^p\psi_*(\sh{F})$ mostra imediatamente que o homomorfismo de conexão
-\[
-  \partial:\RR^p\psi_*(\sh{F}'')
-  \longrightarrow\RR^{p+1}\psi_*(\sh{F}')
-\]
-é um homomorfismo de $\sh{O}_Y$-módulos.
-Finalmente, os $\RR^p f_*$ identificam-se com os funtores derivados à
-direita de $f_*$.  Todo $\sh{O}_X$-módulo admite uma resolução injetiva por
-$\sh{O}_X$-módulos, e tal resolução está constituída por feixes flácidos
-de grupos abelianos (G, II, 7.1); pode, portanto, ser utilizada para calcular
-os $\RR^p\psi_*(\sh{F})$, pois $\RR^n\psi_*(\sh{G})=0$ para $n\geq1$
-para todo feixe flácido $\sh{G}$ (T, 2.4.1, Observação~3, e o
- corolário da Proposição~\EGAUnavailableHyperref{0.3.3.2}{3.3.2}).
-Segue-se que os $\RR^p f_*$ formam um funtor cohomológico universal
-de $\cat{C}(X)$ em $\cat{C}(Y)$ (T, 2.3).
+Além disso, o feixe $R^p\psi_*(\mathcal F)$ é o feixe associado ao
+pré-feixe $V\leadsto H^p(f^{-1}(V),\mathcal F)$ (T, 3.7.2). Se agora
+se supõe que $\mathcal F$ é um $\mathcal O_X$-\emph{Módulo},
+$H^p(f^{-1}(V),\mathcal F)$ é naturalmente munido de uma estrutura de
+$\Gamma(f^{-1}(V),\mathcal O_X)$-módulo, portanto de
+$\Gamma(V,\psi_*(\mathcal O_X))$-módulo, e o dado do homomorfismo
+$\theta:\mathcal O_Y\to\psi_*(\mathcal O_X)$ permite deduzir dela uma
+estrutura de $\Gamma(V,\mathcal O_Y)$-módulo. Para as estruturas assim
+definidas, é claro que a restrição de um aberto $V$ a um aberto
+$V'\subset V$ define um di-homomorfismo, e isso permite, portanto, definir sobre
+cada um dos $R^p\psi_*(\mathcal F)$ uma estrutura de $\mathcal O_Y$-\emph{Módulo};
+é esse $\mathcal O_Y$-Módulo que denotaremos por $R^p f_*(\mathcal F)$,
+sendo $R^p f_*$ assim definido como um funtor aditivo de $\boldsymbol{C}(X)$ em
+$\boldsymbol{C}(Y)$. Além disso, os $R^p f_*$ formam um \emph{$\partial$-funtor}, pois, se
+$0\longrightarrow\mathcal F'\longrightarrow\mathcal F
+\longrightarrow\mathcal F''\longrightarrow0$
+é uma sequência exata de $\mathcal O_X$-Módulos, a descrição dos
+$R^p\psi_*$ e da estrutura de $\mathcal O_Y$-Módulo sobre
+$R^p\psi_*(\mathcal F)$ dada acima mostra imediatamente que
+o homomorfismo
+$\partial:R^p\psi_*(\mathcal F'')\longrightarrow
+R^{p+1}\psi_*(\mathcal F')$
+é, nesse caso, um homomorfismo de $\mathcal O_Y$-\emph{Módulos}. Finalmente, os
+$R^p f_*$ identificam-se aos funtores \emph{derivados} à direita de $f_*$: com efeito,
+todo $\mathcal O_X$-Módulo admite uma resolução \emph{injetiva} formada de
+$\mathcal O_X$-Módulos, e, como uma tal resolução é formada de feixes
+\emph{flácidos} de grupos abelianos (G, II, 7.1), ela pode servir para calcular os
+$R^p\psi_*(\mathcal F)$, pois $R^n\psi_*(\mathcal G)=0$ para $n\geq1$ e
+para todo feixe \emph{flácido} $\mathcal G$ (T, 2.4.1, Observação 3, e cor. da
+prop. 3.3.2). Conclui-se, portanto, que os $R^p f_*$ formam um \emph{funtor
+cohomológico universal de} $\boldsymbol{C}(X)$ em $\boldsymbol{C}(Y)$ (T, 2.3).
 \end{env}
 
 \begin{env}[12.2.2]
-\label{0.12.2.2}
-Sejam $\sh{F}$ e $\sh{G}$ dois $\sh{O}_X$-módulos.
-Com a notação de \sref{0.12.2.1}, para todo subconjunto aberto $V$ de
-$Y$ existe o homomorfismo de produto cup \sref{0.12.1.2.1}
+\label{0.12.2.2-fr}
+Sejam $\mathcal F$ e $\mathcal G$ dois $\mathcal O_X$-Módulos. Com as
+notações de (\hyperref[0.12.2.1-fr]{12.2.1}), para todo aberto $V$ de $Y$,
+tem-se o homomorfismo de produto cup
+(\hyperref[0.12.1.2.1-fr]{12.1.2.1})
 \[
-  \begin{aligned}
-  &\HH^p(f^{-1}(V),\sh{F})
-    \otimes_{\Gamma(f^{-1}(V),\sh{O}_X)}
-    \HH^q(f^{-1}(V),\sh{G})\\
-  &\hspace{55mm}\longrightarrow
-    \HH^{p+q}\bigl(f^{-1}(V),
-      \sh{F}\otimes_{\sh{O}_X}\sh{G}\bigr).
-  \end{aligned}
+H^p(f^{-1}(V),\mathcal F)
+\otimes_{\Gamma(f^{-1}(V),\mathcal O_X)}
+H^q(f^{-1}(V),\mathcal G)
+\longrightarrow
+H^{p+q}(f^{-1}(V),\mathcal F\otimes_{\mathcal O_X}\mathcal G)
 \]
 \oldpage[0\textsubscript{III}]{58}
-Segue-se imediatamente da definição do produto cup
-(G, II, 6.6) que estes homomorfismos comutam com a restrição de
-$V$ a um subespaço aberto $V'$ de $V$.
-Por outro lado, $\theta$ dá um homomorfismo de anéis
+e resulta imediatamente da definição do produto cup (G, II, 6.6) que esses
+homomorfismos comutam com a passagem de $V$ a um subespaço aberto $V'$ de
+$V$. Por outro lado, tem-se um homomorfismo de anéis
 \[
-  \Gamma(V,\sh{O}_Y)
-  \longrightarrow\Gamma(V,\psi_*(\sh{O}_X))
-  =\Gamma(f^{-1}(V),\sh{O}_X),
+\Gamma(V,\mathcal O_Y)\longrightarrow\Gamma(V,\psi_*(\mathcal O_X))
+=\Gamma(f^{-1}(V),\mathcal O_X)
 \]
-e, portanto, um homomorfismo canônico de produtos tensoriais
+proveniente de $\theta$, de onde um homomorfismo canônico de produtos tensoriais
 \[
-  \begin{aligned}
-  &\HH^p(f^{-1}(V),\sh{F})
-    \otimes_{\Gamma(V,\sh{O}_Y)}
-    \HH^q(f^{-1}(V),\sh{G})\\
-  &\quad\longrightarrow
-    \HH^p(f^{-1}(V),\sh{F})
-    \otimes_{\Gamma(f^{-1}(V),\sh{O}_X)}
-    \HH^q(f^{-1}(V),\sh{G}),
-  \end{aligned}
+\begin{aligned}
+&H^p(f^{-1}(V),\mathcal F)\otimes_{\Gamma(V,\mathcal O_Y)}
+H^q(f^{-1}(V),\mathcal G)\\
+&\qquad\longrightarrow
+H^p(f^{-1}(V),\mathcal F)
+\otimes_{\Gamma(f^{-1}(V),\mathcal O_X)}
+H^q(f^{-1}(V),\mathcal G)
+\end{aligned}
 \]
-que é igualmente compatível com a restrição de $V$ a $V'$.
-Por composição, obtém-se assim um homomorfismo de
-$\Gamma(V,\sh{O}_Y)$-módulos.  Para os feixes associados aos
-pré-feixes em questão, define um homomorfismo canônico,
-funtorial em $\sh{F}$ e $\sh{G}$,
+que é também compatível com a restrição de $V$ a $V'$. Por
+composição, obtém-se, portanto, um homomorfismo de
+$\Gamma(V,\mathcal O_Y)$-módulos, que define um homomorfismo canônico
+funtorial em $\mathcal F$ e $\mathcal G$ para os feixes associados aos
+pré-feixes considerados:
 \[
-  \RR^p f_*(\sh{F})\otimes_{\sh{O}_Y}\RR^q f_*(\sh{G})
-  \longrightarrow
-  \RR^{p+q}f_*
-    \bigl(\sh{F}\otimes_{\sh{O}_X}\sh{G}\bigr).
-  \tag{12.2.2.1}
-  \label{0.12.2.2.1}
+\label{0.12.2.2.1-fr}
+\tag{12.2.2.1}
+R^p f_*(\mathcal F)\otimes_{\mathcal O_Y}R^q f_*(\mathcal G)
+\longrightarrow
+R^{p+q}f_*(\mathcal F\otimes_{\mathcal O_X}\mathcal G).
 \]
-Para $p=q=0$, este homomorfismo reduz-se a
-\sref[0\textsubscript{I}]{0.4.2.2.1}.
+Notar-se-á que, para $p=q=0$, esse homomorfismo se reduz a
+(\hyperref[0.4.2.2.1-fr]{\textbf{0}\textsubscript{I}, 4.2.2.1}).
 \end{env}
 
 \begin{proposition}[12.2.3]
-\label{0.12.2.3}
-Para todo $\sh{O}_X$-módulo $\sh{F}$ e todo $\sh{O}_Y$-módulo
-$\sh{L}$ localmente livre de posto finito, existem isomorfismos canônicos
-funtoriais
+\label{0.12.2.3-fr}
+Para todo $\mathcal O_X$-Módulo $\mathcal F$ e todo
+$\mathcal O_Y$-Módulo localmente livre de posto finito $\mathcal L$, têm-se
+isomorfismos canônicos funtoriais
 \[
-  \RR^p f_*(\sh{F})\otimes_{\sh{O}_Y}\sh{L}
-  \simto
-  \RR^p f_*
-    \bigl(\sh{F}\otimes_{\sh{O}_X}f^*(\sh{L})\bigr).
-  \tag{12.2.3.1}
-  \label{0.12.2.3.1}
+\label{0.12.2.3.1-fr}
+\tag{12.2.3.1}
+R^p f_*(\mathcal F)\otimes_{\mathcal O_Y}\mathcal L
+\xrightarrow{\sim}
+R^p f_*(\mathcal F\otimes_{\mathcal O_X}f^*(\mathcal L)).
 \]
 \end{proposition}
 
 \begin{proof}
-O homomorfismo \sref{0.12.2.3.1} é obtido compondo o
-seguinte caso particular de \sref{0.12.2.2.1},
+O homomorfismo (\hyperref[0.12.2.3.1-fr]{12.2.3.1}) obtém-se compondo
+o homomorfismo, caso particular de
+(\hyperref[0.12.2.2.1-fr]{12.2.2.1}):
 \[
-  \RR^p f_*(\sh{F})
-    \otimes_{\sh{O}_Y}f_*\bigl(f^*(\sh{L})\bigr)
-  \longrightarrow
-  \RR^p f_*
-    \bigl(\sh{F}\otimes_{\sh{O}_X}f^*(\sh{L})\bigr),
-  \tag{12.2.3.2}
-  \label{0.12.2.3.2}
+\label{0.12.2.3.2-fr}
+\tag{12.2.3.2}
+R^p f_*(\mathcal F)\otimes_{\mathcal O_Y}f_*(f^*(\mathcal L))
+\longrightarrow
+R^p f_*(\mathcal F\otimes_{\mathcal O_X}f^*(\mathcal L))
 \]
 com o homomorfismo do primeiro membro de
-\sref{0.12.2.3.1} ao de \sref{0.12.2.3.2} induzido pelo
-homomorfismo canônico \sref[0\textsubscript{I}]{0.4.4.3.2}.
-Para verificar que \sref{0.12.2.3.1} é um isomorfismo quando $\sh{L}$ é
-localmente livre, pode reduzir-se imediatamente ao caso
-$\sh{L}=\sh{O}_Y$, pois a questão é local sobre $Y$ e os
-funtores em questão são aditivos em $\sh{L}$.
-Nesse caso, em vista da definição de \sref{0.12.2.2.1}, a
-proposição reduz-se a verificar que o homomorfismo correspondente
-de pré-feixes é bijetivo; isto segue-se imediatamente de
-$f^*(\sh{O}_Y)=\sh{O}_X$.
+(\hyperref[0.12.2.3.1-fr]{12.2.3.1}) no de
+(\hyperref[0.12.2.3.2-fr]{12.2.3.2}), proveniente do homomorfismo canônico
+(\hyperref[0.4.4.3.2-fr]{\textbf{0}\textsubscript{I}, 4.4.3.2}). Para verificar que
+(\hyperref[0.12.2.3.1-fr]{12.2.3.1}) é um isomorfismo quando $\mathcal L$
+é localmente livre, pode-se imediatamente reduzir ao caso
+$\mathcal L=\mathcal O_Y$, sendo a questão local sobre $Y$, e sendo os funtores
+considerados aditivos em $\mathcal L$. Mas então a proposição se
+reduz, dada a definição de (\hyperref[0.12.2.2.1-fr]{12.2.2.1}), à
+verificação do fato de que o homomorfismo correspondente de pré-feixes é
+bijetivo, o que é imediato em virtude da relação
+$f^*(\mathcal O_Y)=\mathcal O_X$.
 \end{proof}
 
 \begin{env}[12.2.4]
-\label{0.12.2.4}
-Seja $(Z,\sh{O}_Z)$ um terceiro espaço anelado, e seja
-$g:Y\to Z$ um morfismo de espaços anelados.
-Sabemos (G, II, 7.1 e 3.1.1) que, para todo
-$\sh{O}_X$-módulo injetivo $\sh{G}$, $f_*(\sh{G})$ é um feixe flácido de
-grupos abelianos.  Por conseguinte, por \sref{0.12.2.1},
+\label{0.12.2.4-fr}
+Sejam $(Z,\mathcal O_Z)$ um terceiro espaço anelado, $g:Y\to Z$ um
+morfismo de espaços anelados. Sabe-se (G, II, 7.1 e 3.1.1) que, para todo
+$\mathcal O_X$-Módulo injetivo $\mathcal G$, $f_*(\mathcal G)$ é um
+feixe flácido de grupos abelianos, e, por conseguinte,
+(\hyperref[0.12.2.1-fr]{12.2.1}) tem-se
+$R^p g_*(f_*(\mathcal G))=0$ para todo $p>0$. Segue-se (T, 2.4.1) que a
+\emph{sequência espectral de Leray} dos funtores compostos é aplicável ao funtor
+composto $g_*f_*$: há uma sequência espectral \emph{birregular} cujo
+termo limite é o funtor $R^\bullet h_*$, onde $h=g\circ f$, e cujo
+termo $E_2$ é dado por
 \[
-  \RR^p g_*\bigl(f_*(\sh{G})\bigr)=0
-  \qquad(p>0).
-\]
-Segue-se (T, 2.4.1) que a sucessão espectral de Leray para funtores
-compostos se aplica ao composto $g_*\circ f_*$.  Existe uma
-sucessão espectral birregular cujo termo limite é o funtor
-$\RR^\bullet h_*$, onde $h=g\circ f$, e cujo termo $E_2$ é
-\[
-  E_2^{pq}=\RR^p g_*\bigl(\RR^q f_*(\sh{F})\bigr).
-  \tag{12.2.4.1}
-  \label{0.12.2.4.1}
+\label{0.12.2.4.1-fr}
+\tag{12.2.4.1}
+E_2^{pq}=R^p g_*(R^q f_*(\mathcal F)).
 \]
 \end{env}
 
 \begin{env}[12.2.5]
-\label{0.12.2.5}
-Sob as condições de \sref{0.12.2.4}, definiremos diretamente
-homomorfismos canônicos de $\sh{O}_Z$-módulos
+\label{0.12.2.5-fr}
+Sob as condições de (\hyperref[0.12.2.4-fr]{12.2.4}), definiremos
+diretamente homomorfismos canônicos de $\mathcal O_Z$-Módulos
 \[
-  \RR^n g_*\bigl(f_*(\sh{F})\bigr)
-  \longrightarrow\RR^n h_*(\sh{F})
-  \tag{12.2.5.1}
-  \label{0.12.2.5.1}
+\label{0.12.2.5.1-fr}
+\tag{12.2.5.1}
+R^n g_*(f_*(\mathcal F))\longrightarrow R^n h_*(\mathcal F)
 \]
-e
 \[
-  \RR^n h_*(\sh{F})
-  \longrightarrow g_*\bigl(\RR^n f_*(\sh{F})\bigr),
-  \tag{12.2.5.2}
-  \label{0.12.2.5.2}
+\label{0.12.2.5.2-fr}
+\tag{12.2.5.2}
+R^n h_*(\mathcal F)\longrightarrow g_*(R^n f_*(\mathcal F))
 \]
 \oldpage[0\textsubscript{III}]{59}
-que podem identificar-se com os ``homomorfismos de bordo'' da sucessão
-espectral de Leray (cf.\ \sref{0.12.1.7}).
-Basta trabalhar com os pré-feixes aos quais estão associados os feixes de
-imagens diretas superiores \sref{0.12.2.1}.
-Para isso, seja $W$ um subconjunto aberto qualquer de $Z$, e consideremos
-sua imagem inversa $g^{-1}(W)$ em $Y$.  Existe um
-dihomomorfismo canônico
+que se poderiam identificar aos «homomorfismos de borda» da sequência espectral
+de Leray (cf. (\hyperref[0.12.1.7-fr]{12.1.7})). Basta operar sobre os
+pré-feixes aos quais são associados os feixes imagens superiores
+(\hyperref[0.12.2.1-fr]{12.2.1}). Para isso, consideremos um aberto qualquer
+$W$ de $Z$ e sua imagem inversa $g^{-1}(W)$ em $Y$; tem-se um
+di-homomorfismo canônico
 \[
-  \begin{aligned}
-  \HH^n\bigl(g^{-1}(W),f_*(\sh{F})\bigr)
-  &\longrightarrow
-  \HH^n\bigl(f^{-1}(g^{-1}(W)),
-    f^*(f_*(\sh{F}))\bigr),
-  \end{aligned}
-  \tag{12.2.5.3}
-  \label{0.12.2.5.3}
+\label{0.12.2.5.3-fr}
+\tag{12.2.5.3}
+H^n(g^{-1}(W),f_*(\mathcal F))\longrightarrow
+H^n(f^{-1}(g^{-1}(W)),f^*(f_*(\mathcal F)))
 \]
-sendo os anéis correspondentes
-$\Gamma(g^{-1}(W),\sh{O}_Y)$ e
-$\Gamma(h^{-1}(W),\sh{O}_X)$.
-Por outro lado, o homomorfismo canônico
-\sref[0\textsubscript{I}]{0.4.4.3.3} dá, por funtorialidade,
-homomorfismos canônicos
+sendo os anéis correspondentes $\Gamma(g^{-1}(W),\mathcal O_Y)$ e
+$\Gamma(h^{-1}(W),\mathcal O_X)$; por outro lado, o homomorfismo canônico
+(\hyperref[0.4.4.3.3-fr]{\textbf{0}\textsubscript{I}, 4.4.3.3}) fornece, por
+funtorialidade, homomorfismos canônicos
 \[
-  \HH^n\bigl(h^{-1}(W),f^*(f_*(\sh{F}))\bigr)
-  \longrightarrow
-  \HH^n\bigl(h^{-1}(W),\sh{F}\bigr),
-  \tag{12.2.5.4}
-  \label{0.12.2.5.4}
+\label{0.12.2.5.4-fr}
+\tag{12.2.5.4}
+H^n(h^{-1}(W),f^*(f_*(\mathcal F)))\longrightarrow
+H^n(h^{-1}(W),\mathcal F)
 \]
-que são homomorfismos de
-$\Gamma(h^{-1}(W),\sh{O}_X)$-módulos.
+que são homomorfismos de $\Gamma(h^{-1}(W),\mathcal O_X)$-módulos.
 Levando em conta o homomorfismo de anéis
-\[
-  \Gamma(W,\sh{O}_Z)
-  \longrightarrow\Gamma(g^{-1}(W),\sh{O}_Y),
-\]
-vemos que, compondo \sref{0.12.2.5.3} com
-\sref{0.12.2.5.4}, se obtém um homomorfismo de pré-feixes e, portanto, o
-homomorfismo de feixes \sref{0.12.2.5.1}.
+$\Gamma(W,\mathcal O_Z)\to\Gamma(g^{-1}(W),\mathcal O_Y)$, vê-se que,
+compondo (\hyperref[0.12.2.5.4-fr]{12.2.5.4}) e
+(\hyperref[0.12.2.5.3-fr]{12.2.5.3}), obtém-se um homomorfismo de
+pré-feixes, que fornece o homomorfismo de feixes
+(\hyperref[0.12.2.5.1-fr]{12.2.5.1}).
 
-A definição de \sref{0.12.2.5.2} é ainda mais simples.
-Por definição, $\RR^n h_*(\sh{F})$ está associado ao pré-feixe
+A definição de (\hyperref[0.12.2.5.2-fr]{12.2.5.2}) é ainda mais
+simples; por definição, $R^n h_*(\mathcal F)$ é associado ao pré-feixe
+$W\leadsto H^n(f^{-1}(g^{-1}(W)),\mathcal F)$ e $R^n f_*(\mathcal F)$ ao
+pré-feixe $V\leadsto H^n(f^{-1}(V),\mathcal F)$; tem-se, portanto, um homomorfismo
+canônico
 \[
-  W\longmapsto
-  \HH^n\bigl(f^{-1}(g^{-1}(W)),\sh{F}\bigr),
+H^n(f^{-1}(g^{-1}(W)),\mathcal F)\longrightarrow
+\Gamma(g^{-1}(W),R^n f_*(\mathcal F)),
 \]
-enquanto que $\RR^n f_*(\sh{F})$ está associado ao pré-feixe
-\[
-  V\longmapsto\HH^n(f^{-1}(V),\sh{F}).
-\]
-Existe, portanto, um homomorfismo canônico
-\[
-  \HH^n\bigl(f^{-1}(g^{-1}(W)),\sh{F}\bigr)
-  \longrightarrow
-  \Gamma\bigl(g^{-1}(W),\RR^n f_*(\sh{F})\bigr),
-\]
-e é imediato que estes homomorfismos definem um homomorfismo de
-pré-feixes, que, por sua vez, define \sref{0.12.2.5.2}.
+e é imediato que esses homomorfismos definem um homomorfismo de
+pré-feixes, que, por sua vez, define
+(\hyperref[0.12.2.5.2-fr]{12.2.5.2}).
 \end{env}
 
 \begin{env}[12.2.6]
-\label{0.12.2.6}
-Sob as hipóteses de \sref{0.12.2.4}, sejam $\sh{F}$, $\sh{G}$
-e $\sh{K}$ três $\sh{O}_X$-módulos, e seja
+\label{0.12.2.6-fr}
+Sob as hipóteses de (\hyperref[0.12.2.4-fr]{12.2.4}), sejam
+$\mathcal F$, $\mathcal G$, $\mathcal K$ três $\mathcal O_X$-Módulos e
+$u:\mathcal F\otimes\mathcal G\to\mathcal K$ um
+$\mathcal O_X$-homomorfismo. Têm-se então diagramas comutativos
 \[
-  u:\sh{F}\otimes_{\sh{O}_X}\sh{G}\longrightarrow\sh{K}
-\]
-um $\sh{O}_X$-homomorfismo.
-Então os diagramas seguintes são comutativos:
-\[
-  \xymatrix@C=10pt@R=24pt{
-    \RR^p g_*(f_*(\sh{F}))
-      \otimes_{\sh{O}_Z}\RR^q g_*(f_*(\sh{G}))
-      \ar[r]\ar[d]
-      & \RR^{p+q}g_*(f_*(\sh{K}))\ar[d]\\
-    \RR^p h_*(\sh{F})
-      \otimes_{\sh{O}_Z}\RR^q h_*(\sh{G})
-      \ar[r]
-      & \RR^{p+q}h_*(\sh{K}),
-  }
-  \tag{12.2.6.1}
-  \label{0.12.2.6.1}
+\xymatrix@C=10pt@R=24pt{
+R^p g_*(f_*(\mathcal F))\otimes_{\mathcal O_Z}R^q g_*(f_*(\mathcal G))
+\ar[r]\ar[d]&R^{p+q}g_*(f_*(\mathcal K))\ar[d]\\
+R^p h_*(\mathcal F)\otimes_{\mathcal O_Z}R^q h_*(\mathcal G)
+\ar[r]&R^{p+q}h_*(\mathcal K)
+}
+\tag{12.2.6.1}\label{0.12.2.6.1-fr}
 \]
 e
 \[
-  \xymatrix@C=10pt@R=24pt{
-    \RR^p h_*(\sh{F})
-      \otimes_{\sh{O}_Z}\RR^q h_*(\sh{G})
-      \ar[r]\ar[d]
-      & \RR^{p+q}h_*(\sh{K})\ar[d]\\
-    g_*(\RR^p f_*(\sh{F}))
-      \otimes_{\sh{O}_Z}g_*(\RR^q f_*(\sh{G}))
-      \ar[r]
-      & g_*(\RR^{p+q}f_*(\sh{K})).
-  }
-  \tag{12.2.6.2}
-  \label{0.12.2.6.2}
+\xymatrix@C=10pt@R=24pt{
+R^p h_*(\mathcal F)\otimes_{\mathcal O_Z}R^q h_*(\mathcal G)
+\ar[r]\ar[d]&R^{p+q}h_*(\mathcal K)\ar[d]\\
+g_*(R^p f_*(\mathcal F))\otimes_{\mathcal O_Z}g_*(R^q f_*(\mathcal G))
+\ar[r]&g_*(R^{p+q}f_*(\mathcal K))
+}
+\tag{12.2.6.2}\label{0.12.2.6.2-fr}
 \]
 \oldpage[0\textsubscript{III}]{60}
-Aqui as setas horizontais provêm de \sref{0.12.2.2.1} (a última
-combinada com \sref[0\textsubscript{I}]{0.4.2.2.1}), e as setas
-verticais de \sref{0.12.2.5.1} e \sref{0.12.2.5.2}, respectivamente.
+onde as setas horizontais provêm de
+(\hyperref[0.12.2.2.1-fr]{12.2.2.1}) (a última combinada com
+(\hyperref[0.4.2.2.1-fr]{\textbf{0}\textsubscript{I}, 4.2.2.1})) e as setas
+verticais dos homomorfismos (\hyperref[0.12.2.5.1-fr]{12.2.5.1}) e
+(\hyperref[0.12.2.5.2-fr]{12.2.5.2}) respectivamente.
 
-Com efeito, basta verificar a asserção para os homomorfismos de pré-feixes
-correspondentes.  Voltando às definições de
-\sref{0.12.2.2} e \sref{0.12.2.5}, reduz-se imediatamente, para
-\sref{0.12.2.6.1}, aos diagramas comutativos
-\sref{0.12.1.5.2}; a verificação é ainda mais simples para
-\sref{0.12.2.6.2}.
+Basta, com efeito, verificá-lo para os homomorfismos correspondentes de
+pré-feixes; se se volta às definições dadas em
+(\hyperref[0.12.2.2-fr]{12.2.2}) e
+(\hyperref[0.12.2.5-fr]{12.2.5}) para esses homomorfismos, reduz-se imediatamente,
+para (\hyperref[0.12.2.6.1-fr]{12.2.6.1}), aos diagramas comutativos
+(\hyperref[0.12.1.5.2-fr]{12.1.5.2}); a verificação é ainda mais simples
+para (\hyperref[0.12.2.6.2-fr]{12.2.6.2}).
 \end{env}
 
-\subsection{Suplementos sobre os funtores Ext de feixes}
-\label{subsection:0.12.3}
+\subsection{Complementos sobre os funtores Ext de feixes}
+\label{subsection:0.12.3-fr}
 
 \begin{env}[12.3.1]
-\label{0.12.3.1}
-Seja $(X,\sh{O}_X)$ um espaço anelado.
-Não recordaremos a definição nem as propriedades principais dos
-bifuntores
-\[
-  \Ext^p_{\sh{O}_X}(X;\sh{F},\sh{G}),
-  \qquad
-  \shExt^p_{\sh{O}_X}(\sh{F},\sh{G}),
-\]
-o primeiro com valores na categoria de
-$\Gamma(X,\sh{O}_X)$-módulos e o segundo na categoria de
-$\sh{O}_X$-módulos, nem a sucessão espectral birregular
-$E(\sh{F},\sh{G})$ que os relaciona (T, 4.2 e G, II, 7.3).
+\label{0.12.3.1-fr}
+Consideremos um espaço anelado $(X,\mathcal O_X)$; não retomaremos
+a definição e as principais propriedades dos bifuntores
+$\operatorname{Ext}_{\mathcal O_X}^p(X;\mathcal F,\mathcal G)$ da
+categoria dos $\mathcal O_X$-Módulos na dos
+$\Gamma(X,\mathcal O_X)$-módulos, e
+$\mathcal{E}xt_{\mathcal O_X}^p(\mathcal F,\mathcal G)$ da categoria dos
+$\mathcal O_X$-Módulos nela mesma, nem a sequência espectral birregular
+$E(\mathcal F,\mathcal G)$ que os liga (T, 4.2 e G, II, 7.3).
 \end{env}
 
 \begin{env}[12.3.2]
-\label{0.12.3.2}
-Assim como em (M, XIV, 1), define-se a noção de uma
-\emph{extensão} de um $\sh{O}_X$-módulo $\sh{F}$ por um
-$\sh{O}_X$-módulo $\sh{G}$ e a lei de composição sobre as classes de
-extensões equivalentes: os argumentos utilizados para os módulos
-transportam-se imediatamente para uma categoria abeliana arbitrária.
-A segunda demonstração de (M, XIV, 1.1), que somente utiliza a existência de
-imersões em objetos injetivos, continua sendo, portanto, válida na
-categoria de $\sh{O}_X$-módulos.  Mostra que
-\[
-  \Ext^1_{\sh{O}_X}(X;\sh{F},\sh{G})
-\]
-identifica-se canonicamente com o grupo abeliano de classes de
-extensões de $\sh{F}$ por $\sh{G}$.
+\label{0.12.3.2-fr}
+Define-se, da mesma maneira que em (M, XIV, 1), a noção de \emph{extensão} de um
+$\mathcal O_X$-Módulo $\mathcal F$ por um $\mathcal O_X$-Módulo $\mathcal G$
+e a lei de composição entre classes de extensões equivalentes: os
+raciocínios feitos para os módulos adaptam-se, com efeito, de maneira evidente a
+uma categoria abeliana qualquer. A segunda demonstração de (M, XIV, 1.1),
+que utiliza apenas a existência de mergulhos em objetos injetivos, é
+então ainda válida para a categoria dos $\mathcal O_X$-Módulos, e mostra,
+portanto, que $\operatorname{Ext}_{\mathcal O_X}^1(X;\mathcal F,\mathcal G)$
+se identifica canonicamente ao \emph{grupo abeliano das classes de extensões de
+$\mathcal F$ por $\mathcal G$}.
 \end{env}
 
 \begin{proposition}[12.3.3]
-\label{0.12.3.3}
-Seja $(X,\sh{O}_X)$ um espaço anelado cujo feixe de anéis
-$\sh{O}_X$ é coerente.
-Então, para todo par de $\sh{O}_X$-módulos coerentes $\sh{F}$ e
-$\sh{G}$ e todo $p\geq0$,
-\[
-  \shExt^p_{\sh{O}_X}(\sh{F},\sh{G})
-\]
-é um $\sh{O}_X$-módulo coerente.
+\label{0.12.3.3-fr}
+Seja $(X,\mathcal O_X)$ um espaço anelado tal que o feixe de anéis
+$\mathcal O_X$ seja coerente. Então, para todo par de
+$\mathcal O_X$-Módulos coerentes $\mathcal F$, $\mathcal G$ e todo
+$p\geq0$, $\mathcal{E}xt_{\mathcal O_X}^p(\mathcal F,\mathcal G)$ é um
+$\mathcal O_X$-Módulo coerente.
 \end{proposition}
 
 \begin{proof}
-Os $\shExt^p_{\sh{O}_X}(\sh{F},\sh{G})$ formam um funtor cohomológico
-contravariante em $\sh{F}$.
-Como $\sh{F}$ é coerente, para todo $p$ e todo ponto $x\in X$
-existem uma vizinhança aberta $U$ de $x$ em $X$ e uma sucessão exata
-de $(\sh{O}_X|U)$-módulos
+Notemos que os $\mathcal{E}xt_{\mathcal O_X}^p(\mathcal F,\mathcal G)$
+formam um funtor cohomológico contravariante em $\mathcal F$. Como
+$\mathcal F$ é coerente, existem, para todo $p$ e todo ponto $x\in X$, uma
+vizinhança aberta $U$ de $x$ e uma sequência exata de
+$(\mathcal O_X|U)$-Módulos
 \[
-  0\longrightarrow\sh{R}\longrightarrow\sh{L}_{p-1}
-  \longrightarrow\cdots\longrightarrow\sh{L}_0
-  \longrightarrow\sh{F}|U\longrightarrow0,
+0\longrightarrow\mathcal R\longrightarrow\mathcal L_{p-1}
+\longrightarrow\ldots\longrightarrow\mathcal L_0
+\longrightarrow\mathcal F|U\longrightarrow0
 \]
-onde cada $\sh{L}_i$ ($0\leq i\leq p-1$) é isomorfo a
-$\sh{O}_X^{n_i}|U$, e $\sh{R}$ é coerente.
-Isto decorre por indução sobre $p$ de
-\sref[0\textsubscript{I}]{0.5.3.2} e
-\sref[0\textsubscript{I}]{0.5.3.4}, pois $\sh{O}_X$ é coerente.
+onde cada um dos $\mathcal L_i$ ($0\leq i\leq p\setmin 1$) é isomorfo a um
+$\mathcal O_X^{n_i}|U$ e $\mathcal R$ é coerente: isso resulta, por
+indução sobre $p$, de (\hyperref[0.5.3.2-fr]{\textbf{0}\textsubscript{I}, 5.3.2}) e
+(\hyperref[0.5.3.4-fr]{\textbf{0}\textsubscript{I}, 5.3.4}), dada a hipótese de que
+$\mathcal O_X$ é coerente.
 
-Além disso, para $p\geq1$,
+Notemos agora que, para $p\geq1$, tem-se
+$\mathcal{E}xt_{\mathcal O_X|U}^p(\mathcal L|U,\mathcal G|U)=0$
+para todo $\mathcal O_X$-Módulo $\mathcal L$ tal que $\mathcal L|U$ seja
+isomorfo a um $\mathcal O_X^n|U$ (T, 4.2.3); o raciocínio de (M, V, 7.2)
+aplica-se, portanto, ao funtor cohomológico contravariante
+$\mathcal F\leadsto
+\mathcal{H}om_{\mathcal O_X|U}(\mathcal F|U,\mathcal G|U)$,
+e dá uma sequência exata
 \[
-  \shExt^p_{\sh{O}_X|U}(\sh{L}|U,\sh{G}|U)=0
+\mathcal{H}om_{\mathcal O_X|U}(\mathcal L_{p-1},\mathcal G|U)
+\longrightarrow
+\mathcal{H}om_{\mathcal O_X|U}(\mathcal R,\mathcal G|U)
+\longrightarrow
+\mathcal{E}xt_{\mathcal O_X|U}^p(\mathcal F|U,\mathcal G|U)
+\longrightarrow0
 \]
-para todo $\sh{O}_X$-módulo $\sh{L}$ tal que $\sh{L}|U$ seja
-isomorfo a $\sh{O}_X^n|U$ (T, 4.2.3).
-O argumento de (M, V, 7.2) se aplica, portanto, ao funtor cohomológico
-contravariante
-\[
-  \sh{F}\longmapsto
-  \shHom_{\sh{O}_X|U}(\sh{F}|U,\sh{G}|U)
-\]
-e dá uma sucessão exata
-\[
-  \begin{aligned}
-  \shHom_{\sh{O}_X|U}(\sh{L}_{p-1},\sh{G}|U)
-  &\longrightarrow
-  \shHom_{\sh{O}_X|U}(\sh{R},\sh{G}|U)\\
-  &\longrightarrow
-  \shExt^p_{\sh{O}_X|U}(\sh{F}|U,\sh{G}|U)
-  \longrightarrow0.
-  \end{aligned}
-\]
-Os dois primeiros termos são $(\sh{O}_X|U)$-módulos coerentes
-\sref[0\textsubscript{I}]{0.5.3.5}; portanto, também o é o terceiro
-\sref[0\textsubscript{I}]{0.5.3.4}.
+e, como os dois primeiros termos dessa sequência são
+$(\mathcal O_X|U)$-Módulos coerentes
+(\hyperref[0.5.3.5-fr]{\textbf{0}\textsubscript{I}, 5.3.5}), o mesmo ocorre com o
+terceiro (\hyperref[0.5.3.4-fr]{\textbf{0}\textsubscript{I}, 5.3.4}).
 \end{proof}
 
 \oldpage[0\textsubscript{III}]{61}
 \begin{proposition}[12.3.4]
-\label{0.12.3.4}
-Seja $f:X\to Y$ um morfismo plano de espaços anelados, e sejam
-$\sh{F}$ e $\sh{G}$ dois $\sh{O}_Y$-módulos.
+\label{0.12.3.4-fr}
+Seja $f:X\to Y$ um morfismo \textup{plano} de espaços anelados, e sejam
+$\mathcal F$, $\mathcal G$ dois $\mathcal O_Y$-Módulos.
 \begin{enumerate}
-  \item[\rm(i)] Existe um homomorfismo de bifuntores cohomológicos
-  \[
-    f^*\bigl(\shExt^\bullet_{\sh{O}_Y}(\sh{F},\sh{G})\bigr)
-    \longrightarrow
-    \shExt^\bullet_{\sh{O}_X}
-      \bigl(f^*(\sh{F}),f^*(\sh{G})\bigr),
-    \tag{12.3.4.1}
-    \label{0.12.3.4.1}
-  \]
-  que, em grau $0$, se reduz ao homomorfismo canônico
-  \sref[0\textsubscript{I}]{0.4.4.6}.
+\item[{\rm(i)}] Existe um homomorfismo de bifuntores
+cohomológicos
+\[
+\label{0.12.3.4.1-fr}
+\tag{12.3.4.1}
+f^*(\mathcal{E}xt_{\mathcal O_Y}^{\bullet}(\mathcal F,\mathcal G))
+\longrightarrow
+\mathcal{E}xt_{\mathcal O_X}^{\bullet}(f^*(\mathcal F),f^*(\mathcal G))
+\]
+que se reduz em grau $0$ ao homomorfismo canônico
+(\hyperref[0.4.4.6-fr]{\textbf{0}\textsubscript{I}, 4.4.6}).
 
-  \item[\rm(ii)] Existe um morfismo canônico de sucessões espectrais
-  \[
-    E(\sh{F},\sh{G})
-    \longrightarrow E\bigl(f^*(\sh{F}),f^*(\sh{G})\bigr),
-    \tag{12.3.4.2}
-    \label{0.12.3.4.2}
-  \]
-  cuja aplicação sobre os termos $E_2$ é dada pelos homomorfismos
-  \[
-    \begin{aligned}
-    \HH^p\bigl(Y,\shExt^q_{\sh{O}_Y}(\sh{F},\sh{G})\bigr)
-    \longrightarrow
-    \HH^p\bigl(X,\shExt^q_{\sh{O}_X}
-      (f^*(\sh{F}),f^*(\sh{G}))\bigr),
-    \end{aligned}
-    \tag{12.3.4.3}
-    \label{0.12.3.4.3}
-  \]
-  deduzidos de \sref{0.12.3.4.1} e \sref{0.12.1.3.1}.
+\item[{\rm(ii)}] Existe um morfismo canônico de sequências espectrais
+\[
+\label{0.12.3.4.2-fr}
+\tag{12.3.4.2}
+E(\mathcal F,\mathcal G)\longrightarrow
+E(f^*(\mathcal F),f^*(\mathcal G))
+\]
+que, para os termos $E_2$, se reduz aos homomorfismos
+\[
+\label{0.12.3.4.3-fr}
+\tag{12.3.4.3}
+H^p(Y,\mathcal{E}xt_{\mathcal O_Y}^q(\mathcal F,\mathcal G))
+\longrightarrow
+H^p(X,\mathcal{E}xt_{\mathcal O_X}^q(f^*(\mathcal F),f^*(\mathcal G)))
+\]
+deduzidos de (\hyperref[0.12.3.4.1-fr]{12.3.4.1}) e de
+(\hyperref[0.12.1.3.1-fr]{12.1.3.1}).
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
 \begin{enumerate}
-  \item[\rm(i)]
-  Como $f^*$ é exato sobre a categoria de $\sh{O}_Y$-módulos
-  \sref[0\textsubscript{I}]{0.6.7.2}, os funtores
-  \[
-    \sh{G}\longmapsto
-      f^*\bigl(\shHom_{\sh{O}_Y}(\sh{F},\sh{G})\bigr),
-    \qquad
-    \sh{G}\longmapsto
-      \shHom_{\sh{O}_X}\bigl(f^*(\sh{F}),f^*(\sh{G})\bigr)
-  \]
-  são exatos à esquerda.  O homomorfismo canônico
-  \sref[0\textsubscript{I}]{0.4.4.6} induz, portanto, canonicamente um
-  homomorfismo entre seus funtores derivados.
+\item[{\rm(i)}]
+Como $f^*$ é um funtor exato na categoria dos
+$\mathcal O_Y$-Módulos (\hyperref[0.6.7.2-fr]{\textbf{0}\textsubscript{I}, 6.7.2}),
+os funtores
+$\mathcal G\leadsto f^*(\mathcal{H}om_{\mathcal O_Y}(\mathcal F,\mathcal G))$ e
+$\mathcal G\leadsto\mathcal{H}om_{\mathcal O_X}(f^*(\mathcal F),f^*(\mathcal G))$
+são exatos à esquerda; deduz-se canonicamente de
+(\hyperref[0.4.4.6-fr]{\textbf{0}\textsubscript{I}, 4.4.6}) um homomorfismo de seus
+funtores derivados.
+Para calcular estes últimos, toma-se uma resolução injetiva
+$\mathcal L^\bullet=(\mathcal L^i)$ de $\mathcal G$, e têm-se, portanto,
+morfismos
+$\mathcal H^p(f^*(\mathcal{H}om_{\mathcal O_Y}(\mathcal F,\mathcal L^\bullet)))\longrightarrow\mathcal H^p(\mathcal{H}om_{\mathcal O_X}(f^*(\mathcal F),f^*(\mathcal L^\bullet)))$
+de cohomologias de complexos de feixes. Aliás, em virtude da
+exatidão de $f^*$, tem-se
+$\mathcal H^p(f^*(\mathcal{H}om_{\mathcal O_Y}(\mathcal F,\mathcal L^\bullet)))=f^*(\mathcal H^p(\mathcal{H}om_{\mathcal O_Y}(\mathcal F,\mathcal L^\bullet)))=f^*(\mathcal{E}xt_{\mathcal O_Y}^p(\mathcal F,\mathcal G))$
+por definição. Por outro lado, a exatidão de $f^*$ implica que
+$f^*(\mathcal L^\bullet)$ é uma \emph{resolução} de $f^*(\mathcal G)$; se
+$\mathcal L'^\bullet=(\mathcal L'^{i})$ é uma resolução injetiva de
+$f^*(\mathcal G)$ na categoria dos $\mathcal O_X$-Módulos, há, portanto,
+um homomorfismo de complexos
+$f^*(\mathcal L^\bullet)\to\mathcal L'^\bullet$, determinado a menos de
+homotopia, e que define, por conseguinte, um homomorfismo bem determinado em cohomologia;
+compondo esse homomorfismo com o homomorfismo definido acima, obtém-se
+(\hyperref[0.12.3.4.1-fr]{12.3.4.1}).
 
-  Para calcular estes funtores derivados, tomemos uma resolução injetiva
-  $\sh{L}^\bullet=(\sh{L}^i)$ de $\sh{G}$.  Têm-se então
-  homomorfismos
-  \[
-    \begin{aligned}
-    \sh{H}^p\!\left(
-      f^*\bigl(\shHom_{\sh{O}_Y}
-        (\sh{F},\sh{L}^\bullet)\bigr)\right)
-    \longrightarrow
-    \sh{H}^p\!\left(
-      \shHom_{\sh{O}_X}
-        (f^*(\sh{F}),f^*(\sh{L}^\bullet))\right)
-    \end{aligned}
-  \]
-  entre os feixes de cohomologia de complexos.
-  Pela exatidão de $f^*$, o primeiro membro é
-  \[
-    f^*\bigl(\shExt^p_{\sh{O}_Y}(\sh{F},\sh{G})\bigr).
-  \]
-  A exatidão de $f^*$ implica também que
-  $f^*(\sh{L}^\bullet)$ é uma resolução de $f^*(\sh{G})$.
-  Se ${\sh{L}'}^\bullet=({\sh{L}'}^i)$ é uma resolução injetiva
-  de $f^*(\sh{G})$ na categoria de $\sh{O}_X$-módulos, existe um
-  homomorfismo de complexos
-  \[
-    f^*(\sh{L}^\bullet)\longrightarrow{\sh{L}'}^\bullet,
-  \]
-  determinado salvo homotopia, e portanto um homomorfismo bem definido em
-  cohomologia.  Seu composto com o homomorfismo precedente é
-  \sref{0.12.3.4.1}.
-
-  \item[\rm(ii)]
-  Com a notação precedente, existe um homomorfismo de complexos de
-  $\sh{O}_X$-módulos
-  \[
-    f^*\bigl(\shHom_{\sh{O}_Y}(\sh{F},\sh{L}^\bullet)\bigr)
-    \longrightarrow
-    \shHom_{\sh{O}_X}
-      \bigl(f^*(\sh{F}),{\sh{L}'}^\bullet\bigr).
-  \]
-  Seja $\sh{M}^{\bullet\bullet}$ uma resolução injetiva de
-  Cartan--Eilenberg de
-  $\shHom_{\sh{O}_Y}(\sh{F},\sh{L}^\bullet)$ na categoria de
-  $\sh{O}_Y$-módulos.  Como $f^*$ é exato,
-  $f^*(\sh{M}^{\bullet\bullet})$ é uma resolução de Cartan--Eilenberg de
-  $f^*(\shHom_{\sh{O}_Y}(\sh{F},\sh{L}^\bullet))$.
-  Se ${\sh{M}'}^{\bullet\bullet}$ é uma resolução injetiva de
-  Cartan--Eilenberg de
-  $\shHom_{\sh{O}_X}(f^*(\sh{F}),{\sh{L}'}^\bullet)$, existe
-  \sref{0.11.4.2} um homomorfismo, determinado salvo homotopia,
-  \[
-    f^*(\sh{M}^{\bullet\bullet})
-    \longrightarrow{\sh{M}'}^{\bullet\bullet},
-  \]
-  compatível com o homomorfismo precedente; em outras palavras, existe
-  um $f$-morfismo
-  $\sh{M}^{\bullet\bullet}\to{\sh{M}'}^{\bullet\bullet}$ de
-  bicomplexos de feixes.
-  Induz um dihomomorfismo
-  \[
-    \Gamma(Y,\sh{M}^{\bullet\bullet})
-    \longrightarrow\Gamma(X,{\sh{M}'}^{\bullet\bullet})
-  \]
-  de bicomplexos de módulos, determinado salvo homotopia, e portanto
-  um morfismo bem definido de sucessões espectrais
-  \sref{0.11.3.2}.  Este é precisamente o morfismo desejado
-  \sref{0.12.3.4.2}, e a descrição
-  \sref{0.12.3.4.3} decorre imediatamente das definições.
+\item[{\rm(ii)}]
+Com as notações precedentes, tem-se um homomorfismo de complexos de
+feixes de $\mathcal O_X$-Módulos
+$f^*(\mathcal{H}om_{\mathcal O_Y}(\mathcal F,\mathcal L^\bullet))\longrightarrow\mathcal{H}om_{\mathcal O_X}(f^*(\mathcal F),\mathcal L'^\bullet)$.
+Seja $\mathcal M^{\bullet\bullet}$ uma resolução injetiva de
+Cartan-Eilenberg do complexo
+$\mathcal{H}om_{\mathcal O_Y}(\mathcal F,\mathcal L^\bullet)$ na
+categoria dos $\mathcal O_Y$-Módulos; então, em virtude da exatidão do
+funtor $f^*$, $f^*(\mathcal M^{\bullet\bullet})$ é uma resolução de
+Cartan-Eilenberg do complexo
+$f^*(\mathcal{H}om_{\mathcal O_Y}(\mathcal F,\mathcal L^\bullet))$; se
+$\mathcal M'^{\bullet\bullet}$ é uma resolução injetiva de
+Cartan-Eilenberg do complexo
+$\mathcal{H}om_{\mathcal O_X}(f^*(\mathcal F),\mathcal L'^\bullet)$, há,
+portanto (\hyperref[0.11.4.2-fr]{11.4.2}), um homomorfismo (determinado a
+menos de homotopia)
+$f^*(\mathcal M^{\bullet\bullet})\longrightarrow\mathcal M'^{\bullet\bullet}$
+compatível com o homomorfismo considerado acima, isto é, um
+$f$-morfismo $\mathcal M^{\bullet\bullet}\to
+\mathcal M'^{\bullet\bullet}$ de bicomplexos de feixes. Deduz-se dele um
+di-homomorfismo
+$\Gamma(Y,\mathcal M^{\bullet\bullet})\to
+\Gamma(X,\mathcal M'^{\bullet\bullet})$ de bicomplexos de módulos, determinado
+a menos de homotopia, e um morfismo bem determinado de sequências espectrais
+(\hyperref[0.11.3.2-fr]{11.3.2}), que não é senão o morfismo
+(\hyperref[0.12.3.4.2-fr]{12.3.4.2}) procurado, deduzindo-se a caracterização de
+(\hyperref[0.12.3.4.3-fr]{12.3.4.3}) imediatamente das definições.
 \end{enumerate}
 \end{proof}
 
 \begin{proposition}[12.3.5]
-\label{0.12.3.5}
-Sob as hipóteses de \sref{0.12.3.4}, suponhamos além disso que o
-feixe de anéis $\sh{O}_Y$ é coerente.
-Então, para todo $\sh{O}_Y$-módulo coerente $\sh{F}$, os
-homomorfismos canônicos \sref{0.12.3.4.1} são bijetivos.
+\label{0.12.3.5-fr}
+Sob as hipóteses de (\hyperref[0.12.3.4-fr]{12.3.4}), suponhamos,
+além disso, o feixe de anéis $\mathcal O_Y$ coerente; então, para todo
+$\mathcal O_Y$-Módulo coerente $\mathcal F$, os homomorfismos canônicos
+(\hyperref[0.12.3.4.1-fr]{12.3.4.1}) são bijetivos.
 \end{proposition}
 
 \begin{proof}
 \oldpage[0\textsubscript{III}]{62}
-Como a questão é local sobre $Y$, podemos supor que existe uma
-sucessão exata
+Sendo a questão local sobre $Y$, pode-se supor que existe uma sequência
+exata $0\longrightarrow\mathcal R\longrightarrow\mathcal O_Y^n\longrightarrow\mathcal F\longrightarrow0$,
+e $\mathcal R$ é então também um $\mathcal O_Y$-Módulo coerente
+(\hyperref[0.5.3.4-fr]{\textbf{0}\textsubscript{I}, 5.3.4}). Para provar que os
+homomorfismos
 \[
-  0\longrightarrow\sh{R}\longrightarrow\sh{O}_Y^n
-  \longrightarrow\sh{F}\longrightarrow0.
+f^*(\mathcal{E}xt_{\mathcal O_Y}^p(\mathcal F,\mathcal G))
+\longrightarrow
+\mathcal{E}xt_{\mathcal O_X}^p(f^*(\mathcal F),f^*(\mathcal G))
 \]
-Então $\sh{R}$ é também um $\sh{O}_Y$-módulo coerente
-\sref[0\textsubscript{I}]{0.5.3.4}.
-Para demonstrar que os homomorfismos
+são bijetivos, raciocinemos por indução sobre $p$, resultando a proposição de
+(\hyperref[0.6.7.6.1-fr]{\textbf{0}\textsubscript{I}, 6.7.6.1}) quando $p=0$. Ora,
+tem-se o diagrama comutativo
 \[
-  f^*\bigl(\shExt^p_{\sh{O}_Y}(\sh{F},\sh{G})\bigr)
-  \longrightarrow
-  \shExt^p_{\sh{O}_X}
-    \bigl(f^*(\sh{F}),f^*(\sh{G})\bigr)
+\hbox{\tiny$
+\xymatrix@C=2pt@R=24pt{
+f^*(\mathcal{E}xt_{\mathcal O_Y}^{p-1}(\mathcal O_Y^n,\mathcal G))
+\ar[r]\ar[d]&
+f^*(\mathcal{E}xt_{\mathcal O_Y}^{p-1}(\mathcal R,\mathcal G))
+\ar[r]^\partial\ar[d]&
+f^*(\mathcal{E}xt_{\mathcal O_Y}^{p}(\mathcal F,\mathcal G))
+\ar[r]\ar[d]&
+f^*(\mathcal{E}xt_{\mathcal O_Y}^{p}(\mathcal O_Y^n,\mathcal G))
+\ar[d]\\
+\mathcal{E}xt_{\mathcal O_X}^{p-1}(\mathcal O_X^n,f^*(\mathcal G))
+\ar[r]&
+\mathcal{E}xt_{\mathcal O_X}^{p-1}(f^*(\mathcal R),f^*(\mathcal G))
+\ar[r]^\partial&
+\mathcal{E}xt_{\mathcal O_X}^{p}(f^*(\mathcal F),f^*(\mathcal G))
+\ar[r]&
+\mathcal{E}xt_{\mathcal O_X}^{p}(\mathcal O_X^n,f^*(\mathcal G))
+}
+$}
 \]
-são bijetivos, raciocinamos por indução sobre $p$.
-Para $p=0$, a asserção é
-\sref[0\textsubscript{I}]{0.6.7.6.1}.
-Existe um diagrama comutativo com linhas exatas
-\[
-{\tiny
-  \xymatrix@C=2pt@R=24pt{
-  f^*\!\left(\shExt^{p-1}_{\sh{O}_Y}(\sh{O}_Y^n,\sh{G})\right)
-    \ar[r]\ar[d]
-  & f^*\!\left(\shExt^{p-1}_{\sh{O}_Y}(\sh{R},\sh{G})\right)
-    \ar[r]^\partial\ar[d]
-  & f^*\!\left(\shExt^p_{\sh{O}_Y}(\sh{F},\sh{G})\right)
-    \ar[r]\ar[d]
-  & f^*\!\left(\shExt^p_{\sh{O}_Y}(\sh{O}_Y^n,\sh{G})\right)
-    \ar[d]\\
-  \shExt^{p-1}_{\sh{O}_X}(\sh{O}_X^n,f^*(\sh{G}))
-    \ar[r]
-  & \shExt^{p-1}_{\sh{O}_X}(f^*(\sh{R}),f^*(\sh{G}))
-    \ar[r]^\partial
-  & \shExt^p_{\sh{O}_X}(f^*(\sh{F}),f^*(\sh{G}))
-    \ar[r]
-  & \shExt^p_{\sh{O}_X}(\sh{O}_X^n,f^*(\sh{G})).
-  }}
-\]
-Aqui temos utilizado $f^*(\sh{O}_Y)=\sh{O}_X$; como $f^*$ é exato,
-ambas as linhas são exatas.
-Além disso,
-\[
-  \shExt^p_{\sh{O}_Y}(\sh{O}_Y^n,\sh{G})=0,
-  \qquad
-  \shExt^p_{\sh{O}_X}(\sh{O}_X^n,f^*(\sh{G}))=0
-  \qquad(p>0)
-\]
-(T, 4.2.3).
-Pela hipótese de indução, as duas primeiras setas verticais do
-diagrama precedente são isomorfismos, enquanto que os termos da
-direita são nulos.  Segue-se que
-\[
-  f^*\bigl(\shExt^p_{\sh{O}_Y}(\sh{F},\sh{G})\bigr)
-  \longrightarrow
-  \shExt^p_{\sh{O}_X}
-    \bigl(f^*(\sh{F}),f^*(\sh{G})\bigr)
-\]
+pois $f^*(\mathcal O_Y)=\mathcal O_X$; como $f^*$ é exato, as duas
+linhas são exatas. Além disso, tem-se
+$\mathcal{E}xt_{\mathcal O_Y}^p(\mathcal O_Y^n,\mathcal G)=0$ para todo $p>0$ e, do mesmo modo,
+$\mathcal{E}xt_{\mathcal O_X}^p(\mathcal O_X^n,f^*(\mathcal G))=0$ para todo $p>0$
+(T, 4.2.3). Dada a hipótese de indução, as duas primeiras setas
+verticais do diagrama precedente são isomorfismos, e os termos da
+direita são 0, portanto
+$f^*(\mathcal{E}xt_{\mathcal O_Y}^p(\mathcal F,\mathcal G))\longrightarrow\mathcal{E}xt_{\mathcal O_X}^p(f^*(\mathcal F),f^*(\mathcal G))$
 é um isomorfismo.
 \end{proof}
 
-\subsection{Hipercohomologia do funtor imagem direta}
-\label{subsection:0.12.4}
+\subsection{Hipercohomologia do funtor imagem direta.}
+\label{subsection:0.12.4-fr}
 
 \begin{env}[12.4.1]
-\label{0.12.4.1}
-Sejam $(X,\sh{O}_X)$ e $(Y,\sh{O}_Y)$ dois espaços anelados, e seja
-$f:X\longrightarrow Y$ um morfismo de espaços anelados.
-Pode-se formar a hipercohomologia de $f_*$ com respeito a um complexo
-arbitrário de $\sh{O}_X$-módulos
-$\sh{K}^\bullet=(\sh{K}^i)_{i\in\bb{Z}}$
-\sref{0.11.4.4}, pois os limites indutivos filtrantes existem e são exatos
-na categoria abeliana de $\sh{O}_Y$-módulos (T, 3.1.1).
-Os $\sh{O}_Y$-módulos de hipercohomologia
-$\RR^p f_*(\sh{K}^\bullet)$ serão também denotados por
-$\sh{H}^p(f,\sh{K}^\bullet)$, ou simplesmente
-$\sh{H}^p_f(\sh{K}^\bullet)$.
-Lembremos que $\sh{H}^\bullet(f,\sh{K}^\bullet)$ é a cohomologia do
-bicomplexo de $\sh{O}_Y$-módulos $f_*(\sh{L}^{\bullet\bullet})$,
-onde $\sh{L}^{\bullet\bullet}$ é uma resolução injetiva de
-Cartan--Eilenberg de $\sh{K}^\bullet$ na categoria de
-$\sh{O}_X$-módulos.
-É o termo limite de duas sucessões espectrais cujos termos $E_2$
-são dados por
+\label{0.12.4.1-fr}
+Sejam $(X,\mathcal O_X)$, $(Y,\mathcal O_Y)$ dois espaços anelados,
+$f:X\to Y$ um morfismo de espaços anelados. Pode-se tomar
+a \emph{hipercohomologia} de $f_*$ com respeito a um complexo \emph{qualquer} de
+$\mathcal O_X$-Módulos
+$\mathcal K^\bullet=(\mathcal K^i)_{i\in\mathbb Z}$
+(\hyperref[0.11.4.4-fr]{11.4.4}), pois, na categoria abeliana dos
+$\mathcal O_Y$-Módulos, os limites indutivos filtrantes existem e são
+exatos (T, 3.1.1). Os $\mathcal O_Y$-Módulos de hipercohomologia
+$\mathbf{R}^p f_*(\mathcal K^\bullet)$ serão também denotados por
+$\mathscr H^p(f,\mathcal K^\bullet)$ ou
+$\mathscr H_f^p(\mathcal K^\bullet)$. Recordemos que
+$\mathscr H^\bullet(f,\mathcal K^\bullet)$ é a cohomologia do bicomplexo
+de $\mathcal O_Y$-Módulos $f_*(\mathcal L^{\bullet\bullet})$, onde
+$\mathcal L^{\bullet\bullet}$ é uma resolução injetiva de
+Cartan-Eilenberg de $\mathcal K^\bullet$ na categoria dos
+$\mathcal O_X$-Módulos; $\mathscr H^\bullet(f,\mathcal K^\bullet)$ é
+o termo limite de duas sequências espectrais
+${}'\mathcal E(f,\mathcal K^\bullet)$ e ${}''\mathcal E(f,\mathcal K^\bullet)$ cujos
+termos $E_2$ são dados por
 \begin{equation}
-\label{0.12.4.1.1}
+\label{0.12.4.1.1-fr}
 \tag{12.4.1.1}
-  {}'E_2^{pq}
-  =\sh{H}^p\bigl(\sh{H}^q(f,\sh{K}^\bullet)\bigr)
+{}'\mathcal E_2^{pq}=\mathcal H^p(\mathcal H^q(f,\mathcal K^\bullet))
 \end{equation}
-e
 \begin{equation}
-\label{0.12.4.1.2}
+\label{0.12.4.1.2-fr}
 \tag{12.4.1.2}
-  {}''E_2^{pq}
-  =\sh{H}^p\bigl(f,\sh{H}^q(\sh{K}^\bullet)\bigr)
-  \quad
-  \bigl(=\RR^p f_*(\sh{H}^q(\sh{K}^\bullet))\bigr).
+{}''\mathcal E_2^{pq}=\mathcal H^p(f,\mathcal H^q(\mathcal K^\bullet))
+\quad(=R^p f_*(\mathcal H^q(\mathcal K^\bullet)))
 \end{equation}
-Nestas fórmulas adotamos a notação geral $T(A^\bullet)$
-para o transformado de um complexo por um funtor \sref{0.11.2.1}, e, para
-um $\sh{O}_X$-módulo $\sh{F}$, escrevemos
-$\sh{H}^p(f,\sh{F})$ em lugar de $\RR^p f_*(\sh{F})$.
-Lembremos também que a primeira sucessão espectral é sempre regular.
-Ambas as sucessões espectrais são birregulares quando $\sh{K}^\bullet$ está
-limitado inferiormente,
+
+Adotou-se, nessas fórmulas, a notação geral $T(A^\bullet)$ para
+o transformado de um complexo por um funtor
+(\hyperref[0.11.2.1-fr]{11.2.1}), e escreve-se
+$\mathcal H^p(f,\mathcal F)$ em vez de $R^p f_*(\mathcal F)$ para um
+$\mathcal O_X$-Módulo $\mathcal F$. Recordemos ainda que a sequência
+${}'\mathcal E(f,\mathcal K^\bullet)$ é sempre \emph{regular}; as duas
+sequências espectrais ${}'\mathcal E(f,\mathcal K^\bullet)$ e
+${}''\mathcal E(f,\mathcal K^\bullet)$ são \emph{birregulares} quando
+$\mathcal K^\bullet$ é limitado inferiormente,
 \oldpage[0\textsubscript{III}]{63}
-ou quando existe um inteiro $m$ tal que todo $\sh{O}_X$-módulo
-admite uma resolução flácida de comprimento $\leq m$ \sref{0.11.4.4}.
+ou quando existe um inteiro $m$ tal que todo $\mathcal O_X$-Módulo
+admite uma resolução flácida de comprimento $\leq m$
+(\hyperref[0.11.4.4-fr]{11.4.4}).
 \end{env}
 
 \begin{env}[12.4.2]
-\label{0.12.4.2}
-Denotaremos analogamente por $\bb{H}^\bullet(X,\sh{K}^\bullet)$ a
-hipercohomologia do funtor $\Gamma$ com respeito a um complexo
-$\sh{K}^\bullet$ de $\sh{O}_X$-módulos.
-Assim, os $\bb{H}^p(X,\sh{K}^\bullet)$ são
-$\Gamma(X,\sh{O}_X)$-módulos.
-Além disso, $\bb{H}^\bullet(X,\sh{K}^\bullet)$ pode ser considerado um
-caso particular de $\sh{H}^\bullet(f,\sh{K}^\bullet)$, onde $f$ é um
-morfismo de $(X,\sh{O}_X)$ a um espaço anelado constituído por um ponto
-dotado do anel $\Gamma(X,\sh{O}_X)$.
+\label{0.12.4.2-fr}
+Designaremos do mesmo modo por $\mathbf H^\bullet(X,\mathcal K^\bullet)$
+a hipercohomologia do funtor $\Gamma$ com respeito a um complexo
+$\mathcal K^\bullet$ de $\mathcal O_X$-Módulos; os
+$\mathbf H^p(X,\mathcal K^\bullet)$ são, portanto,
+$\Gamma(X,\mathcal O_X)$-módulos. Pode-se, aliás, considerar
+$\mathbf H^\bullet(X,\mathcal K^\bullet)$ como um caso particular de
+$\mathscr H^\bullet(f,\mathcal K^\bullet)$, onde $f$ é um morfismo de
+$(X,\mathcal O_X)$ sobre um espaço anelado reduzido a um ponto munido do anel
+$\Gamma(X,\mathcal O_X)$.
 
-Para todo subconjunto aberto $V$ de $X$, escreveremos
-$\bb{H}^\bullet(V,\sh{K}^\bullet)$ em lugar de
-$\bb{H}^\bullet(V,\sh{K}^\bullet|V)$.
+Para todo aberto $V$ de $X$, escreveremos
+$\mathbf H^\bullet(V,\mathcal K^\bullet)$ em vez de
+$\mathbf H^\bullet(V,\mathcal K^\bullet|V)$.
 \end{env}
 
 \begin{proposition}[12.4.3]
-\label{0.12.4.3}
-Para todo inteiro $p\in\bb{Z}$, o $\sh{O}_Y$-módulo
-$\sh{H}^p(f,\sh{K}^\bullet)$ é canonicamente isomorfo ao feixe
-associado ao pré-feixe
-\[
-  U\longmapsto
-  \bb{H}^p\bigl(f^{-1}(U),\sh{K}^\bullet\bigr)
-\]
-sobre $Y$.
+\label{0.12.4.3-fr}
+Para todo inteiro $p\in\mathbb Z$, o $\mathcal O_Y$-Módulo
+$\mathscr H^p(f,\mathcal K^\bullet)$ é canonicamente isomorfo ao
+feixe associado ao pré-feixe
+$U\leadsto\mathbf H^p(f^{-1}(U),\mathcal K^\bullet)$ sobre $Y$.
 \end{proposition}
 
 \begin{proof}
-Com a notação de \sref{0.12.4.1}, o feixe de cohomologia
-$\sh{H}^p(f_*(\sh{L}^{\bullet\bullet}))$ está associado ao
-pré-feixe
-\[
-  U\longmapsto
-  \HH^p\bigl(\Gamma(U,f_*(\sh{L}^{\bullet\bullet}))\bigr)
-  =
-  \HH^p\bigl(\Gamma(f^{-1}(U),\sh{L}^{\bullet\bullet})\bigr).
-\]
-Mas está claro que
-$\sh{L}^{\bullet\bullet}|f^{-1}(U)$ é uma resolução injetiva de
-Cartan--Eilenberg de $\sh{K}^\bullet|f^{-1}(U)$ (T, 3.1.3).
-Por conseguinte,
-\[
-  \HH^p\bigl(\Gamma(f^{-1}(U),\sh{L}^{\bullet\bullet})\bigr)
-  =
-  \bb{H}^p\bigl(f^{-1}(U),\sh{K}^\bullet\bigr)
-\]
+Com efeito, com as notações de
+(\hyperref[0.12.4.1-fr]{12.4.1}), o feixe de cohomologia
+$\mathcal H^p(f_*(\mathcal L^{\bullet\bullet}))$ é associado ao pré-feixe
+$U\leadsto H^p(\Gamma(U,f_*(\mathcal L^{\bullet\bullet})))=H^p(\Gamma(f^{-1}(U),\mathcal L^{\bullet\bullet}))$.
+Mas é claro que
+$\mathcal L^{\bullet\bullet}|f^{-1}(U)$ é uma resolução injetiva de
+Cartan-Eilenberg de $\mathcal K^\bullet|f^{-1}(U)$ (T, 3.1.3), portanto
+$H^p(\Gamma(f^{-1}(U),\mathcal L^{\bullet\bullet}))=\mathbf H^p(f^{-1}(U),\mathcal K^\bullet)$
 por definição.
 \end{proof}
 
 \begin{proposition}[12.4.4]
-\label{0.12.4.4}
-A hipercohomologia $\sh{H}^\bullet(f,\sh{K}^\bullet)$ é um
-funtor cohomológico de $\sh{K}^\bullet$ em cada um dos casos
+\label{0.12.4.4-fr}
+A hipercohomologia $\mathscr H^\bullet(f,\mathcal K^\bullet)$ é
+um funtor cohomológico em $\mathcal K^\bullet$ em cada um dos casos
 seguintes:
 \begin{enumerate}
-  \item[\rm{a)}] $\sh{K}^\bullet$ varia na categoria de complexos
-    limitados inferiormente;
-  \item[\rm{b)}] existe um inteiro $m$ tal que todo
-    $\sh{O}_X$-módulo admite uma resolução flácida de comprimento $\leq m$;
-  \item[\rm{c)}] $X$ é um espaço noetheriano.
+\item[\emph{a)}]
+$\mathcal K^\bullet$ varia na categoria dos complexos limitados
+inferiormente.
+\item[\emph{b)}]
+Existe um inteiro $m$ tal que todo $\mathcal O_X$-Módulo admite
+uma resolução flácida de comprimento $\leq m$.
+\item[\emph{c)}]
+$X$ é um espaço noetheriano.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-Os casos~a) e~b) são casos particulares de \sref{0.11.5.4}.
-Por outro lado, o caso~c) segue-se de \sref{0.11.5.2}, pois, neste
-caso, o funtor $f_*$ comuta com os limites indutivos
-(G, II, 3.10.1).
+Os casos \emph{a)} e \emph{b)} são casos particulares de
+(\hyperref[0.11.5.4-fr]{11.5.4}). Por outro lado, o caso \emph{c)} deduz-se de
+(\hyperref[0.11.5.2-fr]{11.5.2}), pois se sabe que, nesse caso, o funtor
+$f_*$ comuta com os limites indutivos (G, II, 3.10.1).
 \end{proof}
 
 \begin{env}[12.4.5]
-\label{0.12.4.5}
-Seja agora $\mathfrak{U}=(U_\alpha)$ um recobrimento aberto de $X$.
-Para todo complexo de \emph{pré-feixes}
-$\sh{K}^\bullet=(\sh{K}^j)$ sobre $X$, consideremos o bicomplexo
-$\check{\mathrm{C}}^\bullet(\mathfrak{U},\sh{K}^\bullet)$ cuja
-componente de bigrado $(i,j)$ é
-$\check{\mathrm{C}}^i(\mathfrak{U},\sh{K}^j)$, o grupo de
-$i$-cocadeias alternadas do nervo de $\mathfrak{U}$ com valores
-em $\sh{K}^j$ (G, II, 5.1).
-Chamamos a cohomologia deste bicomplexo de
-\emph{hipercohomologia do recobrimento $\mathfrak{U}$ com
-coeficientes em $\sh{K}^\bullet$}, e a denotamos por
-\[
-  \bb{H}^\bullet(\mathfrak{U},\sh{K}^\bullet)
-  =
-  \HH^\bullet
-  \bigl(\check{\mathrm{C}}^\bullet
-    (\mathfrak{U},\sh{K}^\bullet)\bigr).
-\]
-A sucessão espectral de Leray de um recobrimento
-(T, 3.8.1 e G, II, 5.9.1) se generaliza à hipercohomologia como segue.
+\label{0.12.4.5-fr}
+Consideremos agora uma cobertura aberta
+$\mathfrak U=(U_\alpha)$ de $X$, e, para todo complexo de
+\emph{pré-feixes} $\mathcal K^\bullet=(\mathcal K^j)$ sobre $X$, o
+bicomplexo $C^\bullet(\mathfrak U,\mathcal K^\bullet)$, cujo
+componente de índices $(i,j)$ é
+$C^i(\mathfrak U,\mathcal K^j)$, grupo das $i$-cocadeias alternadas
+do nervo de $\mathfrak U$ com valores em $\mathcal K^j$ (G, II, 5.1).
+Diremos que a cohomologia desse bicomplexo é
+a \emph{hipercohomologia} da cobertura $\mathfrak U$ com coeficientes em
+$\mathcal K^\bullet$, e a denotaremos por
+$\mathbf H^\bullet(\mathfrak U,\mathcal K^\bullet)=H^\bullet(C^\bullet(\mathfrak U,\mathcal K^\bullet))$.
+A sequência espectral de Leray de uma cobertura (T, 3.8.1 e G, II, 5.9.1)
+generaliza-se como segue à hipercohomologia:
 \end{env}
 
 \begin{proposition}[12.4.6]
-\label{0.12.4.6}
-Seja $\sh{K}^\bullet=(\sh{K}^i)$ um complexo de
-$\sh{O}_X$-módulos.
-Existe um funtor espectral regular de $\sh{K}^\bullet$ com
-termo limite $\bb{H}^\bullet(X,\sh{K}^\bullet)$ e termo $E_2$
+\label{0.12.4.6-fr}
+Seja $\mathcal K^\bullet=(\mathcal K^i)$ um complexo de
+$\mathcal O_X$-Módulos. Existe um funtor espectral regular em
+$\mathcal K^\bullet$ que tem por termo limite a hipercohomologia
+$\mathbf H^\bullet(X,\mathcal K^\bullet)$, e cujo termo $E_2$ é dado
+por
 \begin{equation}
-\label{0.12.4.6.1}
+\label{0.12.4.6.1-fr}
 \tag{12.4.6.1}
-  E_2^{pq}
-  =
-  \CHH^p\bigl(\mathfrak{U},h^q(\sh{K}^\bullet)\bigr),
+\mathbf{E}_2^{pq}=\mathbf H^p(\mathfrak U,h^q(\mathcal K^\bullet))
 \end{equation}
-onde $h^q(\sh{K}^\bullet)$ denota o complexo de pré-feixes
-\[
-  V\longmapsto\HH^q(V,\sh{K}^\bullet)
-\]
-sobre $X$.
-Esta sucessão espectral é birregular se $\sh{K}^\bullet$ está limitado
-inferiormente.
+onde $h^q(\mathcal K^\bullet)$ designa o complexo de pré-feixes
+$V\leadsto H^q(V,\mathcal K^\bullet)$ sobre $X$. A sequência espectral precedente
+é birregular se $\mathcal K^\bullet$ é limitado inferiormente.
 \end{proposition}
 
 \begin{proof}
-Seja $\sh{L}^{\bullet\bullet}$ uma resolução injetiva de
-Cartan--Eilenberg de $\sh{K}^\bullet$, e consideremos o tricomplexo
-\[
-  \check{\mathrm{C}}^\bullet
-  (\mathfrak{U},\sh{L}^{\bullet\bullet})
-  =
-  \bigl(\check{\mathrm{C}}^i
-    (\mathfrak{U},\sh{L}^{jk})\bigr).
-\]
-Consideremos primeiro este tricomplexo como um bicomplexo nos graus $i$ e
-$j+k$.
-Como $i$ somente toma valores não negativos, a segunda sucessão espectral
-deste bicomplexo é regular \sref{0.11.3.3} e degenerada, porque
-\[
-  \CHH^q(\mathfrak{U},\sh{L}^{jk})=0
-  \qquad(q>0),
-\]
-sendo os $\sh{O}_X$-módulos $\sh{L}^{jk}$ feixes flácidos
+Consideremos uma resolução injetiva de Cartan-Eilenberg
+$\mathcal L^{\bullet\bullet}$ de $\mathcal K^\bullet$, e o tricomplexo
+$C^\bullet(\mathfrak U,\mathcal L^{\bullet\bullet})
+=(C^i(\mathfrak U,\mathcal L^{jk}))$; consideremos inicialmente esse
+tricomplexo como um bicomplexo para os graus $i$ e $j+k$. Como $i$
+toma apenas valores $\geq0$, a segunda sequência espectral desse bicomplexo
+é regular (\hyperref[0.11.3.3-fr]{11.3.3}) e degenerada, pois se tem
+$\mathbf H^q(\mathfrak U,\mathcal L^{jk})=0$ para todo $q>0$, sendo os
+$\mathcal O_X$-Módulos $\mathcal L^{jk}$ feixes
 \oldpage[0\textsubscript{III}]{64}
-(G, II, 5.2.3).
-Segue-se que existe um isomorfismo canônico
-\[
-  \HH^n\bigl(
-    \check{\mathrm{C}}^\bullet
-      (\mathfrak{U},\sh{L}^{\bullet\bullet})
-  \bigr)
-  \isoto
-  \HH^n\bigl(\Gamma(X,\sh{L}^{\bullet\bullet})\bigr)
-\]
-\sref{0.11.1.6}, em virtude de (G, II, 5.2.2), e portanto, pela
-definição \sref{0.12.4.2}, um isomorfismo
-\[
-  \HH^n\bigl(
-    \check{\mathrm{C}}^\bullet
-      (\mathfrak{U},\sh{L}^{\bullet\bullet})
-  \bigr)
-  \isoto
-  \bb{H}^n(X,\sh{K}^\bullet).
-\]
-
-Consideremos agora
-$\check{\mathrm{C}}^\bullet
-(\mathfrak{U},\sh{L}^{\bullet\bullet})$
-como um bicomplexo nos graus $i+j$ e $k$.
-Como $k$ somente toma valores não negativos, a primeira sucessão espectral
-deste bicomplexo é sempre regular.
-É birregular se $\sh{L}^{jk}=0$ para $j<j_0$, isto é, quando
-$\sh{K}^\bullet$ está limitado inferiormente \sref{0.11.3.3}.
-Esta é a sucessão espectral desejada.
-Com efeito, para todo $j$, $\sh{L}^{j,\bullet}$ é uma resolução
-injetiva de $\sh{K}^j$; por conseguinte, quando $i$ varia,
-\[
-  \HH^q\bigl(
-    \check{\mathrm{C}}^i
-      (\mathfrak{U},\sh{L}^{j,\bullet})
-  \bigr)
-\]
-é precisamente o complexo de cocadeias
-$\check{\mathrm{C}}^i(\mathfrak{U},h^q(\sh{K}^j))$.
-Isto demonstra a proposição.
+flácidos (G, II, 5.2.3). Tem-se, por conseguinte,
+(\hyperref[0.11.1.6-fr]{11.1.6}) um isomorfismo canônico
+$H^n(C^\bullet(\mathfrak U,\mathcal L^{\bullet\bullet}))\xrightarrow{\sim}H^n(\Gamma(X,\mathcal L^{\bullet\bullet}))$
+(em virtude de (G, II, 5.2.2)), portanto, por definição
+(\hyperref[0.12.4.2-fr]{12.4.2}), um isomorfismo
+$H^n(C^\bullet(\mathfrak U,\mathcal L^{\bullet\bullet}))\xrightarrow{\sim}\mathbf H^n(X,\mathcal K^\bullet)$.
+Consideremos, por outro lado, o tricomplexo
+$C^\bullet(\mathfrak U,\mathcal L^{\bullet\bullet})$ como um
+bicomplexo para os graus $i+j$ e $k$. Como $k$ toma apenas valores
+$\geq0$, a primeira sequência espectral desse bicomplexo é sempre
+regular; ela é birregular se $\mathcal L^{jk}=0$ para $j<j_0$,
+isto é, quando $\mathcal K^\bullet$ é limitado inferiormente
+(\hyperref[0.11.3.3-fr]{11.3.3}). Essa sequência espectral é a sequência
+procurada; com efeito, para todo $j$, $\mathcal L^{j,\bullet}$ é uma
+resolução injetiva de $\mathcal K^j$; por conseguinte,
+$H^q(C^i(\mathfrak U,\mathcal L^{j,\bullet}))$ não é senão o
+complexo de cocadeias
+$C^i(\mathfrak U,h^q(\mathcal K^j))$, o que termina a
+demonstração.
 \end{proof}
 
 \begin{corollary}[12.4.7]
-\label{0.12.4.7}
-Se, para todo simplexo $\sigma$ do nervo de $\mathfrak{U}$ e
-todo inteiro $i$, tem-se
-\[
-  \HH^q(U_\sigma,\sh{K}^i)=0
-  \qquad(q>0),
-\]
-então existe um isomorfismo canônico
+\label{0.12.4.7-fr}
+Se, para todo símplice $\sigma$ do nervo de $\mathfrak U$, e para
+todo inteiro $i$, se tem
+$H^q(U_\sigma,\mathcal K^i)=0$ para $q>0$, então se tem um isomorfismo
+canônico
 \begin{equation}
-\label{0.12.4.7.1}
+\label{0.12.4.7.1-fr}
 \tag{12.4.7.1}
-  \bb{H}^\bullet(\mathfrak{U},\sh{K}^\bullet)
-  \isoto
-  \bb{H}^\bullet(X,\sh{K}^\bullet).
+\mathbf H^\bullet(\mathfrak U,\mathcal K^\bullet)
+\xrightarrow{\sim}\mathbf H^\bullet(X,\mathcal K^\bullet).
 \end{equation}
 \end{corollary}
 
 \begin{proof}
-A hipótese implica que
-$\check{\mathrm{C}}^\bullet
-(\mathfrak{U},h^q(\sh{K}^j))=0$ para $q>0$, e portanto que
-$E_2^{pq}=0$ para $q>0$.
-Como a sucessão espectral \sref{0.12.4.6.1} é degenerada e
-regular, a conclusão segue-se da definição
-\sref{0.12.4.5} de
-$\bb{H}^\bullet(\mathfrak{U},\sh{K}^\bullet)$ e de
-\sref{0.11.1.6}.
+Com efeito, a hipótese implica que
+$C^\bullet(\mathfrak U,h^q(\mathcal K^j))=0$ para $q>0$, portanto
+$E_2^{pq}=0$ para $q>0$; sendo a sequência
+(\hyperref[0.12.4.6.1-fr]{12.4.6.1}) degenerada e regular, a
+conclusão resulta da definição
+(\hyperref[0.12.4.5-fr]{12.4.5}) de
+$\mathbf H^\bullet(\mathfrak U,\mathcal K^\bullet)$ e de
+(\hyperref[0.11.1.6-fr]{11.1.6}).
 \end{proof}
 
 \begin{env}[12.4.8]
-\label{0.12.4.8}
-Seja $(X',\sh{O}_{X'})$ um segundo espaço anelado, e seja
-$f=(\psi,\theta)$ um morfismo de $X'$ em $X$.
-Pelo mesmo método que em \sref{0.12.1.3} e \sref{0.12.1.4}, se
-define um dihomomorfismo para a hipercohomologia de um complexo
-$\sh{K}^\bullet$ de $\sh{O}_X$-módulos:
+\label{0.12.4.8-fr}
+Seja $(X',\mathcal O_{X'})$ um segundo espaço anelado, e seja
+$f=(\psi,\theta)$ um morfismo de $X'$ em $X$. Pelo mesmo método que
+em (\hyperref[0.12.1.3-fr]{12.1.3}) e
+(\hyperref[0.12.1.4-fr]{12.1.4}), define-se um di-homomorfismo para
+a hipercohomologia de um complexo $\mathcal K^\bullet$ de
+$\mathcal O_X$-Módulos
 \begin{equation}
-\label{0.12.4.8.1}
+\label{0.12.4.8.1-fr}
 \tag{12.4.8.1}
-  \bb{H}^p(X,\sh{K}^\bullet)
-  \longrightarrow
-  \bb{H}^p(X',f^*(\sh{K}^\bullet)).
+\mathbf H^p(X,\mathcal K^\bullet)
+\longrightarrow\mathbf H^p(X',f^*(\mathcal K^\bullet)).
 \end{equation}
-Partindo de uma resolução injetiva de Cartan--Eilenberg
-$\sh{L}^{\bullet\bullet}$ de $\sh{K}^\bullet$, observemos que, como
-$\psi^*$ é exato, $\psi^*(\sh{L}^{\bullet\bullet})$ é uma
-resolução de Cartan--Eilenberg de $\psi^*(\sh{K}^\bullet)$ na
-categoria de $\psi^*(\sh{O}_X)$-módulos.
-Existe, portanto, um morfismo
-\[
-  \psi^*(\sh{L}^{\bullet\bullet})
-  \longrightarrow
-  {\sh{L}'}^{\bullet\bullet},
-\]
-onde ${\sh{L}'}^{\bullet\bullet}$ é uma resolução injetiva de
-Cartan--Eilenberg de $\psi^*(\sh{K}^\bullet)$.
-Induz um morfismo em cohomologia
-\[
-  \bb{H}^\bullet(X,\sh{K}^\bullet)
-  \longrightarrow
-  \bb{H}^\bullet
-  (X',\psi^*(\sh{K}^\bullet)).
-\]
-Compondo-o com o morfismo induzido por funtorialidade a partir de
-$\psi^*(\sh{K}^\bullet)\longrightarrow f^*(\sh{K}^\bullet)$ obtém-se
-o morfismo desejado \sref{0.12.4.8.1}.
 
-Partindo de \sref{0.12.4.8.1} e \sref{0.12.4.3}, e raciocinando como
-em \sref{0.12.2.5}, podem-se então definir, para dois morfismos de
-espaços anelados
-\[
-  f:X\longrightarrow Y,
-  \qquad
-  g:Y\longrightarrow Z,
-\]
-com $h=g\circ f$, homomorfismos para a hipercohomologia de um complexo
-$\sh{K}^\bullet$ de $\sh{O}_X$-módulos:
+Parte-se de uma resolução injetiva de Cartan-Eilenberg
+$\mathcal L^{\bullet\bullet}$ de $\mathcal K^\bullet$, e, como $\psi^*$
+é exato, $\psi^*(\mathcal L^{\bullet\bullet})$ é uma resolução de
+Cartan-Eilenberg de $\psi^*(\mathcal K^\bullet)$ na categoria dos
+$\psi^*(\mathcal O_X)$-Módulos; há então um morfismo
+$\psi^*(\mathcal L^{\bullet\bullet})\to
+\mathcal L'^{\bullet\bullet}$, onde $\mathcal L'^{\bullet\bullet}$ é uma
+resolução injetiva de Cartan-Eilenberg de
+$\psi^*(\mathcal K^\bullet)$, e deduz-se dele um morfismo para a
+cohomologia: $\mathbf H^\bullet(X,\mathcal K^\bullet)\longrightarrow\mathbf H^\bullet(X',\psi^*(\mathcal K^\bullet))$;
+por composição com o morfismo deduzido por funtorialidade de
+$\psi^*(\mathcal K^\bullet)\to f^*(\mathcal K^\bullet)$, obtém-se o
+morfismo (\hyperref[0.12.4.8.1-fr]{12.4.8.1}) procurado.
+
+Partindo de (\hyperref[0.12.4.8.1-fr]{12.4.8.1}) e de
+(\hyperref[0.12.4.3-fr]{12.4.3}), pode-se então, raciocinando como em
+(\hyperref[0.12.2.5-fr]{12.2.5}), definir, para dois morfismos
+$f:X\to Y$, $g:Y\to Z$ de espaços anelados, homomorfismos para
+a hipercohomologia de um complexo $\mathcal K^\bullet$ de
+$\mathcal O_X$-Módulos
 \begin{equation}
-\label{0.12.4.8.2}
+\label{0.12.4.8.2-fr}
 \tag{12.4.8.2}
-  \sh{H}^n(g,f_*(\sh{K}^\bullet))
-  \longrightarrow
-  \sh{H}^n(h,\sh{K}^\bullet),
+\mathscr H^n(g,f_*(\mathcal K^\bullet))
+\longrightarrow\mathscr H^n(h,\mathcal K^\bullet)
 \end{equation}
-e
 \begin{equation}
-\label{0.12.4.8.3}
+\label{0.12.4.8.3-fr}
 \tag{12.4.8.3}
-  \sh{H}^n(h,\sh{K}^\bullet)
-  \longrightarrow
-  g_*\bigl(\sh{H}^n(f,\sh{K}^\bullet)\bigr).
+\mathscr H^n(h,\mathcal K^\bullet)
+\longrightarrow g_*(\mathscr H^n(f,\mathcal K^\bullet)).
 \end{equation}
+
 Deixamos ao leitor os detalhes das definições.
 \end{env}
+

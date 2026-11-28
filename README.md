@@ -2,7 +2,7 @@
 
 Traduções para o português brasileiro de obras de Alexander Grothendieck e de seus colaboradores: os *Fondements de
 la géométrie algébrique* (FGA), completos; partes dos *Éléments de géométrie algébrique* (EGA, redigidos com a
-colaboração de Jean Dieudonné): EGA III, primeira parte, e EGA IV, terceira parte, completas, EGA II e o capítulo I
+colaboração de Jean Dieudonné): EGA III (primeira e segunda partes) e EGA IV, primeira e terceira partes, completos, EGA II e o capítulo I
 de EGA I em fontes LaTeX, e seções isoladas de outras partes; e partes do *Séminaire de géométrie algébrique du Bois
 Marie* (SGA): SGA 4½ (*Cohomologie étale*, de Pierre Deligne) completo, as exposições VIII e IX de SGA 3 e SGA 5
 completo.
@@ -14,6 +14,8 @@ A tradução, as correções e a composição são produzidas por IA. A traduç�
 registros nomeiam GPT-5.6 Sol para a tradução de SGA 4½ e para a montagem e revisão das edições de EGA III, primeira
 parte. As exposições VIII e IX de SGA 3 foram cotejadas frase por frase com a impressão de 1970 por GPT-6 Astra
 (OpenAI, modo ChatGPT Pro) em novembro de 2026.
+
+Em 28 de novembro de 2026, GPT-6 Astra (OpenAI, modo ChatGPT Pro) traduziu a segunda parte de EGA III e o que faltava da primeira parte de EGA IV a partir do francês corrigido (ega-fr-2026-11-15), confrontou com ele a primeira parte de EGA III e as unidades já traduzidas de EGA IV, aplicou o padrão de terminologia de 19 de novembro e montou os leitores; Claude Opus 5.5 (Anthropic, esforço max) os recompilou e verificou antes da publicação (VERIFICACAO_DA_PUBLICACAO.md nos registros).
 
 Textos de referência: para EGA II, a tradução inglesa humana do projeto ryankeleti/ega; para FGA, a tradução inglesa
 de Tim Hosgood; para SGA 3, a impressão de 1970 (a tradução foi feita inicialmente a partir dos rascunhos da reedição
@@ -78,14 +80,10 @@ A edição anterior, de 15 de outubro de 2026, está em [editions/FGA_current](e
 
 ### EGA
 
-- EGA III, primeira parte (capítulo 0, §§8–13; capítulo III, §§1–5; bibliografia e índices): edição atual
-  ([PDF](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-09-23-preview.2/019_EGA_III1_PTBR_CURRENT_READER.pdf) ·
-  [LaTeX](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-09-23-preview.2/020_EGA_III1_PTBR_CURRENT_READER.tex) ·
-  [fontes](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-09-23-preview.2/021_EGA_III1_PTBR_CURRENT_READER_SOURCE.zip))
-  e edição diplomática
-  ([PDF](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-09-23-preview.2/022_EGA_III1_PTBR_DIPLOMATIC_READER.pdf) ·
-  [LaTeX](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-09-23-preview.2/023_EGA_III1_PTBR_DIPLOMATIC_READER.tex) ·
-  [fontes](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-09-23-preview.2/024_EGA_III1_PTBR_DIPLOMATIC_READER_SOURCE.zip)).
+- EGA III, primeira parte (capítulo 0, §§8–13; capítulo III, §§1–5; bibliografia e índices), revista contra o francês corrigido em 28 de novembro de 2026: edição corrigida ([PDF](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-11-28-ega3-ega4-1/EGA_III1_PTBR_CURRENT.pdf)) e edição diplomática ([PDF](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-11-28-ega3-ega4-1/EGA_III1_PTBR_DIPLOMATIC.pdf)), 114 páginas cada; fontes em [sources/EGA_III_1](sources/EGA_III_1/). A edição de setembro continua na versão [v2026-09-23-preview.2](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/tag/v2026-09-23-preview.2).
+- EGA III, segunda parte (capítulo III, §§6–7; índices, sumário histórico e erratas), traduzida em 28 de novembro de 2026: edição corrigida ([PDF](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-11-28-ega3-ega4-1/EGA_III2_PTBR_CURRENT.pdf)) e edição diplomática ([PDF](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-11-28-ega3-ega4-1/EGA_III2_PTBR_DIPLOMATIC.pdf)), 65 páginas cada; fontes em [sources/EGA_III_2](sources/EGA_III_2/).
+- EGA IV, primeira parte (capítulo 0, §§14–23; capítulo IV, §1; bibliografia, índices e sumário), completada em 28 de novembro de 2026: edição corrigida ([PDF](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-11-28-ega3-ega4-1/EGA_IV1_PTBR_current.pdf)) e edição diplomática ([PDF](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-11-28-ega3-ega4-1/EGA_IV1_PTBR_diplomatic.pdf)), 185 páginas cada; fontes em [editions/EGA_IV1_current](editions/EGA_IV1_current/) e [editions/EGA_IV1_diplomatic](editions/EGA_IV1_diplomatic/).
+  Os registros das duas execuções (alterações, mapa da tradução, glossário, padrão aplicado, eventos de verificação, decisões) estão em [sources/EGA_III_registro_20261128](sources/EGA_III_registro_20261128/) e [sources/EGA_IV_1_registro_20261128](sources/EGA_IV_1_registro_20261128/); os retornos completos e as fontes LaTeX estão na versão [v2026-11-28-ega3-ega4-1](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/tag/v2026-11-28-ega3-ega4-1).
 - EGA IV, terceira parte (seções 8–15, bibliografia, índices e sumário):
   [PDF](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-10-26-ega-iv3/EGA_IV3_PTBR.pdf) ·
   [fontes](editions/EGA_IV_3_sections_current/README.md).

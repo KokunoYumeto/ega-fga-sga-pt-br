@@ -1,2153 +1,1868 @@
 \section{Estudo cohomológico dos morfismos projetivos}
-\label{section:III.2}
-
+\label{section:III.2-fr}
 
 \subsection{Cálculos explícitos de certos grupos de cohomologia}
-\label{subsection:III.2.1}
+\label{subsection:III.2.1-fr}
 
 \begin{env}[2.1.1]
-\label{III.2.1.1}
-\oldpage[III]{95}
-Seja $X$ um pré-esquema e seja $\sh{L}$ um $\sh{O}_X$-módulo invertível; consideremos o anel graduado \sref[0]{0.5.4.6}
-\[
-\label{III.2.1.1.1}
-  S = \Gamma_*(X,\sh{L}) = \bigoplus_{n\in\bb{Z}} \Gamma(X,\sh{L}^{\otimes n}).
-  \tag{2.1.1.1}
-\]
+\label{III.2.1.1-fr}
+Sejam $X$ um pré-esquema, $\mathcal L$ um $\mathcal O_X$-Módulo invertível;
+consideremos o anel graduado (\textbf{0}\textsubscript{I}, 5.4.6)
+\begin{equation}
+\label{III.2.1.1.1-fr}
+\tag{2.1.1.1}
+S=\Gamma_*(X,\mathcal L)
+=\bigoplus_{n\in\mathbb Z}\Gamma(X,\mathcal L^{\otimes n}).
+\end{equation}
 
-Seja $(f_i)_{1\leq i\leq r}$ uma família finita de elementos \emph{homogêneos} de $S$, digamos $f_i\in S_{d_i}$; ponhamos $U_i = X_{f_i}$, $U = \bigcup_i U_i$, e denotemos por $\mathfrak{U}$ o recobrimento $(U_i)$ de $U$.
-Para todo $\sh{O}_X$-módulo quase-coerente $\sh{F}$, ponhamos
-\[
-\label{III.2.1.1.2}
-  \HH^\bullet(U,\sh{F}(*)) = \bigoplus_{n\in\bb{Z}} \HH^\bullet(U,\sh{F}\otimes\sh{L}^{\otimes n})
-  \tag{2.1.1.2}
-\]
-\[
-\label{III.2.1.1.3}
-  \HH^\bullet(\mathfrak{U},\sh{F}(*)) = \bigoplus_{n\in\bb{Z}} \HH^\bullet(\mathfrak{U},\sh{F}\otimes\sh{L}^{\otimes n}).
-  \tag{2.1.1.3}
-\]
+Seja $(f_i)_{1\leq i\leq r}$ uma família finita de elementos \emph{homogêneos}
+de $S$, seja $f_i\in S_{d_i}$; ponhamos
+$U_i=X_{f_i}$, $U=\bigcup_iU_i$, e designemos por $\mathfrak U$ a
+cobertura $(U_i)$ de $U$. Para todo $\mathcal O_X$-Módulo quase-coerente
+$\mathcal F$, põe-se
+\begin{align}
+\label{III.2.1.1.2-fr}
+\tag{2.1.1.2}
+H^\bullet(U,\mathcal F(*))
+&=\bigoplus_{n\in\mathbb Z}
+H^\bullet(U,\mathcal F\otimes\mathcal L^{\otimes n})\\
+\label{III.2.1.1.3-fr}
+\tag{2.1.1.3}
+H^\bullet(\mathfrak U,\mathcal F(*))
+&=\bigoplus_{n\in\mathbb Z}
+H^\bullet(\mathfrak U,\mathcal F\otimes\mathcal L^{\otimes n}).
+\end{align}
 
-Os grupos abelianos (\hyperref[III.2.1.1.2]{2.1.1.2}) e (\hyperref[III.2.1.1.3]{2.1.1.3}) são \emph{bigraduados}, tomando
+Os grupos abelianos (\hyperref[III.2.1.1.2-fr]{2.1.1.2}) e
+(\hyperref[III.2.1.1.3-fr]{2.1.1.3}) são \emph{bigraduados}, tomando-se
 \[
-  (\HH^\bullet(U,\sh{F}(*)))_{mn} = \HH^m(U,\sh{F}\otimes\sh{L}^{\otimes n})
+(H^\bullet(U,\mathcal F(*)))_{mn}
+=H^m(U,\mathcal F\otimes\mathcal L^{\otimes n})
 \]
-e uma definição análoga para (\hyperref[III.2.1.1.3]{2.1.1.3}).
-Para a segunda graduação, é claro que esses grupos são $S$-módulos graduados, como se deduz, por exemplo, do fato de que $\sh{F}\mapsto\HH^m(U,\sh{F})$ e $\sh{F}\mapsto\HH^m(\mathfrak{U},\sh{F})$ são funtores.
+e uma definição análoga para
+(\hyperref[III.2.1.1.3-fr]{2.1.1.3}). Para o segundo grau, é claro
+que esses grupos são $S$-módulos graduados, como resulta, por exemplo, do
+fato de que $\mathcal F\leadsto H^m(U,\mathcal F)$ e
+$\mathcal F\leadsto H^m(\mathfrak U,\mathcal F)$ são funtores.
 \end{env}
 
 \begin{env}[2.1.2]
-\label{III.2.1.2}
-Consideremos agora o $S$-módulo graduado \sref[0]{0.5.4.6}
-\[
-\label{III.2.1.2.1}
-  M = \Gamma_*(\sh{L},\sh{F}) = \HH^0(X,\sh{F}(*)) = \bigoplus_{n\in\bb{Z}} \Gamma(X,\sh{F}\otimes\sh{L}^{\otimes n}).
-  \tag{2.1.2.1}
-\]
-
+\label{III.2.1.2-fr}
+Consideremos agora o $S$-módulo graduado (\textbf{0}\textsubscript{I}, 5.4.6)
+\begin{equation}
+\label{III.2.1.2.1-fr}
+\tag{2.1.2.1}
+M=\Gamma_*(\mathcal L,\mathcal F)
+=H^0(X,\mathcal F(*))
+=\bigoplus_{n\in\mathbb Z}
+\Gamma(X,\mathcal F\otimes\mathcal L^{\otimes n}).
+\end{equation}
 \oldpage[III]{96}
-Se $X$ é um pré-esquema cujo espaço subjacente é noetheriano, ou um esquema quase compacto, deduz-se de \sref[I]{I.9.3.1} que, colocando como de costume $U_{i_0 i_1\cdots i_p} = \bigcap_{k=0}^p U_{i_k}$, tem-se, salvo isomorfismo canônico,
+Se $X$ é um pré-esquema cujo espaço subjacente é noetheriano, ou um
+esquema quase-compacto, resulta de (\textbf{I}, 9.3.1) que, pondo-se como de costume
+$U_{i_0i_1\ldots i_p}=\bigcap_{k=0}^pU_{i_k}$, tem-se, a menos de um isomorfismo
+canônico,
 \[
-  \Gamma(U_{i_0 i_1\cdots i_p},\sh{F}(*)) = \HH^0(U_{i_0 i_1\cdots i_p},\sh{F}(*)) = M_{f_{i_0}f_{i_1}\cdots f_{i_p}}.
+\Gamma(U_{i_0i_1\ldots i_p},\mathcal F(*))
+=H^0(U_{i_0i_1\ldots i_p},\mathcal F(*))
+=M_{f_{i_0}f_{i_1}\ldots f_{i_p}}.
 \]
-
-Além disso, com a notação de (\hyperref[III.1.2.2]{1.2.2}), podemos identificar $M_{f_{i_0}f_{i_1}\cdots f_{i_p}}$ com $\varinjlim_n M_{i_0 i_1\cdots i_p}^{(n)}$.
-Esta identificação é um isomorfismo de $S$-módulos \emph{graduados} se definirmos o grau de um elemento homogêneo $z\in\varinjlim_n M_{i_0 i_1\cdots i_p}^{(n)}$ da seguinte forma: $z$ é a imagem canônica de um elemento homogêneo $x\in M_{i_0 i_1\cdots i_p}^{(n)} = M$ de grau $m$, e tomamos como grau de $z$ o número $m-n(d_{i_0}+d_{i_1}+\cdots+d_{i_p})$.
-Considerando a definição dos homomorfismos $\vphi_{kh}:M_{i_0 i_1\cdots i_p}^{(h)}\to M_{i_0 i_1\cdots i_p}^{(k)}$ (\hyperref[III.1.2.2]{1.2.2}), vê-se imediatamente que esta definição não depende do ``representante'' $x$ de $z$ escolhido.
-Denotando, como em (\hyperref[III.1.2.2]{1.2.2}), por $C_n^p(M)$ o conjunto de aplicações alternadas de $[1,r]^{p+1}$ em $M$ (para todo $n$), definimos de forma análoga uma estrutura de $S$-módulo graduado sobre $\varinjlim_n C_n^p(M)$; como em (\hyperref[III.1.2.2]{1.2.2}), temos então
-\[
-\label{III.2.1.2.2}
-  C^p(\mathfrak{U},\sh{F}(*)) = \varinjlim_n C_n^p(M)
-  \tag{2.1.2.2}
-\]
-onde o isomorfismo entre ambos os membros \emph{respeita os graus}.
-Tem-se também, como em (\hyperref[III.1.2.2]{1.2.2}),
-\[
-\label{III.2.1.2.3}
-  C^p(\mathfrak{U},\sh{F}(*)) = C^{p+1}((\mathbf{f}),M) = \varinjlim_n K^{p+1}(\mathbf{f}^n,M)
-  \tag{2.1.2.3}
-\]
-onde o isomorfismo \emph{conserva os graus}: o grau de um elemento de $\varinjlim_n K^{p+1}(\mathbf{f}^n,M)$ que seja a imagem canônica de uma cocadeia $g\in K^{p+1}(\mathbf{f}^n,M)$ cujos valores $g(i_0,\dots,i_p)$ pertençam a uma mesma componente homogênea $M_m$ de $M$ é $m-n(d_{i_0}+\cdots+d_{i_p})$, independentemente da escolha dessa cocadeia como representante do elemento em causa.
-
-Como os isomorfismos anteriores são compatíveis com os operadores de coborde, conclui-se, como em (\hyperref[III.1.2.2]{1.2.2}), que:
+Pode-se ainda, com as notações de
+(\hyperref[III.1.2.2-fr]{1.2.2}), identificar
+$M_{f_{i_0}f_{i_1}\ldots f_{i_p}}$ com
+$\varinjlim_n M_{i_0i_1\ldots i_p}^{(n)}$. Essa identificação é um
+isomorfismo de $S$-módulos \emph{graduados}, se se define o grau de um elemento
+homogêneo $z\in\varinjlim_n M_{i_0i_1\ldots i_p}^{(n)}$ da seguinte
+maneira: $z$ é a imagem canônica de um elemento homogêneo
+$x\in M_{i_0i_1\ldots i_p}^{(n)}=M$, de grau $m$; toma-se então como
+grau de $z$ o número
+$m-n(d_{i_0}+d_{i_1}+\ldots+d_{i_p})$. Levando-se em conta a definição dos
+homomorfismos
+$\varphi_{kh}:M_{i_0i_1\ldots i_p}^{(h)}\to
+M_{i_0i_1\ldots i_p}^{(k)}$ (\hyperref[III.1.2.2-fr]{1.2.2}), vê-se
+imediatamente que essa definição não depende do «representante» $x$ de $z$
+que se considerou. Designando-se, como em
+(\hyperref[III.1.2.2-fr]{1.2.2}), por $C_n^p(M)$ o conjunto das aplicações
+alternadas de $[1,r]^{p+1}$ em $M$ (para todo $n$), define-se da mesma
+maneira que acima uma estrutura de $S$-módulo \emph{graduado} em
+$\varinjlim_n C_n^p(M)$; tem-se ainda, como em
+(\hyperref[III.1.2.2-fr]{1.2.2}),
+\begin{equation}
+\label{III.2.1.2.2-fr}
+\tag{2.1.2.2}
+C^p(\mathfrak U,\mathcal F(*))=\varinjlim_n C_n^p(M)
+\end{equation}
+\emph{respeitando os graus} o isomorfismo entre os dois membros. Tem-se então,
+como em (\hyperref[III.1.2.2-fr]{1.2.2}),
+\begin{equation}
+\label{III.2.1.2.3-fr}
+\tag{2.1.2.3}
+C^p(\mathfrak U,\mathcal F(*))
+=C^{p+1}((\mathbf f),M)
+=\varinjlim_n K^{p+1}(\mathbf f^n,M)
+\end{equation}
+\emph{conservando os graus} o isomorfismo: o grau de um elemento de
+$\varinjlim_n K^{p+1}(\mathbf f^n,M)$, imagem canônica de uma cocadeia
+$g\in K^{p+1}(\mathbf f^n,M)$ cujos valores
+$g(i_0,\ldots,i_p)$ estão em uma \emph{mesma} componente homogênea $M_m$ de $M$,
+é $m-n(d_{i_0}+\ldots+d_{i_p})$, e é independente da escolha dessa
+cocadeia como representante do elemento considerado.
 \end{env}
 
-\begin{proposition}[2.1.3]
-\label{III.2.1.3}
-Seja $X$ um pré-esquema cujo espaço subjacente é noetheriano, ou um esquema quase compacto.
-Existe um isomorfismo canônico, funtorial em $\sh{F}$,
-\[
-\label{III.2.1.3.1}
-  \HH^p(\mathfrak{U},\sh{F}(*)) \simto \HH^{p+1}((\mathbf{f}),M)
-  \qquad\text{para todo } p\geq 1.
-  \tag{2.1.3.1}
-\]
-Além disso, existe uma sequência exata, funtorial em $\sh{F}$,
-\[
-\label{III.2.1.3.2}
-  0 \to \HH^0((\mathbf{f}),M) \to M \to \HH^0(\mathfrak{U},\sh{F}(*)) \to \HH^1((\mathbf{f}),M) \to 0.
-  \tag{2.1.3.2}
-\]
-Todos os homomorfismos introduzidos são de grau $0$ para as estruturas de $S$-módulo graduado, onde $S$ é o anel (\hyperref[III.2.1.1.1]{2.1.1.1}).
-\end{proposition}
+Como os isomorfismos precedentes são compatíveis com os operadores
+cobordo, conclui-se, como em
+(\hyperref[III.1.2.2-fr]{1.2.2}), que se tem:
 
-\begin{corollary}[2.1.4]
-\label{III.2.1.4}
+\begin{proposition}[2.1.3]
+\label{III.2.1.3-fr}
+Seja $X$ um pré-esquema cujo espaço subjacente é noetheriano, ou um esquema
+quase-compacto. Existe um isomorfismo canônico funtorial em $\mathcal F$
+\begin{equation}
+\label{III.2.1.3.1-fr}
+\tag{2.1.3.1}
+H^p(\mathfrak U,\mathcal F(*))
+\xrightarrow{\sim}H^{p+1}((\mathbf f),M)
+\qquad\text{para todo }p\geq1.
+\end{equation}
+Tem-se, além disso, uma sequência exata funtorial em $\mathcal F$
+\begin{equation}
+\label{III.2.1.3.2-fr}
+\tag{2.1.3.2}
+0\longrightarrow H^0((\mathbf f),M)\longrightarrow M
+\longrightarrow H^0(\mathfrak U,\mathcal F(*))
+\longrightarrow H^1((\mathbf f),M)\longrightarrow0.
+\end{equation}
+Ademais, todos os homomorfismos introduzidos são de grau $0$ para as
+estruturas de $S$-módulos graduados (sendo $S$ o anel
+(\hyperref[III.2.1.1.1-fr]{2.1.1.1})).
+\end{proposition}
+\providecommand{\bbGamma}{\boldsymbol{\Gamma}}
+\providecommand{\shProj}{\mathcal{P}\mathit{roj}}
+
 \oldpage[III]{97}
-Se $X$ é um esquema quase-compacto e os $U_i=X_{f_i}$ são afins, existe um isomorfismo canônico, funtorial em $\sh{F}$ e de grau $0$,
-\[
-\label{III.2.1.4.1}
-  \HH^p(U,\sh{F}(*)) \simto \HH^{p+1}((\mathbf{f}),M)
-  \qquad\text{para todo } p\geq 1,
-  \tag{2.1.4.1}
-\]
-e uma sequência exata, funtorial em $\sh{F}$,
-\[
-\label{III.2.1.4.2}
-  0 \to \HH^0((\mathbf{f}),M) \to M \to \HH^0(U,\sh{F}(*)) \to \HH^1((\mathbf{f}),M) \to 0,
-  \tag{2.1.4.2}
-\]
-na qual todos os homomorfismos são de grau $0$.
+\begin{corollary}[2.1.4]
+\label{III.2.1.4-fr}
+Se $X$ é um esquema quase-compacto e os $U_i=X_{f_i}$ são afins,
+existe um isomorfismo canônico funtorial em $\mathcal F$, de grau $0$,
+\begin{equation}
+\label{III.2.1.4.1-fr}
+\tag{2.1.4.1}
+H^p(U,\mathcal F(*))\xrightarrow{\sim}H^{p+1}((\mathbf f),M)
+\qquad\text{para }p\geq1
+\end{equation}
+e uma sequência exata funtorial em $\mathcal F$
+\begin{equation}
+\label{III.2.1.4.2-fr}
+\tag{2.1.4.2}
+0\longrightarrow H^0((\mathbf f),M)\longrightarrow M
+\longrightarrow H^0(U,\mathcal F(*))
+\longrightarrow H^1((\mathbf f),M)\longrightarrow0
+\end{equation}
+em que todos os homomorfismos são de grau $0$.
 \end{corollary}
 
 \begin{proof}
-Basta aplicar \sref{III.1.4.1} ao resultado de \sref{III.2.1.3}.
+Basta, com efeito, aplicar (1.4.1) ao resultado de
+(\hyperref[III.2.1.3-fr]{2.1.3}).
 \end{proof}
 
-A proposição ``local'' análoga a \sref{III.2.1.3} é a seguinte.
+A proposição «local» análoga a
+(\hyperref[III.2.1.3-fr]{2.1.3}) é a seguinte:
 
 \begin{proposition}[2.1.5]
-\label{III.2.1.5}
-Seja $S$ um anel graduado positivamente, sejam os $f_i$ ($1\leq i\leq r$) elementos homogêneos de $S_+$ de graus $d_i$, e seja $M$ um $S$-módulo graduado.
-Seja $X=\Proj(S)$ o espectro primo homogêneo de $S$, e ponhamos $U_i=\mathrm{D}_+(f_i)$, $U=\bigcup_i U_i$ e $\HH^\bullet(U,\widetilde{M}(*))=\bigoplus_{n\in\bb{Z}}\HH^\bullet(U,(M(n))^\sim)$.
-Existem isomorfismos canônicos, funtoriais em $M$ e de grau $0$ para estruturas de $S$-módulo graduado,
-\[
-\label{III.2.1.5.1}
-  \HH^p(U,\widetilde{M}(*)) \simto \HH^{p+1}((\mathbf{f}),M)
-  \qquad\text{para todo } p\geq 1,
-  \tag{2.1.5.1}
-\]
-e uma sequência exata, funtorial em $M$,
-\[
-\label{III.2.1.5.2}
-  0 \to \HH^0((\mathbf{f}),M) \to M \to \HH^0(U,\widetilde{M}(*)) \to \HH^1((\mathbf{f}),M) \to 0,
-  \tag{2.1.5.2}
-\]
-na qual todos os homomorfismos são de grau $0$.
+\label{III.2.1.5-fr}
+Sejam $S$ um anel graduado de graus positivos,
+$f_i$ $(1\leq i\leq r)$ um elemento homogêneo de $S_+$ de grau $d_i$,
+$M$ um $S$-módulo graduado. Seja $X=\operatorname{Proj}(S)$ o espectro
+primo homogêneo de $S$ e ponhamos $U_i=D_+(f_i)$,
+$U=\bigcup_iU_i$,
+$H^\bullet(U,\widetilde M(*))
+=\bigoplus_{n\in\mathbb Z}H^\bullet(U,(M(n))^\sim)$.
+Existem então isomorfismos canônicos funtoriais em $M$, de grau
+$0$ para as estruturas de $S$-módulo graduado
+\begin{equation}
+\label{III.2.1.5.1-fr}
+\tag{2.1.5.1}
+H^p(U,\widetilde M(*))\xrightarrow{\sim}H^{p+1}((\mathbf f),M)
+\qquad\text{para }p\geq1
+\end{equation}
+e uma sequência exata funtorial em $M$
+\begin{equation}
+\label{III.2.1.5.2-fr}
+\tag{2.1.5.2}
+0\longrightarrow H^0((\mathbf f),M)\longrightarrow M
+\longrightarrow H^0(U,\widetilde M(*))
+\longrightarrow H^1((\mathbf f),M)\longrightarrow0
+\end{equation}
+em que todos os homomorfismos são de grau $0$.
 \end{proposition}
 
 \begin{proof}
-De fato, por definição \sref[II]{II.2.5.2},
-\[
-  \Gamma(U_{i_0i_1\cdots i_p},(M(n))^\sim)
-  =(M_{f_{i_0}\cdots f_{i_p}})_n,
-\]
-e, portanto, $\Gamma(U_{i_0i_1\cdots i_p},\widetilde{M}(*))=M_{f_{i_0}\cdots f_{i_p}}$.
-O resto do raciocínio é o mesmo que na demonstração de \sref{III.2.1.4}, levando em conta que $X$ é um esquema.
+Com efeito, tem-se
+$\Gamma(U_{i_0i_1\ldots i_p},(M(n))^\sim)
+=(M_{f_{i_0}\ldots f_{i_p}})_n$
+por definição (\textbf{II}, 2.5.2), logo
+$\Gamma(U_{i_0i_1\ldots i_p},\widetilde M(*))
+=M_{f_{i_0}\ldots f_{i_p}}$. O restante do raciocínio é então o mesmo
+que para demonstrar (\hyperref[III.2.1.4-fr]{2.1.4}), levando-se em conta
+que $X$ é um esquema.
 \end{proof}
 
 \begin{env}[2.1.6]
-\label{III.2.1.6}
+\label{III.2.1.6-fr}
 \emph{Observações.} ---
-(i) Sob as hipóteses de \sref{III.2.1.5}, os funtores $\Gamma(U_{i_0i_1\cdots i_p},\widetilde{M}(*))$ são exatos em $M$, por \sref[0]{0.1.3.2}.
-O mesmo raciocínio que em (\hyperref[III.1.2.5]{1.2.5}) mostra, portanto, que, se $0\to M'\to M\to M''\to0$ é uma sequência exata de $S$-módulos graduados cujos homomorfismos têm grau $0$, então para todo $p\geq0$ existem diagramas comutativos
-\[
-\label{III.2.1.6.1}
-  \xymatrix{
-    \HH^p(U,\widetilde{M''}(*)) \ar[r]^-\partial \ar[d] &
-    \HH^{p+1}(U,\widetilde{M'}(*)) \ar[d] \\
-    \HH^{p+1}((\mathbf{f}),M'') \ar[r]^-\partial &
-    \HH^{p+2}((\mathbf{f}),M')
-  }
-  \tag{2.1.6.1}
-\]
+(i) Sob as condições de (\hyperref[III.2.1.5-fr]{2.1.5}), os funtores
+$\Gamma(U_{i_0i_1\ldots i_p},\widetilde M(*))$ são exatos em $M$, em
+virtude de (\textbf{0}\textsubscript{I}, 1.3.2); o mesmo raciocínio que em
+(1.2.5) mostra então que, se
+$0\to M'\to M\to M''\to0$ é uma sequência exata de $S$-módulos graduados
+(em que os homomorfismos são de grau $0$), têm-se diagramas
+comutativos para todo $p\geq0$
+\begin{equation}
+\label{III.2.1.6.1-fr}
+\tag{2.1.6.1}
+\xymatrix{
+H^p(U,\widetilde{M}''(*))\ar[r]^-\partial\ar[d] &
+H^{p+1}(U,\widetilde{M}'(*))\ar[d]\\
+H^{p+1}((\mathbf f),M'')\ar[r]_-\partial &
+H^{p+2}((\mathbf f),M')
+}
+\end{equation}
 
-(ii) A Proposição~\sref{III.2.1.5} é especialmente útil quando $S$ é uma $A$-álgebra gerada por um número finito de elementos de grau $1$, com $A$ noetheriano; nesse caso, todo $\sh{O}_X$-módulo quase-coerente é da forma $\widetilde{M}$ \sref[II]{II.2.7.7}.
+(ii) A prop. (\hyperref[III.2.1.5-fr]{2.1.5}) será sobretudo interessante
+quando $S$ for uma $A$-álgebra gerada por um número finito de elementos de
+grau $1$, supondo-se $A$ noetheriano; com
+\oldpage[III]{98}
+efeito, nesse caso, \emph{todo} $\mathcal O_X$-Módulo quase-coerente é
+da forma $\widetilde M$ (\textbf{II}, 2.7.7).
 \end{env}
 
 \begin{env}[2.1.7]
-\label{III.2.1.7}
-\oldpage[III]{98}
-Aplicamos agora \sref{III.2.1.5} ao caso $S=A[\mathrm{T}_0,\dots,\mathrm{T}_r]$, onde $A$ é um anel arbitrário e os $\mathrm{T}_i$ são indeterminados, tomando $M=S$ e $f_i=\mathrm{T}_i$.
-Ficamos assim essencialmente reduzidos a calcular $\HH^\bullet((\mathbf{T}),S)$, onde $\mathbf{T}=(\mathrm{T}_i)_{0\leq i\leq r}$.
+\label{III.2.1.7-fr}
+Vamos aplicar (\hyperref[III.2.1.5-fr]{2.1.5}) no caso
+$S=A[T_0,\ldots,T_r]$, em que $A$ é um anel qualquer, os $T_i$ são
+indeterminadas, com $M=S$ e $f_i=T_i$. Fica-se, portanto, essencialmente reduzido
+a calcular $H^\bullet((\mathbf T),S)$, em que
+$\mathbf T=(T_i)_{0\leq i\leq r}$.
 \end{env}
 
 \begin{lemma}[2.1.8]
-\label{III.2.1.8}
-Se $S=A[\mathrm{T}_0,\dots,\mathrm{T}_r]$, então, com $\mathbf{T}=(\mathrm{T}_i)_{0\leq i\leq r}$,
-\[
-\label{III.2.1.8.1}
-  \HH^i(\mathbf{T}^n,S)=0
-  \qquad\text{se }i\neq r+1,
-  \tag{2.1.8.1}
-\]
-\[
-\label{III.2.1.8.2}
-  \HH^{r+1}(\mathbf{T}^n,S)=S/(\mathbf{T}^n).
-  \tag{2.1.8.2}
-\]
-Assim, o $A$-módulo $\HH^{r+1}(\mathbf{T}^n,S)$ tem uma $A$-base formada pelas classes módulo $(\mathbf{T}^n)$ dos monômios
-\[
-  \mathrm{T}_{\mathbf{p}}=\mathrm{T}_0^{p_0}\cdots\mathrm{T}_r^{p_r},
-  \qquad \mathbf{p}=(p_0,\dots,p_r),\quad 0\leq p_i<n\ \text{Para tudo }i.
-\]
+\label{III.2.1.8-fr}
+Se $S=A[T_0,\ldots,T_r]$, tem-se, com
+$\mathbf T=(T_i)_{0\leq i\leq r}$
+\begin{align}
+\label{III.2.1.8.1-fr}
+\tag{2.1.8.1}
+H^i(\mathbf T^n,S)&=0 &&\text{se }i\neq r+1\\
+\label{III.2.1.8.2-fr}
+\tag{2.1.8.2}
+H^{r+1}(\mathbf T^n,S)&=S/(\mathbf T^n).
+\end{align}
+O $A$-módulo $H^{r+1}(\mathbf T^n,S)$ tem, portanto, uma base sobre $A$ formada pelas
+classes mod. $(\mathbf T^n)$ dos monômios
+$\mathbf T_{\mathbf p}=T_0^{p_0}\ldots T_r^{p_r}$ com
+$\mathbf p=(p_0,\ldots,p_r)$, $0\leq p_i<n$ para todo $i$.
 \end{lemma}
 
 \begin{proof}
-Isto deduz-se imediatamente de (\hyperref[III.1.1.3.5]{1.1.3.5}) e da Proposição~\sref{III.1.1.4}, cujas hipóteses são satisfeitas trivialmente.
+É uma consequência imediata de (1.1.3.5) e da prop. (1.1.4), cujas
+hipóteses são trivialmente verificadas.
 \end{proof}
 
 \begin{env}[2.1.9]
-\label{III.2.1.9}
-Passando ao limite indutivo em relação a $n$, as relações (\hyperref[III.2.1.8.1]{2.1.8.1}) dão $\HH^i((\mathbf{T}),S)=0$ para $i\neq r+1$.
-Para $i=r+1$, o sistema indutivo consiste nos módulos $S/(\mathbf{T}^n)$, sendo o homomorfismo
-\[
-  \vphi_{nm}:S/(\mathbf{T}^n)\longrightarrow S/(\mathbf{T}^m)
-  \qquad (0\leq n\leq m)
-\]
-a multiplicação por $(\mathrm{T}_0\cdots\mathrm{T}_r)^{m-n}$.
-Para $n\geq\sup(p_i)_{0\leq i\leq r}$, denotemos por $\xi_{\mathbf{p}}^{(n)}=\xi_{p_0,\dots,p_r}^{(n)}$ a classe de $\mathrm{T}_0^{n-p_0}\cdots\mathrm{T}_r^{n-p_r}$ módulo $(\mathbf{T}^n)$.
-Então $\vphi_{nm}(\xi_{\mathbf{p}}^{(n)})=\xi_{\mathbf{p}}^{(m)}$, de modo que estes elementos têm a mesma imagem canônica $\xi_{\mathbf{p}}=\xi_{p_0,\dots,p_r}$ no limite indutivo $\HH^{r+1}((\mathbf{T}),S)$.
-Pela definição do grau em (\hyperref[III.2.1.2]{2.1.2}), o grau de $\xi_{\mathbf{p}}$ é $-|\mathbf{p}|=-(p_0+p_1+\cdots+p_r)$.
-É claro que os $\xi_{\mathbf{p}}^{(n)}$ com $0<p_i\leq n$ para $0\leq i\leq r$ formam uma base de $S/(\mathbf{T}^n)$.
-Deduz-se, então, imediatamente de \sref{III.2.1.8}:
+\label{III.2.1.9-fr}
+Passemos ao limite indutivo em $n$; as relações
+(\hyperref[III.2.1.8.1-fr]{2.1.8.1}) dão
+$H^i((\mathbf T),S)=0$ para $i\neq r+1$. Para $i=r+1$, o sistema indutivo
+é formado pelos $S/(\mathbf T^n)$, sendo o homomorfismo
+$\varphi_{nm}:S/(\mathbf T^n)\longrightarrow S/(\mathbf T^m)$
+para $0\leq n\leq m$
+a multiplicação por $(T_0\ldots T_r)^{m-n}$. Para
+$n\geq\sup(p_i)_{0\leq i\leq r}$, designemos por
+$\xi_{\mathbf p}^{(n)}=\xi_{p_0\ldots p_r}^{(n)}$ a classe de
+$T_0^{n-p_0}\ldots T_r^{n-p_r}\ \mathrm{mod.}(\mathbf T^n)$; tem-se então
+$\varphi_{nm}(\xi_{\mathbf p}^{(n)})=\xi_{\mathbf p}^{(m)}$, e esses elementos
+têm, portanto, a mesma imagem canônica
+$\xi_{\mathbf p}=\xi_{p_0\ldots p_r}$ no limite indutivo
+$H^{r+1}((\mathbf T),S)$; em virtude da definição do grau dada em
+(\hyperref[III.2.1.2-fr]{2.1.2}), o grau de $\xi_{\mathbf p}$ é, portanto,
+igual a $-|\mathbf p|=-(p_0+p_1+\ldots+p_r)$. É claro que os
+$\xi_{\mathbf p}^{(n)}$ para $0<p_i\leq n$ e $0\leq i\leq r$ formam uma
+base de $S/(\mathbf T^n)$. Deduz-se, pois, imediatamente de
+(\hyperref[III.2.1.8-fr]{2.1.8}):
 \end{env}
 
 \begin{corollary}[2.1.10]
-\label{III.2.1.10}
-Com a notação de \sref{III.2.1.8},
-\[
-\label{III.2.1.10.1}
-  \HH^i((\mathbf{T}),S)=0
-  \qquad\text{para }i\neq r+1,
-  \tag{2.1.10.1}
-\]
-e $\HH^{r+1}((\mathbf{T}),S)$ é um $A$-módulo livre com base nos elementos $\xi_{p_0,\dots,p_r}$ tais que $p_i>0$ para $0\leq i\leq r$.
+\label{III.2.1.10-fr}
+Com as notações de (\hyperref[III.2.1.8-fr]{2.1.8}), tem-se
+\begin{equation}
+\label{III.2.1.10.1-fr}
+\tag{2.1.10.1}
+H^i((\mathbf T),S)=0\qquad\text{para }i\neq r+1
+\end{equation}
+e $H^{r+1}((\mathbf T),S)$ é um $A$-módulo livre do qual uma base é formada
+pelos elementos $\xi_{p_0\ldots p_r}$ tais que $p_i>0$ para $0\leq i\leq r$.
 \end{corollary}
 
 \begin{env}[2.1.11]
-\label{III.2.1.11}
-\emph{Observação.} ---
-Seja $N$ um $A$-módulo qualquer e seja $M=S\otimes_A N$.
-O raciocínio de \sref{III.2.1.8} mostra mais geralmente que
-\[
-\label{III.2.1.11.1}
-  \HH^i(\mathbf{T}^n,M)=0
-  \qquad\text{se }i\neq r+1,
-  \tag{2.1.11.1}
-\]
-\[
-\label{III.2.1.11.2}
-  \HH^{r+1}(\mathbf{T}^n,M)=(S/(\mathbf{T}^n))\otimes_A N.
-  \tag{2.1.11.2}
-\]
-Com efeito, esta última fórmula deduz-se diretamente de (\hyperref[III.1.1.3.5]{1.1.3.5}).
-Além disso, é claro que
-\[
-  M/(\mathrm{T}_0^nM+\cdots+\mathrm{T}_{i-1}^nM)
-  =\bigl(S/(\mathrm{T}_0^nS+\cdots+\mathrm{T}_{i-1}^nS)\bigr)\otimes_A N,
-\]
-pois o ideal $\mathrm{T}_0^nS+\cdots+\mathrm{T}_{i-1}^nS$ é um somando direto do $A$-módulo $S$.
-Isso permite aplicar \sref{III.1.1.4} a $M$ e dá (\hyperref[III.2.1.11.1]{2.1.11.1}).
+\label{III.2.1.11-fr}
+\emph{Observação.} --- Seja $N$ um $A$-módulo qualquer e seja
+$M=S\otimes_A N$; o raciocínio de
+(\hyperref[III.2.1.8-fr]{2.1.8}) mostra que se tem mais geralmente
+\begin{align}
+\label{III.2.1.11.1-fr}
+\tag{2.1.11.1}
+H^i(\mathbf T^n,M)&=0 &&\text{se }i\neq r+1\\
+\label{III.2.1.11.2-fr}
+\tag{2.1.11.2}
+H^{r+1}(\mathbf T^n,M)&=(S/(\mathbf T^n))\otimes_A N
+\end{align}
+pois a última fórmula se deduz diretamente de (1.1.3.5), e, por outro
+lado, é claro que
+$M/(T_0^nM+\ldots+T_{i-1}^nM)$
+se identifica com o produto tensorial
+$(S/(T_0^nS+\ldots+T_{i-1}^nS))\otimes_A N$,
+sendo o ideal $T_0^nS+\ldots+T_{i-1}^nS$ fator direto no
+$A$-módulo $S$; isso permite aplicar (1.1.4) a $M$, e obtém-se assim
+(\hyperref[III.2.1.11.1-fr]{2.1.11.1}).
 \end{env}
 
-Combinando \sref{III.2.1.10} e \sref{III.2.1.5}, obtém-se:
+Combinando-se (\hyperref[III.2.1.10-fr]{2.1.10}) e
+(\hyperref[III.2.1.5-fr]{2.1.5}), obtém-se:
 
 \begin{proposition}[2.1.12]
-\label{III.2.1.12}
-Seja $A$ um anel, seja $r$ um inteiro $>0$ e seja $X=\bb{P}_A^r$ \sref[II]{II.4.1.1}.
-Então:
+\label{III.2.1.12-fr}
+Sejam $A$ um anel, $r$ um inteiro $>0$, e
+$X=\mathbf P_A^r$ (\textbf{II}, 4.1.1). Então:
 \begin{enumerate}
-  \item[{\rm(i) }] $\HH^i(X,\sh{O}_X(*))=0$ para $i\neq0,r$.
-  \item[{\rm(ii) }] O homomorfismo canônico $\alpha:S\to\HH^0(X,\sh{O}_X(*))$ \sref[II]{II.2.6.2} é bijectivo.
+\item[{\rm(i)}] Tem-se $H^i(X,\mathcal O_X(*))=0$ para $i\neq0,r$.
+\item[{\rm(ii)}] O homomorfismo canônico
+$\alpha:S\to H^0(X,\mathcal O_X(*))$ (\textbf{II}, 2.6.2) é bijetivo.
 \oldpage[III]{99}
-  \item[{\rm(iii) }] $\HH^r(X,\sh{O}_X(*))$ é um $A$-módulo livre com base nos elementos $\xi_{p_0,\dots,p_r}$, onde $p_i>0$ para $0\leq i\leq r$; o elemento $\xi_{p_0,\dots,p_r}$ tem grau $-|\mathbf{p}|=-(p_0+\cdots+p_r)$, e
-  \[
-    \mathrm{T}_i\xi_{p_0,\dots,p_r}
-    =\xi_{p_0,\dots,p_{i-1},p_i-1,p_{i+1},\dots,p_r}.
-  \]
+\item[{\rm(iii)}] $H^r(X,\mathcal O_X(*))$ é um $A$-módulo livre com
+uma base formada por elementos $\xi_{p_0\ldots p_r}$, em que $p_i>0$ para
+$0\leq i\leq r$, sendo $\xi_{p_0\ldots p_r}$ de grau
+$-|\mathbf p|=-(p_0+\ldots+p_r)$, e sendo o produto
+$T_i\xi_{p_0\ldots p_r}$
+$\xi_{p_0,\ldots,p_i-1,\ldots,p_r}$.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-Na sequência exata (\hyperref[III.2.1.5.2]{2.1.5.2}) aplicada a $M=S=A[\mathrm{T}_0,\dots,\mathrm{T}_r]$, temos $\HH^0((\mathbf{T}),S)=0$ e $\HH^1((\mathbf{T}),S)=0$ por \sref{III.2.1.10.1}; além disso, a Proposição~\sref{III.2.1.5} é aplicada com $U=X$, já que $X$ é a união dos $\mathrm{D}_+(\mathrm{T}_i)$ \sref[II]{II.2.3.14}.
-Resta identificar a aplicação $S\to\HH^0(X,\sh{O}_X(*))$ de (\hyperref[III.2.1.5.2]{2.1.5.2}) com a aplicação canônica $\alpha$.
-Isso se deduz da identificação canônica de $\HH^0(U,\sh{O}_X(*))$ e $\HH^0(\mathfrak{U},\sh{O}_X(*))$.
+Observemos, com efeito, que, na sequência exata
+(\hyperref[III.2.1.5.2-fr]{2.1.5.2}) aplicada a
+\[
+M=S=A[T_0,\ldots,T_r],
+\],
+tem-se
+$H^0((\mathbf T),S)=0$ e $H^1((\mathbf T),S)=0$ segundo
+(\hyperref[III.2.1.10.1-fr]{2.1.10.1}), e que a prop.
+(\hyperref[III.2.1.5-fr]{2.1.5}) se aplica a $U=X$, pois $X$ é
+reunião dos $D_+(T_i)$ (\textbf{II}, 2.3.14). Resta identificar a aplicação
+$S\to H^0(X,\mathcal O_X(*))$ da sequência exata
+(\hyperref[III.2.1.5.2-fr]{2.1.5.2}) e a aplicação canônica $\alpha$;
+mas isso resulta da identificação canônica de
+$H^0(U,\mathcal O_X(*))$ e de $H^0(\mathfrak U,\mathcal O_X(*))$.
 \end{proof}
 
 \begin{corollary}[2.1.13]
-\label{III.2.1.13}
-Os únicos pares $(i,n)$ para os quais pode ocorrer que $\HH^i(X,\sh{O}_X(n))\neq0$ são $i=0$, $n\geq0$, e $i=r$, $n\leq-(r+1)$.
+\label{III.2.1.13-fr}
+Os únicos valores de $(i,n)$ para os quais se pode ter
+$H^i(X,\mathcal O_X(n))\neq0$ são os seguintes:
+$i=0$ e $n\geq0$, $i=r$ \textup{e} $n\leq-(r+1)$.
 \end{corollary}
 
-Se $A\neq0$, então temos efetivamente $\HH^i(X,\sh{O}_X(n))\neq0$ para todos os pares listados em \sref{III.2.1.13}.
-Isto deduz-se de \sref{III.2.1.12}, já que $S_n\neq0$ para todo grau $n\geq0$.
+Note-se que, se $A\neq0$, tem-se efetivamente
+$H^i(X,\mathcal O_X(n))\neq0$ para os pares enumerados em
+(\hyperref[III.2.1.13-fr]{2.1.13}); isso resulta de
+(\hyperref[III.2.1.12-fr]{2.1.12}), pois $S_n$ é então $\neq0$ para
+todos os graus $n\geq0$.
 
-Nas aplicações deste capítulo, utilizaremos principalmente o seguinte resultado menos preciso.
+Nas aplicações que serão feitas neste capítulo, utilizaremos
+sobretudo o resultado menos preciso:
 
 \begin{corollary}[2.1.14]
-\label{III.2.1.14}
-Os $A$-módulos $\HH^i(X,\sh{O}_X(n))$ são livres de tipo finito; se $i>0$, anulam-se para $n>0$.
+\label{III.2.1.14-fr}
+Os $A$-módulos $H^i(X,\mathcal O_X(n))$ são livres de tipo finito; se
+$i>0$, são nulos para $n>0$.
 \end{corollary}
 
 \begin{proposition}[2.1.15]
-\label{III.2.1.15}
-Seja $Y$ um pré-esquema, seja $\sh{E}$ um $\sh{O}_Y$-módulo localmente livre de posto $r+1$, seja $X=\bb{P}(\sh{E})$ o fibrado projetivo definido por $\sh{E}$, e seja $f:X\to Y$ o morfismo estrutural.
-Os únicos valores de $i$ e $n$ para os quais pode ocorrer que $\RR^if_*(\sh{O}_X(n))\neq0$ são $i=0$, $n\geq0$, e $i=r$, $n\leq-(r+1)$.
-Além disso, o homomorfismo canônico \sref[II]{II.3.3.2}
+\label{III.2.1.15-fr}
+Sejam $Y$ um pré-esquema, $\mathcal E$ um $\mathcal O_Y$-Módulo localmente
+livre de posto $r+1$, $X=\mathbf P(\mathcal E)$ o fibrado projetivo definido
+por $\mathcal E$, $f:X\to Y$ o morfismo estrutural. Os únicos valores de
+$i$ e $n$ para os quais $R^if_*(\mathcal O_X(n))\neq0$ são
+$i=0$ e $n\geq0$, $i=r$ e $n\leq-(r+1)$; além disso, o homomorfismo
+canônico (\textbf{II}, 3.3.2)
 \[
-  \alpha:\bb{S}_{\sh{O}_Y}(\sh{E})
-  \longrightarrow \Gamma_*(\sh{O}_X)
-  =\RR^0f_*(\sh{O}_X(*))
-  =\bigoplus_{n\in\bb{Z}}f_*(\sh{O}_X(n))
+\alpha:\mathbf S_{\mathcal O_Y}(\mathcal E)
+\longrightarrow\bbGamma_*(\mathcal O_X)
+=R^0f_*(\mathcal O_X(*))
+=\bigoplus_{n\in\mathbb Z}f_*(\mathcal O_X(n))
 \]
 é um isomorfismo.
 \end{proposition}
 
 \begin{proof}
-A questão é local sobre $Y$, portanto podemos supor que $Y$ é afim, de anel $A$, e que $\sh{E}=\widetilde{E}$, onde $E=A^{r+1}$.
-Então, ficamos imediatamente reduzidos a \sref{III.2.1.12}, tendo em conta \sref{III.1.4.11}.
+Sendo a questão local em $Y$, pode-se supor $Y$ afim de anel
+$A$ e $\mathcal E=\widetilde E$, em que $E=A^{r+1}$; fica-se então
+imediatamente reduzido a (\hyperref[III.2.1.12-fr]{2.1.12}), levando-se em conta
+(1.4.11).
 \end{proof}
 
 \begin{env}[2.1.16]
-\label{III.2.1.16}
-\emph{Observação.} ---
-Mais adiante, completaremos os resultados de \sref{III.2.1.15} demonstrando as seguintes proposições.
-Ponhamos
-\[
-  \boldsymbol{\omega}=f^*\bigl(\bigwedge^{r+1}\sh{E}\bigr)(-r-1),
-\]
-que é um $\sh{O}_X$-módulo invertível.
-Então:
+\label{III.2.1.16-fr}
+\emph{Observação.} --- Completaremos mais adiante os resultados de
+(\hyperref[III.2.1.15-fr]{2.1.15}) demonstrando as proposições
+seguintes: ponhamos
+$\boldsymbol\omega=f^*(\bigwedge^{r+1}\mathcal E)(-r-1)$,
+que é um $\mathcal O_X$-Módulo invertível. Então:
 \begin{enumerate}
-  \item[{\rm(i) }] Existe um isomorfismo canônico
-  \[
-  \label{III.2.1.16.1}
-    \rho:\sh{O}_Y \simto \RR^rf_*(\boldsymbol{\omega}).
-    \tag{2.1.16.1}
-  \]
-  \item[{\rm(ii) }] A acoplamento dado pelo produto cup \sref[0]{0.12.2.2}
-  \[
-  \label{III.2.1.16.2}
-    \RR^rf_*(\sh{O}_X(n))
-    \times \RR^0f_*(\boldsymbol{\omega}(-n))
-    \longrightarrow \RR^rf_*(\boldsymbol{\omega}),
-    \tag{2.1.16.2}
-  \]
-  composto por $\rho^{-1}$, define um \emph{isomorfismo} de $\RR^rf_*(\sh{O}_X(n))$ sobre o \emph{dual} do $\sh{O}_Y$-módulo localmente livre
-  \[
-    \RR^0f_*(\boldsymbol{\omega}(-n))
-    =\bigl(\bigwedge^{r+1}\sh{E}\bigr)
-      \otimes_{\sh{O}_Y}
-      \bigl(\bb{S}_{\sh{O}_Y}(\sh{E})\bigr)_{-n}.
-  \]
+\item[{\rm(i)}] Tem-se um isomorfismo canônico
+\begin{equation}
+\label{III.2.1.16.1-fr}
+\tag{2.1.16.1}
+\rho:R^rf_*(\boldsymbol\omega)\xleftarrow{\sim}\mathcal O_Y.
+\end{equation}
+\item[{\rm(ii)}] O acoplamento por cup-produto (\textbf{0}, 12.2.2)
+\begin{equation}
+\label{III.2.1.16.2-fr}
+\tag{2.1.16.2}
+R^rf_*(\mathcal O_X(n))\times R^0f_*(\boldsymbol\omega(-n))
+\longrightarrow R^rf_*(\boldsymbol\omega)
+\end{equation},
+composto com o isomorfismo $\rho^{-1}$, define um \emph{isomorfismo}
+de $R^rf_*(\mathcal O_X(n))$ sobre o \emph{dual} do $\mathcal O_Y$-Módulo
+localmente livre
+\[
+R^0f_*(\boldsymbol\omega(-n))
+=\left(\bigwedge^{r+1}\mathcal E\right)
+\otimes_{\mathcal O_Y}\bigl(\mathbf S_{\mathcal O_Y}(\mathcal E)\bigr)_{-n-r-1}.
+\]
 \end{enumerate}
 \end{env}
-
-\subsection{O teorema fundamental dos morfismos projetivos}
-\label{subsection:III.2.2}
 \oldpage[III]{100}
+\subsection{O teorema fundamental dos morfismos projetivos}
+\label{subsection:III.2.2-fr}
 
 \begin{theorem}[2.2.1]
-\label{III.2.2.1}
-(Serre).
-Seja $Y$ um pré-esquema noetheriano, seja $f:X\to Y$ um morfismo próprio e seja $\sh{L}$ um $\sh{O}_X$-módulo invertível amplo em relação a $f$.
-Para todo $\sh{O}_X$-módulo $\sh{F}$, ponhamos
-\[
-  \sh{F}(n)=\sh{F}\otimes_{\sh{O}_X}\sh{L}^{\otimes n}
-  \qquad(n\in\bb{Z}).
-\]
-Então, para todo $\sh{O}_X$-módulo coerente $\sh{F}$:
+\label{III.2.2.1-fr}
+(Serre). Sejam $Y$ um pré-esquema noetheriano, $f:X\to Y$ um morfismo
+próprio, $\mathcal L$ um $\mathcal O_X$-Módulo invertível amplo relativamente a $f$.
+Para todo $\mathcal O_X$-Módulo $\mathcal F$, ponhamos
+$\mathcal F(n)=\mathcal F\otimes_{\mathcal O_X}\mathcal L^{\otimes n}$
+para todo $n\in\mathbb Z$.
+Então, para todo $\mathcal O_X$-Módulo coerente $\mathcal F$:
 \begin{enumerate}
-  \item[{\rm(i) }] os $\sh{O}_Y$-módulos $\RR^qf_*(\sh{F})$ são coerentes;
-  \item[{\rm(ii) }] existe um inteiro $N$ tal que, para $n\geq N$,
-  \[
-    \RR^qf_*(\sh{F}(n))=0
-    \qquad\text{Para tudo }q>0;
-  \]
-  \item[{\rm(iii) }] existe um inteiro $N$ tal que, para $n\geq N$, o homomorfismo canônico
-  \[
-    f^*\bigl(f_*(\sh{F}(n))\bigr)\longrightarrow\sh{F}(n)
-  \]
-  é sobrejetivo.
+\item[{\rm(i)}] Os $R^qf_*(\mathcal F)$ são
+$\mathcal O_Y$-Módulos coerentes.
+\item[{\rm(ii)}] Existe um inteiro $N$ tal que, para $n\geq N$, se tem
+$R^qf_*(\mathcal F(n))=0$ para todo $q>0$.
+\item[{\rm(iii)}] Existe um inteiro $N$ tal que, para $n\geq N$,
+o homomorfismo canônico
+$f^*(f_*(\mathcal F(n)))\longrightarrow\mathcal F(n)$
+é sobrejetivo.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Observemos primeiro que, se o teorema for verdadeiro depois de substituir $\sh{L}$ por $\sh{L}^{\otimes d}$, onde $d>0$, então será verdadeiro na sua forma original.
-Com efeito, escrevendo
-\[
-  \sh{F}(n)
-  =\bigl(\sh{F}\otimes\sh{L}^{\otimes r}\bigr)
-   \otimes\sh{L}^{\otimes hd},
-   \qquad h>0,\quad 0\leq r<d,
-\]
-A hipótese dá, para cada $r$, um inteiro $N_r$ tal que (ii) e (iii) valem para $\sh{F}\otimes\sh{L}^{\otimes r}$ sempre que $h\geq N_r$.
-Tomando para $N$ o maior dos inteiros $dN_r$, as afirmações (ii) e (iii) valem, portanto, para $n\geq N$.
-
-Podemos, portanto, supor que $\sh{L}$ é muito amplo relativamente a $f$ \sref[II]{II.4.6.11}.
-Existe então uma imersão aberta dominante sobre $Y$
-\[
-  i:X\longrightarrow P,
-  \qquad P=\Proj(\sh{S}),
-\]
-onde $\sh{S}$ é uma $\sh{O}_Y$-álgebra quase-coerente graduada em graus positivos, $\sh{S}_1$ é de tipo finito e gera $\sh{S}$, e $\sh{L}$ é isomorfo a $i^*(\sh{O}_P(1))$ \sref[II]{II.4.4.7}.
-Como $f$ é próprio, $i$ também é próprio \sref[II]{II.5.4.4} e, portanto, é um isomorfismo $X\simto P$.
-Assim, ficamos reduzidos ao caso $X=\Proj(\sh{S})$ e $\sh{L}=\sh{O}_X(1)$.
-O teorema é então consequência da seguinte proposição.
+Notemos primeiro que, se o teorema é verdadeiro quando nele se substitui
+$\mathcal L$ por $\mathcal L^{\otimes d}$ $(d>0)$, é verdadeiro sob sua
+forma inicial. Com efeito, pode-se então escrever
+$\mathcal F(n)
+=(\mathcal F\otimes\mathcal L^{\otimes r})
+\otimes\mathcal L^{\otimes hd}$
+com um $h>0$ e $0\leq r<d$, e, por hipótese, para cada $r$ há
+um inteiro $N_r$ tal que, para $h\geq N_r$, as propriedades (ii) e (iii)
+valem para o $\mathcal O_X$-Módulo
+$\mathcal F\otimes\mathcal L^{\otimes r}$; tomando-se como $N$ o maior
+dos $dN_r$, (ii) e (iii) valerão para $n\geq N$. Pode-se, portanto,
+supor $\mathcal L$ \emph{muito amplo} relativamente a $f$ (\textbf{II}, 4.6.11);
+existe, por conseguinte, uma $Y$-imersão aberta dominante
+$i:X\to P$, em que $P=\operatorname{Proj}(\mathcal S)$, em que $\mathcal S$ é
+uma $\mathcal O_Y$-Álgebra quase-coerente graduada de graus positivos, na
+qual $\mathcal S_1$ é de tipo finito e gera $\mathcal S$; além
+disso, $\mathcal L$ é isomorfo a $i^*(\mathcal O_P(1))$ (\textbf{II}, 4.4.7).
+Mas, como $f$ é próprio, o mesmo vale para $i$ (\textbf{II}, 5.4.4), logo
+$i$ é um \emph{isomorfismo} $X\xrightarrow{\sim}P$. Pode-se, portanto, limitar-se ao
+caso em que $X=\operatorname{Proj}(\mathcal S)$ e
+$\mathcal L=\mathcal O_X(1)$. O teorema (2.2.1) é então consequência da
 \end{proof}
 
 \begin{proposition}[2.2.2]
-\label{III.2.2.2}
-Seja $A$ um anel noetheriano e seja $S$ uma $A$-álgebra graduada em graus positivos tal que o $A$-módulo $S_1$ possui um sistema de $r+1$ geradores e gera a álgebra $S$.
-Ponhamos $X=\Proj(S)$.
-Para todo $\sh{O}_X$-módulo coerente $\sh{F}$:
+\label{III.2.2.2-fr}
+Sejam $A$ um anel noetheriano, $S$ uma $A$-álgebra graduada de graus
+positivos, na qual $S_1$ é um $A$-módulo com um sistema de $r+1$
+geradores, e que gera a álgebra $S$. Seja
+$X=\operatorname{Proj}(S)$. Para todo $\mathcal O_X$-Módulo coerente
+$\mathcal F$:
 \begin{enumerate}
-  \item[{\rm(i) }] os $A$-módulos $\HH^q(X,\sh{F})$ são do tipo finito;
-  \item[{\rm(ii) }] $\HH^q(X,\sh{F})=0$ para $q>r$;
-  \item[{\rm(iii) }] existe um inteiro $N$ tal que, para $n\geq N$,
-  \[
-    \HH^q(X,\sh{F}(n))=0
-    \qquad\text{para todo }q>0;
-  \]
-  \item[{\rm(iv) }] existe um inteiro $N$ tal que, para $n\geq N$, $\sh{F}(n)$ é gerado por suas seções sobre $X$.
+\item[{\rm(i)}] Os $A$-módulos $H^q(X,\mathcal F)$ são de tipo finito.
+\item[{\rm(ii)}] Tem-se $H^q(X,\mathcal F)=0$ para $q>r$.
+\item[{\rm(iii)}] Existe um inteiro $N$ tal que, para $n\geq N$, se tem
+$H^q(X,\mathcal F(n))=0$ para todo $q>0$.
+\item[{\rm(iv)}] Existe um inteiro $N$ tal que, para $n\geq N$,
+$\mathcal F(n)$ é gerado por suas seções sobre $X$.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-Primeiro vamos mostrar como \sref{III.2.2.2} implica \sref{III.2.2.1}.
-No caso particular $X=\Proj(\sh{S})$ reduzido anteriormente \sref{III.2.2.1}, $Y$ é quase compacto.
-Pode, portanto, ser recoberto por um número finito de abertos afins $U_\alpha$, de anéis noetherianos, tais que a restrição de $\sh{S}_1$ a cada $U_\alpha$ seja gerada por um número finito de seções sobre $U_\alpha$.
-Uma vez conhecida \sref{III.2.2.2}, basta tomar, nas partes (ii) e (iii) de \sref{III.2.2.1}, o maior dos inteiros correspondentes aos $U_\alpha$, tendo em conta \sref{III.1.4.11} e \sref[II]{II.3.4.7}.
+Mostremos primeiro como (2.2.2) implica (2.2.1): em (2.2.1)
+(reduzido ao caso particular $X=\operatorname{Proj}(\mathcal S)$ considerado
+acima), $Y$ é quase-compacto, logo pode ser coberto por um número
+finito de abertos afins, de anéis noetherianos, tais que a restrição de
+$\mathcal S_1$ a cada um desses abertos $U_\alpha$ seja gerada por um
+número finito de seções de $\mathcal S_1$ sobre $U_\alpha$. Se se
+supõe (2.2.2) demonstrado, bastará então tomar como $N$ nas
+partes (ii) e (iii) de (2.2.1) o maior dos inteiros análogos
+correspondentes aos $U_\alpha$ (levando-se em conta (1.4.11) e
+(\textbf{II}, 3.4.7)).
 
-Para provar \sref{III.2.2.2}, observemos que $X$ se identifica com um subesquema fechado de $P=\bb{P}_A^r$ \sref[II]{II.3.6.2}.
-Além disso, se $j:X\to P$ é a injeção canônica, então $j_*(\sh{F})$ é um $\sh{O}_P$-módulo coerente e
-\[
-  j_*(\sh{F}(n))=(j_*\sh{F})(n)
-\]
-por \sref[II]{II.3.4.5} e \sref[II]{II.3.5.2}.
-Por força de (G, II, Corolário do Teorema~4.9.1), ficamos, portanto, reduzidos a provar \sref{III.2.2.2} no caso particular
-\[
-  X=\bb{P}_A^r,
-  \qquad S=A[T_0,\ldots,T_r].
-\]
-
+Para provar (2.2.2), observemos que $X$ se identifica com um subesquema
+fechado de $P=\mathbf P_A^r$ (\textbf{II}, 3.6.2); além disso, se $j:X\to P$ é
+a injeção canônica, $j_*(\mathcal F)$ é um
+$\mathcal O_P$-Módulo coerente e tem-se
+$j_*(\mathcal F(n))=(j_*(\mathcal F))(n)$ (\textbf{II}, 3.4.5 e 3.5.2).
+Levando-se em conta (G, \textbf{II}, cor. do teorema 4.9.1), fica-se, portanto, reduzido a provar
+(2.2.2) no caso particular em que
+$X=\mathbf P_A^r$ e $S=A[T_0,\ldots,T_r]$.
+Como $X$ é coberto pelos abertos
 \oldpage[III]{101}
+afins $D_+(T_i)$ em número
+$r+1$, (ii) resulta de (1.4.12). Notemos, por outro lado, que (iv) já foi
+demonstrado (\textbf{II}, 2.7.9).
 
-Como $X$ é coberto pelos $r+1$ abertos afins $D_+(T_i)$, a afirmação (ii) deduz-se de \sref{III.1.4.12}.
-A afirmação (iv) já foi demonstrada em \sref[II]{II.2.7.9}.
+Vamos provar simultaneamente (i) e (iii). Notemos que essas asserções
+são verdadeiras para $\mathcal F=\mathcal O_X(m)$
+(\hyperref[III.2.1.13-fr]{2.1.13}); são, portanto, também verdadeiras quando
+$\mathcal F$ é soma direta de um número finito de
+$\mathcal O_X$-Módulos da forma $\mathcal O_X(m_j)$. Por outro lado,
+(i) e (iii) são trivialmente verdadeiras para $q>r$ em virtude de (ii). Vamos
+proceder por \emph{indução descendente} em $q$. Sabe-se que
+$\mathcal F$ é isomorfo a um quociente de uma soma direta $\mathcal E$
+de um número finito de feixes $\mathcal O_X(m_j)$ (\textbf{II}, 2.7.10);
+em outras palavras, tem-se uma sequência exata
+\[
+0\longrightarrow\mathcal R\longrightarrow\mathcal E
+\longrightarrow\mathcal F\longrightarrow0,
+\]
+em que $\mathcal R$ é coerente (\textbf{0}\textsubscript{I}, 5.3.3) e
+$\mathcal E$ verifica (i) e (iii). Como $\mathcal F(n)$ é um funtor
+exato em $\mathcal F$, tem-se também a sequência exata
+\[
+0\longrightarrow\mathcal R(n)\longrightarrow\mathcal E(n)
+\longrightarrow\mathcal F(n)\longrightarrow0
+\]
+para todo $n\in\mathbb Z$. Deduz-se daí a sequência exata de cohomologia
+\[
+H^{q-1}(X,\mathcal E(n))\longrightarrow
+H^{q-1}(X,\mathcal F(n))\longrightarrow
+H^q(X,\mathcal R(n)).
+\]
 
-Agora vamos demonstrar simultaneamente (i) e (iii).
-Eles valem para $\sh{F}=\sh{O}_X(m)$ por \sref{III.2.1.13} e, portanto, também quando $\sh{F}$ é a soma direta de um número finito de $\sh{O}_X$-módulos da forma $\sh{O}_X(m_j)$.
-São trivialmente verdadeiras para $q>r$ por (ii).
-Procedemos por indução descendente sobre $q$.
-
-O feixe $\sh{F}$ é isomorfo a um quociente de uma soma direta $\sh{E}$ de um número finito de feixes $\sh{O}_X(m_j)$ \sref[II]{II.2.7.10}.
-Existe, portanto, uma sequência exata
-\[
-  0\longrightarrow\sh{R}\longrightarrow\sh{E}
-   \longrightarrow\sh{F}\longrightarrow0,
-\]
-onde $\sh{R}$ é coerente \sref[0]{0.5.3.3} e $\sh{E}$ satisfaz (i) e (iii).
-Como a mudança de grau é exata, para todo $n\in\bb{Z}$ temos também uma sequência exata
-\[
-  0\longrightarrow\sh{R}(n)\longrightarrow\sh{E}(n)
-   \longrightarrow\sh{F}(n)\longrightarrow0,
-\]
-e, portanto, uma sequência exata de cohomologia
-\[
-  \HH^{q-1}(X,\sh{E}(n))
-  \longrightarrow\HH^{q-1}(X,\sh{F}(n))
-  \longrightarrow\HH^q(X,\sh{R}(n)).
-\]
-Como $\sh{E}(n)$ é uma soma direta de feixes $\sh{O}_X(n+m_j)$ \sref[II]{II.2.5.14}, o módulo $\HH^{q-1}(X,\sh{E}(n))$ é do tipo finito.
-Analogamente, o módulo $\HH^q(X,\sh{R}(n))$ é do tipo finito pela hipótese de indução.
-Como $A$ é noetheriano, deduz-se que $\HH^{q-1}(X,\sh{F}(n))$ é do tipo finito, o que demonstra (i).
-
-Pela hipótese de indução podemos escolher $N$ de modo que $\HH^q(X,\sh{R}(n))=0$ para $n\geq N$.
-Podemos também escolher $N$ para que $\HH^{q-1}(X,\sh{E}(n))=0$ para $n\geq N$, já que $\sh{E}$ satisfaz (iii).
-A sequência exata de cohomologia dá então
-\[
-  \HH^{q-1}(X,\sh{F}(n))=0
-  \qquad(n\geq N),
-\]
-o que conclui a demonstração.
+Como $\mathcal E(n)$ é soma direta dos $\mathcal O_X(n+m_j)$
+(\textbf{II}, 2.5.14), $H^{q-1}(X,\mathcal E(n))$ é de tipo finito, e o mesmo vale
+para $H^q(X,\mathcal R(n))$ pela hipótese de indução; como
+$A$ é noetheriano, conclui-se que
+$H^{q-1}(X,\mathcal F(n))$ é de tipo finito para todo $n\in\mathbb Z$, e,
+em particular, para $n=0$. Por outro lado, pela hipótese de indução,
+existe um inteiro $N$ tal que, para $n\geq N$, se tem
+$H^q(X,\mathcal R(n))=0$; ademais, pode-se supor também $N$ escolhido
+de modo que $H^{q-1}(X,\mathcal E(n))=0$ para $n\geq N$, pois $\mathcal E$
+verifica (iii); conclui-se daí que
+$H^{q-1}(X,\mathcal F(n))=0$ para $n\geq N$, o que conclui a
+demonstração.
 \end{proof}
 
 \begin{corollary}[2.2.3]
-\label{III.2.2.3}
-Sob as hipóteses de \sref{III.2.2.1}, seja
+\label{III.2.2.3-fr}
+Sob as hipóteses de \textup{(\hyperref[III.2.2.1-fr]{2.2.1})}, seja
+$\mathcal F\to\mathcal G\to\mathcal H$ uma sequência exata de
+$\mathcal O_X$-Módulos coerentes. Existe então um inteiro $N$ tal que,
+para $n\geq N$, a sequência
 \[
-  \sh{F}\longrightarrow\sh{G}\longrightarrow\sh{H}
-\]
-uma sequência exata de $\sh{O}_X$-módulos coerentes.
-Existe um inteiro $N$ tal que, para $n\geq N$, a sequência
-\[
-  f_*(\sh{F}(n))
-  \longrightarrow f_*(\sh{G}(n))
-  \longrightarrow f_*(\sh{H}(n))
+f_*(\mathcal F(n))\longrightarrow f_*(\mathcal G(n))
+\longrightarrow f_*(\mathcal H(n))
 \]
 é exata.
 \end{corollary}
 
 \begin{proof}
-Sejam $\sh{F}'$, $\sh{G}'$ e $\sh{G}''$, respectivamente, o núcleo, a imagem e o conúcleo de $\sh{F}\to\sh{G}$.
-Então $\sh{G}'$ é o núcleo e $\sh{G}''$ a imagem de $\sh{G}\to\sh{H}$; seja $\sh{H}''$ o conúcleo deste último homomorfismo.
-Todos estes $\sh{O}_X$-módulos são coerentes \sref[0]{0.5.3.4}.
-Como a mudança de grau é exata, basta provar que, para $n$ suficientemente grande, cada uma das sequências
+Sejam $\mathcal F'$, $\mathcal G'$, $\mathcal G''$ o núcleo, a imagem e
+o conúcleo de $\mathcal F\to\mathcal G$; $\mathcal G'$ é o núcleo e
+$\mathcal G''$ a imagem de $\mathcal G\to\mathcal H$, seja $\mathcal H''$
+o conúcleo desse homomorfismo; todos esses $\mathcal O_X$-Módulos são
+coerentes (\textbf{0}\textsubscript{I}, 5.3.4). Como $\mathcal F(n)$ é um
+funtor exato em $\mathcal F$, basta provar que, para $n$ suficientemente
+grande, cada uma das sequências
 \begin{align*}
-  0&\longrightarrow f_*(\sh{F}'(n))
-    \longrightarrow f_*(\sh{F}(n))
-    \longrightarrow f_*(\sh{G}'(n))
-    \longrightarrow0,\\
-  0&\longrightarrow f_*(\sh{G}'(n))
-    \longrightarrow f_*(\sh{G}(n))
-    \longrightarrow f_*(\sh{G}''(n))
-    \longrightarrow0,\\
-  0&\longrightarrow f_*(\sh{G}''(n))
-    \longrightarrow f_*(\sh{H}(n))
-    \longrightarrow f_*(\sh{H}''(n))
-    \longrightarrow0
+0&\longrightarrow f_*(\mathcal F'(n))
+\longrightarrow f_*(\mathcal F(n))
+\longrightarrow f_*(\mathcal G'(n))\longrightarrow0\\
+0&\longrightarrow f_*(\mathcal G'(n))
+\longrightarrow f_*(\mathcal G(n))
+\longrightarrow f_*(\mathcal G''(n))\longrightarrow0\\
+0&\longrightarrow f_*(\mathcal G''(n))
+\longrightarrow f_*(\mathcal H(n))
+\longrightarrow f_*(\mathcal H''(n))\longrightarrow0
 \end{align*}
-é exata.
-Consequentemente, podemos supor que
+é exata; por conseguinte, pode-se supor que
+$0\to\mathcal F\to\mathcal G\to\mathcal H\to0$ é exata. Tem-se então
+a sequência exata de cohomologia
 \[
-  0\longrightarrow\sh{F}\longrightarrow\sh{G}
-   \longrightarrow\sh{H}\longrightarrow0
+0\longrightarrow f_*(\mathcal F(n))
+\longrightarrow f_*(\mathcal G(n))
+\longrightarrow f_*(\mathcal H(n))
+\longrightarrow R^1f_*(\mathcal F(n))\longrightarrow\ldots
 \]
-é exata.
-A sequência de cohomologia é então
-\[
-  0\longrightarrow f_*(\sh{F}(n))
-  \longrightarrow f_*(\sh{G}(n))
-  \longrightarrow f_*(\sh{H}(n))
-  \longrightarrow \RR^1f_*(\sh{F}(n))
-  \longrightarrow\cdots,
-\]
-e a conclusão deduz-se de \sref{III.2.2.1}, (ii).
+e a conclusão resulta de (\hyperref[III.2.2.1-fr]{2.2.1}, (ii)).
 \end{proof}
 
-\oldpage[III]{102}
-
 \begin{corollary}[2.2.4]
-\label{III.2.2.4}
-Seja $Y$ um pré-esquema noetheriano, seja $f:X\to Y$ um morfismo de tipo finito e seja $\sh{L}$ um $\sh{O}_X$-módulo invertível amplo em relação a $f$.
-Para todo $\sh{O}_X$-módulo $\sh{F}$, ponhamos
+\label{III.2.2.4-fr}
+Sejam $Y$ um pré-esquema noetheriano, $f:X\to Y$ um morfismo de tipo finito,
+$\mathcal L$ um $\mathcal O_X$-Módulo invertível amplo relativamente a $f$; para
+todo $\mathcal O_X$-Módulo $\mathcal F$, põe-se
+$\mathcal F(n)=\mathcal F\otimes_{\mathcal O_X}\mathcal L^{\otimes n}$
+(para $n\in\mathbb Z$). Seja
+$\mathcal F\to\mathcal G\to\mathcal H$ uma sequência exata de
+$\mathcal O_X$-Módulos coerentes,
+\oldpage[III]{102}
+tal que o suporte de
+$\operatorname{Im}(\mathcal F\to\mathcal G)$ seja próprio sobre $Y$ \textup{(\textbf{II}, 5.4.10)}. Existe então
+um inteiro $N$ tal que, para $n\geq N$, a sequência
 \[
-  \sh{F}(n)=\sh{F}\otimes_{\sh{O}_X}\sh{L}^{\otimes n}
-  \qquad(n\in\bb{Z}).
-\]
-Seja
-\[
-  \sh{F}\longrightarrow\sh{G}\longrightarrow\sh{H}
-\]
-uma sequência exata de $\sh{O}_X$-módulos coerentes tal que os suportes de $\sh{F}$ e $\sh{H}$ sejam próprios sobre $Y$ \sref[II]{II.5.4.10}.
-Então há um inteiro $N$ tal que, para $n\geq N$, a sequência
-\[
-  f_*(\sh{F}(n))
-  \longrightarrow f_*(\sh{G}(n))
-  \longrightarrow f_*(\sh{H}(n))
+f_*(\mathcal F(n))\longrightarrow f_*(\mathcal G(n))
+\longrightarrow f_*(\mathcal H(n))
 \]
 é exata.
 \end{corollary}
 
 \begin{proof}
-O raciocínio do início de \sref{III.2.2.1} mostra que, se o corolário for verdadeiro para $\sh{L}^{\otimes d}$, onde $d>0$, então será verdadeiro para $\sh{L}$.
-Podemos, portanto, supor que $\sh{L}$ é muito amplo em relação a $f$ \sref[II]{II.4.6.11}.
-Podemos então identificar $X$ com um subconjunto aberto de um $Y$-pré-esquema
+O mesmo raciocínio que no início de
+(\hyperref[III.2.2.1-fr]{2.2.1}) mostra que, se o corolário é verdadeiro
+para $\mathcal L^{\otimes d}$ $(d>0)$, também o é para $\mathcal L$;
+pode-se, portanto, limitar-se ao caso em que $\mathcal L$ é muito amplo relativamente a $f$
+(\textbf{II}, 4.6.11), e, por conseguinte, pode-se identificar $X$ com um aberto em um
+$Y$-esquema $Z=\operatorname{Proj}(\mathcal S)$, em que $\mathcal S$ é uma
+$\mathcal O_Y$-Álgebra quase-coerente graduada de graus positivos, na
+qual $\mathcal S_1$ é de tipo finito e gera $\mathcal S$, de
+modo que $\mathcal L=i^*(\mathcal O_Z(1))$, em que $i$ é a imersão
+canônica $X\to Z$ (\textbf{II}, 4.4.7). Ponhamos
+$\mathcal G_1=\operatorname{Im}(\mathcal F\to\mathcal G)
+=\operatorname{Ker}(\mathcal G\to\mathcal H)$, que é coerente. Como se tem a
+sequência exata
+$0\to\mathcal G_1(n)\to\mathcal G(n)\to\mathcal H(n)$ e o funtor
+$f_*$ é exato à esquerda, a sequência
+$0\to f_*(\mathcal G_1(n))\to f_*(\mathcal G(n))\to f_*(\mathcal H(n))$ é
+exata para todo $n$, e basta, portanto, mostrar que, para $n$ suficientemente grande,
+a sequência $f_*(\mathcal F(n))\to f_*(\mathcal G_1(n))\to0$ é exata. Em outras
+palavras, pode-se limitar-se ao caso em que $\mathcal H=0$ e em que o suporte de
+$\mathcal G$ é próprio sobre $Y$, logo \emph{fechado em $Z$} (\textbf{II}, 5.4.10);
+$\mathcal G'=i_*(\mathcal G)$ é, por conseguinte, um $\mathcal O_Z$-Módulo coerente tal
+que $\mathcal G'|X=\mathcal G$. Sabe-se (I, 9.4.3) que existe um
+$\mathcal O_Z$-Módulo coerente $\mathcal F'$ tal que
+$\mathcal F'|X=\mathcal F$. Além disso, como $X$ é aberto em $Z$ e
+$\operatorname{Supp}(\mathcal G)\subset X$ é fechado em $Z$, é imediato que
+se define um homomorfismo sobrejetivo $u':\mathcal F'\to\mathcal G'$ de
+feixes tal que $u'|X$ seja o homomorfismo sobrejetivo dado
+$u:\mathcal F\to\mathcal G$, tomando-se $u'|U=0$ para todo aberto $U$ de $Z$
+que não encontra $\operatorname{Supp}(\mathcal G)$ e $u'|U=u|U$ para todo
+aberto $U\subset X$. Sendo assim, vê-se, como no início da demonstração de
+(2.2.2), que se pode limitar ao caso em que $Y$ é afim, e trata-se, portanto, de
+mostrar que, para $n$ suficientemente grande, o homomorfismo
+$\Gamma(u):\Gamma(X,\mathcal F(n))\to\Gamma(X,\mathcal G(n))$ é sobrejetivo. Ora,
+tem-se o diagrama comutativo
 \[
-  Z=\Proj(\sh{S}),
+\xymatrix@C=35mm@R=12mm{
+\Gamma(Z,\mathcal F'(n)) \ar[r]^{\Gamma(u')} \ar[d]_v &
+\Gamma(Z,\mathcal G'(n)) \ar[d]^w \\
+\Gamma(X,\mathcal F(n)) \ar[r]_{\Gamma(u)} & \Gamma(X,\mathcal G(n))
+}
 \]
-onde $\sh{S}$ é uma $\sh{O}_Y$-álgebra quase-coerente graduada em graus positivos, $\sh{S}_1$ é de tipo finito e gera $\sh{S}$, e
-\[
-  \sh{L}=i^*(\sh{O}_Z(1)),
-\]
-sendo $i:X\to Z$ a imersão canônica \sref[II]{II.4.4.7}.
-
-Agora $\Supp(\sh{G})$ é fechado em $X$ e está contido em
-\[
-  \Supp(\sh{F})\cup\Supp(\sh{H});
-\]
-portanto, é próprio sobre $Y$.
-Consequentemente, os suportes de $\sh{F}$, $\sh{G}$ e $\sh{H}$ são fechados em $Z$ \sref[II]{II.5.4.10}.
-Assim,
-\[
-  \sh{F}'=i_*(\sh{F}),\qquad
-  \sh{G}'=i_*(\sh{G}),\qquad
-  \sh{H}'=i_*(\sh{H})
-\]
-são $\sh{O}_Z$-módulos coerentes, e a sequência
-\[
-  \sh{F}'\longrightarrow\sh{G}'\longrightarrow\sh{H}'
-\]
-é exata.
-Se $g:Z\to Y$ é o morfismo estrutural, então $f=g\circ i$, e claramente
-\[
-  \sh{F}'(n)=i_*(\sh{F}(n)),
-\]
-com identidades análogas para $\sh{G}'$ e $\sh{H}'$.
-A conclusão deduz-se aplicando \sref{III.2.2.3} a $\sh{F}'$, $\sh{G}'$ e $\sh{H}'$.
+em que $v$ e $w$ são os homomorfismos de restrição. A definição de
+$\mathcal G'$ mostra, além disso, que $w$ é \emph{bijetivo}; ademais, em
+virtude de (2.2.3), $\Gamma(u')$ é \emph{sobrejetivo} para $n$ suficientemente grande, logo
+o mesmo vale para $\Gamma(u)$.
 \end{proof}
 
 \begin{env}[2.2.5]
-\label{III.2.2.5}
-\emph{Observações.}
+\label{III.2.2.5-fr}
+\emph{Observações.} ---
+(i) A asserção (i) de (\hyperref[III.2.2.1-fr]{2.2.1}) ainda é verdadeira
+quando se supõe apenas que $Y$ é \emph{localmente noetheriano}; com
+efeito, a propriedade é evidentemente local em $Y$; por outro lado, as
+hipóteses de (\hyperref[III.2.2.1-fr]{2.2.1}) implicam que, para todo
+aberto $U\subset Y$, a restrição de $f$ a $f^{-1}(U)$ é um morfismo
+projetivo $f^{-1}(U)\to U$ (\textbf{II}, 5.5.5, (iii)) e
+$\mathcal L|f^{-1}(U)$ é amplo relativamente a esse morfismo (\textbf{II}, 4.6.4).
 
-(i) A afirmação (i) de \sref{III.2.2.1} continua sendo verdadeira se se supõe apenas que $Y$ é \emph{localmente noetheriano}.
-Com efeito, a propriedade é manifestamente local sobre $Y$.
-Além disso, as hipóteses de \sref{III.2.2.1} implicam que, para todo subconjunto aberto $U\subset Y$, a restrição de $f$ a $f^{-1}(U)$ é um morfismo projetivo
-\[
-  f^{-1}(U)\longrightarrow U
-\]
-\sref[II]{II.5.5.5}[iii], e $\sh{L}|_{f^{-1}(U)}$ é amplo para este morfismo \sref[II]{II.4.6.4}.
-
-(ii) A afirmação (iii) de \sref{III.2.2.1} continua válida, como vimos, se se supõe apenas que $X$ é um esquema quase compacto, ou um pré-esquema cujo espaço subjacente é noetheriano, e que $f:X\to Y$ é quase compacto \sref[II]{II.4.6.8}.
-É interessante observar, no entanto, que mesmo quando $Y$ é o \emph{espectro de um corpo} $K$ e $f$ é \emph{quase-projetivo}, a afirmação (ii) de \sref{III.2.2.1} pode deixar de se cumprir.
-
-Por exemplo, seja
-\[
-  X'=\Spec(K[T_0,\ldots,T_r])
-\]
-e seja $X$ a união dos subconjuntos abertos afins $D(T_i)$ de $X'$, para $0\leq i\leq r$.
-Como a imersão $X\to X'$ é quase compacta, o morfismo estrutural $f:X\to Y$ é quase afim \sref[II]{II.5.1.10} e, portanto, $\sh{O}_X$ é muito amplo em relação a $f$ \sref[II]{II.5.1.6}.
-Mas
-\[
-  \Gamma(X,\sh{O}_X)
-  =\bigcap_{i=0}^r(K[T_0,\ldots,T_r])_{T_i}
-  =K[T_0,\ldots,T_r]
-\]
-por \sref[I]{I.8.2.1.1}.
-Deduz-se de \sref{III.1.4.3.1} e \sref{III.1.1.3.5} que
-\[
-  \HH^r(X,\sh{O}_X^{\otimes n})
-  =\HH^r(X,\sh{O}_X)
-  =A\neq0
-\]
-para todo $n$.
+(ii) A asserção (iii) de (\hyperref[III.2.2.1-fr]{2.2.1}) ainda é
+válida, como se viu, quando se supõe apenas que $X$ é um
+esquema quase-compacto ou um pré-esquema cujo espaço subjacente é
+noetheriano, e $f:X\to Y$ um morfismo quase-compacto (\textbf{II}, 4.6.8). Mas é
+preciso notar que, mesmo quando se supõe que $Y$ é o \emph{espectro de um
+corpo} $K$ e que $f$ é \emph{quase-projetivo}, a asserção (ii) de
+(\hyperref[III.2.2.1-fr]{2.2.1}) não é mais necessariamente verificada. Por
+exemplo, seja $X'=\operatorname{Spec}(K[T_0,\ldots,T_r])$ e seja $X$ a
+reunião dos abertos afins $D(T_i)$ de $X'$ $(0\leq i\leq r)$; como
+a imersão $X\to X'$ é quase-compacta, o morfismo estrutural
+$f:X\to Y$ é quase-afim (\textbf{II}, 5.1.10), logo $\mathcal O_X$ é muito
+amplo relativamente a $f$ (\textbf{II}, 5.1.6). Mas o anel
+$\Gamma(X,\mathcal O_X)$ se identifica com a interseção dos anéis de
+frações $(K[T_0,\ldots,T_r])_{T_i}$ para $0\leq i\leq r$
+(\textbf{I}, 8.2.1.1), isto é, com $K[T_0,\ldots,T_r]$. Por conseguinte, resulta
+das fórmulas (1.4.3.1) e (1.1.3.5) que se tem
+$H^r(X,\mathcal O_X^{\otimes n})=H^r(X,\mathcal O_X)\neq0$ para todo
+$n$.
+(iii) Sob as hipóteses de (2.2.4) relativas a $X$, $Y$, $f$ e $\mathcal L$,
+é imediato que, se $\mathcal H$ é um $\mathcal O_X$-Módulo coerente cujo
+suporte é \emph{próprio sobre $Y$}, um raciocínio análogo ao de
+(2.2.4) mostra que existe um inteiro $N$ tal que, para $n\geq N$, se tem
+$\mathrm R^if_*(\mathcal H(n))=0$ para todo $i>0$. Conclui-se daí, pela sequência
+exata de cohomologia, que, se $u:\mathcal F\to\mathcal G$ é um homomorfismo
+de $\mathcal O_X$-Módulos coerentes tal que $\operatorname{Ker}(u)$ e
+$\operatorname{Coker}(u)$ têm seus suportes \emph{próprios sobre $Y$}, então
+existe $N$ tal que, para $n\geq N$, o homomorfismo correspondente
+$\mathrm R^if_*(\mathcal F(n))\to\mathrm R^if_*(\mathcal G(n))$ é
+\emph{bijetivo} para todo $i>0$.
 \end{env}
 
-
-\subsection{Aplicação a feixes graduados de álgebras e de módulos}
-\label{subsection:III.2.3}
+\subsection{Aplicação aos feixes graduados de álgebras e de módulos}
+\label{subsection:III.2.3-fr}
 
 \begin{theorem}[2.3.1]
-\label{III.2.3.1}
-Seja $Y$ um pré-esquema noetheriano, seja $\sh{S}$ uma $\sh{O}_Y$-álgebra quase-coerente de tipo finito, graduada em graus positivos, seja
+\label{III.2.3.1-fr}
+Sejam $Y$ um pré-esquema noetheriano, $\mathcal S$ uma
+$\mathcal O_Y$-Álgebra graduada de graus positivos, quase-coerente e de
+tipo finito, $X=\operatorname{Proj}(\mathcal S)$,
+$q:X\to Y$ o morfismo estrutural, $\mathcal M$ um $\mathcal S$-Módulo
+graduado quase-coerente que verifica a condição \textup{\textbf{(TF)}}. Existe então
+um inteiro $N$ tal que, para $n\geq N$, o homomorfismo canônico
+\textup{(\textbf{II}, 8.14.5.1)}
 \[
-  X=\Proj(\sh{S}),
-\]
-e seja $q:X\to Y$ o morfismo estrutural.
-Seja $\sh{M}$ um $\sh{S}$-módulo graduado quase-coerente que satisfaça a condição \textbf{(TF) }.
-Existe então um inteiro $N$ tal que, para $n\geq N$, o homomorfismo canônico \sref[II]{II.8.14.5.1}
-\[
-  \alpha_n:\sh{M}_n
-  \longrightarrow q_*\bigl(\shProj_0(\sh{M}(n))\bigr)
-  =q_*\bigl((\shProj(\sh{M}))_n\bigr)
+\alpha_n:\mathcal M_n\longrightarrow
+q_*(\shProj_0(\mathcal M(n)))
+=q_*((\shProj(\mathcal M))_n)
 \]
 \oldpage[III]{103}
-é bijetivo.
-Em outras palavras, o homomorfismo canônico
+é bijetivo. Em outras palavras, o homomorfismo canônico
 \[
-  \alpha:\sh{M}\longrightarrow\bbGamma_*(\shProj(\sh{M}))
+\alpha:\mathcal M\longrightarrow\bbGamma_*(\shProj(\mathcal M))
 \]
-é um \textbf{(TN) }-isomorfismo.
+é um \textup{\textbf{(TN)}}-isomorfismo.
 \end{theorem}
 
 \begin{proof}
-Podemos restringir-nos ao caso em que $\sh{M}$ é um $\sh{S}$-módulo de tipo finito \sref[II]{II.3.4.2}.
-Como $Y$ é quase compacto, existe um inteiro $d>0$ tal que $\sh{S}^{(d)}$ é gerada pelo $\sh{O}_Y$-módulo quase-coerente $\sh{S}_d$, que é do tipo finito \sref[II]{II.3.1.10} e, portanto, coerente porque $Y$ é noetheriano.
-Agora, $\sh{M}$ é a soma direta dos $\sh{M}^{(d,k)}$, para $0\leq k<d$, e cada $\sh{M}^{(d,k)}$ é um $\sh{S}^{(d)}$-módulo quase-coerente de tipo finito, por \sref[II]{II.2.1.6}[iii].
-Como a questão é local sobre $Y$, basta manifestamente demonstrar que cada homomorfismo canônico
-\[
-  \alpha:\sh{M}^{(d,k)}
-  \longrightarrow
-  \bbGamma_*\bigl((\shProj(\sh{M}))^{(d,k)}\bigr)
-\]
-é um \textbf{(TN) }-isomorfismo.
-Tendo em conta \sref[II]{II.8.14.13}, e em particular o diagrama \sref[II]{II.8.14.13.4}, ficamos assim reduzidos a demonstrar o teorema quando $\sh{S}$ é gerada por $\sh{S}_1$ e $\sh{S}_1$ é um $\sh{O}_Y$-módulo coerente.
+Pode-se limitar ao caso em que $\mathcal M$ é um $\mathcal S$-Módulo de
+tipo finito (\textbf{II}, 3.4.2).
 
-Como $Y$ é noetheriano, o raciocínio usado no início da demonstração de \sref{III.2.2.2} mostra que podemos reduzir-nos ao caso
+Como $Y$ é quase-compacto, existe um inteiro
+$d>0$ tal que $\mathcal S^{(d)}$ seja gerada pelo
+$\mathcal O_Y$-Módulo quase-coerente $\mathcal S_d$, sendo este último de
+tipo finito (\textbf{II}, 3.1.10), logo coerente, pois $Y$ é noetheriano.
+Observemos agora que $\mathcal M$ é soma direta dos
+$\mathcal M^{(d,k)}$ para $0\leq k<d$ e que cada um dos
+$\mathcal M^{(d,k)}$ é um $\mathcal S^{(d)}$-Módulo quase-coerente de
+tipo finito, como resulta de (\textbf{II}, 2.1.6, (iii)), sendo a questão
+local em $Y$. Ora, basta evidentemente provar que cada um dos
+homomorfismos canônicos
 \[
-  Y=\Spec(A),\qquad
-  \sh{S}=\widetilde{S},\qquad
-  \sh{M}=\widetilde{M},
+\alpha:\mathcal M^{(d,k)}
+\longrightarrow\bbGamma_*((\shProj(\mathcal M))^{(d,k)})
 \]
-onde $A$ é um anel noetheriano, $S_1$ é um $A$-módulo de tipo finito e $M$ é um $S$-módulo graduado de tipo finito.
-Vamos mostrar que basta então provar o teorema para $M=S$.
-Com efeito, no caso geral existe uma sequência exata
+é um \textbf{(TN)}-isomorfismo. Levando-se em conta (\textbf{II}, 8.14.13) (e,
+em particular, o diagrama (8.14.13.4)), vê-se que se fica reduzido a provar o
+teorema quando $\mathcal S$ é gerada por $\mathcal S_1$ e
+$\mathcal S_1$ é um $\mathcal O_Y$-Módulo coerente.
+Como $Y$ é noetheriano, o mesmo raciocínio que no início de
+(\hyperref[III.2.2.2-fr]{2.2.2}) mostra que se pode limitar ao caso em que
+$Y=\operatorname{Spec}(A)$, $\mathcal S=\widetilde S$,
+$\mathcal M=\widetilde M$, sendo $A$ um anel noetheriano, $S_1$ um
+$A$-módulo de tipo finito e $M$ um $S$-módulo graduado de tipo finito.
+Mostremos que basta então provar o teorema quando $M=S$. Com efeito,
+no caso geral, tem-se uma sequência exata
 \[
-  L'\longrightarrow L\longrightarrow M\longrightarrow0,
+L'\longrightarrow L\longrightarrow M\longrightarrow0,
 \]
-onde $L$ e $L'$ são somas diretas de módulos graduados da forma $S(m)$.
-Se o resultado vale para $M=S$, também vale para $M=S(m)$ e, portanto, para $L$ e $L'$.
-Consideremos o diagrama comutativo
+em que $L$ e $L'$ são somas diretas de módulos graduados da forma
+$S(m)$. Se o resultado é verdadeiro para $M=S$, também o é para $M=S(m)$,
+logo para $L$ e $L'$. Consideremos então o diagrama comutativo
 \[
-  \xymatrix{
-    \widetilde{L'_n}\ar[r]\ar[d]_{\alpha_n} &
-    \widetilde{L_n}\ar[r]\ar[d]^{\alpha_n} &
-    \widetilde{M_n}\ar[r]\ar[d]^{\alpha_n} &
-    0\\
-    q_*(\widetilde{L'}(n))\ar[r] &
-    q_*(\widetilde{L}(n))\ar[r] &
-    q_*(\widetilde{M}(n))\ar[r] &
-    0 .
-  }
+\xymatrix{
+\widetilde{L}'_n\ar[r]\ar[d]_{\alpha_n} &
+\widetilde{L}_n\ar[r]\ar[d]_{\alpha_n} &
+\widetilde{M}_n\ar[r]\ar[d]_{\alpha_n} & 0\\
+q_*(\widetilde {L'}(n))\ar[r] &
+q_*(\widetilde L(n))\ar[r] &
+q_*(\widetilde M(n))\ar[r] & 0
+}
 \]
-\oldpage[III]{104}
-A segunda fila é exata por \sref{III.2.2.3} quando $n$ é suficientemente grande.
-O mesmo acontece com a primeira fila e, como as duas flechas verticais à esquerda são isomorfismos, também é a terceira.
 
-Resta, então, provar o teorema para $M=S$.
-Suponhamos que, em primeiro lugar,
-\[
-  S=A[T_0,\ldots,T_r],
-\]
-onde os $T_i$ são indeterminadas.
-Neste caso, a afirmação é precisamente \sref{III.2.1.11}[ii].
-No caso geral, $S$ identifica-se com um quociente de um anel
-\[
-  S'=A[T_0,\ldots,T_r]
-\]
-por um ideal graduado, de modo que $X$ é um subesquema fechado de
-\[
-  X'=\bb{P}_A^r
-\]
-\sref[II]{II.2.9.2}.
-Se $j:X\to X'$ é a injeção canônica, então $j_*(\widetilde{S}(n))$ é o $\sh{O}_{X'}$-módulo
-\[
-  (\shProj(\widetilde{S}))(n),
-\]
-onde $S$ é considerado como $S'$-módulo graduado; isso se deduz imediatamente de \sref[II]{II.2.8.7}.
-Como $j_*(\widetilde{S}(n))$ é um $\sh{O}_{X'}$-módulo que satisfaz \textbf{(TF) }, o homomorfismo canônico
-\[
-  \alpha_n:S_n\longrightarrow
-  \Gamma\bigl(X',j_*(\widetilde{S}(n))\bigr)
-\]
-é bijetivo para todo $n$ suficientemente grande, pelo caso polinomial que acabamos de demonstrar.
-Isso conclui a demonstração, já que
-\[
-  \Gamma\bigl(X',j_*(\widetilde{S}(n))\bigr)
-  =\Gamma(X,\widetilde{S}(n)).
-\]
+A segunda linha é exata em virtude de
+(\hyperref[III.2.2.3-fr]{2.2.3}), desde que $n$ seja suficientemente grande; como o
+mesmo vale para a primeira e as duas setas verticais da esquerda
+são isomorfismos, o mesmo vale para a terceira.
+
+Sendo assim, para provar o teorema quando $M=S$, suponhamos primeiro que
+$S=A[T_0,\ldots,T_r]$ ($T_i$ indeterminadas); nesse caso, nossa asserção
+nada mais é que (\hyperref[III.2.1.11-fr]{2.1.11}, (ii)). No caso
+geral, $S$ se identifica com um quociente de um anel
+$S'=A[T_0,\ldots,T_r]$ por um ideal graduado, logo $X$ com um subesquema
+fechado de $X'=\mathbf P_A^r$ (\textbf{II}, 2.9.2). Se $j$ é a injeção canônica
+$X\to X'$, $j_*(\widetilde S(n))$ nada mais é que o
+$\mathcal O_{X'}$-Módulo $(\shProj(\widetilde S))(n)$ em que $S$ é considerado
+como um $S'$-módulo graduado; isso resulta, com efeito, imediatamente de
+(\textbf{II}, 2.8.7). Como $j_*(\widetilde S(n))$ é um
+$\mathcal O_{X'}$-Módulo que verifica \textbf{(TF)}, o homomorfismo canônico
+$\alpha_n:S_n\to\Gamma(X',j_*(\widetilde S(n)))$ é bijetivo para $n$
+suficientemente grande, em virtude do que precede; isso conclui a demonstração,
+pois
+$\Gamma(X',j_*(\widetilde S(n)))=\Gamma(X,\widetilde S(n))$.
 \end{proof}
 
+\oldpage[III]{104}
 \begin{corollary}[2.3.2]
-\label{III.2.3.2}
-Sob as hipóteses de \sref{III.2.3.1}, seja
+\label{III.2.3.2-fr}
+Sob as hipóteses de \textup{(\hyperref[III.2.3.1-fr]{2.3.1})}, seja
 \[
-  \sh{S}_X=\bigoplus_{n\in\bb{Z}}\sh{O}_X(n),
+\mathcal S_X=\bigoplus_{n\in\mathbb Z}\mathcal O_X(n),
 \]
-e seja $\sh{F}$ um $\sh{S}_X$-módulo graduado quase-coerente de tipo finito.
-Então $\bbGamma_*(\sh{F})$ satisfaz a condição \textbf{(TF) }.
+e seja $\mathcal F$ um $\mathcal S_X$-Módulo graduado quase-coerente de
+tipo finito. Então $\bbGamma_*(\mathcal F)$ verifica a condição
+\textup{\textbf{(TF)}}.
 \end{corollary}
 
 \begin{proof}
-Na demonstração de \sref{III.2.3.1} vimos que $X$, que é isomorfo a $\Proj(\sh{S}^{(d)})$ \sref[II]{II.3.1.8}, é de tipo finito sobre $Y$ \sref[II]{II.3.4.1}.
-Deduz-se de \sref[II]{II.8.14.9} que $\sh{F}$ é isomorfo a um $\sh{S}_X$-módulo graduado da forma $\shProj(\sh{M})$, onde $\sh{M}$ é um $\sh{S}$-módulo graduado quase-coerente do tipo finito.
-Por \sref{III.2.3.1}, $\bbGamma_*(\sh{F})$ é \textbf{(TN) }-isomorfo a $\sh{M}$ e, portanto, satisfaz \textbf{(TF) }.
+Viu-se na demonstração de
+(\hyperref[III.2.3.1-fr]{2.3.1}) que $X$, que é isomorfo a
+$\operatorname{Proj}(\mathcal S^{(d)})$ (\textbf{II}, 3.1.8), é de tipo finito sobre
+$Y$ (\textbf{II}, 3.4.1). Resulta então de (\textbf{II}, 8.14.9) que $\mathcal F$ é
+isomorfo a um $\mathcal S_X$-Módulo graduado da forma
+$\shProj(\mathcal M)$, em que $\mathcal M$ é um $\mathcal S$-Módulo graduado
+quase-coerente de tipo finito. Em virtude de
+(\hyperref[III.2.3.1-fr]{2.3.1}), $\bbGamma_*(\mathcal F)$ é
+\textbf{(TN)}-isomorfo a $\mathcal M$, e, por conseguinte, verifica
+\textbf{(TF)}.
 \end{proof}
 
 \begin{env}[2.3.3]
-\label{III.2.3.3}
-\emph{Escolio.}
-Seja $Y$ um pré-esquema noetheriano, seja $\sh{S}$ uma $\sh{O}_Y$-álgebra graduada que satisfaz as hipóteses de \sref{III.2.3.1}, e seja $X=\Proj(\sh{S})$.
-Seja $\cat{K}_{\sh{S}}$ a categoria abeliana dos $\sh{S}$-módulos graduados quase-coerentes que satisfazem \textbf{(TF) }, e seja $\cat{K}'_{\sh{S}}$ a subcategoria de $\cat{K}_{\sh{S}}$ formada pelos $\sh{S}$-módulos que satisfazem \textbf{(TN) }.
-Por último, seja $\cat{K}_X$ a categoria dos $\sh{S}_X$-módulos graduados quase-coerentes $\sh{F}$ de tipo finito; como $\sh{S}_X$ é periódica \sref[II]{II.8.14.4} e \sref[II]{II.8.14.12}, isto equivale a exigir que os $\sh{F}_i$ sejam $\sh{O}_X$-módulos coerentes.
-
-Por \sref[II]{II.8.14.8}, \sref[II]{II.8.14.10} e \sref{III.2.3.2}, os funtores
+\label{III.2.3.3-fr}
+\emph{Escólio.} --- Sejam $Y$ um pré-esquema noetheriano, $\mathcal S$ uma
+$\mathcal O_Y$-Álgebra graduada que verifica as condições de
+(\hyperref[III.2.3.1-fr]{2.3.1}) e $X=\operatorname{Proj}(\mathcal S)$.
+Sejam $\boldsymbol{K}_{\mathcal S}$ a categoria abeliana dos $\mathcal S$-Módulos
+graduados quase-coerentes que verificam \textbf{(TF)}, $\boldsymbol{K}'_{\mathcal S}$ a
+subcategoria de $\boldsymbol{K}_{\mathcal S}$ formada pelos $\mathcal S$-Módulos
+que verificam \textbf{(TN)}; enfim, seja $\boldsymbol{K}_X$ a categoria dos
+$\mathcal S_X$-Módulos graduados quase-coerentes de tipo finito $\mathcal F$
+(o que equivale a dizer, uma vez que $\mathcal S_X$ é periódica
+(\textbf{II}, 8.14.4 e 8.14.12), que os $\mathcal F_i$ são
+$\mathcal O_X$-Módulos coerentes). Então os funtores
 \[
-  \sh{M}\longmapsto\shProj(\sh{M}),
-  \qquad
-  \sh{F}\longmapsto\bbGamma_*(\sh{F})
+\mathcal M\leadsto\shProj(\mathcal M)
+\quad\text{em }\boldsymbol{K}_{\mathcal S}
+\quad\text{e}\quad
+\mathcal F\leadsto\bbGamma_*(\mathcal F)
+\quad\text{em }\boldsymbol{K}_X
 \]
-definem uma equivalência (T, I, 1.2) entre a categoria quociente
-\[
-  \cat{K}_{\sh{S}}/\cat{K}'_{\sh{S}}
-\]
-(T, I, 1.11) e a categoria $\cat{K}_X$.
-Quando $\sh{S}$ é gerada por $\sh{S}_1$, a categoria $\cat{K}_X$ pode ser substituída pela categoria dos $\sh{O}_X$-módulos coerentes \sref[II]{II.8.14.12}.
+definem, em virtude de (\textbf{II}, 8.14.8 e 8.14.10) e
+(\hyperref[III.2.3.2-fr]{2.3.2}), \emph{uma equivalência} (T, I, 1.2) \emph{da
+categoria quociente} $\boldsymbol{K}_{\mathcal S}/\boldsymbol{K}'_{\mathcal S}$ (T, I, 1.11) \emph{com a
+categoria} $\boldsymbol{K}_X$. Quando $\mathcal S$ é gerada por $\mathcal S_1$,
+pode-se substituir $\boldsymbol{K}_X$ pela categoria dos $\mathcal O_X$-Módulos
+coerentes (\textbf{II}, 8.14.12).
 \end{env}
 
 \begin{proposition}[2.3.4]
-\label{III.2.3.4}
+\label{III.2.3.4-fr}
 Seja $Y$ um pré-esquema noetheriano.
-
-(i) Seja $\sh{S}$ uma $\sh{O}_Y$-álgebra quase-coerente de tipo finito, graduada em graus positivos.
-Ponhamos
+\begin{enumerate}
+\item[{\rm(i)}] Seja $\mathcal S$ uma $\mathcal O_Y$-Álgebra graduada de
+graus positivos, quase-coerente de tipo finito. Sejam
+$X=\operatorname{Proj}(\mathcal S)$, e
 \[
-  X=\Proj(\sh{S}),\qquad
-  \sh{S}_X=\shProj(\sh{S})
-  =\bigoplus_{n\in\bb{Z}}\sh{O}_X(n).
+\mathcal S_X=\shProj(\mathcal S)
+=\bigoplus_{n\in\mathbb Z}\mathcal O_X(n).
 \]
-Então $\sh{S}_X$ é uma $\sh{O}_X$-álgebra graduada quase-coerente periódica \sref[II]{II.8.14.12}, suas componentes homogêneas
+Então $\mathcal S_X$ é uma $\mathcal O_X$-Álgebra graduada periódica
+\textup{(\textbf{II}, 8.14.12)} cujas componentes homogêneas
+$(\mathcal S_X)_n=\mathcal O_X(n)$ são $\mathcal O_X$-Módulos
+coerentes, e, se $d>0$ é um período de $\mathcal S_X$,
+$(\mathcal S_X)_d=\mathcal O_X(d)$ é um $\mathcal O_X$-Módulo
+invertível $Y$-amplo. Além disso, o homomorfismo canônico
 \[
-  (\sh{S}_X)_n=\sh{O}_X(n)
+\alpha:\mathcal S\longrightarrow\bbGamma_*(\mathcal S_X)
 \]
-são $\sh{O}_X$-módulos coerentes e, se $d>0$ é um período de $\sh{S}_X$, então
-\[
-  (\sh{S}_X)_d=\sh{O}_X(d)
-\]
-é $Y$-amplo como $\sh{O}_X$-módulo invertível.
-Além disso, o homomorfismo canônico
-\[
-  \alpha:\sh{S}\longrightarrow\bbGamma_*(\sh{S}_X)
-\]
-é um \textbf{(TN) }-isomorfismo.
-
-(ii) Reciprocamente, seja $q:X\to Y$ um morfismo projetivo e seja $\sh{S}'$ uma $\sh{O}_X$-álgebra graduada cujas componentes homogêneas $\sh{S}'_n$, para $n\in\bb{Z}$, são $\sh{O}_X$-módulos coerentes.
-Suponhamos que $\sh{S}'$ tenha um período $d>0$ tal que $\sh{S}'_d$ seja um $\sh{O}_X$-módulo invertível amplo para $q$.
+é um \textup{\textbf{(TN)}}-isomorfismo.
+\item[{\rm(ii)}] Reciprocamente, seja $q:X\to Y$ um morfismo projetivo, e
+seja $\mathcal S'$ uma $\mathcal O_X$-Álgebra graduada, cujas componentes
+homogêneas $\mathcal S'_n$ $(n\in\mathbb Z)$ são
+$\mathcal O_X$-Módulos coerentes, e que admite um período $d>0$ tal que
+$\mathcal S'_d$ seja um $\mathcal O_X$-Módulo invertível amplo relativamente a $q$.
 Então
 \[
-  \sh{S}=\bigoplus_{n\geq0}q_*(\sh{S}'_n)
+\mathcal S=\bigoplus_{n\geq0}q_*(\mathcal S'_n)
 \]
-é uma $\sh{O}_Y$-álgebra quase-coerente de tipo finito, graduada em graus positivos, e existe um $Y$-isomorfismo
+é uma $\mathcal O_Y$-Álgebra graduada de graus positivos quase-coerente
+e de tipo finito, e existe um $Y$-isomorfismo
 \[
-  r:X\simto\Proj(\sh{S})
+r:X\xrightarrow{\sim}\operatorname{Proj}(\mathcal S)
 \]
-tal que $r^*(\shProj(\sh{S}))$ é isomorfo a $\sh{S}'$ como $\sh{O}_X$-álgebra graduada.
+tal que $r^*(\shProj(\mathcal S))$ seja isomorfa (como
+$\mathcal O_X$-Álgebra graduada) a $\mathcal S'$.
+\end{enumerate}
 \end{proposition}
 
 \begin{proof}
-(i) Quase todas as afirmações já foram demonstradas; a última é um caso particular de \sref{III.2.3.2}.
-A periodicidade de $\sh{S}_X$ foi demonstrada em \sref[II]{II.8.14.14}, e a afirmação de que existe um período $d>0$ para o qual $\sh{O}_X(d)$ é invertível e $Y$-amplo é precisamente \sref[II]{II.4.6.18}.
-Finalmente, para $0\leq k<d$, $(\sh{S}_X)^{(d,k)}$ é um $(\sh{S}_X)^{(d)}$-módulo de tipo finito \sref[II]{II.8.14.14}.
-Deduz-se que cada $(\sh{S}_X)_n$ é um $\sh{O}_X$-módulo quase-coerente de tipo finito \sref[II]{II.2.1.6}[ii]; como $\sh{O}_X$ é coerente, cada $(\sh{S}_X)_n$ também o é.
+(i) Todas as asserções já foram praticamente demonstradas, não sendo a
+última senão um caso particular de
+(\hyperref[III.2.3.1-fr]{2.3.1}). O fato de $\mathcal S_X$ ser
+periódica foi visto em (\textbf{II}, 8.14.14), e o fato de haver um período
+$d>0$ tal que $\mathcal O_X(d)$ seja invertível e $Y$-amplo nada mais é
+que (\textbf{II}, 4.6.18). Enfim, para $0\leq k<d$,
+$(\mathcal S_X)^{(d,k)}$ é um $(\mathcal S_X)^{(d)}$-Módulo de tipo finito
+(\textbf{II}, 8.14.14), logo cada um dos $(\mathcal S_X)_n$ é um
+$\mathcal O_X$-Módulo quase-coerente de tipo finito em virtude de
+(\textbf{II}, 2.1.6, (ii)), sendo a questão local; como $\mathcal O_X$ é
+coerente, o mesmo vale para os $(\mathcal S_X)_n$.
 
-(ii) Substituindo o período $d$ por um de seus múltiplos, podemos supor que
+(ii) Substituindo-se, se necessário, o período $d$ por um de seus múltiplos, pode-se
+supor que $\mathcal L=\mathcal S'_d$ é um $\mathcal O_X$-Módulo
+\emph{muito amplo} relativamente a $q$ (\textbf{II}, 4.6.11). Tem-se, além disso,
 \[
-  \sh{L}=\sh{S}'_d
+\mathcal S'^{(d)}=\bigoplus_{n\in\mathbb Z}\mathcal L^{\otimes n}
+\quad\text{por hipótese, logo}\quad
+\mathcal S^{(d)}=\bigoplus_{n\geq0}q_*(\mathcal L^{\otimes n})~;
 \]
-é muito amplo em relação a $q$ \sref[II]{II.4.6.11}.
-Por hipótese,
-\[
-  \sh{S}'^{(d)}
-  =\bigoplus_{n\in\bb{Z}}\sh{L}^{\otimes n},
-\]
-e, portanto,
-\[
-  \sh{S}^{(d)}
-  =\bigoplus_{n\geq0}q_*(\sh{L}^{\otimes n}).
-\]
-Por \sref[II]{II.3.1.8} e \sref[II]{II.3.2.9}, existe um $Y$-isomorfismo
-\[
-  s:X'=\Proj(\sh{S})\simto
-  X''=\Proj(\sh{S}^{(d)})
-\]
-tal que
+sabe-se (\textbf{II}, 3.1.8 e 3.2.9) que há um $Y$-isomorfismo $s$ de
+$X'=\operatorname{Proj}(\mathcal S)$ sobre
+$X''=\operatorname{Proj}(\mathcal S^{(d)})$ tal que
 \oldpage[III]{105}
 \[
-  s^*(\sh{O}_{X''}(n))=\sh{O}_{X'}(nd)
+s^*(\mathcal O_{X''}(n))=\mathcal O_{X'}(nd).
 \]
-para todo $n$ \sref[II]{II.3.5.2}.
-Assim, estabeleceremos a existência de um $Y$-isomorfismo $X\simto X'$ demonstrando a seguinte afirmação.
+Estabelecer-se-á, portanto, a existência de um $Y$-isomorfismo $X\xrightarrow{\sim}X'$
+se se prova a
 
-\begin{env}[2.3.4.1]
-\label{III.2.3.4.1}
-Seja $Y$ um pré-esquema noetheriano, seja $q:X\to Y$ um morfismo projetivo e seja $\sh{L}$ um $\sh{O}_X$-módulo invertível muito amplo para $q$.
-Então
-\[
-  \sh{S}=\bigoplus_{n\geq0}q_*(\sh{L}^{\otimes n})
-\]
-é uma $\sh{O}_Y$-álgebra graduada quase-coerente de tipo finito tal que
-\[
-  \sh{S}_n=\sh{S}_1^n
-\]
-para todo $n$ suficientemente grande, e existe um $Y$-isomorfismo
-\[
-  r:X\simto P=\Proj(\sh{S})
-\]
-tal que
-\[
-  \sh{L}=r^*(\sh{O}_P(1)).
-\]
-\end{env}
+\begin{proposition}[2.3.4.1]
+\label{III.2.3.4.1-fr}
+Sejam $Y$ um pré-esquema noetheriano, $q:X\to Y$ um morfismo projetivo,
+$\mathcal L$ um $\mathcal O_X$-Módulo invertível muito amplo relativamente a $q$.
+Então $\mathcal S=\bigoplus_{n\geq0}q_*(\mathcal L^{\otimes n})$ é uma
+$\mathcal O_Y$-Álgebra graduada quase-coerente de tipo finito, tal que
+$\mathcal S_n=\mathcal S_1^n$ para $n$ suficientemente grande, e existe um
+$Y$-isomorfismo $r:X\xrightarrow{\sim}P=\operatorname{Proj}(\mathcal S)$
+tal que $\mathcal L=r^*(\mathcal O_P(1))$.
+\end{proposition}
 
-Como $q$ é projetivo, deduz-se de \sref[II]{II.5.4.4} e \sref[II]{II.4.4.7} que existe um $Y$-isomorfismo
+Como $q$ é um morfismo projetivo, resulta de (\textbf{II}, 5.4.4 e 4.4.7)
+que existe um $Y$-isomorfismo
+$r':X\xrightarrow{\sim}P'=\operatorname{Proj}(\mathcal T)$, em que
+$\mathcal T$ é uma $\mathcal O_Y$-Álgebra quase-coerente tal que
+$\mathcal T_1$ seja um $\mathcal O_Y$-Módulo de tipo finito e gere $\mathcal T$, e tem-se
+$\mathcal L=r'^*(\mathcal O_{P'}(1))$. Tem-se então
 \[
-  r':X\simto P'=\Proj(\sh{T}),
+\mathcal S=\bigoplus_{n\geq0}q'_*(\mathcal O_{P'}(n)),
 \]
-onde $\sh{T}$ é uma $\sh{O}_Y$-álgebra quase-coerente, $\sh{T}_1$ é de tipo finito e gera $\sh{T}$, e
+em que $q':P'\to Y$ é o morfismo
+estrutural, e resulta de (\hyperref[III.2.3.1-fr]{2.3.1}) que, para $n$ suficientemente grande, o homomorfismo canônico
+$\alpha_n:\mathcal T_n\to\mathcal S_n=q_*(\mathcal L^{\otimes n})$ é
+\emph{bijetivo}; como $\mathcal T_n=\mathcal T_1^n$, tem-se
+\emph{a fortiori} $\mathcal S_n=\mathcal S_1^n$ desde que $n$ seja suficientemente
+grande. Além disso, como o homomorfismo canônico
+$\alpha:\mathcal T\to\mathcal S$ de $\mathcal O_Y$-Álgebras graduadas é
+um \textbf{(TN)}-isomorfismo,
+\phantomsection\label{III.2.3.5.1-fr}
 \[
-  \sh{L}=r'^*(\sh{O}_{P'}(1)).
+\Phi=\operatorname{Proj}(\alpha):
+\operatorname{Proj}(\mathcal S)\longrightarrow
+\operatorname{Proj}(\mathcal T)
 \]
-Se $q':P'\to Y$ é o morfismo estrutural, então
+é um isomorfismo (\textbf{II}, 3.6.1) e tem-se
+$\Phi_*(\widetilde{\mathcal S}(n))=(\mathcal S(n))\supertilde_{[\alpha]}$ (\textbf{II}, 3.5.2); mas, como
+os $\mathcal T$-Módulos graduados $(\mathcal S(n))_{[\alpha]}$ e $\mathcal T(n)$ são \textbf{(TN)}-isomorfos, tem-se
 \[
-  \sh{S}=\bigoplus_{n\geq0}q'_*(\sh{O}_{P'}(n)).
+\Phi_*(\mathcal O_P(n))=\mathcal O_{P'}(n)
 \]
-Por \sref{III.2.3.1}, o homomorfismo canônico
-\[
-  \alpha_n:\sh{T}_n\longrightarrow
-  \sh{S}_n=q'_*(\sh{O}_{P'}(n))
-\]
-é bijetivo para todo $n$ suficientemente grande.
-Como $\sh{T}_n=\sh{T}_1^n$, deduz-se \emph{a fortiori} que $\sh{S}_n=\sh{S}_1^n$ para todo $n$ suficientemente grande.
+para todo $n$ (\textbf{II}, 3.4.2); para concluir a prova de
+(\hyperref[III.2.3.4.1-fr]{2.3.4.1}), resta mostrar que $\mathcal S$
+é uma $\mathcal O_Y$-Álgebra de tipo finito; ora, os
+$\mathcal S_n=q'_*(\mathcal O_{P'}(n))$ são
+$\mathcal O_Y$-Módulos \emph{coerentes} em virtude de
+(\hyperref[III.2.2.1-fr]{2.2.1}) e, como
+$\mathcal S_1^n=\mathcal S_n$ para $n\geq n_0$, $\mathcal S$ é
+gerada por $\bigoplus_{i\leq n_0}\mathcal S_i$, que é coerente,
+daí nossa asserção (\textbf{I}, 9.6.2).
 
-O homomorfismo canônico $\alpha:\sh{T}\to\sh{S}$ de $\sh{O}_Y$-álgebras graduadas é um \textbf{(TN) }-isomorfismo.
-Consequentemente,
-\phantomsection\label{III.2.3.5.1}
+Voltemos à demonstração de
+(\hyperref[III.2.3.4-fr]{2.3.4}), cujas notações retomamos.
+Demonstramos a existência de um $Y$-isomorfismo $r'':X\xrightarrow{\sim}X''$
+tal que $r''_*(\mathcal L^{\otimes n})=\mathcal O_{X''}(n)$ para todo
+$n\in\mathbb Z$; designaremos por $q''$ o morfismo estrutural
+$X''\to Y$. Notemos agora que $\mathcal S'$ é soma direta dos
+$\mathcal S'^{(d)}$-Módulos graduados $\mathcal S'^{(d,k)}$; cada um destes
+é um $\mathcal S'^{(d)}$-Módulo quase-coerente de tipo finito, em
+virtude da periodicidade de $\mathcal S'$ e da hipótese de que os
+$\mathcal S'_n$ são $\mathcal O_X$-Módulos de tipo finito
+(\textbf{II}, 8.14.12). Ponhamos
+$\mathcal F^{(k)}=r''_*(\mathcal S'^{(d,k)})$, de modo que os
+$\mathcal F^{(k)}$ sejam $\mathcal S_{X''}$-Módulos graduados
+quase-coerentes de tipo finito; por conseguinte (\textbf{II}, 8.14.8), o homomorfismo
+canônico
 \[
-  \Phi=\Proj(\alpha):\Proj(\sh{S})\longrightarrow\Proj(\sh{T})
+\beta:\shProj(\bbGamma_*(\mathcal F^{(k)}))
+\longrightarrow\mathcal F^{(k)}
 \]
-é um isomorfismo \sref[II]{II.3.6.1}.
-Além disso, \sref[II]{II.3.5.2} e o fato de que os $\sh{T}$-módulos graduados obtidos de $\sh{S}(n)$ por restrição de escalares são \textbf{(TN) }-isomorfos a $\sh{T}(n)$ dão
+é um isomorfismo de $\mathcal S_{X''}$-Módulos. Mas tem-se
+$q''_*((\mathcal F^{(k)})_n)=q_*((\mathcal S'^{(d,k)})_n)$ e, para
+$n\geq0$, esse último $\mathcal O_Y$-Módulo é, por definição, igual a
+$(\mathcal S^{(d,k)})_n$. Em outras palavras, a injeção canônica
+$\mathcal S^{(d,k)}\to\bbGamma_*(\mathcal F^{(k)})$ é um
+\textbf{(TN)}-isomorfismo, logo (\textbf{II}, 3.4.2) tem-se
 \[
-  \Phi_*(\sh{O}_P(n))=\sh{O}_{P'}(n)
+\shProj(\mathcal S^{(d,k)})
+=\shProj(\bbGamma_*(\mathcal F^{(k)})),
 \]
-para todo $n$ \sref[II]{II.3.4.2}.
-Só resta mostrar que $\sh{S}$ é de tipo finito sobre $\sh{O}_Y$.
-Os módulos
+e, por conseguinte,
+$r''{}^*(\shProj(\mathcal S^{(d,k)}))=\mathcal S'^{(d,k)}$.
+Resta observar que
 \[
-  \sh{S}_n=q'_*(\sh{O}_{P'}(n))
+\shProj(\mathcal S^{(d,k)})
+=s_*((\shProj(\mathcal S))^{(d,k)})
 \]
-são coerentes por \sref{III.2.2.1}; e, se $\sh{S}_n=\sh{S}_1^n$ para $n\geq n_0$, então $\sh{S}$ é gerada pelo módulo coerente
-\[
-  \bigoplus_{i\leq n_0}\sh{S}_i.
-\]
-Isto demonstra a afirmação \sref[I]{I.9.6.2}.
-
-Voltemos à demonstração de \sref{III.2.3.4}, mantendo a notação.
-Demonstramos que existe um $Y$-isomorfismo
-\[
-  r'':X\simto X''
-\]
-tal que
-\[
-  r''_*(\sh{L}^{\otimes n})=\sh{O}_{X''}(n)
-\]
-para todo $n\in\bb{Z}$.
-Seja $q'':X''\to Y$ o morfismo estrutural.
-A álgebra $\sh{S}'$ é a soma direta dos $\sh{S}'^{(d)}$-módulos graduados $\sh{S}'^{(d,k)}$.
-Cada um deles é um $\sh{S}'^{(d)}$-módulo quase-coerente de tipo finito, pela periodicidade de $\sh{S}'$ e pela hipótese de que os $\sh{S}'_n$ são $\sh{O}_X$-módulos de tipo finito \sref[II]{II.8.14.12}.
-Ponhamos
-\[
-  \sh{F}^{(k)}=r''_*(\sh{S}'^{(d,k)}),
-\]
-de modo que os $\sh{F}^{(k)}$ são $\sh{S}_{X''}$-módulos graduados quase-coerentes de tipo finito.
-Por \sref[II]{II.8.14.8}, o homomorfismo canônico
-\[
-  \beta:\shProj\bigl(\bbGamma_*(\sh{F}^{(k)})\bigr)
-  \longrightarrow\sh{F}^{(k)}
-\]
-é um isomorfismo de $\sh{S}_{X''}$-módulos.
-Por outro lado,
-\[
-  q''_*\bigl((\sh{F}^{(k)})_n\bigr)
-  =q_*\bigl((\sh{S}'^{(d,k)})_n\bigr),
-\]
-e para $n\geq0$ o último $\sh{O}_Y$-módulo é, por definição, igual a $(\sh{S}^{(d,k)})_n$.
-Em outras palavras, a injeção canônica
-\[
-  \sh{S}^{(d,k)}
-  \longrightarrow\bbGamma_*(\sh{F}^{(k)})
-\]
-é um \textbf{(TN) }-isomorfismo.
-Portanto,
-\[
-  \shProj(\sh{S}^{(d,k)})
-  =\shProj\bigl(\bbGamma_*(\sh{F}^{(k)})\bigr),
-\]
-e, consequentemente,
-\[
-  r''{}^*\bigl(\shProj(\sh{S}^{(d,k)})\bigr)
-  \simeq\sh{S}'^{(d,k)}.
-\]
-Resta observar que, salvo isomorfismo canônico,
-\[
-  \shProj(\sh{S}^{(d,k)})
-  =s_*\bigl((\shProj(\sh{S}))^{(d,k)}\bigr)
-\]
-\sref[II]{II.8.14.13.1}; isto demonstra que $r^*(\shProj(\sh{S}))$ é isomorfo a $\sh{S}'$.
-
-Por fim, por \sref{III.2.3.2}, cada $\bbGamma_*(\sh{F}^{(k)})$ satisfaz a condição \textbf{(TF) } e, portanto, também a satisfaz cada $\sh{S}^{(d,k)}$.
-Além disso, os $\sh{S}_n=q_*(\sh{S}'_n)$ são coerentes por \sref{III.2.2.1}, porque os $\sh{S}'_n$ são coerentes.
-Deduz-se imediatamente que os $\sh{S}^{(d,k)}$ são $\sh{S}^{(d)}$-módulos de tipo finito.
-Como \sref{III.2.3.4.1} mostra que $\sh{S}^{(d)}$ é uma $\sh{O}_Y$-álgebra de tipo finito, $\sh{S}$ é também uma $\sh{O}_Y$-álgebra de tipo finito.
+a menos de um isomorfismo canônico (\textbf{II}, 8.14.13.1), para se ter demonstrado o isomorfismo de
+$r^*(\shProj(\mathcal S))$ e de $\mathcal S'$.
+Enfim, em virtude de (\hyperref[III.2.3.2-fr]{2.3.2}), cada um dos
+$\bbGamma_*(\mathcal F^{(k)})$ verifica a condição \textbf{(TF)}, logo o
+mesmo vale para cada um dos $\mathcal S^{(d,k)}$; além disso, como os $\mathcal S'_n$
+são coerentes, o mesmo vale para os $\mathcal S_n=q_*(\mathcal S'_n)$ por
+(\hyperref[III.2.2.1-fr]{2.2.1}), e conclui-se imediatamente que os $\mathcal S^{(d,k)}$ são
+$\mathcal S^{(d)}$-Módulos de tipo finito. Como se viu em
+(\hyperref[III.2.3.4.1-fr]{2.3.4.1}) que $\mathcal S^{(d)}$ é uma
+$\mathcal O_Y$-Álgebra de tipo finito, conclui-se de fato que $\mathcal S$ também é uma
+$\mathcal O_Y$-Álgebra de tipo finito.
 \end{proof}
 
 \oldpage[III]{106}
 \begin{proposition}[2.3.5]
-\label{III.2.3.5}
-Seja $Y$ um pré-esquema noetheriano integral, seja $X$ um pré-esquema integral e seja
-\[
-  f:X\longrightarrow Y
-\]
-um morfismo projetivo birracional.
-Existe então um ideal fracionário coerente
-\[
-  \sh{J}\subset\sh{R}(Y)
-\]
-\sref[II]{II.8.1.2} tal que $X$ é $Y$-isomorfo ao pré-esquema obtido por explosão de $\sh{J}$ \sref[II]{II.8.1.3}.
-Além disso, existe um subconjunto aberto $U$ de $Y$ tal que a restrição de $f$ a $f^{-1}(U)$ é um isomorfismo de $f^{-1}(U)$ sobre $U$ (cf. \ \textbf{I}, 6.5.5), e tal que $\sh{J}|U$ é invertível.
+\label{III.2.3.5-fr}
+Sejam $Y$ um pré-esquema íntegro noetheriano, $X$ um pré-esquema íntegro,
+$f:X\to Y$ um morfismo \textup{projetivo birracional}. Existe então um Ideal
+fracionário coerente $\mathcal J\subset\mathcal R(Y)$ \textup{(\textbf{II}, 8.1.2)} tal
+que $X$ seja $Y$-isomorfo ao pré-esquema obtido pela explosão de
+$\mathcal J$ \textup{(\textbf{II}, 8.1.3)}. Além disso, existe um aberto $U$ de $Y$ tal que
+a restrição de $f$ a $f^{-1}(U)$ seja um isomorfismo de $f^{-1}(U)$
+sobre $U$ \textup{(cf. \textbf{I}, 6.5.5)}, e $\mathcal J|U$ seja invertível.
 \end{proposition}
 
 \begin{proof}
-Existe um $\sh{O}_X$-módulo invertível $\sh{L}$ muito amplo para $f$ \sref[II]{II.4.4.2} e \sref[II]{II.5.3.2}.
-Aplicando \sref{III.2.3.4.1}, identificamos $X$ com $\Proj(\sh{S})$, onde
-\[
-  \sh{S}=\bigoplus_{n\geq0}f_*(\sh{L}^{\otimes n}).
-\]
-Os módulos $f_*(\sh{L}^{\otimes n})$ são sem torção sobre $\sh{O}_Y$ \sref[I]{I.7.4.5}.
-Assim, $\sh{S}$ identifica-se canonicamente com um sub-$\sh{O}_Y$-módulo de
-\[
-  \sh{S}\otimes_{\sh{O}_Y}\sh{R}(Y)
-\]
-\sref[I]{I.7.4.1}.
-O último é um feixe simples \sref[I]{I.7.3.6} e é, portanto, determinado por sua restrição a um subconjunto aberto não vazio.
-
-Escolhamos um subconjunto aberto não vazio $U'\subset U$ sobre o qual $\sh{L}|f^{-1}(U')$ seja isomorfo a $\sh{O}_X|f^{-1}(U')$ e, portanto, a $\sh{O}_Y|U'$.
-As restrições $f_*(\sh{L}^{\otimes n})|U'$ são então isomorfas a $\sh{O}_Y|U'$.
-Segue-se que
-\[
-  \sh{S}\otimes_{\sh{O}_Y}\sh{R}(Y)
-  \simeq\sh{R}(Y)[T],
-\]
-onde $T$ é uma indeterminada.
-Por \sref{III.2.3.4.1}, $\sh{S}$ é \textbf{(TN) }-isomorfa à sub-$\sh{O}_Y$-álgebra gerada pela imagem canônica de $f_*(\sh{L})$ nesta álgebra de polinômios.
-Sob a identificação mostrada, essa imagem é $\sh{J}\cdot T$, onde $\sh{J}$ é um sub-$\sh{O}_Y$-módulo coerente de $\sh{R}(Y)$ \sref{III.2.2.1}.
-Sua restrição a $U'$ é isomorfa a $\sh{O}_Y|U'$ e, reduzindo $U$ se necessário, $\sh{J}|U$ é invertível.
-Consequentemente,
-\[
-  \sh{S}\quad\text{é \textbf{(TN)}-isomorfa a}\quad
-  \bigoplus_{n\geq0}\sh{J}^n,
-\]
-o que conclui a demonstração.
+Como existe um $\mathcal O_X$-Módulo invertível $\mathcal L$ muito
+amplo relativamente a $f$ (\textbf{II}, 4.4.2 e 5.3.2), pode-se aplicar
+(\hyperref[III.2.3.4.1-fr]{2.3.4.1}), e vê-se que $X$ se identifica com
+$\operatorname{Proj}(\mathcal S)$, em que
+$\mathcal S=\bigoplus_{n\geq0}f_*(\mathcal L^{\otimes n})$. Sabe-se,
+além disso, que os $f_*(\mathcal L^{\otimes n})$ são
+$\mathcal O_Y$-Módulos sem torção (\textbf{I}, 7.4.5), logo o mesmo vale para o
+$\mathcal O_Y$-Módulo $\mathcal S$, e, por conseguinte, $\mathcal S$ se identifica
+canonicamente com um sub-$\mathcal O_Y$-Módulo de
+$\mathcal S\otimes_{\mathcal O_Y}\mathcal R(Y)$ (\textbf{I}, 7.4.1); este último
+é um feixe \emph{simples} (\textbf{I}, 7.3.6) que é conhecido quando se conhece
+sua restrição a um aberto não vazio, por exemplo a um aberto não vazio
+$U'\subset U$ tal que $\mathcal L|f^{-1}(U')$ seja isomorfo a
+$\mathcal O_X|f^{-1}(U')$. Como, por hipótese, os
+$f_*(\mathcal L^{\otimes n})|U'$ são então isomorfos a
+$\mathcal O_Y|U'$, vê-se que
+$\mathcal S\otimes_{\mathcal O_Y}\mathcal R(Y)$ é um
+$\mathcal R(Y)$-Módulo isomorfo a $\mathcal R(Y)[T]$, em que $T$ é uma
+indeterminada, e $\mathcal S$ é \textbf{(TN)}-isomorfa à
+sub-$\mathcal O_Y$-Álgebra gerada pela imagem canônica de
+$f_*(\mathcal L)$ em $\mathcal S\otimes_{\mathcal O_Y}\mathcal R(Y)$
+(\hyperref[III.2.3.4.1-fr]{2.3.4.1}); mas, se se identifica $\mathcal S\otimes_{\mathcal O_Y}\mathcal R(Y)$
+com $\mathcal R(Y)[T]$, a imagem de $f_*(\mathcal L)$ se identifica com
+$\mathcal J.T$, em que $\mathcal J$ é um sub-$\mathcal O_Y$-Módulo
+coerente (\hyperref[III.2.2.1-fr]{2.2.1}) de $\mathcal R(Y)$, cuja
+restrição a $U'$ é isomorfa a $\mathcal O_Y|U'$, e que, por conseguinte,
+é tal que $\mathcal J|U$ seja invertível. Vê-se então que $\mathcal S$
+é \textbf{(TN)}-isomorfa a $\bigoplus_{n\geq0}\mathcal J^n$, o que
+conclui a demonstração.
 \end{proof}
 
 \begin{corollary}[2.3.6]
-\label{III.2.3.6}
-Sob as hipóteses de \sref{III.2.3.5}, suponhamos ainda que, para todo sub-$\sh{O}_Y$-módulo coerente não nulo,
+\label{III.2.3.6-fr}
+Sob as hipóteses de \textup{(\hyperref[III.2.3.5-fr]{2.3.5})}, suponhamos,
+além disso, que, para todo sub-$\mathcal O_Y$-Módulo coerente
+$\mathcal J\neq0$ de $\mathcal R(Y)$, existe um
+$\mathcal O_Y$-Módulo invertível $\mathcal L$ tal que
 \[
-  \sh{J}\subset\sh{R}(Y)
+\Gamma(Y,\mathcal L\otimes_{\mathcal O_Y}
+\mathcal{H}om(\mathcal J,\mathcal O_Y))\neq0~;
 \]
-existe um $\sh{O}_Y$-módulo invertível $\sh{L}$ tal que
-\[
-  \Gamma\bigl(Y,\sh{L}\otimes_{\sh{O}_Y}
-  \shHom(\sh{J},\sh{O}_Y)\bigr)\neq0.
-\]
-Então, na declaração de \sref{III.2.3.5}, pode-se tomar $\sh{J}$ como um ideal de $\sh{O}_Y$.
-Esta condição adicional é sempre satisfeita se houver um $\sh{O}_Y$-módulo amplo.
+então, no enunciado de \textup{(\hyperref[III.2.3.5-fr]{2.3.5})}, pode-se supor
+que $\mathcal J$ é um Ideal de $\mathcal O_Y$. Essa condição
+suplementar é sempre verificada se existe um
+$\mathcal O_Y$-Módulo amplo.
 \end{corollary}
 
 \begin{proof}
-De fato, por \sref[0]{0.5.4.2},
+Com efeito, tem-se (\textbf{0}\textsubscript{I}, 5.4.2)
 \[
-  \sh{L}\otimes\shHom(\sh{J},\sh{O}_Y)
-  =\shHom\bigl(\sh{L}^{-1},\shHom(\sh{J},\sh{O}_Y)\bigr)
-  =\shHom(\sh{J}\otimes\sh{L}^{-1},\sh{O}_Y).
+\mathcal L\otimes\mathcal{H}om(\mathcal J,\mathcal O_Y)
+=\mathcal{H}om(\mathcal L^{-1},\mathcal{H}om(\mathcal J,\mathcal O_Y))
+=\mathcal{H}om(\mathcal J\otimes\mathcal L^{-1},\mathcal O_Y)~;
 \]
-A hipótese diz, portanto, que existe um homomorfismo não nulo
+a hipótese significa, portanto, que há um homomorfismo não nulo $u$ de
+$\mathcal J\otimes\mathcal L^{-1}$ em $\mathcal O_Y$. Como, para todo
+$y\in Y$, $(\mathcal J\otimes\mathcal L^{-1})_y$ se identifica com um
+sub-$\mathcal O_y$-Módulo do corpo de frações $(\mathcal R(Y))_y$ de
+$\mathcal O_y$ (\textbf{I}, 7.1.5), $u_y$ é necessariamente injetivo, logo $u$
+é um isomorfismo de $\mathcal J\otimes\mathcal L^{-1}$ sobre um Ideal
+$\mathcal J'$ de $\mathcal O_Y$. Mas, como
 \[
-  u:\sh{J}\otimes\sh{L}^{-1}\longrightarrow\sh{O}_Y.
+\operatorname{Proj}\left(\bigoplus_{n\geq0}\mathcal J^n\right)
+\quad\text{e}\quad
+\operatorname{Proj}\left(
+\bigoplus_{n\geq0}(\mathcal J\otimes\mathcal L^{-1})^n\right)
 \]
-Para todo $y\in Y$, o módulo $(\sh{J}\otimes\sh{L}^{-1})_y$ identifica-se com um sub-$\sh{O}_y$-módulo do corpo de frações $\sh{R}(Y)_y$ de $\sh{O}_y$ \sref[I]{I.7.1.5}.
-Assim, $u_y$ é necessariamente injetivo, e $u$ identifica $\sh{J}\otimes\sh{L}^{-1}$ com um ideal $\sh{J}'$ de $\sh{O}_Y$.
-Mas
-\[
-  \Proj\left(\bigoplus_{n\geq0}\sh{J}^n\right)
-  \quad\text{e}\quad
-  \Proj\left(\bigoplus_{n\geq0}
-  (\sh{J}\otimes\sh{L}^{-1})^n\right)
-\]
-são $Y$-isomorfos \sref[II]{II.3.1.8}; isto demonstra a primeira afirmação.
-
-Para a segunda, observe-se que
-\[
-  \sh{F}=\shHom_{\sh{O}_Y}(\sh{J},\sh{O}_Y)
-\]
-é coerente e não nulo, pois existe um subconjunto aberto $U$ de $Y$ sobre o qual $\sh{J}|U$ é invertível.
-Se $\sh{L}$ é um $\sh{O}_Y$-módulo amplo, existe um inteiro $n$ tal que
-\[
-  \sh{F}(n)=\sh{F}\otimes\sh{L}^{\otimes n}
-\]
-é gerado por suas seções sobre $Y$ \sref[II]{II.4.5.5}.
-\emph{A fortiori},
-\[
-  \Gamma(Y,\sh{F}(n))\neq0,
-\]
-o que demonstra a afirmação.
+são $Y$-isomorfos (\textbf{II}, 3.1.8), isso prova a primeira asserção do
+corolário. Para demonstrar a segunda, notemos que
+$\mathcal F=\mathcal{H}om_{\mathcal O_Y}(\mathcal J,\mathcal O_Y)$ é
+coerente e $\neq0$, pois existe um aberto $U$ de $Y$ tal que
+$\mathcal J|U$ seja invertível. Se $\mathcal L$ é um
+$\mathcal O_Y$-Módulo amplo, existe um inteiro $n$ tal que
+$\mathcal F(n)=\mathcal F\otimes\mathcal L^{\otimes n}$ seja gerado por
+suas seções sobre $Y$ (\textbf{II}, 4.5.5); \emph{a fortiori}, tem-se
+$\Gamma(Y,\mathcal F(n))\neq0$, daí a conclusão.
 \end{proof}
 
 \begin{corollary}[2.3.7]
-\label{III.2.3.7}
-Sejam $X$ e $Y$ esquemas integrais projetivos sobre um corpo $k$, e seja
-\[
-  f:X\longrightarrow Y
-\]
-um $k$-morfismo birracional.
-Então $X$ é $k$-isomorfo a um $Y$-esquema obtido por explosão de um subesquema fechado $Y'$ de $Y$, não necessariamente reduzido.
+\label{III.2.3.7-fr}
+Sejam $X$ e $Y$ dois esquemas íntegros, projetivos sobre um corpo $k$, e
+seja $f:X\to Y$ um $k$-morfismo birracional. Então $X$ é $k$-isomorfo
+a um $Y$-esquema obtido pela explosão de um subesquema fechado $Y'$
+(não necessariamente reduzido) de $Y$.
 \end{corollary}
 
-\begin{proof}
 \oldpage[III]{107}
-Com efeito, $f$ é projetivo \sref[II]{II.5.5.5}[v] e, como $Y$ é projetivo sobre $k$, satisfaz-se a condição adicional de \sref{III.2.3.6}.
-Basta, portanto, tomar o subesquema fechado $Y'$ de $Y$ definido pelo ideal coerente $\sh{J}$ de \sref{III.2.3.6}.
+\begin{proof}
+Com efeito, $f$ é projetivo (\textbf{II}, 5.5.5, (v)) e, como $Y$ é projetivo
+sobre $k$, a condição suplementar de
+(\hyperref[III.2.3.6-fr]{2.3.6}) é verificada; basta então
+considerar o subesquema fechado $Y'$ de $Y$ definido pelo Ideal coerente
+$\mathcal J$ do cor. (\hyperref[III.2.3.6-fr]{2.3.6}).
 \end{proof}
 
 \begin{env}[2.3.8]
-\label{III.2.3.8}
-\emph{Observação.}
-No Capítulo~IV, ao estudar a noção de divisor, veremos que, se no enunciado de \sref{III.2.3.5} se supõe que os anéis locais $\sh{O}_y$, para $y\in Y$, são fatoriais---como acontece, por exemplo, quando $Y$ é não singular---, então $X$ pode ser obtido de $Y$ por explosão de um subpré-esquema fechado $Y'$ de $Y$ cujo espaço subjacente está contido em $Y-U$.
+\label{III.2.3.8-fr}
+\emph{Observação.} No cap. IV, ao estudar a noção de divisor,
+veremos que, se, no enunciado de
+(\hyperref[III.2.3.5-fr]{2.3.5}), se supõe que os anéis
+$\mathcal O_y$ $(y\in Y)$ são fatoriais (o que ocorre, por exemplo,
+se $Y$ é não singular), então $X$ pode ser deduzido de $Y$ pela
+explosão de um subpré-esquema fechado $Y'$ de $Y$ cujo espaço subjacente está
+contido em $Y\setmin U$.
 \end{env}
 
-
 \subsection{Uma generalização do teorema fundamental}
-\label{subsection:III.2.4}
+\label{subsection:III.2.4-fr}
 
 \begin{theorem}[2.4.1]
-\label{III.2.4.1}
-Seja $Y$ um pré-esquema noetheriano, seja $\sh{S}$ uma $\sh{O}_Y$-álgebra quase-coerente de tipo finito, seja
-\[
-  f:X\longrightarrow Y
-\]
-um morfismo projetivo, ponhamos $\sh{S}'=f^*(\sh{S})$, e seja $\sh{M}$ um $\sh{S}'$-módulo quase-coerente de tipo finito.
+\label{III.2.4.1-fr}
+Sejam $Y$ um pré-esquema noetheriano, $\mathcal S$ uma
+$\mathcal O_Y$-Álgebra quase-coerente de tipo finito. Sejam
+$f:X\to Y$ um morfismo projetivo, $\mathcal S'=f^*(\mathcal S)$,
+$\mathcal M$ um $\mathcal S'$-Módulo quase-coerente de tipo finito.
 Então:
 \begin{enumerate}
-  \item[(i) ] Para todo $p\in\bb Z$, $\RR^p f_*(\sh{M})$ é um $\sh{S}$-módulo de tipo finito.
-
-  \item[(ii) ] Suponhamos ainda que $\sh{L}$ é um $\sh{O}_X$-módulo invertível amplo para $f$ e, para todo $n\in\bb Z$, ponhamos
-  \[
-    \sh{M}(n)=\sh{M}\otimes\sh{L}^{\otimes n}.
-  \]
-  Existe um inteiro $N$ tal que, para $n\geq N$,
-  \[
-  \label{III.2.4.1.1}
-    \RR^p f_*(\sh{M}(n))=0
-    \tag{2.4.1.1}
-  \]
-  para todo $p>0$, e o homomorfismo canônico
-  \[
-    f^*\bigl(f_*(\sh{M}(n))\bigr)\longrightarrow\sh{M}(n)
-  \]
-  \sref[0]{0.4.4.3} é sobrejetivo.
+\item[\textup{(i)}] Para todo $p\in\mathbb Z$, $R^pf_*(\mathcal M)$ é um
+$\mathcal S$-Módulo de tipo finito.
+\item[\textup{(ii)}] Seja, além disso, $\mathcal L$ um $\mathcal O_X$-Módulo invertível
+amplo relativamente a $f$, e ponhamos
+$\mathcal M(n)=\mathcal M\otimes\mathcal L^{\otimes n}$ para todo
+$n\in\mathbb Z$. Existe um inteiro $N$ tal que, para $n\geq N$, se tem
+\[
+R^pf_*(\mathcal M(n))=0
+\tag{2.4.1.1}\label{III.2.4.1.1-fr}
+\]
+para todo $p>0$, e o homomorfismo canônico
+$f^*(f_*(\mathcal M(n)))\longrightarrow\mathcal M(n)$
+\textup{(\textbf{0}\textsubscript{I}, 4.4.3)} é sobrejetivo.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Ponhamos
+Ponhamos $Y'=\operatorname{Spec}(\mathcal S)$,
+$X'=\operatorname{Spec}(\mathcal S')$, de modo que
+$X'=X\times_Y Y'$ (\textbf{II}, 1.5.5); sejam $g:Y'\to Y$,
+$g':X'\to X$ os morfismos estruturais, que são afins por
+definição, e $f'=f_{(Y')}:X'\to Y'$; tem-se, portanto, um diagrama
+comutativo
 \[
-  Y'=\Spec(\sh{S}),\qquad X'=\Spec(\sh{S}'),
+\xymatrix{
+X\ar[d]_f & X'\ar[l]_{g'}\ar[d]^{f'}\ar[dl]^{h}\\
+Y & Y'\ar[l]^{g}
+}
 \]
-de modo que $X'=X\times_Y Y'$ \sref[II]{II.1.5.5}.
-Sejam
+e o morfismo $f'$ é projetivo (\textbf{II}, 5.5.5, (iii)); ponhamos
+$h=f\circ g'=g\circ f'$.
+
+(i) Seja $\widetilde{\mathcal M}$ o $\mathcal O_{X'}$-Módulo associado ao
+$\mathcal S'$-Módulo quase-coerente $\mathcal M$, quando $X'$ é
+considerado como um $X$-esquema afim (\textbf{II}, 1.4.3), de modo que se tem
+$\mathcal M=g'_*(\widetilde{\mathcal M})$; como $\mathcal M$ é um
+$\mathcal S'$-Módulo de tipo finito, $\widetilde{\mathcal M}$ é um
+$\mathcal O_{X'}$-Módulo de tipo finito (\textbf{II}, 1.4.5); como $h$ é de tipo
+finito, pois $g$ e $f'$ o são (\textbf{II}, 1.3.7 e \textbf{I}, 6.3.4, (ii)), $X'$ é
+noetheriano (\textbf{I}, 6.3.7), e $\widetilde{\mathcal M}$ é, por conseguinte, coerente.
+Sendo assim, como $g'$ é afim, o homomorfismo canônico
+$R^pf_*(\mathcal M)\to R^ph_*(\widetilde{\mathcal M})$ é bijetivo
+(\hyperref[III.1.3.4-fr]{1.3.4}). Além disso, esse homomorfismo é um
+homomorfismo de $\mathcal S$-\emph{Módulos}; com efeito, do homomorfismo
+canônico
 \[
-  g:Y'\longrightarrow Y,\qquad g':X'\longrightarrow X
+g'_*(\mathcal O_{X'})\otimes_{\mathcal O_X}
+g'_*(\widetilde{\mathcal M})\longrightarrow
+g'_*(\widetilde{\mathcal M})
+\tag{2.4.1.2}\label{III.2.4.1.2-fr}
 \]
-os morfismos estruturais, que são afins por definição, e seja
+que define a estrutura de $\mathcal S'$-Módulo de $\mathcal M$ (lembrando-se
+que $\mathcal S'=g'_*(\mathcal O_{X'})$), deduz-se
+canonicamente um homomorfismo
 \[
-  f'=f_{(Y')}:X'\longrightarrow Y'.
-\]
-Temos assim um diagrama comutativo
-\[
-  \xymatrix{
-    X\ar[d]_f &
-    X'\ar[l]_{g'}\ar[d]^{f'}\ar[dl]^{h}\\
-    Y &
-    Y'\ar[l]^{g},
-  }
-\]
-onde $f'$ é projetivo \sref[II]{II.5.5.5}[iii] e
-\[
-  h=f\circ g'=g\circ f'.
+f_*(g'_*(\mathcal O_{X'}))\otimes
+R^pf_*(g'_*(\widetilde{\mathcal M}))\longrightarrow
+R^pf_*(g'_*(\widetilde{\mathcal M}))
 \]
 
-\emph{(i) } Seja $\widetilde{\sh{M}}$ o $\sh{O}_{X'}$-módulo associado ao $\sh{S}'$-módulo quase-coerente $\sh{M}$ quando $X'$ é considerado um $X$-esquema afim \sref[II]{II.1.4.3}; assim,
-\[
-  \sh{M}=g'_*(\widetilde{\sh{M}}).
-\]
-Como $\sh{M}$ é um $\sh{S}'$-módulo de tipo finito, $\widetilde{\sh{M}}$ é um $\sh{O}_{X'}$-módulo de tipo finito \sref[II]{II.1.4.5}.
-Além disso, $h$ é de tipo finito, já que $g$ e $f'$ são de tipo finito \sref[II]{II.1.3.7} e \sref[I]{I.6.3.4}[ii].
-Assim, $X'$ é noetheriano \sref[I]{I.6.3.7}, e $\widetilde{\sh{M}}$ é, portanto, coerente.
-
-Como $g'$ é afim, o homomorfismo canônico
-\[
-  \RR^p f_*(\sh{M})
-  \longrightarrow
-  \RR^p h_*(\widetilde{\sh{M}})
-\]
-é bijetivo \sref{III.1.3.4}.
-É, além disso, um homomorfismo de $\sh{S}$-módulos.
-Com efeito, o homomorfismo canônico
-\[
-\label{III.2.4.1.2}
-  g'_*(\sh{O}_{X'})
-  \otimes_{\sh{O}_X}
-  g'_*(\widetilde{\sh{M}})
-  \longrightarrow
-  g'_*(\widetilde{\sh{M}})
-  \tag{2.4.1.2}
-\]
-define a estrutura de $\sh{S}'$-módulo sobre $\sh{M}$, já que
-\[
-  \sh{S}'=g'_*(\sh{O}_{X'}).
-\]
-Dá canonicamente lugar a um homomorfismo
-\[
-  f_*\bigl(g'_*(\sh{O}_{X'})\bigr)
-  \otimes
-  \RR^p f_*\bigl(g'_*(\widetilde{\sh{M}})\bigr)
-  \longrightarrow
-  \RR^p f_*\bigl(g'_*(\widetilde{\sh{M}})\bigr).
-\]
 \oldpage[III]{108}
-Por \sref[0]{0.12.2.2}, e dado que \eqref{III.2.4.1.2} é obtido por sua vez, aplicando \sref[0]{0.4.2.2.1}, do homomorfismo
+(\textbf{0}, 12.2.2), e, como (\hyperref[III.2.4.1.2-fr]{2.4.1.2}) provém,
+por sua vez (pela aplicação de (\textbf{0}\textsubscript{I}, 4.2.2.1)), do
+homomorfismo
+$\mathcal O_{X'}\otimes\widetilde{\mathcal M}
+\longrightarrow\widetilde{\mathcal M}$
+que define a estrutura de $\mathcal O_{X'}$-Módulo de
+$\widetilde{\mathcal M}$, o diagrama
 \[
-  \sh{O}_{X'}\otimes\widetilde{\sh{M}}
-  \longrightarrow\widetilde{\sh{M}}
+\xymatrix{
+f_*(g'_*(\mathcal O_{X'}))\otimes
+R^pf_*(g'_*(\widetilde{\mathcal M}))
+\ar[r]\ar[d] &
+R^pf_*(g'_*(\widetilde{\mathcal M}))\ar[d]\\
+h_*(\mathcal O_{X'})\otimes R^ph_*(\widetilde{\mathcal M})
+\ar[r] & R^ph_*(\widetilde{\mathcal M})
+}
 \]
-que define a estrutura de $\sh{O}_{X'}$-módulo sobre $\widetilde{\sh{M}}$, o diagrama
-\[
-  \xymatrix{
-    f_*\bigl(g'_*(\sh{O}_{X'})\bigr)
-    \otimes\RR^p f_*\bigl(g'_*(\widetilde{\sh{M}})\bigr)
-    \ar[r]\ar[d] &
-    \RR^p f_*\bigl(g'_*(\widetilde{\sh{M}})\bigr)\ar[d]\\
-    h_*(\sh{O}_{X'})
-    \otimes\RR^p h_*(\widetilde{\sh{M}})
-    \ar[r] &
-    \RR^p h_*(\widetilde{\sh{M}})
-  }
-\]
-é comutativo \sref[0]{0.12.2.6}.
-Compondo as flechas horizontais com o homomorfismo induzido pelo homomorfismo canônico
-\[
-  \sh{S}
-  \longrightarrow f_*(f^*(\sh{S}))
-  =f_*(\sh{S}')
-  =f_*\bigl(g'_*(\sh{O}_{X'})\bigr)
-  =h_*(\sh{O}_{X'}),
-\]
-obtemos a afirmação.
+é comutativo (\textbf{0}, 12.2.6); compondo-se as setas horizontais com
+o homomorfismo proveniente do homomorfismo canônico
+$\mathcal S\longrightarrow f_*(f^*(\mathcal S))=f_*(\mathcal S')
+=f_*(g'_*(\mathcal O_{X'}))=h_*(\mathcal O_{X'})$,
+obtém-se nossa asserção. Por outro lado, uma vez que $g$ é afim e
+$f'$ é separado e quase-compacto, o homomorfismo canônico
+$R^ph_*(\widetilde{\mathcal M})\to
+g_*(R^pf'_*(\widetilde{\mathcal M}))$ é bijetivo
+(\hyperref[III.1.4.14-fr]{1.4.14}), e demonstra-se como acima que
+é um isomorfismo de $\mathcal S$-\emph{Módulos} (utilizando-se desta vez a
+comutatividade de (\textbf{0}, 12.2.6.2)). Ora, sendo $f'$ projetivo e
+$\widetilde{\mathcal M}$ coerente,
+$R^pf'_*(\widetilde{\mathcal M})$ é um
+$\mathcal O_{Y'}$-Módulo coerente em virtude de
+(\hyperref[III.2.2.1-fr]{2.2.1}); conclui-se daí que
+$g_*(R^pf'_*(\widetilde{\mathcal M}))$ é um $\mathcal S$-Módulo \emph{de tipo
+finito} (\textbf{II}, 1.4.5).
 
-Por outro lado, como $g$ é afim e $f'$ é separado e quase compacto, o homomorfismo canônico
+(ii) Seja $\mathcal L'=g'^*(\mathcal L)$, que é um
+$\mathcal O_{X'}$-Módulo invertível; para todo $n\in\mathbb Z$, tem-se
+$g'_*(\widetilde{\mathcal M}\otimes\mathcal L'^{\otimes n})
+=g'_*(\widetilde{\mathcal M})\otimes\mathcal L^{\otimes n}
+=\mathcal M(n)$
+(\textbf{0}\textsubscript{I}, 5.4.10), a menos de um isomorfismo; pode-se aplicar
+a $\widetilde{\mathcal M}\otimes\mathcal L'^{\otimes n}$ o
+raciocínio feito em (i) para $\widetilde{\mathcal M}$, que prova que
+$R^pf_*(g'_*(\widetilde{\mathcal M}\otimes\mathcal L'^{\otimes n}))$
+é isomorfo a
+$g_*(R^pf'_*(\widetilde{\mathcal M}\otimes\mathcal L'^{\otimes n}))$.
+Ora, $\mathcal L'$ é amplo relativamente a $f'$ (\textbf{II}, 4.6.13, (iii)), logo resulta
+de (\hyperref[III.2.2.1-fr]{2.2.1}) que existe um inteiro $N$ tal que
+$R^pf'_*(\widetilde{\mathcal M}\otimes\mathcal L'^{\otimes n})=0$
+para todo $p>0$ e todo $n\geq N$, o que prova
+(\hyperref[III.2.4.1.1-fr]{2.4.1.1}). Enfim, resulta ainda de
+(\hyperref[III.2.2.1-fr]{2.2.1}) que se pode supor $N$ tal que, para
+$n\geq N$, o homomorfismo canônico
+$f'^*(f'_*(\widetilde{\mathcal M}\otimes\mathcal L'^{\otimes n}))
+\longrightarrow\widetilde{\mathcal M}\otimes\mathcal L'^{\otimes n}$
+seja sobrejetivo; como $g'_*$ é um funtor exato (\textbf{II}, 1.4.4),
+o homomorfismo correspondente
 \[
-  \RR^p h_*(\widetilde{\sh{M}})
-  \longrightarrow
-  g_*\bigl(\RR^p f'_*(\widetilde{\sh{M}})\bigr)
+g'_*(f'^*(f'_*(\widetilde{\mathcal M}\otimes
+\mathcal L'^{\otimes n})))
+\longrightarrow
+g'_*(\widetilde{\mathcal M}\otimes\mathcal L'^{\otimes n})
+=\mathcal M(n)
 \]
-é bijetivo \sref{III.1.4.14}.
-Como antes, é um isomorfismo de $\sh{S}$-módulos, desta vez usando a comutatividade de \sref[0]{0.12.6.2}.
-Agora, $f'$ é projetivo e $\widetilde{\sh{M}}$ é coerente, então $\RR^p f'_*(\widetilde{\sh{M}})$ é um $\sh{O}_{Y'}$-módulo coerente por \sref{III.2.2.1}.
-Segue-se que
+é sobrejetivo. Ora, tem-se
+$g'_*(f'^*(f'_*(\widetilde{\mathcal M}\otimes
+\mathcal L'^{\otimes n})))
+=f^*(g_*(f'_*(\widetilde{\mathcal M}\otimes
+\mathcal L'^{\otimes n})))$
+(\textbf{II}, 1.5.2), e, como $g_*\circ f'_* = f_*\circ g'_*$, vê-se
+finalmente que se tem
 \[
-  g_*\bigl(\RR^p f'_*(\widetilde{\sh{M}})\bigr)
-\]
-é um $\sh{S}$-módulo de tipo finito \sref[II]{II.1.4.5}.
-
-\emph{(ii)} Ponhamos
-\[
-  \sh{L}'=g'^*(\sh{L}),
-\]
-um $\sh{O}_{X'}$-módulo invertível.
-Para todo $n\in\bb Z$, salvo isomorfismo canônico,
-\[
-  g'_*\bigl(\widetilde{\sh{M}}\otimes\sh{L}'^{\otimes n}\bigr)
-  =
-  g'_*(\widetilde{\sh{M}})\otimes\sh{L}^{\otimes n}
-  =
-  \sh{M}(n)
-\]
-\sref[0]{0.5.4.10}.
-Aplicando o raciocínio de \emph{(i) } a
-\[
-  \widetilde{\sh{M}}\otimes\sh{L}'^{\otimes n}
-\]
-mostra que
-\[
-  \RR^p f_*
-  \bigl(g'_*(\widetilde{\sh{M}}\otimes\sh{L}'^{\otimes n})\bigr)
-  \simeq
-  g_*\bigl(\RR^p f'_*
-  (\widetilde{\sh{M}}\otimes\sh{L}'^{\otimes n})\bigr).
-\]
-Agora, $\sh{L}'$ é amplo para $f'$ \sref[II]{II.4.6.13} [iii].
-Deduz-se de \sref{III.2.2.1} que existe um inteiro $N$ tal que
-\[
-  \RR^p f'_*
-  \bigl(\widetilde{\sh{M}}\otimes\sh{L}'^{\otimes n}\bigr)=0
-\]
-para todo $p>0$ e todo $n\geq N$.
-Isso demonstra \eqref{III.2.4.1.1}.
-
-Deduz-se mais uma vez de \sref{III.2.2.1} que pode ser escolhido $N$ de modo que, para $n\geq N$, o homomorfismo canônico
-\[
-  f'^*\bigl(f'_*(\widetilde{\sh{M}}\otimes\sh{L}'^{\otimes n})\bigr)
-  \longrightarrow
-  \widetilde{\sh{M}}\otimes\sh{L}'^{\otimes n}
-\]
-seja sobrejetivo.
-Como $g'_*$ é exato \sref[II]{II.1.4.4}, o homomorfismo correspondente
-\[
-  g'_*\Bigl(
-    f'^*\bigl(f'_*(\widetilde{\sh{M}}\otimes\sh{L}'^{\otimes n})\bigr)
-  \Bigr)
-  \longrightarrow
-  g'_*(\widetilde{\sh{M}}\otimes\sh{L}'^{\otimes n})
-  =\sh{M}(n)
-\]
-é sobrejetivo.
-Mas \sref[II]{II.1.5.2} dá
-\[
-  g'_*\Bigl(
-    f'^*\bigl(f'_*(\widetilde{\sh{M}}\otimes\sh{L}'^{\otimes n})\bigr)
-  \Bigr)
-  =
-  f^*\Bigl(
-    g_*\bigl(f'_*(\widetilde{\sh{M}}\otimes\sh{L}'^{\otimes n})\bigr)
-  \Bigr),
-\]
-e $g_*\circ f'_*=f_*\circ g'_*$.
-Consequentemente,
-\[
-  g'_*\Bigl(
-    f'^*\bigl(f'_*(\widetilde{\sh{M}}\otimes\sh{L}'^{\otimes n})\bigr)
-  \Bigr)
-  =
-  f^*\bigl(f_*(\sh{M}(n))\bigr),
+g'_*(f'^*(f'_*(\widetilde{\mathcal M}\otimes\mathcal L'^{\otimes n})))
+=f^*(f_*(g'_*(\widetilde{\mathcal M}\otimes
+\mathcal L'^{\otimes n})))=f^*(f_*(\mathcal M(n))),
 \]
 o que conclui a demonstração.
 \end{proof}
 
 \begin{env}[2.4.2]
-\label{III.2.4.2}
-Aplicaremos \sref{III.2.4.1}, em particular, quando $\sh{S}$ for uma $\sh{O}_Y$-álgebra graduada em graus positivos e
-\[
-  \sh{M}=\bigoplus_{k\in\bb Z}\sh{M}_k
-\]
-seja um $\sh{S}'$-módulo graduado.
+\label{III.2.4.2-fr}
+Teremos, em particular, de aplicar
+(\hyperref[III.2.4.1-fr]{2.4.1}) quando $\mathcal S$ for uma
+$\mathcal O_Y$-Álgebra \emph{graduada} de graus positivos,
+$\mathcal M=\bigoplus_{k\in\mathbb Z}\mathcal M_k$ um
+$\mathcal S'$-Módulo \emph{graduado}. Então (com as
+
 \oldpage[III]{109}
-Sob as mesmas hipóteses de finitude sobre $\sh{S}$ e $\sh{M}$, deduz-se de \sref{III.2.4.1} que
-\[
-  \bigoplus_{k\in\bb Z}\RR^p f_*(\sh{M}_k)
-\]
-é um $\sh{S}$-módulo de tipo finito para todo $p$.
-Sob as hipóteses adicionais de \sref{III.2.4.1}[ii], existe também um inteiro $N$ tal que, para $n\geq N$,
-\[
-  \RR^p f_*(\sh{M}_k(n))=0
-\]
-para todo $p>0$ e todo $k\in\bb Z$, e o homomorfismo canônico
-\[
-  f^*\bigl(f_*(\sh{M}_k(n))\bigr)
-  \longrightarrow
-  \sh{M}_k(n)
-\]
-é sobrejetivo para todo $k\in\bb Z$.
+mesmas hipóteses de finitude sobre $\mathcal S$ e $\mathcal M$), conclui-se
+de (\hyperref[III.2.4.1-fr]{2.4.1}) que
+$\bigoplus_{k\in\mathbb Z}R^pf_*(\mathcal M_k)$
+é um $\mathcal S$-Módulo \emph{de tipo finito} para todo $p$, e (sob as
+hipóteses suplementares de (\hyperref[III.2.4.1-fr]{2.4.1}, (ii)))
+que existe $N$ tal que, para $n\geq N$, se tem
+$R^pf_*(\mathcal M_k(n))=0$ para todo $p>0$ e \emph{todo} $k\in\mathbb Z$, e
+que o homomorfismo canônico
+$f^*(f_*(\mathcal M_k(n)))\to\mathcal M_k(n)$ é sobrejetivo para \emph{todo}
+$k\in\mathbb Z$.
 \end{env}
 
-
-\subsection{Característica de Euler--Poincar\'e e polinômio de Hilbert}
-\label{subsection:III.2.5}
+\subsection{Característica de Euler-Poincaré e polinômio de Hilbert}
+\label{subsection:III.2.5-fr}
 
 \begin{env}[2.5.1]
-\label{III.2.5.1}
-Seja $A$ um anel artiniano e seja $X$ um $A$-esquema projetivo sobre
+\label{III.2.5.1-fr}
+Sejam $A$ um anel \emph{artiniano}, $X$ um $A$-esquema \emph{projetivo} sobre
+$Y=\operatorname{Spec}(A)$. Para todo $\mathcal O_X$-Módulo coerente
+$\mathcal F$, os $H^i(X,\mathcal F)$ $(i\geq0)$ são $A$-módulos de
+tipo finito (\hyperref[III.2.2.1-fr]{2.2.1}), logo, aqui, \emph{de comprimento finito},
+pois $A$ é artiniano. Sabe-se, além disso,
+(\hyperref[III.2.2.1-fr]{2.2.1}) que $H^i(X,\mathcal F)=0$ salvo para um
+número finito de valores de $i\geq0$; o número inteiro
 \[
-  Y=\Spec(A).
+\chi_A(\mathcal F)=\sum_{i=0}^{\infty}(-1)^i
+\operatorname{long}(H^i(X,\mathcal F))
+\tag{2.5.1.1}\label{III.2.5.1.1-fr}
 \]
-Para todo $\sh{O}_X$-módulo coerente $\sh{F}$, os $A$-módulos
-\[
-  \HH^i(X,\sh{F})\qquad(i\geq0)
-\]
-são do tipo finito \sref{III.2.2.1} e, portanto, têm comprimento finito, já que $A$ é artiniano.
-Além disso, \sref{III.2.2.1} mostra que $\HH^i(X,\sh{F})=0$ salvo para um número finito de $i\geq0$.
-Assim, o inteiro
-\[
-\label{III.2.5.1.1}
-  \chi_A(\sh{F})
-  =
-  \sum_{i=0}^{\infty}
-  (-1)^i\operatorname{length}_A\bigl(\HH^i(X,\sh{F})\bigr)
-  \tag{2.5.1.1}
-\]
-é definido para todo $\sh{O}_X$-módulo coerente $\sh{F}$.
-Quando $A$ é um anel local artiniano, $\chi_A(\sh{F})$ chama-se a \emph{característica de Euler--Poincar\'e} de $\sh{F}$ em relação a $A$.
-Para $\sh{F}=\sh{O}_X$, o inteiro $\chi_A(\sh{O}_X)$ chama-se o \emph{gênero aritmético} de $X$ em relação a $A$.
+é, portanto, definido para todo $\mathcal O_X$-Módulo coerente $\mathcal F$.
+Quando $A$ é um \emph{anel local artiniano}, diz-se que $\chi_A(\mathcal F)$
+é a \emph{característica de Euler-Poincaré de} $\mathcal F$ \emph{(em relação ao
+anel} $A$). Para $\mathcal F=\mathcal O_X$, diz-se que
+$\chi_A(\mathcal O_X)$ é o \emph{gênero aritmético de} $X$ (em relação a
+$A$).
 \end{env}
 
 \begin{proposition}[2.5.2]
-\label{III.2.5.2}
+\label{III.2.5.2-fr}
 Seja
+$0\longrightarrow\mathcal F'\longrightarrow\mathcal F
+\longrightarrow\mathcal F''\longrightarrow0$
+uma sequência exata de $\mathcal O_X$-Módulos coerentes; tem-se então
 \[
-  0\longrightarrow\sh{F}'
-  \longrightarrow\sh{F}
-  \longrightarrow\sh{F}''
-  \longrightarrow0
-\]
-uma sequência exata de $\sh{O}_X$-módulos coerentes.
-Então
-\[
-\label{III.2.5.2.1}
-  \chi_A(\sh{F})
-  =
-  \chi_A(\sh{F}')+\chi_A(\sh{F}'').
-  \tag{2.5.2.1}
+\chi_A(\mathcal F)=\chi_A(\mathcal F')+\chi_A(\mathcal F'').
+\tag{2.5.2.1}\label{III.2.5.2.1-fr}
 \]
 \end{proposition}
 
 \begin{proof}
-Os módulos de cohomologia de $\sh{F}$, $\sh{F}'$ e $\sh{F}''$ anulam-se em todos os graus suficientemente grandes.
-Existe, portanto, um inteiro $r>0$ para o qual a longa sequência exata de cohomologia tem a forma
+Como os módulos de cohomologia de $\mathcal F$, $\mathcal F'$,
+$\mathcal F''$ são nulos salvo um número finito deles, há um
+inteiro $r>0$ tal que a sequência exata de cohomologia se escreve
 \[
-  0\longrightarrow\HH^0(X,\sh{F}')
-  \longrightarrow\HH^0(X,\sh{F})
-  \longrightarrow\HH^0(X,\sh{F}'')
-  \longrightarrow\HH^1(X,\sh{F}')
-  \longrightarrow\cdots
+0\to H^0(X,\mathcal F')\to H^0(X,\mathcal F)
+\to H^0(X,\mathcal F'')\to H^1(X,\mathcal F')\to\ldots
 \]
 \[
-  \cdots\longrightarrow\HH^r(X,\sh{F}')
-  \longrightarrow\HH^r(X,\sh{F})
-  \longrightarrow\HH^r(X,\sh{F}'')
-  \longrightarrow0.
+\ldots\to H^r(X,\mathcal F')\to H^r(X,\mathcal F)
+\to H^r(X,\mathcal F'')\to0.
 \]
-Em uma sequência exata de $A$-módulos de comprimento finito com termos nulos em ambas as extremidades, a soma alternada dos comprimentos é nula \sref[0]{0.11.10.1}.
-A aplicação deste fato dá imediatamente \eqref{III.2.5.2.1}.
+Ora, sabe-se que, em uma sequência exata de $A$-módulos de comprimento finito,
+com 0 nas duas extremidades, a soma alternada dos comprimentos é
+nula (\textbf{0}, 11.10.1); aplicando-se esse resultado, obtém-se imediatamente a
+fórmula (\hyperref[III.2.5.2.1-fr]{2.5.2.1}).
 \end{proof}
 
-O resultado de \sref{III.2.5.2} aplica-se sempre que $X$ seja um $A$-esquema quase compacto e que os $A$-módulos $\HH^i(X,\sh{F})$ sejam de tipo finito para todo $\sh{O}_X$-módulo coerente $\sh{F}$ \sref{III.1.4.12}.
+Note-se que o resultado de (\hyperref[III.2.5.2-fr]{2.5.2}) se aplica
+toda vez que se sabe que $X$ é um $A$-esquema quase-compacto e
+que os $A$-módulos $H^i(X,\mathcal F)$ são \emph{de tipo finito} para todo
+$\mathcal O_X$-Módulo coerente $\mathcal F$
+(\hyperref[III.1.4.12-fr]{1.4.12}).
 
 \begin{theorem}[2.5.3]
-\label{III.2.5.3}
-Seja $A$ um anel local artiniano, seja $X$ um esquema projetivo sobre
-\[
-  Y=\Spec(A),
-\]
-seja $\sh{L}$ um $\sh{O}_X$-módulo invertível muito amplo relativo a $Y$, e seja $\sh{F}$ um $\sh{O}_X$-módulo coerente.
-Para todo $n\in\bb Z$, ponhamos
-\[
-  \sh{F}(n)=\sh{F}\otimes_{\sh{O}_X}\sh{L}^{\otimes n}.
-\]
+\label{III.2.5.3-fr}
+Sejam $A$ um anel local artiniano, $X$ um esquema projetivo sobre
+$Y=\operatorname{Spec}(A)$, $\mathcal L$ um $\mathcal O_X$-Módulo
+invertível muito amplo relativamente a $Y$, $\mathcal F$ um
+$\mathcal O_X$-Módulo coerente; põe-se
+$\mathcal F(n)=\mathcal F\otimes_{\mathcal O_X}\mathcal L^{\otimes n}$
+para todo $n\in\mathbb Z$.
 \begin{enumerate}
-  \item[(i) ] Existe um único polinômio $P\in\bb Q[T]$ tal que
-  \[
-    \chi_A(\sh{F}(n))=P(n)
-  \]
-  para todo $n\in\bb Z$.
-  O polinômio $P$ chama-se o \emph{polinômio de Hilbert} de $\sh{F}$ em relação a $A$.
-
-  \item[(ii) ] Para todo $n$ suficientemente grande,
-  \[
-    \chi_A(\sh{F}(n))
-    =
-    \operatorname{length}_A\Gamma(X,\sh{F}(n)).
-  \]
-
-  \item[(iii)] O coeficiente do termo de maior grau de $\chi_A(\sh{F}(n))$ não é negativo.
+\item[\textup{(i)}] Existe um único polinômio $P\in\mathbb Q[T]$ tal que
+$\chi_A(\mathcal F(n))=P(n)$ para todo $n\in\mathbb Z$ \textup{(diz-se que $P$
+é o \emph{polinômio de Hilbert} de $\mathcal F$ em relação a $A$)}.
+\item[\textup{(ii)}] Para $n$ suficientemente grande, tem-se
+$\chi_A(\mathcal F(n))=\operatorname{long}_A
+\Gamma(X,\mathcal F(n))$.
+\item[\textup{(iii)}] O termo de maior grau de $\chi_A(\mathcal F(n))$ tem um
+coeficiente $\geq0$.
 \end{enumerate}
 \end{theorem}
 
-Além disso, demonstraremos no Capítulo~IV, na seção dedicada à dimensão, que \emph{o grau de $\chi_A(\sh{F}(n))$ é igual à dimensão do suporte de $\sh{F}$}.
+Acrescentemos que, no cap. IV, no parágrafo dedicado à noção de
+dimensão, demonstraremos, além disso, que \emph{o grau de
+$\chi_A(\mathcal F(n))$ é igual à dimensão do suporte de}
+$\mathcal F$.
 
 \begin{proof}
-Para todo $n$ suficientemente grande, tem-se
-\[
-  \HH^i(X,\sh{F}(n))=0
-\]
-para todo $i>0$ \sref{III.2.2.1}.
+Como se tem $H^i(X,\mathcal F(n))=0$ para todo $i>0$ desde que $n$ seja
+suficientemente grande (\hyperref[III.2.2.1-fr]{2.2.1}),
+
 \oldpage[III]{110}
-Consequentemente,
-\[
-  \chi_A(\sh{F}(n))
-  =
-  \operatorname{length}_A\HH^0(X,\sh{F}(n))
-  =
-  \operatorname{length}_A\Gamma(X,\sh{F}(n))
-\]
-para todo $n$ suficientemente grande, o que demonstra \emph{(ii) }.
-Segue-se que $\chi_A(\sh{F}(n))\geq0$ para todo $n$ suficientemente grande e, portanto, \emph{(iii) } deduz-se de \emph{(i) }.
-A afirmação de unicidade de \emph{(i) } é imediata, por isso resta provar a existência de $P$.
+tem-se
+$\chi_A(\mathcal F(n))=\operatorname{long}H^0(X,\mathcal F(n))
+=\operatorname{long}\Gamma(X,\mathcal F(n))$
+para $n$ suficientemente grande, daí (ii); isso implica
+$\chi_A(\mathcal F(n))\geq0$ para $n$ suficientemente grande, e (iii) resulta, portanto,
+de (i); como, aliás, a asserção de unicidade de (i) é imediata,
+resta provar a existência do polinômio $P$.
 
-Primeiro, vamos mostrar que podemos supor
+Mostremos primeiro que se pode supor que $\mathfrak m\mathcal F=0$, em que
+$\mathfrak m$ é o ideal maximal de $A$. Com efeito, existe um inteiro
+$s>0$ tal que $\mathfrak m^s=0$, e $\mathcal F(n)$ admite, portanto, uma
+filtração finita
 \[
-  \mathfrak{m}\sh{F}=0,
+\mathcal F(n)\supset\mathfrak m\mathcal F(n)\supset\ldots
+\supset\mathfrak m^{s-1}\mathcal F(n)\supset0.
 \]
-onde $\mathfrak{m}$ é o ideal maximal de $A$.
-Com efeito, existe um inteiro $s>0$ tal que $\mathfrak{m}^s=0$ e, portanto, $\sh{F}(n)$ possui a filtração finita
+Por indução, deduz-se de
+(\hyperref[III.2.5.2.1-fr]{2.5.2.1}) que
 \[
-  \sh{F}(n)
-  \supset\mathfrak{m}\sh{F}(n)
-  \supset\cdots
-  \supset\mathfrak{m}^{s-1}\sh{F}(n)
-  \supset0.
+\chi_A(\mathcal F(n))=\sum_{k=1}^{s}
+\chi_A(\mathfrak m^{k-1}\mathcal F(n)/\mathfrak m^k\mathcal F(n))~;
 \]
-Uma indução que usa \eqref{III.2.5.2.1} dá
-\[
-  \chi_A(\sh{F}(n))
-  =
-  \sum_{k=1}^{s}
-  \chi_A\left(
-    \mathfrak{m}^{k-1}\sh{F}(n)/
-    \mathfrak{m}^{k}\sh{F}(n)
-  \right).
-\]
-Mas
-\[
-  \mathfrak{m}^{k-1}\sh{F}(n)/
-  \mathfrak{m}^{k}\sh{F}(n)
-  =
-  \sh{F}'_k(n),
-  \qquad
-  \sh{F}'_k=
-  \mathfrak{m}^{k-1}\sh{F}/\mathfrak{m}^{k}\sh{F},
-\]
-o que demonstra a redução.
+como
+$\mathfrak m^{k-1}\mathcal F(n)/\mathfrak m^k\mathcal F(n)
+=\mathcal F'_k(n)$, em que
+$\mathcal F'_k=\mathfrak m^{k-1}\mathcal F/\mathfrak m^k\mathcal F$,
+isso prova nossa asserção.
 
-Então, suponhamos que $\mathfrak{m}\sh{F}=0$.
-Seja $X'$ o subesquema fechado de $X$ obtido como imagem inversa, pelo morfismo estrutural
-\[
-  X\longrightarrow\Spec(A),
-\]
-do único ponto fechado de $\Spec(A)$, e seja $j:X'\to X$ a injeção canônica.
-Então
-\[
-  \sh{F}=j_*(\sh{F}')
-\]
-para um $\sh{O}_{X'}$-módulo coerente $\sh{F}'$, e $X'$ é projetivo sobre $\Spec(K)$, onde
-\[
-  K=A/\mathfrak{m}.
-\]
-Se $\sh{L}'=j^*(\sh{L})$, então $\sh{L}'$ é muito amplo relativo a $\Spec(K)$ \sref[II]{II.4.4.10}, e
-\[
-  \sh{F}(n)=j_*(\sh{F}'(n)),
-  \qquad
-  \sh{F}'(n)
-  =
-  \sh{F}'\otimes_{\sh{O}_{X'}}\sh{L}'^{\otimes n}
-\]
-\sref[0]{0.5.4.10}.
-Segue-se que
-\[
-  \chi_A(\sh{F}(n))
-  =
-  \chi_K(\sh{F}'(n))
-\]
-(G, II, 4.9.1), e ficamos reduzidos ao caso em que $A$ é um corpo.
+Suponhamos, portanto, $\mathfrak m\mathcal F=0$; se $X'$ é o subesquema
+fechado de $X$, imagem inversa pelo morfismo estrutural
+$X\to\operatorname{Spec}(A)$ do único ponto fechado de
+$\operatorname{Spec}(A)$, e $j:X'\to X$ a injeção canônica, tem-se
+$\mathcal F=j_*(\mathcal F')$, em que $\mathcal F'$ é um
+$\mathcal O_{X'}$-Módulo coerente; $X'$ é um esquema projetivo sobre
+$\operatorname{Spec}(K)$, em que $K=A/\mathfrak m$. Se
+$\mathcal L'=j^*(\mathcal L)$, $\mathcal L'$ é muito amplo relativamente
+a $\operatorname{Spec}(K)$ (\textbf{II}, 4.4.10), e tem-se
+$\mathcal F(n)=j_*(\mathcal F'(n))$, em que
+$\mathcal F'(n)=\mathcal F'\otimes_{\mathcal O_{X'}}
+\mathcal L'^{\otimes n}$ (\textbf{0}\textsubscript{I}, 5.4.10). Conclui-se daí que
+$\chi_A(\mathcal F(n))=\chi_K(\mathcal F'(n))$ (G, II, 4.9.1), e fica-se,
+portanto, reduzido ao caso em que $A$ é um \emph{corpo}.
 
-Agora, $X$ pode ser considerado um subesquema fechado de
-\[
-  P=\mathbf{P}_A^r
-\]
-para um $r$ conveniente \sref[II]{II.5.5.4}[ii].
-Se $i:X\to P$ é a injeção canônica, o mesmo raciocínio dá
-\[
-  \chi_A(\sh{F}(n))
-  =
-  \chi_A\bigl(i_*(\sh{F})(n)\bigr).
-\]
-Podemos, portanto, limitar-nos ao caso
-\[
-  X=\mathbf{P}_A^r=\Proj(S),
-  \qquad
-  S=A[T_0,\ldots,T_r],
-\]
-onde $A$ é um corpo.
+Notemos agora que $X$ pode ser considerado como um subesquema
+fechado de $P=\mathbf P_A^r$ para um $r$ conveniente (\textbf{II}, 5.5.4, (ii));
+se $i:X\to P$ é a injeção canônica, vê-se, como acima, que se
+tem $\chi_A(\mathcal F(n))=\chi_A(i_*(\mathcal F)(n))$, de modo que se
+pode limitar ao caso em que $X=\mathbf P_A^r=\operatorname{Proj}(S)$ com
+$S=A[T_0,\ldots,T_r]$, sendo $A$ um corpo.
 
-Neste caso, $\sh{F}=\widetilde{M}$ para um $S$-módulo graduado $M$ de tipo finito \sref[II]{II.2.7.8}.
-Pelo teorema das sicigias de Hilbert (M, VIII, 6.5), $M$ possui uma resolução finita por $S$-módulos livres graduados de tipo finito:
+Sendo assim, tem-se $\mathcal F=\widetilde M$, em que $M$ é um $S$-módulo
+graduado de tipo finito (\textbf{II}, 2.7.8); existe, por conseguinte, uma resolução finita
+de $M$ por $S$-módulos graduados \emph{livres} de tipo finito
 \[
-  0\longrightarrow L_q
-  \longrightarrow L_{q-1}
-  \longrightarrow\cdots
-  \longrightarrow L_1
-  \longrightarrow M
-  \longrightarrow0.
+0\to L_q\to L_{q-1}\to\ldots\to L_1\to M\to0
 \]
-Como o funtor $M\mapsto\widetilde{M}$ é exato \sref[II]{II.2.5.4}, obtemos uma sequência exata
+em virtude do teorema das sizígias de Hilbert (M, VIII, 6.5); como
+$\widetilde M$ é um funtor exato em $M$ (\textbf{II}, 2.5.4), tem-se
+também uma sequência exata
 \[
-  0\longrightarrow\widetilde{L}_q
-  \longrightarrow\widetilde{L}_{q-1}
-  \longrightarrow\cdots
-  \longrightarrow\widetilde{L}_1
-  \longrightarrow\widetilde{M}
-  \longrightarrow0,
+0\to\widetilde L_q\to\widetilde L_{q-1}\to\ldots
+\to\widetilde L_1\to\widetilde M\to0
 \]
-e, portanto, para todo $n\in\bb Z$, uma sequência exata
+e, por conseguinte, para todo $n\in\mathbb Z$, a sequência
 \[
-  0\longrightarrow\widetilde{L}_q(n)
-  \longrightarrow\widetilde{L}_{q-1}(n)
-  \longrightarrow\cdots
-  \longrightarrow\widetilde{L}_1(n)
-  \longrightarrow\widetilde{M}(n)
-  \longrightarrow0.
+0\to\widetilde L_q(n)\to\widetilde L_{q-1}(n)\to\ldots
+\to\widetilde L_1(n)\to\widetilde M(n)\to0
 \]
-Uma indução sobre $q$, usando \sref{III.2.5.2}, dá
+é exata; aplicando-se por indução em $q$ a prop. (2.5.2), obtém-se
 \[
-  \chi_A(\widetilde{M}(n))
-  =
-  \sum_{j=1}^{q}
-  (-1)^{j+1}\chi_A(\widetilde{L}_j(n)).
+\chi_A(\widetilde M(n))=\sum_{j=1}^{q}(-1)^{j+1}
+\chi_A(\widetilde L_j(n))
 \]
-Para provar \emph{(i) }, ficamos, portanto, reduzidos ao caso em que $M$ é graduado, livre e de tipo finito e, portanto, ao caso
-\[
-  M=S(h)
-\]
-para algum $h\in\bb Z$.
-Então
-\[
-  \widetilde{M}(n)
-  =
-  \widetilde{M(n)}
-  =
-  \widetilde{S(n+h)}
-\]
-\sref[II]{II.2.5.15}, então o teorema deduz-se do seguinte lema.
+e, para provar (i), fica-se, portanto, reduzido ao caso em que $M$ é \emph{livre} e graduado
+de tipo finito, logo ao caso em que $M=S(h)$ para um $h\in\mathbb Z$. Como,
+então, $\widetilde M(n)=(M(n))^\sim=(S(n+h))^\sim$ (\textbf{II}, 2.5.15), vê-se
+finalmente que o teorema resultará do
 \end{proof}
 
 \oldpage[III]{111}
 \begin{lemma}[2.5.3.1]
-\label{III.2.5.3.1}
-Seja $A$ um corpo, seja $r>0$ um inteiro e seja
-\[
-  X=\mathbf{P}_A^r.
-\]
-Então
-\[
-  \chi_A(\sh{O}_X(n))
-  =
-  \binom{n+r}{r}
-\]
-para todo $n\in\bb Z$.
+\label{III.2.5.3.1-fr}
+Sejam $A$ um corpo, $r$ um inteiro $>0$, e $X=\mathbf P_A^r$; tem-se
+então
+$\chi_A(\mathcal O_X(n))=\binom{n+r}{r}$
+para todo $n\in\mathbb Z$.
 \end{lemma}
 
 \begin{proof}
-Para $n\geq0$,
-\[
-  \chi_A(\sh{O}_X(n))
-  =
-  \operatorname{length}_A\HH^0(X,\sh{O}_X(n)),
-\]
-que é o número de monômios nos $T_i$ de grau total $n$, ou seja,
-\[
-  \binom{n+r}{r}
-\]
-\sref{III.2.1.12}.
-
-Para $n\leq-r-1$, tem-se analogamente
-\[
-  \chi_A(\sh{O}_X(n))
-  =
-  (-1)^r\operatorname{length}_A\HH^r(X,\sh{O}_X(n)).
-\]
-Escrevendo $n=-r-h$, a dimensão de $\HH^r(X,\sh{O}_X(n))$ sobre $A$ é o número de sequências
-\[
-  (p_i)_{0\leq i\leq r}
-\]
-de inteiros positivos que satisfaçam
-\[
-  \sum_{i=0}^{r}p_i=r+h
-\]
-\sref{III.2.1.12}.
-Equivalentemente, é o número de sequências de inteiros não negativos
-\[
-  (q_i)_{0\leq i\leq r}
-\]
-tais que
-\[
-  \sum_{i=0}^{r}q_i=h-1.
-\]
-Este número é
-\[
-  \binom{h+r-1}{r}
-  =
-  (-1)^r\binom{n+r}{r}.
-\]
-Finalmente, se $-r\leq n<0$, então
-\[
-  \binom{n+r}{r}=0,
-\]
-e $\HH^i(X,\sh{O}_X(n))=0$ para todo $i\geq0$ \sref{III.2.1.12}.
-Isto demonstra o lema.
+Com efeito, para $n\geq0$, tem-se
+$\chi_A(\mathcal O_X(n))=\operatorname{long}H^0(X,\mathcal O_X(n))$, que
+é o número de monômios nos $T_i$ de grau total $n$, isto é,
+$\binom{n+r}{r}$ (\hyperref[III.2.1.12-fr]{2.1.12}). Para
+$n\leq-r-1$, tem-se igualmente
+$\chi_A(\mathcal O_X(n))=(-1)^r
+\operatorname{long}H^r(X,\mathcal O_X(n))$;
+se $n=-r-h$, a dimensão de $H^r(X,\mathcal O_X(n))$ sobre $A$ é o
+número das sequências $(p_i)_{0\leq i\leq r}$ de inteiros $p_i>0$ tais que
+$\sum_{i=0}^{r}p_i=r+h$ (\hyperref[III.2.1.12-fr]{2.1.12}), ou ainda o
+número das sequências de inteiros $q_i\geq0$ $(0\leq i\leq r)$ tais que
+$\sum_{i=0}^{r}q_i=h-1$; é, portanto, o número
+$\binom{h+r-1}{r}=(-1)^r\binom{n+r}{r}$.
+Enfim, para $-r\leq n<0$, tem-se $\binom{n+r}{r}=0$ e, por outro lado,
+$H^i(X,\mathcal O_X(n))=0$ para todo $i\geq0$
+(\hyperref[III.2.1.12-fr]{2.1.12}), o que prova o lema.
 \end{proof}
 
 \begin{corollary}[2.5.4]
-\label{III.2.5.4}
-Seja $A$ um anel local artiniano, seja $S$ uma $A$-álgebra graduada de tipo finito gerada por $S_1$, seja $M$ um $S$-módulo graduado de tipo finito e seja
-\[
-  X=\Proj(S).
-\]
-Então, para todo $n$ suficientemente grande,
-\[
-  \chi_A(\widetilde{M}(n))
-  =
-  \operatorname{length}_A(M_n).
-\]
+\label{III.2.5.4-fr}
+Sejam $A$ um anel local artiniano, $S$ uma $A$-álgebra graduada de tipo
+finito gerada por $S_1$, $M$ um $S$-módulo graduado de tipo finito,
+$X=\operatorname{Proj}(S)$. Tem-se então
+$\chi_A(\widetilde M(n))=\operatorname{long}M_n$
+para $n$ suficientemente grande.
 \end{corollary}
 
 \begin{proof}
-Para todo $n$ suficientemente grande, os módulos
-\[
-  M_n
-  \quad\text{e}\quad
-  \Gamma(X,\widetilde{M}(n))
-\]
-são isomorfos \sref{III.2.3.1}.
+Isso resulta de que $M_n$ e $\Gamma(X,\widetilde M(n))$ são
+isomorfos para $n$ suficientemente grande
+(\hyperref[III.2.3.1-fr]{2.3.1}).
 \end{proof}
 
-
-\subsection{Aplicação: criterios de amplitud}
-\label{subsection:III.2.6}
+\subsection{Aplicação: critérios de amplitude}
+\label{subsection:III.2.6-fr}
 
 \begin{proposition}[2.6.1]
-\label{III.2.6.1}
-Seja $Y$ um pré-esquema noetheriano, seja $f:X\to Y$ um morfismo próprio,
-e seja $\sh{L}$ um $\sh{O}_X$-módulo invertível.
-As seguintes condições são equivalentes:
+\label{III.2.6.1-fr}
+Sejam $Y$ um pré-esquema noetheriano, $f:X\to Y$ um morfismo próprio,
+$\mathcal L$ um $\mathcal O_X$-Módulo invertível. As condições
+seguintes são equivalentes:
 \begin{enumerate}
-  \item[\emph{a) }] $\sh{L}$ é amplo para $f$.
-  \item[\emph{b)}] Para todo $\sh{O}_X$-módulo coerente $\sh{F}$, existe
-  um inteiro $N$ tal que, para $n\geq N$,
-  \[
-    \RR^qf_*(\sh{F}\otimes\sh{L}^{\otimes n})=0
-  \]
-  para todo $q>0$.
-  \item[\emph{c)}] Para todo ideal coerente $\sh{J}$ de $\sh{O}_X$, existe
-  um inteiro $N$ tal que, para $n\geq N$,
-  \[
-    \RR^1f_*(\sh{J}\otimes\sh{L}^{\otimes n})=0.
-  \]
+\item[\textup{a)}] $\mathcal L$ é amplo relativamente a $f$.
+\item[\textup{b)}] Para todo $\mathcal O_X$-Módulo coerente $\mathcal F$,
+existe um inteiro $N$ tal que, para $n\geq N$, se tem
+$R^qf_*(\mathcal F\otimes\mathcal L^{\otimes n})=0$
+para todo $q>0$.
+\item[\textup{c)}] Para todo Ideal coerente $\mathcal J$ de $\mathcal O_X$,
+existe um inteiro $N$ tal que, para $n\geq N$, se tem
+$R^1f_*(\mathcal J\otimes\mathcal L^{\otimes n})=0$.
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-Vimos que \emph{a) } implica \emph{b) } \sref{III.2.2.1},~(ii).
-É imediato que \emph{b) } implica \emph{c) }, e resta demonstrar
-que \emph{c) } implica \emph{a) }.
-Podemos limitar-nos ao caso em que $Y$ é afim \sref[II]{II.4.6.4}.
-Basta mostrar que, quando $h$ percorre as seções de
-$\sh{L}^{\otimes n}$ sobre $X$, com $n>0$, os subconjuntos abertos afins $X_h$
-formam um recobrimento de $X$ \sref[II]{II.4.5.2}.
-
-Para isso, seja $x$ um ponto fechado de $X$ e seja $U$ uma vizinhança
-aberta afim de $x$.
-Encontraremos um inteiro $n$ e uma seção
-\[
-  h\in\Gamma(X,\sh{L}^{\otimes n})
-\]
-tal que $x\in X_h\subset U$.
-O subconjunto aberto $X_h$ será então afim \sref[I]{I.1.3.6}.
-A união de todos esses $X_h$ é um subconjunto aberto de $X$ que contém todo
-ponto fechado e, portanto, é todo $X$, já que $X$ é noetheriano
-\sref[I]{I.6.3.7} e \sref[0]{0.2.1.3}.
-
-Sejam $\sh{J}$ e $\sh{J}'$, respectivamente, os ideais quase-coerentes de
-$\sh{O}_X$ que definem os subesquemas fechados reduzidos cujos espaços
-subjacentes são $X-U$ e $(X-U)\cup\{x\}$, respectivamente \sref[I]{I.5.2.1}.
-Os ideais $\sh{J}$ e $\sh{J}'$ são coerentes \sref[I]{I.6.1.1},
-$\sh{J}'\subset\sh{J}$, e
-\[
-  \sh{J}''=\sh{J}/\sh{J}'
-\]
-é um $\sh{O}_X$-módulo coerente \sref[0]{0.5.3.3}, com suporte
-$\{x\}$, e $\sh{J}''_x=\kres(x)$.
-Como $\sh{L}$ é localmente livre, a sequência
-\[
-  0\longrightarrow
-  \sh{J}'\otimes\sh{L}^{\otimes n}
-  \longrightarrow
-  \sh{J}\otimes\sh{L}^{\otimes n}
-  \longrightarrow
-  \sh{J}''\otimes\sh{L}^{\otimes n}
-  \longrightarrow0
-\]
-é exata para todo $n$.
-Por hipótese, para todo $n$ suficientemente grande,
-\[
-  \HH^1(X,\sh{J}'\otimes\sh{L}^{\otimes n})=0.
-\]
-
+Viu-se que \emph{a)} implica \emph{b)} (\hyperref[III.2.2.1-fr]{2.2.1}, (ii)). É
+trivial que \emph{b)} implica \emph{c)}, e resta provar que \emph{c)} implica
+\emph{a)}. Pode-se limitar ao caso em que $Y$ é afim (\textbf{II}, 4.6.4), e provar
+nesse caso que $\mathcal L$ é amplo; bastará mostrar que, quando
+$h$ percorre o conjunto das seções dos $\mathcal L^{\otimes n}$
+$(n>0)$ sobre $X$, aqueles dentre os $X_h$ que são afins formam uma
+cobertura de $X$ (\textbf{II}, 4.5.2). Para isso, mostremos que, para todo ponto
+\emph{fechado} $x$ de $X$ e toda vizinhança aberta afim $U$ de $x$, existe um
+$n$ e um $h\in\Gamma(X,\mathcal L^{\otimes n})$ tais que
+$x\in X_h\subset U$; $X_h$ será necessariamente afim (\textbf{I}, 1.3.6), e a
+reunião desses $X_h$ será um aberto de $X$ que contém todos os pontos
+fechados de $X$, e, por conseguinte, o próprio $X$, pois $X$ é noetheriano
+(\textbf{I}, 6.3.7 e \textbf{0}\textsubscript{I}, 2.1.3). Seja $\mathcal J$ (resp.
+$\mathcal J'$) o feixe quase-coerente de ideais de $\mathcal O_X$
+que define o subpré-esquema fechado reduzido de $X$ com espaço
+subjacente $X\setmin U$ (resp. $(X\setmin U)\cup\{x\}$) (\textbf{I}, 5.2.1); é claro que
+$\mathcal J$ e $\mathcal J'$ são coerentes (\textbf{I}, 6.1.1), que
+$\mathcal J'\subset\mathcal J$ e que
+$\mathcal J''=\mathcal J/\mathcal J'$ é um $\mathcal O_X$-Módulo
+coerente (\textbf{0}\textsubscript{I}, 5.3.3) com suporte $\{x\}$ e tal
+que $\mathcal J''_x=\boldsymbol{k}(x)$. Como $\mathcal L$ é localmente livre, a
+sequência
+$0\to\mathcal J'\otimes\mathcal L^{\otimes n}
+\to\mathcal J\otimes\mathcal L^{\otimes n}
+\to\mathcal J''\otimes\mathcal L^{\otimes n}\to0$
+é exata para todo $n$, e, por hipótese, existe $n$ suficientemente grande tal
+que $H^1(X,\mathcal J'\otimes\mathcal L^{\otimes n})=0$; a sequência
+exata de cohomologia
 \oldpage[III]{112}
-
-A sequência exata de cohomologia mostra, portanto, que
-\[
-  \Gamma(X,\sh{J}\otimes\sh{L}^{\otimes n})
-  \longrightarrow
-  \Gamma(X,\sh{J}''\otimes\sh{L}^{\otimes n})
-\]
-é sobrejetivo.
-Uma seção $g$ de $\sh{J}''\otimes\sh{L}^{\otimes n}$ sobre $X$ tal que
+prova, portanto, que o homomorfismo
+$\Gamma(X,\mathcal J\otimes\mathcal L^{\otimes n})
+\to
+\Gamma(X,\mathcal J''\otimes\mathcal L^{\otimes n})$
+é \emph{sobrejetivo}. Uma seção $g$ de
+$\mathcal J''\otimes\mathcal L^{\otimes n}$ sobre $X$ tal que
 $g(x)\neq0$ é, portanto, a imagem de uma seção
-\[
-  h\in\Gamma(X,\sh{J}\otimes\sh{L}^{\otimes n})
-  \subset\Gamma(X,\sh{L}^{\otimes n});
-\]
-a inclusão deduz-se de \sref[0]{0.5.4.1}.
-Por construção, $h(x)\neq0$, enquanto $h(z)=0$ para todo $z\notin U$.
-Assim, $x\in X_h\subset U$, o que prova a afirmação.
+$h\in\Gamma(X,\mathcal J\otimes\mathcal L^{\otimes n})
+\subset\Gamma(X,\mathcal L^{\otimes n})$ (pois, em virtude de
+(\textbf{0}\textsubscript{I}, 5.4.1),
+$\mathcal J\otimes\mathcal L^{\otimes n}$ é um sub-$\mathcal O_X$-Módulo
+de $\mathcal L^{\otimes n}$); tem-se, por definição, $h(x)\neq0$ e
+$h(z)=0$ para $z\notin U$, o que conclui a demonstração.
 \end{proof}
 
 \begin{proposition}[2.6.2]
-\label{III.2.6.2}
-Seja $Y$ um pré-esquema noetheriano, seja $f:X\to Y$ um morfismo de
-tipo finito, seja $g:X'\to X$ um morfismo finito sobrejetivo, seja
-$\sh{L}$ um $\sh{O}_X$-módulo invertível, e ponhamos
-\[
-  \sh{L}'=g^*(\sh{L}).
-\]
-Suponhamos que existe um subconjunto $Z$ de $X$, próprio sobre $Y$
-\sref[II]{II.5.4.10}, tal que, para todo $x\in X-Z$, ou $X$ é
-normal em $x$, ou
-\[
-  \bigl(g_*(\sh{O}_{X'})\bigr)_x
-\]
-é um $\sh{O}_{X,x}$-módulo livre.
-Então $\sh{L}$ é amplo para $f$ se e apenas se $\sh{L}'$ é amplo para
-$f\circ g$.
+\label{III.2.6.2-fr}
+Sejam $Y$ um pré-esquema noetheriano, $f:X\to Y$ um morfismo de tipo
+finito, $g:X'\to X$ um morfismo finito sobrejetivo, $\mathcal L$ um
+$\mathcal O_X$-Módulo invertível e $\mathcal L'=g^*(\mathcal L)$.
+Supõe-se verificada a condição seguinte: existe um subconjunto $Z$ de
+$X$, próprio sobre $Y$ (\textbf{II}, 5.4.10), tal que, para todo $x\in X\setmin Z$, ou
+$X$ é normal no ponto $x$, ou $(g_*(\mathcal O_{X'}))_x$ é um
+$\mathcal O_x$-módulo livre. Nessas condições, para que $\mathcal L$
+seja amplo relativamente a $f$, é necessário e suficiente que $\mathcal L'$ seja amplo
+relativamente a $f\circ g$.
 \end{proposition}
 
 \begin{proof}
 \begin{env}[2.6.2.1]
-\label{III.2.6.2.1}
-Como $g$ é afim, a condição é necessária \sref[II]{II.5.1.12}.
-Para provar que é suficiente, podemos supor que $Y$ é afim.
-\sref[II]{II.4.6.4}.
-Primeiro vamos mostrar que também podemos limitar-nos ao caso em que $X$ é
-reducido.
+\label{III.2.6.2.1-fr}
+Uma vez que $g$ é afim, a condição é necessária (\textbf{II}, 5.1.12). Para
+ver que é suficiente, pode-se supor $Y$ afim (\textbf{II}, 4.6.4).
+Mostremos, além disso, que se pode limitar ao caso em que $X$ é \emph{reduzido}. Com
+efeito, seja $j:X_{\mathrm{red}}\to X$ a injeção canônica, e ponhamos
+$X_1=X_{\mathrm{red}}$, $X'_1=X'\times_X X_1$, de modo que se tem o
+diagrama comutativo
+\[
+\xymatrix{
+X'\ar[d]_g & X'_1\ar[l]_{j'}\ar[d]^{g_1\, .}\\
+X & X_1\ar[l]^{j}
+}
+\tag{2.6.2.2}\label{III.2.6.2.2-fr}
+\]
 
-Seja $j:X_{\mathrm{red}}\to X$ a imersão canônica, e ponhamos
-\[
-  X_1=X_{\mathrm{red}},
-  \qquad
-  X'_1=X'\times_X X_1.
-\]
-Então temos o diagrama comutativo
-\[
-  \xymatrix{
-    X'\ar[d]_g &
-    X'_1\ar[l]_{j'}\ar[d]^{g_1}\\
-    X &
-    X_1\ar[l]^{j}
-  }
-  \label{III.2.6.2.2}\tag{2.6.2.2}
-\]
-O morfismo $f\circ j$ é do tipo finito \sref[I]{I.6.3.4}, e
-$g_1$ é finito \sref[II]{II.6.1.5},~(iii).
-Se $\sh{L}'$ é amplo para $f\circ g$, então
-$j'^*(\sh{L}')$ é amplo para $f\circ g\circ j'$, porque $j'$ é uma
-imersão fechada \sref[II]{II.5.1.12} e \sref[I]{I.4.3.2}.
-Se $Z_1=j^{-1}(Z)$, então $Z_1$ é próprio sobre $Y$
-\sref[II]{II.5.4.10}.
-Além disso, se $X$ é normal em um ponto $x$, também o é $X_{\mathrm{red}}$
-nesse ponto; e, se
-$\bigl(g_*(\sh{O}_{X'})\bigr)_x$ é um $\sh{O}_{X,x}$-módulo livre,
-então \sref[II]{II.1.5.2} mostra que
-\[
-  \bigl((g_1)_*(\sh{O}_{X'_1})\bigr)_x
-\]
-é um $\sh{O}_{X_1,x}$-módulo livre.
-Finalmente, como $X$ é noetheriano \sref[I]{I.6.3.7}, a amplitude de
-$j^*(\sh{L})$ implica a de $\sh{L}$ \sref[II]{II.4.5.14}.
-Como
-\[
-  j'^*(\sh{L}')=g_1^*(j^*(\sh{L})),
-\]
-Isto demonstra a redução anunciada.
-Em seguida, assumimos que $Y$ é afim e que $X$ é reduzido.
+O morfismo $f\circ j$ é então de tipo finito (\textbf{I}, 6.3.4), e $g_1$ é
+um morfismo finito (\textbf{II}, 6.1.5, (iii)); se $\mathcal L'$ é amplo relativamente a
+$f\circ g$, $j'^*(\mathcal L')$ é amplo relativamente a $f\circ g\circ j'$, pois
+$j'$ é uma imersão fechada (\textbf{II}, 5.1.12 e \textbf{I}, 4.3.2). Se se põe
+$Z_1=j^{-1}(Z)$, $Z_1$ é próprio sobre $Y$ (\textbf{II}, 5.4.10); por outro lado,
+se $X$ é normal em um ponto $x$, o mesmo vale evidentemente para
+$X_{\mathrm{red}}$; enfim, se $(g_*(\mathcal O_{X'}))_x$ é um
+$\mathcal O_x$-módulo livre, resulta imediatamente de (\textbf{II}, 1.5.2) que
+$((g_1)_*(\mathcal O_{X'_1}))_x$ é um $\mathcal O_{X_1,x}$-módulo
+livre. Enfim, como $X$ é noetheriano (\textbf{I}, 6.3.7), se
+$j^*(\mathcal L)$ é amplo, $\mathcal L$ é amplo (\textbf{II}, 4.5.14), e,
+como $j'^*(\mathcal L')=g_1^*(j^*(\mathcal L))$, isso conclui a
+redução anunciada. Supomos, portanto, doravante, $Y$ \emph{afim} e $X$
+\emph{reduzido}.
 \end{env}
 
-As hipóteses de \sref[II]{II.6.6.11} são agora satisfeitas.
-Existem um $Y$-pré-esquema reduzido $X_2$ e um
-$Y$-morfismo finito birracional
-\[
-  h:X_2\to X
-\]
-cuja restrição a $h^{-1}(X-Z)$ é um isomorfismo sobre $X-Z$, e
-tal que $h^*(\sh{L})$ é amplo.
-Substituindo $X'$ por $X_2$, ficamos reduzidos a demonstrar a proposição sob
-a hipótese adicional de que $g$ possui as propriedades que acabamos de listar para
-$h$.
-Seguimos denotando por $Z$ um subesquema fechado de $X$, próprio sobre
-$Y$ \sref[II]{II.5.4.10}, cujo espaço subjacente é o subconjunto dado
-$Z$.
+Estando então verificadas as hipóteses de (\textbf{II}, 6.6.11), existe um
+$Y$-pré-esquema reduzido $X_2$, e um $Y$-morfismo $h:X_2\to X$ \emph{finito} e
+\emph{birracional} tal que a restrição de $h$ a $h^{-1}(X\setmin Z)$ seja um
+\emph{isomorfismo} sobre $X\setmin Z$ e $h^*(\mathcal L)$ seja amplo. Substituindo-se
+$X'$ por $X_2$, vê-se que se fica reduzido a demonstrar a proposição
+supondo-se, além disso, que \emph{$g$ possui as propriedades que acabaram de ser
+enumeradas para $h$}. Designaremos ainda por $Z$ um subpré-esquema de
+$X$ com $Z$ como espaço subjacente, que é próprio sobre $Y$
+(\textbf{II}, 5.4.10).
 
 \begin{env}[2.6.2.3]
-\label{III.2.6.2.3}
-Seja $X_1$ um subpreesquema fechado de $X$, seja $j:X_1\to X$ a
-imersão canônica, e seja
-\[
-  X'_1=g^{-1}(X_1)=X'\times_X X_1,
-\]
-com imersão canônica $j':X'_1\to X'$.
-O quadrado correspondente é novamente \eqref{III.2.6.2.2}.
-Ponhamos
-\[
-  \sh{L}_1=j^*(\sh{L}),
-  \qquad
-  \sh{L}'_1=j'^*(\sh{L}')=g_1^*(\sh{L}_1).
-\]
-Então $\sh{L}'_1$ é amplo para $f\circ g\circ j'$
-\sref[II]{II.5.1.12}.
-Se $Z_1=j^{-1}(Z)$, o subpré-esquema fechado $Z_1$ de $X_1$ é próprio
-sobre $Y$ \sref[II]{II.5.4.2},~(ii).
-Em outras palavras, as hipóteses de \sref{III.2.6.2} verificam-se para
-$X_1$, $\sh{L}_1$, $g_1$ e $Z_1$.
+\label{III.2.6.2.3-fr}
+Sejam agora $X_1$ um \emph{subpré-esquema fechado} de $X$,
+$j:X_1\to X$ a injeção canônica,
+$X'_1=g^{-1}(X_1)=X'\times_X X_1$ sua imagem inversa,
+$j':X'_1\to X'$ a injeção canônica, de modo que se tem o diagrama
+comutativo (\hyperref[III.2.6.2.2-fr]{2.6.2.2}); ponhamos
+$\mathcal L_1=j^*(\mathcal L)$,
+$\mathcal L'_1=j'^*(\mathcal L')=g_1^*(\mathcal L_1)$, de modo que
+$\mathcal L'_1$ seja amplo relativamente a $f\circ g\circ j'$ (\textbf{II}, 5.1.12). Se se
+põe $Z_1=j^{-1}(Z)$, o subpré-esquema fechado $Z_1$ de $X_1$ é próprio
+sobre $Y$ (\textbf{II}, 5.4.2, (ii)). Em outras palavras, \emph{as hipóteses de}
+(\hyperref[III.2.6.2-fr]{2.6.2}) \emph{são verificadas para} $X_1$,
+$\mathcal L_1$, $g_1$ e $Z_1$.
 \end{env}
 
 \oldpage[III]{113}
-
-Isso nos permite demonstrar \sref{III.2.6.2} por indução noetheriana
-\sref[0]{0.2.2.2} Quando a restrição de $g$ a $g^{-1}(X-Z)$ é um
-isomorfismo sobre $X-Z$; como foi visto em \sref{III.2.6.2.1}, esse caso é
-suficiente.
-Basta mostrar que, se a conclusão de \sref{III.2.6.2} valer
-para $\sh{L}_1$ sobre todo subpré-esquema fechado $X_1$ de $X$ cujo
-o espaço subjacente não é $X$, então também vale para $\sh{L}$.
+Isso nos permitirá demonstrar
+(\hyperref[III.2.6.2-fr]{2.6.2}) por \emph{indução noetheriana}
+(\textbf{0}\textsubscript{I}, 2.2.2) no caso em que a restrição de $g$ a
+$g^{-1}(X\setmin Z)$ é um \emph{isomorfismo} sobre $X\setmin Z$ (o que é suficiente para
+nosso propósito, como se viu em
+(\hyperref[III.2.6.2.2-fr]{2.6.2.2})): bastará estabelecer que, se, para
+todo subpré-esquema fechado $X_1$ de $X$ cujo espaço subjacente é
+$\neq X$, a conclusão de (\hyperref[III.2.6.2-fr]{2.6.2}) é verdadeira
+para o feixe $\mathcal L_1$, então também é verdadeira para o
+feixe $\mathcal L$.
 
 \begin{env}[2.6.2.4]
-\label{III.2.6.2.4}
-Ponhamos
-\[
-  \sh{A}=\sh{O}_X,
-  \qquad
-  \sh{B}=g_*(\sh{O}_{X'}).
-\]
-Como $g$ é birracional e $X$ é reduzido, $\sh{B}$ é uma
-sub-$\sh{A}$-álgebra do feixe $\sh{R}(X)$ de anéis totais de frações,
-e é um $\sh{A}$-módulo coerente.
-Além disso,
-\[
-  \sh{B}|_{X-Z}=\sh{A}|_{X-Z}.
-\]
-Seja $\sh{K}$ o condutor de $\sh{B}$ sobre $\sh{A}$, ou seja, o maior
-sub-$\sh{A}$-módulo quase-coerente de $\sh{A}$ tal que
-\[
-  \sh{B}\sh{K}\subset\sh{A}.
-\]
-Equivalentemente, $\sh{K}$ é o anulador do
-$\sh{A}$-módulo $\sh{B}/\sh{A}$ \sref[0]{0.5.3.7}.
-Segue-se que
-\[
-  \sh{B}\sh{K}=\sh{K}.
-\]
-É claro que $\sh{K}_x=\sh{A}_x$ em todo ponto que admita uma vizinhança
-$W_x$ sobre o qual $g:g^{-1}(W_x)\to W_x$ é um isomorfismo.
-Isto ocorre, em particular, em todo ponto de $X-Z$, e em uma
-vizinhança de todo ponto genérico de uma componente irredutível de
-$X$.
-
-Seja
-\[
-  Z_1=\Spec(\sh{A}/\sh{K})
-\]
-o subpré-esquema fechado de $X$ definido por $\sh{K}$.
-É próprio sobre $Y$, porque seu espaço subjacente é fechado em $Z$
-\sref[II]{II.5.4.10}.
-A definição de $\sh{K}$ também dá
-\[
-  \sh{B}|_{X-Z_1}=\sh{A}|_{X-Z_1}.
-\]
-Podemos, portanto, reduzir-nos ao caso
-\[
-  Z=\Spec(\sh{A}/\sh{K}).
-\]
-Como $X-Z_1$ é um subconjunto aberto não vazio de $X$, podemos também
-supor que o espaço subjacente de $Z$ seja diferente de $X$.
+\label{III.2.6.2.4-fr}
+Sejam então $\mathcal A=\mathcal O_X$, $\mathcal B=g_*(\mathcal O_{X'})$,
+de modo que $\mathcal B$ seja uma sub-$\mathcal A$-Álgebra de
+$\mathcal R(X)$, que é um $\mathcal A$-Módulo coerente; além disso, a
+restrição $\mathcal B|(X\setmin Z)$ é igual a $\mathcal A|(X\setmin Z)$. Seja
+$\mathcal K$ o \emph{condutor} de $\mathcal B$ sobre $\mathcal A$, isto é,
+o maior sub-$\mathcal A$-Módulo quase-coerente de $\mathcal A$ tal
+que $\mathcal B.\mathcal K\subset\mathcal A$ (ou ainda o \emph{anulador} do
+$\mathcal A$-Módulo $\mathcal B/\mathcal A$
+(\textbf{0}\textsubscript{I}, 5.3.7)), o que implica
+$\mathcal B.\mathcal K=\mathcal K$. É claro que
+$\mathcal K_x=\mathcal A_x$ em todos os pontos que admitem uma vizinhança
+$W_x$ tal que $g$ seja um isomorfismo de $g^{-1}(W_x)$ sobre $W_x$, e, em
+particular, em todos os pontos de $X\setmin Z$ e em uma vizinhança de todo
+ponto genérico de uma componente irredutível de $X$. Consideremos então
+o subpré-esquema fechado $Z_1=\operatorname{Spec}(\mathcal A/\mathcal K)$
+de $X$ definido por $\mathcal K$; ainda é \emph{próprio} sobre $Y$, pois o
+subespaço $Z_1$ é fechado em $Z$ (\textbf{II}, 5.4.10). Além disso, a definição
+de $\mathcal K$ mostra que
+$\mathcal B|(X\setmin Z_1)=\mathcal A|(X\setmin Z_1)$; vê-se, portanto, que sempre se pode
+reduzir ao caso em que
+$Z=\operatorname{Spec}(\mathcal A/\mathcal K)$, e, como se viu que
+$X\setmin Z_1$ é um aberto não vazio de $X$, sempre se pode supor que
+o espaço $Z$ é \emph{distinto} de $X$.
 \end{env}
 
 \begin{env}[2.6.2.5]
-\label{III.2.6.2.5}
-Consideremos $X'$ como $\Spec(\sh{B})$, já que $g$ é afim, e seja
-\[
-  \sh{K}'=\widetilde{\sh{K}}.
-\]
-Este é um ideal coerente de $\sh{O}_{X'}$ que satisfaz
-$g_*(\sh{K}')=\sh{K}$ \sref[II]{II.1.4.1}.
-O subpré-esquema fechado
-\[
-  Z'=g^{-1}(Z)=Z\times_X X'
-\]
-de $X'$ é definido por $\sh{K}'$ e é igual a
-\[
-  \Spec(\sh{B}/\sh{K})
-\]
-\sref[II]{II.1.4.10}.
-O morfismo $h:Z'\to Z$ é finito \sref[II]{II.6.1.5},~(iii);
-portanto, $Z'$ é próprio sobre $Y$ \sref[II]{II.6.1.11} e
-\sref[II]{II.5.4.2},~(ii).
+\label{III.2.6.2.5-fr}
+Consideremos $X'$ como igual a $\operatorname{Spec}(\mathcal B)$ (pois
+$g$ é afim) e seja $\mathcal K'=\widetilde{\mathcal K}$, Ideal
+coerente de $\mathcal O_{X'}$ tal que $g_*(\mathcal K')=\mathcal K$
+(\textbf{II}, 1.4.1); o subpré-esquema fechado
+$Z'=g^{-1}(Z)=Z\times_X X'$ de $X'$ é definido por $\mathcal K'$ e igual
+a $\operatorname{Spec}(\mathcal B/\mathcal K)$ (\textbf{II}, 1.4.10); como
+$h:Z'\to Z$ é um morfismo finito (\textbf{II}, 6.1.5, (iii)), $Z'$ é \emph{próprio}
+sobre $Y$ (\textbf{II}, 6.1.11 e 5.4.2, (ii)).
 
-Devemos demonstrar que, para todo $x\in X$ e toda vizinhança aberta $U$
-de $x$, existem um inteiro $n>0$ e uma seção $s$ de
-$\sh{L}^{\otimes n}$ sobre $X$ tais que
-\[
-  x\in X_s\subset U
-\]
-\sref[II]{II.4.5.2}.
-Distinguimos dos casos.
+Posto isso, precisamos provar que, para todo $x\in X$ e toda vizinhança
+aberta $U$ de $x$, existe uma seção $s$ de um
+$\mathcal L^{\otimes n}$ $(n>0)$ sobre $X$ tal que
+$x\in X_s\subset U$ (\textbf{II}, 4.5.2); distinguiremos dois casos:
 
-\smallskip
-\noindent
-$1^\circ$ Vamos primeiro supor que $x\in X-Z$.
-Podemos, evidentemente, supor que $U\subset X-Z$, de modo que
-$U'=g^{-1}(U)$ não intersecta $Z'$.
-Como $\sh{L}'$ é amplo, existem $n>0$ e uma seção $s'$ de
-$\sh{L}'^{\otimes n}$ sobre $X'$ tais que
+$1^\circ$ Tem-se $x\in X\setmin Z$; pode-se evidentemente supor então que se tem
+também $U\subset X\setmin Z$, logo o aberto $U'=g^{-1}(U)$ não encontra
+$Z'$. Como $\mathcal L'$ é amplo por hipótese, existe um $n>0$ e
+uma seção $s'$ de $\mathcal L'^{\otimes n}$ sobre $X'$ tal
+que $x'=g^{-1}(x)\in X'_{s'}\subset g^{-1}(U)$ (\textbf{II}, 4.5.2). Além disso,
+pode-se supor que $\mathcal K'\otimes\mathcal L'^{\otimes n}$ seja
+gerado por suas seções sobre $X'$ (\textbf{II}, 4.5.5), logo, como
+$\mathcal K'_{x'}=\mathcal O_{x'}$, há uma dessas seções $s''$
+tal que $s''(x')\neq0$; multiplicando-a por $s'$ (o que equivale a
+substituir $n$ por $2n$), vê-se que se pode também supor que
+$x'\in X'_{s''}\subset g^{-1}(U)$. Sendo assim, resulta de
+(\textbf{0}\textsubscript{I}, 5.4.10) que se tem um isomorfismo canônico
 \[
-  x'=g^{-1}(x)\in X'_{s'}\subset g^{-1}(U)
+\Gamma(X,\mathcal K\otimes\mathcal L^{\otimes n})
+\xrightarrow{\sim}
+\Gamma(X',\mathcal K'\otimes\mathcal L'^{\otimes n}).
 \]
-\sref[II]{II.4.5.2}.
-Também podemos supor que
-$\sh{K}'\otimes\sh{L}'^{\otimes n}$ é gerado por suas seções globais
-\sref[II]{II.4.5.5}.
-Como $\sh{K}'_{x'}=\sh{O}_{X',x'}$, uma destas seções, digamos $s''$, é
-não nula em $x'$.
-Multiplicando por $s'$ e substituindo assim $n$ por $2n$, podemos obter
-que
-\[
-  x'\in X'_{s''}\subset g^{-1}(U).
-\]
-Por \sref[0]{0.5.4.10}, existe um isomorfismo canônico
-\[
-  \Gamma(X,\sh{K}\otimes\sh{L}^{\otimes n})
-  \xrightarrow{\sim}
-  \Gamma(X',\sh{K}'\otimes\sh{L}'^{\otimes n}).
-\]
-A seção $s$ de $\sh{K}\otimes\sh{L}^{\otimes n}$ correspondente a
-$s''$ possui manifestamente as propriedades exigidas.
 
-\smallskip
-\noindent
-$2^\circ$ Agora vamos supor que $x\in Z$.
-Seja $\sh{J}$ o ideal coerente de $\sh{O}_X$ que define o
-subpreesquema fechado reduzido cujo espaço subjacente é $X-U$, e consideremos em
-$\sh{B}$ os ideais coerentes
+A seção $s$ de $\mathcal K\otimes\mathcal L^{\otimes n}$ que
+corresponde a $s''$ por esse isomorfismo tem evidentemente as propriedades
+desejadas.
 
+$2^\circ$ Tem-se $x\in Z$. Seja $\mathcal J$ o Ideal coerente de
+$\mathcal O_X$ que define o subpré-esquema fechado reduzido de $X$ com
+espaço subjacente $X\setmin U$, e consideremos \emph{em} $\mathcal B$ os Ideais
 \oldpage[III]{114}
+coerentes $\mathcal J\mathcal B$ e
+$\mathcal J\mathcal K=\mathcal J(\mathcal K\mathcal B)
+=\mathcal K(\mathcal J\mathcal B)$, de modo que se tem o diagrama
+de inclusões
+\[
+\xymatrix@R=1.5em{
+\mathcal J\mathcal B\ar[r] & \mathcal B\\
+\mathcal J\ar[r]\ar[u] &
+\mathcal A\ar[u]\\
+\mathcal J\mathcal K\mathcal B=\mathcal J\mathcal K
+\ar[r]\ar[u] &
+\mathcal K\ar[u]
+}
+\tag{2.6.2.6}\label{III.2.6.2.6-fr}
+\]
 
+Seja $\mathcal J'$ o Ideal coerente $(\mathcal J\mathcal B)^\sim$ de
+$\mathcal O_{X'}$, de modo que $\mathcal J\mathcal B=g_*(\mathcal J')$,
+$\mathcal J'\mathcal K'=(\mathcal J\mathcal K\mathcal B)^\sim$ e, por
+conseguinte,
+$\mathcal J'/\mathcal J'\mathcal K'
+=(\mathcal J\mathcal B/\mathcal J\mathcal K\mathcal B)^\sim$
+(\textbf{II}, 1.4.4). Como $\mathcal J|V=\mathcal J\mathcal K|V$ para todo
+aberto $V$ que não encontra $Z$, vê-se que o suporte de
+$\mathcal J'/\mathcal J'\mathcal K'$ está \emph{contido em} $Z'$. Como $Z'$ é
+próprio sobre $Y$, pode-se aplicar (\hyperref[III.2.2.4-fr]{2.2.4}), e
+vê-se que, para $n$ suficientemente grande, a aplicação canônica
 \[
-  \sh{J}\sh{B}
-  \qquad\text{e}\qquad
-  \sh{J}\sh{K}
-  =
-  \sh{J}(\sh{K}\sh{B})
-  =
-  \sh{K}(\sh{J}\sh{B}).
+\Gamma(X',\mathcal J'\otimes\mathcal L'^{\otimes n})
+\longrightarrow
+\Gamma(X',(\mathcal J'/\mathcal J'\mathcal K')
+\otimes\mathcal L'^{\otimes n})
 \]
-Temos o diagrama de inclusões
-\[
-  \xymatrix@R=1.5em{
-    \sh{J}\sh{B}\ar@{^{(}->}[r] &
-    \sh{B}\\
-    \sh{J}\ar@{^{(}->}[r]\ar@{^{(}->}[u] &
-    \sh{A}\ar@{^{(}->}[u]\\
-    \sh{J}\sh{K}\sh{B}=\sh{J}\sh{K}
-      \ar@{^{(}->}[r]\ar@{^{(}->}[u] &
-    \sh{K}\ar@{^{(}->}[u]
-  }
-  \label{III.2.6.2.6}\tag{2.6.2.6}
-\]
-Seja $\sh{J}'=(\sh{J}\sh{B})^\sim$ o ideal coerente de
-$\sh{O}_{X'}$ tal que
-\[
-  g_*(\sh{J}')=\sh{J}\sh{B}.
-\]
-Então
-\[
-  \sh{J}'\sh{K}'=(\sh{J}\sh{K}\sh{B})^\sim,
-  \qquad
-  \sh{J}'/\sh{J}'\sh{K}'
-  =
-  (\sh{J}\sh{B}/\sh{J}\sh{K}\sh{B})^\sim
-\]
-\sref[II]{II.1.4.4}.
-Como $\sh{J}|_V=\sh{J}\sh{K}|_V$ sobre todo subconjunto aberto $V$ disjunto
-de $Z$, o suporte de $\sh{J}'/\sh{J}'\sh{K}'$ está contido em
-$Z'$.
-Como $Z'$ é próprio sobre $Y$, \sref{III.2.2.4} mostra que, para todo
-$n$ suficientemente grande, a aplicação canônica
-\[
-  \Gamma(X',\sh{J}'\otimes\sh{L}'^{\otimes n})
-  \longrightarrow
-  \Gamma\bigl(
-    X',
-    (\sh{J}'/\sh{J}'\sh{K}')\otimes\sh{L}'^{\otimes n}
-  \bigr)
-\]
-é sobrejetiva.
-Por \sref[0]{0.5.4.10}, segue-se que a aplicação canônica
-\[
-  \Gamma(X,\sh{J}\sh{B}\otimes\sh{L}^{\otimes n})
-  \longrightarrow
-  \Gamma\bigl(
-    X,
-    (\sh{J}\sh{B}/\sh{J}\sh{K}\sh{B})
-      \otimes\sh{L}^{\otimes n}
-  \bigr)
-\]
-é sobrejetiva.
+é \emph{sobrejetiva}.
 
-Sejam $i:Z\to X$ e $i':Z'\to X'$ as imersões canônicas.
-São parte do diagrama comutativo
+Mas, em virtude de (\textbf{0}\textsubscript{I}, 5.4.10),
+conclui-se que a aplicação canônica
 \[
-  \xymatrix{
-    X'\ar[d]_g &
-    Z'\ar[l]_{i'}\ar[d]^h\\
-    X &
-    Z\ar[l]^{i}
-  }
+\Gamma(X,\mathcal J\mathcal B\otimes\mathcal L^{\otimes n})
+\longrightarrow
+\Gamma(X,(\mathcal J\mathcal B/\mathcal J\mathcal K\mathcal B)
+\otimes\mathcal L^{\otimes n})
 \]
-Ponhamos
-\[
-  \sh{M}=i^*(\sh{L}),
-  \qquad
-  \sh{M}'=i'^*(\sh{L}').
-\]
-Como $\sh{L}'$ é amplo, $\sh{M}'$ é amplo.
-\sref[II]{II.5.1.12}, e
-\[
-  \sh{M}'=h^*(\sh{M}).
-\]
-A hipótese de indução noetheriana, aplicada pois $Z\neq X$, mostra agora
-que $\sh{M}$ é amplo.
-Por conseguinte, para todo $n$ suficientemente grande,
-\[
-  i^*(\sh{J}/\sh{J}\sh{K})\otimes\sh{M}^{\otimes n}
-\]
-é gerado por suas seções sobre $Z$ \sref[II]{II.4.5.5}.
-Como
-\[
-  \sh{J}/\sh{J}\sh{K}
-  =
-  i_*\bigl(i^*(\sh{J}/\sh{J}\sh{K})\bigr),
-\]
-\sref[0]{0.5.4.10} dá uma seção $s$ de
-\[
-  (\sh{J}/\sh{J}\sh{K})\otimes\sh{L}^{\otimes n}
-\]
-sobre $X$, para algum $n$ suficientemente grande, tal que $s(x)\neq0$.
-De fato, $\sh{J}_x=\sh{A}_x$ pela definição de $\sh{J}$, enquanto
-$\sh{K}_x\neq\sh{A}_x$ por hipótese.
+é \emph{sobrejetiva}.
 
-O diagrama \eqref{III.2.6.2.6} mostra que $s$ é também uma seção de
+Sendo assim, sejam $i:Z\to X$ a injeção canônica,
+$i':Z'\to X'$ a injeção canônica, de modo que se tem o diagrama
+comutativo
 \[
-  (\sh{J}\sh{B}/\sh{J}\sh{K}\sh{B})
-  \otimes\sh{L}^{\otimes n}
+\xymatrix{
+X'\ar[d]_g & Z'\ar[l]_{i'}\ar[d]^{h}\\
+X & Z\ar[l]^{i}
+}
 \]
-sobre $X$.
-É, portanto, a imagem canônica de uma seção
-\[
-  t\in\Gamma(X,\sh{J}\sh{B}\otimes\sh{L}^{\otimes n}).
-\]
-Por definição, a imagem de $t$ módulo
-$\sh{J}\sh{K}\sh{B}\otimes\sh{L}^{\otimes n}$ pertence a
-\[
-  \frac{\sh{J}\otimes\sh{L}^{\otimes n}}
-       {\sh{J}\sh{K}\sh{B}\otimes\sh{L}^{\otimes n}}.
-\]
-O diagrama \eqref{III.2.6.2.6} implica, portanto, que $t$ é uma seção
-de $\sh{J}\otimes\sh{L}^{\otimes n}$ e, em particular, uma seção de
-$\sh{L}^{\otimes n}$.
-Temos $t(x)\neq0$, logo $x\in X_t$.
-Pela definição de $\sh{J}$, a seção $t$ anula-se sobre $X-U$, o
-suporte de $\sh{O}_X/\sh{J}$.
-Assim, $X_t\subset U$, e a demonstração está terminada.
+
+Sejam $\mathcal M=i^*(\mathcal L)$, $\mathcal M'=i'^*(\mathcal L')$;
+como $\mathcal L'$ é amplo, $\mathcal M'$ é amplo (\textbf{II}, 5.1.12), e,
+por outro lado, $\mathcal M'=h^*(\mathcal M)$; conclui-se, portanto, da
+hipótese de indução noetheriana (pois $Z\neq X$) que
+$\mathcal M$ é \emph{amplo}. Por conseguinte,
+$i^*(\mathcal J/\mathcal J\mathcal K)\otimes\mathcal M^{\otimes n}$ é
+gerado por suas seções sobre $Z$ para $n$ suficientemente grande
+(\textbf{II}, 4.5.5). Como
+$\mathcal J/\mathcal J\mathcal K=i_*(i^*(\mathcal J/\mathcal J\mathcal K))$,
+deduz-se ainda de (\textbf{0}\textsubscript{I}, 5.4.10) que existe uma seção
+$s$ de $(\mathcal J/\mathcal J\mathcal K)\otimes
+\mathcal L^{\otimes n}$ sobre $X$ (para um $n$ suficientemente grande) tal
+que $s(x)\neq0$, pois se tem $\mathcal J_x=\mathcal A_x$ por
+definição de $\mathcal J$ e $\mathcal K_x\neq\mathcal A_x$ por
+hipótese. O diagrama (\hyperref[III.2.6.2.6-fr]{2.6.2.6}) mostra que
+$s$ também é uma seção de
+$(\mathcal J\mathcal B/\mathcal J\mathcal K\mathcal B)
+\otimes\mathcal L^{\otimes n}$ sobre $X$, logo $s$ é a \emph{imagem
+canônica de uma seção $t$ de}
+$(\mathcal J\mathcal B)\otimes\mathcal L^{\otimes n}$ sobre $X$.
+Mas, por definição, a imagem canônica $s$ de $t$ mod.
+$(\mathcal J\mathcal K\mathcal B)\otimes\mathcal L^{\otimes n}$ está
+em
+$(\mathcal J\otimes\mathcal L^{\otimes n})/
+(\mathcal J\mathcal K\mathcal B\otimes\mathcal L^{\otimes n})$
+logo, em virtude de (\hyperref[III.2.6.2.6-fr]{2.6.2.6}), isso implica que
+$t$ é uma \emph{seção de} $\mathcal J\otimes\mathcal L^{\otimes n}$
+sobre $X$ e, \emph{a fortiori}, uma seção de
+$\mathcal L^{\otimes n}$. Viu-se acima que $t(x)\neq0$, logo
+$x\in X_t$, e, por definição de $\mathcal J$, $t(y)=0$ em $X\setmin U$, que
+é o suporte de $\mathcal O_X/\mathcal J$; logo $X_t\subset U$, o que
+conclui a demonstração.
 \end{env}
 \end{proof}
 
 \oldpage[III]{115}
+\begin{remark}[2.6.3]
+\label{III.2.6.3-fr}
+\upshape Quando $X$ é \emph{próprio} sobre $Y$, pode-se demonstrar
+(\hyperref[III.2.6.2-fr]{2.6.2}) mais simplesmente, raciocinando como no
+teorema de Chevalley (\textbf{II}, 6.7.1), com auxílio de
+(\hyperref[III.2.6.1-fr]{2.6.1}) e do lema (\textbf{II}, 6.7.1.1).
+\end{remark}
 
-\begin{env}[2.6.3]
-\label{III.2.6.3}
-\emph{Observação.}
-Quando $X$ é próprio sobre $Y$, a Proposição~\sref{III.2.6.2} pode ser demonstrada
-mais simplesmente raciocinando como no teorema de Chevalley
-\sref[II]{II.6.7.1}, com a ajuda da Proposição~\sref{III.2.6.1} e
-do lema \sref[II]{II.6.7.1.1}.
-\end{env}
