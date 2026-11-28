@@ -1,0 +1,632 @@
+\subsection{Feixes e fibrados tangentes relativos; derivações.}
+\EGAReaderTarget{ega4.c04.subsec.16-5}{IV.16.5}
+
+\begin{env}[16.5.1]
+\EGAReaderTarget{ega4.c04.statement.16-5-1}{IV.16.5.1}
+Seja $f=(\psi,\theta):X\to S$ um morfismo de espaços anelados. Para todo
+$\mathcal{O}_X$-módulo $\mathscr{F}$, chama-se \emph{$S$-derivação}
+(ou \emph{$(X/S)$-derivação}, ou \emph{$f$-derivação}) \emph{de
+$\mathcal{O}_X$ em $\mathscr{F}$} todo homomorfismo de \emph{feixes de
+grupos aditivos} $D:\mathcal{O}_X\to\mathscr{F}$ que satisfaz as condições
+seguintes:
+\begin{enumerate}
+\item[\emph{a)}] para todo aberto $V$ de $X$ e todo par de seções
+$(t_1,t_2)$ de $\mathcal{O}_X$ sobre $V$, tem-se
+\[
+  D(t_1t_2)=t_1D(t_2)+D(t_1)t_2;
+  \tag{16.5.1.1}
+  \label{IV.16.5.1.1}
+\]
+\item[\emph{b)}] para todo aberto $V$ de $X$, toda seção $t$ de $\mathcal{O}_X$
+sobre $V$ e toda seção $s$ de $\mathcal{O}_S$ sobre um aberto
+$\mathbf{U}$ de $S$ tal que $V\subset f^{-1}(U)$, tem-se
+\[
+  D((s|V)t)=(s|V)D(t).
+  \tag{16.5.1.2}
+  \label{IV.16.5.1.2}
+\]
+\end{enumerate}
+
+É claro que isso equivale a dizer que, para todo $x\in X$,
+o homomorfismo de grupos aditivos
+$D_x:\mathcal{O}_x\to\mathscr{F}_x$ é uma
+$\mathcal{O}_{f(x)}$-\emph{derivação}.
+
+Outra interpretação consiste em considerar a $\mathcal{O}_X$-álgebra
+$\mathscr{D}_{\mathcal{O}_X}(\mathscr{F})$ igual a
+$\mathcal{O}_X\oplus\mathscr{F}$, cuja estrutura de álgebra é definida pela
+condição de que, para todo aberto $V$ de $X$, o produto de duas seções de
+$\mathcal{O}_X$ (resp. de uma seção de $\mathcal{O}_X$ e uma seção de
+$\mathscr{F}$) sobre $V$ é dado pela estrutura de anel de
+$\Gamma(V,\mathcal{O}_X)$ (resp. pela estrutura de
+$\Gamma(V,\mathcal{O}_X)$-módulo de $\Gamma(V,\mathscr{F})$), e o produto de
+duas seções de $\mathscr{F}$ sobre $V$ é tomado igual a 0; então,
+$\mathscr{F}$ é um ideal de
+$\mathscr{D}_{\mathcal{O}_X}(\mathscr{F})$, núcleo da aumentação canônica
+$\mathscr{D}_{\mathcal{O}_X}(\mathscr{F})\to\mathcal{O}_X$, e dizer que $D$
+é uma $S$-derivação de $\mathcal{O}_X$ em $\mathscr{F}$ significa que
+$1_{\mathcal{O}_X}+D$ é um $\mathcal{O}_S$-\emph{homomorfismo de álgebras} de
+$\mathcal{O}_X$ em $\mathscr{D}_{\mathcal{O}_X}(\mathscr{F})$ que, composto
+com a aumentação, dá $1_{\mathcal{O}_X}$.
+
+As $S$-derivações de $\mathcal{O}_X$ em $\mathscr{F}$ formam evidentemente
+um $\Gamma(X,\mathcal{O}_X)$-\emph{módulo}
+$\operatorname{D\acute{e}r}_S(\mathcal{O}_X,\mathscr{F})$.
+
+Quando $\mathscr{F}=\mathcal{O}_X$, uma $S$-derivação de $\mathcal{O}_X$ em
+si próprio chama-se simplesmente uma \emph{$S$-derivação de $\mathcal{O}_X$}.
+\end{env}
+
+\begin{proposition}[16.5.2]
+\label{IV.16.5.2}
+Sejam $A$ um anel, $B$ uma $A$-álgebra, $L$ um $B$-módulo; põe-se
+$S=\operatorname{Spec}(A)$, $X=\operatorname{Spec}(B)$,
+$\mathscr{F}=\widetilde{L}$. Então a aplicação $D\leadsto\Gamma(D)$ que a
+toda $S$-derivação $D$ de $\mathcal{O}_X$ em $\mathscr{F}$ faz
+corresponder a aplicação $\Gamma(D):t\leadsto D(t)$ de $B$ em $L$ é um
+isomorfismo de $B$-módulos de
+$\operatorname{D\acute{e}r}_S(\mathcal{O}_X,\mathscr{F})$ em
+$\operatorname{D\acute{e}r}_A(B,L)$ \textup{(cf. (\textbf{0}, 20.1.2))}.
+\end{proposition}
+
+Isso resulta imediatamente da interpretação dada anteriormente das $S$-derivações
+em termos
+\oldpage[IV-4]{28}
+de homomorfismos de álgebras, da interpretação análoga dada em
+(\textbf{0}, 20.1.6) e da correspondência canônica entre homomorfismos de
+$\mathcal{O}_X$-álgebras e homomorfismos de $B$-álgebras (\textbf{I}, 1.3.13 e
+1.3.8).
+
+\begin{proposition}[16.5.3]
+\label{IV.16.5.3}
+Seja $f=(\psi,\theta):X\to S$ um morfismo de pré-esquemas.
+\begin{enumerate}
+\item[\textup{(i)}] O diferencial
+$d_{X/S}:\mathcal{O}_X\to\varOmega_{X/S}^1$ \textup{(16.3.6)} é uma $S$-derivação.
+\item[\textup{(ii)}] Para todo $\mathcal{O}_X$-módulo $\mathscr{F}$, a aplicação
+$u\leadsto u\circ d_{X/S}$ é um isomorfismo de
+$\Gamma(X,\mathcal{O}_X)$-módulos
+\[
+  \operatorname{Hom}_{\mathcal{O}_X}(\varOmega_{X/S}^1,\mathscr{F})
+  \xrightarrow{\sim}
+  \operatorname{D\acute{e}r}_S(\mathcal{O}_X,\mathscr{F}).
+  \tag{16.5.3.1}
+  \label{IV.16.5.3.1}
+\]
+\end{enumerate}
+\end{proposition}
+
+A afirmação (i) já foi assinalada em (16.3.6). Por outro lado, é imediato (em
+virtude de (\textbf{0}, 20.4.8)) que $u\leadsto u\circ d_{X/S}$ é injetiva, considerando
+as restrições de ambos os membros ao talo $\mathcal{O}_x$ e utilizando
+(16.4.16.2). Para ver que o homomorfismo (16.5.3.1) é sobrejetivo,
+consideremos uma $S$-derivação $D:\mathcal{O}_X\to\mathscr{F}$; para todo
+aberto afim $V=\operatorname{Spec}(B)$ de $X$ tal que $f(V)$ esteja contido
+em um aberto afim $U=\operatorname{Spec}(A)$ de $S$,
+$D_V:B\to\Gamma(V,\mathscr{F})$ é uma $A$-derivação, portanto existe um
+\emph{único} $B$-homomorfismo
+$u_V:\Omega_{B/A}^1\to\Gamma(V,\mathscr{F})$ tal que
+$D_V=u_V\circ d_{B/A}$ (\textbf{0}, 20.4.8); além disso, a unicidade de $u_V$ mostra
+imediatamente que, para todo aberto afim $W\subset V$, tem-se $u_W=u_V|W$, portanto os
+$u_V$ definem um homomorfismo de $\mathcal{O}_X$-módulos
+$u:\mathcal{O}_X\to\mathscr{F}$ que responde à questão.
+
+\begin{env}[16.5.4]
+\EGAReaderTarget{ega4.c04.statement.16-5-4}{IV.16.5.4}
+Com as notações de (16.5.1), para todo aberto $U$ de $X$,
+$\operatorname{D\acute{e}r}_S(\mathcal{O}_U,\mathscr{F}|U)$ é um
+$\Gamma(U,\mathcal{O}_X)$-módulo e é claro que a aplicação
+$U\leadsto\operatorname{D\acute{e}r}_S(\mathcal{O}_U,\mathscr{F}|U)$ é um
+pré-feixe; de fato, é até mesmo um \emph{feixe} (e, portanto, um
+$\mathcal{O}_X$-módulo), em virtude da caracterização pontual das
+$S$-derivações vista em (16.5.1). Esse $\mathcal{O}_X$-módulo é denotado por
+$\mathscr{D}\!\acute{e}r_S(\mathcal{O}_X,\mathscr{F})$ e chama-se
+\emph{feixe de $S$-derivações de $\mathcal{O}_X$ em $\mathscr{F}$}; o
+que se acaba de ver também se expressa mediante o corolário seguinte:
+\end{env}
+
+\begin{corollary}[16.5.5]
+\label{IV.16.5.5}
+Para todo $\mathcal{O}_X$-módulo $\mathscr{F}$, o homomorfismo de
+$\mathcal{O}_X$-módulos deduzido de $u\leadsto u\circ d_{X/S}$
+\[
+  \mathscr{H}\!om_{\mathcal{O}_X}(\varOmega_{X/S}^1,\mathscr{F})
+  \longrightarrow
+  \mathscr{D}\!\acute{e}r_S(\mathcal{O}_X,\mathscr{F})
+  \tag{16.5.5.1}
+  \label{IV.16.5.5.1}
+\]
+é bijetivo.
+\end{corollary}
+
+\begin{corollary}[16.5.6]
+\label{IV.16.5.6}
+\begin{enumerate}
+\item[\textup{(i)}] Se o morfismo $f:X\to S$ é localmente de apresentação finita e
+se $\mathscr{F}$ é um $\mathcal{O}_X$-módulo quase-coerente, então
+$\mathscr{D}\!\acute{e}r_S(\mathcal{O}_X,\mathscr{F})$ é um
+$\mathcal{O}_X$-módulo quase-coerente.
+\item[\textup{(ii)}] Se, além disso, $S$ é localmente noetheriano e se $\mathscr{F}$ é
+coerente, então $\mathscr{D}\!\acute{e}r_S(\mathcal{O}_X,\mathscr{F})$ é um
+$\mathcal{O}_X$-módulo coerente.
+\end{enumerate}
+\end{corollary}
+
+A afirmação (i) resulta do isomorfismo (16.5.5.1), de (16.4.22) e de
+(\textbf{I}, 1.3.12); a afirmação (ii) resulta de ($\mathbf{0}_{\mathrm I}$, 5.3.5).
+
+\begin{env}[16.5.7]
+\EGAReaderTarget{ega4.c04.statement.16-5-7}{IV.16.5.7}
+Põe-se
+\[
+  \mathfrak{G}_{X/S}=
+  \mathscr{H}\!om_{\mathcal{O}_X}(\varOmega_{X/S}^1,\mathcal{O}_X)
+  =\mathscr{D}\!\acute{e}r_S(\mathcal{O}_X,\mathcal{O}_X)
+  \tag{16.5.7.1}
+  \label{IV.16.5.7.1}
+\]
+e diz-se que é o \emph{feixe de $S$-derivações de
+$\mathcal{O}_X$}, ou também o \emph{feixe tangente de $X$ relativo a
+$S$}: ele é, portanto, o \emph{dual} do $\mathcal{O}_X$-módulo
+$\varOmega_{X/S}^1$. Se $f$ é localmente de apresentação
+\oldpage[IV-4]{29}
+finita, $\mathfrak{G}_{X/S}$ é um $\mathcal{O}_X$-módulo quase-coerente; se,
+além disso, $S$ é localmente noetheriano, $\mathfrak{G}_{X/S}$ é coerente
+(16.5.6).
+\end{env}
+
+\begin{env}[16.5.8]
+\label{IV.16.5.8}
+Suponhamos, mais particularmente, que $\varOmega_{X/S}^1$ seja um
+$\mathcal{O}_X$-módulo \emph{localmente livre} (de posto finito) (o que ocorrerá
+quando $f$ for \emph{suave} (17.2.3)); então $\mathfrak{G}_{X/S}$ é um
+$\mathcal{O}_X$-módulo localmente livre e tem o mesmo posto que $\varOmega_{X/S}^1$
+em cada ponto. Mais precisamente, suponhamos que $\varOmega_{X/S}^1$ tenha
+posto $n$ em um ponto $x$; existem então $n$ seções $s_i$ ($1\leq i\leq n$)
+de $\mathcal{O}_X$ sobre uma vizinhança afim $U$ de $x$ tais que as
+imagens canônicas dos $ds_i$ em
+$\varOmega_{X/S}^1\otimes_{\mathcal{O}_X}\boldsymbol{k}(x)$ formam uma base desse
+$\boldsymbol{k}(x)$-espaço vetorial; em virtude do lema de Nakayama, os germes
+$(ds_i)_x=d(s_i)_x$ dos $ds_i$ no ponto $x$ formam uma base do
+$\mathcal{O}_x$-módulo $(\varOmega_{X/S}^1)_x$, portanto, restringindo $U$, pode-se
+supor que os $ds_i$ formam uma \emph{base} do
+$\Gamma(U,\mathcal{O}_X)$-módulo $\Gamma(U,\varOmega_{X/S}^1)$. Então o
+$\Gamma(U,\mathcal{O}_X)$-módulo $\Gamma(U,\mathfrak{G}_{X/S})$ é dual do
+anterior; denota-se por $(D_i)_{1\leq i\leq n}$ ou por
+$\left(\frac{\partial}{\partial s_i}\right)_{1\leq i\leq n}$ a base dual de
+$(ds_i)_{1\leq i\leq n}$, de modo que, por (16.5.3), tem-se
+\[
+  D_is_j=\langle D_i,ds_j\rangle
+  =\left\langle\frac{\partial}{\partial s_i},ds_j\right\rangle
+  =\delta_{ij}\qquad\text{(índice de Kronecker).}
+  \tag{16.5.8.1}
+  \label{IV.16.5.8.1}
+\]
+Toda $\Gamma(S,\mathcal{O}_S)$-derivação da
+$\Gamma(S,\mathcal{O}_S)$-álgebra $\Gamma(U,\mathcal{O}_X)$ escreve-se, portanto,
+de maneira única
+\[
+  D=\sum_{i=1}^n a_iD_i=\sum_{i=1}^n a_i\frac{\partial}{\partial s_i}
+\]
+onde os $a_i$ ($1\leq i\leq n$) são seções de $\mathcal{O}_X$ sobre
+$U$. Para toda seção $g\in\Gamma(U,\mathcal{O}_X)$, se se põe
+$dg=\sum_{i=1}^n c_i ds_i$, tem-se
+$c_i=\langle D_i,dg\rangle=D_ig$ em virtude de (16.5.8.1), isto é,
+\[
+  dg=\sum_{i=1}^n(D_ig)ds_i
+  =\sum_{i=1}^n\frac{\partial g}{\partial s_i}ds_i.
+  \tag{16.5.8.2}
+  \label{IV.16.5.8.2}
+\]
+\end{env}
+
+\begin{env}[16.5.9]
+\label{IV.16.5.9}
+Sejam $D_1$, $D_2$ duas $S$-derivações de $\mathcal{O}_X$. Para todo aberto
+$U$ de $X$, se $D_1^U$, $D_2^U$ são as derivações correspondentes do
+anel $\Gamma(U,\mathcal{O}_X)$, o \emph{colchete}
+\[
+  [D_1^U,D_2^U]=D_1^U\circ D_2^U\setmin D_2^U\circ D_1^U
+\]
+é também uma derivação desse anel, de modo que o
+$\psi^*(\mathcal{O}_S)$-endomorfismo de $\mathcal{O}_X$
+\[
+  [D_1,D_2]=D_1\circ D_2\setmin D_2\circ D_1
+  \tag{16.5.9.1}
+  \label{IV.16.5.9.1}
+\]
+é novamente uma $S$-derivação; como se verifica imediatamente que esse colchete
+satisfaz a identidade de Jacobi, vê-se que se definiu assim sobre
+$\operatorname{D\acute{e}r}_S(\mathcal{O}_X,\mathcal{O}_X)$ uma estrutura de
+$\Gamma(S,\mathcal{O}_S)$-\emph{álgebra de Lie}. Como a definição dessa
+estrutura comuta com a restrição a um aberto de $X$, vê-se que
+$\mathfrak{G}_{X/S}$ está canonicamente munido de uma estrutura de
+$\psi^*(\mathcal{O}_S)$-\emph{álgebra de Lie}. Observe-se que a aplicação
+$(D_1,D_2)\to[D_1,D_2]$ \emph{não é
+$\Gamma(X,\mathcal{O}_X)$-bilinear}.
+\end{env}
+
+\begin{env}[16.5.10]
+\label{IV.16.5.10}
+Para toda mudança de base $g:S'\to S$, se se puser $X'=X\times_S S'$, viu-se
+em (16.4.5) que há um isomorfismo canônico
+\[
+  \varOmega_{X/S}^1\otimes_S S'\xrightarrow{\sim}\varOmega_{X'/S'}^1
+  \tag{16.5.10.1}
+  \label{IV.16.5.10.1}
+\]
+\oldpage[IV-4]{30}
+do qual se deduz, em virtude de (16.5.10.1), um homomorfismo canônico
+(Bourbaki, \emph{Alg.}, cap. II, 3\textsuperscript{a} ed., \S~5,
+n\textsuperscript{o} 3)
+\[
+  \mathfrak{G}_{X/S}\otimes_{\mathcal{O}_S}\mathcal{O}_{S'}
+  \longrightarrow\mathfrak{G}_{X'/S'}
+  \tag{16.5.10.2}
+  \label{IV.16.5.10.2}
+\]
+que, em geral, não é nem injetivo nem sobrejetivo. Contudo:
+\end{env}
+
+\begin{proposition}[16.5.11]
+\label{IV.16.5.11}
+\begin{enumerate}
+\item[\textup{(i)}] Se $g:S'\to S$ é um morfismo plano e se $f$ é localmente de
+tipo finito \textup{(resp.}\ localmente de apresentação finita\textup{)}, o homomorfismo
+\textup{(16.5.10.2)} é injetivo \textup{(resp.}\ bijetivo\textup{)}.
+\item[\textup{(ii)}] Se $\varOmega_{X/S}^1$ é um $\mathcal{O}_X$-módulo localmente livre
+de tipo finito, o homomorfismo \textup{(16.5.10.2)} é bijetivo.
+\end{enumerate}
+\end{proposition}
+
+Com efeito, a afirmação (ii) resulta de Bourbaki, \emph{Alg.}, cap. II,
+3\textsuperscript{a} ed., \S~5, n\textsuperscript{o} 3, prop. 7. A afirmação
+(i) resulta igualmente de Bourbaki, \emph{Alg. comm.}, cap. I, \S~2,
+n\textsuperscript{o} 10, prop. 11 e do fato de que, se $f$ é localmente de tipo
+finito (resp.\ localmente de apresentação finita), $\varOmega_{X/S}^1$ é um
+$\mathcal{O}_X$-módulo de tipo finito (resp.\ de apresentação finita) ((16.3.9)
+e (16.4.22)).
+
+\begin{env}[16.5.12]
+\EGAReaderTarget{ega4.c04.statement.16-5-12}{IV.16.5.12}
+Visto que $\varOmega_{X/S}^1$ é um $\mathcal{O}_X$-módulo quase-coerente, pode-se
+considerar o fibrado vetorial sobre $X$ definido por $\varOmega_{X/S}^1$
+(\textbf{II}, 1.7.8)
+\[
+  T_{X/S}=\mathbf{V}(\varOmega_{X/S}^1)
+  \tag{16.5.12.1}
+  \label{IV.16.5.12.1}
+\]
+que se chama \emph{fibrado tangente de $X$ relativo a $S$}. Tem-se, portanto, uma
+bijeção canônica (\textbf{II}, 1.7.9)
+\[
+  \Gamma(T_{X/S}/S)\xrightarrow{\sim}
+  \operatorname{Hom}_{\mathcal{O}_X}(\varOmega_{X/S}^1,\mathcal{O}_X)
+  =\Gamma(X,\mathfrak{G}_{X/S})
+\]
+por definição de $\mathfrak{G}_{X/S}$, e, nesse isomorfismo, pode-se
+substituir $X$ por qualquer aberto $U$ de $X$; pode-se dizer, portanto, que o
+\emph{feixe tangente} de $X$ relativo a $S$ é isomorfo ao
+\emph{feixe de germes de seções sobre $S$} do fibrado tangente de $X$
+relativo a $S$. Se $f:X\to Y$ é um $S$-morfismo, viu-se em (16.4.19)
+que há um homomorfismo canônico
+$f_{X/Y/S}:f^*(\varOmega_{Y/S}^1)\to\varOmega_{X/S}^1$, o que fornece, levando em conta
+que
+\[
+  \mathbf{V}(f^*(\varOmega_{Y/S}^1))
+  =\mathbf{V}(\varOmega_{Y/S}^1)\times_Y X\qquad\text{(\textbf{II}, 1.7.11),}
+\]
+um $X$-morfismo
+$T_{X/S}(f):T_{X/S}\to T_{Y/S}\times_Y X$. Se $g:Y\to Z$ é um segundo
+$S$-morfismo, tem-se
+$T_{X/S}(g\circ f)=(T_{Y/S}(g)\times1_X)\circ T_{X/S}(f)$ (\textbf{0}, 20.5.4.1).
+
+Resulta de (16.5.10.1) e de (\textbf{II}, 1.7.11) que, para toda mudança de base
+$g:S'\to S$, há um isomorfismo canônico
+\[
+  T_{X'/S'}\xrightarrow{\sim}T_{X/S}\times_S S'
+  =T_{X/S}\times_X X'.
+  \tag{16.5.12.2}
+  \label{IV.16.5.12.2}
+\]
+\end{env}
+
+\begin{env}[16.5.13]
+\EGAReaderTarget{ega4.c04.statement.16-5-13}{IV.16.5.13}
+Para todo ponto $x\in X$, chama-se \emph{espaço tangente a $X$ no ponto $x$}
+(relativo a $S$) o conjunto de pontos da fibra
+$T_{X/S}\times_X\operatorname{Spec}(\boldsymbol{k}(x))$ \emph{racionais sobre $\boldsymbol{k}(x)$}, isto é,
+o conjunto
+\[
+  T_{X/S}(x)=
+  \operatorname{Hom}_{\mathbf{k}(x)}
+  (\varOmega_{X/S}^1\otimes_{\mathcal{O}_X}\boldsymbol{k}(x),\boldsymbol{k}(x))
+  \tag{16.5.13.1}
+  \label{IV.16.5.13.1}
+\]
+que é o \emph{dual} do $\boldsymbol{k}(x)$-espaço vetorial
+$\Omega_{\mathcal{O}_x/\mathcal{O}_s}^1/
+\mathfrak{m}_x.\Omega_{\mathcal{O}_x/\mathcal{O}_s}^1$. Quando
+$\varOmega_{X/S}^1$ é um $\mathcal{O}_X$-módulo de \emph{tipo finito},
+$T_{X/S}(x)$ é, portanto, um espaço vetorial de dimensão finita sobre $\boldsymbol{k}(x)$ e, para
+toda
+\oldpage[IV-4]{31}
+mudança de base $g:S'\to S$ e todo ponto
+$x'\in X'=X\times_S S'$ sobre $x$, há um isomorfismo canônico
+\[
+  T_{X'/S'}(x')\xrightarrow{\sim}
+  T_{X/S}(x)\otimes_{\mathbf{k}(x)}\boldsymbol{k}(x').
+  \tag{16.5.13.2}
+  \label{IV.16.5.13.2}
+\]
+
+Se $x$ é \emph{racional sobre $\boldsymbol{k}(s)$}, em que $s=f(x)$ (de modo que
+$\boldsymbol{k}(s)\to \boldsymbol{k}(x)$ é um isomorfismo), resulta de (16.4.13) que há um
+isomorfismo canônico
+\[
+  T_{X/S}(x)=T_{X_s/\mathbf{k}(s)}(x)
+  =\operatorname{Hom}_{\mathbf{k}(s)}
+  (\mathfrak{m}'_x/\mathfrak{m}'_x{}^2,\boldsymbol{k}(s))
+  \tag{16.5.13.3}
+  \label{IV.16.5.13.3}
+\]
+em que $\mathfrak{m}'_x$ é o ideal maximal de
+$\mathcal{O}_{X_s,x}=\mathcal{O}_{X,x}/
+\mathfrak{m}_s\mathcal{O}_{X,x}$. No caso em que $S$ é o espectro de um corpo
+$k$, recupera-se assim a definição de Zariski do espaço tangente em um
+ponto $x\in X$ \emph{racional sobre $k$}, como dual de
+$\mathfrak{m}_x/\mathfrak{m}_x^2$.
+
+Seja $Y$ um segundo $S$-pré-esquema e seja $g:Y\to X$ um $S$-morfismo; há
+então um homomorfismo canônico de $\mathcal{O}_Y$-módulos (16.4.19)
+\[
+  g_{Y/X/S}:g^*(\varOmega_{X/S}^1)\longrightarrow\varOmega_{Y/S}^1.
+  \tag{16.5.13.4}
+  \label{IV.16.5.13.4}
+\]
+Observemos agora que, se $y\in Y$ e $x=g(y)$, tem-se
+\[
+  g^*(\varOmega_{X/S}^1)\otimes_{\mathcal{O}_Y}\boldsymbol{k}(y)
+  =(\varOmega_{X/S}^1\otimes_{\mathcal{O}_X}\boldsymbol{k}(x))
+  \otimes_{\mathbf{k}(x)}\boldsymbol{k}(y)
+\]
+e, por conseguinte, se $\varOmega_{X/S}^1$ é um $\mathcal{O}_X$-módulo
+\emph{de tipo finito}, pode-se identificar
+\[
+  \operatorname{Hom}_{\mathbf{k}(y)}
+  (g^*(\varOmega_{X/S}^1)\otimes_{\mathcal{O}_Y}\boldsymbol{k}(y),\boldsymbol{k}(y))
+\]
+com $T_{X/S}(x)\otimes_{\mathbf{k}(x)}\boldsymbol{k}(y)$. Deduz-se então do homomorfismo
+(16.5.13.4) um homomorfismo de \emph{$\boldsymbol{k}(y)$-espaços vetoriais}
+\[
+  T_y(g):T_{Y/S}(y)\longrightarrow
+  T_{X/S}(x)\otimes_{\mathbf{k}(x)}\boldsymbol{k}(y)
+  \tag{16.5.13.5}
+  \label{IV.16.5.13.5}
+\]
+chamado \emph{aplicação linear tangente a $g$ no ponto $y$}. Quando $y$ é
+\emph{racional sobre $\boldsymbol{k}(s)$}, podem-se identificar $\boldsymbol{k}(s)$, $\boldsymbol{k}(y)$ e $\boldsymbol{k}(x)$, e
+$T_y(g)$ é então um homomorfismo de $\boldsymbol{k}(s)$-espaços vetoriais
+$T_{Y/S}(y)\to T_{X/S}(x)$; observe-se, além disso, que, nesse caso,
+$g^*(\varOmega_{X/S}^1)\otimes_{\mathcal{O}_Y}\boldsymbol{k}(y)$ identifica-se com
+$\varOmega_{X/S}^1\otimes_{\mathcal{O}_X}\boldsymbol{k}(x)$, e o homomorfismo anterior fica
+assim definido sem nenhuma condição de finitude sobre $\varOmega_{X/S}^1$ e não é
+senão o homomorfismo $T_{Y/S}(g)$ (16.5.12) restrito à fibra no ponto
+$y$ de $T_{Y/S}$.
+\end{env}
+
+\begin{env}[16.5.14]
+\label{IV.16.5.14}
+A interpretação das derivações de uma $A$-álgebra $B$ em um $B$-módulo
+$L$, dada em (\textbf{0}, 20.1.1), traduz-se na linguagem dos pré-esquemas da
+seguinte maneira.
+
+Consideremos dois morfismos de pré-esquemas $f:X\to S$, $g:Y\to S$, e um
+subpré-esquema fechado $Y_0$ de $Y$ definido por um ideal \emph{de quadrado nulo}
+$\mathscr{J}$ de $\mathcal{O}_Y$ (de modo que $Y$ e $Y_0$ têm o
+\emph{mesmo espaço topológico subjacente}). Suponhamos dado um $S$-morfismo
+$u_0:Y_0\to X$, de modo que se tem um diagrama comutativo
+\[
+  \xymatrix{
+    X\ar[d]_-f & Y_0\ar[l]_-{u_0}\ar[d]^j\\
+    S & Y\ar@{-->}[ul]_-u\ar[l]^-g
+  }
+  \tag{16.5.14.1}
+  \label{IV.16.5.14.1}
+\]
+\oldpage[IV-4]{32}
+e queremos determinar se existem \emph{$S$-morfismos}
+$u:Y\to X$ tais que $u_0=u\circ j$ (isto é, se é possível
+completar o diagrama anterior com a seta pontilhada $u$, de modo que continue
+sendo \emph{comutativo}).
+
+Para tanto, consideremos um aberto afim $U=\operatorname{Spec}(C)$ de $Y$;
+sua imagem inversa $j^{-1}(U)$ é o aberto afim
+$U_0=\operatorname{Spec}(C/\mathfrak{L})$, onde
+$\mathfrak{L}=\Gamma(U,\mathscr{J})$, ideal \emph{de quadrado nulo} em $C$;
+suporemos $U$ suficientemente pequeno para que $u_0(U_0)$ esteja contido em um
+aberto afim $V=\operatorname{Spec}(B)$ de $X$, e
+$g(U)=f(u_0(U_0))$ contido em um aberto afim
+$W=\operatorname{Spec}(A)$ de $S$, de modo que $B$ e $C$ são
+$A$-álgebras e que $u_0|U_0$ corresponde a um $A$-homomorfismo $\psi$ de
+$B$ em $C/\mathfrak{L}$; seja $P(U_0)$ o conjunto das restrições $u|U$
+dos morfismos procurados, que correspondem canonicamente aos
+$A$-homomorfismos de álgebras $\varphi:B\to C$ tais que o \emph{composto}
+$B\xrightarrow{\varphi}C\to C/\mathfrak{L}$
+\emph{seja igual a $\psi$}. Sabe-se então por (\textbf{0}, 20.1.1) que o conjunto desses
+homomorfismos é vazio ou é da forma
+$\varphi_1+\operatorname{D\acute{e}r}_A(B,\mathfrak{L})$; quando $P(U_0)$ não é
+vazio, o grupo aditivo $\operatorname{D\acute{e}r}_A(B,\mathfrak{L})$ atua por
+adição em $P(U_0)$, que é, portanto, um \emph{espaço afim} para o grupo
+aditivo $\operatorname{D\acute{e}r}_A(B,\mathfrak{L})$ (ou também um
+\emph{espaço homogêneo principal} (ou \emph{torsor}) \emph{sob}
+$\operatorname{D\acute{e}r}_A(B,\mathfrak{L})$).
+
+Observemos agora que, como $\mathfrak{L}$ é dotado de uma estrutura de
+$B$-módulo por meio de $\psi$, tem-se um \emph{isomorfismo}
+$v\leadsto v\circ d_{B/A}$ de
+$\operatorname{Hom}_B(\Omega_{B/A}^1,\mathfrak{L})$ em
+$\operatorname{D\acute{e}r}_A(B,\mathfrak{L})$ (\textbf{0}, 20.4.8). Além disso, como
+$\mathfrak{L}$ é de quadrado nulo e, portanto, um $(C/\mathfrak{L})$-módulo, todo
+$B$-homomorfismo $v:\Omega_{B/A}^1\to\mathfrak{L}$ pode ser considerado
+como um $(C/\mathfrak{L})$-homomorfismo
+$\Omega_{B/A}^1\otimes_B(C/\mathfrak{L})\to\mathfrak{L}$. Como
+$\mathscr{J}$ é de quadrado nulo, pode ser considerado um
+$\mathcal{O}_{Y_0}$-módulo quase-coerente; introduzamos o
+$\mathcal{O}_{Y_0}$-módulo
+\[
+  \mathscr{G}=\mathscr{H}om(u_0^*(\varOmega_{X/S}^1),\mathscr{J});
+  \tag{16.5.14.2}
+  \label{IV.16.5.14.2}
+\]
+resulta então do fato de que
+$\Omega_{B/A}^1=\Gamma(V,\varOmega_{X/S}^1)$ (16.3.7) que se pode escrever
+$\operatorname{D\acute{e}r}_A(B,\mathfrak{L})=\Gamma(U_0,\mathscr{G})$.
+
+Como $P(U_0)$ se define como conjunto de $S$-morfismos $U\to X$, está
+claro que $U_0\leadsto P(U_0)$ é um \emph{feixe de conjuntos}
+$\mathscr{P}$ sobre $Y_0$. Utilizemos esse fato para provar que a aplicação
+$h:\Gamma(U_0,\mathscr{G})\times P(U_0)\to P(U_0)$
+que define a estrutura de torsor em $P(U_0)$ é também independente da
+escolha de $V$ e $W$, e, além disso, que, se $U'\subset U$ é um segundo aberto
+afim de $Y$, e $U'_0$ sua imagem inversa em $Y_0$, o diagrama
+\[
+  \xymatrix{
+    \Gamma(U_0,\mathscr{G})\times P(U_0)\ar[d]\ar[r]^h
+      & P(U_0)\ar[d]\\
+    \Gamma(U'_0,\mathscr{G})\times P(U'_0)\ar[r]_{h'}
+      & P(U'_0)
+  }
+  \tag{16.5.14.3}
+  \label{IV.16.5.14.3}
+\]
+é comutativo (sendo as setas verticais os operadores de restrição).
+Em virtude da observação anterior, reduz-se a provar a comutatividade
+do diagrama precedente quando $h$ se define como acima a partir dos
+abertos afins $V$, $W$ e $h'$ a partir de abertos
+\oldpage[IV-4]{33}
+afins $V'\subset V$ e $W'\subset W$. Mas, em virtude da descrição
+anterior de $h$, isto resulta da comutatividade do diagrama (\textbf{0}, 20.5.4.2).
+
+As aplicações
+$\Gamma(U_0,\mathscr{G})\times P(U_0)\to P(U_0)$ definem, portanto, um
+homomorfismo de \emph{feixes de conjuntos}
+$m:\mathscr{G}\times\mathscr{P}\to\mathscr{P}$ tal que, para todo aberto
+$U_0$ para o qual $\Gamma(U_0,\mathscr{P})\neq\varnothing$,
+$m_{U_0}:\Gamma(U_0,\mathscr{G})\times\Gamma(U_0,\mathscr{P})\to\Gamma(U_0,\mathscr{P})$
+seja uma lei externa que define em $\Gamma(U_0,\mathscr{P})$ uma estrutura
+de torsor sob o grupo $\Gamma(U_0,\mathscr{G})$.
+\end{env}
+
+\begin{env}[16.5.15]
+\EGAReaderTarget{ega4.c04.statement.16-5-15}{IV.16.5.15}
+De modo geral, quando são dados em um espaço topológico $Z$ um
+feixe de conjuntos $\mathscr{P}$, um feixe de grupos $\mathscr{G}$ (não
+necessariamente comutativo) e um homomorfismo de feixes de conjuntos
+$m:\mathscr{G}\times\mathscr{P}\to\mathscr{P}$ tal que, para todo aberto
+$U\subset Z$ para o qual $\Gamma(U,\mathscr{P})\neq\varnothing$,
+$m_U:\Gamma(U,\mathscr{G})\times\Gamma(U,\mathscr{P})\to\Gamma(U,\mathscr{P})$
+faça de $\Gamma(U,\mathscr{P})$ um \emph{torsor} sob o grupo
+$\Gamma(U,\mathscr{G})$, diz-se que $\mathscr{P}$ é um
+\emph{pseudotorsor} (ou \emph{feixe homogêneo formalmente principal})
+\emph{sob o feixe de grupos} $\mathscr{G}$. Diz-se que $\mathscr{P}$ é um
+\emph{torsor} (ou \emph{feixe homogêneo principal}) \emph{sob} $\mathscr{G}$ se,
+além disso, $\Gamma(U,\mathscr{P})\neq\varnothing$ para todo aberto
+$U\neq\varnothing$ de uma base adequada da topologia de $Z$.
+
+Para a teoria geral dos torsores, remetemos a [42]; aqui nos
+limitaremos a recordar a correspondência canônica entre as classes
+de isomorfismo desses torsores (para um $\mathscr{G}$ \emph{dado}) e os elementos do
+conjunto de cohomologia $H^1(Z,\mathscr{G})$. Consideremos, com efeito, um
+torsor $\mathscr{P}$ sob $\mathscr{G}$ e uma cobertura aberta
+$(U_\lambda)$ de $Z$ tal que
+$\Gamma(U_\lambda,\mathscr{P})\neq\varnothing$ para todo $\lambda$;
+designemos por $p_\lambda$ um elemento de
+$\Gamma(U_\lambda,\mathscr{P})$. Para todo par de índices $\lambda$, $\mu$
+tal que $U_\lambda\cap U_\mu\neq\varnothing$, existe então um único elemento
+$\gamma_{\lambda\mu}$ de
+$\Gamma(U_\lambda\cap U_\mu,\mathscr{G})$ tal que
+$\gamma_{\lambda\mu}.(p_\mu|U_\lambda\cap U_\mu)=p_\lambda|U_\lambda\cap U_\mu$;
+além disso, se $\lambda$, $\mu$, $\nu$ são três índices tais que
+$U_\lambda\cap U_\mu\cap U_\nu\neq\varnothing$, as restrições
+$\gamma'_{\lambda\mu}$, $\gamma'_{\mu\nu}$, $\gamma'_{\lambda\nu}$ de
+$\gamma_{\lambda\mu}$, $\gamma_{\mu\nu}$, $\gamma_{\lambda\nu}$ a
+$U_\lambda\cap U_\mu\cap U_\nu$ satisfazem a condição
+$\gamma'_{\lambda\nu}=\gamma'_{\lambda\mu}\gamma'_{\mu\nu}$; isto é,
+$(\lambda,\mu)\leadsto\gamma_{\lambda\mu}$ é um 1-\emph{cociclo} da
+cobertura $(U_\lambda)$ com valores em $\mathscr{G}$. Se, para todo
+$\lambda$, $p'_\lambda$ é um segundo elemento de
+$\Gamma(U_\lambda,\mathscr{P})$, existe um único elemento
+$\beta_\lambda\in\Gamma(U_\lambda,\mathscr{G})$ tal que
+$p'_\lambda=\beta_\lambda.p_\lambda$, e o 1-cociclo
+$(\gamma'_{\lambda\mu})$ correspondente à família $(p'_\lambda)$ é dado
+por $\gamma'_{\lambda\mu}=\beta_\lambda\gamma_{\lambda\mu}\beta_\mu^{-1}$,
+isto é, é \emph{cohomólogo} a $(\gamma_{\lambda\mu})$.
+Reciprocamente, o dado de um 1-cociclo $(\gamma_{\lambda\mu})$ define, para
+todo par $(\lambda,\mu)$, um automorfismo $\theta_{\lambda\mu}$ do
+feixe \emph{de conjuntos}
+$\mathscr{G}|U_\lambda\cap U_\mu$, a saber, a translação à direita por
+$\gamma_{\lambda\mu}$, e o fato de que se trata de um cociclo mostra que se
+podem \emph{colar} os feixes de conjuntos $\mathscr{G}|U_\lambda$ com
+auxílio dos automorfismos $\theta_{\lambda\mu}$ ($\mathbf{0}_{\mathrm I}$, 3.3.1); obtém-se assim
+de maneira evidente um torsor sob $\mathscr{G}$, seja $\mathscr{P}$, e, se
+se toma como $p_\lambda$ a seção unidade sobre $U_\lambda$, o
+1-cociclo correspondente não é senão o 1-cociclo dado
+$(\gamma_{\lambda\mu})$; além disso, se se substitui
+$(\gamma_{\lambda\mu})$ por um 1-cociclo
+$\gamma'_{\lambda\mu}=\beta_\lambda\gamma_{\lambda\mu}\beta_\mu^{-1}$ que
+lhe é cohomólogo, verifica-se imediatamente que o torsor obtido é isomorfo
+a $\mathscr{P}$.
+
+Em particular, se $(\gamma_{\lambda\mu})$ é um 1-\emph{cobordo}, isto é,
+da forma
+$\gamma_{\lambda\mu}=\beta_\lambda\beta_\mu^{-1}$, o torsor obtido
+$\mathscr{P}$ é \emph{isomorfo a $\mathscr{G}$} (considerado como torsor
+sob si mesmo para as translações à esquerda); nesse caso, diz-se que
+$\mathscr{P}$ é \emph{trivial}, e a recíproca é evidente.
+
+Mais particularmente, resulta de (\textbf{III}, 1.3.1) que se tem:
+\end{env}
+
+\begin{proposition}[16.5.16]
+\label{IV.16.5.16}
+Sejam $Z$ um esquema afim, $\mathscr{G}$ um $\mathcal{O}_Z$-módulo
+quase-coerente; então todo torsor sob $\mathscr{G}$ é trivial.
+\end{proposition}
+
+\oldpage[IV-4]{34}
+Voltando ao problema considerado em (16.5.13), obtém-se, portanto:
+
+\begin{proposition}[16.5.17]
+\label{IV.16.5.17}
+Sejam $X$, $Y$ dois $S$-pré-esquemas, $Y_0$ um subpré-esquema fechado de $Y$
+definido por um ideal quase-coerente $\mathscr{J}$ de $\mathcal{O}_Y$ tal que
+$\mathscr{J}^2=0$, e $j:Y_0\to Y$ a injeção canônica. Seja
+$u_0:Y_0\to X$ um $S$-morfismo, e seja $\mathscr{P}$ o feixe de conjuntos sobre
+$Y$ tal que, para todo aberto $U$ de $Y$, $\Gamma(U,\mathscr{P})$ seja
+o conjunto dos $S$-morfismos $u:U\to X$ tais que
+$u_0|U_0=u\circ(j|U_0)$, onde $U_0=j^{-1}(U)$. Então existe em
+$\mathscr{P}$ uma estrutura de pseudotorsor sob o
+$\mathcal{O}_{Y_0}$-módulo
+$\mathscr{G}=\mathscr{H}om_{\mathcal{O}_{Y_0}}(u_0^*(\varOmega_{X/S}^1),\mathscr{J})$.
+\end{proposition}
+
+Em particular:
+
+\begin{corollary}[16.5.18]
+\label{IV.16.5.18}
+Com as notações de \textup{(16.5.16)}, suponhamos $Y$ afim e $\varOmega_{X/S}^1$ de
+apresentação finita; se existe uma cobertura aberta $(U_\alpha)$ de $Y$
+e, para cada índice $\alpha$, um $S$-morfismo $v_\alpha:U_\alpha\to X$
+tal que, se $U_\alpha^0=j^{-1}(U_\alpha)$, se tenha
+$v_\alpha\circ(j|U_\alpha^0)=u_0|U_\alpha^0$, então existe um
+$S$-morfismo $u:Y\to X$ tal que $u\circ j=u_0$.
+\end{corollary}
+
+Com efeito, $\mathscr{G}$ é então um $\mathcal{O}_{Y_0}$-módulo
+quase-coerente (\textbf{I}, 1.3.12); em virtude de (16.5.16) e do fato de que $Y_0$ é
+então afim, o feixe $\mathscr{P}$, que por hipótese é um torsor sob
+$\mathscr{G}$, e não somente um pseudotorsor, é \emph{trivial}; mas, se
+$w$ é um isomorfismo de $\mathscr{G}$ em $\mathscr{P}$ (como
+torsores sob $\mathscr{G}$), a imagem por $w$ da seção 0 de
+$\mathscr{G}$ é o $S$-morfismo $u$ procurado.

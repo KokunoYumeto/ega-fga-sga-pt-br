@@ -1,0 +1,365 @@
+\subsection{Critério de planicidade normal de Hironaka.}
+\EGAReaderTarget{ega4.c04.subsec.19-7}{subsection:IV.19.7}
+\label{IV.19.7}
+
+\begin{theorem}[19.7.1]
+\label{IV.19.7.1}
+\textup{(Hironaka).} Sejam $A$ um anel, $\mathfrak K$ um ideal de $A$, $\mathbf f=(f_1,\ldots,f_n)$ uma sequência de elementos de $A$ que é $(A/\mathfrak K)$-regular, $\mathfrak J=f_1A+\ldots+f_nA$ o ideal gerado por $\mathbf f$, $\mathfrak L=\mathfrak J+\mathfrak K$ e $M$ um $A$-módulo.
+
+Nesse caso, tem-se
+$(\operatorname{gr}_{\mathfrak K}^\bullet(M))\otimes_A(A/\mathfrak J)=(\operatorname{gr}_{\mathfrak K}^\bullet(M))\otimes_A(A/\mathfrak L)=(\operatorname{gr}_{\mathfrak K}^\bullet(M))\otimes_{A/\mathfrak K}(A/\mathfrak L)$
+pois
+$(\mathfrak K^nM/\mathfrak K^{n+1}M)\otimes_A(A/\mathfrak J)=\mathfrak K^nM/(\mathfrak K^{n+1}+\mathfrak J\mathfrak K^n)M=\mathfrak K^nM/(\mathfrak K^{n+1}+\mathfrak L\mathfrak K^n)M$
+e a última igualdade decorre de \textup{Bourbaki, \emph{Alg.}, cap. II, 3\textsuperscript{a} ed., § 3, n\textsuperscript{o} 7, cor. 2 da prop. 6}.
+
+Consideremos as seguintes condições:
+\begin{enumerate}
+  \item[\textup{a)}] $\operatorname{gr}_{\mathfrak K}^\bullet(M)$ é um $(A/\mathfrak K)$-módulo plano.
+  \item[\textup{b)}] $\operatorname{gr}_{\mathfrak L}^\bullet(M)$ é um $(A/\mathfrak L)$-módulo plano e o homomorfismo canônico \textup{(\textbf{0}, 15.1.5.2)}
+  \[
+    \psi_M:((\operatorname{gr}_{\mathfrak K}^\bullet(M))\otimes_A(A/\mathfrak L))[T_1,\ldots,T_n]\longrightarrow\operatorname{gr}_{\mathfrak L}^\bullet(M)
+  \]
+  é bijetivo.
+  \item[\textup{c)}] $(\operatorname{gr}_{\mathfrak K}^\bullet(M))\otimes_{A/\mathfrak K}(A/\mathfrak L)$ é um $(A/\mathfrak L)$-módulo plano e a sequência $\mathbf f$ é $(\operatorname{gr}_{\mathfrak K}^\bullet(M))$-regular.
+  \item[\textup{d)}] $\operatorname{gr}_{\mathfrak L}^\bullet(M)$ é um $(A/\mathfrak L)$-módulo plano e, para todo $\mathfrak p\in\operatorname{Ass}_{A/\mathfrak K}(A/\mathfrak L)$, $(\operatorname{gr}_{\mathfrak K}^\bullet(M))_{\mathfrak p}$ é um $(A/\mathfrak K)_{\mathfrak p}$-módulo plano.
+\end{enumerate}
+Têm-se então as implicações
+\[
+\xymatrix@C=3em@R=1.6em{
+  \textup{a)} \ar@{=>}[r] \ar@{=>}[dr] & \textup{c)} \ar@{=>}[r] & \textup{b)} \\
+  & \textup{d)}
+}
+\]
+Quando todo quociente de um submódulo de algum $\operatorname{gr}_{\mathfrak K}^p(M)$ \textup{($p\geq0$)} é idealmente separado relativamente a $\mathfrak J$ \textup{(Bourbaki, \emph{Alg. comm.}, cap. III, § 5, n\textsuperscript{o} 1)}, as condições \textup{a)}, \textup{b)} e \textup{c)} são equivalentes.
+
+\oldpage[IV-4]{213}
+
+Por fim, quando $A$ é noetheriano, os $f_i$ pertencem ao radical de $A$, a sequência $\mathbf f$ é $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-regular e $M$ é um $A$-módulo de tipo finito, as condições \textup{a)}, \textup{b)}, \textup{c)} e \textup{d)} são equivalentes.
+\end{theorem}
+
+A implicação \emph{a)} $\Rightarrow$ \emph{c)} é imediata (\textbf{0}, 15.1.13). Se \emph{c)} é satisfeita, resulta de (19.5.5) que $\psi_M$ é bijetivo; além disso, $\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_A(A/\mathfrak L)=\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_{A/\mathfrak K}(A/\mathfrak L)$ é um $(A/\mathfrak L)$-módulo plano, logo o mesmo ocorre com $(\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_A(A/\mathfrak L))[T_1,\ldots,T_n]$ e, por conseguinte, com $\operatorname{gr}_{\mathfrak L}^\bullet(M)$, uma vez que $\psi_M$ é um $(A/\mathfrak L)$-isomorfismo; portanto, \emph{c)} implica \emph{b)}. O fato de \emph{a)} implicar \emph{b)} mostra imediatamente que \emph{a)} implica também \emph{d)}.
+
+Quando todo quociente\footnote{O texto impresso diz apenas «tout quotient d'un $\operatorname{gr}_{\mathfrak K}^p(M)$»; para aplicar (19.5.5), requer-se, como no enunciado precedente, todo quociente de um submódulo de $\operatorname{gr}_{\mathfrak K}^p(M)$.} de algum $\operatorname{gr}_{\mathfrak K}^p(M)$ é idealmente separado relativamente a $\mathfrak J$, resulta de (19.5.5) que a condição \emph{b)} implica que $\mathbf f$ é $(\operatorname{gr}_{\mathfrak K}^\bullet(M))$-regular; além disso, como $(\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_{A/\mathfrak K}(A/\mathfrak L))[T_1,\ldots,T_n]$, isomorfo a $\operatorname{gr}_{\mathfrak L}^\bullet(M)$, é então um $(A/\mathfrak L)$-módulo plano, o mesmo ocorre com $\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_{A/\mathfrak K}(A/\mathfrak L)$, que é um somando direto daquele; demonstra-se, portanto, que \emph{b)} implica então \emph{c)}. Por outro lado, sob a mesma hipótese, \emph{c)} implica \emph{a)} em virtude de (\textbf{0}, 15.1.21) (onde a hipótese noetheriana pode ser substituída pela hipótese de que $M$ é idealmente separado relativamente a $\mathfrak J$, em virtude de ($\mathbf{0}_{\mathrm{III}}$, 10.2.1)).
+
+Resta, portanto, demonstrar que, quando $A$ é noetheriano, $M$ é de tipo finito e os $f_i$ pertencem ao radical de $A$, \emph{d)} implica \emph{a)}.
+
+Por hipótese, existe um $A$-módulo \emph{livre de tipo finito} $N$ e uma sequência exata $0\to R\to N\to M\to0$. Basta demonstrar que \emph{d)} implica \emph{b)}, pois todo quociente de um submódulo de algum $\operatorname{gr}_{\mathfrak K}^p(M)$ é então idealmente separado relativamente a $\mathfrak J$, em virtude de $\operatorname{gr}_{\mathfrak K}^p(M)$ ser um $A$-módulo de tipo finito, $\mathfrak J$ estar contido no radical de $A$ e $A$ ser noetheriano (Bourbaki, \emph{Alg. comm.}, cap. III, § 5, n\textsuperscript{o} 1); em outros termos, trata-se de ver que $\psi_M$ é \emph{bijetivo}.
+
+Como, por hipótese, a sequência $\mathbf f$ é $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-regular, ela também é $\operatorname{gr}_{\mathfrak K}^\bullet(N)$-regular; por conseguinte, pode-se aplicar (19.6.3), pois todo módulo quociente de um submódulo de algum $\operatorname{gr}_{\mathfrak K}^k(M)$ é então separado para a topologia $\mathfrak J$-pré-ádica, já que os $f_i$ pertencem ao radical de $A$ por hipótese. O diagrama comutativo (19.6.2.1) escreve-se aqui
+\begin{equation}
+\xymatrix{
+  & 0 \ar[d] \\
+  (\operatorname{gr}_{\mathfrak K}^\bullet(R,N)\otimes_{A/\mathfrak K}(A/\mathfrak L))[T_1,\ldots,T_n] \ar[r]^-{\psi_R'} \ar[d] & \operatorname{gr}_{\mathfrak L}^\bullet(R,N) \ar[d] \\
+  (\operatorname{gr}_{\mathfrak K}^\bullet(N)\otimes_{A/\mathfrak K}(A/\mathfrak L))[T_1,\ldots,T_n] \ar[r]^-{\psi_N} \ar[d] & \operatorname{gr}_{\mathfrak L}^\bullet(N) \ar[d] \\
+  (\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_{A/\mathfrak K}(A/\mathfrak L))[T_1,\ldots,T_n] \ar[r]^-{\psi_M} \ar[d] & \operatorname{gr}_{\mathfrak L}^\bullet(M) \ar[d] \\
+  0 & 0
+}
+\tag{19.7.1.1}\label{IV.19.7.1.1}
+\end{equation}
+onde $\operatorname{gr}_{\mathfrak K}^\bullet(R,N)$ (resp. $\operatorname{gr}_{\mathfrak L}^\bullet(R,N)$) é o graduado associado a $R$ para a filtração pelos $R\cap\mathfrak K^mN$ (resp. $R\cap\mathfrak L^mN$); recordemos que, nesse diagrama, as colunas são exatas e que $\psi_N$
+
+\oldpage[IV-4]{214}
+
+é \emph{bijetivo}. Trata-se, em virtude de (19.6.3), de demonstrar que $\psi_R'$ é \emph{sobrejetivo}, o que será feito em várias etapas.
+
+\begin{env}[19.7.1.2]
+\label{IV.19.7.1.2}
+Ponhamos $B=\operatorname{gr}_{\mathfrak K}^\bullet A\otimes_{A/\mathfrak K}(A/\mathfrak L)$, $P=\operatorname{gr}_{\mathfrak K}^\bullet(N)\otimes_{A/\mathfrak K}(A/\mathfrak L)$ e $Q=\operatorname{gr}_{\mathfrak L}^\bullet(R,N)$; como $\psi_N$ é bijetivo, $P[T_1,\ldots,T_n]$ identifica-se com $\operatorname{gr}_{\mathfrak L}^\bullet(N)$, e $Q$ com um $B[T_1,\ldots,T_n]$-submódulo de $P[T_1,\ldots,T_n]$; vejamos primeiro que se tem
+
+
+\begin{equation}
+  Q=(Q\cap P)[T_1,\ldots,T_n].
+  \tag{19.7.1.3}\label{IV.19.7.1.3}
+\end{equation}
+\end{env}
+
+
+Para isso, ponhamos $Z=Q/((Q\cap P)[T_1,\ldots,T_n])$; trata-se de um $B[T_1,\ldots,T_n]$-submódulo de
+$P[T_1,\ldots,T_n]/((Q\cap P)[T_1,\ldots,T_n])=(P/(Q\cap P))[T_1,\ldots,T_n]$
+Como $(A/\mathfrak L)$-módulo, ele é, portanto, isomorfo a um submódulo de uma soma direta de $(A/\mathfrak L)$-módulos isomorfos a $P/(Q\cap P)=(P+Q)/Q$. Mas $(P+Q)/Q$ é um $(A/\mathfrak L)$-módulo isomorfo a um submódulo de $P[T_1,\ldots,T_n]/Q$, que nada mais é que $\operatorname{gr}_{\mathfrak L}^\bullet(M)$ em virtude do diagrama (19.7.1.1). Portanto,
+\begin{equation}
+  \operatorname{Ass}_{A/\mathfrak L}(Z)\subset\operatorname{Ass}_{A/\mathfrak L}(\operatorname{gr}_{\mathfrak L}^\bullet(M)).
+  \tag{19.7.1.4}\label{IV.19.7.1.4}
+\end{equation}
+
+Mas cada $\operatorname{gr}_{\mathfrak L}^m(M)$ é, por hipótese, um $(A/\mathfrak L)$-módulo \emph{plano} de tipo finito, portanto projetivo, pois $A/\mathfrak L$ é noetheriano; tem-se, por conseguinte, $\operatorname{Ass}_{A/\mathfrak L}(\operatorname{gr}_{\mathfrak L}^\bullet(M))\subset\operatorname{Ass}_{A/\mathfrak L}(A/\mathfrak L)$. Para ver que $Z=0$, basta, portanto, (Bourbaki, \emph{Alg. comm.}, cap. IV, § 1, n\textsuperscript{o} 1, cor. 1 da prop. 2 e n\textsuperscript{o} 3, prop. 7) verificar que, para todo $\mathfrak q\in\operatorname{Ass}_{A/\mathfrak L}(A/\mathfrak L)$, tem-se $Z_{\mathfrak q}=0$. Ora, os ideais de $\operatorname{Ass}_{A/\mathfrak L}(A/\mathfrak L)$ são os ideais da forma $\mathfrak p/(\mathfrak L/\mathfrak K)$, onde $\mathfrak p\in\operatorname{Ass}_{A/\mathfrak K}(A/\mathfrak L)$, e equivale, portanto, a verificar que $Z_{\mathfrak p}=0$ para todo $\mathfrak p\in\operatorname{Ass}_{A/\mathfrak K}(A/\mathfrak L)$. Se $\mathfrak p=\mathfrak r/\mathfrak K$, onde $\mathfrak r$ é um ideal primo de $A$, tem-se $(\operatorname{gr}_{\mathfrak K}^\bullet(M))_{\mathfrak p}=\operatorname{gr}_{\mathfrak K_{\mathfrak r}}^\bullet(M_{\mathfrak r})$ e $(A/K)_{\mathfrak p}=A_{\mathfrak r}/K_{\mathfrak r}$, e as imagens dos $f_i$ em $A_{\mathfrak r}$ formam uma sequência $\operatorname{gr}_{\mathfrak K_{\mathfrak r}}^\bullet(A_{\mathfrak r})$-regular (\textbf{0}, 15.1.14); aplicando a $A_{\mathfrak r}$, $\mathfrak K_{\mathfrak r}$ e $M_{\mathfrak r}$ a implicação \emph{a)} $\Rightarrow$ \emph{b)} do enunciado, vê-se que a hipótese \emph{d)} implica que $\psi_{M_{\mathfrak r}}$ é bijetivo, e portanto também $\psi_{R_{\mathfrak r}}'$ em virtude de (19.6.3); em outros termos, $Q_{\mathfrak r}=Q_{\mathfrak r}'[T_1,\ldots,T_n]$, onde se pôs $Q'=\operatorname{gr}_{\mathfrak K}^\bullet(R,N)\otimes_{A/\mathfrak K}(A/\mathfrak L)$, que é aqui um $B$-submódulo de $P$; em particular, $Q_{\mathfrak r}'=Q_{\mathfrak r}\cap P_{\mathfrak r}$, de modo que finalmente se tem $Z_{\mathfrak r}=Z_{\mathfrak p}=0$, o que termina de demonstrar (19.7.1.3).
+
+\begin{env}[19.7.1.5]
+\label{IV.19.7.1.5}
+Em virtude de (19.7.1.3), para demonstrar que $\psi_R'$ é sobrejetivo, basta mostrar que todo elemento homogêneo de grau $m$ de $Q\cap P$ é a imagem de um elemento do mesmo grau de $\operatorname{gr}_{\mathfrak K}^\bullet(R,N)\otimes_{A/\mathfrak K}(A/\mathfrak L)$. Ora, os elementos de grau $m$ de $P$ identificam-se (por $\psi_N$) com os elementos de $\operatorname{gr}_{\mathfrak L}^m(N)$ que pertencem a $(\mathfrak K^mN+\mathfrak L^{m+1}N)/\mathfrak L^{m+1}N$; os que são imagens de elementos de $\operatorname{gr}_{\mathfrak K}^m(R,N)\otimes_{A/\mathfrak K}(A/\mathfrak L)$ identificam-se com os elementos de $\operatorname{gr}_{\mathfrak L}^m(N)$ pertencentes a $((R\cap\mathfrak K^mN)+\mathfrak L^{m+1}N)/\mathfrak L^{m+1}N$. Bastará, portanto, demonstrar finalmente, para todo inteiro $m>0$, a inclusão
+\[
+  ((R\cap\mathfrak L^mN)+\mathfrak L^{m+1}N)\cap(\mathfrak K^mN+\mathfrak L^{m+1}N)\subset(R\cap\mathfrak K^mN)+\mathfrak L^{m+1}N.
+\]
+Como $\mathfrak K\subset\mathfrak L$, verifica-se imediatamente que o primeiro membro dessa relação é igual a $(R\cap(\mathfrak K^mN+\mathfrak L^{m+1}N))+\mathfrak L^{m+1}N$, de modo que tudo se reduz a demonstrar
+
+
+\begin{equation}
+  R\cap(\mathfrak K^mN+\mathfrak L^{m+1}N)\subset(R\cap\mathfrak K^mN)+\mathfrak L^{m+1}N.
+  \tag{19.7.1.6}\label{IV.19.7.1.6}
+\end{equation}
+\end{env}
+
+
+\oldpage[IV-4]{215}
+
+Procederemos por \emph{indução sobre} $m$, supondo, portanto, que (19.7.1.6) se verifica quando se substitui $m$ por um inteiro $m'<m$. Consideraremos, por outro lado, para $m$ fixado e um inteiro $d\geq0$, a relação
+\begin{equation}
+  R\cap(\mathfrak K^mN+\mathfrak L^{m+1}N)\subset(R\cap\mathfrak K^dN\cap\mathfrak L^mN)+\mathfrak L^{m+1}N.
+  \tag{$*_d$}
+\end{equation}
+
+É claro que basta demonstrar $(*_d)$ para $d=m$ e, por outro lado, $(*_0)$ é trivialmente verdadeira. Demonstraremos $(*_d)$ por \emph{indução sobre} $d$; em outros termos, supomos, para um $d\geq0$ fixado (com $d<m$), que $(*_d)$ é verdadeira, e queremos demonstrar
+\begin{equation}
+  R\cap(\mathfrak K^mN+\mathfrak L^{m+1}N)\subset(R\cap\mathfrak K^{d+1}N\cap\mathfrak L^mN)+\mathfrak L^{m+1}N.
+  \tag{$*_{d+1}$}
+\end{equation}
+
+Consideremos, para isso, para um $h\geq0$, a relação
+\begin{equation}
+  R\cap(\mathfrak K^mN+\mathfrak L^{m+1}N)\subset(R\cap(\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak L^hN)\cap\mathfrak L^mN)+\mathfrak L^{m+1}N
+  \tag{$**_{d+1,h}$}
+\end{equation}
+
+A hipótese $(*_d)$ implica que $(**_{d+1,0})$ é verdadeira. Demonstraremos por \emph{indução sobre} $h$ que $(**_{d+1,h})$ é verdadeira para \emph{todo} $h\geq0$. Mas tem-se o seguinte
+
+\begin{lemma}[19.7.1.7]
+\label{IV.19.7.1.7}
+Sejam $A$ um anel noetheriano, $N$ um $A$-módulo de tipo finito, $E$ e $F$ dois submódulos de $N$, e $\mathfrak L$ um ideal de $A$. Para todo $k>0$, existe $h>0$ tal que
+$E\cap(F+\mathfrak L^hN)\subset(E\cap F)+\mathfrak L^kN$
+\end{lemma}
+
+Com efeito, seja $\varphi:N\to N/(E\cap F)=N_1$ o homomorfismo canônico, e ponhamos $E_1=\varphi(E)$, $F_1=\varphi(F)$, de modo que $E_1\cap F_1=0$ e $\varphi(E\cap(F+\mathfrak L^hN))=E_1\cap(F_1+\mathfrak L^hN_1)$. Sabe-se ($\mathbf{0}_{\mathrm I}$, 7.3.2) que existe $h$ tal que $(E_1+F_1)\cap\mathfrak L^hN_1\subset\mathfrak L^k(E_1+F_1)$; se $h$ é assim escolhido e $x_1\in E_1$ é tal que existe $y_1\in F_1$ para o qual $x_1\setmin y_1\in\mathfrak L^hN_1$, deduz-se do que precede que existem $u_1\in\mathfrak L^kE_1$ e $v_1\in\mathfrak L^kF_1$ tais que $x_1=u_1$ e $y_1=v_1$; portanto, $E_1\cap(F_1+\mathfrak L^hN_1)\subset\mathfrak L^kN_1$, o que demonstra o lema.
+
+Basta então aplicar esse lema com $E=R\cap\mathfrak L^mN$, $F=\mathfrak K^{d+1}N$ e tomar $k=m+1$ para deduzir que, com o valor correspondente de $h$, $(**_{d+1,h})$ implica $(*_{d+1})$.
+
+Supomos, portanto, em tudo o que segue, que $(**_{d+1,h})$ \emph{está verificada}.
+
+\begin{env}[19.7.1.8]
+\label{IV.19.7.1.8}
+\emph{Demonstração de} $(**_{d+1,h+1})$: \emph{Primeiro caso}: $h\leq m\setmin d$.
+\end{env}
+
+Partamos, portanto, de um elemento
+\begin{env}[19.7.1.9]
+\label{IV.19.7.1.9}
+\[
+  g\in R\cap(\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak L^hN)\cap\mathfrak L^mN
+\]
+\end{env}
+congruente módulo $\mathfrak L^{m+1}N$ a um elemento $g_1\in R\cap(\mathfrak K^mN+\mathfrak L^{m+1}N)$; tem-se então
+\begin{env}[19.7.1.10]
+\label{IV.19.7.1.10}
+\[
+  g\in\mathfrak K^mN+\mathfrak L^{m+1}N.
+\]
+\end{env}
+
+Bastará demonstrar que $g$ é também congruente módulo $\mathfrak L^{m+1}N$ a um elemento \[
+  g_2\in R\cap(\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak L^{h+1}N),
+\], pois isso implicará $g_2\in\mathfrak L^mN$, uma vez que se terá $g\in\mathfrak L^mN$ e $g_2\setmin g\in\mathfrak L^{m+1}N$. No caso $h\leq m\setmin d$ que consideramos, basta demonstrar a relação
+\begin{env}[19.7.1.11]
+\label{IV.19.7.1.11}
+\[
+  (\mathfrak K^mN+\mathfrak L^{m+1}N)\cap\mathfrak K^dN\subset\mathfrak L^{m-d+1}\mathfrak K^dN+\mathfrak K^{d+1}N
+\]
+\end{env}
+\oldpage[IV-4]{216}
+
+pois as relações (19.7.1.9) e (19.7.1.10) implicam que $g$ pertence ao primeiro membro de (19.7.1.11) e, como $h\leq m\setmin d$, tem-se $\mathfrak L^{m-d+1}\subset\mathfrak L^{h+1}$, o que estabelecerá $(**_{d+1,h+1})$. Por outro lado, tem-se $\mathfrak K^mN\subset\mathfrak K^dN$, e a relação
+\begin{env}[19.7.1.12]
+\label{IV.19.7.1.12}
+\[
+  \mathfrak L^{m+1}N\cap\mathfrak K^dN\subset\mathfrak L^{m-d+1}\mathfrak K^dN
+\]
+\end{env}
+implicará (19.7.1.11). Como $N$ é um $A$-módulo livre de tipo finito, vê-se que basta demonstrar
+\begin{env}[19.7.1.13]
+\label{IV.19.7.1.13}
+\[
+  \mathfrak L^{m+1}\cap\mathfrak K^d\subset\mathfrak L^{m-d+1}\mathfrak K^d.
+\]
+\end{env}
+
+Bastará demonstrar que, em geral, para $d<m$, tem-se
+\begin{env}[19.7.1.14]
+\label{IV.19.7.1.14}
+\[
+  \mathfrak L^{m+1}\cap\mathfrak K^d\subset\mathfrak L^{m-d+1}\mathfrak K^d+\mathfrak K^{d+1}.
+\]
+\end{env}
+Com efeito, como $\mathfrak K\subset\mathfrak L$ e, portanto, $\mathfrak L^{m-d+1}\mathfrak K^d\subset\mathfrak L^{m+1}$, a relação precedente implicará
+\[
+  \mathfrak L^{m+1}\cap\mathfrak K^d\subset\mathfrak L^{m-d+1}\mathfrak K^d+\mathfrak L^{m+1}\cap\mathfrak K^{d+1}
+\]
+e, por indução sobre $d<m$, concluir-se-á
+\[
+  \mathfrak L^{m+1}\cap\mathfrak K^d\subset\mathfrak L^{m-d+1}\mathfrak K^d+\mathfrak K^{m+1}
+\]
+de onde resulta (19.7.1.13), pois $\mathfrak K^{m+1}\subset\mathfrak L^{m-d+1}\mathfrak K^d$.
+
+Como $\mathfrak L=\mathfrak J+\mathfrak K$, a relação (19.7.1.14) escreve-se também
+\begin{env}[19.7.1.15]
+\label{IV.19.7.1.15}
+\[
+\begin{aligned}
+  &(\mathfrak J^{m+1}+\mathfrak J^m\mathfrak K+\ldots+\mathfrak J\mathfrak K^m+\mathfrak K^{m+1})\cap\mathfrak K^d\subset\\
+  &\quad\subset\mathfrak J^{m-d+1}\mathfrak K^d+\mathfrak J^{m-d}\mathfrak K^{d+1}+\ldots+\mathfrak J\mathfrak K^m+\mathfrak K^{m+1}+\mathfrak K^{d+1}\\
+  &\quad=\mathfrak J^{m-d+1}\mathfrak K^d+\mathfrak K^{d+1}.
+\end{aligned}
+\]
+\end{env}
+
+Vejamos que essa inclusão é, por sua vez, consequência de
+\begin{env}[19.7.1.16]
+\label{IV.19.7.1.16}
+\[
+  \mathfrak K^a\mathfrak J^b\cap\mathfrak K^{a+1}\subset\mathfrak K^{a+1}\mathfrak J^{b-1}
+\]
+\end{env}
+válida para $a\geq0$, $b\geq1$. Com efeito, para demonstrar (19.7.1.15), basta mostrar que, para $0<q\leq d$, tem-se
+\begin{env}[19.7.1.17]
+\label{IV.19.7.1.17}
+\[
+\begin{aligned}
+  &(\mathfrak J^{m+1}+\mathfrak J^m\mathfrak K+\ldots+\mathfrak J\mathfrak K^m+\mathfrak K^{m+1})\cap\mathfrak K^d\subset\\
+  &\quad\subset(\mathfrak J^{m+1-q}\mathfrak K^q+\mathfrak J^{m-q}\mathfrak K^{q+1}+\ldots+\mathfrak K^{m+1})\cap\mathfrak K^d
+\end{aligned}
+\]
+\end{env}
+pois, para $q=d$, isso implicará (19.7.1.15). Ora, para demonstrar (19.7.1.17), basta proceder por indução sobre $q$, supondo verdadeira a relação para $q<d$; por hipótese, um elemento do primeiro membro escreve-se então $y+z$, com $y\in\mathfrak J^{m+1-q}\mathfrak K^q$ e $z\in\mathfrak J^{m-q}\mathfrak K^{q+1}+\ldots+\mathfrak K^{m+1}$; como $y+z\in\mathfrak K^d\subset\mathfrak K^{q+1}$, deduz-se $y\in\mathfrak K^{q+1}$, pois $z\in\mathfrak K^{q+1}$; tendo em conta (19.7.1.16), tem-se $y\in\mathfrak J^{m-q}\mathfrak K^{q+1}$ e, portanto,
+\[
+  y+z\in\mathfrak J^{m-q}\mathfrak K^{q+1}+\ldots+\mathfrak K^{m+1},\qquad\text{e}\qquad y+z\in\mathfrak K^d
+\]
+por hipótese, o que demonstra (19.7.1.17) com $q$ substituído por $q+1$.
+
+Resta, portanto, estabelecer (19.7.1.16). Um elemento do primeiro membro escreve-se $a_1f_1+\ldots+a_nf_n$, onde os $a_i$ pertencem a $\mathfrak K^a\mathfrak J^{b-1}$; tendo em conta que a sequência $\mathbf f$ é $(\mathfrak K^a/\mathfrak K^{a+1})$-regular por hipótese e, portanto, também $(\mathfrak K^a/\mathfrak K^{a+1})$-quase-regular (\textbf{0}, 15.1.9), resulta da definição (\textbf{0}, 15.1.7) que a relação $a_1f_1+\ldots+a_nf_n\in\mathfrak K^{a+1}$, onde os $a_i\in\mathfrak K^a$, implica necessariamente $a_i\in\mathfrak K^{a+1}$ e, portanto, $a_i\in\mathfrak K^a\mathfrak J^{b-1}\cap\mathfrak K^{a+1}$; basta raciocinar por
+
+\oldpage[IV-4]{217}
+
+indução sobre $b$ para $b\geq1$ (sendo trivial o caso $b=1$) para concluir a demonstração de (19.7.1.16) e, por conseguinte, também de $(**_{d+1,h+1})$ para $h\leq m\setmin d$.
+
+\begin{env}[19.7.1.18]
+\label{IV.19.7.1.18}
+\emph{Demonstração de} $(**_{d+1,h+1})$; \emph{segundo caso}: $h>m\setmin d$.
+\end{env}
+
+Demonstremos primeiro que, para \emph{todo} $h\geq0$, se tem
+\begin{env}[19.7.1.19]
+\label{IV.19.7.1.19}
+\[
+  R\cap(\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak L^hN)\subset\mathfrak L^h(R\cap\mathfrak K^dN)+\mathfrak L^{h+1}\mathfrak K^dN+\mathfrak K^{d+1}N.
+\]
+\end{env}
+
+Consideremos, para isso, um elemento $z$ do primeiro membro de (19.7.1.19). Observemos que se tem $\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak L^hN=\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak J^hN$, pois $\mathfrak L=\mathfrak K+\mathfrak J$; consideraremos a classe $\bar z$ de $z$ em $\operatorname{gr}_{\mathfrak J}^h(\operatorname{gr}_{\mathfrak K}^d(N))$, que, em virtude de (19.5.5) e da hipótese sobre $\mathbf f$, se identifica com um $(A/\mathfrak L)$-submódulo de $\operatorname{gr}_{\mathfrak L}^{h+d}(N)$. Do fato de que $z\in R$, mostraremos que se tem ainda (com a identificação precedente)
+\begin{env}[19.7.1.20]
+\label{IV.19.7.1.20}
+\[
+  \bar z\in\operatorname{gr}_{\mathfrak L}^{h+d}(R,N).
+\]
+\end{env}
+
+Com efeito, observou-se, na demonstração de (19.7.1.3), que, para todo ideal primo $\mathfrak r$ de $A$ tal que $\mathfrak p=\mathfrak r/\mathfrak K\in\operatorname{Ass}_{A/\mathfrak K}(A/\mathfrak L)$, a aplicação $\psi_{R_{\mathfrak r}}'$ é bijetiva e, por conseguinte, a relação (19.7.1.6), substituindo-se todos os módulos por suas localizações em $\mathfrak r$, é verdadeira. Como $z$ pertence a $R\cap(\mathfrak K^dN+\mathfrak L^{d+1}N)$, sua imagem $z/1$ em $R_{\mathfrak r}$ pertence a $(R_{\mathfrak r}\cap\mathfrak K_{\mathfrak r}^dN_{\mathfrak r})+\mathfrak L_{\mathfrak r}^{d+1}N_{\mathfrak r}$; portanto, a imagem $\bar z/1$ de $\bar z$ em $\operatorname{gr}_{\mathfrak L_{\mathfrak r}}^\bullet(N_{\mathfrak r})$ pertence a
+$\operatorname{gr}_{\mathfrak L_{\mathfrak r}}^\bullet(R_{\mathfrak r},N_{\mathfrak r})=(\operatorname{gr}_{\mathfrak L}^\bullet(R,N))_{\mathfrak r}=(\operatorname{gr}_{\mathfrak L}^\bullet(R,N))_{\mathfrak q}$
+onde $\mathfrak q=\mathfrak r/\mathfrak L$. Em outros termos, a imagem de $\bar z$ pela aplicação canônica
+$(\operatorname{gr}_{\mathfrak L}^\bullet(N))_{\mathfrak q}\longrightarrow(\operatorname{gr}_{\mathfrak L}^\bullet(M))_{\mathfrak q}$
+é nula para todo $\mathfrak q\in\operatorname{Ass}_{A/\mathfrak L}(A/\mathfrak L)$. Como se viu na demonstração de (19.7.1.3) que
+$\operatorname{Ass}_{A/\mathfrak L}(\operatorname{gr}_{\mathfrak L}^\bullet(M))\subset\operatorname{Ass}_{A/\mathfrak L}(A/\mathfrak L)$
+deduz-se (Bourbaki, \emph{Alg. comm.}, cap. IV, § 1, n\textsuperscript{o} 1, cor. 1 da prop. 2 e n\textsuperscript{o} 3, prop. 7) que a imagem de $\bar z$ pela aplicação canônica $\operatorname{gr}_{\mathfrak L}^\bullet(N)\to\operatorname{gr}_{\mathfrak L}^\bullet(M)$ é nula, isto é, que se tem a relação (19.7.1.20).
+
+Posto isso, por definição, pode-se escrever
+\begin{env}[19.7.1.21]
+\label{IV.19.7.1.21}
+\[
+  z\equiv\sum_{|\mathbf p|=h}c_{\mathbf p}\mathbf f^{\mathbf p}\ \mathrm{mod.}\,\mathfrak K^{d+1}N
+\]
+\end{env}
+onde se põe, como de costume, $\mathbf p=(p_1,\ldots,p_n)$, $\mathbf f^{\mathbf p}=f_1^{p_1}f_2^{p_2}\ldots f_n^{p_n}$, $|\mathbf p|=p_1+\ldots+p_n$, e onde $c_{\mathbf p}\in\mathfrak K^dN$. Além disso, como $\psi_N$ identifica $\operatorname{gr}_{\mathfrak L}^\bullet(N)$ com $(\operatorname{gr}_{\mathfrak K}(N)\otimes_{A/\mathfrak K}(A/\mathfrak L))[T_1,\ldots,T_n]$, os $c_{\mathbf p}$ são \emph{determinados} módulo $\mathfrak K^d\mathfrak LN$, e, se $\bar c_{\mathbf p}$ é a classe de $c_{\mathbf p}$ módulo $\mathfrak K^d\mathfrak LN$, tem-se, pela identificação precedente,
+\begin{env}[19.7.1.22]
+\label{IV.19.7.1.22}
+\[
+  \bar z=\sum_{|\mathbf p|=h}\bar c_{\mathbf p}\mathbf T^{\mathbf p}.
+\]
+\end{env}
+Utilizando (19.7.1.3), deduz-se que se tem necessariamente, para todo $\mathbf p$ tal que $|\mathbf p|=h$ (identificando-se, desta vez, $\bar c_{\mathbf p}$ por $\psi_N$ com um elemento de $\operatorname{gr}_{\mathfrak L}^d(N)$),
+\begin{env}[19.7.1.23]
+\label{IV.19.7.1.23}
+\[
+  \bar c_{\mathbf p}\in\operatorname{gr}_{\mathfrak L}^d(R,N).
+\]
+\end{env}
+Mas, como $d<m$, a hipótese de que $(*_d)$ é verdadeira implica que $\bar c_{\mathbf p}$ pertence à imagem de $\psi_R'$, e, portanto, que se pode supor que $c_{\mathbf p}\in(R\cap\mathfrak K^dN)+\mathfrak K^d\mathfrak LN$. A relação (19.7.1.21) fornece então
+\[
+  z\in\mathfrak J^h(R\cap\mathfrak K^dN)+\mathfrak J^h\mathfrak K^d\mathfrak LN+\mathfrak K^{d+1}N
+\]
+e, como $\mathfrak J\subset\mathfrak L$, isto demonstra (19.7.1.19).
+
+\oldpage[IV-4]{218}
+
+Em particular, pode-se, portanto, escrever
+\[
+  g=t+g_2
+\]
+com $t\in\mathfrak L^h(R\cap\mathfrak K^dN)$ e $g_2\in\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak L^hN$\footnote{O texto impresso traz $\mathfrak L^hN$; em vista de (19.7.1.19) e das condições enunciadas no início de (19.7.1.8), o expoente necessário é $h+1$.}; além disso, como $t\in R$ e $g\in R$, tem-se $g_2\in R$. Por outro lado, utilizando a hipótese $h\geq m\setmin d+1$, vê-se que $t\in\mathfrak L^{m+1}N$. O elemento $g_2$ satisfaz, portanto, todas as condições enunciadas no início de (19.7.1.8), o que conclui a demonstração de (19.7.1).
+
+\begin{remarks}[19.7.2]
+\label{IV.19.7.2}
+\begin{enumerate}
+  \item[(i)] Quando se supõe que $\operatorname{gr}_{\mathfrak K}^\bullet(A)$ é um $(A/\mathfrak K)$-módulo \emph{plano}, a hipótese de que a sequência $f$ é $(A/\mathfrak K)$-regular implica que ela também é $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-regular (\textbf{0}, 15.1.14). Observe-se que esse será o caso quando $A$ \emph{e} $A/\mathfrak K$ \emph{são anéis regulares} (\textbf{0}, 17.3.6): com efeito, $\mathfrak K$ é então um ideal regular de $A$ (19.1.2) e, portanto, quase-regular; localizando nos ideais maximais de $A$ que contêm $\mathfrak K$ e utilizando (\textbf{0}, 15.1.7), vê-se que $\operatorname{gr}_{\mathfrak K}^\bullet(A)$ é um $(A/\mathfrak K)$-módulo \emph{projetivo}.
+  \item[(ii)] Seria interessante poder demonstrar a última conclusão de (19.7.1) supondo apenas que existe uma $A$-álgebra $B$ que é um anel noetheriano, para o qual $\mathfrak JB$ está contido no radical de $B$, e que $M$ é um $B$-\emph{módulo} de tipo finito.
+\end{enumerate}
+\end{remarks}
+
+\begin{corollary}[19.7.3]
+\label{IV.19.7.3}
+Sejam $A$ um anel local noetheriano, $\mathfrak m$ seu ideal maximal, $\mathfrak K$ um ideal de $A$ tal que o anel $A/\mathfrak K$ seja regular e de dimensão $n$, e $M$ um $A$-módulo de tipo finito. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $\operatorname{gr}_{\mathfrak K}^\bullet(M)$ é um $(A/\mathfrak K)$-módulo plano.
+  \item[\textup{b)}] Se $P(T)$ e $Q(T)$ são as séries de Poincaré dos $(A/\mathfrak m)$-módulos graduados $\operatorname{gr}_{\mathfrak m}^\bullet(M)$ e $\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_{A/\mathfrak K}(A/\mathfrak m)$, tem-se
+\end{enumerate}
+\begin{equation}
+  Q(T)=P(T)(1\setmin T)^n.
+  \tag{19.7.3.1}\label{IV.19.7.3.1}
+\end{equation}
+\end{corollary}
+
+
+
+Seja $\mathbf f=(f_1,\ldots,f_n)$ uma sequência de elementos de $A$ tal que as imagens dos $f_i$ em $A/\mathfrak K$ formem um sistema regular de parâmetros de $A/\mathfrak K$ (\textbf{0}, 17.1.6), de modo que $\mathbf f$ é uma sequência $(A/\mathfrak K)$-regular; além disso, se $\mathfrak J$ é o ideal gerado por $\mathbf f$, tem-se $\mathfrak J+\mathfrak K=\mathfrak m$, e, como $A/\mathfrak m$ é um corpo, $\operatorname{gr}_{\mathfrak m}^\bullet(M)$ é um $(A/\mathfrak m)$-módulo plano. Como $A$ é noetheriano e $M$ um $A$-módulo de tipo finito, pode-se aplicar a equivalência de \emph{a)} e \emph{b)} em (19.7.1). Além disso, como $A/\mathfrak m$ é um corpo e $\psi_M$ é sobrejetivo, o fato de $\psi_M$ ser bijetivo equivale a dizer que, para todo $h\geq0$, $\operatorname{gr}_{\mathfrak m}^h(M)$ e o submódulo dos elementos de grau $h$ de $(\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_{A/\mathfrak K}(A/\mathfrak m))[T_1,\ldots,T_n]$ têm o mesmo posto sobre $A/\mathfrak m$; mas, para o segundo desses módulos, o posto em questão é evidentemente igual a
+$\sum_{r=0}^h\binom{r+n\setmin 1}{n\setmin 1}\operatorname{rg}(\operatorname{gr}_{\mathfrak K}^{h-r}(M)\otimes_{A/\mathfrak K}(A/\mathfrak m))$
+Como
+$(1\setmin T)^{-n}=\sum_{r=0}^{\infty}\binom{r+n\setmin 1}{n\setmin 1}T^r$
+isso demonstra que a relação (19.7.3.1) é necessária e suficiente para que $\psi_M$ seja bijetivo.
+
+
+\begin{corollary}[19.7.4]
+\label{IV.19.7.4}
+Sejam $X$ um pré-esquema localmente noetheriano, $Y$ um subpré-esquema fechado de $X$, regular e conexo, e $\sh F$ um $\sh O_X$-módulo coerente normalmente plano \textup{(6.10.1)} ao longo de $Y$. Então existe uma série formal $R\in\mathbb{Q}[[T]]$ \textup{(independente de $x\in Y$)} tal que, para todo $x\in Y$, a série de Poincaré de $\operatorname{gr}_{\mathfrak m_x}^\bullet(\sh F_x)$ é dada pela fórmula
+\begin{equation}
+  P_x(\sh F)(T)=R(T)(1\setmin T)^{-n}\qquad\text{onde }n=\dim(\sh O_{Y,x}).
+  \tag{19.7.4.1}\label{IV.19.7.4.1}
+\end{equation}
+\end{corollary}
+
+
+
+\oldpage[IV-4]{219}
+
+Seja $\sh J$ o ideal coerente de $\sh O_X$ que define $Y$; a hipótese sobre $\sh F$ significa que $\operatorname{gr}_{\sh J}^\bullet(\sh F)$ é um $\sh O_Y$-módulo plano. Para todo $x\in Y$, pode-se, portanto, aplicar (19.7.3) tomando $A=\sh O_{X,x}$, $\mathfrak K=\sh J_x$ e $M=\sh F_x$; como a condição \emph{a)} se cumpre por hipótese, a série de Poincaré $P_x(\sh F)(T)$ é então igual a $R_x(T)(1\setmin T)^{-n}$, onde $R_x(T)$ é a série de Poincaré de $\operatorname{gr}_{\sh J_x}^\bullet(\sh F_x)\otimes_{\sh O_{Y,x}}\boldsymbol{k}(x)$. Ora, cada um dos $\sh O_Y$-módulos $\sh J^h\sh F/\sh J^{h+1}\sh F$ é plano e coerente por hipótese e, portanto, localmente livre (2.1.12); como se supõe que $Y$ é conexo, cada um dos $\sh J^h\sh F/\sh J^{h+1}\sh F$ tem posto constante em $Y$, o que demonstra que a série de Poincaré $R_x(T)$ é \emph{independente} de $x\in Y$.
+
+
+\begin{corollary}[19.7.5]
+\label{IV.19.7.5}
+Sejam $X$ um pré-esquema localmente noetheriano, $Y$ um subpré-esquema fechado de $X$ e $Z$ um subpré-esquema fechado de $Y$; supõe-se que $Y$ e $Z$ sejam regulares. Seja $\sh F$ um $\sh O_X$-módulo coerente.
+\begin{enumerate}
+  \item[\textup{(i)}] Se $\sh F$ é normalmente plano ao longo de $Y$ nos pontos de $Z$ \textup{(cf. (11.3.4) para a definição da planicidade normal em um ponto)}, então $\sh F$ é normalmente plano ao longo de $Z$.
+  \item[\textup{(ii)}] Suponhamos, além disso, que $Z$ é conexo e que $\sh O_X$ é normalmente plano ao longo de $Y$ nos pontos de $Z$ \textup{(o que ocorre, em particular, se $X$ é \emph{regular} nos pontos de $Z$)}. Se $\sh F$ é normalmente plano ao longo de $Z$ e existe \textup{um} ponto $z\in Z$ tal que $\sh F$ é normalmente plano ao longo de $Y$ no ponto $z$, então $\sh F$ é normalmente plano ao longo de $Y$ nos pontos de $Z$.
+\end{enumerate}
+\end{corollary}
+
+Sejam $\sh K$ e $\sh L\supset\sh K$ os ideais coerentes de $\sh O_X$ que definem, respectivamente, $Y$ e $Z$. Para todo ponto $z\in Z$, a imersão canônica $Z\to Y$ é regular no ponto $z$, pois $Y$ e $Z$ são regulares nesse ponto (19.1.1); em outros termos, existe uma sequência $(f_i)_{1\leq i\leq n}$ de elementos de $\sh O_{X,z}$ que é $\sh K_z$-regular e tal que $\sh L_z=\sh K_z+\sum_i f_i\sh O_{X,z}$.
+\begin{enumerate}
+  \item[(i)] A hipótese significa que $\operatorname{gr}_{\sh K_z}^\bullet(\sh F_z)$ é um $\sh O_{Y,z}$-módulo plano; implica, portanto, que $\operatorname{gr}_{\sh L_z}^\bullet(\sh F_z)$ é um $\sh O_{Z,z}$-módulo plano, em virtude de que, em (19.7.1), \emph{a)} implica \emph{b)}.
+  \item[(ii)] A hipótese suplementar sobre $X$ implica que a sequência $(f_i)$ é $\operatorname{gr}_{\sh K_z}^\bullet(\sh F_z)$-regular\footnote{O texto impresso diz $\operatorname{gr}_{\sh K_z}^*(\sh F_z)$; (19.7.2) e a hipótese suplementar sobre $X$ aplicam-se a $\sh O_{X,z}$.} em todo ponto $z\in Z$ (19.7.2). Por outro lado, como $Z$ é regular e conexo, é íntegro; se $\operatorname{gr}_{\sh K_z}^\bullet(\sh F_z)$ é $\sh O_{Y,z}$-plano em um ponto $z\in Z$, então, como o ponto genérico $\zeta$ de $Z$ é uma generalização de $z$, conclui-se que $\operatorname{gr}_{\sh K_\zeta}^\bullet(\sh F_\zeta)$ é $\sh O_{Y,\zeta}$-plano ($\mathbf{0}_{\mathrm I}$, 6.3.1). Deduz-se que, se em todo ponto $z'$ de $Z$, $\operatorname{gr}_{\sh L_{z'}}^\bullet(\sh F_{z'})$ é um $\sh O_{Z,z'}$-módulo plano, então $\operatorname{gr}_{\sh K_{z'}}^\bullet(\sh F_{z'})$ é um $\sh O_{Y,z'}$-módulo plano, pois se pode aplicar a equivalência de \emph{a)} e \emph{d)} em (19.7.1).
+\end{enumerate}
+

@@ -1,0 +1,267 @@
+% EGA IV, Errata e adenda, lista 3, n.º 53.
+% Este componente é inserido após 21.4.8 no texto de leitura corrigido
+% e repetido literalmente sob Err_IV, 53 no apêndice impresso de errata.
+
+A proposição seguinte e seus corolários foram-nos assinalados por
+M.~Raynaud.
+
+\begin{proposition}[21.4.9]
+\EGAReaderTarget{ega4.c04.prop.21-4-9}{IV.21.4.9}
+Sejam $X$, $Y$ dois pré-esquemas localmente noetherianos,
+$f:X\to Y$ um morfismo fielmente plano; supõe-se, além disso, \textup{ou} que
+$f$ seja quase-compacto, \textup{ou} que $f$ seja aberto. Para que um divisor
+$D'$ sobre $X$ seja da forma $f^*(D)$, onde $D$ é um divisor sobre
+$Y$, é necessário e suficiente que, para todo $y\in Y$ tal que
+$\operatorname{prof}(\sh{O}_{Y,y})\leq1$, pondo
+$Y_1=\operatorname{Spec}(\sh{O}_{Y,y})$,
+$X_1=X\times_YY_1$,
+$f_1=f_{(Y_1)}:X_1\to Y_1$,
+a imagem inversa $D'_1$ de $D'$ sobre $X_1$ seja da forma
+$f_1^*(D_1)$, com $D_1\in\operatorname{Div}(Y_1)$.
+\end{proposition}
+
+\oldpage[IV]{359}
+\begin{proof}
+A necessidade da condição é evidente pela transitividade das imagens
+inversas de divisores, pois todos os morfismos considerados são planos
+{\hyperlink{ega4.c04.statement.21-4-4}{(21.4.4)}}. Para todo aberto
+$U$ de $Y$, denotemos por $f_U$ a restrição $f^{-1}(U)\to U$ de $f$; em
+virtude de {\hyperlink{ega4.c04.prop.21-4-8}{(21.4.8)}}, a aplicação
+$D_U\leadsto f_U^*(D_U)$
+de $\operatorname{Div}(U)$ em $\operatorname{Div}(f^{-1}(U))$ é
+injetiva; logo, se $U_1$, $U_2$ são dois abertos de $Y$ e se
+$D'|f^{-1}(U_1)=f_{U_1}^*(D_1)$ e
+$D'|f^{-1}(U_2)=f_{U_2}^*(D_2)$,
+tem-se necessariamente
+$D_1|U_1\cap U_2=D_2|U_1\cap U_2$. Isso mostra imediatamente que existe
+um \emph{maior} aberto $U\subset Y$ tal que
+$D'|f^{-1}(U)=f_U^*(D_U)$, onde $D_U\in\operatorname{Div}(U)$;
+trata-se de ver que $U=Y$. Suponhamos o contrário e seja $y$ um
+ponto maximal de $Y\setmin U$; vai-se mostrar que existe uma vizinhança aberta
+$V$ de $y$ em $Y$ tal que
+$D'|f^{-1}(V)=f_V^*(D_V)$ para algum $D_V\in\operatorname{Div}(V)$, o que
+contradirá a maximalidade de $U$.
+
+\textup{I)} \emph{Caso em que $f$ é quase-compacto.} Aplicando o fato de que $f$
+é quase-compacto e {\hyperlink{ega4.c04.prop.20-3-8}{(20.3.8)}},
+segundo o método de ({\hyperref[canon-index.ega4.c04.statement.8-1-2]{8.1.2}},
+\emph{a)}), fica-se reduzido a provar que, com as notações do enunciado (mas
+sem supor de início uma limitação para
+$\operatorname{prof}(\sh{O}_{Y,y})$), $D'_1$ é da forma
+$f_1^*(D_1)$. Ora, se $\operatorname{prof}(\sh{O}_{Y,y})\leq1$, essa
+afirmação é precisamente a hipótese. Suponhamos, pois, que
+$\operatorname{prof}(\sh{O}_{Y,y})\geq2$; como $y$ é um ponto maximal
+de $Y\setmin U$, o aberto $W=Y_1\cap U$ de $Y_1$ é igual a $Y_1\setmin\{y\}$, e
+pode-se limitar-se ao caso em que $Y=Y_1$, $U=Y\setmin\{y\}$. Por hipótese,
+existe um divisor $D_U\in\operatorname{Div}(U)$ tal que
+$f_U^*(D_U)=D'|f^{-1}(U)$; $D_U$ é a classe de equivalência de um par
+$(\sh{L}_U,s)$, em que $\sh{L}_U$ é um $\sh{O}_U$-Módulo invertível e
+$s$ é uma seção meromorfa regular de $\sh{L}_U$ sobre $U$
+{\hyperlink{ega4.c04.prop.21-2-11}{(21.2.11)}}; por conseguinte,
+por {\hyperlink{ega4.c04.statement.21-4-1}{(21.4.1)}},
+$D'|f^{-1}(U)$ é a classe de equivalência do par
+$(\sh{L}'_U,s')$, em que
+$\sh{L}'_U=f_U^*(\sh{L}_U)$ e $s'=s\circ f_U$.
+Denotemos por $i:U\to Y$, $j:f^{-1}(U)\to X$ as injeções canônicas e
+ponhamos
+$\sh{L}=i_*(\sh{L}_U)$ e
+$\sh{L}'=j_*(\sh{L}'_U)$.
+Como $f$ é plano, $f^*(\sh{L})$ é canonicamente isomorfo a
+$\sh{L}'$ {\hyperref[canon-index.ega4.c04.lem.2-3-1]{(2.3.1)}}; por outro lado,
+como $f$ é plano, a relação
+$\operatorname{prof}(\sh{O}_{Y,y})\geq2$ implica
+$\operatorname{prof}(\sh{O}_{X,x})\geq2$ para \emph{todo} $x\in f^{-1}(y)$
+{\hyperref[canon-index.ega4.c04.prop.6-3-1]{(6.3.1)}}.
+Ora, $D'$ é a classe de equivalência de um par $(\sh{L}'',s'')$, em que
+$\sh{L}''$ é um $\sh{O}_X$-Módulo invertível e $s''$ é uma seção
+meromorfa regular de $\sh{L}''$ sobre $X$; por conseguinte, $\sh{L}'_U$ é
+isomorfo a $\sh{L}''|f^{-1}(U)$, e resulta então do
+que precede, de {\hyperref[canon-index.ega4.c04.prop.5-9-8]{(5.9.8)}} e de
+{\hyperref[canon-index.ega4.c04.thm.5-10-5]{(5.10.5)}} que $\sh{L}'$ é um
+$\sh{O}_X$-Módulo invertível isomorfo a $\sh{L}''$. Como $f$ é
+fielmente plano e quase-compacto, conclui-se que $\sh{L}$ é um
+$\sh{O}_Y$-Módulo invertível
+{\hyperref[canon-index.ega4.c04.prop.2-5-2]{(2.5.2)}} e, portanto, isomorfo a
+$\sh{O}_Y$, pois $Y$ é um esquema local. Além disso, como
+$\operatorname{prof}(\sh{O}_{Y,y})\geq1$, $U=Y\setmin\{y\}$ é
+esquematicamente denso em $Y$
+({\hyperlink{ega4.c04.statement.20-2-13}{20.2.13}}, (iv)) e, por conseguinte,
+a seção meromorfa regular $s$ de $\sh{L}_U$ sobre $U$
+prolonga-se a uma seção meromorfa regular $s_0$ de $\sh{L}$
+sobre $Y$ {\hyperlink{ega4.c04.prop.20-2-11}{(20.2.11)}}; a
+classe de equivalência de $(\sh{L},s_0)$ é, portanto, um divisor $D$ sobre
+$Y$; e é claro que $f^*(D)$ e $D'$ induzem o mesmo divisor sobre
+$f^{-1}(U)=X\setmin f^{-1}(y)$; mas, como
+$\operatorname{prof}(\sh{O}_{X,x})\geq2$ para todo $x\in f^{-1}(y)$,
+tem-se $D'=f^*(D)$ {\hyperlink{ega4.c04.prop.21-1-8}{(21.1.8)}}, o que
+conclui a demonstração nesse caso.
+
+\textup{II)} \emph{Caso em que $f$ é aberto.} Como se trata de provar
+a existência de uma vizinhança aberta $V$ de $y$ em $Y$ tal que
+$D'|f^{-1}(V)=f_V^*(D_V)$ para algum $D_V\in\operatorname{Div}(V)$,
+já se pode supor $Y$ afim. Como $f$ é aberto, as imagens
+$f(W)$, com $W$ percorrendo os abertos afins de $X$, formam um
+cobertura aberta de $Y$, logo, como $Y$ é quase-compacto,
+existe um aberto \emph{quase-compacto} $T\subset X$ tal que $f(T)=Y$, e o
+morfismo $f|T$ é quase-compacto (1.1.1); \emph{a fortiori}, para
+todo aberto quase-compacto $T_\alpha\supset T$ de $X$,
+\oldpage[IV]{360}
+$f(T_\alpha)=Y$ e $f|T_\alpha$ é quase-compacto. Pode-se, portanto,
+aplicar a $f|T_\alpha$ o resultado de I), e existe um divisor
+$D_\alpha$ sobre $Y$ tal que $(f|T_\alpha)^*(D_\alpha)=D'|T_\alpha$;
+pela transitividade das imagens inversas de divisores por
+morfismos planos {\hyperlink{ega4.c04.statement.21-4-4}{(21.4.4)}}, tem-se
+também $(f|T)^*(D_\alpha)=D'|T$. Conclui-se que, para dois índices
+$\alpha$, $\beta$ distintos, tem-se $(f|T)^*(D_\alpha)=(f|T)^*(D_\beta)$,
+donde (por {\hyperlink{ega4.c04.prop.21-4-8}{(21.4.8)}}),
+$D_\alpha=D_\beta$. Se $D$ é o valor comum dos $D_\alpha$, tem-se
+então $f^*(D)|T_\alpha=D'|T_\alpha$ para todo $\alpha$, e, portanto,
+$f^*(D)=D'$. C.Q.D.
+\end{proof}
+
+\begin{corollary}[21.4.10]
+\EGAReaderTarget{ega4.c04.cor.21-4-10}{IV.21.4.10}
+Suponhamos satisfeitas as hipóteses gerais de
+\textup{\hyperlink{ega4.c04.prop.21-4-9}{(21.4.9)}}, e suponhamos, além disso, que
+$Y$ seja normal e que, para todo $y\in Y$ tal que
+$\dim(\sh{O}_{Y,y})=1$, a fibra $X_y=f^{-1}(y)$ não tenha ciclo
+primo associado imerso. Para que um divisor $D'$ sobre $X$ seja da
+forma $f^*(D)$, com $D\in\operatorname{Div}(Y)$, é necessário e suficiente
+que as duas condições seguintes sejam satisfeitas:
+\begin{enumerate}[label=\textup{\arabic*\textdegree}]
+\item para todo ponto maximal $y$ de $Y$, a imagem inversa de $D'$
+em $\operatorname{Div}(X_y)$ seja nula;
+\item para todo $y\in Y$ tal que $\dim(\sh{O}_{Y,y})=1$, exista um
+inteiro $n_y$ tal que, para todo ponto maximal $x$ de $X_y$, a imagem
+inversa de $D'$ em
+$\operatorname{Div}(\operatorname{Spec}(\sh{O}_{X,x}))$ seja igual a
+$\operatorname{div}(t_y^{n_y})$, onde $t_y$ é a imagem, pelo
+homomorfismo $\sh{O}_{Y,y}\to\sh{O}_{X,x}$, de um uniformizante do
+anel de valorização discreta $\sh{O}_{Y,y}$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Apliquemos o critério {\hyperlink{ega4.c04.prop.21-4-9}{(21.4.9)}}.
+Nos pontos maximais $y$ de $Y$, tem-se $\operatorname{Div}(Y_1)=0$
+porque $\sh{O}_{Y,y}$ é artiniano, e a condição 1\textdegree{} de
+(21.4.10) é equivalente ao critério de (21.4.9) em tal ponto. É
+preciso ver que as condições 1\textdegree{} e 2\textdegree{} implicam
+igualmente a condição de (21.4.9) em um ponto $y\in Y$ em que
+$\operatorname{prof}(\sh{O}_{Y,y})=1$; como $Y$ é normal, esses pontos
+são também aqueles em que $\dim(\sh{O}_{Y,y})=1$, ou seja, aqueles em que
+$\sh{O}_{Y,y}$ é um anel de valorização discreta
+{\hyperref[canon-index.ega4.c04.thm.5-8-6]{(5.8.6)}}. Pode-se, portanto, limitar-se ao
+caso em que $Y=\operatorname{Spec}(\sh{O}_{Y,y})$. Se $t$ é um
+uniformizante de $\sh{O}_{Y,y}$, a aplicação
+$n\leadsto\operatorname{div}(t^n)$ é um isomorfismo de $\mathbb Z$
+sobre $\operatorname{Div}(Y)$; a condição de (21.4.9) significa que
+$D'$ é da forma $\operatorname{div}(t^n\circ f)$ para algum
+$n\in\mathbb Z$. Isso mostra de imediato que essa condição implica a
+condição 2\textdegree{} do enunciado. Reciprocamente, suponhamos essa
+última condição satisfeita (assim como a condição 1\textdegree{}); pondo, para
+simplificar, $n=n_y$, tudo se reduz a ver que se tem então
+$D'=\operatorname{div}(t^n\circ f)$. Se $\eta$ é o ponto genérico
+de $Y$, os germes de $D'$ e de $\operatorname{div}(t^n\circ f)$ em
+qualquer ponto de $X_\eta$ são ambos nulos em virtude de
+1\textdegree{}. Do mesmo modo, os germes de $D'$ e de
+$\operatorname{div}(t^n\circ f)$ em um ponto maximal de $X_y$ são
+iguais pela condição 2\textdegree{}. Mas em um ponto $x\in X_y$ que
+não é maximal, tem-se
+$\operatorname{prof}(\sh{O}_{X_y,x})\geq1$ porque $X_y$ não tem
+ciclo primo associado imerso, e, portanto, também
+$\operatorname{prof}(\sh{O}_{X,x})\geq2$ por
+{\hyperref[canon-index.ega4.c04.prop.6-3-1]{(6.3.1)}}. Tem-se, pois,
+$D'=\operatorname{div}(t^n\circ f)$ em virtude de
+{\hyperlink{ega4.c04.prop.21-1-8}{(21.1.8)}}.
+\end{proof}
+
+\begin{corollary}[21.4.11]
+\EGAReaderTarget{ega4.c04.cor.21-4-11}{IV.21.4.11}
+Suponhamos satisfeitas as hipóteses gerais de
+\textup{\hyperlink{ega4.c04.prop.21-4-9}{(21.4.9)}}, e suponhamos, além disso, que
+$Y$ seja normal e que, para todo $y\in Y$ tal que
+$\dim(\sh{O}_{Y,y})=1$, a fibra $X_y$ seja íntegra. Então, para que um
+divisor $D'$ seja da forma $f^*(D)$, com
+$D\in\operatorname{Div}(Y)$, é necessário e suficiente que, para todo ponto
+maximal $y$ de $Y$, a imagem inversa de $D'$ em
+$\operatorname{Div}(X_y)$ seja nula.
+\end{corollary}
+
+\begin{proof}
+Basta verificar que a condição 2\textdegree{} de
+{\hyperlink{ega4.c04.cor.21-4-10}{(21.4.10)}} é então
+automaticamente satisfeita. Ora, se $\dim(\sh{O}_{Y,y})=1$ e se $X_y$ é
+íntegra, tem-se, no único ponto maximal $x$ de $X_y$,
+$\dim(\sh{O}_{X,x})=1$ em virtude de
+{\hyperref[canon-index.ega4.c04.cor.6-1-3]{(6.1.3)}}; além disso, como
+$\sh{O}_{Y,y}$ é um anel regular e $\sh{O}_{X_y,x}$ é um corpo,
+$\sh{O}_{X,x}$ é regular
+{\hyperref[canon-index.ega4.c04.prop.6-5-1]{(6.5.1)}}, portanto um anel de valorização
+discreta, e, se $t$ é um uniformizante de $\sh{O}_{Y,y}$, sua imagem
+$t_y$ em $\sh{O}_{X,x}$ é um uniformizante de $\sh{O}_{X,x}$
+($\mathbf{0}$, 17.3.3); a imagem inversa de $D'$ em
+$\operatorname{Div}(\operatorname{Spec}(\sh{O}_{X,x}))$ é, de fato,
+da forma
+\oldpage[IV]{361}
+$\operatorname{div}(t_y^n)$, o que é precisamente a condição
+2\textdegree{} de {\hyperlink{ega4.c04.cor.21-4-10}{(21.4.10)}},
+pois $X_y$ tem apenas um ponto maximal.
+\end{proof}
+
+\begin{remark}[21.4.12]
+\label{IV.21.4.12}
+Se em {\hyperlink{ega4.c04.cor.21-4-11}{(21.4.11)}} se supõe
+apenas que os $X_y$ são \emph{reduzidos}, é preciso acrescentar à condição do
+enunciado que as imagens inversas de $D'$ em \emph{cada um} dos conjuntos
+$\operatorname{Div}(\operatorname{Spec}(\sh{O}_{X,x}))$, onde $x$
+percorre o conjunto dos pontos maximais de $X_y$, sejam todas da
+forma $\operatorname{div}(t'^n_x)$, onde $t'_x$ é um uniformizante
+de $\sh{O}_{X,x}$, sendo o inteiro $n$ \emph{o mesmo} para todos esses pontos.
+\end{remark}
+
+\begin{corollary}[21.4.13]
+\label{IV.21.4.13}
+Suponhamos satisfeitas as condições de
+\textup{\hyperlink{ega4.c04.cor.21-4-11}{(21.4.11)}}. Para todo
+$\sh{O}_X$-Módulo invertível $\sh{L}$ tal que, para todo ponto maximal
+$\eta$ de $Y$, a imagem inversa
+$\sh{L}_\eta=\sh{L}\otimes_{\sh{O}_X}\sh{O}_{X_\eta}$
+seja isomorfa a $\sh{O}_{X_\eta}$, existe um
+$\sh{O}_Y$-Módulo invertível $\sh{M}$ e um isomorfismo de
+$f^*(\sh{M})$ sobre $\sh{L}$.
+\end{corollary}
+
+\begin{proof}
+Basta mostrar que existe uma seção meromorfa regular $s$
+de $\sh{L}$ sobre $X$ tal que o divisor $D'$ correspondente
+a $(\sh{L},s)$ seja tal que $D'_x=0$ em todo ponto $x$ de uma fibra
+$X_\eta$ de um ponto maximal $\eta$ de $Y$. Aplica-se então
+{\hyperlink{ega4.c04.cor.21-4-11}{(21.4.11)}} a $D'$, e a conclusão
+decorre de {\hyperlink{ega4.c04.def.21-4-2}{(21.4.2)}}.
+
+Notemos que os pontos de $\operatorname{Ass}(\sh{O}_X)$ estão acima
+dos pontos maximais de $Y$ {\hyperref[canon-index.ega4.c04.prop.3-3-1]{(3.3.1)}};
+como $Y$ é reduzido e localmente noetheriano, há um aberto denso
+$V$ de $Y$, reunião de uma família disjunta de abertos afins que contêm,
+cada um, um único ponto maximal de $Y$, e $f^{-1}(V)$ é
+esquematicamente denso em $X$
+{\hyperref[canon-index.ega4.c04.prop.5-10-2]{(5.10.2)}}; pode-se, portanto, limitar-se ao
+caso em que $Y$ é afim e íntegro. Como, para o único ponto maximal
+$\eta$ de $Y$, $X_\eta$ é então íntegro,
+$\operatorname{Ass}(\sh{O}_X)$ se reduz a um único ponto $z$, que é
+o ponto genérico de $X$. Seja $s_\eta$ a seção de $\sh{L}_\eta$
+sobre $X_\eta$ que corresponde, pelo isomorfismo, à seção unidade
+de $\sh{O}_{X_\eta}$, e sejam $U$ uma vizinhança aberta afim de um
+ponto $x\in X_\eta$ em $X$ e $s$ uma seção de $\sh{L}$ sobre
+$U$ com o mesmo germe que $s_\eta$ no ponto $x$. Como $U$ é
+esquematicamente denso em $X$
+({\hyperlink{ega4.c04.statement.20-2-13}{20.2.13}}, (iv)), $s$
+se identifica com uma seção meromorfa regular bem determinada de
+$\sh{L}$ sobre $X$, e é claro
+({\hyperlink{ega4.c04.prop.20-2-11}{20.2.11}} e
+{\hyperlink{ega4.c04.prop.20-3-5}{20.3.5}}) que $s$ induz sobre $X_\eta$
+uma seção meromorfa regular de $\sh{L}_\eta$ igual a $s_\eta$, e
+responde, portanto, à questão.
+\end{proof}
+

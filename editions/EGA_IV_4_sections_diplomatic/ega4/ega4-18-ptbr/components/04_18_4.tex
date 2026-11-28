@@ -1,0 +1,185 @@
+\oldpage[IV-4]{118}
+
+\subsection{Estrutura local dos morfismos não ramificados e dos morfismos étale.}
+\EGAReaderTarget{ega4.c04.subsec.18-4}{subsection:IV.18.4}
+
+\begin{lemma}[18.4.1]
+\label{IV.18.4.1}
+Sejam $A$ um anel, $B$ uma $A$-álgebra finita monógena, $u$ um gerador da $A$-álgebra $B$, $F\in A[T]$ um polinômio tal que $F(u)=0$, e $F'$ o polinômio derivado; ponhamos $u'=F'(u)$. Então o ideal de $B$ que anula $\Omega^1_{B/A}$ contém $u'B$; ele é igual a $u'B$ se o ideal $\mathfrak J$ de $A[T]$ formado pelos polinômios $G$ tais que $G(u)=0$ for gerado por $F$, isto é, se o homomorfismo canônico sobrejetivo $\varphi:A[T]/F.A[T]\to B$ que envia a imagem de $T$ a $u$ for bijetivo.
+\end{lemma}
+
+Ponhamos $C=A[T]$, de modo que $B=C/\mathfrak J$. Tem-se a sequência exata (\textbf{0}, 20.5.12.1)
+\[
+  \mathfrak J/\mathfrak J^2\longrightarrow\Omega^1_{C/A}\otimes_C B\longrightarrow\Omega^1_{B/A}\longrightarrow 0
+\]
+e $\Omega^1_{B/A}$ identifica-se, portanto, com o quociente $B/\mathfrak J'$, sendo $\mathfrak J'$ o ideal gerado pelos elementos $G'(u)$, em que $G'$ percorre um sistema de geradores do ideal $\mathfrak J$ (\textbf{0}, 20.5.13); daí decorre imediatamente o lema.
+
+\begin{proposition}[18.4.2]
+\label{IV.18.4.2}
+Com as notações de \textup{(18.4.1)}, seja $\mathfrak q$ um ideal primo de $B$. Então:
+\begin{enumerate}
+  \item[\textup{(i)}] Se $\mathfrak q$ não contém $u'$, $B_{\mathfrak q}$ é uma $A_{\mathfrak p}$-álgebra formalmente não ramificada \textup{(}sendo $\mathfrak p$ a imagem inversa de $\mathfrak q$ em $A$\textup{)}; em outras palavras, $\Spec(B_{u'})$ é formalmente não ramificado sobre $\Spec(A)$.
+  \item[\textup{(ii)}] Suponhamos, além disso, que $F$ seja mônico e gere $\mathfrak J$. Então, para que $\Spec(B)$ seja étale sobre $\Spec(A)$ no ponto $\mathfrak q$, é necessário e suficiente que $u'\notin\mathfrak q$.
+\end{enumerate}
+\end{proposition}
+
+A hipótese $u'\notin\mathfrak q$ implica que $\Omega^1_{B_{\mathfrak q}/A_{\mathfrak p}}=0$ (\textbf{0}, 20.5.9), de modo que (i) decorre de (17.2.1). Além disso, sob as hipóteses de (ii), $B$ é um $A$-módulo livre em virtude da divisão euclidiana; como o anulador $\mathfrak J'$ de $\Omega^1_{B/A}$ é então igual a $u'B$ em virtude de (18.4.1) e $\Omega^1_{B/A}$ é um $B$-módulo de apresentação finita (16.4.22), o anulador de $\Omega^1_{B_{\mathfrak q}/A_{\mathfrak p}}$ é igual a $u'B_{\mathfrak q}$ (Bourbaki, \emph{Alg. comm.}, cap. II, \textsection~2, n.\textsuperscript{o}~4, fórmula (9)), e (ii) decorre, portanto, de (i) e da implicação $\textit{c)}\Rightarrow\textit{a)}$ em (17.6.1).
+
+\begin{corollary}[18.4.3]
+\EGAReaderTarget{ega4.c04.cor.18-4-3}{IV.18.4.3}
+Com as notações de \textup{(18.4.2)}, suponhamos que $F$ seja mônico e gere $\mathfrak J$. Então, para que $B$ seja uma $A$-álgebra étale, é necessário e suficiente que $u'$ seja invertível em $B$ \textup{(ou, o que equivale ao mesmo, que o ideal de $A[T]$ gerado por $F$ e $F'$ seja igual a $A[T]$)}.
+\end{corollary}
+
+Tendo em conta (18.4.2), (ii)), dizer que $\Spec(B)$ é étale sobre $\Spec(A)$ significa, com efeito, que $u'$ não pertence a nenhum ideal primo de $B$, isto é, que ele é invertível em $B$.
+
+Diz-se que um polinômio mônico $F\in A[T]$ tal que o ideal de $A[T]$ gerado por $F$ e $F'$ seja igual ao próprio $A[T]$ é \emph{separável}; é imediato que essa definição coincide com a definição usual (Bourbaki, \emph{Alg.}, cap. V, \textsection~7, n.\textsuperscript{o}~6) quando $A$ é um corpo.
+
+\begin{lemma}[18.4.4]
+\label{IV.18.4.4}
+Sejam $A$ um anel local, $B$ uma $A$-álgebra finita monógena e $u$ um gerador da $A$-álgebra $B$. Sejam $\mathfrak n_i$ \textup{(}$1\leq i\leq r$\textup{)} ideais maximais de $B$ tais que $\Spec(B)$ seja formalmente não ramificado sobre $\Spec(A)$ nos pontos $\mathfrak n_i$. Então existe um polinômio mônico $F\in A[T]$ tal que $F(u)=0$ e $F'(u)\notin\mathfrak n_i$ para todo índice $i$ \textup{(}$1\leq i\leq r$\textup{)}. Além disso, se $k$ é o corpo
+\oldpage[IV-4]{119}
+residual de $A$, $f\in k[T]$ o polinômio minimal da imagem de $u$ em $B\otimes_A k$, existe um $F\in A[T]$ cuja imagem canônica é $f$ e tal que $F(u)=0$; tal polinômio $F$ satisfaz as condições $F'(u)\notin\mathfrak n^i$ para $1\leq i\leq r$.
+\end{lemma}
+
+O ideal maximal $\mathfrak m$ de $A$ é a imagem inversa de cada um dos $\mathfrak n_i$ (\textbf{II}, 6.1.10); seja $L=B\otimes_A k$, que é uma $k$-álgebra finita. Seja $\xi$ a imagem de $u$ em $L$, e seja $n$ o posto de $L$ sobre $k$; o polinômio minimal $f\in k[T]$ de $\xi$ sobre $k$ é, portanto, de grau $n$, e $L$ é isomorfa a $k[T]/f.k[T]$. Se $\mathfrak n'_i=\mathfrak n_i/\mathfrak mB$, a hipótese implica que $\Spec(L)$ é étale sobre $k$ nos pontos $\mathfrak n'_i$ ($1\leq i\leq r$) em virtude de (17.6.1, \emph{c)}), e, portanto, $f'(\xi)\notin\mathfrak n'_i$ em virtude de (18.4.2, (ii)). Observemos agora que $\mathfrak mB$ está contido no radical de $B$; como $1,\xi,\ldots,\xi^{n-1}$ formam uma base de $L$ sobre $k$, decorre do lema de Nakayama que $1,u,\ldots,u^{n-1}$ geram o $A$-módulo $B$ e, por conseguinte, existe um polinômio mônico $F\in A[T]$ de grau $n$ tal que $F(u)=0$; além disso, como $\xi$ é raiz da imagem canônica de $F$ em $k[T]$, essa imagem é necessariamente igual a $f$. Mas então a imagem de $F'(u)$ em $L$ é $f'(\xi)$ e, como $f'(\xi)\notin\mathfrak n'_i$, tem-se $F'(u)\notin\mathfrak n_i$ para todo $i$.
+
+\begin{proposition}[18.4.5]
+\label{IV.18.4.5}
+Sejam $A$ um anel local, $k$ seu corpo residual e $B$ uma $A$-álgebra finita \textup{(resp.} finita e de apresentação finita\textup{)}. Supõe-se, além disso, ou que o corpo $k$ seja infinito, ou que $B$ seja um anel local. Seja $n$ o posto de $L=B\otimes_A k$ sobre $k$. Para que $B$ seja uma $A$-álgebra formalmente não ramificada \textup{(resp.} étale\textup{)}, é necessário e suficiente que exista um polinômio mônico separável $F\in A[T]$ \textup{(18.4.3)} tal que $B$ seja isomorfa a um quociente de $A[T]/F.A[T]$ \textup{(resp.} isomorfa a $A[T]/F.A[T]$\textup{)}. Além disso, pode-se supor que $F$ seja de grau $n$ \textup{(resp.} $F$ é necessariamente de grau $n$\textup{)}.
+\end{proposition}
+
+As condições são suficientes em virtude de (18.4.2), sem supor que $k$ seja infinito nem que $B$ seja local. Para ver que as condições são necessárias, observemos que, se $B$ é uma $A$-álgebra formalmente não ramificada, $L$ é uma álgebra finita e separável sobre $k$ e, portanto, um composto direto de um número finito de extensões finitas e separáveis $k_j$ de $k$ ($1\leq j\leq r$), sendo $k_j$ gerada por um elemento $\xi_j$, de polinômio minimal $f_j$ ($1\leq j\leq r$) (Bourbaki, \emph{Alg.}, cap. V, \textsection~11, n.\textsuperscript{o}~4, prop. 4). Demonstremos que, em virtude das hipóteses formuladas sobre $k$ ou $B$, existe um elemento $\xi$ de $L$ que gera a $k$-álgebra $L$. Isso é imediato se $B$ é local, pois então $r=1$. Caso contrário, como se supõe que $k$ seja infinito, pode-se supor que os polinômios irredutíveis $f_j\in k[T]$ sejam todos \emph{distintos} (substituindo, se necessário, cada $\xi_j$ por $\xi_j+a_j$, para um elemento adequado $a_j\in k$); se se põe $f=f_1f_2\ldots f_r$, é claro que $L$ é isomorfa a $k[T]/f.k[T]$ nos dois casos considerados e, portanto, é gerada por um elemento $\xi$ de polinômio minimal $f\in k[T]$ de grau $n$. Se $u\in B$ é um elemento de imagem $\xi$ em $L$, o lema de Nakayama mostra que os elementos $1,u,\ldots,u^{n-1}$ geram o $A$-módulo $B$; isso já mostra que existe um polinômio mônico $F\in A[T]$ de grau $n$ tal que $F(u)=0$, e $u$ gera a $A$-álgebra $B$, que é, por conseguinte, isomorfa a uma álgebra quociente de $A[T]/F.A[T]$; além disso, $B$ é um anel semilocal e, em cada um de seus ideais maximais $\mathfrak n_i$, tem-se $F'(u)\notin\mathfrak n_i$ por (18.4.4), o que demonstra que $F'(u)$ é invertível em $B$ e, portanto, que $F$ é um polinômio \emph{separável}. Finalmente, se $B$ é uma $A$-álgebra étale, como $B$ é um $A$-módulo plano de apresentação finita (1.4.7), é um $A$-módulo livre, e $1,u,\ldots,u^{n-1}$ formam uma base do $A$-módulo $B$ (Bourbaki, \emph{Alg. comm.}, cap. II, \textsection~3, n.\textsuperscript{o}~2, prop. 5); em outras palavras, a $A$-álgebra $B$ é
+\oldpage[IV-4]{120}
+isomorfa a $A[T]/F.A[T]$, e, para qualquer outro polinômio mônico $G\in A[T]$ tal que $B$ seja isomorfa a $A[T]/G.A[T]$, $G$ é necessariamente de grau $n$.
+
+\begin{theorem}[18.4.6]
+\label{IV.18.4.6}
+(Chevalley). ---
+\begin{enumerate}
+  \item[\textup{(i)}] Sejam $f:X\to Y$ um morfismo localmente de tipo finito, $x$ um ponto de $X$, $y=f(x)$, e ponhamos $A=\sh{O}_{Y,y}$. Para que $\sh{O}_{X,x}$ seja uma $A$-álgebra formalmente étale \textup{(resp.} formalmente não ramificada\textup{)}, é necessário e suficiente que existam um polinômio mônico $F\in A[T]$ e um ideal maximal $\mathfrak n$ de $B=A[T]/F.A[T]$ \textup{(resp.} de uma álgebra quociente $B$ de $A[T]/F.A[T]$\textup{)} tais que $\sh{O}_{X,x}$ seja $A$-isomorfa a $B_{\mathfrak n}$ e que, se $u$ for a imagem de $T$ em $B$, se tenha $F'(u)\notin\mathfrak n$.
+  \item[\textup{(ii)}] Suponhamos, além disso, que $f$ seja localmente de apresentação finita. Então, para que $f$ seja étale no ponto $x$, é necessário e suficiente, além disso, que se possa tomar $B=A[T]/F.A[T]$.
+\end{enumerate}
+\end{theorem}
+
+As condições são suficientes em virtude de (18.4.2). Para ver que são necessárias, pode-se evidentemente reduzir ao caso em que $X$ e $Y$ são afins e, tendo em conta a observação (17.4.1.2), ao caso em que $f$ é formalmente não ramificado e quase-finito. Como $f$ é afim, decorre de (8.12.8) que existem uma $A$-álgebra finita $C$ e um ideal maximal $\mathfrak r$ de $C$ (necessariamente acima do ideal maximal $\mathfrak m$ de $A$) tais que $\sh{O}_{X,x}$ seja $A$-isomorfa a $C_{\mathfrak r}$. Além disso (17.4.1.2), o corpo residual $C/\mathfrak r=C_{\mathfrak r}/\mathfrak rC_{\mathfrak r}$ é uma extensão finita separável de $k=A/\mathfrak m$ e, portanto, da forma $k[v]$, em que $v$ é \emph{separável} sobre $k$. Sejam $\mathfrak r_i$ ($1\leq i\leq h$) os ideais maximais do anel semilocal $C$ \emph{distintos de} $\mathfrak r$; existe um elemento $u\in C$ pertencente a todos os $\mathfrak r_i$ e tal que sua imagem em $C/\mathfrak r$ seja igual a $v$ (Bourbaki, \emph{Alg. comm.}, cap. II, \textsection~1, n.\textsuperscript{o}~2, prop. 5). Demonstraremos que a sub-$A$-álgebra $B=A[u]$ de $C$ e o ideal (necessariamente maximal, uma vez que $C$ é finita sobre $B$) $\mathfrak n=\mathfrak r\cap B$ de $B$ satisfazem o requerido.
+
+Para tratar o caso em que $\sh{O}_{X,y}$ é uma $A$-álgebra formalmente ramificada, bastará demonstrar que $B_{\mathfrak n}$ é \emph{isomorfa a} $C_{\mathfrak r}$; com efeito, $B_{\mathfrak n}$ será então formalmente não ramificada sobre $A$, e a existência do polinômio $F\in A[T]$ que tem as propriedades do enunciado decorrerá de (18.4.4). Observemos agora que, uma vez que $f$ é formalmente não ramificado, $C/\mathfrak r$ é isomorfa à $A$-álgebra $C_{\mathfrak r}/\mathfrak mC_{\mathfrak r}$ (17.4.1.2). A questão fica assim reduzida a demonstrar o lema seguinte:
+
+\begin{lemma}[18.4.6.1]
+\label{IV.18.4.6.1}
+Sejam $A$ um anel local, $\mathfrak m$ seu ideal maximal, $C$ uma $A$-álgebra finita e $\mathfrak r$ um ideal maximal de $C$. Seja $u$ um elemento de $C$ que pertence a todos os ideais maximais de $C$ distintos de $\mathfrak r$, que não pertence a $\mathfrak r$, e tal que $C_{\mathfrak r}/\mathfrak mC_{\mathfrak r}$ seja uma álgebra monógena sobre $k=A/\mathfrak m$, gerada pela imagem de $u$ em $C_{\mathfrak r}/\mathfrak mC_{\mathfrak r}$. Ponhamos $B=A[u]$, $\mathfrak n=\mathfrak r\cap B$. Então o homomorfismo canônico $B_{\mathfrak n}\to C_{\mathfrak r}$ é um isomorfismo.
+\end{lemma}
+
+Ponhamos $R=B\setmin\mathfrak n$, $S=C\setmin\mathfrak r$, de modo que $B_{\mathfrak n}=R^{-1}B$ e $C_{\mathfrak r}=S^{-1}C$; o homomorfismo canônico $B_{\mathfrak r}\to C_{\mathfrak r}$ pode ser escrito como o composto
+\[
+  R^{-1}B\xrightarrow{g}R^{-1}C\xrightarrow{h}S^{-1}C
+\]
+e basta demonstrar que cada um desses dois homomorfismos é bijetivo.
+
+Demonstremos primeiro que $h:R^{-1}C\to S^{-1}C=C_{\mathfrak r}$ é bijetivo; basta ver que as imagens em $R^{-1}C$ dos elementos de $S$ são invertíveis, ou ainda que todo ideal maximal $\mathfrak p$ de $R^{-1}C$ tem uma imagem inversa em $C$ disjunta de $S$ e, portanto, necessariamente igual a $\mathfrak r$. Ora, como $R^{-1}C$ é uma $(R^{-1}B)$-álgebra finita, a imagem inversa de $\mathfrak p$ em
+\oldpage[IV-4]{121}
+$R^{-1}B=B_{\mathfrak n}$ é o único ideal maximal $\mathfrak nB_{\mathfrak n}$ desse anel, de modo que a imagem inversa de $\mathfrak p$ em $B$ é igual a $\mathfrak n$. Por outro lado, se $\mathfrak q$ é a imagem inversa de $\mathfrak p$ em $C$, tem-se $\mathfrak q\cap B=\mathfrak n$, e, como $\mathfrak n$ é maximal em $B$ e $C$ uma $B$-álgebra finita, $\mathfrak q$ é necessariamente um dos ideais maximais de $C$; além disso, tem-se $u\notin\mathfrak q$, pois $u\notin\mathfrak r$ e $u\in B$, de modo que, por hipótese, tem-se necessariamente $\mathfrak q=\mathfrak r$.
+
+Por outro lado, como $B\subset C$, o homomorfismo $g:R^{-1}B\to R^{-1}C$ é injetivo ($\mathbf{0}_{\mathrm I}$, 1.3.2); para ver que é sobrejetivo, observemos que $R^{-1}C$ é um $(R^{-1}B)$-módulo de tipo finito e, por outro lado, que $\mathfrak mR^{-1}B$ está contido no ideal maximal do anel local $R^{-1}B$; em virtude do lema de Nakayama, basta demonstrar que o homomorfismo $R^{-1}B/\mathfrak mR^{-1}B\to R^{-1}C/\mathfrak mR^{-1}C$ é sobrejetivo. Mas, em virtude da primeira parte da demonstração, $R^{-1}C/\mathfrak mR^{-1}C$ identifica-se com $C_{\mathfrak r}/\mathfrak mC_{\mathfrak r}$; por hipótese, essa $k$-álgebra é gerada pela imagem de $u$ e, \emph{a fortiori}, é igual à imagem de $R^{-1}B/\mathfrak mR^{-1}B$.
+
+Consideremos, em segundo lugar, o caso em que $f$ é étale no ponto $x$. Substituindo $X$ por uma vizinhança de $x$, pode-se supor que $X$ seja uma vizinhança de $\mathfrak n$ em $\Spec(B)$ (1.7.2). Ponhamos $B'=\Spec(A[T]/F.A[T])$ e seja $\mathfrak n'$ a imagem inversa de $\mathfrak n$ em $B'$; como a imagem de $F'(T)$ em $B'$ não pertence a $\mathfrak n'$ por hipótese, o morfismo $\Spec(B')\to\Spec(A)$ é étale no ponto $\mathfrak n'$ por (18.4.2, (ii)). Como, por hipótese, $\Spec(B)\to\Spec(A)$ é étale no ponto $\mathfrak n$, conclui-se de (17.3.4) que $\Spec(B)\to\Spec(B')$ é étale no ponto $\mathfrak n$; mas, como esse morfismo é uma imersão, ele só pode ser étale em um ponto se for um isomorfismo local nesse ponto (17.9.1), razão pela qual $B_{\mathfrak n}$ e $B'_{\mathfrak n'}$ são isomorfos.
+
+Finalmente, suponhamos que $\sh{O}_{X,x}$ seja uma $A$-álgebra formalmente étale; com as notações anteriores, decorre de (17.1.5) que $B_{\mathfrak n}$ é uma $B'_{\mathfrak n'}$-álgebra formalmente étale; mas, como o homomorfismo $B'_{\mathfrak n'}\to B_{\mathfrak n}$ é sobrejetivo, isso só pode ocorrer se esse homomorfismo for \emph{bijetivo} (\textbf{0}, 19.10.3, (i)). Isso termina a demonstração de (18.4.6).
+
+\begin{corollary}[18.4.7]
+\label{IV.18.4.7}
+Sejam $f:X\to Y$ um morfismo localmente de tipo finito e $x$ um ponto de $X$. Para que $f$ seja formalmente não ramificado no ponto $x$, é necessário e suficiente que exista uma vizinhança aberta $U$ de $x$ tal que $f|U$ se fatore como $U\xrightarrow{j}X'\xrightarrow{h}Y$, em que $h$ é um morfismo étale e $j$ uma imersão fechada.
+\end{corollary}
+
+Pode-se evidentemente reduzir ao caso em que $Y=\Spec(R)$ é afim e $f$ de tipo finito. Se $A=\sh{O}_{Y,y}$, com $y=f(x)$, a condição para que $f$ seja formalmente não ramificado no ponto $x$ equivale, em virtude de (17.4.1.2), a dizer que $\sh{O}_{X,x}$ é uma $A$-álgebra formalmente não ramificada. Se isso ocorre, pode-se aplicar (18.4.6, (i)); substituindo, se necessário, $Y$ por uma vizinhança afim de $y$, pode-se supor (com as notações de (18.4.6)) que o polinômio $F$ é a imagem em $A[T]$ de um polinômio mônico $G\in R[T]$. Põe-se então $X'=\Spec(R[T]/G.R[T])$; seja $x'$ a imagem do ponto $\mathfrak n$ de $\Spec(B)$ pelo morfismo correspondente ao homomorfismo composto $R[T]/G.R[T]\to A[T]/F.A[T]\to B$. Decorre de (18.4.2) que o morfismo $h:X'\to Y$ correspondente ao homomorfismo canônico $R\to R[T]/G.R[T]$ é étale no ponto $x$, de modo que, restringindo, se necessário, $X'$ e $Y$ a vizinhanças abertas de $x'$ e $y$, respectivamente, pode-se supor que $h$ seja étale. Por outro lado, em virtude de (\textbf{I}, 6.5.1, (ii)) e de (1.7.2), do fato de que se tem um homomorfismo local $\varphi:\sh{O}_{X',x'}\to\sh{O}_{X,x}$ decorre que esse homomorfismo corresponde a um morfismo
+\oldpage[IV-4]{122}
+$j:U\to X'$ de uma vizinhança aberta $U$ de $x$ em $X'$; restringindo, se necessário, $U$, pode-se, aplicando (\textbf{I}, 6.5.1, (i)), supor que $h\circ j=f|U$, de modo que $j$ é de tipo finito (\textbf{I}, 6.3.4, (v)); finalmente, o homomorfismo $\varphi$ é sobrejetivo por (18.4.6, (i)), de modo que decorre de (\textbf{I}, 6.5.4, (i)) que se pode, restringindo ainda mais $U$ e $X'$, supor que $j$ seja uma imersão fechada. Isso demonstra a necessidade da condição enunciada; sua suficiência é imediata (17.1.3, (i) e (ii)).
+
+\begin{corollary}[18.4.8]
+\label{IV.18.4.8}
+Seja $f:X\to Y$ um morfismo localmente de apresentação finita. Para que $f$ seja não ramificado \textup{(resp.} étale\textup{)}, é necessário e suficiente que exista uma família de morfismos planos $g_\alpha:Y'_\alpha\to Y$ e, para cada $\alpha$, um aberto $U_\alpha$ em $X'_\alpha=X\times_Y Y'_\alpha$, tais que, se $g'_\alpha:X'_\alpha\to X$ e $f'_\alpha:X'_\alpha\to Y'_\alpha$ são as projeções canônicas, os $g'_\alpha(U_\alpha)$ formem uma cobertura de $X$, e que cada um dos morfismos compostos $U_\alpha\to X'_\alpha\xrightarrow{f'_\alpha}Y'_\alpha$ seja uma imersão fechada \textup{(resp.} aberta\textup{)}. Pode-se, além disso, tomar os $g_\alpha$ étale.
+\end{corollary}
+
+A necessidade da condição para os morfismos étale é trivial, tomando um único $Y'_\alpha$ igual a $X$, sendo o morfismo $g_\alpha$ correspondente igual a $f$, e o aberto $U\subset X\times_Y X$ a diagonal. Quando $f$ é não ramificado, a necessidade da condição decorre de (18.4.7); toma-se uma cobertura aberta $(V_\alpha)$ de $X$ tal que, para cada $\alpha$, $f|V_\alpha$ se fatore como $V_\alpha\xrightarrow{j_\alpha}Y'_\alpha\xrightarrow{g_\alpha}Y$, em que $j_\alpha$ é uma imersão fechada e $g_\alpha$ um morfismo étale. Então $j_\alpha:V_\alpha\to Y'_\alpha$ se fatora como $V_\alpha\xrightarrow{s_\alpha}X'_\alpha\xrightarrow{f'_\alpha}Y'_\alpha$, em que $s_\alpha$ é uma $V_\alpha$-seção de $X'_\alpha$, e, como o morfismo $g'_\alpha:X'_\alpha\to X$ é étale, $s_\alpha$ é uma imersão aberta (17.4.1), e basta tomar $U_\alpha=s_\alpha(V_\alpha)$ para obter o requerido.
+
+A suficiência das condições decorre de (17.7.1); conclui-se que $f$ é não ramificado (resp. étale) em cada ponto de $g'(U_\alpha)$ e, portanto, em todo $X$, uma vez que os $g'(U_\alpha)$ recobrem $X$.
+
+\begin{proposition}[18.4.9]
+\label{IV.18.4.9}
+Sejam $S$ um pré-esquema, $f:X\to S$ um morfismo, $h:Y\to S$ um morfismo localmente de apresentação finita, $g:X\to Y$ um $S$-morfismo, $x$ um ponto de $X$, e $y=g(x)$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $h$ é étale no ponto $y$ e $g$ é plano no ponto $x$.
+  \item[\textup{b)}] $h$ é não ramificado no ponto $y$ e $f$ é plano no ponto $x$.
+\end{enumerate}
+\end{proposition}
+
+Como $f=h\circ g$, \emph{a)} implica que $f$ é plano no ponto $x$ (2.1.6) e, evidentemente, que $h$ é não ramificado no ponto $y$, de modo que \emph{a)} implica \emph{b)}.
+
+Para demonstrar que \emph{b)} implica \emph{a)}, pode-se supor primeiro que $h$ seja não ramificado (substituindo $Y$ por uma vizinhança de $y$); depois, substituindo $S$ por uma vizinhança aberta de $s=h(y)=f(x)$, pode-se supor que existam um morfismo étale $u:S'\to S$, um ponto $y'$ de $Y'=Y_{(S')}$ acima de $y$ e uma vizinhança aberta $V$ de $y'$ em $Y'$ tal que, se $h'=h_{(S')}:Y'\to S'$, a restrição de $h'$ a $V$ seja uma imersão fechada (18.4.8). Se se demonstrar então que $h'$ é étale no ponto $y'$, decorrerá que $h$ é étale no ponto $y$ (17.7.1, (ii)); além disso, $f'=f_{(S')}:X_{(S')}\to S'$ é plano em todo ponto $x'$ acima de $x$. Como as projeções $v:Y'\to Y$, $w:X'\to X$ são morfismos étale (e, portanto, planos), se se demonstrar que $g'=g_{(S')}:X_{(S')}\to Y_{(S')}$ é plano no ponto $x'$, decorrerá de (2.2.11, (iv)) que $g$ será plano no ponto $x$. Pode-se, portanto, reduzir ao caso em que $h$ é uma \emph{imersão fechada}
+\oldpage[IV-4]{123}
+de apresentação finita, supondo-se que $f$ seja plano no ponto $x$. Seja $\mathscr J$ o ideal quase-coerente de tipo finito de $\sh{O}_S$ que define o subpré-esquema fechado $Y$ de $S$. A hipótese de que $f$ seja plano no ponto $x$ implica que o homomorfismo $\sh{O}_{S,s}\to\sh{O}_{X,x}$ é injetivo ($\mathbf{0}_{\mathrm I}$, 6.5.1); \emph{a fortiori}, o homomorfismo $\sh{O}_{S,s}\to\sh{O}_{Y,y}$ é injetivo, o que significa que $\mathscr J_s=0$, pois ele é o núcleo do homomorfismo anterior. Como $\mathscr J$ é de tipo finito, existe uma vizinhança aberta $U$ de $s$ em $S$ tal que $\mathscr J|U=0$ ($\mathbf{0}_{\mathrm I}$, 5.2.2). Pode-se, portanto, supor que $h$ seja uma imersão aberta, e então é claro que $g$ é plano no ponto $x$.
+
+\begin{proposition}[18.4.10]
+\label{IV.18.4.10}
+Designemos por $\boldsymbol{P}(f,x)$ uma propriedade que satisfaça as condições seguintes:
+\begin{enumerate}
+  \item[$1^\circ$] Para todo morfismo $f:X\to Y$ e todo isomorfismo local $h:Y\to Z$, $\boldsymbol{P}(f,x)$ equivale a $\boldsymbol{P}(h\circ f,x)$ para $x\in X$.
+  \item[$2^\circ$] Para todo morfismo $f:X\to Y$, todo morfismo étale $g:Y'\to Y$, todo ponto $x\in X$, se se põe $X'=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$ e se $x'\in X'$ está acima de $x$, as propriedades $\boldsymbol{P}(f,x)$ e $\boldsymbol{P}(f',x')$ são equivalentes \textup{(«invariância por mudança de base étale»)}.
+\end{enumerate}
+
+Sejam então $S$ um pré-esquema, $f:X\to S$ e $h:Y\to S$ dois morfismos, $g:X\to Y$ um $S$-morfismo, $x$ um ponto de $X$, $y=g(x)$, e suponhamos que $h$ seja étale no ponto $y$. Então as propriedades $\boldsymbol{P}(f,x)$ e $\boldsymbol{P}(g,x)$ são equivalentes.
+\end{proposition}
+
+Com as mesmas notações que na demonstração de (18.4.9) e substituindo $S$ (resp. $Y$) por uma vizinhança de $s=h(y)$ (resp. de $y$), pode-se aqui, em virtude de (18.4.8), encontrar um morfismo étale $u:S'\to S$ tal que $h'$ seja uma imersão aberta; se $x'\in X'$ está acima de $x$, $\boldsymbol{P}(f',x')$ (resp. $\boldsymbol{P}(g',x')$) é então, por hipótese, equivalente a $\boldsymbol{P}(f,x)$ (resp. $\boldsymbol{P}(g,x)$). Pode-se, portanto, reduzir ao caso em que $h$ seja uma imersão aberta. Como a hipótese implica que $\boldsymbol{P}(g,x)$ é então equivalente a $\boldsymbol{P}(h\circ g,x)$, deduz-se a conclusão.
+
+\begin{examples}[18.4.11]
+\label{IV.18.4.11}
+Pode-se tomar como propriedade $\boldsymbol{P}(f,x)$ qualquer uma das seguintes, tendo em conta (17.7.4, (ii)):
+\begin{enumerate}
+  \item[(i)] $f$ é plano no ponto $x$ (2.2.11, (iv));
+  \item[(ii)] $f$ é localmente de apresentação finita e de coprofundidade $\leq n$ no ponto $x$ (6.8.1 e 6.7.8);
+  \item[(iii)] $f$ é localmente de apresentação finita e de Cohen-Macaulay no ponto $x$ (6.8.1 e 6.7.8);
+  \item[(iv)] $f$ é localmente de apresentação finita e possui a propriedade $(S_n)$ no ponto $x$ (6.8.1 e 6.7.8);
+  \item[(v)] $f$ é localmente de apresentação finita e possui a propriedade $(R_n)$ no ponto $x$ (6.8.1 e 6.7.8);
+  \item[(vi)] $f$ é localmente de apresentação finita e normal no ponto $x$ (6.8.1 e 6.7.8);
+  \item[(vii)] $f$ é localmente de apresentação finita e reduzido no ponto $x$ (6.8.1 e 6.7.8);
+  \item[(viii)] $f$ é não ramificado no ponto $x$ (17.7.4);
+  \item[(ix)] $f$ é suave no ponto $x$ (17.7.4);
+  \item[(x)] $f$ é étale no ponto $x$ (17.7.4).
+\end{enumerate}
+\end{examples}
+
+\oldpage[IV-4]{124}
+
+\begin{corollary}[18.4.12]
+\label{IV.18.4.12}
+\begin{enumerate}
+  \item[\textup{(i)}] Sejam $f:X\to Y$ um morfismo localmente de tipo finito e $x$ um ponto de $X$. Se $f$ é plano e formalmente não ramificado no ponto $x$, então, em toda fatoração $f|U:U\xrightarrow{j}X'\xrightarrow{h}Y$, em que $U$ é uma vizinhança aberta de $x$, $j$ uma imersão fechada e $h$ um morfismo étale \textup{(18.4.7)}, o homomorfismo $\sh{O}_{X',j(x)}\to\sh{O}_{X,x}$ correspondente a $j$ é bijetivo \textup{(em particular, $\sh{O}_{X,x}$ é uma $\sh{O}_{Y,f(x)}$-álgebra \emph{essencialmente étale} (18.6.1))}.
+  \item[\textup{(ii)}] Para que um morfismo $f:X\to Y$ seja étale, é necessário e suficiente que ele seja localmente de tipo finito, formalmente não ramificado e plano.
+\end{enumerate}
+\end{corollary}
+
+(i) Como o homomorfismo $\sh{O}_{X',j(x)}\to\sh{O}_{X,x}$ é sobrejetivo, basta demonstrar que ele é injetivo e, para isso, que faz de $\sh{O}_{X,x}$ um $\sh{O}_{X',j(x)}$-módulo \emph{fielmente plano}, ou apenas \emph{plano} ($\mathbf{0}_{\mathrm I}$, 6.5.1 e 6.6.2); em outras palavras, trata-se de demonstrar que $j$ é um morfismo \emph{plano no ponto} $x$; mas, como $h\circ j=f$ é, por hipótese, plano no ponto $x$ e $h$ é étale, isso decorre de (18.4.10) e (18.4.11, (i)).
+
+(ii) Basta demonstrar a suficiência das condições enunciadas. Para todo $x\in X$, tem-se, portanto, em uma vizinhança aberta $U$ de $x$ uma fatoração de $f|U$ com as propriedades consideradas em (i). Como, por hipótese, $f$ é plano e formalmente não ramificado em \emph{todos} os pontos de $U$, o resultado de (i) aplica-se não apenas a $x$, mas a todos os pontos de $U$; isso significa que, se $\mathscr J$ é o ideal quase-coerente de $\sh{O}_{X'}$ correspondente ao subpré-esquema fechado de $X'$ associado a $j$, tem-se $\mathscr J_{j(z)}=0$ para todo $z\in U$, de modo que $j$ é uma imersão aberta, e $f$ é, por conseguinte, étale em todo ponto de $U$ e, portanto, em todo ponto de $X$.
+
+\begin{corollary}[18.4.13]
+\label{IV.18.4.13}
+Sejam $f:X\to Y$ um morfismo localmente de tipo finito, $x$ um ponto de $X$, e $y=f(x)$. Suponhamos que $y$ admita uma vizinhança aberta que seja um pré-esquema reduzido e tenha apenas um número finito de componentes irredutíveis. Então, para que $f$ seja étale no ponto $x$, é necessário e suficiente que $f$ seja plano e formalmente não ramificado no ponto $x$.
+\end{corollary}
+
+Basta demonstrar a suficiência da condição. Como a questão é local sobre $X$ e $Y$, pode-se supor (18.4.7) que $f$ se fatore como $X\xrightarrow{j}X'\xrightarrow{h}Y$, em que $h$ é étale e $j$ uma imersão fechada, e, além disso, que $Y$ seja reduzido e tenha apenas um número finito de componentes irredutíveis. Então $X'$ é reduzido (17.5.7) e, substituindo, se necessário, $X'$ por uma vizinhança aberta de $j(x)$, pode-se supor que $X'$ tenha apenas um número finito de componentes irredutíveis: com efeito, pode-se supor que $h$ seja quase-finito (17.6.1) e, como os pontos maximais de $X'$ estão acima dos pontos maximais de $Y$ (2.3.4), seu número é finito. Tudo se reduz a demonstrar, com as notações da demonstração de (18.4.12), que se tem $\mathscr J_{x'}=0$ para todos os pontos $x'$ de uma vizinhança de $j(x)$ em $X'$, sabendo que $\mathscr J_{j(x)}=0$. Ora, substituindo $X'$ por uma vizinhança afim de $j(x)$, pode-se supor que todas as componentes irredutíveis de $X'$ contenham $j(x)$; se $X'=\Spec(A')$, e se $\mathfrak p'$ é o ideal primo de $A'$ correspondente ao ponto $j(x)$, o morfismo $\Spec(A'_{\mathfrak p'})\to\Spec(A')$ é dominante, de modo que o homomorfismo correspondente $A'\to A'_{\mathfrak p'}$ é \emph{injetivo}, pois $A'$ é reduzido (\textbf{I}, 1.2.7). Se $\mathscr J=\widetilde{\mathfrak J}$, em que $\mathfrak J$ é um ideal de $A'$, $\mathfrak J$ identifica-se, portanto, com um subconjunto de $\mathfrak J_{\mathfrak p'}$, e a hipótese $\mathfrak J_{\mathfrak p'}=0$ implica, portanto, $\mathfrak J=0$.
+
+\begin{corollary}[18.4.14]
+\label{IV.18.4.14}
+Sejam $A$ um anel local de ideal maximal $\mathfrak m$, de corpo residual $k$, e $B$ uma $A$-álgebra finita.
+
+\oldpage[IV-4]{125}
+
+\begin{enumerate}
+  \item[\textup{(i)}] Para que $B$ seja uma $A$-álgebra formalmente não ramificada, é necessário e suficiente que $B\otimes_A k$ seja uma $k$-álgebra étale.
+  \item[\textup{(ii)}] Para que $B$ seja uma $A$-álgebra étale, é necessário e suficiente que $B\otimes_A k$ seja uma $k$-álgebra étale e que $B$ seja um $A$-módulo plano \textup{(o que equivale a dizer ($\mathbf{0}_{\mathrm I}$, 6.3.3) que, para todo ideal maximal $\mathfrak n$ de $B$ (necessariamente acima de $\mathfrak m$), $B_{\mathfrak n}$ é um $A$-módulo plano).}
+\end{enumerate}
+\end{corollary}
+
+Evidentemente, basta demonstrar a suficiência das condições enunciadas. É claro que (ii) decorre de (i) e de (18.4.12, (ii)), tendo em conta (17.1.2, (i)). Para demonstrar (i), observemos que, se $B\otimes_A k$ é uma $k$-álgebra étale, tem-se $\Omega^1_{(B\otimes_A k)/k}=0$ (17.2.1). Ora, tem-se $\Omega^1_{(B\otimes_A k)/k}=\Omega^1_{B/A}\otimes_B k$ (\textbf{0}, 20.5.5) e, como $B$ é uma $A$-álgebra de tipo finito, $\Omega^1_{B/A}$ é um $B$-módulo de tipo finito (\textbf{0}, 20.4.7). Mas, como $B$ é uma $A$-álgebra finita, $\mathfrak mB$ está contido no radical de $B$ (Bourbaki, \emph{Alg. comm.}, cap. V, \textsection~2, n.\textsuperscript{o}~1, prop. 1), de modo que o lema de Nakayama demonstra que $\Omega^1_{B/A}=0$ e, por conseguinte, $B$ é uma $A$-álgebra formalmente não ramificada (17.2.1).

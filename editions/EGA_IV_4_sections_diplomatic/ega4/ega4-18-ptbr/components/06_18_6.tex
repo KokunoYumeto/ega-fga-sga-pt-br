@@ -1,0 +1,214 @@
+\subsection{Henselização.}
+\EGAReaderTarget{ega4.c04.subsec.18-6}{subsection:IV.18.6}
+
+\begin{env}[18.6.1]
+\EGAReaderTarget{ega4.c04.statement.18-6-1}{IV.18.6.1}
+Dado um anel local $A$, diremos que uma $A$-álgebra local $B$ é \emph{essencialmente étale} se existirem uma $A$-álgebra étale $C$ e um ideal primo $\mathfrak n$ de $C$ tais que $B$ seja $A$-isomorfa a $C_{\mathfrak n}$ e que o homomorfismo composto $A\to C\to C_{\mathfrak n}$ seja \emph{local} (em outras palavras, que $\mathfrak n$ esteja acima do ideal maximal $\mathfrak m$ de $A$); isso implica (17.6.1) que $\mathfrak n$ é o \emph{único} ideal primo de $B$ acima de $\mathfrak m$, uma vez que $B$ é um anel local; portanto, se $B$, $B'$ são duas $A$-álgebras locais essencialmente étale, todo $A$-homomorfismo $B\to B'$ é \emph{local}.
+
+Se $A'$ é uma $A$-álgebra local essencialmente étale e $A''$ uma $A'$-álgebra local essencialmente étale, então $A''$ é uma $A$-álgebra local essencialmente étale. Com efeito, tem-se por hipótese $A'=B_{\mathfrak n}$ em que $B$ é uma $A$-álgebra étale e $\mathfrak n$ um ideal primo de $B$ acima do ideal maximal de $A$, e $A''=B'_{\mathfrak n'}$, em que $B'$ é uma $A'$-álgebra étale e $\mathfrak n'$ um ideal primo de $B'$ acima do ideal $\mathfrak nB_{\mathfrak n}$. Se se põe $S=B\setmin\mathfrak n$, de modo que $A'=S^{-1}B$, $B'$ é da forma $S^{-1}C$, em que $C$ é uma $B$-álgebra de apresentação finita. Por conseguinte, $C$ é uma $A$-álgebra de apresentação finita e $A''$ é da forma $C_{\mathfrak r}$, em que $\mathfrak r$ é um ideal primo de $C$ acima do ideal maximal de $A$. Como $A'$ é uma $A$-álgebra formalmente étale e $A''$ uma $A'$-álgebra formalmente étale, $A''$ é uma $A$-álgebra formalmente
+\oldpage[IV-4]{136}
+étale (para as topologias discretas (17.1.3)); portanto, o morfismo $\Spec(C)\to\Spec(A)$ é étale no ponto $\mathfrak r$ (17.6.1) e, por conseguinte, existe um elemento $g\in C$ tal que $C_g$ seja uma $A$-álgebra étale, o que demonstra que $A''$ é uma $A$-álgebra essencialmente étale.
+
+Dado um anel local $A$, existe um \emph{conjunto} $\mathfrak E$ de $A$-álgebras locais essencialmente étale tal que toda $A$-álgebra local essencialmente étale seja $A$-isomorfa a uma álgebra pertencente a $\mathfrak E$. Para vê-lo, basta evidentemente observar que existe um conjunto $\mathfrak F$ de $A$-álgebras de tipo finito tal que toda $A$-álgebra de tipo finito seja isomorfa a uma álgebra pertencente a $\mathfrak F$; pode-se tomar $\mathfrak F$ igual ao conjunto dos quocientes das álgebras de polinômios $A[T_1,\ldots,T_n]$ ($n\in\mathbf N$).
+
+No que segue, se $A$ e $B$ são dois anéis locais, denotaremos por $\Hom.\operatorname{loc}(A,B)$ o conjunto dos homomorfismos \emph{locais} de $A$ em $B$.
+\end{env}
+
+\begin{lemma}[18.6.2]
+\EGAReaderTarget{ega4.c04.lem.18-6-2}{IV.18.6.2}
+Sejam $A$, $A'$ dois anéis locais, $k$, $k'$ seus respectivos corpos residuais, $\varphi:A\to A'$ um homomorfismo (local) que faz de $A'$ uma $A$-álgebra essencialmente étale \textup{(18.6.1)} e tal que o homomorfismo correspondente $k\to k'$ seja bijetivo. Então, para todo anel local \textup{hense\textbf{liano}} $B$, a aplicação canônica
+\[
+  \Hom(\varphi,1_B):\Hom.\operatorname{loc}(A',B)\longrightarrow\Hom.\operatorname{loc}(A,B)
+\]
+é bijetiva.
+\end{lemma}
+
+Ponhamos $S=\Spec(A)$, $Y=\Spec(B)$, e sejam $s$ e $y$ os pontos fechados de $S$ e $Y$, respectivamente. Por hipótese, $A'$ é isomorfa a um anel local $\sh{O}_{X,x}$ de um $S$-esquema $X$ étale sobre $S$, em um ponto $x\in X$ situado acima de $s$. Suponhamos dado um homomorfismo local $\psi:A\to B$, que faz de $Y$ um $S$-esquema; trata-se de ver que existe \emph{um e somente um} $S$-morfismo $f:Y\to X$ tal que $f(y)=x$. Ponhamos $X'=X\times_S Y$ e observemos que, como $\boldsymbol{k}(x)=\boldsymbol{k}(s)$, existe um único ponto $x'\in X$ situado acima de $x$ e $y$, e que $\boldsymbol{k}(x')=\boldsymbol{k}(y)$. É preciso demonstrar que existe uma única $Y$-seção $f'$ de $X'$ tal que $f'(y)=x'$. Ora, o morfismo $g:X'\to Y$ é étale e separado, e a fibra $X'_0=g^{-1}(y)$ tem por anel local no ponto $x'$ o corpo $\boldsymbol{k}(x')=\boldsymbol{k}(y)$. Se se põe $Y_0=\Spec(\boldsymbol{k}(y))$, existe então uma única $Y_0$-seção $f'_0$ de $X'_0$ tal que $f'_0(y)=x'$, e a conclusão decorre do fato de que se supõe $B$ henseliano e de (18.5.11, \emph{b)}).
+
+Diremos que uma $A$-álgebra local $A'$ que satisfaz as condições de (18.6.2) é \emph{estritamente essencialmente étale}. Observemos que o critério (18.5.11, \emph{b)}) significa que, \emph{para que $A$ seja henseliano, é necessário e suficiente que toda $A$-álgebra estritamente essencialmente étale seja $A$-isomorfa a $A$}.
+
+\begin{lemma}[18.6.3]
+\label{IV.18.6.3}
+Sejam $A$ um anel local e $A_1$, $A_2$ duas $A$-álgebras locais estritamente essencialmente étale.
+\begin{enumerate}
+  \item[\textup{(i)}] Existe no máximo um $A$-homomorfismo (necessariamente local) de $A_1$ em $A_2$.
+  \item[\textup{(ii)}] Existe uma $A$-álgebra local estritamente essencialmente étale $A_3$ e dois $A$-homomorfismos $A_1\to A_3$, $A_2\to A_3$.
+\end{enumerate}
+\end{lemma}
+
+Ponhamos $S=\Spec(A)$; por hipótese, há dois $S$-esquemas étale sobre $S$, $X_1$, $X_2$, e dois pontos $x_1\in X_1$, $x_2\in X_2$ situados acima do ponto fechado $s$ de $S$ e tais que $A_1=\sh{O}_{X_1,x_1}$, $A_2=\sh{O}_{X_2,x_2}$. Ponhamos $X_3=X_1\times_S X_2$; as hipóteses $\boldsymbol{k}(x_1)=\boldsymbol{k}(x_2)=\boldsymbol{k}(s)$ implicam que existe um único ponto $x_3\in X_3$ situado acima de $x_1$ e $x_2$, e que $\boldsymbol{k}(x_3)=\boldsymbol{k}(s)$ (\textbf{I}, 3.4.9). Além disso, $X_3$ é étale sobre $S$ (17.3.3), de modo que $A_3=\sh{O}_{X_3,x_3}$ satisfaz as condições de (ii). Por outro lado,
+\oldpage[IV-4]{137}
+viu-se que um $A$-homomorfismo de $A_1$ em $A_2$ é necessariamente local; ele corresponde a um $S$-morfismo $f$ de $X'_2=\Spec(A_2)$ em $X_1$ tal que $f(x_2)=x_1$, ou ainda, pondo $X'_3=X_1\times_S X'_2$, a uma $X'_2$-seção $f'$ de $X'_3$ tal que $f'(x_2)=x_3$. Como $\boldsymbol{k}(x_3)=\boldsymbol{k}(x_2)$ e $X'_2$ é conexo, a unicidade de $f'$ decorre de (17.4.9), de onde resulta (i).
+
+\begin{env}[18.6.4]
+\label{IV.18.6.4}
+Denotemos por $\mathfrak S$ o subconjunto do conjunto $\mathfrak E$ definido em (18.6.1) formado pelas $A$-álgebras estritamente essencialmente étale pertencentes a $\mathfrak E$. Deduz-se de (18.6.3) que a relação «existe um $A$-homomorfismo de $A_1$ em $A_2$» é uma relação de \emph{pré-ordem} em $\mathfrak S$ e faz de $\mathfrak S$ um conjunto \emph{filtrante crescente}. Indexando $\mathfrak S$ por si mesmo mediante a aplicação identidade, deduz-se de (18.6.3, (i)) que, se $\lambda\leq\mu$ em $\mathfrak S$, existe um $A$-homomorfismo \emph{único} $\varphi_{\mu\lambda}:A_\lambda\to A_\mu$ e $(A_\lambda,\varphi_{\mu\lambda})$ é evidentemente um \emph{sistema indutivo} de $A$-álgebras locais, sendo os $\varphi_{\mu\lambda}$ homomorfismos locais. Além disso, deduz-se de (17.3.5) que, para $\lambda\leq\mu$, $A_\mu$ é uma $A_\lambda$-álgebra estritamente essencialmente étale.
+\end{env}
+
+\begin{definition}[18.6.5]
+\EGAReaderTarget{ega4.c04.def.18-6-5}{IV.18.6.5}
+Chama-se henselização de um anel local $A$, e denota-se por ${}^h\!A$, a $A$-álgebra que é o limite indutivo do sistema indutivo $(A_\lambda,\varphi_{\mu\lambda})$ definido em \textup{(18.6.4)}.
+\end{definition}
+
+Essa definição depende apenas aparentemente da escolha de $\mathfrak E$; se $\mathfrak E'$ é outro conjunto de $A$-álgebras locais essencialmente étale que possui a mesma propriedade que $\mathfrak E$, e $\mathfrak S'$ o subconjunto de $\mathfrak E'$ formado pelas $A$-álgebras estritamente essencialmente étale, deduz-se de (18.6.3, (ii)) que, para as relações de pré-ordem consideradas, $\mathfrak S$ e $\mathfrak S'$ são \emph{cofinais} em $\mathfrak S''=\mathfrak S\cup\mathfrak S'$ e, portanto, fornecem o mesmo limite indutivo a menos de isomorfismo. Veremos, ademais, mais adiante (18.6.6, (i) e (ii)) que ${}^h\!A$ e o homomorfismo canônico $A\to{}^h\!A$ formam uma solução de um problema universal e, por conseguinte, estão determinados a menos de isomorfismo único.
+
+Observe-se que, se $A$ é um corpo, tem-se evidentemente ${}^h\!A=A$. No caso geral, ${}^h\!A$ é também a henselização de todas as $A$-álgebras estritamente essencialmente étale $A_\lambda$ ($\lambda\in\mathfrak S$), pois, se $B$ é uma $A_\lambda$-álgebra estritamente essencialmente étale, $B$ é também uma $A$-álgebra estritamente essencialmente étale (18.6.1) e, portanto (a menos de um $A$-isomorfismo), uma das $A_\mu$ para $\mu\geq\lambda$, e as $A_\mu$ tais que $\mu\geq\lambda$ e que $A_\mu$ seja uma $A_\lambda$-álgebra estritamente essencialmente étale formam um conjunto cofinal no conjunto pré-ordenado das $A_\lambda$, em virtude de (18.6.1) e (18.6.3).
+
+\begin{theorem}[18.6.6]
+\label{IV.18.6.6}
+Sejam $A$ um anel local e ${}^h\!A$ sua henselização.
+\begin{enumerate}
+  \item[\textup{(i)}] ${}^h\!A$ é um anel local henseliano e o homomorfismo estrutural $A\to{}^h\!A$ é local.
+  \item[\textup{(ii)}] Para todo anel local henseliano $B$, a aplicação canônica
+  \[
+    \Hom.\operatorname{loc}({}^h\!A,B)\longrightarrow\Hom.\operatorname{loc}(A,B)
+  \]
+  é bijetiva.
+  \item[\textup{(iii)}] ${}^h\!A$ é um $A$-módulo fielmente plano e, se $\mathfrak m$ é o ideal maximal de $A$, $\mathfrak m.{}^h\!A$ é o ideal maximal de ${}^h\!A$, e o homomorfismo $A/\mathfrak mA\to{}^h\!A/\mathfrak m.{}^h\!A$ dos corpos residuais é bijetiva.
+  \item[\textup{(iv)}] Se $\widehat A$ e $({}^h\!A)\widehat{\phantom{x}}$ são os completamentos separados dos anéis locais $A$ e ${}^h\!A$, o homomorfismo $\widehat A\to({}^h\!A)\widehat{\phantom{x}}$ deduzido do homomorfismo estrutural $A\to{}^h\!A$ por completamento é bijetivo.
+  \item[\textup{(v)}] Para que ${}^h\!A$ seja noetheriano, é necessário e suficiente que $A$ o seja.
+  \item[\textup{(vi)}] Se $A$ é henseliano, o homomorfismo canônico $A\to{}^h\!A$ é bijetivo.
+\end{enumerate}
+\end{theorem}
+
+\oldpage[IV-4]{138}
+
+Seja $\mathfrak m_\lambda$ o ideal maximal de $A_\lambda$; do fato de que, em (17.6.1), \emph{a)} implica \emph{c$'$)}, deduz-se que, para $\lambda\leq\mu$, tem-se $\mathfrak m_\mu=\mathfrak m_\lambda A_\mu$, que o homomorfismo $A_\lambda/\mathfrak m_\lambda\to A_\mu/\mathfrak m_\mu$ é bijetivo e que $A_\mu$ é um $A_\lambda$-módulo plano. O fato de que ${}^h\!A$ é local, de que o homomorfismo $A\to{}^h\!A$ é local, a afirmação (iii) e a suficiência de (v) deduzem-se então de ($\mathbf{0}_{\mathrm{III}}$, 10.3.1.3); a necessidade de (v) deduz-se do fato de que ${}^h\!A$ é um $A$-módulo fielmente plano ($\mathbf{0}_{\mathrm I}$, 6.5.2).
+
+Para demonstrar que ${}^h\!A$ é henseliano, apliquemos o critério (18.5.11, \emph{b)}). Ponhamos, portanto, $S=\Spec({}^h\!A)$, $S_0=\Spec({}^h\!A/\mathfrak m.{}^h\!A)$, e seja $g:S'\to S$ um morfismo étale; ponhamos $S'_0=g^{-1}(S_0)$, e seja $f_0:S_0\to S'_0$ uma $S_0$-seção de $S'_0$. Raciocinando como em (18.5.4), pode-se supor que $g$ seja de apresentação finita. Deduz-se então de (8.8.2) e (17.7.5) que existe um índice $\lambda\in S$, um morfismo étale $g_\lambda:S'^{(\lambda)}\to S^{(\lambda)}=\Spec(A_\lambda)$ e, se se põe $S_0^{(\lambda)}=\Spec(A_\lambda/\mathfrak mA_\lambda)$ e $S_0'^{(\lambda)}=g^{-1}(S_0^{(\lambda)})$, uma $S_0^{(\lambda)}$-seção $f_0^{(\lambda)}:S_0^{(\lambda)}\to S_0'^{(\lambda)}$ tais que $S'=S'^{(\lambda)}\times_{S^{(\lambda)}}S$, $g=g^{(\lambda)}\times1$ e $f_0=f_0^{(\lambda)}\times1$. Sejam $s$ o ponto fechado de $S$, $x=f_0(s)$ e $x_\lambda$ a projeção de $x$ em $S'^{(\lambda)}$; como $x_\lambda$ está acima do ponto fechado $s_\lambda$ de $S^{(\lambda)}$, o anel local $C_\lambda$ de $S'^{(\lambda)}$ no ponto $x_\lambda$ é uma $A_\lambda$-álgebra essencialmente étale; além disso, como $f_0^{(\lambda)}(s_\lambda)=x_\lambda$, tem-se $\boldsymbol{k}(x_\lambda)=\boldsymbol{k}(s_\lambda)$; em outras palavras, $C_\lambda$ é uma $A_\lambda$-álgebra local estritamente essencialmente étale e, por conseguinte, (18.6.1) é $A_\lambda$-isomorfa a uma $A$-álgebra $A_\mu$ com $\mu\geq\lambda$. Existe então um $A_\lambda$-homomorfismo $C_\lambda\to{}^h\!A$, isto é, um $S^{(\lambda)}$-morfismo $h:S\to S'^{(\lambda)}$ tal que $h(s)=x_\lambda$ e, por conseguinte, existe efetivamente uma $S$-seção $f$ de $S'$ tal que $f(s)=x$, o que termina de demonstrar (i).
+
+Para demonstrar (ii), basta observar que se tem $\Hom.\operatorname{loc}({}^h\!A,B)\cong\varprojlim\Hom.\operatorname{loc}(A_\lambda,B)$ e que, por (18.6.2), os homomorfismos canônicos $\Hom.\operatorname{loc}(A_\lambda,B)\leftarrow\Hom.\operatorname{loc}(A,B)$ são bijetivos.
+
+Para demonstrar (iv), observemos que, para todo $\lambda$ e todo inteiro $n>0$, $\mathfrak m_\lambda^n=\mathfrak m^nA_\lambda$, e $(\mathfrak m.{}^h\!A)^n=\mathfrak m^n.{}^h\!A=\varinjlim\mathfrak m_\lambda^n$. Conclui-se, pela exatidão do funtor $\varinjlim$ na categoria dos $A$-módulos, que ${}^h\!A/(\mathfrak m.{}^h\!A)^n=\varinjlim(A_\lambda/\mathfrak m_\lambda^n)$, e, por conseguinte, basta demonstrar que, para todo inteiro $n$ e todo índice $\lambda$, o homomorfismo $A/\mathfrak m^n\to A_\lambda/\mathfrak m_\lambda^n$ é bijetivo. Ora, isso é verdadeiro por hipótese para $n=1$; por outro lado, como $A_\lambda$ é um $A$-módulo plano, tem-se
+\[
+  \mathfrak m_\lambda^n/\mathfrak m_\lambda^{n+1}
+  =(\mathfrak m^n/\mathfrak m^{n+1})\otimes_A A_\lambda
+  =(\mathfrak m^n/\mathfrak m^{n+1})\otimes_{A/\mathfrak m}(A_\lambda/\mathfrak mA_\lambda)
+\]
+e, como $A/\mathfrak m\to A_\lambda/\mathfrak mA_\lambda=A_\lambda/\mathfrak m_\lambda$ é bijetivo, o homomorfismo $\mathfrak m^n/\mathfrak m^{n+1}\to\mathfrak m_\lambda^n/\mathfrak m_\lambda^{n+1}$ é também bijetivo; a conclusão decorre então de Bourbaki, \emph{Alg. comm.}, cap. III, \textsection~2, n.\textsuperscript{o}~8, cor. 3 do teor. 1.
+
+Por fim, se $A$ é henseliano, deduz-se da observação que precede (18.6.3) que os homomorfismos $A\to A_\lambda$ são bijetivos, o que demonstra (vi) pela definição de ${}^h\!A$.
+
+\begin{env}[18.6.7]
+\EGAReaderTarget{ega4.c04.statement.18-6-7}{IV.18.6.7}
+Seja agora $A$ um anel \emph{semilocal} e sejam $\mathfrak m_i$ ($1\leq i\leq r$) seus ideais maximais. Chama-se \emph{henselização} de $A$, e denota-se também por ${}^h\!A$, o anel \emph{produto} $\prod_i{}^h(A_{\mathfrak m_i})$ das henselizações dos anéis locais $A_{\mathfrak m_i}$. Ele é um $A$-módulo fielmente plano e uma $A$-álgebra semilocal, cujos ideais maximais são os $\mathfrak m_i.{}^h\!A$ em virtude de (18.6.6, (iii)); além disso, se $\mathfrak r=\bigcap_i\mathfrak m_i$ é o radical de $A$, deduz-se do que precede que $\mathfrak r.{}^h\!A$
+\oldpage[IV-4]{139}
+é o radical de ${}^h\!A$ e que a aplicação canônica $A/\mathfrak r\to{}^h\!A/\mathfrak r.{}^h\!A$ é bijetiva. Como o completamento separado $\widehat A$ de $A$ para a topologia $\mathfrak r$-pré-ádica é o produto dos completamentos separados $\widehat A_{\mathfrak m_i}$ (Bourbaki, \emph{Alg. comm.}, cap. III, \textsection~2, n.\textsuperscript{o}~13, prop. 18), o homomorfismo canônico $\widehat A\to({}^h\!A)\widehat{\phantom{x}}$ é bijetivo por (18.6.6, (iv)), e é claro por (18.6.6, (v)) que, para que ${}^h\!A$ seja noetheriano, é necessário e suficiente que $A$ o seja.
+
+Para obter o análogo da propriedade universal (18.6.6, (ii)), convenhamos, quando $A$ e $B$ são dois anéis \emph{semilocais} de respectivos radicais $\mathfrak r$, $\mathfrak s$, em chamar homomorfismo \emph{semilocal} de $A$ em $B$ todo homomorfismo $\varphi$ tal que $\varphi(\mathfrak r)\subset\mathfrak s$. No caso particular em que $B$ é um \emph{produto} de anéis locais $B_j$ ($1\leq j\leq n$), o dado de tal homomorfismo equivale ao de suas projeções $\varphi_j:A\to B_j$, que são homomorfismos sujeitos à única condição de que $\varphi_j(\mathfrak r)\subset\mathfrak n_j$, em que $\mathfrak n_j$ é o ideal maximal de $B_j$. Por outro lado, se $\mathfrak m_i$ ($1\leq i\leq m$) são os ideais maximais de $A$, o ideal primo $\varphi_j^{-1}(\mathfrak n_j)$ deve conter um dos $\mathfrak m_i$, uma vez que contém sua interseção $\mathfrak r$; portanto, ele é igual a um dos $\mathfrak m_i$ e $\varphi_j$ se fatora como $A\to A_{\mathfrak m_i}\xrightarrow{\psi_{ij}}B_j$, em que $\psi_{ij}$ é um homomorfismo \emph{local}. Se $\Hom.\operatorname{sloc}(A,B)$ denota o conjunto dos homomorfismos semilocais de $A$ em $B$, pode-se então identificar esse conjunto com $\prod_j(\bigcup_i\Hom.\operatorname{loc}(A_{\mathfrak m_i},B_j))$ no caso considerado; como um anel semilocal henseliano é produto direto de anéis locais henselianos, vê-se que a propriedade universal (18.6.6, (ii)) continua válida para um anel semilocal $A$ quando nela se substituem os homomorfismos locais pelos homomorfismos semilocais.
+\end{env}
+
+\begin{proposition}[18.6.8]
+\label{IV.18.6.8}
+Sejam $A$ um anel semilocal e $B$ uma $A$-álgebra semilocal e inteira sobre $A$. Então $B\otimes_A({}^h\!A)$ é uma $B$-álgebra semilocal isomorfa a ${}^h\!B$.
+\end{proposition}
+
+Como $B\otimes_A({}^h\!A)$ é inteiro sobre ${}^h\!A$, cada um de seus ideais maximais está acima de um dos ideais maximais de ${}^h\!A$ e, portanto, acima de um ideal maximal de $A$; e, como $B$ é inteira sobre $A$, os ideais primos de $B$ situados acima de um ideal maximal de $A$ são ideais maximais de $B$, de modo que, finalmente, um ideal maximal de $B\otimes_A({}^h\!A)$ tem por projeções em $\Spec({}^h\!A)$ e $\Spec(B)$ ideais maximais; tendo em conta (18.6.6, (iii)) e (\textbf{I}, 3.4.9), conclui-se que o anel $B\otimes_A({}^h\!A)$ é semilocal. Além disso, para todo anel local henseliano $C$, $\Hom.\operatorname{sloc}(B\otimes_A({}^h\!A),C)$ está em correspondência biunívoca com o conjunto dos pares $(\varphi,\psi)$ de homomorfismos semilocais $\varphi:B\to C$, $\psi:{}^h\!A\to C$ tais que os compostos $A\to B\xrightarrow{\varphi}C$, $A\to{}^h\!A\xrightarrow{\psi}C$ sejam iguais. Mas, em virtude da correspondência biunívoca entre $\Hom.\operatorname{sloc}(A,C)$ e $\Hom.\operatorname{sloc}({}^h\!A,C)$, vê-se que, para todo $\varphi\in\Hom.\operatorname{sloc}(B,C)$, existe um e somente um $\psi$ que possui a propriedade anterior; portanto, a aplicação $\Hom.\operatorname{sloc}(B\otimes_A({}^h\!A),C)\to\Hom.\operatorname{sloc}(B,C)$ é bijetiva, o que demonstra a proposição em virtude da unicidade da solução de um problema universal.
+
+\begin{theorem}[18.6.9]
+\label{IV.18.6.9}
+Seja $A$ um anel semilocal.
+\begin{enumerate}
+  \item[\textup{(i)}] Para que ${}^h\!A$ seja reduzido \textup{(resp.} normal\textup{)}, é necessário e suficiente que $A$ o seja.
+  \item[\textup{(ii)}] Suponhamos que $A$ seja noetheriano. Então, para todo ideal primo $\mathfrak p$ de $A$, o anel $({}^h\!A)_{\mathfrak p}/\mathfrak p.({}^h\!A)_{\mathfrak p}$ é produto direto de um número finito de extensões algébricas separáveis de $\boldsymbol{k}(\mathfrak p)$ \textup{(o que implica que as fibras do morfismo canônico $\Spec({}^h\!A)\to\Spec(A)$ são \emph{geometricamente regulares})}.
+\end{enumerate}
+\end{theorem}
+
+\oldpage[IV-4]{140}
+
+(i) Como ${}^h\!A$ é um $A$-módulo fielmente plano, deduz-se de (2.1.13) que, se ${}^h\!A$ é reduzido (resp. normal), o mesmo ocorre com $A$. Para demonstrar a recíproca, pode-se limitar ao caso em que o anel $A$ é local, de modo que, com as notações de (18.6.4), tem-se ${}^h\!A=\varinjlim A_\alpha$. Ora, deduz-se da definição dos $A_\alpha$ e de (17.5.7) que, se $A$ é reduzido (resp. íntegro e integralmente fechado), o mesmo ocorre com os $A_\alpha$; além disso, os homomorfismos $A_\alpha\to A_\beta$ para $\alpha\leq\beta$ são injetivos em virtude de ($\mathbf{0}_{\mathrm I}$, 6.5.1), uma vez que $A_\beta$ é um $A_\alpha$-módulo fielmente plano; portanto, os morfismos $\Spec(A_\beta)\to\Spec(A_\alpha)$ são dominantes, e conclui-se de (5.13.2) (resp. (5.13.4)) que ${}^h\!A$ é reduzido (resp. íntegro e integralmente fechado).
+
+(ii) Pode-se limitar ao caso em que $A$ é local. Em virtude do fato de que o funtor $\varinjlim$ comuta com o produto tensorial, a fibra do morfismo $\Spec({}^h\!A)\to\Spec(A)$ em um ponto $\mathfrak p$ é limite indutivo das fibras dos morfismos $\Spec(A_\alpha)\to\Spec(A)$ nesse ponto. Como ${}^h\!A$ é noetheriano, vê-se, tendo em conta (17.6.2), que a questão se reduz a demonstrar o lema seguinte:
+
+\begin{lemma}[18.6.9.1]
+\label{IV.18.6.9.1}
+Sejam $(B_\alpha)$ um sistema indutivo de anéis artinianos e $B=\varinjlim B_\alpha$ seu limite indutivo. Se $B$ é noetheriano, então $B$ é artiniano; se, além disso, para $\alpha\leq\beta$, os homomorfismos $\varphi_{\beta\alpha}:B_\alpha\to B_\beta$ são injetivos, então existe $\lambda$ tal que, para $\alpha\geq\lambda$, o número de componentes locais $B_\alpha^{(i)}$ de $B_\alpha$ seja constante, que $\varphi_{\beta\alpha}(B_\alpha^{(i)})\subset B_\beta^{(i)}$ para todo $i$ e que os $B^{(i)}=\varinjlim B_\alpha^{(i)}$ sejam as componentes locais de $B$.
+\end{lemma}
+
+Sejam, com efeito, $Y_\alpha=\Spec(B_\alpha)$, $Y=\Spec(B)$, que, como espaço topológico, é igual a $\varprojlim Y_\alpha$ (8.2.10). Os espaços $Y_\alpha$ são finitos e discretos; além disso, se os $\varphi_{\beta\alpha}$ são injetivos, os morfismos canônicos $Y_\beta\to Y_\alpha$ são dominantes e, portanto, sobrejetivos. O lema decorrerá então do lema puramente topológico seguinte:
+
+\begin{lemma}[18.6.9.2]
+\label{IV.18.6.9.2}
+Seja $(Y_\alpha,\psi_{\alpha\beta})$ um sistema projetivo de espaços topológicos finitos e discretos. Se $Y=\varprojlim Y_\alpha$ é noetheriano, $Y$ é finito e discreto. Se, além disso, os $\psi_{\alpha\beta}$ são sobrejetivos, existe $\lambda$ tal que, para $\alpha\geq\lambda$, o número de elementos de $Y_\alpha$ seja constante e igual ao número de elementos de $Y$.
+\end{lemma}
+
+Com efeito, sendo $Y$ compacto e noetheriano, toda parte de $Y$ é compacta e, portanto, fechada, o que implica que $Y$ é discreto e, portanto, finito, uma vez que é compacto. Se, além disso, os $\psi_{\alpha\beta}$ são sobrejetivos, o mesmo ocorre com $\psi_\alpha:Y\to Y_\alpha$, de modo que $\operatorname{Card}(Y)\geq\operatorname{Card}(Y_\alpha)$; e, como $\operatorname{Card}(Y_\alpha)$ é uma função crescente de $\alpha$, existe $\lambda$ tal que, para $\alpha\geq\lambda$, $\operatorname{Card}(Y_\alpha)=\operatorname{Card}(Y_\lambda)$; os $\psi_{\alpha\beta}$ são então bijetivos para $\alpha\geq\lambda$, e tem-se, portanto, $\operatorname{Card}(Y)=\operatorname{Card}(Y_\lambda)$.
+
+\begin{corollary}[18.6.10]
+\label{IV.18.6.10}
+Seja $A$ um anel local noetheriano. Para que ${}^h\!A$ possua uma das propriedades seguintes:
+\begin{enumerate}
+  \item[\textup{a)}] ser um anel de Cohen-Macaulay \textup{(\textbf{0}, 16.5.3)};
+  \item[\textup{b)}] satisfazer a propriedade $(S_n)$ \textup{(5.7.3)};
+  \item[\textup{c)}] ser regular;
+  \item[\textup{d)}] satisfazer a propriedade $(R_n)$ \textup{(5.8.2)};
+\end{enumerate}
+é necessário e suficiente que $A$ possua essa mesma propriedade.
+\end{corollary}
+
+\oldpage[IV-4]{141}
+
+Isso decorre imediatamente do fato de que as fibras do morfismo $\Spec({}^h\!A)\to\Spec(A)$ são geometricamente regulares (18.6.9) e de (6.4.1), (6.5.1) e (6.5.3).
+
+\begin{corollary}[18.6.11]
+\label{IV.18.6.11}
+Seja $A$ um anel semilocal noetheriano. Para que um ideal primo $\mathfrak p$ de ${}^h\!A$ pertença a $\operatorname{Ass}({}^h\!A)$, é necessário e suficiente que $\mathfrak p\cap A$ pertença a $\operatorname{Ass}(A)$.
+\end{corollary}
+
+Tendo em conta a descrição das fibras do morfismo $\Spec({}^h\!A)\to\Spec(A)$, isso decorre imediatamente de (3.3.1).
+
+\begin{proposition}[18.6.12]
+\label{IV.18.6.12}
+Seja $A$ um anel local; as propriedades seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $A$ é unirrama \textup{(\textbf{0}, 23.2.1) (resp.} reduzido e unirrama\textup{)}.
+  \item[\textup{b)}] Para toda $A$-álgebra local estritamente essencialmente étale $A'$, $\Spec(A')$ é irredutível \textup{(resp.} íntegro\textup{)}.
+  \item[\textup{c)}] $\Spec({}^h\!A)$ é irredutível \textup{(resp.} íntegro\textup{)}.
+\end{enumerate}
+\end{proposition}
+
+Observemos primeiro que ${}^h(A_{\mathrm{red}})=({}^h\!A)_{\mathrm{red}}$, pois ${}^h(A_{\mathrm{red}})=({}^h\!A)\otimes_A A_{\mathrm{red}}$ (18.6.8) e, como ${}^h(A_{\mathrm{red}})$ é reduzido (18.6.9), é igual a $({}^h\!A)_{\mathrm{red}}$. Isso permite considerar na demonstração apenas o caso em que $A$ é \emph{reduzido} e, portanto, também $A'$ (17.5.7) e ${}^h\!A$ (18.6.9).
+
+Com as notações de (18.6.4), a condição \emph{b)} significa que todos os $A_\alpha$ são íntegros; conclui-se que ${}^h\!A=\varinjlim A_\alpha$ é íntegro (5.13.3) e, portanto, \emph{b)} implica \emph{c)}.
+
+É claro que, se ${}^h\!A$ é íntegro, o mesmo ocorre com os $A_\alpha\subset{}^h\!A$ e, portanto, \emph{c)} implica \emph{b)}.
+Demonstremos que \emph{c)} implica \emph{a)}. Observemos primeiro que $A\subset{}^h\!A$ é íntegro; sejam $K$ e $L$ os corpos de frações de $A$ e ${}^h\!A$, respectivamente. Basta ver que, para toda $A$-álgebra \emph{finita} $B\subset K$, $B$ é um anel local. Ora, $B$ é um anel semilocal, cuja henselização é então $B\otimes_A({}^h\!A)$ (18.6.8). Por planicidade, $B\otimes_A({}^h\!A)$ identifica-se com um subanel de $K\otimes_A({}^h\!A)$ e este último com um subanel de $L$; portanto, ${}^h\!B$ é íntegro. Mas, como ${}^h\!B$ é um anel semilocal henseliano, é produto direto de anéis locais (18.5.9), de modo que só pode ser íntegro se for local, o que implica efetivamente que $B$ é local.
+
+Demonstremos, por fim, que \emph{a)} implica \emph{c)}. Seja $C$ a clausura integral do anel íntegro $A$. Como $C$ é um anel local por hipótese, $C\otimes_A({}^h\!A)$ é a henselização de $C$ (18.6.8) e, portanto, é íntegro e integralmente fechado (18.6.9). Como $A$ é um subanel de $C$, ${}^h\!A$ identifica-se, por planicidade, com um subanel de ${}^h\!C$ e, portanto, é também íntegro, o que termina a demonstração.
+
+\begin{corollary}[18.6.13]
+\label{IV.18.6.13}
+Seja $A$ um anel local henseliano. Então, para que $A$ seja unirrama, é necessário e suficiente que $A_{\mathrm{red}}$ seja íntegro.
+\end{corollary}
+
+\begin{proposition}[18.6.14]
+\label{IV.18.6.14}
+\begin{enumerate}
+  \item[\textup{(i)}] Todo limite indutivo filtrante de anéis locais henselianos (em que os homomorfismos de transição são locais) é um anel local henseliano.
+  \item[\textup{(ii)}] O funtor $A\leadsto{}^h\!A$ na categoria dos anéis locais (em que os morfismos são os homomorfismos locais) comuta com os limites indutivos filtrantes.
+  \item[\textup{(iii)}] Todo anel local henseliano $A$ é limite indutivo de um sistema indutivo filtrante de anéis locais henselianos e noetherianos $A_\lambda$ (sendo locais os homomorfismos de transição $A_\lambda\to A_\mu$).
+\end{enumerate}
+\end{proposition}
+
+(i) Seja $(A_\lambda)$ um sistema indutivo filtrante de anéis locais henselianos, em que os homomorfismos de transição são locais. Demonstremos que $A'=\varinjlim A_\lambda$, que é local ($\mathbf{0}_{\mathrm{III}}$, 10.3.1.3), é henseliano. Ora, sejam $C$ uma $A'$-álgebra étale e $\mathfrak n$ um ideal primo
+\oldpage[IV-4]{142}
+de $C$ acima do ideal maximal $\mathfrak m'$ de $A'$, tal que $C_{\mathfrak n}$ seja estritamente essencialmente étale sobre $A'$ (18.6.1), em outras palavras, que $\boldsymbol{k}(\mathfrak m')\to \boldsymbol{k}(\mathfrak n)$ seja um isomorfismo. Em virtude de (8.8.2, (ii)) e de (17.7.8), existe um índice $\lambda$ e uma $A_\lambda$-álgebra étale $C_\lambda$ tais que $C=C_\lambda\otimes_{A_\lambda}A'$ a menos de isomorfismo; além disso, se $\mathfrak n_\lambda$ é a imagem inversa de $\mathfrak n$ em $C_\lambda$, e $\mathfrak m_\lambda$ o ideal maximal de $A_\lambda$, pode-se supor, em virtude de (8.8.2.4) e da transitividade das fibras (\textbf{I}, 3.6.4), que $(C_\lambda)_{\mathfrak n_\lambda}$ seja estritamente essencialmente étale sobre $A_\lambda$; como $A_\lambda$ é henseliano, $(C_\lambda)_{\mathfrak n_\lambda}$ é necessariamente isomorfo a $A_\lambda$ (18.5.11, \emph{b)}); existe, por conseguinte, uma vizinhança de $\mathfrak n_\lambda$ em $\Spec(C_\lambda)$ isomorfa a $\Spec(A_\lambda)$ (\textbf{I}, 6.5.4); conclui-se que existe uma vizinhança de $\mathfrak n$ em $\Spec(C)$ isomorfa a $\Spec(A')$ e, portanto, que $C_{\mathfrak n}$ é isomorfo a $A'$, o que demonstra que $A'$ é henseliano (18.6.2) e termina a demonstração.
+
+(ii) Suponhamos que $B=\varinjlim B_\lambda$, em que os $B_\lambda$ são anéis locais e os homomorfismos de transição $B_\lambda\to B_\mu$ ($\lambda\leq\mu$) são locais. Ponhamos $A_\lambda={}^h\!B_\lambda$; os $A_\lambda$ são anéis locais henselianos (18.6.6, (vi)) e, em virtude de (18.6.6, (ii)), os homomorfismos de transição $B_\lambda\to B_\mu$ determinam de maneira única homomorfismos locais $A_\lambda\to A_\mu$, de modo que $(A_\lambda)$ é um sistema indutivo. Tudo se reduz a ver que $A'=\varinjlim A_\lambda$ é canonicamente isomorfo a $A={}^h\!B$. Em virtude de (18.6.6, (ii)) e da definição dos limites indutivos, tem-se, para todo anel local henseliano $E$,
+\[
+  \Hom.\operatorname{loc}(A',E)
+  =\varprojlim\Hom.\operatorname{loc}(A_\lambda,E)
+  =\varprojlim\Hom.\operatorname{loc}(B_\lambda,E)
+  =\Hom.\operatorname{loc}(B,E).
+\]
+
+Mas, como $A'$ é henseliano por (i), isso demonstra nossa afirmação.
+
+(iii) O anel $A$ é limite indutivo filtrante de seus subanéis locais noetherianos $B_\lambda$, sendo locais os homomorfismos de transição (5.13.3, (iii)). Como os ${}^h\!B_\lambda$ são anéis locais henselianos e noetherianos (18.6.6, (v)) e $A={}^h\!A$ (18.6.6, (vi)), basta aplicar (ii) ao sistema indutivo $(B_\lambda)$.
+
+\begin{corollary}[18.6.15]
+\label{IV.18.6.15}
+Sejam $A$ um anel local henseliano e $X$ um $A$-pré-esquema de apresentação finita sobre $A$. Existem então um anel local noetheriano e henseliano $A_0$, um homomorfismo local $A_0\to A$, um pré-esquema $X_0$ de tipo finito sobre $A_0$ e um $A$-isomorfismo $X_0\otimes_{A_0}A\xrightarrow{\sim}X$.
+\end{corollary}
+
+Isso decorre de (18.6.14) e de (8.8.2, (ii)).

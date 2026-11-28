@@ -1,0 +1,59 @@
+\subsection{Caracterizações dos morfismos étale.}
+\EGAReaderTarget{ega4.c04.subsec.17-6}{subsection:IV.17.6}
+
+\begin{theorem}[17.6.1]
+\label{IV.17.6.1}
+Sejam $f:X\to Y$ um morfismo localmente de apresentação finita, $x$ um ponto de $X$, $y=f(x)$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $f$ é étale no ponto $x$.
+  \item[\textup{a$'$)}] $f$ é suave no ponto $x$ e não ramificado no ponto $x$.
+  \item[\textup{b)}] $f$ é suave no ponto $x$ e quase-finito no ponto $x$ \textup{(\textbf{Err}$_{\mathrm{III}}$, 20)}.
+  \item[\textup{c)}] $f$ é plano no ponto $x$ e não ramificado no ponto $x$.
+  \item[\textup{c$'$)}] $f$ é plano no ponto $x$ e o anel $\sh{O}_{X,x}/\mathfrak m_y\sh{O}_{X,x}$ é um corpo, extensão finita separável de $\boldsymbol{k}(y)$.
+  \item[\textup{d)}] O anel $\sh{O}_{X,x}$ é uma $\sh{O}_{Y,y}$-álgebra formalmente étale para as topologias discretas.
+\end{enumerate}
+\end{theorem}
+
+A equivalência de \emph{a)} e \emph{a')} resulta imediatamente das definições; a de \emph{a)} e \emph{d)} resulta da equivalência de \emph{a)} e \emph{e)} em (17.4.1) e da equivalência de \emph{a)} e \emph{d)} em (17.5.1). A equivalência de \emph{c)} e \emph{c')} resulta da equivalência de \emph{a)} e \emph{d')} em (17.4.1). O fato de \emph{a')} implicar \emph{c')} decorre de (17.5.1); reciprocamente, se \emph{c')} for satisfeita, $f$ é regular (portanto, suave por (17.5.1)) no ponto $x$, pois, se $K$ é uma extensão finita separável de um corpo $k$, então, para toda extensão $k'$ de $k$, $\Spec(K\otimes_k k')$ é regular, visto que é soma de um número finito de espectros de corpos. O fato de \emph{a')} implicar \emph{b)} resulta de (17.4.1, \emph{d')}) e de (17.5.1, \emph{b)}). Resta, portanto, ver que \emph{b)} implica \emph{c)} e, como já se sabe que $f$ é plano no ponto $x$ por (17.5.1), basta demonstrar que $f^{-1}(y)$ é um $\boldsymbol{k}(y)$-pré-esquema não ramificado sobre $\boldsymbol{k}(y)$; isto é, reduz-se a demonstrar que \emph{b)} implica \emph{c)} quando $Y=\Spec(k)$ é o espectro de um corpo $k$. Como a questão é local sobre $X$, pode-se restringir ao caso em que $X=\Spec(A)$, em que $A$ é uma $k$-álgebra \emph{finita} e \emph{local} ($\mathbf{0}_{\mathrm I}$, 7.4.1). Em virtude da hipótese \emph{b)}, $A$ é uma $k$-álgebra formalmente suave para as topologias discretas, que aqui coincidem com as topologias pré-ádicas; portanto (\textbf{0}, 19.6.5), $A$ é um anel local regular e, assim,
+
+\oldpage[IV-4]{71}
+um corpo, pois é artiniano, e resulta então de (\textbf{0}, 19.6.5.1) que $A$ deve ser uma extensão finita e separável de $k$, o que conclui a demonstração de (17.4.1).
+
+\begin{corollary}[17.6.2]
+\label{IV.17.6.2}
+Seja $f:X\to Y$ um morfismo localmente de apresentação finita. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $f$ é étale.
+  \item[\textup{a$'$)}] $f$ é suave e não ramificado.
+  \item[\textup{b)}] $f$ é suave e localmente quase-finito \textup{(\textbf{Err}$_{\mathrm{III}}$, 20)}.
+  \item[\textup{c)}] $f$ é plano e não ramificado.
+  \item[\textup{c$'$)}] $f$ é plano, e toda fibra $f^{-1}(y)$ é um $\boldsymbol{k}(y)$-esquema que é soma de espectros de corpos, extensões finitas e separáveis de $\boldsymbol{k}(y)$.
+  \item[\textup{c$''$)}] $f$ é plano, e para todo $y\in Y$ e toda extensão algebricamente fechada $k'$ de $\boldsymbol{k}(y)$, a «fibra geométrica» $f^{-1}(y)\otimes_{\mathbf{k}(y)}k'$ é soma de espectros de corpos isomorfos a $k'$.
+\end{enumerate}
+\end{corollary}
+
+O único ponto que resta demonstrar é a equivalência de \emph{c')} e \emph{c'')}. É claro que \emph{c')} implica \emph{c'')} por mudança de base (17.3.3). Por outro lado, como o morfismo de projeção $f^{-1}(y)\otimes_{\mathbf{k}(y)}k'\to f^{-1}(y)$ é aberto (2.4.10), a hipótese \emph{c'')} implica que o espaço $f^{-1}(y)$ é discreto; portanto, para todo ponto $x\in X_y=f^{-1}(y)$, o anel local $\sh{O}_{X_y,x}=A$ é uma $\boldsymbol{k}(y)$-álgebra finita e, portanto, um anel local artiniano; além disso, de \emph{c'')} resulta que $\Spec(A\otimes_{\mathbf{k}(y)}k')$ é soma de espectros de corpos isomorfos a $k'$, o que só é possível se $A$ for um corpo, extensão finita separável de $\boldsymbol{k}(y)$ (4.6.1).
+
+\begin{proposition}[17.6.3]
+\label{IV.17.6.3}
+Sejam $Y$ um pré-esquema \textup{localmente noetheriano}, $f:X\to Y$ um morfismo localmente de tipo finito, $x$ um ponto de $X$, $y=f(x)$. Ponhamos $A=\sh{O}_{Y,y}$, $B=\sh{O}_{X,x}$, que são anéis locais noetherianos, e seja $k$ o corpo residual de $A$. Então, as condições equivalentes \textup{a)} a \textup{d)} de \textup{(17.6.1)} são também equivalentes a cada uma das seguintes:
+\begin{enumerate}
+  \item[\textup{e)}] $\widehat B$ é uma $\widehat A$-álgebra formalmente étale para as topologias ádicas.
+  \item[\textup{e$'$)}] $\widehat B$ é um $\widehat A$-módulo livre e $\widehat B\otimes_{\widehat A}k$ é um corpo, extensão finita e separável de $k$ \textup{(o que implica que $\widehat B$ é uma $\widehat A$-álgebra} finita\textup{)}.
+\end{enumerate}
+Se, além disso, $\boldsymbol{k}(x)=\boldsymbol{k}(y)$, ou se $k$ é separavelmente fechado, essas condições são também equivalentes a:
+\begin{enumerate}
+  \item[\textup{e$''$)}] O homomorfismo canônico $\widehat A\to\widehat B$ é bijetivo.
+\end{enumerate}
+\end{proposition}
+
+A equivalência de \emph{e)} com cada uma das condições de (17.6.1) resulta imediatamente de (17.4.4, \emph{f')}) e (17.5.3, \emph{d')}). O fato de \emph{e)} implicar \emph{e')} resulta de (17.4.4, \emph{f)}) e de (\textbf{0}, 19.7.1), levando em conta que $\widehat B$ é então uma $\widehat A$-álgebra \emph{finita} (17.4.4) e que, portanto, dizer que $\widehat B$ é um $\widehat A$-módulo plano equivale a dizer que é um $\widehat A$-módulo livre ($\mathbf{0}_{\mathrm{III}}$, 10.1.3). Reciprocamente, o fato de \emph{e')} implicar \emph{e)} resulta de (17.4.4) e de (\textbf{0}, 19.7.1). Finalmente, \emph{e')} implica que o homomorfismo $\widehat A\to\widehat B$ é injetivo e, se $\boldsymbol{k}(x)=\boldsymbol{k}(y)$ ou se $k$ é separavelmente fechado, esse homomorfismo é sobrejetivo por (17.4.4). A recíproca é imediata.
+
+\begin{proposition}[17.6.4]
+\label{IV.17.6.4}
+Sob as hipóteses de \textup{(17.6.3)}, se $f$ é étale no ponto $x$, \textbf{tem}-se $\dim(\sh{O}_{X,x})=\dim(\sh{O}_{Y,y})$.
+\end{proposition}
+
+É um caso particular de (17.5.8, (i)), pois $\boldsymbol{x}$ está isolado em sua fibra $f^{-1}(y)$.
+
+\oldpage[IV-4]{72}

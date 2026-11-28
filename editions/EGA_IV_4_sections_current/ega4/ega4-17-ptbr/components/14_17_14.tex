@@ -1,0 +1,33 @@
+\subsection{Caracterizações locais e infinitesimais dos morfismos suaves, dos morfismos não ramificados e dos morfismos étale.}
+\EGAReaderTarget{ega4.c04.subsec.17-14}{subsection:IV.17.14}
+
+\begin{proposition}[17.14.1]
+\label{IV.17.14.1}
+Sejam $f:X\to Y$ um morfismo localmente de apresentação finita, $x$ um ponto de $X$, $y=f(x)$. Para que $f$ seja suave \textup{(resp.} não ramificado, \textup{resp.} étale\textup{)} no ponto $x$, é necessário e suficiente que seja satisfeita a seguinte condição:
+
+Para todo \textup{esquema local} $Y'=\operatorname{Spec}(A')$ com ponto fechado $y'$, todo morfismo $h:Y'\to Y$ tal que $h(y')=y$, todo subesquema fechado $Y'_0=\operatorname{Spec}(A'/\mathfrak{J}')$ de $Y'$, onde o ideal $\mathfrak{J}'$ é de quadrado nulo, e todo $Y$-morfismo $g_0:Y'_0\to X$ tal que $g_0(y')=x$, existe pelo menos um \textup{(resp.} no máximo um, \textup{resp.} um e somente um\textup{)} $Y$-morfismo $g:Y'\to X$ tal que $g_0$ seja sua restrição a $Y'_0$.
+\end{proposition}
+
+Levando em conta as definições (17.1.1 e 17.3.1), trata-se de demonstrar que a condição do enunciado é \emph{suficiente} para que $f$ seja suave (resp. não ramificado) no ponto $x$.
+
+(i) \emph{Caso dos morfismos suaves.} Pode-se reduzir ao caso em que $Y=\operatorname{Spec}(A)$ e $X=\operatorname{Spec}(C)$ são afins, com $C=B/\mathfrak{K}$, onde $B=A[T_1,\ldots,T_n]$ é uma $A$-álgebra de polinômios e $\mathfrak{K}$ um ideal de tipo finito de $B$. Para demonstrar que $f$ é suave no ponto $x$, basta estabelecer que $\sh{O}_{X,x}$ é uma $\sh{O}_{Y,y}$-álgebra formalmente suave para as topologias discretas (17.5.1). Ora, tem-se $\sh{O}_{X,x}=B_{\mathfrak q}/\mathfrak{K}B_{\mathfrak q}$, onde $\mathfrak q$ é um ideal primo de $B$, e, se $\mathfrak p$ é a imagem inversa de $\mathfrak q$ em $A$, $B_{\mathfrak q}$ é uma $A_{\mathfrak p}$-álgebra formalmente suave para as topologias discretas (\textbf{0}, 19.3.2 e 19.3.5). Por aplicação do critério jacobiano (\textbf{0}, 22.6.1 e 20.5.12), basta, portanto, verificar que $B_{\mathfrak q}/\mathfrak{K}^2B_{\mathfrak q}$ é uma extensão $A_{\mathfrak p}$-trivial de $B_{\mathfrak q}/\mathfrak{K}B_{\mathfrak q}$ por $\mathfrak{K}B_{\mathfrak q}/\mathfrak{K}^2B_{\mathfrak q}$. Mas isto decorre precisamente da hipótese aplicada a $A'=B_{\mathfrak q}/\mathfrak{K}^2B_{\mathfrak q}$ e $\mathfrak{J}'=\mathfrak{K}B_{\mathfrak q}/\mathfrak{K}^2B_{\mathfrak q}$ e ao morfismo $g_0$ correspondente ao automorfismo identidade de $A'/\mathfrak{J}'=\sh{O}_{X,x}$.
+
+(ii) \emph{Caso dos morfismos não ramificados.} Ponhamos aqui $A=\sh{O}_{Y,y}$, $B=\sh{O}_{X,x}$, e observemos que, em virtude de (17.4.1, \emph{c)}), basta demonstrar que $\Omega^1_{B/A}=(\varOmega^1_{X/Y})_x=0$. Ora, com as notações de (\textbf{0}, 20.4.1), o anel $C=\mathrm{P}^1_{B/A}=(B\otimes_A B)/\mathfrak{J}^2$ é local, pois também o é $C/(\mathfrak{J}/\mathfrak{J}^2)$, isomorfo a $B$. A hipótese, aplicada a $A'=C$ e $\mathfrak{J}'=\mathfrak{J}/\mathfrak{J}^2$, mostra, por definição, que a aplicação $d_{B/A}:B\to\Omega^1_{B/A}$ é nula (\textbf{0}, 20.4.6), e, portanto, que $\Omega^1_{B/A}=0$ por (\textbf{0}, 20.4.7).
+
+\begin{proposition}[17.14.2]
+\label{IV.17.14.2}
+Sejam $Y$ um pré-esquema \textup{localmente noetheriano}, $f:X\to Y$ um morfismo localmente de tipo finito, $x$ um ponto de $X$, $y=f(x)$. Para que $f$ seja suave \textup{(resp.} não ramificado, \textup{resp.} étale\textup{)} no ponto $x$, é necessário e suficiente que satisfaça a condição de \textup{(17.14.1)}, supondo-se, além disso, que o anel local $A'$ seja \textup{artiniano}, que $\mathfrak m'\mathfrak{J}'=0$, onde $\mathfrak m'$ é o ideal maximal de $A'$, e que o corpo residual $A'/\mathfrak m'$ de $A'$ seja \textup{igual a} $\boldsymbol{k}(x)$.
+\end{proposition}
+
+Trata-se novamente de demonstrar que essas condições são suficientes no caso dos morfismos suaves e no dos morfismos não ramificados.
+
+\oldpage[IV-4]{99}
+
+(i) \emph{Caso dos morfismos suaves.} Pondo $A=\sh{O}_{Y,y}$ e $B=\sh{O}_{X,x}$, trata-se aqui de demonstrar, levando em conta (17.5.3), que $B$ é uma $A$-álgebra formalmente suave \emph{para as topologias pré-ádicas}. Ora, em virtude de (\textbf{0}, 22.1.4), isto se deduz da hipótese quando nela se substitui a condição $\mathfrak m'\mathfrak{J}'=0$ por $\mathfrak{J}'\subset\mathfrak m'$. Mas, como $\mathfrak m'$ é nilpotente, vê-se que a condição do enunciado já é suficiente considerando os anéis $A'/\mathfrak m'^{j}\mathfrak{J}'$ e raciocinando por indução sobre $j$, como em (\textbf{0}, 19.4.3).
+
+(ii) \emph{Caso dos morfismos não ramificados.} Retomemos as notações da demonstração de (17.14.1, (ii)); para demonstrar que o ideal $\mathfrak{J}/\mathfrak{J}^2$ de $C$ é nulo, observemos que $C$ é então um anel local noetheriano, pois é um anel local do anel de um aberto afim de um subpré-esquema de $X\times_YX$, que é localmente de tipo finito sobre $X$ e, portanto, também sobre $Y$. Se $\mathfrak r$ é o ideal maximal de $C$, basta, portanto, verificar que se tem $\mathfrak{J}/\mathfrak{J}^2\subset\mathfrak r^n$ para todo $n$ ($\mathbf{0}_{\mathrm I}$, 7.3.5), ou, ainda, que $\mathfrak r^n=\mathfrak r^n+(\mathfrak{J}/\mathfrak{J}^2)$. Com as notações de (\textbf{0}, 20.4.6), isto significa também que, para todo $n$, as duas aplicações compostas $B\xrightarrow{p_1}C\to C/\mathfrak r^n$ e $B\xrightarrow{p_2}C\to C/\mathfrak r^n$ são idênticas; mas, como $C/\mathfrak r^n$ é artiniano, esta identidade decorre da hipótese aplicada, por indução sobre $n$, a $A'=C/\mathfrak r^n$ e $\mathfrak{J}'=(\mathfrak r^n+(\mathfrak{J}/\mathfrak{J}^2))/\mathfrak r^n$.
+
+\begin{remark}[17.14.3]
+\label{IV.17.14.3}
+Observe-se que, sob as hipóteses de (17.14.2), se, além disso, o corpo $\boldsymbol{k}(x)$ é uma extensão \emph{finita} de $\boldsymbol{k}(y)$, então os $A'$-módulos $\mathfrak m'^{j}/\mathfrak m'^{j+1}$ são $\boldsymbol{k}(y)$-espaços vetoriais de dimensão finita e, portanto, \emph{a fortiori}, $A'$ é uma $\sh{O}_{Y,y}$-álgebra \emph{finita}.
+\end{remark}

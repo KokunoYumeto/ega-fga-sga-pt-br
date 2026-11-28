@@ -1,0 +1,795 @@
+\subsection{Pares parafatoriais. Anéis locais parafatoriais.}
+\EGAReaderTarget{ega4.c04.subsec.21-13}{subsection:IV.21.13}
+\label{IV.21.13}
+
+\begin{definition}[21.13.1]
+\EGAReaderTarget{ega4.c04.def.21-13-1}{IV.21.13.1}
+Sejam $X$ um espaço anelado, $Y$ uma parte fechada de $X$, $U=X\setmin Y$.
+Diz-se que o par $(X,Y)$ é \emph{parafatorial} se, para todo aberto $V$ de $X$,
+o funtor restrição
+$\mathscr L\leadsto\mathscr L|(U\cap V)$, da categoria dos
+$\mathcal O_V$-Módulos invertíveis na dos $\mathcal O_{U\cap V}$-Módulos
+invertíveis, é uma equivalência de categorias.
+\end{definition}
+
+Dizer que o par $(X,Y)$ é parafatorial significa, pois, que, para todo aberto $V$
+de $X$, as seguintes condições são verificadas:
+\begin{enumerate}[label=\arabic*\textsuperscript{o}]
+  \item o funtor $\mathscr L\leadsto\mathscr L|(U\cap V)$ é \emph{plenamente
+  fiel}, em outras palavras, para dois $\mathcal O_V$-Módulos invertíveis $\mathscr L$,
+  $\mathscr L'$, a aplicação de restrição
+  \[
+    \operatorname{Hom}_{\mathcal O_V}(\mathscr L,\mathscr L')
+    \longrightarrow
+    \operatorname{Hom}_{\mathcal O_{U\cap V}}
+    (\mathscr L|(U\cap V),\mathscr L'|(U\cap V))
+  \]
+  é \emph{bijetiva};
+  \item o funtor $\mathscr L\leadsto\mathscr L|(U\cap V)$ é
+  \emph{essencialmente sobrejetivo}, em outras palavras, para todo
+  $\mathcal O_{U\cap V}$-Módulo invertível $\mathscr L_0$, existe um
+  $\mathcal O_V$-Módulo invertível $\mathscr L$ tal que $\mathscr L_0$ seja
+  \oldpage[IV-4]{314}
+  isomorfo a $\mathscr L|(U\cap V)$; isso se exprime ainda dizendo que
+  o homomorfismo canônico (21.3.2.4)
+  \[
+    \operatorname{Pic}(V)\longrightarrow\operatorname{Pic}(U\cap V)
+  \]
+  é \emph{sobrejetivo}.
+\end{enumerate}
+
+\begin{lemma}[21.13.2]
+\label{IV.21.13.2}
+Seja $f:X'\to X$ um morfismo de espaços anelados; para todo aberto $V$ de $X$,
+denota-se por $f_V:f^{-1}(V)\to V$ a restrição de $f$. As seguintes condições são
+equivalentes:
+\begin{enumerate}[label=\emph{\alph*)}]
+  \item Para todo aberto $V$ de $X$, o funtor
+  $\mathscr E\leadsto f_V^*(\mathscr E)$ da categoria dos $\mathcal O_V$-Módulos
+  localmente livres de posto finito na categoria dos
+  $\mathcal O_{f^{-1}(V)}$-Módulos localmente livres de posto finito é fiel
+  \textup{(resp.}\ plenamente fiel\textup{)}.
+  \item[\emph{a')}] Para todo aberto $V$ de $X$, o funtor
+  $\mathscr L\leadsto f_V^*(\mathscr L)$ da categoria dos $\mathcal O_V$-Módulos
+  localmente livres de posto $1$ na categoria dos
+  $\mathcal O_{f^{-1}(V)}$-Módulos localmente livres de posto $1$ é fiel
+  \textup{(resp.}\ plenamente fiel\textup{)}.
+  \item Para todo aberto $V$ de $X$, o homomorfismo canônico
+  $(\mathbf 0_{\mathrm I}, 4.4.3.2)$
+  $\mathscr E\to(f_V)_*(f_V^*(\mathscr E))$ é um monomorfismo
+  \textup{(resp.}\ um isomorfismo\textup{)} para todo $\mathcal O_V$-Módulo localmente livre
+  $\mathscr E$ de posto finito.
+  \item[\emph{b')}] O homomorfismo canônico
+  $\mathcal O_X\to f_*(\mathcal O_{X'})$ é um monomorfismo
+  \textup{(resp.}\ um isomorfismo\textup{)}.
+\end{enumerate}
+
+Suponhamos que o homomorfismo canônico $\mathcal O_X\to f_*(\mathcal O_{X'})$ seja
+bijetivo; então, para que um $\mathcal O_{X'}$-Módulo localmente livre de posto finito
+$\mathscr E'$ seja isomorfo a um $\mathcal O_{X'}$-Módulo da forma
+$f^*(\mathscr E)$, onde $\mathscr E$ é um $\mathcal O_X$-Módulo localmente livre de
+posto finito, é necessário e suficiente que as duas condições seguintes sejam satisfeitas:
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item $f_*(\mathscr E')$ é um $\mathcal O_X$-Módulo localmente livre;
+  \item o homomorfismo canônico $(\mathbf 0_{\mathrm I}, 4.4.3.3)$
+  $f^*(f_*(\mathscr E'))\to\mathscr E'$ é um isomorfismo.
+\end{enumerate}
+
+Quando essas duas condições são satisfeitas, $\mathscr E$ é isomorfo a
+$f_*(\mathscr E')$.
+\end{lemma}
+
+\begin{proof}
+Dizer que o funtor $\mathscr E\leadsto f_V^*(\mathscr E)$ é fiel
+(resp.\ plenamente fiel) significa que, para dois $\mathcal O_V$-Módulos localmente
+livres de posto finito $\mathscr E_1$, $\mathscr E_2$, a aplicação
+$\operatorname{Hom}_{\mathcal O_V}(\mathscr E_1,\mathscr E_2)
+\longrightarrow
+\operatorname{Hom}_{\mathcal O_{f^{-1}(V)}}
+(f_V^*(\mathscr E_1),f_V^*(\mathscr E_2))$
+é injetiva (resp.\ bijetiva); como isso deve ocorrer substituindo $V$ por um
+aberto $W\subset V$ e $\mathscr E_1$, $\mathscr E_2$ por $\mathscr E_1|W$,
+$\mathscr E_2|W$, e como
+$\operatorname{Hom}_{\mathcal O_W}(\mathscr E_1|W,\mathscr E_2|W)
+=\Gamma(W,\mathscr Hom_{\mathcal O_V}(\mathscr E_1,\mathscr E_2))$,
+a condição significa ainda que o homomorfismo canônico de feixes
+\[
+\label{IV.21.13.2.1}
+  \mathscr Hom_{\mathcal O_V}(\mathscr E_1,\mathscr E_2)
+  \longrightarrow
+  (f_V)_*(f_V^*(\mathscr Hom_{\mathcal O_V}(\mathscr E_1,\mathscr E_2)))
+  \tag{21.13.2.1}
+\]
+é injetivo (resp.\ bijetivo). Mas, como $\mathscr E_1$ e $\mathscr E_2$ são
+localmente livres de posto finito,
+$\mathscr Hom_{\mathcal O_V}(\mathscr E_1,\mathscr E_2)$, isomorfo a
+$\check{\mathscr E}_1\otimes_{\mathcal O_V}\mathscr E_2$
+$(\mathbf 0_{\mathrm I}, 5.4.2)$, é também localmente livre de posto finito; isso já mostra
+que \emph{b)} implica \emph{a)} e, inversamente, \emph{b)} é um caso particular de \emph{a)},
+levando em conta o isomorfismo
+$\mathscr E\xrightarrow{\sim}\mathscr Hom_{\mathcal O_V}(\mathcal O_V,\mathscr E)$.
+É claro que \emph{a$'$)} é um caso particular de \emph{a)} e \emph{b$'$)} um caso particular de
+\emph{a$'$)}. Inversamente, como \emph{b)} é uma propriedade local, pode-se, para verificá-la,
+limitar ao caso em que $\mathscr E=\mathcal O_V^n$, e isso mostra que \emph{b$'$)} implica
+\emph{b)}.
+
+Se o homomorfismo canônico $\mathcal O_X\to f_*(\mathcal O_{X'})$ é bijetivo,
+e se as condições (i) e (ii) são satisfeitas, é claro que
+$\mathscr E'=f^*(\mathscr E)$, com $\mathscr E=f_*(\mathscr E')$, a menos de um isomorfismo.
+\oldpage[IV-4]{315}
+Inversamente, suponhamos que $\mathscr E'=f^*(\mathscr E)$, com $\mathscr E$ localmente
+livre; sendo a questão local em $X$, pode-se supor que
+$\mathscr E=\mathcal O_X^n$, de onde $\mathscr E'=\mathcal O_{X'}^n$, e as condições
+(i) e (ii) resultam da hipótese de que
+$\mathcal O_X\to f_*(\mathcal O_{X'})$ é um isomorfismo.
+\end{proof}
+
+Neste número, aplicaremos o lema precedente a uma injeção canônica
+$j:U\to X$, onde $U$ é o espaço anelado induzido por $X$ sobre um \emph{aberto} de $X$.
+Com essas notações, (21.13.2) se traduz em:
+
+\begin{corollary}[21.13.3]
+\label{IV.21.13.3}
+Sejam $X$ um espaço anelado, $Y$ uma parte fechada de $X$, $U=X\setmin Y$,
+$j:U\to X$ a injeção canônica. As seguintes condições são equivalentes:
+\begin{enumerate}[label=\emph{\alph*)}]
+  \item Para todo aberto $V$ de $X$, o funtor restrição
+  $\mathscr E\leadsto\mathscr E|(U\cap V)$ da categoria dos
+  $\mathcal O_V$-Módulos localmente livres de posto finito na categoria dos
+  $\mathcal O_{U\cap V}$-Módulos localmente livres de posto finito é fiel
+  \textup{(resp.}\ plenamente fiel\textup{)}.
+  \item[\emph{a')}] Para todo aberto $V$ de $X$, o funtor restrição
+  $\mathscr L\leadsto\mathscr L|(U\cap V)$ da categoria dos
+  $\mathcal O_V$-Módulos localmente livres de posto $1$ na categoria dos
+  $\mathcal O_{U\cap V}$-Módulos localmente livres de posto $1$ é fiel
+  \textup{(resp.}\ plenamente fiel\textup{)}.
+  \item Para todo aberto $V$ de $X$, o homomorfismo canônico
+  $\mathscr E\to(j_V)_*(\mathscr E|(U\cap V))$ é injetivo \textup{(resp.}\ bijetivo\textup{)} para
+  todo $\mathcal O_V$-Módulo localmente livre de posto finito $\mathscr E$.
+  \item[\emph{b')}] O homomorfismo canônico
+  $\mathcal O_X\to j_*(\mathcal O_U)$ é injetivo \textup{(resp.}\ bijetivo\textup{)}.
+\end{enumerate}
+
+Suponhamos que o homomorfismo canônico $\mathcal O_X\to j_*(\mathcal O_U)$ seja
+bijetivo. Então, para que um $\mathcal O_U$-Módulo localmente livre de posto finito
+$\mathscr F$ seja da forma $\mathscr E|U$, onde $\mathscr E$ é um
+$\mathcal O_X$-Módulo localmente livre de posto finito, é necessário e suficiente que
+$j_*(\mathscr F)$ seja um $\mathcal O_X$-Módulo localmente livre, e nesse caso
+pode-se tomar $\mathscr E=j_*(\mathscr F)$.
+\end{corollary}
+
+\begin{lemma}[21.13.4]
+\label{IV.21.13.4}
+Sejam $X$ um pré-esquema localmente noetheriano, $Y$ uma parte fechada de $X$,
+$U=X\setmin Y$, $j:U\to X$ a injeção canônica. Para que o homomorfismo canônico
+$\mathcal O_X\to j_*(\mathcal O_U)$ seja injetivo \textup{(resp.}\ bijetivo\textup{)}, é necessário e
+suficiente que $\operatorname{prof}_Y(\mathcal O_X)\geq1$
+\textup{(resp.\ $\operatorname{prof}_Y(\mathcal O_X)\geq2$) (em outras palavras, que
+$\operatorname{prof}(\mathcal O_{X,x})\geq1$
+(resp.\ $\operatorname{prof}(\mathcal O_{X,x})\geq2$) para todo $x\in Y$)}.
+\end{lemma}
+
+\begin{proof}
+Essas afirmações são, com efeito, casos particulares de (5.10.2) e (5.10.5).
+\end{proof}
+
+\begin{proposition}[21.13.5]
+\label{IV.21.13.5}
+Sejam $X$ um espaço anelado, $Y$ uma parte fechada de $X$, $U=X\setmin Y$,
+$j:U\to X$ a injeção canônica. Para que o par $(X,Y)$ seja parafatorial, é
+necessário e suficiente que o homomorfismo canônico $\mathcal O_X\to j_*(\mathcal O_U)$
+seja bijetivo, e que, para todo aberto $V$ de $X$ e todo
+$\mathcal O_{U\cap V}$-Módulo invertível $\mathscr L$, $(j_V)_*(\mathscr L)$ seja um
+$\mathcal O_V$-Módulo invertível (notação de \textup{(21.13.3))}.
+\end{proposition}
+
+\begin{proof}
+É uma consequência imediata da definição (21.13.1) e de (21.13.3).
+\end{proof}
+
+\begin{corollary}[21.13.6]
+\label{IV.21.13.6}
+Sejam $X$ um espaço anelado, $Y$ uma parte fechada de $X$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item Se o par $(X,Y)$ é parafatorial, o mesmo ocorre com
+  $(W,Y\cap W)$ para todo aberto $W$ de $X$. Inversamente, se $(W_\alpha)$ é uma
+  cobertura aberta de $X$ tal que cada um dos pares
+  $(W_\alpha,Y\cap W_\alpha)$ seja parafatorial, então o par $(X,Y)$ é
+  parafatorial.
+  \item Se o par $(X,Y)$ é parafatorial, o mesmo ocorre com $(X,Y')$ para
+  toda parte fechada $Y'$ de $Y$.
+  \item Suponhamos que $X$ seja um pré-esquema, e sejam $X'$ um pré-esquema,
+  $f:X'\to X$ um morfismo fielmente plano e quase-compacto; ponhamos
+  $Y'=f^{-1}(Y)$. Suponhamos que o par $(X',Y')$ seja parafatorial e que
+  o aberto $U=X\setmin Y$ seja retrocompacto em $X$ $(\mathbf 0_{\mathrm{III}}, 9.1.1)$.
+  Então o par $(X,Y)$ é parafatorial.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\oldpage[IV-4]{316}
+(i) Como o fato de que o homomorfismo canônico
+$\mathcal O_X\to j_*(\mathcal O_U)$ seja bijetivo é uma propriedade local em $X$,
+tudo se reduz a ver (em virtude de (21.13.5)), denotando por
+$j_\alpha$ a injeção canônica $U\cap W_\alpha\to W_\alpha$, que se tem a seguinte
+propriedade: se, para todo $\alpha$ e para todo $\mathcal O_U$-Módulo invertível
+$\mathscr L$, $(j_\alpha)_*(\mathscr L|(U\cap W_\alpha))$ é um
+$\mathcal O_{W_\alpha}$-Módulo invertível, então $j_*(\mathscr L)$ é um
+$\mathcal O_X$-Módulo invertível. Mas a propriedade de ser um $\mathcal O_X$-Módulo
+invertível é local em $X$, e $(W_\alpha)$ é uma cobertura aberta de $X$;
+como se tem
+$j_*(\mathscr L)|W_\alpha=(j_\alpha)_*(\mathscr L|(U\cap W_\alpha))$, isso prova nossa afirmação.
+
+(ii) Ponhamos $U'=X\setmin Y'$ e seja $j':U'\to X$ a injeção canônica. Dizer que
+o homomorfismo $\mathcal O_X\to j'_*(\mathcal O_{U'})$ é bijetivo equivale a dizer
+que, para todo aberto $V$ de $X$, o homomorfismo
+$\Gamma(V,\mathcal O_X)\to\Gamma(V\cap U',\mathcal O_X)$ é bijetivo; mas
+o homomorfismo composto
+\[
+  \Gamma(V,\mathcal O_X)\longrightarrow\Gamma(V\cap U',\mathcal O_X)
+  \longrightarrow\Gamma(V\cap U,\mathcal O_X)
+\]
+é bijetivo por hipótese (21.13.5) e, substituindo $V$ por $V\cap U'$, vê-se que
+$\Gamma(V\cap U',\mathcal O_X)\to\Gamma(V\cap U,\mathcal O_X)$ é bijetivo, logo
+$\Gamma(V,\mathcal O_X)\to\Gamma(V\cap U',\mathcal O_X)$ é bijetivo. Notemos em seguida
+que, se $j'':U\to U'$ é a injeção canônica e se $\mathscr L'$ é um
+$\mathcal O_{U'}$-Módulo invertível, $\mathscr L'|U$ é um $\mathcal O_U$-Módulo
+invertível, logo
+$j_*(\mathscr L'|U)=j'_*(j''_*(\mathscr L'|U))$ é, por hipótese, um
+$\mathcal O_X$-Módulo invertível. Como o par $(U',U'\cap Y)$ é parafatorial
+em virtude de (i), tem-se $j''_*(\mathscr L'|U)\cong\mathscr L'$, logo
+$j'_*(\mathscr L')$ é um $\mathcal O_X$-Módulo invertível. Basta então, para
+concluir, substituir no raciocínio precedente $X$, $U$ e $U'$ por $V$,
+$V\cap U$ e $V\cap U'$, onde $V$ é um aberto de $X$.
+
+(iii) Ponhamos $U'=X'\setmin Y'=f^{-1}(U)$ e notemos que, como se trata de pré-esquemas, pode-se
+escrever $U'=U\times_X X'$; seja $f_U:f^{-1}(U)\to U$ a restrição de $f$ e
+seja $j':U'\to X'$ a injeção canônica, que se escreve também $j_{(X')}$. Mostremos
+primeiro que o homomorfismo canônico
+$\rho:\mathcal O_X\to j_*(\mathcal O_U)$ é bijetivo; para isso, notemos que, por
+hipótese, o homomorfismo canônico
+$\mathcal O_{X'}\to j'_*(\mathcal O_{U'})$ é bijetivo; mas, como o morfismo
+$j$ é quase-compacto e separado por hipótese, e o morfismo $f$ plano,
+$j'_*(\mathcal O_{U'})=j'_*(f_U^*(\mathcal O_U))$ se identifica canonicamente com
+$f^*(j_*(\mathcal O_U))$ em virtude de (2.3.1); como
+$\mathcal O_{X'}=f^*(\mathcal O_X)$, vê-se que o homomorfismo
+$f^*(\rho):f^*(\mathcal O_X)\to f^*(j_*(\mathcal O_U))$ é bijetivo; conclui-se daí
+que $\rho$ é bijetivo, pois $f$ é fielmente plano (2.2.7). Consideremos em seguida
+um $\mathcal O_U$-Módulo invertível $\mathscr L$, e seja
+$\mathscr L'=f_U^*(\mathscr L)$, que é um $\mathcal O_{U'}$-Módulo invertível. Por
+hipótese, $j'_*(f_U^*(\mathscr L))$ é um $\mathcal O_{X'}$-Módulo invertível, que
+é isomorfo a $f^*(j_*(\mathscr L))$ por (2.3.1), como acima. Mas, como $f$
+é fielmente plano e quase-compacto, isso implica que $j_*(\mathscr L)$ é um
+$\mathcal O_X$-Módulo localmente livre (2.5.2). Para concluir a demonstração,
+basta substituir $X$ por um aberto $V$ e $X'$ por $f^{-1}(V)$ no que
+precede.
+\end{proof}
+
+\begin{definition}[21.13.7]
+\EGAReaderTarget{ega4.c04.def.21-13-7}{IV.21.13.7}
+Diz-se que um anel local $A$ é parafatorial se, pondo
+$X=\operatorname{Spec}(A)$ e denotando por $a$ o ponto fechado de $X$, o par
+$(X,\{a\})$ é parafatorial.
+\end{definition}
+
+\begin{proposition}[21.13.8]
+\label{IV.21.13.8}
+Sendo as notações as de \textup{(21.13.7)}, põe-se $U=X\setmin\{a\}$. Para que $A$ seja
+parafatorial, é necessário e suficiente que verifique as seguintes condições:
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item O homomorfismo canônico
+  $A=\Gamma(X,\mathcal O_X)\to\Gamma(U,\mathcal O_X)$ é bijetivo.
+  \item $\operatorname{Pic}(U)=0$.
+\end{enumerate}
+\oldpage[IV-4]{317}
+
+Se, além disso, $A$ é noetheriano, a condição \textup{(i)} equivale a
+\begin{enumerate}
+  \item[\textup{(i \emph{bis})}] $\operatorname{prof}(A)\geq2$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Com efeito, o único aberto de $X$ que contém $a$ é o próprio $X$, e, portanto, todo
+$\mathcal O_X$-Módulo invertível é isomorfo a $\mathcal O_X$, em outras palavras,
+$\operatorname{Pic}(X)=0$; a primeira afirmação resulta, pois, da definição
+(21.13.1) e de (21.13.3). A segunda afirmação é apenas um caso particular de
+(21.13.4).
+\end{proof}
+
+\begin{examples}[21.13.9]
+\label{IV.21.13.9}
+(i) Um anel local noetheriano parafatorial é necessariamente de dimensão
+$\geq2$, em virtude de (21.13.8); em outras palavras, um anel local noetheriano de
+dimensão $\leq1$ não é parafatorial.
+
+(ii) Um anel local noetheriano \emph{fatorial} $A$ de dimensão $\geq2$ é
+parafatorial, como resulta de (21.13.8) e de (21.6.14).
+
+(iii) Se $A$ é um anel local noetheriano de dimensão $\geq3$ e parafatorial, ele
+não é necessariamente normal, nem mesmo reduzido. Consideremos um anel local regular
+$B$ de dimensão $\geq3$, e seja $A=D_B(B)$ $(\mathbf 0, 18.2.3)$, isomorfo a
+$B[T]/(T^2)$; vê-se imediatamente que se tem
+$\operatorname{prof}(A)=\operatorname{prof}(B)=\dim(B)\geq3$. Para mostrar que $A$
+é parafatorial, basta, pois, com as notações de (21.13.8), provar que
+$\operatorname{Pic}(U)=0$. Seja $\mathfrak J$ o núcleo da aumentação $A\to B$,
+que é tal que $\mathfrak J^2=0$ e que, como $B$-módulo, é isomorfo a $B$.
+Como $B=A/\mathfrak J$, $X=\operatorname{Spec}(A)$ e
+$X_0=\operatorname{Spec}(B)$ têm o mesmo espaço subjacente; se
+$\mathscr J=\widetilde{\mathfrak J}$, $X_0$ é o subesquema definido por
+$\mathscr J$; denotaremos por $U_0$ o subpré-esquema induzido por $X_0$ sobre o aberto
+$U$. Para todo $z\in\mathfrak J$, ponhamos $\varphi(z)=1+z$; como
+$(1+z)(1\setmin z)=1$, $1+z$ é invertível em $A$ e $\varphi(\mathfrak J)$ é o núcleo
+do homomorfismo sobrejetivo canônico de grupos multiplicativos $A^*\to B^*$; em
+outras palavras, tem-se uma sequência exata de grupos comutativos
+\[
+  0\longrightarrow\mathfrak J\xrightarrow{\varphi}A^*\longrightarrow B^*
+  \longrightarrow1
+\]
+(sendo os três últimos grupos multiplicativos, e os dois primeiros aditivos). Pela
+mesma razão, para todo $t\in A$, tem-se a sequência exata
+\[
+  0\longrightarrow\mathfrak J_t\xrightarrow{\varphi_t}(A_t)^*
+  \longrightarrow(B_{t_0})^*\longrightarrow1
+\]
+denotando por $t_0$ a imagem de $t$ em $B$, pois
+$B_{t_0}=A_t/\mathfrak J_t$; em outras palavras, tem-se uma sequência exata de feixes de
+grupos comutativos sobre o espaço topológico $X$
+\[
+  0\longrightarrow\mathscr J\xrightarrow{u}\mathcal O_X^*
+  \longrightarrow\mathcal O_{X_0}^*\longrightarrow1
+\]
+de onde, por restrição ao aberto $U$, uma sequência exata
+\[
+  0\longrightarrow\mathscr J|U\longrightarrow\mathcal O_U^*
+  \longrightarrow\mathcal O_{U_0}^*\longrightarrow1.
+\]
+
+Pela sequência exata de cohomologia, deduz-se daí uma sequência exata
+\[
+\label{IV.21.13.9.1}
+  \mathrm H^1(U,\mathscr J)\longrightarrow\mathrm H^1(U,\mathcal O_U^*)
+  \xrightarrow{u_1}\mathrm H^1(U,\mathcal O_{U_0}^*).
+  \tag{21.13.9.1}
+\]
+Mas, como $\mathfrak J$ é um $B$-módulo isomorfo a $B$, tem-se
+$\mathrm H^1(U,\mathscr J)=\mathrm H^1(U_0,\mathcal O_{U_0})$, e resulta do
+cap.~III, 3\textsuperscript{a} parte (ver também [41, III, Exemplo III-1]) que se tem
+\oldpage[IV-4]{318}
+$\mathrm H^1(U_0,\mathcal O_{U_0})=0$ em razão da relação
+$\operatorname{prof}(B)\geq3$. Por outro lado, como $B$ é fatorial, tem-se
+$\mathrm H^1(U,\mathcal O_{U_0}^*)=\operatorname{Pic}(U_0)=0$; obtém-se, pois, da
+sequência exata precedente que
+$\operatorname{Pic}(U)=\mathrm H^1(U,\mathcal O_U^*)=0$.
+
+(iv) Existem também anéis locais noetherianos de dimensão $3$ que são
+íntegros, integralmente fechados e parafatoriais, mas não fatoriais. Seja, com efeito, $B$
+um anel local noetheriano, completo, íntegro e integralmente fechado, de dimensão
+$\geq2$ e não fatorial (por exemplo, o completado do anel localizado da álgebra
+íntegra $k[U,V,W]/(W^2\setmin UV)$ no ideal imagem de $(U)+(V)+(W)$). Então resulta
+do que se verá mais abaixo (21.14.2) que o anel local $A=B[[T]]$ das séries formais
+em $T$ sobre $B$ é parafatorial, mas não é fatorial, pois, caso contrário, $B$ o seria
+em virtude de (21.13.12) abaixo.
+
+(v) Pode-se mostrar que um anel local de interseção completa absoluta (19.3.1) de
+dimensão $\geq4$ é parafatorial (cf. [41, XI, 3.13 (i)]).
+
+(vi) Viu-se (Observação (ii)) que todo anel local noetheriano fatorial $A$ de
+dimensão $2$ é parafatorial. Mas há anéis locais noetherianos de
+dimensão $2$ que são parafatoriais e não fatoriais. Pode-se mostrar que, para
+que um anel local noetheriano $A$ de dimensão $2$ seja parafatorial e não
+fatorial, é necessário e suficiente que satisfaça as três condições seguintes:
+\begin{enumerate}[label=\arabic*\textsuperscript{o}]
+  \item $A$ é um anel de Cohen-Macaulay (em outras palavras,
+  $\operatorname{prof}(A)=2$).
+  \item $A$ é íntegro e, se $A'$ é seu fecho integral, $A'$ é fatorial e é
+  uma $A$-álgebra finita.
+  \item Seja $\mathfrak J$ o condutor de $A$ em $A'$ (anulador do $A$-módulo
+  $A'/A$, ou ainda o maior ideal de $A'$ contido em $A$); ponhamos
+  $B=A/\mathfrak J$, $B'=A'/\mathfrak J$; então $\dim(B)=1$ (o que implica
+  $A'\neq A$, em outras palavras, $A$ não é integralmente fechado), e a aplicação
+  canônica $\operatorname{Div}(B)\to\operatorname{Div}(B')$ (21.4.5) é
+  \emph{sobrejetiva}.
+\end{enumerate}
+
+Pode-se mostrar, além disso, que essas condições implicam a seguinte propriedade:
+
+$4^{\mathrm o}$ O anel $B'$ (e \emph{a fortiori} $B\subset B'$) é reduzido, e o
+morfismo $\operatorname{Spec}(B')\to\operatorname{Spec}(B)$ é bijetivo.
+
+Se se põe $X=\operatorname{Spec}(A)$, $X'=\operatorname{Spec}(A')$,
+$Y=\operatorname{Spec}(B)$, $Y'=\operatorname{Spec}(B')$, de modo que $Y$
+(resp.\ $Y'$) é definido pelo ideal $\mathfrak J$ de $A$ (resp.\ $A'$), o morfismo
+estrutural $f:X'\to X$ é um isomorfismo de $X'\setmin Y'$ sobre $X\setmin Y$ (Bourbaki,
+\emph{Alg. comm.}, cap.~V, \S1, n\textsuperscript{o}~5, cor.~5 da prop.~16). Vê-se,
+pois, em virtude de $4^{\mathrm o}$, que $f$ é um morfismo \emph{bijetivo}; em
+outras palavras, $X$ é um pré-esquema \emph{unirramificado} (6.15.1) (e, em particular,
+$A'$ é um anel \emph{local} noetheriano); em geral, $X$ não é geometricamente
+unirramificado. O espaço $Y$, de dimensão $1$, é constituído pelo ponto fechado $x$ de
+$X$ e pelos pontos maximais $y_i$ ($1\leq i\leq r$) de $Y$, e o único ponto $y_i'$
+de $Y'$ acima de $y_i$ é também um ponto maximal de $Y'$; como $B$ e $B'$ são
+reduzidos, deduz-se daí que se tem $\mathfrak m_z\mathcal O_{X',z'}=\mathfrak m_{z'}$
+para $z=y_i$ e $z'=y_i'$; essa relação é também verificada de modo evidente para
+$z\notin Y$ e $z'$ o único ponto de $f^{-1}(z)$, logo para todo
+$z\in U=X\setmin\{x\}$ e $z'$ o único ponto de $f^{-1}(z)$. Em particular, se o anel
+$A$ é de característica $0$ $(\mathbf 0, 21.1.1)$, vê-se que $U'$ é \emph{não ramificado} sobre
+$U$ (mas \emph{não} étale em geral).
+
+Nós nos limitaremos aqui a demonstrar que as condições $1^{\mathrm o}$,
+$2^{\mathrm o}$, $3^{\mathrm o}$ acima são \emph{suficientes} para que $A$ seja
+parafatorial. Ora, em virtude da condição $1^{\mathrm o}$ e de (21.13.8), basta
+mostrar que $\operatorname{Pic}(U)=0$.
+
+Como $A'$ é fatorial em virtude de
+$2^{\mathrm o}$, tem-se $\operatorname{Pic}(U')=0$, e deduz-se de (21.8.5, (ii)) uma
+sequência exata
+\[
+  1\longrightarrow
+  \left(\prod_{s\in S}
+  \mathcal O'^*_{U,s}/\mathcal O^*_{U,s}\right)
+  \big/\operatorname{Im}\Gamma(U',\mathcal O_{U'}^*)
+  \longrightarrow\operatorname{Pic}(U)\longrightarrow\operatorname{Pic}(U')
+  \longrightarrow0
+\]
+e trata-se, pois, de mostrar que o segundo termo dessa sequência se reduz ao elemento
+neutro, tomando para $S$ o conjunto dos $y_i$ ($1\leq i\leq r$) e observando
+que aqui $\mathcal O'_X=f_*(\mathcal O_{X'})$ é a $\mathcal O_X$-Álgebra $\widetilde{A'}$. Sejam
+$\mathfrak p_i$, $\mathfrak p_i'$ os ideais primos de $A$ e $A'$ correspondentes
+aos pontos $y_i$, $y_i'$, e observemos que $\mathfrak p_i'\cap A=\mathfrak p_i$;
+tomemos, para cada $i$, um elemento invertível $a_i'/s_i$ de
+$A'_{\mathfrak p_i}$, com $a_i'\in A'$, $s_i\notin\mathfrak p_i$; como só
+temos de examinar os grupos quocientes
+$A'^*_{\mathfrak p_i}/A^*_{\mathfrak p_i}$, pode-se supor $s_i=1$ para todo
+$i$; seja $b_i'\in B'=A'/\mathfrak J$ a imagem canônica de $a_i'$, de modo que
+$b_i'/1$ é um elemento $\neq0$ de $\boldsymbol{k}(y_i')=\mathcal O_{Y',y_i'}$. O conjunto
+$U\cap Y$ formado pelos $y_i$ é um aberto afim da forma $D(t)$ em $Y$, com
+$t\in\mathfrak m$, ideal maximal de $A$; existe, pois, um elemento invertível
+$b'\in B'_t$ cujas imagens canônicas são os $b_i'/1$, e, como $t$ é regular
+no anel íntegro $A'$, pode-se supor $b'$ da forma $b''/t^m$, onde
+$b''\in B'$ é \emph{invertível}. Seja $a''$ um elemento de $A'$ na classe $b''$, que
+é, pois, necessariamente invertível; $a'=a''/t^m$ é invertível em $A'_t$ e, para
+todo $i$, tem-se $u_i=a''\setmin a_i't^m\in\mathfrak J$, de onde $t^m a_i'=a''\setmin u_i=a''(1\setmin a''^{-1}u_i)$;
+mas $a''^{-1}u_i\in\mathfrak J\subset\mathfrak m$, logo $1\setmin a''^{-1}u_i$ é um
+\oldpage[IV-4]{319}
+elemento invertível de $A$, e as classes de $a'$ e $a_i'$ em
+$A'^*_{\mathfrak p_i}/A^*_{\mathfrak p_i}$ são as mesmas, o que conclui a
+demonstração.
+
+Para ter um exemplo explícito de anel parafatorial de dimensão $2$ obtido
+dessa maneira e \emph{não fatorial}, consideremos o anel
+$E=\mathbb R[[U,V]]/(U^2+V^2)$, cujo fecho integral $E'$ se identifica com $\mathbb C[[U]]$ (6.15.11). Se se põe
+$A=E[[T]]$, o fecho integral de $A$ é o anel $A'=E'[[T]]$ (Bourbaki,
+\emph{Alg. comm.}, cap.~V, \S1, n\textsuperscript{o}~4, prop.~14); verifica-se
+imediatamente que o condutor de $E$ em $E'$ é o ideal maximal $\mathfrak n$ de
+$E$, logo o condutor $\mathfrak J$ de $A$ em $A'$ é $\mathfrak n[[T]]$, e
+tem-se $B=A/\mathfrak J\cong\mathbb R[[T]]$, $B'=A'/\mathfrak J\cong\mathbb C[[T]]$.
+É então imediato que as condições $1^{\mathrm o}$, $2^{\mathrm o}$ e
+$3^{\mathrm o}$ enunciadas acima são de fato verificadas, mas $A$ nem sequer é
+integralmente fechado.
+
+Pode-se variar esse exemplo, e o leitor verá sem dificuldade que, se $k$ é um corpo
+algebricamente fechado, o anel $A$, localizado do anel
+$k[U,V,W]/(U^2\setmin WV^2)$ no ideal maximal gerado pelas imagens de $U$, $V$ e $W$,
+verifica também as condições $1^{\mathrm o}$, $2^{\mathrm o}$ e $3^{\mathrm o}$
+acima.
+
+Pode ser que essas três condições impliquem mesmo que cada um dos anéis
+$B'/\mathfrak p_i'$ seja um anel de valoração discreta, o que implicaria que
+$A'$ é até mesmo um anel \emph{regular}.
+\end{examples}
+
+\begin{proposition}[21.13.10]
+\label{IV.21.13.10}
+Sejam $X$ um pré-esquema localmente noetheriano, $Y$ uma parte fechada de $X$. Para que
+o par $(X,Y)$ seja parafatorial, é necessário e suficiente que, para todo $y\in Y$,
+o anel local $\mathcal O_{X,y}$ seja parafatorial.
+\end{proposition}
+
+\begin{proof}
+Ponhamos $U=X\setmin Y$ e seja $j:U\to X$ a injeção canônica.
+
+Em virtude de (21.13.4), dizer que o homomorfismo canônico
+$\mathcal O_X\to j_*(\mathcal O_U)$ seja bijetivo equivale a dizer que cada um dos
+anéis locais $\mathcal O_{X,y}$, para $y\in Y$, satisfaz a condição (i \emph{bis}) de
+(21.13.8).
+
+Mostremos primeiro que, se o par $(X,Y)$ é parafatorial, cada um dos anéis
+$\mathcal O_{X,y}$ ($y\in Y$) é parafatorial. Levando em conta a observação
+precedente, tudo se reduz a ver que, se se põe
+$T_y=\operatorname{Spec}(\mathcal O_{X,y})$ e $U_y=T_y\setmin\{y\}$, todo
+$\mathcal O_{U_y}$-Módulo invertível $\mathscr L_0$ é isomorfo a
+$\mathcal O_{U_y}$. Ora, quando $V$ percorre o conjunto das vizinhanças abertas
+afins de $y$ em $X$, resulta de (8.2.13) e $(\mathbf I, 2.4.2)$ que o
+pré-esquema $U_y$ é limite projetivo dos pré-esquemas induzidos por $X$ sobre os abertos
+$V\setmin(V\cap\overline{\{y\}})$, que são quase-compactos, pois $X$ é localmente
+noetheriano. Como os $U_V=V\setmin(V\cap\overline{\{y\}})$ são separados, resulta então de
+(8.5.2, (ii)) e (8.5.5) que há uma vizinhança aberta afim $V$ de $y$ em $X$ e
+um $\mathcal O_{U_V}$-Módulo invertível $\mathscr L'_V$ tal que $\mathscr L_0$ seja o
+feixe induzido por $\mathscr L'_V$ sobre $U_y$. Mas a hipótese implica, em virtude de
+(21.13.6, (i) e (ii)), que o par $(V,V\cap\overline{\{y\}})$ é parafatorial;
+conclui-se daí, por definição (21.13.1), que existe um $\mathcal O_V$-Módulo invertível
+$\mathscr L_V$ que induz $\mathscr L'_V$ sobre $U_V$. Substituindo, se necessário, $V$ por uma
+vizinhança aberta menor de $y$, pode-se supor que $\mathscr L_V$ é isomorfo
+a $\mathcal O_V$, de onde se conclui que $\mathscr L_0$ é isomorfo a
+$\mathcal O_{U_y}$.
+
+Inversamente, provemos que, se todos os $\mathcal O_{X,y}$ ($y\in Y$) são
+parafatoriais, o par $(X,Y)$ é parafatorial. Reduz-se evidentemente, levando
+em conta a observação inicial, a mostrar que, para todo $\mathcal O_U$-Módulo invertível
+$\mathscr L$, $j_*(\mathscr L)$ é um $\mathcal O_X$-Módulo invertível (21.13.5).
+Sendo a questão local em $X$, pode-se supor $X$ noetheriano. O conjunto $V$ dos
+$x\in X$ tais que a restrição de $j_*(\mathscr L)$ a uma vizinhança aberta de $x$
+em $X$ seja invertível é evidentemente aberto em $X$; trata-se de mostrar que
+$V=X$. Para isso, suponhamos o contrário e ponhamos $Z=X\setmin V\neq\varnothing$. Seja $y$
+um ponto \emph{maximal} de $Z$; como $Z\subset Y$ por definição,
+$\mathcal O_{X,y}$ é, por hipótese, um anel parafatorial. Substituindo, se necessário,
+$X$ por uma vizinhança aberta de $y$ em $X$, pode-se supor que a restrição de
+$j_*(\mathscr L)$
+\oldpage[IV-4]{320}
+a $V\setmin(V\cap\overline{\{y\}})$ é invertível; logo, com as notações introduzidas
+acima, o $\mathcal O_{U_y}$-Módulo $\mathscr L_0$ induzido por $j_*(\mathscr L)$
+sobre $U_y$ é invertível. Como $\mathcal O_{X,y}$ é parafatorial,
+$\mathscr L_0$ é induzido por um $\mathcal O_{T_y}$-Módulo invertível $\mathscr L'$;
+mas, como $T_y$ é limite projetivo das vizinhanças abertas $W$ de $y$ em $X$,
+pode-se novamente aplicar (8.5.2, (ii)) e (8.5.5), provando a existência de tal
+vizinhança $W$ e de um $\mathcal O_W$-Módulo invertível $\mathscr L''$ que induz
+$\mathscr L'$ sobre $T_y$, logo que induz $\mathscr L_0$ sobre $U_y$; aplicando desta
+vez (8.5.2.5) e (8.5.2, (i)), deduz-se daí que, substituindo, se necessário, $W$ por uma
+vizinhança aberta menor de $y$, pode-se supor que as restrições de
+$j_*(\mathscr L)$ e de $\mathscr L''$ a
+$W\setmin(W\cap\overline{\{y\}})$ sejam \emph{iguais}. Se se põe então $V_1=V\cup W$ e se
+denota por $\mathscr L_1$ o $\mathcal O_{V_1}$-Módulo invertível igual a
+$\mathscr L''$ em $W$, a $j_*(\mathscr L)|V$ em $V$, tem-se $U\subset V_1$ e
+$\mathscr L_1|U=\mathscr L$. Conclui-se então do fato de que o homomorfismo
+$\mathcal O_X\to j_*(\mathcal O_U)$ é bijetivo e de (21.13.2, \emph{b)}) que
+$j_*(\mathscr L)|V_1$ é isomorfo a $\mathscr L_1$, logo invertível. Mas isso
+contradiz a definição de $V$ e conclui, pois, a demonstração de (21.13.10).
+\end{proof}
+
+\begin{corollary}[21.13.11]
+\label{IV.21.13.11}
+Sejam $X$ um pré-esquema localmente noetheriano, $Y$ uma parte fechada de $X$,
+$U=X\setmin Y$. Suponhamos que o par $(X,Y)$ seja parafatorial e que $U$ seja
+localmente fatorial; em outras palavras \textup{(21.13.10)}, para todo $x\in X$, o anel
+$\mathcal O_{X,x}$ é: $1^{\mathrm o}$ parafatorial se $x\in Y$;
+$2^{\mathrm o}$ fatorial se $x\notin Y$. Então $X$ é localmente fatorial
+\textup{(em outras palavras, $\mathcal O_{X,x}$ é de fato fatorial para \emph{todo} $x\in X$)}.
+\end{corollary}
+
+\begin{proof}
+Suponhamos, com efeito, o contrário, e seja $y$ um ponto de $Y$ tal que
+$\mathcal O_{X,y}$ não seja fatorial e tenha uma dimensão \emph{mínima} dentre
+todos os pontos de $Y$ que têm essa propriedade. Então, se se põe
+$T_y=\operatorname{Spec}(\mathcal O_{X,y})$, $U_y=T_y\setmin\{y\}$, a hipótese de que
+$\mathcal O_{X,y}$ é parafatorial implica $\operatorname{Pic}(U_y)=0$ e
+$\operatorname{prof}(\mathcal O_{X,y})\geq2$ (21.13.8); além disso, a escolha de $y$
+implica que $U_y$ é localmente fatorial. Mas então (21.6.14) prova que
+$\mathcal O_{X,y}$ é fatorial, contrariamente à hipótese.
+\end{proof}
+
+\begin{proposition}[21.13.12]
+\label{IV.21.13.12}
+Sejam $A$, $B$ dois anéis locais noetherianos,
+$\rho:A\to B$ um homomorfismo local que faz de $B$ um $A$-módulo plano. Então, se
+$B$ é fatorial, o mesmo ocorre com $A$.
+\end{proposition}
+
+\begin{proof}
+Já se sabe que $A$ é íntegro e integralmente fechado (6.5.4), logo pode-se limitar
+ao caso em que $\dim(A)\geq2$ e raciocinar por recorrência sobre $n=\dim(A)$. Sejam
+$X=\operatorname{Spec}(A)$, $a$ o ponto fechado de $X$,
+$X'=\operatorname{Spec}(B)$, $f:X'\to X$ o morfismo estrutural,
+$U=X\setmin\{a\}$, $U'=f^{-1}(U)$.
+
+Os anéis locais $\mathcal O_{X',x'}$ nos pontos $x'\in f^{-1}(a)$ são fatoriais
+e de dimensão $\geq2$ (6.1.2), logo parafatoriais (21.13.9, (ii)); conclui-se daí
+(21.13.10) que o par $(X',f^{-1}(a))$ é parafatorial. Em virtude de (21.13.6,
+(iii)), isso mostra que o anel $A$ é parafatorial, logo
+$\operatorname{prof}(A)\geq2$ e $\operatorname{Pic}(U)=0$ (21.13.8). Finalmente, sendo os
+anéis locais de $U$ de dimensão $<n$, a hipótese de recorrência prova que
+$U$ é \emph{localmente fatorial}; a conclusão resulta então de (21.6.14).
+\end{proof}
+
+\begin{env}[21.13.12.1]
+\label{IV.21.13.12.1}
+Note-se que o enunciado (21.13.12), no qual se substitui «fatorial» por «parafatorial»,
+já não é exato, como mostra o exemplo em que $A=k$ é um corpo e $B$ o anel
+local fatorial $k[[T_1,T_2]]$. Contudo, resulta de (21.13.6, (iii)) que, sob
+as condições de (21.13.12), se $\mathfrak m$ denota o ideal maximal de $A$ e se
+$\mathfrak mB$ é um \emph{ideal}
+\oldpage[IV-4]{321}
+\emph{de definição} de $B$ (em outras palavras, se $\dim(B/\mathfrak mB)=0$), então,
+quando $B$ é parafatorial, o mesmo ocorre com $A$. Em particular, se o
+completado $\widehat A$ de um anel local noetheriano é parafatorial, o mesmo
+ocorre com $A$.
+\end{env}
+
+\begin{remark}[21.13.13]
+\label{IV.21.13.13}
+Uma parte das definições e dos resultados precedentes se relaciona a considerações
+mais gerais sobre a cohomologia dos feixes de grupos comutativos sobre um espaço
+topológico, desenvolvidas no cap.~III, 3\textsuperscript{a} parte, e só demos
+aqui uma exposição independente delas para a comodidade do leitor. Com efeito, se $X$
+é um espaço anelado, tem-se uma \emph{equivalência} canônica entre a categoria dos
+$\mathcal O_X$-\emph{Módulos invertíveis} e a dos \emph{feixes principais homogêneos
+sob o feixe de grupos} $\mathcal O_X^*$ (16.5.15). Essa equivalência se define
+fazendo corresponder a todo $\mathcal O_X$-Módulo invertível $\mathscr L$ o
+feixe $\mathscr L^*=\mathscr Isom_{\mathcal O_X}(\mathcal O_X,\mathscr L)$ dos
+germes de isomorfismos de $\mathcal O_X$ sobre $\mathscr L$; é imediato que
+$\mathscr L^*$ é canonicamente munido de uma estrutura de feixe principal homogêneo
+sob $\mathcal O_X^*\cong\mathscr Isom_{\mathcal O_X}(\mathcal O_X,\mathcal O_X)$.
+A verificação de que o funtor $\mathscr L\leadsto\mathscr L^*$ é uma
+equivalência de categorias é imediata.
+Dito isso, consideremos de modo geral um espaço topológico $X$ e um feixe de
+grupos $\mathscr G$ sobre $X$; seja $Y$ uma parte fechada de $X$, ponhamos $U=X\setmin Y$, e
+seja $i$ um inteiro tal que $0\leq i\leq2$; diz-se que o par $(X,Y)$ é
+\emph{$i$-puro} para $\mathscr G$ se, para todo aberto $V$ de $X$, o funtor
+restrição $\mathscr P\leadsto\mathscr P|(U\cap V)$, da categoria dos feixes
+principais homogêneos sob o feixe de grupos $\mathscr G|V$ na categoria
+análoga sob o feixe de grupos $\mathscr G|(U\cap V)$, é \emph{fiel}
+($i=0$), resp.\ \emph{plenamente fiel} ($i=1$), resp.\ uma \emph{equivalência de
+categorias} ($i=2$). No caso em que $X$ é um espaço anelado e
+$\mathscr G=\mathcal O_X^*$, dizer que $(X,Y)$ é $i$-puro significa, pois, para $i=0$,
+que o homomorfismo $\mathcal O_X\to j_*(\mathcal O_U)$ é \emph{injetivo}; para
+$i=1$, que esse homomorfismo é \emph{bijetivo}; e, finalmente, para $i=2$, que o par
+$(X,Y)$ é \emph{parafatorial} (21.13.3).
+
+Voltando ao caso geral, lembremos que os morfismos da categoria dos feixes
+principais sob $\mathscr G$ são, por definição, os isomorfismos. Dizer que o par
+$(X,Y)$ é $0$-puro significa, pois, que, para todo aberto $V$ de $X$, o homomorfismo
+canônico $\mathrm H^0(V,\mathscr G)\to\mathrm H^0(U\cap V,\mathscr G)$ é injetivo;
+dizer que o par $(X,Y)$ é $1$-puro significa que o homomorfismo canônico
+$\mathrm H^0(V,\mathscr G)\to\mathrm H^0(U\cap V,\mathscr G)$ é bijetivo (e então
+o homomorfismo canônico
+$\mathrm H^1(V,\mathscr G)\to\mathrm H^1(U\cap V,\mathscr G)$ é injetivo); finalmente,
+pode-se mostrar que, para que o par $(X,Y)$ seja $2$-puro, é necessário e suficiente que
+os homomorfismos
+$\mathrm H^i(V,\mathscr G)\to\mathrm H^i(U\cap V,\mathscr G)$ sejam bijetivos para
+$i=0$ e $i=1$. Quando $\mathscr G$ é um feixe de grupos comutativos,
+introduzindo os feixes de cohomologia $\mathscr H_Y^i(\mathscr G)$ definidos no
+cap.~III, 3\textsuperscript{a} parte, dizer que $(X,Y)$ é $i$-puro para $i\leq2$
+significa que $\mathscr H_Y^p(\mathscr G)=0$ para $p\leq i$; sob essa forma, a
+noção se generaliza, pois, imediatamente para todo inteiro $i$.
+\end{remark}
+
+\begin{proposition}[21.13.14]
+\label{IV.21.13.14}
+Sejam $X$ um pré-esquema localmente noetheriano normal,
+$(U_\lambda)_{\lambda\in L}$ uma família filtrante decrescente de abertos de $X$. As
+seguintes condições são equivalentes:
+\begin{enumerate}[label=\emph{\alph*)}]
+  \item Todo ciclo $1$-codimensional $Z$ sobre $X$ tal que exista um índice
+  $\lambda$ para o qual $Z|U_\lambda$ seja localmente principal \textup{(21.6.7)} é
+  localmente principal.
+  \item Para todo $x\in X$ tal que $\dim(\mathcal O_{X,x})\geq2$ e que $x$
+  não pertença a $\bigcap_{\lambda\in L}U_\lambda$, o anel
+  $\mathcal O_{X,x}$ é parafatorial.
+\oldpage[IV-4]{322}
+  \item[\textup{b$'$)}] Para toda parte fechada $Y$ de $X$ tal que
+$\operatorname{codim}(Y,X)\geq2$ e tal que exista $\lambda$ para o qual
+$Y\subset X\setmin U_\lambda$, o par $(X,Y)$ é parafatorial.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A propriedade \emph{a)} pode ainda se exprimir da seguinte maneira: se o conjunto fechado
+$N$ dos pontos $x\in X$ em que $Z$ não é principal está contido em um dos
+$X\setmin U_\lambda$, então $Z$ é localmente principal. Como $X$ é normal, a condição
+$\dim(\mathcal O_{X,x})\leq1$ implica que $\mathcal O_{X,x}$ é um corpo ou um
+anel de valoração discreta, logo $Z_x$ é principal; em outras palavras, tem-se
+necessariamente $\operatorname{codim}(N,X)\geq2$ (5.1.3). A propriedade \emph{a)} é, pois,
+equivalente à seguinte:
+
+\emph{a$'$)} Se existe um conjunto fechado $Y$ contido em um dos $X\setmin U_\lambda$, tal
+que $\operatorname{codim}(Y,X)\geq2$ e que $Z|X\setmin Y$ seja localmente principal,
+então $Z$ é localmente principal.
+
+Notemos, por outro lado, que \emph{b)} implica \emph{b$'$)} em virtude de (21.13.10); inversamente, se
+\emph{b$'$)} é verificada e se $x\notin U_\lambda$, então $Y=\overline{\{x\}}$ está contida em
+$X\setmin U_\lambda$ e tem-se $\operatorname{codim}(Y,X)\geq2$, logo resulta ainda de
+(21.13.10) que $\mathcal O_{X,x}$ é parafatorial, o que prova a equivalência de
+\emph{b)} e \emph{b$'$)}. Reduz-se assim a provar a equivalência de \emph{a$'$)} e de \emph{b$'$)}.
+Notemos que, como $X$ é normal, tem-se, para toda parte fechada $Y$ de $X$ tal que
+$\operatorname{codim}(Y,X)\geq2$, $\operatorname{prof}_Y(\mathcal O_X)\geq2$
+(5.8.6); se se põe $U=X\setmin Y$, o homomorfismo
+$\mathcal O_X\to j_*(\mathcal O_U)$ é, pois, bijetivo (21.13.4); como as condições
+\emph{a$'$)} e \emph{b$'$)} são locais, vê-se que basta mostrar a equivalência das
+seguintes condições, quando $X$ é \emph{noetheriano} e normal, e $Y$ fechado em $X$ e
+tal que $\operatorname{codim}(Y,X)\geq2$:
+
+\emph{a$''$)} Para todo ciclo $1$-codimensional $Z$ sobre $X$, a hipótese de que $Z|U$
+(onde $U=X\setmin Y$) é localmente principal implica que o próprio $Z$ é localmente
+principal.
+
+\emph{b$''$)} O homomorfismo canônico
+$\operatorname{Pic}(X)\to\operatorname{Pic}(U)$ é sobrejetivo.
+
+Provemos primeiro que \emph{a$''$)} implica \emph{b$''$)}; um elemento
+$\zeta_0\in\operatorname{Pic}(U)$ tem por imagem em $\mathfrak{Cl}(U)$ (21.6.11) a
+classe de um ciclo $1$-codimensional $Z_0$ sobre $U$, que é localmente principal.
+A hipótese $\operatorname{codim}(Y,X)\geq2$ implica que o homomorfismo de
+restrição $\mathfrak{Z}^1(X)\to\mathfrak{Z}^1(U)$ é bijetivo, logo $Z_0=Z|U$, onde $Z$
+é um ciclo $1$-codimensional sobre $X$; como $Z_0$ é localmente principal, o mesmo
+ocorre com $Z$ em virtude de \emph{a$''$)}; resulta de (21.6.11) que a imagem de $Z$ em
+$\mathfrak{Cl}(X)$ é a imagem de um único elemento $\zeta\in\operatorname{Pic}(X)$,
+e é claro então que $\zeta_0$ é a imagem de $\zeta$.
+
+Inversamente, provemos que \emph{b$''$)} implica \emph{a$''$)}. Seja, pois, $Z$ um ciclo
+$1$-codimensional sobre $X$ tal que $Z|U$ seja localmente principal; a imagem de $Z|U$
+em $\mathfrak{Cl}(U)$ é, pois, a imagem de um único elemento
+$\zeta_0\in\operatorname{Pic}(U)$ (21.6.11). Por hipótese, existe
+$\zeta\in\operatorname{Pic}(X)$ cuja imagem em $\operatorname{Pic}(U)$ é
+$\zeta_0$; a imagem de $\zeta$ em $\mathfrak{Cl}(X)$ é, pois, a classe de um ciclo
+$1$-codimensional $Z'$ sobre $X$ tal que $Z|U$ e $Z'|U$ sejam linearmente
+equivalentes. Mas, como $U$ é esquematicamente denso em $X$, a imagem de
+$\mathfrak{Z}^1_{\mathrm{princ}}(X)$ pelo isomorfismo
+$\mathfrak{Z}^1(X)\to\mathfrak{Z}^1(U)$ é $\mathfrak{Z}^1_{\mathrm{princ}}(U)$, logo $Z$
+e $Z'$ são linearmente equivalentes, e, como $Z'$ é localmente principal,
+o mesmo ocorre com $Z$.
+\end{proof}
+
+\begin{corollary}[21.13.15]
+\label{IV.21.13.15}
+Sejam $X$ um pré-esquema localmente noetheriano e normal, $S$ uma parte de $X$. As
+seguintes condições são equivalentes:
+\begin{enumerate}[label=\emph{\alph*)}]
+  \item Todo ciclo $1$-codimensional sobre $X$ que é principal nos pontos de $S$ é
+  localmente principal.
+  \oldpage[IV-4]{323}
+  \item Para todo $x\in X$ que não é generalização de um ponto de $S$ \textup{(}em outras
+  palavras, tal que $\overline{\{x\}}\cap S=\varnothing$\textup{)} e que é tal que
+  $\dim(\mathcal O_{X,x})\geq2$, o anel $\mathcal O_{X,x}$ é parafatorial.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+É claro que o conjunto $S'$ dos pontos de $X$ generalizações de pontos de $S$ é
+a interseção das vizinhanças abertas de $S$. Pode-se limitar ao caso em que $X$ é
+noetheriano (sendo as propriedades \emph{a)} e \emph{b)} locais em $X$); como todo ciclo
+$1$-codimensional sobre $X$ que é principal nos pontos de $S$ o é também nos pontos
+de uma vizinhança aberta de $S$, vê-se que a condição \emph{a)} de (21.13.15) equivale à
+condição \emph{a)} de (21.13.14) aplicada à família $(U_\lambda)$ das vizinhanças
+abertas de $S$. O corolário resulta então da equivalência de \emph{a)} e \emph{b)} em
+(21.13.14).
+\end{proof}
+
+\begin{remark}[21.13.16]
+\label{IV.21.13.16}
+Sob as condições gerais de (21.13.14), suponhamos, além disso, que se tenha
+$\varinjlim\operatorname{Pic}(U_\lambda)=0$. Então a condição \emph{a)} de (21.13.14)
+é também equivalente à seguinte:
+\begin{enumerate}
+  \item[c)] \emph{Todo ciclo $1$-codimensional sobre $X$ cujo suporte está contido
+  em um dos conjuntos $X\setmin U_\lambda$ é localmente principal.}
+\end{enumerate}
+
+Pode-se limitar ao caso em que $X$ é irredutível e todos os $U_\lambda$ são não
+vazios. É claro que \emph{a)} implica \emph{c)}, pois, se o ciclo $1$-codimensional $Z$ sobre
+$X$ tem seu suporte em $X\setmin U_\lambda$, $Z|U_\lambda=0$, logo $Z|U_\lambda$ é
+localmente principal. Inversamente, \emph{c)} implica \emph{a)}: seja, com efeito, $Z$ um ciclo
+$1$-codimensional sobre $X$ tal que $Z|U_\lambda$ seja localmente principal; como $X$
+é normal, $Z|U_\lambda=\operatorname{cyc}(D_\lambda)$, onde $D_\lambda$ é um
+divisor sobre $U_\lambda$ (21.6.9, (i)), e a hipótese implica (em virtude de
+(21.3.4)) que há um conjunto $U_\mu\subset U_\lambda$ tal que
+$D_\mu=D_\lambda|U_\mu$ seja equivalente a $0$. Se
+$D_\mu=\operatorname{div}(f_\mu)$, onde $f_\mu$ é uma função racional regular
+sobre $U_\mu$, $f_\mu$ pode ser considerada como uma função racional regular
+sobre $X$. Se $Z'=\operatorname{cyc}(\operatorname{div}(f_\mu))$, vê-se, pois, que
+$Z''=Z\setmin Z'$ tem seu suporte em $X\setmin U_\mu$; em virtude da hipótese, $Z''$ é
+localmente principal, de onde a conclusão.
+
+A condição $\varinjlim\operatorname{Pic}(U_\lambda)=0$ será, em particular, satisfeita
+se $(U_\lambda)$ é a família das vizinhanças abertas de \emph{um ponto} $z\in X$,
+pois, para todo $\mathcal O_{U_\lambda}$-Módulo invertível $\mathscr L_\lambda$,
+existe, por definição, um $U_\mu\subset U_\lambda$ tal que
+$\mathscr L_\lambda|U_\mu$ seja isomorfo a $\mathcal O_{U_\mu}$. Vê-se, pois, que,
+no enunciado de (21.13.15), se $S=\{z\}$, as condições \emph{a)} e \emph{b)} equivalem
+também à seguinte:
+\begin{enumerate}
+  \item[c)] \emph{Todo ciclo $1$-codimensional sobre $X$ cujo suporte não contém
+  $z$ é localmente principal.}
+\end{enumerate}
+
+Se, além disso, $\operatorname{Pic}(X)=0$, concluir-se-á daí que essa condição implica que
+todo ciclo $1$-codimensional cujo suporte não contém $z$ é \emph{principal}.
+\end{remark}

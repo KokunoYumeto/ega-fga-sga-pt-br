@@ -1,0 +1,144 @@
+\subsection{Morfismos diferencialmente suaves.}
+\EGAReaderTarget{ega4.c04.subsec.16-10}{IV.16.10}
+
+\begin{definition}[16.10.1]
+\EGAReaderTarget{ega4.c04.def.16-10-1}{IV.16.10.1}
+Diz-se que um morfismo de pré-esquemas $f:X\to S$ é
+diferencialmente suave (ou que $X$ é diferencialmente
+suave sobre $S$) se ele satisfaz as condições seguintes:
+\begin{enumerate}
+  \item[\textup{(i)}] $\varOmega_{X/S}^1$ é um $\mathcal{O}_X$-módulo localmente
+  projetivo, isto é, todo ponto de $X$ admite uma vizinhança aberta
+  afim $U$ tal que $\Gamma(U,\varOmega_{X/S}^1)$ seja um
+  $\Gamma(U,\mathcal{O}_X)$-módulo projetivo (não necessariamente de tipo
+  finito).
+  \item[\textup{(ii)}] O homomorfismo canônico \textup{(16.3.1.1)}
+  \[
+    \mathbf{S}_{\mathcal{O}_X}^{\bullet}(\varOmega_{X/S}^1)
+    \longrightarrow\mathscr{G}r_{\bullet}(\mathscr{P}_{X/S})
+  \]
+  é bijetivo.
+\end{enumerate}
+
+Em particular, se $\varOmega_{X/S}^1$ é localmente livre de posto finito, os
+$\mathscr{P}_{X/S}^n$ são $\mathcal{O}_X$-módulos localmente livres de
+posto finito \textup{(por serem extensões de tais módulos)}.
+\end{definition}
+
+Diz-se que $f$ é \emph{diferencialmente suave em um ponto $x\in X$} (ou
+que $X$ é diferencialmente suave sobre $S$ no ponto $x$) se existe uma
+vizinhança aberta $U$ de $x$ em $X$ tal que $f|U$ seja diferencialmente
+suave.
+
+Veremos mais adiante (17.12.4) que um morfismo suave é diferencialmente
+suave, o que justifica a terminologia; mas a recíproca é falsa; de
+fato, um \emph{monomorfismo} $f:X\to S$ é diferencialmente suave,
+pois $\varOmega_{X/S}^1=0$ em virtude de (\textbf{I}, 5.3.8), e, por conseguinte,
+o homomorfismo sobrejetivo (16.3.1.1) é evidentemente bijetivo; ora,
+um monomorfismo nem sequer é necessariamente plano, nem \emph{a fortiori}
+suave. Limitemo-nos aqui a assinalar a proposição seguinte:
+
+\begin{proposition}[16.10.2]
+\label{IV.16.10.2}
+Sejam $A$ um anel e $B$ uma $A$-álgebra formalmente suave para as
+topologias discretas \textup{(\textbf{0}, 19.3.1)}. Então $\operatorname{Spec}(B)$ é
+diferencialmente suave sobre $\operatorname{Spec}(A)$.
+\end{proposition}
+
+Com efeito, $B\otimes_A B$ é então (para as topologias discretas) uma
+$B$-álgebra formalmente suave (para qualquer um dos homomorfismos
+canônicos $b\leadsto b\otimes1$, $b\leadsto1\otimes b$ de $B$
+\oldpage[IV-4]{52}
+em $B\otimes_A B$) (\textbf{0}, 19.3.5, (iii)); portanto, $B\otimes_A B$ é também
+uma $A$-álgebra formalmente suave para as topologias discretas (\textbf{0}, 19.3.5,
+(ii)). Pondo $\mathfrak{J}=\mathfrak{J}_{B/A}$, deduz-se que
+$B\otimes_A B$ é também uma $A$-álgebra formalmente suave para a topologia
+$\mathfrak{J}$-pré-ádica (\textbf{0}, 19.3.8); como, por hipótese,
+$B=(B\otimes_A B)/\mathfrak{J}$ é uma $A$-álgebra formalmente suave para
+as topologias discretas, a proposição resulta da equivalência entre \emph{a)}
+e \emph{b)} em (\textbf{0}, 19.5.4).
+
+\begin{proposition}[16.10.3]
+\label{IV.16.10.3}
+Para que um morfismo $f:X\to S$ seja diferencialmente suave, é necessário e
+suficiente que, para todo $x\in X$, exista uma vizinhança aberta afim $U$ de
+$x$, de anel $A$, tal que $\Gamma(U,\mathscr{P}_{X/S}^{\infty})$ seja uma
+$A$-álgebra topológica aumentada isomorfa à álgebra completada $\widehat B$,
+onde $B=\mathbf{S}_A(V)$, sendo $V$ um $A$-módulo projetivo e estando
+$B$ munida da topologia $B^+$-pré-ádica (onde $B^+$ é o ideal de aumento). Se
+$\varOmega_{X/S}^1$ é localmente livre de posto finito, pode-se substituir
+$\widehat B$ pela álgebra de séries formais $A[[T_1,\ldots,T_n]]$.
+\end{proposition}
+
+A noção de morfismo diferencialmente suave é evidentemente local sobre
+$X$, de modo que se pode reduzir ao caso em que $S=\operatorname{Spec}(B)$,
+$X=\operatorname{Spec}(C)$. Consideremos $C\otimes_B C$ como uma $C$-álgebra
+(pelo primeiro fator); ponhamos $\mathfrak{J}=\mathfrak{J}_{C/B}$ e
+munamos $C\otimes_B C$ da topologia $\mathfrak{J}$-pré-ádica; pode-se
+aplicar à $C$-álgebra topológica $C\otimes_B C$ e ao ideal
+$\mathfrak{J}$ de $C\otimes_B C$ a equivalência entre \emph{b)} e \emph{c)} em (\textbf{0}, 19.5.4),
+pois $(C\otimes_B C)/\mathfrak{J}=C$ é evidentemente uma $C$-álgebra
+formalmente suave para as topologias discretas. A topologia sobre
+$\Gamma(U,\mathscr{P}_{X/S}^{\infty})$ é evidentemente a topologia de limite
+projetivo deste anel (16.1.11).
+
+Observe-se que o inteiro $n$ do enunciado de (16.10.3) é o \emph{posto} de
+$\varOmega_{X/S}^1$ no ponto $x$. Veremos mais adiante (17.13.5) que, quando
+$f$ é diferencialmente suave e localmente de tipo finito, $n$ é também
+igual à dimensão da fibra $f^{-1}(f(x))$ no ponto $x$.
+
+\begin{proposition}[16.10.4]
+\label{IV.16.10.4}
+Sejam $f:X\to S$, $g:S'\to S$ dois morfismos, e ponhamos
+$X'=X\times_S S'$, $f'=f_{(S')}:X'\to S'$.
+\begin{enumerate}
+  \item[\textup{(i)}] Se $f$ é diferencialmente suave, o mesmo vale para $f'$.
+  \item[\textup{(ii)}] Reciprocamente, se $g$ é fielmente plano e quase-compacto, e se
+  $f'$ é diferencialmente suave e $\varOmega_{X'/S'}^1$ é um
+  $\mathcal{O}_{X'}$-módulo de tipo finito, $f$ é diferencialmente suave e
+  $\varOmega_{X/S}^1$ é um $\mathcal{O}_X$-módulo de tipo finito.
+\end{enumerate}
+\end{proposition}
+
+Com efeito, se $f$ é diferencialmente suave, os
+$\mathscr{G}r_n(\mathscr{P}_{X/S})$ são $\mathcal{O}_X$-módulos
+\emph{planos}; por conseguinte, em virtude de (16.4.6), o homomorfismo
+$\mathscr{G}r_n(\mathscr{P}_{X/S})\otimes_{\mathcal{O}_X}\mathcal{O}_{X'}\to\mathscr{G}r_n(\mathscr{P}_{X'/S'})$ é bijetivo para todo $n$, e, em virtude da comutatividade do diagrama
+(16.2.1.3), deduz-se da definição (16.10.1) que $f'$ é
+diferencialmente suave. Por outro lado, se $g$ é fielmente plano e
+quase-compacto, deduz-se também de (16.4.6) que
+$\mathscr{G}r_n(\mathscr{P}_{X/S})\otimes_{\mathcal{O}_X}\mathcal{O}_{X'}\to\mathscr{G}r_n(\mathscr{P}_{X'/S'})$ é bijetivo para todo $n$. Suponhamos então que $f'$ seja diferencialmente suave e
+$\varOmega_{X'/S'}^1$ tenha posto finito. Como a projeção canônica $X'\to X$ é
+um morfismo fielmente plano e quase-compacto, deduz-se primeiro de (2.5.2)
+que $\varOmega_{X/S}^1$ é um $\mathcal{O}_X$-módulo localmente livre de posto
+finito, e depois de (2.2.7) que o homomorfismo canônico (16.3.1.1) é bijetivo,
+de modo que $f$ é diferencialmente suave.
+
+\begin{proposition}[16.10.5]
+\label{IV.16.10.5}
+Para que um morfismo localmente de tipo finito $f:X\to S$ seja
+diferencialmente suave, é necessário e suficiente que a imersão diagonal
+$\Delta_f:X\to X\times_S X$ seja quase regular.
+\end{proposition}
+
+\oldpage[IV-4]{53}
+
+A questão é local, de modo que se pode reduzir ao caso em que $S$ e $X$
+são afins, e, por conseguinte, o subpré-esquema diagonal de $X\times_S X$ é
+fechado. A hipótese de que $f$ é localmente de tipo finito implica que
+$\Delta_f$ é localmente de apresentação finita (1.4.3.1), de modo que o
+subpré-esquema diagonal de $X\times_S X$ é definido por um ideal de tipo
+finito $\mathscr{J}$, e $\varOmega_{X/S}^1=\mathscr{J}/\mathscr{J}^2$ é um
+$\mathcal{O}_X$-módulo de tipo finito. A proposição resulta então
+imediatamente da comparação das condições em (16.10.1) e (16.9.4).
+
+\begin{remark}[16.10.6]
+\label{IV.16.10.6}
+Seja $f:X\to S$ um morfismo tal que o $\mathcal{O}_X$-módulo
+$\varOmega_{X/S}^1$ seja localmente livre de posto finito. Deduz-se então de
+(\textbf{0}, 20.4.7) que todo $x\in X$ possui uma vizinhança aberta $U$ tal que existe
+uma família finita $(z_\lambda)_{\lambda\in L}$ de seções de
+$\mathcal{O}_X$ sobre $U$ para as quais $(dz_\lambda)_{\lambda\in L}$
+forma uma \emph{base} do $\Gamma(U,\mathcal{O}_X)$-módulo
+$\Gamma(U,\varOmega_{X/S}^1)$.
+\end{remark}

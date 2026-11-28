@@ -1,0 +1,201 @@
+\subsection{Caso dos pré-esquemas sobre um corpo de base.}
+\EGAReaderTarget{ega4.c04.subsec.17-15}{subsection:IV.17.15}
+
+Recordemos primeiro (6.7.7, 6.7.8 e 6.8.1) a
+
+\begin{proposition}[17.15.1]
+\label{IV.17.15.1}
+Sejam $k$ um corpo e $X$ um pré-esquema localmente de tipo finito sobre $k$. Para que $X$ seja suave em um ponto $x$, é necessário e suficiente que, para toda extensão radicial $k'$ de $k$ \textup{(ou somente para toda extensão} finita radicial \textup{de} $k$\textup{)}, o anel local $\sh{O}_{X,x}\otimes_k k'$ seja regular. Se $\boldsymbol{k}(x)$ é uma extensão separável de $k$ \textup{(em particular, se} $k$ \textup{é} perfeito\textup{)}, isso equivale a dizer que $\sh{O}_{X,x}$ é regular.
+\end{proposition}
+
+\begin{corollary}[17.15.2]
+\label{IV.17.15.2}
+Sob as condições de \textup{(17.15.1)}, para que $X$ seja suave sobre $k$, é necessário e suficiente que $X$ seja geometricamente regular sobre $k$ \textup{(6.7.6)}, o que implica que $X$ é regular. Se $k$ é perfeito, então $X$ é suave sobre $k$ se e somente se $X$ é regular.
+\end{corollary}
+
+\begin{proposition}[17.15.3]
+\label{IV.17.15.3}
+Sejam $k$ um corpo, $X$ um pré-esquema localmente de tipo finito sobre $k$, $x$ um ponto de $X$, $n=\dim_x(X)$. Seja $(g_i)_{1\leq i\leq n}$ uma família de $n$ seções de $\sh{O}_X$ sobre $X$, e seja $f:X\to Y=\operatorname{Spec}(k[T_1,\ldots,T_n])$ o morfismo correspondente ao $k$-homomorfismo $k[T_1,\ldots,T_n]\to\Gamma(X,\sh{O}_X)$ que transforma $T_i$ em $g_i$ \textup{(\textbf{I}, 2.2.4)}. As condições seguintes são equivalentes (e implicam que $X$ é suave sobre $k$ no ponto $x$ \textup{e, por conseguinte,} regular \textup{no ponto} $x$):
+\begin{enumerate}
+  \item[\textup{a)}] $f$ é étale no ponto $x$.
+  \item[\textup{b)}] As imagens dos $d_{X/k}g_i$ formam uma base do $\sh{O}_{X,x}$-módulo $(\varOmega^1_{X/k})_x$.
+  \item[\textup{c)}] As imagens dos $d_{X/k}g_i$ geram o $\sh{O}_{X,x}$-módulo $(\varOmega^1_{X/k})_x$.
+\end{enumerate}
+\end{proposition}
+
+Se $f$ é étale no ponto $x$, $X$ é suave sobre $k$ no ponto $x$, pois $Y=\operatorname{Spec}(k[T_1,\ldots,T_n])$ é suave sobre $k$ (17.3.8); o fato de que \emph{a)} implica \emph{b)} é, portanto, um caso particular de (17.11.3). Como \emph{b)} implica trivialmente \emph{c)}, resta ver que \emph{c)} implica \emph{a)}. Observemos primeiro
+
+\oldpage[IV-4]{100}
+
+que a hipótese acarreta que o homomorfismo $(f^*(\varOmega^1_{Y/k}))_x\to(\varOmega^1_{X/k})_x$ é sobrejetivo; portanto, substituindo $X$ por uma vizinhança aberta de $x$, pode-se supor que o homomorfismo $f^*(\varOmega^1_{Y/k})\to\varOmega^1_{X/k}$ é sobrejetivo (Bourbaki, \emph{Alg. comm.}, cap. II, § 5, n\textsuperscript{o} 1, prop. 2); por conseguinte, $f$ é \emph{não ramificado} (17.2.2). Vejamos primeiro que se pode reduzir ao caso em que $x$ é \emph{racional sobre $k$}. Com efeito, se se puser $k'=\boldsymbol{k}(x)$, $X'=X\otimes_k k'$, $Y'=Y\otimes_k k'=\operatorname{Spec}(k'[T_1,\ldots,T_n])$, existe um ponto $x'\in X'$ acima de $x$ tal que $\boldsymbol{k}(x')=k'$. Para provar que $f$ é étale no ponto $x$, basta demonstrar que $f'=f_{(k')}:X'\to Y'$ é étale no ponto $x'$ (17.7.1, (ii)); além disso, $f'$ é não ramificado (17.3.3, (iii)) e tem-se $\dim_{x'}(X')=n$ (4.2.7). Da mesma maneira, substituindo $k'$ por uma extensão algebricamente fechada de $k'$, pode-se supor que $k$ é \emph{algebricamente fechado}. Ponhamos então $y=f(x)$, $A=\sh{O}_{Y,y}$, $B=\sh{O}_{X,x}$; como o corpo residual de $B$ é igual a $k$, o mesmo ocorre com o de $A$, de modo que $x$ (resp. $y$) é um ponto fechado de $X$ (resp. $Y$) (\textbf{I}, 6.4.2) e, por conseguinte, $\dim(A)=\dim(B)=n$. Como $f$ é não ramificado, o homomorfismo $\widehat A\to\widehat B$ é \emph{sobrejetivo} (17.4.4, \emph{f'')}); mas, como $\dim(\widehat A)=\dim(\widehat B)=n$ e $\widehat A$, por ser um anel regular, é íntegro, o homomorfismo $\widehat A\to\widehat B$ é também \emph{injetivo} (\textbf{0}, 16.3.10). Portanto, esse homomorfismo é bijetivo, o que termina de demonstrar que $f$ é étale no ponto $x$ (17.6.3, \emph{e'')}).
+
+\begin{corollary}[17.15.4]
+\label{IV.17.15.4}
+Sob as hipóteses gerais de \textup{(17.15.3)}, suponhamos, além disso, que $\boldsymbol{k}(x)$ seja uma extensão \textup{finita} e \textup{separável} de $k$ e que os germes $(g_i)_x$ pertençam a $\mathfrak m_x$. Então as condições \textup{a), b), c)} de \textup{(17.15.3)} são também equivalentes a cada uma das seguintes:
+\begin{enumerate}
+  \item[\textup{d)}] Os $n$ germes $(g_i)_x$ geram o ideal maximal $\mathfrak m_x$ de $\sh{O}_{X,x}$.
+  \item[\textup{d$'$)}] O anel $\sh{O}_{X,x}$ é regular e os $(g_i)_x$ formam um sistema regular de parâmetros para esse anel \textup{(\textbf{0}, 17.1.6)}.
+\end{enumerate}
+\end{corollary}
+
+Com efeito, \emph{d')} implica trivialmente \emph{d)}. Por outro lado, como $\boldsymbol{k}(x)$ é uma extensão finita e separável de $k$, tem-se $\Omega^1_{\mathbf{k}(x)/k}=0$ (\textbf{0}, 20.6.20) e $\boldsymbol{k}(x)=\sh{O}_{X,x}/\mathfrak m_x$ é uma $k$-álgebra formalmente suave para as topologias discretas (\textbf{0}, 19.6.1), de modo que a sequência exata (\textbf{0}, 20.5.14.1) se aplica a $A=k$, $B=\sh{O}_{X,x}$, $\mathfrak{K}=\mathfrak m_x$, e fornece um isomorfismo canônico
+\[
+\delta:\mathfrak m_x/\mathfrak m_x^2\xrightarrow{\sim}(\varOmega^1_{X/k})_x\otimes_{\sh{O}_{X,x}}\boldsymbol{k}(x).
+\]
+Daí se deduz primeiro a equivalência das condições \emph{c)} e \emph{d)}, levando em conta o lema de Nakayama. Por outro lado, se $f$ é étale no ponto $x$, o anel $\sh{O}_{X,x}$ é regular e de dimensão $n$, pois $x$ é um ponto fechado de $X$ (\textbf{I}, 6.4.2), e $n$ elementos de $\mathfrak m_x$ que geram esse ideal maximal formam então necessariamente um sistema regular de parâmetros para $\sh{O}_{X,x}$ (\textbf{0}, 17.1.6), o que prova que \emph{a)} implica \emph{d')}.
+
+\begin{proposition}[17.15.5]
+\label{IV.17.15.5}
+Sejam $k$ um corpo, $X$ um pré-esquema localmente de tipo finito sobre $k$, $x$ um ponto de $X$, $n=\dim_x(X)$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $X$ é suave sobre $k$ no ponto $x$.
+  \item[\textup{b)}] $X$ é diferencialmente suave sobre $k$ no ponto $x$.
+  \item[\textup{c)}] $(\varOmega^1_{X/k})_x$ é um $\sh{O}_{X,x}$-módulo livre de posto $n$.
+  \item[\textup{d)}] $(\varOmega^1_{X/k})_x$ é um $\sh{O}_{X,x}$-módulo que admite um sistema de $n$ geradores.
+
+\oldpage[IV-4]{101}
+
+  \item[\textup{e)}] Existem uma extensão perfeita $k'$ de $k$ e uma vizinhança aberta $U$ de $x$ em $X$ tais que o pré-esquema $U\otimes_k k'$ seja regular.
+\end{enumerate}
+\end{proposition}
+
+O fato de que $X$ seja suave sobre $k$ no ponto $x$ acarreta a existência de uma vizinhança aberta $U$ de $x$ que seja suave sobre $k$, de modo que $U\otimes_k k'$ é regular para \emph{toda} extensão $k'$ de $k$ (17.15.2), o que prova que \emph{a)} implica \emph{e)}. Reciprocamente, \emph{e)} implica \emph{a)}, pois então $U\otimes_k k'$ é suave sobre $k'$ (17.15.2), e, portanto, $U$ é suave sobre $k$ (17.7.1, (ii)).
+
+Já se demonstrou que \emph{a)} implica \emph{c)} (17.10.2); \emph{c)} implica \emph{d)} trivialmente, e o fato de que \emph{d)} implica \emph{a)} resulta de (\textbf{0}, 20.4.7) e (17.15.3, \emph{c)}).
+
+Finalmente, já se viu que \emph{a)} implica \emph{b)} (17.12.4). Reciprocamente, para demonstrar que \emph{b)} implica \emph{a)}, pode-se reduzir ao caso em que $x$ é \emph{racional sobre $k$}, considerando, como na demonstração de (17.15.3), um ponto $x'$ de $X'=X\otimes_k k'$ acima de $x$ e tal que $\boldsymbol{k}(x')=k'=\boldsymbol{k}(x)$, utilizando novamente (17.7.1, (ii)) e o fato de que, se $X$ é diferencialmente suave no ponto $x$, $X'$ é diferencialmente suave no ponto $x'$ (16.10.4). Supondo, portanto, que $x$ é racional sobre $k$, o fato de que $f$ seja suave em $x$ resulta então da hipótese \emph{b)} e de (17.12.5), aplicado à $k$-seção $u:\operatorname{Spec}(k)\to X$ tal que $u(\operatorname{Spec}(k))=\{x\}$.
+
+\begin{corollary}[17.15.6]
+\label{IV.17.15.6}
+Seja $X$ um pré-esquema de tipo finito sobre um corpo $k$. Para que $X$ seja suave sobre $k$, é necessário e suficiente que o $\sh{O}_X$-Módulo $\varOmega^1_{X/k}$ seja localmente livre e que os anéis locais nos pontos maximais de $X$ sejam corpos, extensões separáveis de $k$ \textup{(esta última condição é verificada automaticamente se $k$ é um corpo \emph{perfeito} e $X$ um pré-esquema \emph{reduzido})}.
+\end{corollary}
+
+As condições são necessárias, pois, se $X$ é suave sobre $k$, resulta de (17.10.2) que $\varOmega^1_{X/k}$ é localmente livre; por outro lado, $X$ é regular, portanto \emph{a fortiori} reduzido, e, em todo ponto maximal $x$ de $X$, $\sh{O}_{X,x}$ é um corpo, que deve ser uma $k$-álgebra formalmente suave para as topologias discretas (17.5.1) e, por conseguinte, uma extensão separável de $k$ (\textbf{0}, 19.6.1).
+
+As condições são suficientes. Com efeito, pode-se reduzir ao caso em que $X$ é conexo, de modo que $\varOmega^1_{X/k}$ é localmente livre de posto constante $n$. Para todo ponto maximal $x$ de $X$, tem-se então $\operatorname{rg}_{\mathbf{k}(x)}\Omega^1_{\mathbf{k}(x)/k}=n$, pois $\sh{O}_{X,x}=\boldsymbol{k}(x)$; como, por hipótese, $\boldsymbol{k}(x)$ é uma extensão separável de $k$, tem-se $\Upsilon_{\mathbf{k}(x)/k}=0$ (\textbf{0}, 20.6.3), de modo que $\deg.\operatorname{tr}_k \boldsymbol{k}(x)=n$ pela igualdade de Cartier (\textbf{0}, 21.7.1). Todas as componentes irredutíveis de $X$ têm, portanto, a mesma dimensão $n$ (5.2.1), e conclui-se que $X$ é suave sobre $k$ em todo ponto, em virtude de \emph{c)} implicar \emph{a)} em (17.15.5).
+
+\begin{corollary}[17.15.7]
+\label{IV.17.15.7}
+Se $k$ é de característica \textup{0}, então, para que $X$ seja suave sobre $k$ no ponto $x$, é necessário e suficiente que $(\varOmega^1_{X/k})_x$ seja um $\sh{O}_{X,x}$-módulo livre.
+\end{corollary}
+
+Isso resulta de (16.12.2) e da equivalência de \emph{b)} e \emph{a)} em (17.15.5).
+
+\begin{proposition}[17.15.8]
+\label{IV.17.15.8}
+Sejam $k$ um corpo, $X$ um pré-esquema localmente de tipo finito sobre $k$, $x$ um ponto de $X$; ponhamos $n=\dim_x(X)$, $r=\dim(\sh{O}_{X,x})$, de modo que $n\setmin r=\deg.\operatorname{tr}_k \boldsymbol{k}(x)$ \textup{(5.2.3)}. Seja $(g_i)_{1\leq i\leq n}$ uma família de $n$ seções de $\sh{O}_X$ sobre $X$, tais que $(g_i)_x\in\mathfrak m_x$ para $1\leq i\leq r$; seja $f:X\to Y=\operatorname{Spec}(k[T_1,\ldots,T_n])$ o morfismo correspondente ao $k$-homomorfismo $k[T_1,\ldots,T_n]\to\Gamma(X,\sh{O}_X)$ que transforma $T_i$ em $g_i$. As condições seguintes são equivalentes (e implicam que $X$ é suave sobre $k$ no ponto $x$ e que $\boldsymbol{k}(x)$ é uma extensão separável de $k$):
+\begin{enumerate}
+  \item[\textup{a)}] $f$ é étale no ponto $x$.
+
+\oldpage[IV-4]{102}
+
+  \item[\textup{b)}] Os germes $(g_i)_x$ para $1\leq i\leq r$ geram $\mathfrak m_x$ \textup{(e, por conseguinte, formam um sistema regular de parâmetros para $\sh{O}_{X,x}$ (\textbf{0}, 17.1.6))} e as imagens em $\Omega^1_{\mathbf{k}(x)/k}$ dos elementos $(d_{X/k}g_j)_x$ para $r+1\leq j\leq n$ geram $\Omega^1_{\mathbf{k}(x)/k}$.
+\end{enumerate}
+\end{proposition}
+
+Tem-se, com efeito, (\textbf{0}, 20.5.12.1) a sequência exata de $\boldsymbol{k}(x)$-módulos
+\[
+\label{IV.17.15.8.1}
+\tag{17.15.8.1}
+\mathfrak m_x/\mathfrak m_x^2\to(\varOmega^1_{X/k})_x\otimes_{\sh{O}_{X,x}}\boldsymbol{k}(x)\to\Omega^1_{\mathbf{k}(x)/k}\to0
+\]
+e a condição \emph{b)} acarreta, portanto, que os $(d_{X/k}g_i)_x$ geram $(\varOmega^1_{X/k})_x$, levando em conta o lema de Nakayama; o fato de que \emph{b)} implica \emph{a)} resulta, portanto, de (17.15.3). Reciprocamente, se \emph{a)} é verificada, os $(d_{X/k}g_i)_x$ para $1\leq i\leq n$ formam uma base de $(\varOmega^1_{X/k})_x$ em virtude de (17.15.3). Se $t_i$ ($1\leq i\leq n$) é a imagem de $(g_i)_x$ em $\boldsymbol{k}(x)$, deduz-se do que precede que os $dt_i$ geram $\Omega^1_{\mathbf{k}(x)/k}$ para $1\leq i\leq n$, e, como por hipótese $t_i=0$ para $1\leq i\leq r$, os $dt_i$ para $r+1\leq i\leq n$ já geram $\Omega^1_{\mathbf{k}(x)/k}$. Como $\deg.\operatorname{tr}_k \boldsymbol{k}(x)=n\setmin r$, segue da igualdade de Cartier (\textbf{0}, 21.7.1) que $\Upsilon_{\mathbf{k}(x)/k}=0$, portanto $\boldsymbol{k}(x)$ é uma extensão separável de $k$ (\textbf{0}, 20.6.3), e a sucessão de $\boldsymbol{k}(x)$-espaços vetoriais
+\[
+\label{IV.17.15.8.2}
+\tag{17.15.8.2}
+0\to\mathfrak m_x/\mathfrak m_x^2\to(\varOmega^1_{X/k})_x\otimes_{\sh{O}_{X,x}}\boldsymbol{k}(x)\to\Omega^1_{\mathbf{k}(x)/k}\to0
+\]
+é exata ((\textbf{0}, 20.5.14) e (\textbf{0}, 19.6.1)); além disso, os $dt_i$ para $r+1\leq i\leq n$ formam uma base de $\Omega^1_{\mathbf{k}(x)/k}$, de modo que nenhum dos $t_i$ tais que $r+1\leq i\leq n$ pode ser nulo. Isso demonstra que as imagens dos $(g_i)_x$ em $\mathfrak m_x/\mathfrak m_x^2$ para $1\leq i\leq r$ geram necessariamente $\mathfrak m_x/\mathfrak m_x^2$ e, por conseguinte, os $(g_i)_x$ para $1\leq i\leq r$ geram $\mathfrak m_x$ em virtude do lema de Nakayama, o que termina de provar que \emph{a)} implica \emph{b)}.
+
+\begin{corollary}[17.15.9]
+\label{IV.17.15.9}
+Sejam $X$ um pré-esquema localmente de tipo finito sobre um corpo $k$, $x$ um ponto de $X$, e ponhamos $n=\dim_x(X)$, $r=\dim(\sh{O}_{X,x})$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] O anel $\sh{O}_{X,x}$ é regular e $\boldsymbol{k}(x)$ é uma extensão separável de $k$.
+  \item[\textup{b)}] $X$ é suave sobre $k$ no ponto $x$, e o homomorfismo canônico
+  \[
+  \mathfrak m_x/\mathfrak m_x^2\to(\varOmega^1_{X/k})_x\otimes_{\sh{O}_{X,x}}\boldsymbol{k}(x)
+  \]
+  é injetivo.
+  \item[\textup{c)}] Existem $n$ seções $g_i$ de $\sh{O}_X$ sobre uma vizinhança aberta $U$ de $x$ tais que $(g_i)_x\in\mathfrak m_x$ para $1\leq i\leq r$ e que o morfismo $U\to\operatorname{Spec}(k[T_1,\ldots,T_n])$ correspondente aos $g_i$ \textup{(cf. (17.15.8))} seja étale no ponto $x$.
+  \item[\textup{d)}] Existem $n$ seções $g_i$ \textup{(}$1\leq i\leq n$\textup{)} de $\sh{O}_X$ sobre uma vizinhança aberta $U$ de $x$, tais que os $(g_i)_x$ para $1\leq i\leq r$ geram $\mathfrak m_x$ e que as imagens em $\Omega^1_{\mathbf{k}(x)/k}$ dos $(d_{U/k}g_j)_x$ para $\boldsymbol{r}+1\leq j\leq n$ geram $\Omega^1_{\mathbf{k}(x)/k}$.
+\end{enumerate}
+\end{corollary}
+
+A equivalência de \emph{c)} e \emph{d)} resulta de (17.15.8). Além disso, viu-se na demonstração de (17.15.8) que a condição \emph{c)} implica que $X$ é suave sobre $k$ no ponto $x$ e que a sucessão (17.15.8.2) é exata, de modo que \emph{c)} implica \emph{b)}. A condição \emph{b)} acarreta que o anel $\sh{O}_{X,x}$ é regular, de modo que $\mathfrak m_x/\mathfrak m_x^2$ tem posto $r$; além disso, $(\varOmega^1_{X/k})_x$ é então um $\sh{O}_{X,x}$-módulo livre de posto $n$ (17.10.2); como a sucessão (17.15.7.2) é exata por hipótese, $\Omega^1_{\mathbf{k}(x)/k}$ tem posto $n\setmin r=\deg.\operatorname{tr}_k \boldsymbol{k}(x)$, e a igualdade de Cartier mostra que $\Upsilon_{\mathbf{k}(x)/k}=0$, portanto $\boldsymbol{k}(x)$ é separável sobre $k$ (\textbf{0}, 20.6.3); assim, \emph{b)} implica \emph{a)}. Finalmente, se \emph{a)}
+\oldpage[IV-4]{103}
+é verificada, deduz-se novamente da igualdade de Cartier que $\Omega^1_{\mathbf{k}(x)/k}$ tem posto $n\setmin r$. Como, por outro lado, o anel $\sh{O}_{X,x}$ é regular, a existência dos $g_i$ que verificam as condições de \emph{d)} é imediata.
+
+\begin{remarks}[17.15.10]
+\label{IV.17.15.10}
+\begin{enumerate}
+  \item[(i)] Para que um pré-esquema de tipo finito $X$ sobre $k$ seja suave sobre $k$, não basta que $\varOmega^1_{X/k}$ seja localmente livre, como mostra o exemplo em que $X=\operatorname{Spec}(K)$, sendo $K$ uma extensão finita não separável de $k$.
+  \item[(ii)] Quando $k$ não é perfeito, pode ocorrer que $X$ seja suave sobre $k$ sem que $\boldsymbol{k}(x)$ seja separável sobre $k$. Tem-se um exemplo tomando $X=\operatorname{Spec}(k[T])$ e, para $x$, o ponto correspondente ao ideal primo principal $(T^p\setmin\lambda)$ ($p>0$ é a característica de $k$, $\lambda\in k\setmin k^p$).
+  \item[(iii)] Entretanto, se $X$ é um pré-esquema suave sobre $k$, o conjunto dos pontos fechados de $X$ tais que $\boldsymbol{k}(x)$ seja uma extensão \emph{separável} (e finita) de $k$ é \emph{denso} em $X$. Com efeito, seja $f:X\to\operatorname{Spec}(k)$ o morfismo estrutural; para todo $x_0\in X$, existe uma vizinhança aberta $U$ de $x_0$ em $X$ e uma fatoração de $f|U:U\xrightarrow{g}\operatorname{Spec}(k[T_1,\ldots,T_n])\xrightarrow{h}\operatorname{Spec}(k)$ na qual $g$ é \emph{étale} (17.11.4). Como se pode reduzir ao caso em que $k$ não é perfeito e, portanto, é infinito, o conjunto dos pontos do aberto $g(U)$ que são \emph{racionais} sobre $k$ não é vazio; se $y$ é um ponto desse tipo e $x\in U$ um ponto acima de $y$, $x$ é fechado em $X$ e $\boldsymbol{k}(x)$ é separável sobre $\boldsymbol{k}(y)=k$ (17.6.2).
+\end{enumerate}
+\end{remarks}
+
+\begin{proposition}[17.15.11]
+\label{IV.17.15.11}
+Seja $X$ um pré-esquema de tipo finito sobre um corpo $k$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $X$ é étale sobre $k$.
+  \item[\textup{b)}] $X$ é não ramificado sobre $k$.
+  \item[\textup{c)}] $X$ é isomorfo a $\operatorname{Spec}(A)$, onde $A$ é uma $k$-álgebra finita e separável.
+\end{enumerate}
+\end{proposition}
+
+Isso resulta de (17.6.2) e (17.4.2), levando em conta que a condição \emph{b)} implica aqui que $X$ é finito sobre $k$.
+
+\begin{proposition}[17.15.12]
+\label{IV.17.15.12}
+Sejam $k$ um corpo e $X$ um pré-esquema localmente de tipo finito sobre $k$. Para que exista um aberto denso em toda parte $U$ de $X$ que seja suave sobre $k$, é necessário e suficiente que, para todo ponto maximal $x$ de $X$, $X$ seja reduzido nesse ponto e que $\boldsymbol{k}(x)$ seja uma extensão separável de $k$. Para que exista um aberto denso em toda parte $U$ de $X$ tal que $U_{\mathrm{red}}$ seja suave sobre $k$, é necessário e suficiente que, para todo ponto maximal $x$ de $X$, $\boldsymbol{k}(x)$ seja uma extensão separável de $k$.
+\end{proposition}
+
+A segunda afirmação resulta evidentemente da primeira. Dizer que existe um aberto denso em toda parte $U$ suave sobre $k$ significa que $X$ é suave sobre $k$ em cada um de seus pontos maximais $x$. Para isso, é necessário que $\sh{O}_{X,x}$ seja regular (17.15.1) e, \emph{a fortiori}, reduzido, portanto um \emph{corpo}, igual a $\boldsymbol{k}(x)$; além disso, por (17.15.1), $\boldsymbol{k}(x)\otimes_k k'$ deve ser regular para toda extensão radicial $k'$ de $k$, de modo que $\boldsymbol{k}(x)$ deve ser uma extensão separável de $k$ (4.3.5); a recíproca é imediata, em virtude de (17.15.1).
+
+\begin{corollary}[17.15.13]
+\label{IV.17.15.13}
+Seja $X$ um pré-esquema algébrico sobre um corpo $k$. Então existem um aberto denso em toda parte $U$ em $X$ e uma extensão finita radicial $k'$ de $k$ tais que $(U_{(k')})_{\mathrm{red}}$ seja suave sobre $k'$.
+\end{corollary}
+
+Com efeito, existe uma extensão finita radicial $k'$ tal que $(X_{(k')})_{\mathrm{red}}$ seja geometricamente reduzido sobre $k'$ (4.6.6), o que equivale a dizer (4.6.1) que, para todo ponto maximal $x'$ de $X_{(k')}$, $\boldsymbol{k}(x')$ seja uma extensão separável de $k'$. Conclui-se, portanto, de (17.15.12) que existe um aberto denso em toda parte $U'$ de $X_{(k')}$ tal que $U'_{\mathrm{red}}$ seja suave sobre $k'$. Mas o \oldpage[IV-4]{104}morfismo $X_{(k')}\to X$ é um homeomorfismo (2.4.5), de modo que $U'$ é da forma $U_{(k')}$, onde $U$ é um aberto denso em toda parte de $X$.
+
+\begin{proposition}[17.15.14]
+\label{IV.17.15.14}
+Seja $X$ um pré-esquema algébrico sobre $k$, de dimensão $\leq1$. Então existe uma extensão finita radicial $k'$ de $k$ tal que a normalização \textup{(\textbf{II}, 6.3.8)} de $(X_{(k')})_{\mathrm{red}}$ seja suave sobre $k'$.
+\end{proposition}
+
+Demonstremos primeiro os dois lemas seguintes:
+
+\begin{lemma}[17.15.14.1]
+\label{IV.17.15.14.1}
+Sejam $X$ um pré-esquema reduzido cujo conjunto de componentes irredutíveis seja localmente finito, $f:Y\to X$ um morfismo. Para que $Y$ seja $X$-isomorfo à normalização $X'$ de $X$ \textup{(\textbf{II}, 6.3.8)}, é necessário e suficiente que sejam satisfeitas as condições seguintes:
+\begin{enumerate}
+  \item[\textup{(i)}] $Y$ é normal;
+  \item[\textup{(ii)}] $f$ é um morfismo inteiro e birracional.
+\end{enumerate}
+
+Quando existe em $X$ um aberto denso e normal (o que sempre ocorre quando $X$ é excelente \textup{(7.8.3)}, em particular quando $X$ é localmente de tipo finito sobre um corpo), pode-se substituir a condição \textup{(ii)} pela seguinte:
+\begin{enumerate}
+  \item[\textup{(ii \emph{bis})}] $f$ é inteiro e existe um aberto denso $U$ em $X$ tal que $f^{-1}(U)$ seja denso em $Y$ e que a restrição $f^{-1}(U)\to U$ de $f$ seja um isomorfismo.
+\end{enumerate}
+\end{lemma}
+
+Como a questão é local sobre $X$, pode-se supor que $X$ tem um número finito de componentes irredutíveis; sejam $X_i$ ($1\leq i\leq m$) os subpré-esquemas reduzidos de $X$ que têm essas componentes como espaços subjacentes. Sabe-se (\textbf{II}, 6.3.6) que $X'$ é a soma das normalizações $X'_i$ dos $X_i$; cada um dos morfismos estruturais $f_i:X'_i\to X_i$ é, portanto, inteiro e birracional, de modo que $f$ é inteiro e birracional; é imediato que (ii) implica (ii \emph{bis}) quando existe um aberto $V$ denso e normal em $X$, tomando $U=V$. Reciprocamente, se as condições (i) e (ii) são satisfeitas, $Y$ tem um número finito de componentes irredutíveis $Y_i$ ($1\leq i\leq m$), com $Y_i$ dominante sobre $X_i$ para cada índice $i$ (6.15.4); $Y$ é a soma dos $Y_i$, pois é normal, e o morfismo $g_i:Y_i\to X_i$ pelo qual se fatora a restrição $Y_i\to X$ de $f$ (\textbf{I}, 5.2.2) é birracional; como $X_i$ e $Y_i$ são íntegros, deduz-se do fato de que $g_i$ é inteiro e $Y_i$ normal que, para todo aberto afim $V$ de $X_i$, $\Gamma(g_i^{-1}(V),\sh{O}_{Y_i})$ é o fecho integral de $\Gamma(V_i,\sh{O}_{X_i})$, de modo que $Y$ se identifica canonicamente com $X'$ (\textbf{II}, 6.3.4). Finalmente, se se supuser satisfeita a condição (ii \emph{bis}), pode-se reduzir ao caso em que $U$ é união de abertos irredutíveis disjuntos $U_i$ ($1\leq i\leq m$), de modo que $f^{-1}(U)$ é união disjunta dos $V_i=f^{-1}(U_i)$. Como os $V_i$ são irredutíveis e $f^{-1}(U)$ é denso em $Y$, os fechos $\overline{V}_i$ são as componentes irredutíveis de $Y$ e, por conseguinte, $f$ é birracional.
+
+\begin{lemma}[17.15.14.2]
+\label{IV.17.15.14.2}
+Sejam $k$ um corpo e $X$ um pré-esquema algébrico sobre $k$. Então existe uma extensão finita radicial $k'$ de $k$ tal que $(X_{(k')})_{\mathrm{red}}$ seja geometricamente reduzido sobre $k'$ e sua normalização seja geometricamente normal sobre $k'$.
+\end{lemma}
+
+Levando em conta (4.6.6) e (\textbf{I}, 5.1.8), pode-se reduzir ao caso em que $X$ já seja geometricamente reduzido sobre $k$. Sejam $p$ o expoente característico de $k$ e $k_1=k^{p^{-\infty}}$ a menor extensão perfeita de $k$; $k_1$ é, portanto, limite indutivo das extensões finitas radiciais de $k$. Ponhamos $X_1=X_{(k_1)}$, que é reduzido por hipótese, e seja $Y_1$ sua normalização; se $f_1:Y_1\to X_1$ é o morfismo estrutural, $f_1$ é, portanto, finito (7.8.3, (vi)) e sobrejetivo, e existe um aberto denso $U_1$ em $X_1$ tal que $f_1^{-1}(U_1)=V_1$ seja denso em $Y_1$ e que \oldpage[IV-4]{105}o morfismo $V_1\to U_1$, restrição de $f_1$, seja um isomorfismo (17.15.14.1). Aplicando (8.9.1) e (8.10.5, (vi) e (x)), vê-se primeiro que existem uma extensão finita radicial $k''$ de $k$ e um morfismo finito sobrejetivo $Y''\to X''=X_{(k'')}$ tais que $Y_1=Y''\times_{X''}X_1=Y''\otimes_{k''}k_1$; como $Y_1$ é normal e $k_1$ perfeito, deduz-se de (6.7.7) que $Y''$ é geometricamente normal sobre $k''$. Como as projeções $X_1\to X''$ e $Y_1\to Y''$ são morfismos inteiros, sobrejetivos e radiciais, são homeomorfismos (2.4.5), e, se $U''$ e $V''$ são as imagens de $U_1$ e $V_1$ em $X''$ e $Y''$, respectivamente, são abertos densos em $X''$ e $Y''$, respectivamente, tais que $V''=f''^{-1}(U'')$, onde $f'':Y''\to X''$ é o morfismo estrutural. Como $U_1=U''\otimes_{k''}k_1$, resulta de (8.10.5, (i)) que existe uma extensão finita radicial $k'$ de $k''$ tal que, se se puser $X'=X\otimes_k k'=X''\otimes_{k''}k'$, $Y'=Y''\otimes_{k''}k'$, $f'=f''_{(k')}:Y'\to X'$, e se $U'$ e $V'$ são as imagens de $U''$ e $V''$ em $X'$ e $Y'$, respectivamente, a restrição $V'\to U'$ de $f'$ seja um isomorfismo. Como $Y'$ é normal e $f'$ inteiro e birracional, conclui-se de (17.15.14.1) que $Y'$ é isomorfo à normalização de $X'$, o que prova o lema, pois $Y'$ é geometricamente normal.
+
+Voltemos agora à demonstração de (17.15.14), e apliquemos a $k$ e $X$ o lema (17.15.14.2); como $\dim(X)\leq1$, também se tem $\dim(X_{(k')})\leq1$ (4.1.4), e a normalização $Y'$ de $X_{(k')}$ tem igualmente dimensão $\leq1$ (5.4.2 e \textbf{II}, 7.4.6). Dizer que $Y'$ é geometricamente normal sobre $k'$ equivale então, em virtude das definições e de (\textbf{II}, 7.4.5), a que $Y'$ seja geometricamente regular sobre $k'$ e, portanto, suave sobre $k'$ (17.5.1), o que prova (17.15.14).
+
+\begin{proposition}[17.15.15]
+\label{IV.17.15.15}
+Seja $f:X\to Y$ um morfismo localmente de apresentação finita. Para que $f$ seja suave em um ponto $x\in X$, é necessário e suficiente que $f$ seja plano no ponto $x$ e que $\varOmega^1_f$ seja um $\Omega_X$-Módulo localmente livre em uma vizinhança de $x$, de posto em $x$ igual a $\dim_x f$.
+\end{proposition}
+
+A necessidade das condições resulta de (17.5.1) e (17.10.2). Reciprocamente, se essas condições são satisfeitas, e se $y=f(x)$, basta demonstrar (17.5.1) que $f^{-1}(y)$ é suave sobre $\boldsymbol{k}(y)$ no ponto $x$; mas isso resulta da definição de $\dim_x f$ (17.10.1), de (16.4.5) e de (17.15.5).

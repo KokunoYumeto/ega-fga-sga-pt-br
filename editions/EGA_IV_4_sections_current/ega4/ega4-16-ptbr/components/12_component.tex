@@ -1,0 +1,50 @@
+\subsection{Caso de característica zero: critério jacobiano para os
+morfismos diferencialmente suaves.}
+\EGAReaderTarget{ega4.c04.subsec.16-12}{IV.16.12}
+
+\begin{env}[16.12.1]
+\EGAReaderTarget{ega4.c04.statement.16-12-1}{IV.16.12.1}
+Diz-se que um pré-esquema $X$ é \emph{de característica $p$} ($p$ igual a $0$
+ou a um número primo) se, para todo aberto afim $U$ de $X$, o anel
+$\Gamma(U,\mathcal{O}_X)$ é de característica $p$ (\textbf{0}, 21.1.1). Resulta
+de (\textbf{0}, 21.1.3) que, para que $X$ seja de característica $0$, é necessário e
+suficiente que, para todo ponto \emph{fechado} $x$ de $X$, o corpo residual
+$\boldsymbol{k}(x)$ seja de característica $0$, ou, equivalentemente, que $X$ possa ser
+munido de uma estrutura de pré-esquema sobre $\mathbb{Q}$ (necessariamente
+única).
+\end{env}
+
+\begin{theorem}[16.12.2]
+\label{IV.16.12.2}
+Sejam $X$ um pré-esquema de característica $0$ e $f:X\to S$ um morfismo. Se
+$\varOmega_{X/S}^1$ é um $\mathcal{O}_X$-módulo localmente livre (não
+necessariamente de tipo finito), $f$ é diferencialmente suave.
+\end{theorem}
+
+A questão é local sobre $X$, portanto pode-se supor que existe uma família
+$(z_\lambda)$ de seções de $\mathcal{O}_X$ sobre $X$ tal que $(dz_\lambda)$
+seja uma base do $\mathcal{O}_X$-módulo $\varOmega_{X/S}^1$. Aplicando o critério
+(16.11.2), basta observar que os operadores
+\[
+  D_{\mathbf{p}}=(\mathbf{p}!)^{-1}
+  \prod_\lambda \mathrm{D}_\lambda^{p_\lambda}
+\]
+(onde os $\mathrm{D}_\lambda$ são as formas coordenadas correspondentes à base
+$(dz_\lambda)$) satisfazem as relações (16.11.2.1), o que decorre do
+fato de que os $\mathrm{D}_\lambda$ são derivações.
+
+\begin{env}[16.12.3]
+\label{IV.16.12.3}
+O teorema anterior deixa de ser verdadeiro quando se abandona a hipótese de que
+$X$ é de característica $0$. Por exemplo, se
+$S=\operatorname{Spec}(k)$, onde $k$ é um corpo de característica $p>0$,
+$X=\operatorname{Spec}(K)$, onde $K=k(\alpha)$ com
+$\alpha\notin k$ e $\alpha^p\in k$, verifica-se imediatamente
+\oldpage[IV-4]{56}
+que $\varOmega_{X/S}^1$ é de posto $1$ e que o morfismo $X\to S$ é
+diferencialmente suave até a ordem $p\setmin 1$ (16.11.3, (iii)), mas não até
+a ordem $p$. Contudo, a demonstração de (16.12.2) prova que, se
+$\varOmega_{X/S}^1$ é localmente livre, e $n!1_{\mathcal{O}_X}$ é invertível em
+$\Gamma(X,\mathcal{O}_X)$, então $X$ é diferencialmente suave sobre $S$
+até a ordem $n$.
+\end{env}

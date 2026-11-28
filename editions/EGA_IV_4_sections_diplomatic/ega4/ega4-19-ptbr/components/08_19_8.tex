@@ -1,0 +1,55 @@
+\subsection{Propriedades da passagem ao limite projetivo.}
+\EGAReaderTarget{ega4.c04.subsec.19-8}{subsection:IV.19.8}
+\label{IV.19.8}
+
+Neste número, as notações e convenções relativas aos limites projetivos são as de (8.5.1) e (8.8.1).
+
+\begin{proposition}[19.8.1]
+\label{IV.19.8.1}
+Suponhamos que os morfismos de transição $S_\mu\to S_\lambda$ $(\lambda\leq\mu)$ sejam planos e, além disso, que se verifique \textup{uma} das duas hipóteses seguintes:
+\begin{enumerate}
+  \item[$1^\circ$] Os pré-esquemas $S_\lambda$ são localmente noetherianos.
+  \item[$2^\circ$] Os morfismos de transição $S_\mu\to S_\lambda$ são sobrejetivos (e, portanto, fielmente planos).
+\end{enumerate}
+
+\oldpage[IV-4]{220}
+
+Sob essas condições:
+\begin{enumerate}
+  \item[\textup{(i)}] Suponhamos que $S_\alpha$ seja quase-compacto. Seja $\sh F_\alpha$ um $\sh O_{S_\alpha}$-módulo quase-coerente, que se supõe, além disso, de tipo finito quando se verifica a hipótese $1^\circ$. Seja $(f_{i\alpha})_{1\leq i\leq n}$ uma sequência finita de seções de $\sh F_\alpha$ sobre $S_\alpha$. Para que a sequência de seções $f_i$ do $\sh O_S$-módulo $\sh F$ sobre $S$, correspondente às $f_{i\alpha}$ $(1\leq i\leq n)$, seja $\sh F$-regular, é necessário e suficiente que exista $\lambda\geq\alpha$ tal que a sequência de seções $f_{i\lambda}$ de $\sh F_\lambda$ sobre $S_\lambda$ seja $\sh F_\lambda$-regular.
+  \item[\textup{(ii)}] Suponhamos que $X_\alpha$ seja quase-compacto e seja $j_\alpha:X_\alpha\to S_\alpha$ uma imersão, que se supõe localmente de apresentação finita quando se verifica a hipótese $2^\circ$. Então, para que a imersão correspondente $j:X\to S$ seja regular, é necessário e suficiente que exista $\lambda\geq\alpha$ tal que $j_\lambda:X_\lambda\to S_\lambda$ seja regular.
+\end{enumerate}
+\end{proposition}
+
+\begin{enumerate}
+  \item[(i)] Se $p_\lambda:S\to S_\lambda$ é a projeção canônica, tem-se
+  $\sh F/(\sum_{j=1}^{i-1}f_j\sh F)=p_\lambda^*(\sh F_\lambda/(\sum_{j=1}^{i-1}f_{j\lambda}\sh F_\lambda))$
+  portanto, reduz-se ao caso $n=1$, no qual se suprime o índice $i$. A suficiência da condição decorre do fato de $p_\lambda$ ser plano (8.3.8) e de (\textbf{0}, 15.1.5). No caso $2^\circ$, $p_\lambda$ é fielmente plano (8.3.8), e a necessidade da condição decorre também de (\textbf{0}, 15.2.5), com $\lambda=\alpha$. No caso $1^\circ$, denotemos por $\sh N_\lambda$ (resp. $\sh N$) o núcleo do endomorfismo $\sh F_\lambda\to\sh F_\lambda$ (resp. $\sh F\to\sh F$) dado pela multiplicação por $f_\lambda$ (resp. por $f$); como $\sh F_\lambda$ é coerente por hipótese, $\sh N_\lambda$ também o é, de modo que a hipótese $\sh N=0$ implica $\sh N_\lambda=0$ para algum $\lambda\geq\alpha$ em virtude de (8.5.8, (ii)).
+  \item[(ii)] Como $p_\lambda$ é plano, a suficiência da condição decorre de (19.1.5, (ii)). Para demonstrar sua necessidade, observemos que, como $j_\alpha(X_\alpha)$ é quase-compacto, está contido em um aberto quase-compacto de $S_\alpha$, e pode-se reduzir ao caso em que $S_\alpha$ também é quase-compacto e $j_\alpha$ uma imersão fechada; assim, a imagem de $X_\alpha$ é definida por um ideal quase-coerente $\sh J_\alpha$ de $\sh O_{S_\alpha}$, que se pode, além disso, supor de tipo finito nos casos $1^\circ$ e $2^\circ$ ($j_\alpha$ é localmente de apresentação finita no caso $2^\circ$); a imagem de $X_\lambda$ (resp. $X$) em $S_\lambda$ (resp. $S$) é então definida por $\sh J_\lambda=\sh J_\alpha\sh O_{S_\lambda}$ (resp. $\sh J=\sh J_\alpha\sh O_S$), que continua sendo de tipo finito. Além disso, levando em conta (8.2.11), pode-se supor que $\sh J$ é gerado por uma sequência regular $(f_i)_{1\leq i\leq n}$ de seções sobre $S$, que definem, portanto, um homomorfismo sobrejetivo $u:\sh O_S^n\to\sh J$. Levando em conta (8.5.2, (i)) e (8.5.7), existem $\lambda\geq\alpha$ e um homomorfismo sobrejetivo $u_\lambda:\sh O_{S_\lambda}^n\to\sh J_\lambda$ tais que $u=p_\lambda^*(u_\lambda)$; portanto, os $f_i$ são as imagens canônicas de seções $f_{i\lambda}$ de $\sh J_\lambda$ sobre $S_\lambda$ que geram esse ideal. Em virtude de (i), existe então $\mu\geq\lambda$ para o qual a sequência $(f_{i\mu})$ é $\sh O_{S_\mu}$-regular e, portanto, a imersão $j_\mu$ é regular.
+\end{enumerate}
+
+\begin{proposition}[19.8.2]
+\label{IV.19.8.2}
+Seja $X_\alpha$ um $S_\alpha$-pré-esquema quase-compacto e localmente de apresentação finita.
+\begin{enumerate}
+  \item[\textup{(i)}] Sejam $\sh F_\alpha$ um $\sh O_{X_\alpha}$-módulo quase-coerente de apresentação finita e $(f_{i\alpha})_{1\leq i\leq n}$ uma sequência de seções de $\sh O_{X_\alpha}$ sobre $X_\alpha$. Para que a sequência de seções $f_i$ de $\sh O_X$ sobre $X$, correspondente às $f_{i\alpha}$, seja $\sh F$-transversalmente regular relativamente a $S$ \textup{(19.2.1)}, é necessário e suficiente que exista $\lambda\geq\alpha$ tal que a sequência de seções $f_{i\lambda}$ de $\sh O_{X_\lambda}$ sobre $X_\lambda$ seja $\sh F_\lambda$-transversalmente regular relativamente a $S_\lambda$.
+  \item[\textup{(ii)}] Seja $Y_\alpha$ um $S_\alpha$-pré-esquema quase-compacto e seja $j_\alpha:Y_\alpha\to X_\alpha$ uma $S_\alpha$-imersão localmente
+
+\oldpage[IV-4]{221}
+
+  de apresentação finita. Para que a $S$-imersão correspondente $j:Y\to X$ seja transversalmente regular relativamente a $S$, é necessário e suficiente que exista $\lambda\geq\alpha$ tal que $j_\lambda:Y_\lambda\to X_\lambda$ seja transversalmente regular relativamente a $S_\lambda$.
+\end{enumerate}
+\end{proposition}
+
+\begin{enumerate}
+  \item[(i)] A suficiência da condição decorre de (\textbf{0}, 15.1.15). Para demonstrar que ela é necessária, bastará mostrar que todo ponto $x\in X$ possui uma vizinhança aberta $V(x)$ para a qual existem um índice $\lambda=\lambda(x)\geq\alpha$ e uma vizinhança aberta $V_\lambda$ da imagem $x_\lambda$ de $x$ em $X_\lambda$, tais que $V(x)$ seja a imagem inversa de $V_\lambda$ e a sequência das restrições a $V_\lambda$ dos $f_{i\lambda}$ seja $(\sh F_\lambda|V_\lambda)$-transversalmente regular relativamente a $S_\lambda$; de fato, bastará então aplicar (8.3.4) ao aberto $U_\lambda$ de $X_\lambda$ definido como o maior aberto no qual as restrições a $U_\lambda$ dos $f_{i\lambda}$ formam uma sequência $(\sh F_\lambda|U_\lambda)$-transversalmente regular relativamente a $S_\lambda$.
+
+  Seja $s$ a imagem de $x$ em $S$, e, para todo $\lambda\geq\alpha$, seja $s_\lambda$ a imagem de $s$ em $S_\lambda$. Então a fibra $X_s$ é o limite projetivo das fibras $(X_\lambda)_{s_\lambda}$ e é localmente noetheriana, pois o morfismo $X\to S$ é localmente de apresentação finita; como, além disso, $(X_\alpha)_{s_\alpha}$ é quase-compacto e os morfismos de transição $(X_\mu)_{s_\mu}\to(X_\lambda)_{s_\lambda}$ são planos (pois também o é $\Spec(\boldsymbol{k}(s_\mu))\to\Spec(\boldsymbol{k}(s_\lambda))$), pode-se aplicar às seções $f_i\otimes1$ de $\sh F_s=\sh F\otimes_{\sh O_X}\boldsymbol{k}(s)$ sobre $X_s$ o resultado de (19.8.1, (i)); daí se obtém um $\lambda\geq\alpha$ tal que as seções $f_{i\lambda}\otimes1$ de $(\sh F_\lambda)_{s_\lambda}=\sh F_\lambda\otimes_{\sh O_{X_\lambda}}\boldsymbol{k}(s_\lambda)$ sobre $(X_\lambda)_{s_\lambda}$ formam uma sequência $(\sh F_\lambda)_{s_\lambda}$-regular. Além disso, por (11.2.6), pode-se supor que $\sh F_\lambda$ é $S_\lambda$-plano no ponto $x_\lambda$. Deduz-se então de (11.3.8) que existe uma vizinhança aberta $V_\lambda$ de $x_\lambda$ em $X_\lambda$ que satisfaz as condições requeridas.
+
+  \item[(ii)] A suficiência da condição decorre de (19.2.7, (ii)). Para demonstrar sua necessidade, basta ainda mostrar que todo ponto $x\in j(Y)$ admite uma vizinhança aberta $V(x)$ para a qual existem um índice $\lambda=\lambda(x)\geq\alpha$ e uma vizinhança aberta $V_\lambda$ da imagem $x_\lambda$ de $x$ em $X_\lambda$, tais que $V(x)$ seja a imagem inversa de $V_\lambda$ e a restrição $j_\lambda^{-1}(V_\lambda)\to V_\lambda$ de $j_\lambda$ seja transversalmente regular relativamente a $S_\lambda$. Seja $s$ a imagem de $x$ em $S$, e, para todo $\lambda\geq\alpha$, seja $s_\lambda$ a imagem de $s$ em $S_\lambda$. Como $X_s$ (resp. $Y_s$) é o limite projetivo das fibras $(X_\lambda)_{s_\lambda}$ (resp. $(Y_\lambda)_{s_\lambda}$), pode-se utilizar, como em (i), (19.8.1, (ii)); e, como, por hipótese, a imersão $Y_s\to X_s$ é regular, existe um índice $\lambda(s)$ tal que, para $\lambda\geq\lambda(s)$, a imersão $(Y_\lambda)_{s_\lambda}\to(X_\lambda)_{s_\lambda}$ é regular. Além disso, em virtude de (19.2.4), existe uma vizinhança aberta quase-compacta $W(x)$ de $x$ em $X$ tal que os morfismos estruturais $W(x)\to S$ e $Y\cap W(x)\to S$ são planos; aplicando (11.2.6) e (8.2.11), pode-se supor que existem $\lambda\geq\lambda(s)$ e uma vizinhança aberta quase-compacta $W(x_\lambda)$ de $x_\lambda$ em $X_\lambda$, tais que $W(x)$ seja a imagem inversa de $W(x_\lambda)$ e as restrições a $W(x_\lambda)$ e a $Y_\lambda\cap W(x_\lambda)$, respectivamente, dos morfismos estruturais $X_\lambda\to S_\lambda$ e $Y_\lambda\to S_\lambda$ sejam planas. Conclui-se, pois, de (19.2.4) que existe uma vizinhança aberta $V_\lambda$ de $x_\lambda$ que satisfaz o requerido.
+\end{enumerate}
+
+\begin{remark}[19.8.3]
+\label{IV.19.8.3}
+As demonstrações precedentes mostram que os enunciados de (19.8.1) e (19.8.2) permanecem válidos quando se substituem as condições relativas à regularidade ou à regularidade transversal em todo $X$ (resp. $X_\lambda$) por essas condições em uma vizinhança de um ponto $x\in X$ (resp. em uma vizinhança de $x_\lambda$, projeção de $x$).
+\end{remark}

@@ -1,0 +1,325 @@
+\subsection{Aplicação às álgebras locais noetherianas completas sobre um corpo.}
+\EGAReaderTarget{ega4.c04.subsec.18-11}{subsection:IV.18.11}
+
+O lema seguinte generaliza (\textbf{0}, 21.9.1) e (\textbf{0}, 21.9.2):
+
+\begin{lemma}[18.11.1]
+\label{IV.18.11.1}
+Sejam $k$ um corpo, $A$ um anel local noetheriano completo que é uma $k$-álgebra, e $K$ o corpo residual de $A$.
+\begin{enumerate}
+  \item[\textup{(i)}] Se o espaço vetorial sobre $K$ $\Omega^1_{K/k}$ tiver posto finito, o $A$-módulo $\hat{\Omega}^1_{A/k}$ é de tipo finito.
+  \item[\textup{(ii)}] Se, além disso, $A$ for uma $k$-álgebra formalmente suave (para a topologia ádica), $\hat{\Omega}^1_{A/k}$ é um $A$-módulo livre de posto igual a
+\[
+    \dim(A)+\operatorname{rg}_K(\Omega^1_{K/k})\setmin\operatorname{rg}_K(\Upsilon_{K/k}).
+\]
+\end{enumerate}
+
+Além disso, para todo subcorpo $k_0$ de $k$ tal que $\Omega^1_{k/k_0}$ seja um espaço vetorial sobre $k$ de posto finito, $\hat{\Omega}^1_{A/k_0}$ é um $A$-módulo livre de posto igual a
+\[
+  \dim(A)+\operatorname{rg}_K(\Omega^1_{K/k})\setmin\operatorname{rg}_K(\Upsilon_{K/k})+\operatorname{rg}_k(\Omega^1_{k/k_0}).
+\]
+\end{lemma}
+
+A afirmação (i) só é incluída como lembrança, pois foi demonstrada em (\textbf{0}, 20.7.15). Para provar (ii), observemos que essa afirmação já foi de fato estabelecida pela demonstração de (\textbf{0}, 21.9.2), e apenas o enunciado de (\textbf{0}, 21.9.2) utiliza a finitude do grau de transcendência de $K$ sobre $k$ (por meio da igualdade de Cartier (\textbf{0}, 21.7.1)).
+
+\begin{lemma}[18.11.2]
+\label{IV.18.11.2}
+Sejam $k$ um corpo de característica $p>0$, $C$ uma $k$-álgebra local noetheriana completa, cujo corpo residual é uma extensão finita de $k$, e que é íntegra; sejam $n$ sua dimensão e $L$ seu corpo de frações. Então $\Omega^1_{L/k}$ e $\Upsilon_{L/k}$ são espaços vetoriais sobre $L$ de posto finito, e tem-se
+\begin{equation}
+\label{IV.18.11.2.1}
+\tag{18.11.2.1}
+  \operatorname{rg}_L(\Omega^1_{L/k})\setmin\operatorname{rg}_L(\Upsilon_{L/k})\geq n.
+\end{equation}
+
+\oldpage[IV-4]{170}
+
+Suponhamos, além disso, que $[k:k^p]<+\infty$. Então tem-se a igualdade
+\begin{equation}
+\label{IV.18.11.2.2}
+\tag{18.11.2.2}
+  \operatorname{rg}_L(\Omega^1_{L/k})\setmin\operatorname{rg}_L(\Upsilon_{L/k})=n.
+\end{equation}
+Além disso, $\Omega^1_{C/k}$ é então isomorfo a $\hat{\Omega}^1_{C/k}$, portanto \textup{(18.11.1)} é um $C$-módulo de tipo finito.
+\end{lemma}
+
+Com efeito, sabe-se (\textbf{0}, 19.8.9) que existe uma sub-$k$-álgebra $C_0$ de $C$ isomorfa a uma álgebra de séries formais $k[[T_1,\ldots,T_n]]$ e tal que $C$ seja uma $C_0$-álgebra finita. Consequentemente, $L$ é uma extensão \emph{finita} do corpo de frações $L_0=k((T_1,\ldots,T_n))$ de $C_0$. Ora, tem-se a sequência exata de espaços vetoriais sobre $L$ obtida aplicando (\textbf{0}, 20.6.17.1) ao subcorpo primo de $k$ e aos três corpos $k\subset L_0\subset L$ (e levando em conta (\textbf{0}, 20.6.21, (i)))
+\[
+  0\to\Upsilon_{L_0/k}\otimes_{L_0}L\to\Upsilon_{L/k}\to\Upsilon_{L/L_0}
+  \to\Omega^1_{L_0/k}\otimes_{L_0}L\to\Omega^1_{L/k}\to\Omega^1_{L/L_0}\to0.
+\]
+Como $L$ é uma extensão finita de $L_0$, $\Omega^1_{L/L_0}$ e $\Upsilon_{L/L_0}$ são espaços vetoriais sobre $L$ de posto finito e de mesmo posto, em virtude da igualdade de Cartier (\textbf{0}, 21.7.1). Como $L_0$ é separável sobre $k$ (\textbf{0}, 21.9.6.4), tem-se $\Upsilon_{L_0/k}=0$ (\textbf{0}, 20.6.3); da sequência exata anterior deduz-se que $\Upsilon_{L/k}$ tem posto finito e que, em todos os casos, ($\mathbf{0}_{\mathrm{III}}$, 11.10.2)
+\[
+  \operatorname{rg}_L(\Omega^1_{L/k})\setmin\operatorname{rg}_L(\Upsilon_{L/k})
+  =\operatorname{rg}_{L_0}(\Omega^1_{L_0/k})\setmin\operatorname{rg}_{L_0}(\Upsilon_{L_0/k}).
+\]
+
+Para demonstrar (18.11.2.1) ou (18.11.2.2), pode-se portanto limitar a demonstrar essas relações substituindo $C$ e $L$ por $C_0$ e $L_0$. Como $L_0$ é separável sobre $k$ (\textbf{0}, 21.9.6.4), tem-se $\Upsilon_{L_0/k}=0$ (\textbf{0}, 20.6.3); por outro lado, $\Omega^1_{L_0/k}=\Omega^1_{C_0/k}\otimes_{C_0}L_0$ (\textbf{0}, 20.5.9). Sabe-se (\textbf{0}, 21.9.4) que, se $C_1=k[[T_1^p,\ldots,T_n^p]]$, $\hat{\Omega}^1_{C_0/k}$ identifica-se com $\Omega^1_{C_0/C_1}$; por outro lado, tem-se $\Omega^1_{C_0/k}=\Omega^1_{C_0/k[C_0^p]}$ (\textbf{0}, 21.1.5), e, como $C_0^p=k^p[[T_1^p,\ldots,T_n^p]]$, tem-se $k[C_0^p]\subset C_1$, com \emph{igualdade quando} $[k:k^p]<+\infty$. Ora, existe uma sequência exata $\Omega^1_{C_0/k[C_0^p]}\to\Omega^1_{C_0/C_1}\to0$ (\textbf{0}, 20.5.7), de onde se obtém uma sequência exata $\Omega^1_{L_0/k}\to\hat{\Omega}^1_{C_0/k}\otimes_{C_0}L_0\to0$. Como $\hat{\Omega}^1_{C_0/k}$ é um $C_0$-módulo livre de posto $n$ (\textbf{0}, 21.9.3), vê-se que em todos os casos $\operatorname{rg}_{L_0}(\Omega^1_{L_0/k})\geq n$, com igualdade quando $[k:k^p]<+\infty$; isso demonstra já (18.11.2.1) e (18.11.2.2).
+
+Finalmente, para ver que $\Omega^1_{C/k}$ é isomorfo a $\hat{\Omega}^1_{C/k}$ quando $[k:k^p]<+\infty$, basta demonstrar que $\Omega^1_{C/k}$ é um $C$-módulo de tipo finito, visto que $C$ é um anel local noetheriano completo ($\mathbf{0}_{\mathrm I}$, 7.3.3). Como $\Omega^1_{C/k}$ é isomorfo a $\Omega^1_{C/k[C^p]}$ e $k[C_0^p]\subset k[C^p]$, tudo se reduz a demonstrar que $C$ é um $k[C_0^p]$-módulo de tipo finito (\textbf{0}, 20.4.7); mas isso decorre de que $C$ é um $C_0$-módulo de tipo finito e $C_0$ um $k[C_0^p]$-módulo de tipo finito pela hipótese $[k:k^p]<+\infty$.
+
+\begin{lemma}[18.11.3]
+\label{IV.18.11.3}
+Sejam $k$ um corpo, $p$ seu expoente característico, e suponhamos que $[k:k^p]<+\infty$. Seja $A$ uma $k$-álgebra local noetheriana \textup{completa}, cujo corpo residual é uma extensão \textup{finita} de $k$. Seja $\mathfrak p$ um ideal primo de $A$ tal que $A_{\mathfrak p}$ seja \textup{geometricamente regular} sobre $k$ \textup{(6.7.6)}, de modo que existe um único ideal primo mínimo $\mathfrak q$ de $A$ contido em $\mathfrak p$. Então $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ é um $A_{\mathfrak p}$-módulo livre de posto igual a $\dim(A/\mathfrak q)$.
+\end{lemma}
+
+Como $A$ é noetheriano e $\Spec(A)$ é regular (e \,\emph{a fortiori} íntegro) no ponto $\mathfrak p$, $\mathfrak p$ pertence a uma única componente irredutível de $\Spec(A)$, e portanto contém
+\oldpage[IV-4]{171}
+um único ideal mínimo $\mathfrak q$ de $A$, e além disso tem-se $\mathfrak q_{\mathfrak p}=0$. Se se puser $B=A/\mathfrak q$, a sucessão (\textbf{0}, 20.7.20)
+\[
+  \mathfrak q/\mathfrak q^2\longrightarrow
+  \hat{\Omega}^1_{A/k}\widehat{\otimes}_A B
+  \longrightarrow\hat{\Omega}^1_{B/k}\longrightarrow0
+\]
+é \emph{exata}; com efeito, $\hat{\Omega}^1_{A/k}$ é um $A$-módulo de tipo finito (18.11.1), de modo que $\hat{\Omega}^1_{A/k}\widehat{\otimes}_A B=\hat{\Omega}^1_{A/k}\otimes_A B=\hat{\Omega}^1_{A/k}/\mathfrak q.\hat{\Omega}^1_{A/k}$, e, como este $B$-módulo é de tipo finito, todo sub-$B$-módulo seu é fechado ($\mathbf{0}_{\mathrm I}$, 7.3.5), levando em conta (\textbf{0}, 20.4.5). Como a imagem de $\mathfrak q/\mathfrak q^2$ é densa no núcleo do homomorfismo $\hat{\Omega}^1_{A/k}\widehat{\otimes}_A B\to\hat{\Omega}^1_{B/k}$ (\textbf{0}, 20.7.20), necessariamente é igual a esse núcleo, de onde se obtém nossa afirmação. Ao localizar em $\mathfrak p$ a sequência exata anterior, vê-se além disso que o homomorfismo canônico $(\hat{\Omega}^1_{A/k})_{\mathfrak p}\to(\hat{\Omega}^1_{B/k})_{\mathfrak p/\mathfrak q}$ é \emph{bijetivo}. Assim, pode-se limitar ao caso $\mathfrak q=0$, isto é, ao caso em que $A$ é \emph{íntegro}. Distingamos então dois casos:
+
+I) $p>1$. Então pode-se aplicar (18.11.2) à álgebra quociente $C=A/\mathfrak p$, cujo corpo de frações $K$ nada mais é que o corpo residual de $A_{\mathfrak p}$; obtém-se portanto
+\begin{equation}
+\label{IV.18.11.3.1}
+\tag{18.11.3.1}
+  \operatorname{rg}_K(\Omega^1_{K/k})\setmin\operatorname{rg}_K(\Upsilon_{K/k})=\dim(A/\mathfrak p).
+\end{equation}
+
+Observemos agora (\textbf{0}, 19.6.6) que $A_{\mathfrak p}$ é uma $k$-álgebra \emph{formalmente suave} para sua topologia $\mathfrak pA_{\mathfrak p}$-pré-ádica; portanto, $\Omega^1_{A_{\mathfrak p}/k}$ é formalmente projetivo (\textbf{0}, 20.4.9) para a topologia $\mathfrak p$-pré-ádica (\textbf{0}, 20.4.5); por outro lado, $\Omega^1_{A_{\mathfrak p}/k}=(\Omega^1_{A/k})_{\mathfrak p}$ (\textbf{0}, 20.5.9) é um $A_{\mathfrak p}$-módulo de tipo finito, em virtude de (18.11.2) aplicado a $A$. Para todo inteiro $j$, $\Omega^1_{A_{\mathfrak p}/k}/\mathfrak p^{j+1}\Omega^1_{A_{\mathfrak p}/k}$ é portanto um $(A_{\mathfrak p}/\mathfrak p^{j+1}A_{\mathfrak p})$-módulo projetivo de posto $m=\operatorname{rg}_K(\Omega^1_{A_{\mathfrak p}/k}\otimes_{A_{\mathfrak p}}K)$ (\textbf{0}, 19.2.4); conclui-se então de ($\mathbf{0}_{\mathrm{III}}$, 10.2.1 e 10.1.3) que $\Omega^1_{A_{\mathfrak p}/k}$ é um $A_{\mathfrak p}$-\emph{módulo livre de posto $m$}. Seja $A'=(A_{\mathfrak p})^{\widehat{\,}}$ a álgebra \emph{completada} de $A_{\mathfrak p}$ para sua topologia $\mathfrak pA_{\mathfrak p}$-pré-ádica; $A'$ é também uma $k$-álgebra formalmente suave (\textbf{0}, 19.3.6) para sua topologia ádica, e deduz-se de (\textbf{0}, 20.7.14) e (\textbf{0}, 20.4.5) que $\hat{\Omega}^1_{A'/k}=\hat{\Omega}^1_{A_{\mathfrak p}/k}$; conclui-se que $\hat{\Omega}^1_{A'/k}$ é um $A'$-módulo \emph{livre de posto $m$}. Mas de (18.11.1) e do fato de que $\dim(A')=\dim(A_{\mathfrak p})$ (\textbf{0}, 16.2.4) deduz-se que
+\begin{equation}
+\label{IV.18.11.3.2}
+\tag{18.11.3.2}
+  m=\dim(A_{\mathfrak p})+
+  \bigl(\operatorname{rg}_K(\Omega^1_{K/k})\setmin\operatorname{rg}_K(\Upsilon_{K/k})\bigr)
+\end{equation}
+de onde, em virtude de (18.11.3.1),
+\[
+  m=\dim(A/\mathfrak p)+\dim(A_{\mathfrak p}).
+\]
+Mas como $A$ é um anel local noetheriano completo, é um quociente de um anel regular (\textbf{0}, 19.8.8), logo por (\textbf{0}, 16.5.12) tem-se $\dim(A)=\dim(A/\mathfrak p)+\dim(A_{\mathfrak p})$, o que encerra a demonstração neste caso.
+
+II) $p=1$. Como acima, tem-se $\dim(A)=\dim(A/\mathfrak p)+\dim(A_{\mathfrak p})$; ponhamos $n=\dim(A)$, $r=\dim(A/\mathfrak p)$, $s=\dim(A_{\mathfrak p})$; veremos que $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ é um $A_{\mathfrak p}$-módulo livre de posto $n$. Primeiro demonstraremos o lema seguinte:
+
+\begin{lemma}[18.11.3.3]
+\label{IV.18.11.3.3}
+Sejam $A$ um anel local noetheriano, $\mathfrak p$ um ideal primo de $A$ tal que $A_{\mathfrak p}$ seja um anel de Cohen-Macaulay. Para todo sistema de parâmetros $(t_i)_{1\leq i\leq s}$ de $A_{\mathfrak p}$, existe uma sucessão $(x_i)_{1\leq i\leq s}$ de elementos de $\mathfrak p$ tal que os $x_i$ façam parte de um sistema de parâmetros de $A$
+\oldpage[IV-4]{172}
+e que, para todo $i$, $x_i/1$ seja congruente com $t_i$ módulo o ideal $t_1A_{\mathfrak p}+\ldots+t_{i-1}A_{\mathfrak p}$. Em particular, se $A_{\mathfrak p}$ é regular e os $t_i$ formam um sistema \textup{regular} de parâmetros de $A_{\mathfrak p}$, o mesmo ocorre com os $x_i/1$.
+\end{lemma}
+
+Este lema será, por sua vez, consequência do seguinte:
+
+\begin{lemma}[18.11.3.4]
+\label{IV.18.11.3.4}
+Sejam $A$ um anel local noetheriano, $\mathfrak p$ um ideal primo de $A$ e $x$ um elemento de $A$; então existe um elemento $x'\in A$ tal que $x'/1=x/1$ em $A_{\mathfrak p}$ e $x'$ não pertença a nenhum dos ideais primos mínimos de $A$ não contidos em $\mathfrak p$.
+\end{lemma}
+
+Mostremos primeiro como (18.11.3.4) implica (18.11.3.3). Multiplicando, se necessário, os $t_i$ por elementos invertíveis de $A_{\mathfrak p}$, pode-se supor que sejam da forma $x_i/1$, com $x_i\in\mathfrak p$ para $1\leq i\leq s$. Raciocinemos por indução em $s$; como $t_1$ faz parte de um sistema de parâmetros de $A_{\mathfrak p}$, não pertence a nenhum dos ideais primos mínimos de $A_{\mathfrak p}$ (\textbf{0}, 16.5.5), de modo que nenhum $x'_1\in A$ tal que $x'_1/1=t_1$ pode pertencer a um ideal primo mínimo de $A$ contido em $\mathfrak p$. Em virtude de (18.11.3.4), pode-se ademais escolher $x'_1$ tal que $x'_1/1=t_1$ (portanto $x'_1\in\mathfrak p$) e $x'_1$ não pertença a \emph{nenhum} ideal primo mínimo de $A$, e, por conseguinte, faça parte de um sistema de parâmetros de $A$ (\textbf{0}, 16.3.4 e 16.3.7). Procede-se depois por indução, considerando o anel $A'=A/x'_1A$ e o ideal primo $\mathfrak p'=\mathfrak p/x'_1A$ deste anel; como $A'_{\mathfrak p'}=A_{\mathfrak p}/t_1A_{\mathfrak p}$, $A'_{\mathfrak p'}$ é também um anel de Cohen-Macaulay (\textbf{0}, 16.5.5), e as imagens $t'_i$ ($2\leq i\leq s$) dos $t_i$ em $A'_{\mathfrak p'}$ formam um sistema de parâmetros deste anel; basta aplicar a hipótese de indução a $A'$ e aos $t'_i$ ($2\leq i\leq s$). A última afirmação de (18.11.3.3) resulta do fato de que, em $A_{\mathfrak p}$, um sistema de parâmetros que gera o ideal maximal é um sistema regular de parâmetros (\textbf{0}, 17.1.1).
+
+Provemos, pois, (18.11.3.4). Seja $(\mathfrak p'_k)_{1\leq k\leq r}$ a sucessão dos ideais primos mínimos de $A$ não contidos em $\mathfrak p$ e tais que $x\in\mathfrak p'_k$, e seja $(\mathfrak p_j)_{1\leq j\leq n}$ a sucessão dos ideais primos mínimos de $A$ distintos dos $\mathfrak p'_k$; pode-se supor que $r\geq1$. Como $\mathfrak p'_k$ não contém $\bigcap_{1\leq j\leq n}\mathfrak p_j$, existe um elemento $y\in\bigcap_{1\leq j\leq n}\mathfrak p_j$ que não pertence a nenhum dos $\mathfrak p'_k$ (Bourbaki, \emph{Alg. comm.}, cap. II, \textsection~1, n\textsuperscript{o}~1, prop. 2); além disso, $y/1$ pertence a todos os ideais primos mínimos de $A_{\mathfrak p}$, pelo que é nilpotente; se $(y/1)^h=0$, o elemento $x'=x+y^h$ satisfaz as condições do enunciado, pois, por um lado, $y^h\notin\mathfrak p'_k$ para $1\leq k\leq r$ e, pela definição dos $\mathfrak p'_k$, tem-se $x'\notin\mathfrak p'_k$ para $1\leq k\leq r$; por outro lado, se $\mathfrak p_j$ é um ideal primo mínimo de $A$ não contido em $\mathfrak p$ mas tal que $x\notin\mathfrak p_j$, também se tem $x'\notin\mathfrak p_j$, pois $y\in\mathfrak p_j$.
+
+Voltemos à demonstração de (18.11.3), quando $p=1$. Em virtude de (18.11.3.3), existe um sistema regular de parâmetros $(t_i)_{1\leq i\leq s}$ de $A_{\mathfrak p}$ tal que $t_i=x_i/1$, onde os $x_i$ ($1\leq i\leq s$) pertencem a $\mathfrak p$ e fazem parte de um sistema de parâmetros $(x_j)_{1\leq j\leq n}$ de $A$. Ponhamos $A_0=k[[T_1,\ldots,T_n]]$; como $A$ é uma $k$-álgebra completa e os $x_j$ pertencem ao ideal maximal $\mathfrak m$ de $A$, existe um $k$-homomorfismo local $u:A_0\to A$ tal que $u(T_j)=x_j$ para $1\leq j\leq n$ (Bourbaki, \emph{Alg. comm.}, cap. III, \textsection~4, n\textsuperscript{o}~5, prop. 6); se $\mathfrak n$ é o ideal de $A$ gerado pelos $x_j$ ($1\leq j\leq n$), por hipótese é um ideal de definição de $A$; deduz-se então de ($\mathbf{0}_{\mathrm I}$, 7.4.4 e 7.4.3) que $u$ faz de $A$ uma $A_0$-álgebra \emph{finita}.
+
+Ponhamos $\mathfrak p_0=\sum_{j=1}^s A_0T_j$, $B_0=(A_0)_{\mathfrak p_0}$ e $B=A\otimes_{A_0}B_0$, de modo que $u_{\mathfrak p_0}:B_0\to B$ faz
+\oldpage[IV-4]{173}
+de $B$ uma $B_0$-álgebra finita; além disso, se $\mathfrak p'$ é o ideal de $B$ gerado por $\mathfrak p$, tem-se $B_{\mathfrak p'}=A_{\mathfrak p}$; como $\mathfrak p'$ contém $\mathfrak p_0B$ por construção, está sobre o ideal maximal $\mathfrak p_0B_0$ de $B_0$. Mostremos que o morfismo $\Spec(B)\to\Spec(B_0)$ é \emph{não ramificado} no ponto $\mathfrak p'$: isso resulta, com efeito, do fato de que $\boldsymbol{k}(\mathfrak p')$ é uma extensão finita do corpo $\boldsymbol{k}(\mathfrak p_0)$ de característica 0, logo é \emph{necessariamente separável}, e do fato de que $B_{\mathfrak p'}/\mathfrak p_0B_{\mathfrak p'}=\boldsymbol{k}(\mathfrak p')$ em virtude da escolha dos $x_j$ para $1\leq j\leq s$ (17.4.1).
+
+Anotemos agora o lema seguinte:
+
+\begin{lemma}[18.11.3.5]
+\label{IV.18.11.3.5}
+Sejam $k$ um corpo, $R$, $S$ duas $k$-álgebras locais noetherianas completas, tais que, se $K$ é o corpo residual de $S$, $\Omega^1_{K/k}$ tenha posto finito sobre $K$; seja $u:R\to S$ um $k$-homomorfismo que faz de $S$ uma $R$-álgebra finita; então tem-se $\hat{\Omega}^1_{S/R}=\Omega^1_{S/R}$, e a sucessão
+\begin{equation}
+\label{IV.18.11.3.6}
+\tag{18.11.3.6}
+  \hat{\Omega}^1_{R/k}\widehat{\otimes}_R S\xrightarrow{v}\hat{\Omega}^1_{S/k}\xrightarrow{w}\Omega^1_{S/R}\to0
+\end{equation}
+\textup{(cf. (\textbf{0}, 20.7.17.3))} é exata.
+\end{lemma}
+
+A primeira afirmação resulta do fato de que $\Omega^1_{S/R}$ é um $S$-módulo de tipo finito (\textbf{0}, 20.4.7) e de ($\mathbf{0}_{\mathrm I}$, 7.3.6). Por outro lado, sabe-se (\textbf{0}, 20.7.17.3) que a imagem de $v$ é densa em $\operatorname{Ker}(w)$ e que $w$ é sobrejetivo; mas de (18.11.1) resulta que $\hat{\Omega}^1_{S/k}$ é um $S$-módulo de tipo finito; conclui-se que todo sub-$S$-módulo de $\hat{\Omega}^1_{S/k}$ é fechado ($\mathbf{0}_{\mathrm I}$, 7.3.5), donde segue o lema.
+
+Apliquemos este lema ao caso $R=A_0$, $S=A$, e observemos que $\hat{\Omega}^1_{A_0/k}$ é um $A_0$-módulo livre de posto $n$ (\textbf{0}, 21.9.3); por conseguinte $\hat{\Omega}^1_{A_0/k}\widehat{\otimes}_{A_0}A=\hat{\Omega}^1_{A_0/k}\otimes_{A_0}A$ e este $A$-módulo é livre de posto $n$. Visto que $\Spec(B)$ não é ramificado sobre $\Spec(B_0)$ no ponto $\mathfrak p'$, tem-se $(\Omega^1_{A/A_0})_{\mathfrak p}=\Omega^1_{B_{\mathfrak p'}/B_0}=0$ (16.4.15 e 17.4.1). Se se localiza a sequência exata (18.11.3.6) (aplicada a $A_0$ e $A$) em $\mathfrak p$, obtém-se, portanto, um homomorfismo \emph{sobrejetivo}
+\[
+  v_{\mathfrak p}:(\hat{\Omega}^1_{A_0/k}\otimes_{A_0}A)_{\mathfrak p}\longrightarrow(\hat{\Omega}^1_{A/k})_{\mathfrak p}
+\]
+de onde se conclui que o $A_{\mathfrak p}$-módulo $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ admite um sistema de $n$ geradores. Mas o $A$-módulo $\hat{\Omega}^1_{A/k}$ tem \emph{posto $n$}, em virtude de (\textbf{0}, 21.9.5), aplicável ao anel completo e íntegro $A$ pelo teorema de Cohen (\textbf{0}, 19.8.8, (ii)) e pelo fato de que o corpo de frações de $A$ tem característica 0. Portanto, o $A_{\mathfrak p}$-módulo $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ também tem posto $n$, e como seu quociente por seu submódulo de torção admite um sistema de $n$ geradores, tal quociente é necessariamente \emph{livre}; deduz-se imediatamente que os $n$ geradores de $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ obtidos acima formam um sistema \emph{livre}, donde segue a conclusão.
+
+\begin{lemma}[18.11.4]
+\label{IV.18.11.4}
+Sejam $k$ um corpo, $A$ uma $k$-álgebra local noetheriana completa, cujo corpo residual é uma extensão finita de $k$. Seja $k'$ uma extensão qualquer de $k$, e ponhamos $A'=A\widehat{\otimes}_k k'$. Então:
+\begin{enumerate}
+  \item[\textup{(i)}] $A'$ é um anel semilocal noetheriano completo, soma direta de anéis locais completos $A'_i$ \textup{($1\leq i\leq r$)} que são $A$-módulos fielmente planos e cujos corpos residuais são extensões finitas de $k'$; se $\mathfrak m$ é o ideal maximal de $A$, $\mathfrak mA'$ é um ideal de definição de $A'$; tem-se $\dim(A'_i)=\dim(A)$ para todo $i$.
+  \item[\textup{(ii)}] Para todo $i$, $\hat{\Omega}^1_{A'_i/k'}$ é canonicamente isomorfo a $\hat{\Omega}^1_{A/k}\otimes_A A'_i$.
+\end{enumerate}
+\end{lemma}
+
+\oldpage[IV-4]{174}
+
+(i) As primeiras afirmações decorrem imediatamente de (7.5.5) e de ($\mathbf{0}_{\mathrm I}$, 6.6.2); o fato de que $\mathfrak mA'$ seja um ideal de definição de $A'$ também decorre de (7.5.5), pois, se $K$ é o corpo residual de $A$, $K\otimes_k k'$ é uma $k'$-álgebra finita. Finalmente, $A'_i/\mathfrak mA'_i$ é um dos anéis locais artinianos, componentes diretos de $K\otimes_k k'$ (7.5.5), portanto tem dimensão 0; como $A'_i$ é um $A$-módulo plano, a igualdade das dimensões de $A$ e de $A'_i$ resulta de (6.1.2).
+
+(ii) Como $\hat{\Omega}^1_{A/k}$ é, em virtude da hipótese sobre $K$, um $A$-módulo de tipo finito (18.11.1), $\hat{\Omega}^1_{A/k}\otimes_A A'$ é completo e identifica-se com o produto tensorial completado $\hat{\Omega}^1_{A/k}\widehat{\otimes}_A A'$; em virtude da associatividade do produto tensorial completado ($\mathbf{0}_{\mathrm I}$, 7.7.4), $\hat{\Omega}^1_{A/k}\widehat{\otimes}_A A'=\hat{\Omega}^1_{A/k}\widehat{\otimes}_A(A\widehat{\otimes}_k k')$ identifica-se com $\hat{\Omega}^1_{A/k}\widehat{\otimes}_k k'$. Mas $\Omega^1_{A/k}\otimes_k k'$ identifica-se com $\Omega^1_{A''/k'}$, onde $A''=A\otimes_k k'$ (\textbf{0}, 20.5.5), e, como $A'$ é por definição o completado separado de $A''$, o completado separado de $\Omega^1_{A''/k'}$ identifica-se por construção com o de $\Omega^1_{A'/k'}$ (\textbf{0}, 20.7.4); em outras palavras, tem-se um isomorfismo canônico
+\[
+  \hat{\Omega}^1_{A'/k'}\xrightarrow{\sim}\hat{\Omega}^1_{A/k}\otimes_A A'.
+\]
+A conclusão de (ii) resulta agora do fato de que $\Omega^1_{A'/k'}$ é uma soma direta dos $\Omega^1_{A'_i/k'}$ (\textbf{0}, 20.4.13), e, se $\mathfrak r$ é o radical de $A'$, a topologia $\mathfrak r$-pré-ádica sobre $\Omega^1_{A'/k'}$ identifica-se com o produto das topologias $\mathfrak m'_i$-pré-ádicas sobre os $\Omega^1_{A'_i/k'}$ (onde $\mathfrak m'_i$ é o ideal maximal de $A'_i$); finalmente, deduz-se que o completado separado $\hat{\Omega}^1_{A'/k'}$ para a topologia $\mathfrak r$-pré-ádica identifica-se com o produto dos completados separados $\hat{\Omega}^1_{A'_i/k'}$ para as topologias $\mathfrak m'_i$-pré-ádicas, e basta utilizar (\textbf{0}, 20.4.5).
+
+\begin{proposition}[18.11.5]
+\label{IV.18.11.5}
+Sejam $k$ um corpo, $A$ uma $k$-álgebra local noetheriana e completa cujo corpo residual é uma extensão finita de $k$, $\mathfrak p$ um ideal primo de $A$, distinto do ideal maximal $\mathfrak m$, tal que exista um ideal primo mínimo $\mathfrak q\subset\mathfrak p$ para o qual $\dim(A/\mathfrak q)=\dim(A)$ \textup{(o que ocorre em particular quando $A$ é \emph{equidimensional})}, e $m$ um inteiro $\geq0$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] O $A_{\mathfrak p}$-módulo $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ admite um sistema de $m$ geradores.
+  \item[\textup{b)}] Existe um $k$-homomorfismo local $u:B\to A$, onde $B=k[[T_1,\ldots,T_m]]$, que faz de $A$ uma $B$-álgebra finita, e tal que o morfismo correspondente $\Spec(A)\to\Spec(B)$ seja não ramificado no ponto $\mathfrak p$.
+\end{enumerate}
+\end{proposition}
+
+Para demonstrar que \emph{b)} implica \emph{a)}, observemos que, em virtude do lema (18.11.3.5), tem-se então a sequência exata
+\[
+  \hat{\Omega}^1_{B/k}\otimes_B A\longrightarrow\hat{\Omega}^1_{A/k}\longrightarrow\Omega^1_{A/B}\longrightarrow0
+\]
+visto que $A$ é uma $B$-álgebra finita; localizando em $\mathfrak p$ e observando que, por hipótese, $(\Omega^1_{A/B})_{\mathfrak p}=0$ (17.4.1), obtém-se um homomorfismo sobrejetivo $(\hat{\Omega}^1_{B/k}\otimes_B A)_{\mathfrak p}\to(\hat{\Omega}^1_{A/k})_{\mathfrak p}$, e a conclusão resulta de que $\hat{\Omega}^1_{B/k}$ é um $B$-módulo livre de posto $m$ (\textbf{0}, 21.9.3).
+
+Para provar que \emph{a)} implica \emph{b)}, provemos primeiro os lemas seguintes.
+
+\begin{lemma}[18.11.5.1]
+\label{IV.18.11.5.1}
+Sejam $k$ um corpo, $A$ uma $k$-álgebra local noetheriana e completa, cujo corpo residual é uma extensão finita de $k$, $\mathfrak p$ um ideal primo de $A$, e $\mathfrak q$ um ideal mínimo de $A$ contido em $\mathfrak p$. Então o número mínimo de geradores do $A_{\mathfrak p}$-módulo $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ é maior ou igual a $\dim(A/\mathfrak q)$.
+\end{lemma}
+
+\oldpage[IV-4]{175}
+
+Ponhamos $n=\dim(A/\mathfrak q)$, e seja $m$ o número mínimo de geradores do $A_{\mathfrak p}$-módulo $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$, que é igual a $\operatorname{rg}_{\mathbf{k}(\mathfrak p)}((\hat{\Omega}^1_{A/k})_{\mathfrak p}\otimes_{A_{\mathfrak p}}\boldsymbol{k}(\mathfrak p))$ (Bourbaki, \emph{Alg. comm.}, cap. II, \textsection~3, n\textsuperscript{o}~2, cor. 2 da prop. 4). Observemos que $(\hat{\Omega}^1_{A/k})_{\mathfrak q}=(\hat{\Omega}^1_{A/k})_{\mathfrak p}\otimes_{A_{\mathfrak p}}A_{\mathfrak q}$, portanto o número mínimo de geradores do $A_{\mathfrak q}$-módulo $(\hat{\Omega}^1_{A/k})_{\mathfrak q}$ é \emph{no máximo} $m$. Basta, consequentemente, considerar o caso em que $\mathfrak p=\mathfrak q$ é mínimo. Em segundo lugar, mostremos que se pode reduzir ao caso em que $k$ é \emph{algebricamente fechado}. Com efeito, seja $k'$ um fecho algébrico de $k$, e ponhamos $A'=A\widehat{\otimes}_k k'$, que é soma direta de $k'$-álgebras locais $A'_i$ ($1\leq i\leq r$), cujos corpos residuais são \emph{isomorfos a $k'$}, e que são $A$-módulos fielmente planos (18.11.4). Aplicando (2.3.4) e (6.1.1), vê-se que, em um $A'_i$ dado, existe um ideal mínimo $\mathfrak q'_i$ sobre $\mathfrak q$ tal que $n'=\dim(A'_i/\mathfrak q'_i)\geq\dim(A/\mathfrak q)=n$. Por outro lado, por (18.11.4), tem-se $(\hat{\Omega}^1_{A'_i/k'})_{\mathfrak q'_i}=(\hat{\Omega}^1_{A/k})_{\mathfrak q}\otimes_{A_{\mathfrak q}}(A'_i)_{\mathfrak q'_i}$, portanto o número mínimo $m'$ de geradores do $(A'_i)_{\mathfrak q'_i}$-módulo $(\hat{\Omega}^1_{A'_i/k'})_{\mathfrak q'_i}$ é \emph{no máximo $m$}; daí segue a nossa afirmação.
+
+Suponhamos, pois, que $k$ é algebricamente fechado, e mostremos além disso que se pode reduzir ao caso $\mathfrak q=0$. Com efeito, tem-se $\Omega^1_{(A/\mathfrak q)/A}=0$ (\textbf{0}, 20.4.12), pelo que a sequência exata (18.11.3.6) fornece um homomorfismo sobrejetivo $(\hat{\Omega}^1_{A/k})\otimes_A(A/\mathfrak q)\to\hat{\Omega}^1_{(A/\mathfrak q)/k}$, de onde se deduz imediatamente que o número mínimo de geradores do $K$-módulo $(\hat{\Omega}^1_{(A/\mathfrak q)/k})\otimes_{A/\mathfrak q}K$, onde $K$ é o corpo de frações de $A/\mathfrak q$, é no máximo $m$.
+
+Mas, se $A$ é íntegro e $K$ seu corpo de frações, $K$ é separável sobre o corpo algebricamente fechado $k$, e portanto uma $k$-álgebra geometricamente regular (6.7.6); pode-se então aplicar (18.11.3) para $\mathfrak p=0$, observando que $k=k^p$ porque $k$ é algebricamente fechado, e neste caso tem-se $m=n$.
+
+\begin{lemma}[18.11.5.2]
+\label{IV.18.11.5.2}
+Sejam $k$ um corpo, $A$ uma $k$-álgebra local noetheriana completa, cujo corpo residual é uma extensão finita de $k$, $\mathfrak m$ seu ideal maximal, $\mathfrak p\subset\mathfrak m$ um ideal primo de $A$. Seja $m$ o número mínimo de geradores do $A_{\mathfrak p}$-módulo $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$, e seja $(x_i)_{1\leq i\leq m}$ uma família de elementos de $\mathfrak m$ que não pertencem a $\mathfrak p$. Então existem $m$ elementos invertíveis $u_i$ \textup{(}$1\leq i\leq m$\textup{)} de $A$ tais que, se se põe $y_i=u_ix_i$, as imagens canônicas dos $dy_i$ em $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ geram este $A_{\mathfrak p}$-módulo.
+\end{lemma}
+
+Para todo $x\in A$, designemos por $\delta(x)$ a imagem canônica de $dx$ ($=d_{A/k}x$) em $(\hat{\Omega}^1_{A/k})_{\mathfrak p}\otimes_{A_{\mathfrak p}}\boldsymbol{k}(\mathfrak p)=\hat{\Omega}^1_{A/k}\otimes_A\boldsymbol{k}(\mathfrak p)$; como este espaço vetorial sobre $\boldsymbol{k}(\mathfrak p)$ tem, por hipótese, posto $m$, basta (em virtude do lema de Nakayama) provar que se podem determinar os $u_i$ de modo que os $\delta(u_ix_i)$ formem um sistema livre. Raciocinemos por indução e suponhamos que, para um inteiro $r<m$, foram determinados os $u_i$ ($1\leq i\leq r$) de modo que os $\delta(u_ix_i)$ para $1\leq i\leq r$ sejam linearmente independentes sobre $\boldsymbol{k}(\mathfrak p)$; se $\delta(x_{r+1})$ não é combinação linear dos $\delta(u_ix_i)$ para $1\leq i\leq r$, basta tomar $u_{r+1}=1$ para continuar a indução. Caso contrário, observemos que, para $u\in A$, $\delta(ux_{r+1})$ é a imagem canônica de $(du)x_{r+1}+u(dx_{r+1})$; como a imagem canônica de $u(dx_{r+1})$ é combinação linear dos $\delta(u_ix_i)$ para $1\leq i\leq r$, e, por outro lado, a imagem canônica de $x_{r+1}$ em $\boldsymbol{k}(\mathfrak p)$ é $\neq0$, basta provar que existe um elemento invertível $u\in A$ tal que $\delta(u)$ não seja combinação linear dos $\delta(u_ix_i)$ para $1\leq i\leq r$.
+Ora, de (\textbf{0}, 20.7.15) e de ($\mathbf{0}_{\mathrm I}$, 7.2.9) resulta que os $\delta(x)$ geram o $\boldsymbol{k}(\mathfrak p)$-espaço vetorial $(\hat{\Omega}^1_{A/k})_{\mathfrak p}\otimes_{A_{\mathfrak p}}\boldsymbol{k}(\mathfrak p)$;
+\oldpage[IV-4]{176}
+como, por hipótese, $r<m$, existe portanto $z\in A$ tal que $\delta(z)$ não seja combinação linear dos $\delta(u_ix_i)$ para $1\leq i\leq r$. Se $z\notin\mathfrak m$, toma-se $u=z$; caso contrário, $1+z$ é invertível e $\delta(1+z)=\delta(z)$ porque $d(1+z)=dz$; toma-se então $u=1+z$, o que termina de demonstrar (18.11.5.2).
+
+Voltemos agora à demonstração da implicação \emph{a)} $\Rightarrow$ \emph{b)} em (18.11.5). Observemos primeiro que, como $\mathfrak p\neq\mathfrak m$, existe um sistema de parâmetros $(x_i)_{1\leq i\leq n}$ de $A$ (com $n=\dim(A)$) tal que $x_i\notin\mathfrak p$ para $1\leq i\leq n$: com efeito, não pode ocorrer que $x_i\in\mathfrak p$ para todo $i$, pois então $A/\mathfrak p$ teria comprimento finito e $\mathfrak p$ seria maximal, contra a hipótese. Mas se, por exemplo, $x_1\notin\mathfrak p$, basta, para cada índice $i$ tal que $x_i\in\mathfrak p$, substituir $x_i$ por $x_1+x_i$, para obter um sistema de parâmetros nenhum de cujos elementos pertence a $\mathfrak p$. A hipótese \emph{a)} e a relação $\dim(A/\mathfrak q)=n$ implicam, em virtude de (18.11.5.1), que $m\geq n$; pode-se portanto considerar uma família $(x_i)_{1\leq i\leq m}$ de elementos $x_i\notin\mathfrak p$, cujos $n$ primeiros formam um sistema de parâmetros de $A$. Multiplicando ainda os $x_i$ por elementos invertíveis $u_i$ de $A$, pode-se, graças a (18.11.5.2), supor que as imagens dos $dx_i$ ($1\leq i\leq m$) em $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ geram este $A_{\mathfrak p}$-módulo, e a multiplicação pelos $u_i$ não alterou o fato de que os $x_i$ para $1\leq i\leq n$ formam um sistema de parâmetros.
+Consideremos então o $k$-homomorfismo local $u:B\to A$ tal que $u(T_i)=x_i$ para $1\leq i\leq m$ (Bourbaki, \emph{Alg. comm.}, cap. III, \textsection~4, n\textsuperscript{o}~5, prop. 6); como os $x_i$ geram um ideal de definição de $A$, deduz-se de ($\mathbf{0}_{\mathrm I}$, 7.4.4 e 7.4.3) que $u$ faz de $A$ uma $B$-álgebra \emph{finita}. Portanto, por (18.11.3.5), tem-se a sequência exata
+\[
+  (\hat{\Omega}^1_{B/k})\otimes_B A\xrightarrow{v}\hat{\Omega}^1_{A/k}\xrightarrow{w}\Omega^1_{A/B}\longrightarrow0
+\]
+Mas os $d_Ax_i$ são as imagens canônicas por $v$ dos elementos $d_BT_i\otimes1$ (\textbf{0}, 20.5.2.6). Se se localiza em $\mathfrak p$ a sequência exata anterior, vê-se portanto que $v_{\mathfrak p}:(\hat{\Omega}^1_{B/k})\otimes_B A_{\mathfrak p}\to(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ é \emph{sobrejetivo}, e por conseguinte $0=(\Omega^1_{A/B})_{\mathfrak p}=\Omega^1_{A_{\mathfrak p}/B_{\mathfrak r}}$ (onde $\mathfrak r$ é a imagem inversa de $\mathfrak p$ em $B$, cf. (16.4.15)). Em virtude de (17.4.1), isso implica a propriedade \emph{b)} de (18.11.5). C.Q.D.
+
+\begin{remark}[18.11.6]
+\label{IV.18.11.6}
+No enunciado de (18.11.5) não se pode suprimir a hipótese $\mathfrak p\neq\mathfrak m$. Com efeito, para todo $k$-homomorfismo local $u:B\to A$, onde $B=k[[T_1,\ldots,T_r]]$ ($r$ um inteiro qualquer) que faz de $A$ uma $B$-álgebra finita, $\mathfrak m$ é o único ponto de $\Spec(A)$ sobre o ideal maximal $\mathfrak n$ de $B$; o morfismo $\Spec(A)\to\Spec(B)$ só pode ser não ramificado em $\mathfrak m$ se $A/\mathfrak nA$ for um corpo, extensão separável de $k$ (17.4.1), o que implica que o corpo residual $K$ de $A$ é uma extensão separável de $k$. Se esta condição não for satisfeita, a conclusão de (18.11.5) nunca pode verificar-se para $\mathfrak p=\mathfrak m$, qualquer que seja o inteiro $m$.
+\end{remark}
+
+\begin{corollary}[18.11.7]
+\label{IV.18.11.7}
+Sejam $k$ um corpo, $A$ uma $k$-álgebra local noetheriana completa equidimensional, cujo corpo residual é uma extensão finita de $k$, e $\mathfrak p$ um ideal primo de $A$. Então o número mínimo de geradores do $A_{\mathfrak p}$-módulo $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ é maior ou igual a $\dim(A)$.
+\end{corollary}
+
+Este é um caso particular de (18.11.5.1).
+
+Mais particularmente:
+
+\oldpage[IV-4]{177}
+
+\begin{corollary}[18.11.8]
+\label{IV.18.11.8}
+Sejam $k$ um corpo, $A$ uma $k$-álgebra local noetheriana completa \textup{íntegra}, cujo corpo residual é uma extensão finita de $k$. Se $K$ é o corpo de frações de $A$, tem-se $\operatorname{rg}_K((\hat{\Omega}^1_{A/k})\otimes_A K)\geq\dim(A)$.
+\end{corollary}
+
+Basta tomar $\mathfrak p=0$ em (18.11.7).
+
+\begin{corollary}[18.11.9]
+\label{IV.18.11.9}
+Sejam $k$ um corpo, $A$ uma $k$-álgebra local noetheriana completa de dimensão $n$, cujo corpo residual é uma extensão finita de $k$. Seja $\mathfrak p$ um ideal primo de $A$ distinto do ideal maximal e que contém um ideal primo mínimo $\mathfrak q$ tal que $\dim(A/\mathfrak q)=n$. Suponhamos que o $A_{\mathfrak p}$-módulo $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ admita $n$ geradores. Então:
+\begin{enumerate}
+  \item[\textup{(i)}] O $A_{\mathfrak p}$-módulo $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ é livre de posto $n$.
+  \item[\textup{(ii)}] Existe um $k$-homomorfismo local $u:B\to A$, onde $B=k[[T_1,\ldots,T_n]]$, que faz de $A$ uma $B$-álgebra finita, e tal que o morfismo correspondente $\Spec(A)\to\Spec(B)$ seja étale no ponto $\mathfrak p$.
+  \item[\textup{(iii)}] A $k$-álgebra $A_{\mathfrak p}$ é geometricamente regular.
+\end{enumerate}
+\end{corollary}
+
+Provemos primeiro (ii); em virtude de (18.11.5), existe um homomorfismo local $u:B=k[[T_1,\ldots,T_n]]\to A$ que faz de $A$ uma $B$-álgebra \emph{finita}, e tal que o morfismo correspondente $\Spec(A)\to\Spec(B)$ seja não ramificado no ponto $\mathfrak p$; ponhamos $\mathfrak r=u^{-1}(\mathfrak p)$. A hipótese sobre $\mathfrak q\subset\mathfrak p$ e o fato de que $A$ seja um quociente de um anel regular (\textbf{0}, 19.8.8) implicam que $\dim(A_{\mathfrak p})=n\setmin\dim(A/\mathfrak p)$ (\textbf{0}, 16.5.12). Analogamente, $\dim(B_{\mathfrak r})=n\setmin\dim(B/\mathfrak r)$. Finalmente, visto que o morfismo $\Spec(A)\to\Spec(B)$ é não ramificado no ponto $\mathfrak p$, a fibra deste morfismo no ponto $\mathfrak r$ tem dimensão 0, pelo que, por (\textbf{0}, 16.3.9), tem-se $\dim(A/\mathfrak p)\leq\dim(B/\mathfrak r)$ e, por conseguinte, $\dim(B_{\mathfrak r})\leq\dim(A_{\mathfrak p})$. Conclui-se então de (18.10.1) que o morfismo $\Spec(A)\to\Spec(B)$ é étale no ponto $\mathfrak p$.
+
+A afirmação (iii) resulta de que $A_{\mathfrak p}$ é formalmente suave sobre $B_{\mathfrak r}$ e que $B_{\mathfrak r}$ é formalmente suave sobre $k$ (para as topologias pré-ádicas) (\textbf{0}, 19.3.4 e 19.3.5); portanto, $A_{\mathfrak p}$ é formalmente suave sobre $k$ para a sua topologia pré-ádica e, consequentemente, geometricamente regular sobre $k$ (\textbf{0}, 22.5.8).
+
+Provemos finalmente (i). Seja $k'$ uma extensão algebricamente fechada de $k$, e consideremos a $k'$-álgebra semilocal $A'=A\widehat{\otimes}_k k'$. Se se considerar $A$ como $B$-módulo de tipo finito mediante o homomorfismo $u$, pode-se escrever, salvo isomorfismo canônico, $A'=A\otimes_B(B\widehat{\otimes}_k k')$ ((7.5.7.1), cujo enunciado recorda que não é necessário supor que o corpo residual de $B$ seja uma extensão finita de $k$). Ponhamos $B'=B\widehat{\otimes}_k k'$, que se identifica canonicamente com a álgebra de séries formais $k'[[T_1,\ldots,T_n]]$. Visto que o morfismo $\Spec(A)\to\Spec(B)$ é finito e étale no ponto $\mathfrak p$, o morfismo $\Spec(A')\to\Spec(B')$ é finito e étale em todo ponto $\mathfrak p'$ sobre $\mathfrak p$ (17.3.3); além disso, $A'$ é soma direta de anéis locais $A'_i$ de dimensão $n$ ($1\leq i\leq r$) (18.11.4) e $\mathfrak p'$ se identifica com um ideal primo $\mathfrak p'_i$ de um dos $A'_i$. O mesmo raciocínio que acima prova então que $(A'_i)_{\mathfrak p'_i}$ é geometricamente regular sobre $k'$, e como $k'$ é perfeito, resulta de (18.11.3) que $(\hat{\Omega}^1_{A'_i/k'})_{\mathfrak p'_i}$ é um $(A'_i)_{\mathfrak p'_i}$-módulo livre de tipo finito. Mas como $(\hat{\Omega}^1_{A'_i/k'})_{\mathfrak p'_i}$ é isomorfo a $(\hat{\Omega}^1_{A/k})_{\mathfrak p}\otimes_{A_{\mathfrak p}}(A'_i)_{\mathfrak p'_i}$ (18.11.4) e $(A'_i)_{\mathfrak p'_i}$ é um $A_{\mathfrak p}$-módulo fielmente plano, vê-se que $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ é um $A_{\mathfrak p}$-módulo \emph{livre} de tipo finito (2.5.2);
+\oldpage[IV-4]{178}
+além disso, em virtude de (18.11.5.1) e da hipótese $\dim(A/\mathfrak q)=n$, conclui-se que $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ é um $A_{\mathfrak p}$-módulo livre \emph{de posto $n$}. C.Q.D.
+
+\begin{theorem}[18.11.10]
+\label{IV.18.11.10}
+Sejam $k$ um corpo de expoente característico $p$, $A$ uma $k$-álgebra local noetheriana completa, cujo corpo residual é uma extensão finita de $k$, e $\mathfrak p$ um ideal primo de $A$ distinto do ideal maximal. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] Para toda extensão $k'$ de $k$ e todo ideal primo $\mathfrak p'$ de $A'=A\widehat{\otimes}_k k'$ sobre $\mathfrak p$, $A'_{\mathfrak p'}$ é um anel regular.
+  \item[\textup{a$'$)}] Existe uma extensão \textup{perfeita} $k'$ de $k$ e um ideal primo $\mathfrak p'$ de $A'=A\widehat{\otimes}_k k'$ sobre $\mathfrak p$, tais que $A'_{\mathfrak p'}$ seja regular.
+  \item[\textup{b)}] Seja $n$ a maior das dimensões das componentes irredutíveis de $\Spec(A)$ às quais pertence $\mathfrak p$; então $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ é um $A_{\mathfrak p}$-módulo livre de posto $n$.
+\end{enumerate}
+
+Suponhamos além disso que $n=\dim(A)$ \textup{(o que ocorre se $A$ é \emph{equidimensional})}; então as condições anteriores são também equivalentes a:
+\begin{enumerate}
+  \item[\textup{c)}] Existe um $k$-homomorfismo local $u:B\to A$, onde $B=k[[T_1,\ldots,T_n]]$, que torna $A$ uma $B$-álgebra finita, e tal que o morfismo correspondente $\Spec(A)\to\Spec(B)$ seja étale no ponto $\mathfrak p$.
+\end{enumerate}
+
+Cada uma das condições \textup{a), a$'$), b)} implica a seguinte:
+\begin{enumerate}
+  \item[\textup{d)}] O anel $A_{\mathfrak p}$ é geometricamente regular sobre $k$.
+\end{enumerate}
+
+Se, além disso, $[k:k^p]<+\infty$, a condição \textup{d)} é equivalente a \textup{a), a$'$)} e \textup{b)}.
+\end{theorem}
+
+O fato de que \emph{d)} implique \emph{b)} quando $[k:k^p]<+\infty$ não é outro senão (18.11.3). É claro que \emph{a)} implica trivialmente \emph{a$'$)}; mostremos que \emph{c)} implica \emph{a)} quando $\dim(A)=n$. Com as notações de \emph{a)}, tem-se então
+$A'=A\otimes_B B'$, onde $B'=B\widehat{\otimes}_k k'=k'[[T_1,\ldots,T_n]]$
+(7.5.7.1). O morfismo $\Spec(A')\to\Spec(B')$ é então finito e étale no ponto $\mathfrak p'$, e o raciocínio que prova (18.11.9, (iii)) mostra que $A'_{\mathfrak p'}$ é regular.
+
+O fato de que \emph{b)} implique \emph{c)} quando $\dim(A)=n$ resulta de (18.11.9). Mostremos que \emph{a$'$)} implica \emph{b) quando} $\dim(A)=n$. Sabe-se que $A'$ é um $A$-módulo plano (18.11.4) e $\dim(A')=\dim(A)=n$; de (2.3.4) e (6.1.1) resulta que existe um ideal primo mínimo $\mathfrak q'$ de $A'$ contido em $\mathfrak p'$, acima de $\mathfrak q$, tal que $\dim(A'/\mathfrak q')=\dim(A/\mathfrak q)=n$. Por outro lado, resulta de (18.11.4) que
+$(\hat{\Omega}^1_{A'/k'})_{\mathfrak p'}=(\hat{\Omega}^1_{A/k})_{\mathfrak p}\otimes_{A_{\mathfrak p}}A'_{\mathfrak p'}$;
+como $k'$ é perfeito, a hipótese de que $A'_{\mathfrak p'}$ é regular implica que ele é \emph{geometricamente regular} sobre $k'$ (6.7.7). Visto que $k'^p=k'$, pode-se aplicar a $A'$ e $\mathfrak p'$ o fato de que \emph{d)} implica \emph{b)}; portanto $(\hat{\Omega}^1_{A'/k'})_{\mathfrak p'}$ é um $A'_{\mathfrak p'}$-módulo livre de posto $n$; pela planicidade fiel (18.11.4 e 2.5.2), conclui-se que $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ é um $A_{\mathfrak p}$-módulo livre de posto $n$.
+
+Isto demonstra a equivalência de \emph{a)}, \emph{a$'$)}, \emph{b)} e \emph{c)} quando $\dim(A)=n$. Falta provar que \emph{a)}, \emph{a$'$)} e \emph{b)} continuam sendo equivalentes no caso geral. Seja $\mathfrak J$ o ideal de $A$, núcleo do homomorfismo canônico $A\to A_{\mathfrak p}$, e ponhamos $A_1=A/\mathfrak J$; necessariamente $\mathfrak J\subset\mathfrak p$, e, se se puser $\mathfrak p_1=\mathfrak p/\mathfrak J$, o homomorfismo canônico $A_{\mathfrak p}\to(A_1)_{\mathfrak p_1}$ é \emph{bijetivo}; conclui-se (\textbf{I}, 6.5.4) que a inclusão canônica $\Spec(A_1)\to\Spec(A)$ é um \emph{isomorfismo local} no ponto $\mathfrak p_1$, e tem-se $\mathfrak J_{\mathfrak p}=0$. Como em (18.11.3), obtém-se a sequência exata
+\[
+  \mathfrak J/\mathfrak J^2\longrightarrow(\hat{\Omega}^1_{A/k})\otimes_A A_1\longrightarrow\hat{\Omega}^1_{A_1/k}\longrightarrow0
+\]
+\oldpage[IV-4]{179}
+e, ao localizar em $\mathfrak p$, obtém-se um isomorfismo $(\hat{\Omega}^1_{A/k})_{\mathfrak p}\xrightarrow{\sim}(\hat{\Omega}^1_{A_1/k})_{\mathfrak p_1}$.
+Isto demonstra que a condição \emph{b)} para o anel $A$ e o ideal $\mathfrak p$ é \emph{equivalente} à condição \emph{b)} para o anel $A_1$ e o ideal $\mathfrak p_1$. Por outro lado, com as notações de \emph{a)}, tem-se $A'_1=A_1\widehat{\otimes}_k k'=A'/\mathfrak JA'$ salvo isomorfismo ((7.5.7.1), onde a hipótese sobre o corpo residual de $B$ é supérflua); se $\mathfrak p'$ é um ideal primo de $A'$ sobre $\mathfrak p$, todo elemento de $\mathfrak JA'$ anula um elemento de $A'\setmin\mathfrak p'$, logo $\mathfrak JA'\subset\mathfrak p'$, e, se se puser $\mathfrak p'_1=\mathfrak p'/\mathfrak JA'$, $\mathfrak p'_1$ está sobre $\mathfrak p_1$ e $(A'_1)_{\mathfrak p'_1}$ identifica-se canonicamente com $A'_{\mathfrak p'}$; isso mostra, pois, que a condição \emph{a)} (resp. \emph{a$'$)}) para o anel $A$ e o ideal $\mathfrak p$ é \emph{equivalente} à condição \emph{a)} (resp. \emph{a$'$)}) para o anel $A_1$ e o ideal $\mathfrak p_1$. Ora, todos os ideais primos mínimos de $A$ contidos em $\mathfrak p$ contêm $\mathfrak J$, visto que $\Spec(A_1)\to\Spec(A)$ é um isomorfismo local no ponto $\mathfrak p_1$; por outro lado, os ideais de $\operatorname{Ass}_A(A/\mathfrak J)$ são os ideais de $\operatorname{Ass}(A)$ que estão contidos em $\mathfrak p$ (Bourbaki, \emph{Alg. comm.}, cap. IV, \textsection~1, n\textsuperscript{o}~2, prop. 6); portanto, os ideais primos mínimos de $A_1$ estão todos contidos em $\mathfrak p_1$, e consequentemente $\dim(A_1)=n$. Basta então aplicar a $A_1$ e a $\mathfrak p_1$ o que foi demonstrado acima.
+
+\begin{remarks}[18.11.11]
+\label{IV.18.11.11}
+\begin{enumerate}
+  \item[(i)] A equivalência das condições \emph{d)} e \emph{b)} em (18.11.10) já não é válida se não se supuser $[k:k^p]<+\infty$. Com efeito, no exemplo de (\textbf{0}, 22.7.7, (ii)), o anel $B=A/\mathfrak q$ é íntegro e de dimensão 1; por outro lado, a sequência
+  \[
+    (\mathfrak q/\mathfrak q^2)\otimes_A L\xrightarrow{j}\hat{\Omega}^1_{A/k}\otimes_A L\longrightarrow\hat{\Omega}^1_{B/k}\otimes_B L\longrightarrow0
+  \]
+  é exata (mesma demonstração que em (18.11.3)), e sabe-se que \emph{$j$ não é injetivo}, logo $j=0$, pois $(\mathfrak q/\mathfrak q^2)\otimes_A L$ tem posto 1. Conclui-se que $\operatorname{rg}_L(\hat{\Omega}^1_{B/k}\otimes_B L)=2$. Como $B_{\mathfrak p}$ é uma $k$-álgebra geometricamente regular, vê-se que aqui a condição \emph{d)} não implica \emph{b)}.
+  \item[(ii)] Com as notações de (18.11.10), suponhamos que $n=\dim(A)$ e seja $(x_i)_{1\leq i\leq n}$ um sistema de parâmetros de $A$ cujos elementos não pertencem a $\mathfrak p$; disso deduz-se um $k$-homomorfismo local $u:B\to A$ tal que $u(T_i)=x_i$ para $1\leq i\leq n$, que torna $A$ uma $B$-álgebra finita. Para que o morfismo correspondente $\Spec(A)\to\Spec(B)$ seja \emph{étale} no ponto $\mathfrak p$, é necessário e suficiente que as imagens dos $d_Ax_i$ em $(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ formem um \emph{sistema de geradores} deste $A_{\mathfrak p}$-módulo. Com efeito, na demonstração de (18.11.5) viu-se que, se o morfismo $\Spec(A)\to\Spec(B)$ é não ramificado no ponto $\mathfrak p$, o homomorfismo canônico $(\hat{\Omega}^1_{B/k}\otimes_B A)_{\mathfrak p}\to(\hat{\Omega}^1_{A/k})_{\mathfrak p}$ é sobrejetivo e as imagens dos elementos $d_BT_i\otimes1$, que geram $(\hat{\Omega}^1_{B/k})\otimes_B A$, são os $d_Ax_i$; daí a \emph{necessidade} da condição. Reciprocamente, o mesmo raciocínio mostra que, se esta condição é satisfeita, o morfismo $\Spec(A)\to\Spec(B)$ é não ramificado em $\mathfrak p$, e o raciocínio de (18.11.9) prova de fato que este morfismo é \emph{étale} em $\mathfrak p$.
+\end{enumerate}
+\end{remarks}
+
+\begin{corollary}[18.11.12]
+\label{IV.18.11.12}
+Sejam $k$ um corpo de expoente característico $p$ tal que $[k:k^p]<+\infty$, $A$ uma $k$-álgebra local noetheriana completa e íntegra, que não é um corpo e cujo corpo residual é uma extensão finita de $k$. Existe então uma extensão finita radicial $k'$ de $k$ tal que, pondo $A'=A\otimes_k k'$, a $k'$-álgebra $A'_{\mathrm{red}}$ e o ideal primo $0$ desta álgebra satisfazem as condições equivalentes \textup{a), a$'$), b), c)} e \textup{d)} de \textup{(18.11.10)}. Em particular, se $n=\dim(A)=\dim(A')$,
+\oldpage[IV-4]{180}
+existe um $k'$-homomorfismo local $B'=k'[[T_1,\ldots,T_n]]\to A'_{\mathrm{red}}$ que torna $A'_{\mathrm{red}}$ uma $B'$-álgebra finita, e tal que o corpo de frações $K'$ de $A'_{\mathrm{red}}$ seja uma extensão finita \textup{separável} do corpo de frações $k'((T_1,\ldots,T_n))$ de $B'$.
+\end{corollary}
+
+Como o morfismo $\Spec(A')\to\Spec(A)$ é radicial e finito, $A'$ é um anel local completo e seu nilradical é o único ideal primo sobre o ideal $0$ de $A$; por planicidade, $A'$ identifica-se com um subanel de $K\otimes_k k'$, que é também o anel total de frações de $A'$; portanto $K'=(K\otimes_k k')_{\mathrm{red}}$. Deve-se provar, levando em conta a equivalência \emph{d)}$\Leftrightarrow$\emph{c)} de (18.11.10), que existe uma extensão finita radicial $k'$ de $k$ tal que $(K\otimes_k k')_{\mathrm{red}}$ seja uma extensão \emph{separável} de $k'$ (6.7.6). Ora, sabe-se (\textbf{0}, 19.8.9) que, sob as hipóteses dadas, existe uma $k$-subálgebra $C=k[[T_1,\ldots,T_m]]$ de $A$ tal que $A$ seja uma $C$-álgebra finita; portanto $K$ é uma extensão \emph{finita} do corpo de frações $K_1=k((T_1,\ldots,T_m))$ de $C$, que é \emph{separável} sobre $k$ (\textbf{0}, 21.9.6.4). Se $p$ é o expoente característico de $k$, pode-se então escrever $K\otimes_k k^{p^{-\infty}}=K\otimes_{K_1}(K_1\otimes_k k^{p^{-\infty}})$ e $K_1\otimes_k k^{p^{-\infty}}$ é um \emph{corpo}, extensão radicial de $K_1$; conclui-se que $K\otimes_k k^{p^{-\infty}}$ é uma álgebra finita sobre o corpo $K_1\otimes_k k^{p^{-\infty}}$, e portanto um anel \emph{artiniano}. A conclusão resulta, pois, do lema mais geral seguinte:
+
+\begin{lemma}[18.11.12.1]
+\label{IV.18.11.12.1}
+Sejam $k$ um corpo de característica $p>0$ e $K$ uma extensão de $k$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] O anel $K\otimes_k k^{p^{-\infty}}$ é artiniano.
+  \item[\textup{b)}] Existe uma extensão $k'$ de $k$ de tipo finito tal que $(K\otimes_k k')_{\mathrm{red}}$ seja uma $k'$-álgebra separável.
+  \item[\textup{c)}] Existe uma extensão finita radicial $k'$ de $k$ tal que $(K\otimes_k k')_{\mathrm{red}}$ seja uma extensão separável de $k'$.
+\end{enumerate}
+\end{lemma}
+
+Mostremos primeiro que \emph{c)} implica \emph{a)}. O anel $A=K\otimes_k k'$ é então um anel artiniano local, e, se $\mathfrak N$ é seu nilradical, o corpo residual $L=A/\mathfrak N$ é separável sobre $k'$; por conseguinte $L\otimes_{k'}k^{p^{-\infty}}$ é um corpo, e, como é igual a $(A\otimes_{k'}k^{p^{-\infty}})/(\mathfrak N\otimes_{k'}k^{p^{-\infty}})$, vê-se que $\mathfrak N\otimes_{k'}k^{p^{-\infty}}$ é o nilradical de $A\otimes_{k'}k^{p^{-\infty}}=K\otimes_k k^{p^{-\infty}}$; como $\mathfrak N$ é um ideal de tipo finito, o nilradical de $K\otimes_k k^{p^{-\infty}}$ é, pois, de tipo finito, o que implica que o anel $K\otimes_k k^{p^{-\infty}}$ é artiniano.
+
+Reciprocamente, provemos que \emph{a)} implica \emph{c)}. Seja $\mathfrak R$ o nilradical do anel local artiniano $B=K\otimes_k k^{p^{-\infty}}$, que, por hipótese, é gerado por um número finito de elementos da forma $y_i=\sum_j x_{ij}\otimes\xi_{ij}$, em que $x_{ij}\in K$, $\xi_{ij}\in k^{p^{-\infty}}$. Sejam $k'$ a extensão finita radicial de $k$ gerada pelos $\xi_{ij}$, e $\mathfrak R_0$ o ideal de $B_0=K\otimes_k k'$ gerado pelos $y_i$; é claro que os $y_i$ são nilpotentes em $B_0$; por outro lado, $\mathfrak R_0\otimes_{k'}k^{p^{-\infty}}=\mathfrak R$, e portanto $\mathfrak R\cap B_0=\mathfrak R_0$; $\mathfrak R_0$ contém o nilradical de $B_0$, logo é igual a ele. Como $B/\mathfrak R=(B_0/\mathfrak R_0)\otimes_{k'}k^{p^{-\infty}}$ é reduzido, conclui-se que $B_0/\mathfrak R_0=(K\otimes_k k')_{\mathrm{red}}$ é separável sobre $k$ (4.6.1).
+
+É claro que \emph{c)} implica \emph{b)}. Reciprocamente, suponhamos que \emph{b)} se verifique, e observemos que existe uma extensão separável $k_1$ de $k$ tal que $k'$ seja uma extensão finita radicial de $k_1$; ponhamos $K_1=K\otimes_k k_1$, que é um corpo. Aplicando a equivalência de \emph{a)} e \emph{c)} à extensão $K_1$ de $k_1$, vê-se que $K_1\otimes_{k_1}k_1^{p^{-\infty}}$ é um anel artiniano; mas este anel é igual
+\oldpage[IV-4]{181}
+a $K\otimes_k k_1^{p^{-\infty}}=(K\otimes_k k^{p^{-\infty}})\otimes_{k^{p^{-\infty}}}k_1^{p^{-\infty}}$, portanto $K\otimes_k k^{p^{-\infty}}$ também é artiniano (Bourbaki, \emph{Alg. comm.}, cap. I, \textsection~3, n\textsuperscript{o}~5, cor. da prop. 8); assim provou-se que \emph{b)} implica \emph{a)}, o que termina a demonstração de (18.11.12.1) e de (18.11.12).
+

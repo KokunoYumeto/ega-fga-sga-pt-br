@@ -1,0 +1,98 @@
+\subsection{Morfismos formalmente suaves, morfismos formalmente não ramificados, morfismos formalmente étale.}
+\EGAReaderTarget{ega4.c04.subsec.17-1}{subsection:IV.17.1}
+
+\begin{definition}[17.1.1]
+\EGAReaderTarget{ega4.c04.def.17-1-1}{IV.17.1.1}
+Seja $f:X\to Y$ um morfismo de pré-esquemas. Diz-se que $f$ é \emph{formalmente suave} \textup{(resp.}\ \emph{formalmente não ramificado} ou \emph{formalmente nítido}, \textup{resp.}\ \emph{formalmente étale}\textup{)} se, para todo \emph{esquema afim} $Y'$, todo subesquema fechado $Y'_0$ de $Y'$ definido por um ideal nilpotente $\sh{J}$ de $\sh{O}_{Y'}$, e todo morfismo $Y'\to Y$, a aplicação
+\[
+\label{IV.17.1.1.1}
+  \Hom_Y(Y',X)\longrightarrow\Hom_Y(Y'_0,X)
+  \tag{17.1.1.1}
+\]
+deduzida da injeção canônica $Y'_0\to Y'$, é sobrejetiva \textup{(resp.}\ injetiva, \textup{resp.}\ bijetiva\textup{)}.
+\end{definition}
+
+Diz-se também, então, que $X$ é \emph{formalmente suave} (resp. \emph{formalmente não ramificado} ou \emph{formalmente nítido}, resp. \emph{formalmente étale}) \emph{sobre} $Y$.
+
+É claro que dizer que $f$ é formalmente étale significa que ele é \emph{ao mesmo tempo} formalmente suave e formalmente não ramificado.
+
+\begin{remarks}[17.1.2]
+\label{IV.17.1.2}
+\begin{enumerate}
+  \item[(i)] Suponhamos que $Y=\Spec(A)$ e $X=\Spec(B)$ sejam afins, de modo que $f$ provenha de um homomorfismo de anéis $\varphi:A\to B$. Em virtude de (\textbf{0}, 19.3.1 e \textbf{0}, 19.10.1), dizer que $f$ é formalmente suave (resp. formalmente não ramificado, resp. formalmente étale) significa que $\varphi$ faz de $B$ uma $A$-\emph{álgebra formalmente suave} (resp. \emph{formalmente não ramificada}, resp. \emph{formalmente étale}) para as topologias \emph{discretas} sobre $A$ e $B$.
+  \item[(ii)] Para verificar que $f$ é formalmente suave (resp. formalmente não ramificado, resp. formalmente étale), pode-se, na definição (17.1.1), restringir ao caso em que $\sh{J}^2=0$. Com efeito, se $f$ satisfaz a condição correspondente da definição (17.1.1) nesse caso particular, e se se tem $\sh{J}^n=0$, considera-se o subesquema fechado $Y'_j$ de $Y'$ definido pelo ideal $\sh{J}^{j+1}$ para $0\leq j\leq n\setmin 1$, de modo que $Y'_j$ seja um subesquema fechado de $Y'_{j+1}$ definido por um ideal de quadrado zero; a hipótese implica que cada uma das aplicações
+  \[
+    \Hom_Y(Y'_{j+1},X)\longrightarrow\Hom_Y(Y'_j,X)\qquad(0\leq j\leq n\setmin 1)
+  \]
+  \oldpage[IV-4]{57}
+  é sobrejetiva (resp. injetiva, resp. bijetiva); por composição, conclui-se que o mesmo vale para (17.1.1.1).
+  \item[(iii)] Observe-se que as propriedades do morfismo $f$ definidas em (17.1.1) são propriedades do \emph{funtor representável} ($\mathbf{0}_{\mathrm{III}}$, 8.1.8)
+  \[
+    Y'\leadsto\Hom_Y(Y',X)
+  \]
+  da categoria dos $Y$-pré-esquemas para a categoria dos conjuntos; elas continuam a fazer sentido para \emph{qualquer} funtor contravariante com as mesmas categorias de partida e de chegada, representável ou não.
+  \item[(iv)] Suponhamos que o morfismo $f$ seja formalmente não ramificado (resp. formalmente étale); consideremos um $Y$-pré-esquema \emph{qualquer} $Z$ e um subpré-esquema fechado $Z_0$ de $Z$ definido por um ideal \emph{localmente nilpotente} $\sh{J}$ de $\sh{O}_Z$. Então a aplicação
+  \[
+  \label{IV.17.1.2.1}
+    \Hom_Y(Z,X)\longrightarrow\Hom_Y(Z_0,X)
+    \tag{17.1.2.1}
+  \]
+  deduzida da injeção canônica $Z_0\to Z$, continua sendo injetiva (resp. bijetiva). Com efeito, seja $(U_\alpha)$ uma cobertura aberta afim de $Z$ tal que os ideais $\sh{J}|U_\alpha$ sejam nilpotentes e, para todo $\alpha$, seja $U^0_\alpha$ a imagem inversa de $U_\alpha$ em $Z_0$, que é o subesquema fechado de $U_\alpha$ definido por $\sh{J}|U_\alpha$. Seja $f_0:Z_0\to X$ um $Y$-morfismo; por hipótese, para todo $\alpha$, existe no máximo um (resp. um e somente um) $Y$-morfismo $f_\alpha:U_\alpha\to X$ cuja restrição a $U^0_\alpha$ seja igual a $f_0|U^0_\alpha$. Conclui-se imediatamente que, se $f_\alpha$ e $f_\beta$ estiverem definidos, então, para todo aberto afim $V\subset U_\alpha\cap U_\beta$, tem-se $f_\alpha|V=f_\beta|V$, pois as restrições desses morfismos à imagem inversa $V_0$ de $V$ em $Z_0$ coincidem. Portanto, existe no máximo um (resp. um e somente um) $Y$-morfismo $f:Z\to X$ cuja restrição a $Z_0$ coincide com $f_0$.
+\end{enumerate}
+\end{remarks}
+
+\begin{proposition}[17.1.3]
+\label{IV.17.1.3}
+\begin{enumerate}
+  \item[\textup{(i)}] Um monomorfismo de pré-esquemas é formalmente não ramificado; uma imersão aberta é formalmente étale.
+  \item[\textup{(ii)}] A composição de dois morfismos formalmente suaves \textup{(resp.}\ formalmente não ramificados, \textup{resp.}\ formalmente étale\textup{)} é formalmente suave \textup{(resp.}\ formalmente não ramificada, \textup{resp.}\ formalmente étale\textup{)}.
+  \item[\textup{(iii)}] Se $f:X\to Y$ é um $S$-morfismo formalmente suave \textup{(resp.}\ formalmente não ramificado, \textup{resp.}\ formalmente étale\textup{)}, o mesmo vale para $f_{(S')}:X_{(S')}\to Y_{(S')}$ para toda mudança $S'\to S$ do pré-esquema de base.
+  \item[\textup{(iv)}] Se $f:X\to X'$ e $g:Y\to Y'$ são dois $S$-morfismos formalmente suaves \textup{(resp.}\ formalmente não ramificados, \textup{resp.}\ formalmente étale\textup{)}, o mesmo vale para $f\times_S g:X\times_S Y\to X'\times_S Y'$.
+  \item[\textup{(v)}] Sejam $f:X\to Y$, $g:Y\to Z$ dois morfismos; se $g\circ f$ é formalmente não ramificado, o mesmo vale para $f$.
+  \item[\textup{(vi)}] Se $f:X\to Y$ é um morfismo formalmente não ramificado, o mesmo vale para $f_{\mathrm{red}}:X_{\mathrm{red}}\to Y_{\mathrm{red}}$.
+\end{enumerate}
+\end{proposition}
+
+Em virtude de (\textbf{I}, 5.5.12), basta demonstrar (i), (ii) e (iii). As duas afirmações de (i) são triviais. Para demonstrar (ii), consideremos dois morfismos $f:X\to Y$, $g:Y\to Z$, um esquema afim $Z'$, um subesquema fechado $Z'_0$ de $Z'$ definido por um ideal nilpotente e um morfismo $Z'\to Z$. Suponhamos que $f$ e $g$ sejam formalmente suaves, e consideremos um
+
+$Z$-mor%
+\oldpage[IV-4]{58}
+fismo $u_0:Z'_0\to X$; a hipótese sobre $g$ implica que existe um $Z$-morfismo $v:Z'\to Y$ tal que $f\circ u_0=v\circ j$ (onde $j:Z'_0\to Z'$ é a injeção canônica); a hipótese sobre $f$ implica então que existe um morfismo $u:Z'\to X$ tal que $f\circ u=v$ e $u\circ j=u_0$; portanto, $(g\circ f)\circ u$ é igual ao morfismo dado $Z'\to Z$ e $u\circ j=u_0$, o que demonstra que $g\circ f$ é formalmente suave; raciocina-se da mesma maneira quando se supõe que $f$ e $g$ sejam formalmente não ramificados.
+
+Por fim, para demonstrar (iii), ponhamos $X'=X_{(S')}$, $Y'=Y_{(S')}$, $f'=f_{(S')}$; consideremos um esquema afim $Y''$, um subesquema fechado $Y''_0$ de $Y''$ definido por um ideal nilpotente e um morfismo $g:Y''\to Y'$ que faz de $Y''$ um $Y'$-pré-esquema; sabe-se então, por (\textbf{I}, 3.3.8), que $\Hom_{Y'}(Y'',X')$ se identifica canonicamente com $\Hom_Y(Y'',X)$ e $\Hom_{Y'}(Y''_0,X')$ com $\Hom_Y(Y''_0,X)$, e a conclusão resulta então imediatamente da definição (17.1.1).
+
+Observe-se que uma \emph{imersão fechada} não é necessariamente um morfismo formalmente suave.
+
+\begin{proposition}[17.1.4]
+\label{IV.17.1.4}
+Sejam $f:X\to Y$, $g:Y\to Z$ dois morfismos, e suponhamos que $g$ seja formalmente não ramificado. Então, se $g\circ f$ é formalmente suave \textup{(resp.}\ formalmente étale\textup{)}, o mesmo vale para $f$.
+\end{proposition}
+
+Com efeito, sejam $Y'$ um esquema afim, $Y'_0$ um subesquema fechado de $Y'$ definido por um ideal nilpotente, $h:Y'\to Y$ um morfismo, $j:Y'_0\to Y'$ a injeção canônica, $u_0:Y'_0\to X$ um $Y$-morfismo, de modo que $f\circ u_0=h\circ j$. Suponhamos que $g\circ f$ seja formalmente suave; então existe um morfismo $u:Y'\to X$ tal que $u\circ j=u_0$ e $(g\circ f)\circ u=g\circ h$. Mas essas relações implicam que $f\circ u$ e $h$ são dois $Z$-morfismos de $Y'$ em $Y$ tais que $(f\circ u)\circ j=h\circ j$; em virtude da hipótese de que $g$ é formalmente não ramificado, deduz-se que $f\circ u=h$, isto é, $u$ é um $Y$-morfismo; portanto, $f$ é formalmente suave. Levando em conta (17.1.3, (v)), isto demonstra a proposição.
+
+\begin{corollary}[17.1.5]
+\label{IV.17.1.5}
+Suponhamos que $g$ seja formalmente étale; então, para que $g\circ f$ seja formalmente suave \textup{(resp.}\ formalmente não ramificado, \textup{resp.}\ formalmente étale\textup{)}, é necessário e suficiente que $f$ o seja.
+\end{corollary}
+
+Isto resulta de (17.1.4) e de (17.1.3, (ii) e (v)).
+
+\begin{proposition}[17.1.6]
+\label{IV.17.1.6}
+Seja $f:X\to Y$ um morfismo de pré-esquemas.
+\begin{enumerate}
+  \item[\textup{(i)}] Seja $(U_\alpha)$ uma cobertura aberta de $X$ e, para todo $\alpha$, seja $i_\alpha:U_\alpha\to X$ a injeção canônica. Para que $f$ seja formalmente suave \textup{(resp.}\ formalmente não ramificado, \textup{resp.}\ formalmente étale\textup{)}, é necessário e suficiente que cada um dos morfismos $f\circ i_\alpha$ o seja.
+  \item[\textup{(ii)}] Seja $(V_\lambda)$ uma cobertura aberta de $Y$. Para que $f$ seja formalmente suave \textup{(resp.}\ formalmente não ramificado, \textup{resp.}\ formalmente étale\textup{)}, é necessário e suficiente que cada uma das restrições $f^{-1}(V_\lambda)\to V_\lambda$ de $f$ o seja.
+\end{enumerate}
+\end{proposition}
+
+Observemos primeiro que (ii) decorre de (i): com efeito, se $j_\lambda:V_\lambda\to Y$ e $i_\lambda:f^{-1}(V_\lambda)\to X$ são as injeções canônicas, a restrição $f_\lambda:f^{-1}(V_\lambda)\to V_\lambda$ de $f$ é tal que $j_\lambda\circ f_\lambda=f\circ i_\lambda$; se $f$ é formalmente suave (resp. formalmente não ramificado), o mesmo vale para $f\circ i_\lambda$, pois $i_\lambda$ é formalmente étale (17.1.3); mas, como $j_\lambda$ é formalmente étale, isto implica que $f_\lambda$ é formalmente suave (resp. formalmente não ramificado) em virtude de (17.1.5). Reciprocamente, se todos os $f_\lambda$ são formalmente suaves (resp. formalmente não ramificados), o mesmo vale para os $j_\lambda\circ f_\lambda$ (17.1.3) e, portanto, também para $f$ em virtude de (i).
+
+\oldpage[IV-4]{59}
+Levando em conta que os $i_\alpha$ são formalmente étale, tudo se reduz, portanto, a demonstrar que, se os $f\circ i_\alpha$ são formalmente suaves (resp. formalmente não ramificados), o mesmo vale para $f$.
+
+Sejam, portanto, $Y'$ um esquema afim, $Y'_0$ um subesquema fechado de $Y'$ definido por um ideal nilpotente $\sh{J}$, que se pode supor tal que $\sh{J}^2=0$ (17.1.2, (ii)), e, por fim, seja $g:Y'\to Y$ um morfismo. Suponhamos dado um $Y$-morfismo $u_0:Y'_0\to X$; designemos por $W_\alpha$ (resp. $W^0_\alpha$) o pré-esquema induzido por $Y'$ (resp. $Y'_0$) no aberto $u_0^{-1}(U_\alpha)$ (lembre-se de que $Y'$ e $Y'_0$ têm \emph{o mesmo espaço topológico subjacente}). Suponhamos primeiro que os $f\circ i_\alpha$ sejam \emph{formalmente não ramificados}, e demonstremos que, se $u'$ e $u''$ são dois $Y$-morfismos de $Y'$ em $X$ cujas restrições a $Y'_0$ coincidem, então se tem $u'=u''$. Com efeito, levando em conta (17.1.2, (iv)), a hipótese de que os $f\circ i_\alpha$ são não ramificados implica que, para todo $\alpha$, se tem $u'|W_\alpha=u''|W_\alpha$, pois as restrições desses dois $Y$-morfismos a $W^0_\alpha$ coincidem. Daí decorre a conclusão neste caso.
+
+Suponhamos agora que todos os $f\circ i_\alpha$ sejam \emph{formalmente suaves} e demonstremos que existe um $Y$-morfismo $u:Y'\to X$ que admita $u_0$ como restrição a $Y'_0$. Ora, como $Y'$ é um \emph{esquema afim}, pode-se aplicar (16.5.17), cujas hipóteses são satisfeitas e cuja conclusão demonstra precisamente a existência de $u$.
+
+Pode-se, portanto, dizer que as noções introduzidas em (17.1.1) são \emph{locais} sobre $X$ e sobre $Y$, o que permite sempre, em virtude de (17.1.2, (i)), reduzir ao estudo das \emph{álgebras} formalmente suaves (resp. formalmente não ramificadas, resp. formalmente étale).

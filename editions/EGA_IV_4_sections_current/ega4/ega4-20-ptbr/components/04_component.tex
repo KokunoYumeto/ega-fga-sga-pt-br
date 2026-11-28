@@ -1,0 +1,279 @@
+\subsection{Composição dos pseudomorfismos}
+\EGAReaderTarget{ega4.c04.subsec.20-3}{IV.20.3}
+
+\begin{env}[20.3.1]
+\EGAReaderTarget{ega4.c04.statement.20-3-1}{IV.20.3.1}
+Sejam $X$, $Y$, $Z$ três pré-esquemas, $\omega$ um pseudomorfismo de $X$ em $Y$ e $f:Y\to Z$ um \emph{morfismo}.
+É claro que, se $U'$, $U''$ são dois abertos esquematicamente densos em $X$, e $u':U'\to Y$, $u'':U''\to Y$ são dois morfismos da classe $\omega$, os morfismos $f\circ u'$ e $f\circ u''$ são equivalentes (para a relação definida em \sref{IV.20.2.1}); portanto, para todos os morfismos $u$ da classe $\omega$, os morfismos $f\circ u$ pertencem a uma mesma classe de equivalência, que se denota por $f\circ\omega$ e chama-se de pseudomorfismo de $X$ em $Z$ \emph{composto} de $f$ e de $\omega$.
+Tem-se $\operatorname{dom}(f\circ\omega)=\operatorname{dom}(\omega)$.
+Se $g:Z\to T$ é um morfismo, é claro que $g\circ(f\circ\omega)=(g\circ f)\circ\omega$.
+\end{env}
+
+\begin{env}[20.3.2]
+\EGAReaderTarget{ega4.c04.statement.20-3-2}{IV.20.3.2}
+Suponhamos agora dado um pseudo-$S$-morfismo $\omega$ de $X$ em $Y$, em que $Y$ é \emph{separado sobre $S$}, de modo que existe um $S$-morfismo $u:\operatorname{dom}_S(\omega)\to Y$ da classe $\omega$ \sref{IV.20.2.4}.
+Seja $f:X'\to X$ um $S$-morfismo tal que o aberto $V'=f^{-1}(\operatorname{dom}_S(\omega))$ seja \emph{esquematicamente denso em} $X'$; diz-se então que a classe (para a relação de equivalência de \sref{IV.20.2.1}) do $S$-morfismo $u\circ(f|V')$\footnote{O texto francês impresso traz $f|U'$, mas o aberto introduzido nesta mesma frase é $V'=f^{-1}(\operatorname{dom}_S(\omega))$; o testemunho inglês mantido restitui $f|V'$.} (classe que está definida em virtude da hipótese precedente) é o pseudo-$S$-morfismo \emph{composto} de $\omega$ e de $f$, e denota-se por $\omega\circ f$; é claro que se tem
+\[
+\label{IV.20.3.2.1}
+  f^{-1}(\operatorname{dom}_S(\omega))\subset\operatorname{dom}_S(\omega\circ f).
+  \tag{20.3.2.1}
+\]
+
+Para $f:X'\to X$ dado, denota-se por $\operatorname{Ps.hom}_S(X,Y)^f$ o conjunto dos pseudo-$S$-morfismos $\omega$ de $X$ em $Y$ que satisfazem a condição precedente.
+Se $\omega$ é tal pseudo-$S$-morfismo, é claro que, para todo aberto $V$ de $X$,
+\[
+  f^{-1}(\operatorname{dom}_S(\omega|V))=f^{-1}(V\cap\operatorname{dom}_S(\omega))=f^{-1}(V)\cap f^{-1}(\operatorname{dom}_S(\omega))
+\]
+é esquematicamente denso em $f^{-1}(V)$; portanto, se $f^V:f^{-1}(V)\to V$ é a restrição de $f$, o composto $(\omega|V)\circ f^V$ está definido e é igual a $(\omega\circ f)|f^{-1}(V)$.
+Define-se assim uma
+\oldpage[IV-4]{238}
+aplicação canônica de restrição $\operatorname{Ps.hom}_S(X,Y)^f\to\operatorname{Ps.hom}_S(V,Y)^{f^V}$, o que permite definir um \emph{pré-feixe} de conjuntos $V\leadsto\operatorname{Ps.hom}_S(V,Y)^{f^V}$ sobre $X$, subpré-feixe de $V\leadsto\operatorname{Ps.hom}_S(V,Y)$, e portanto um feixe de conjuntos associado, que se denota por $\mathscr{P}\!s.\mathit{hom}_S(X,Y)^f$.
+Além disso, para todo aberto $V$ de $X$, há uma aplicação $\omega\leadsto\omega\circ f^V$ de $\operatorname{Ps.hom}_S(V,Y)^{f^V}$ em $\operatorname{Ps.hom}_S(f^{-1}(V),Y)$, que define, portanto, um \emph{$f$-morfismo} de feixes de conjuntos
+\[
+  \mathscr{P}\!s.\mathit{hom}_S(X,Y)^f\to\mathscr{P}\!s.\mathit{hom}_S(X',Y).
+\]
+\end{env}
+
+\begin{env}[20.3.3]
+\label{IV.20.3.3}
+Seja agora $f':X''\to X'$ um $S$-morfismo tal que o aberto $f'^{-1}(f^{-1}(\operatorname{dom}_S(\omega)))$ seja esquematicamente denso em $X''$; então $\omega\circ(f\circ f')$ está definido e $u\circ f\circ f'$ pertence a esse pseudo-$S$-morfismo; além disso, em virtude de \sref{IV.20.3.2.1}, $f'^{-1}(\operatorname{dom}_S(\omega\circ f))$ é \emph{a fortiori} esquematicamente denso em $X''$, de modo que $(\omega\circ f)\circ f'$ também está definido e $u\circ f\circ f'$ pertence a esse pseudo-$S$-morfismo; portanto, $(\omega\circ f)\circ f'=\omega\circ(f\circ f')$.
+Por outro lado, para todo $S$-morfismo $g:Y\to Z$, tem-se $\operatorname{dom}_S(g\circ\omega)=\operatorname{dom}_S(\omega)$ \sref{IV.20.3.1}; portanto, $(g\circ\omega)\circ f$ está definido e $g\circ u\circ f$ pertence a esse pseudo-$S$-morfismo, o que mostra que $(g\circ\omega)\circ f=g\circ(\omega\circ f)$.
+\end{env}
+
+\begin{env}[20.3.4]
+\label{IV.20.3.4}
+O caso mais importante na definição \sref{IV.20.3.2} é aquele em que $\mathscr{P}\!s.\mathit{hom}_S(X,Y)^f=\mathscr{P}\!s.\mathit{hom}_S(X,Y)$: para isso, basta que, para todo aberto $U$ de $X$ e todo aberto $V$ esquematicamente denso em $U$, $f^{-1}(V)$ seja esquematicamente denso em $f^{-1}(U)$; quando isso ocorre, para \emph{todo} aberto $U$ de $X$ e \emph{todo} pseudo-$S$-morfismo $\omega:U\to Y$, pode-se definir o composto $\omega\circ f^U$, \emph{mesmo que $Y$ não seja separado sobre $S$}.
+Com efeito, se $u':U'\to Y$ e $u'':U''\to Y$ são dois morfismos da classe $\omega$, eles coincidem em um aberto $U_0$ esquematicamente denso em $U$; portanto, os morfismos compostos $f^{-1}(U')\to U'\xrightarrow{u'}Y$ e $f^{-1}(U'')\to U''\xrightarrow{u''}Y$ coincidem em $f^{-1}(U_0)$, que, por hipótese, é esquematicamente denso em $f^{-1}(U)$; pode-se, pois, definir $\omega\circ f^U$ como a classe de qualquer um dos morfismos $f^{-1}(U')\to U'\xrightarrow{u'}Y$, em que $u'$ pertence a $\omega$.
+\end{env}
+
+\begin{proposition}[20.3.5]
+\EGAReaderTarget{ega4.c04.prop.20-3-5}{IV.20.3.5}
+Sejam $X$, $X'$ dois pré-esquemas, e $f:X'\to X$ um morfismo.
+Então, em cada um dos três casos seguintes, para todo aberto $U$ de $X$ e todo aberto $V$ esquematicamente denso em $U$, $f^{-1}(V)$ é esquematicamente denso em $f^{-1}(U)$:
+\begin{enumerate}[label=\emph{(\roman*)}]
+  \item $f$ é plano e localmente de apresentação finita.
+  \item $f$ é plano e o espaço subjacente a $X$ é localmente noetheriano.
+  \item $X'$ é reduzido, o conjunto das componentes irredutíveis de $X$ é localmente finito, e toda componente irredutível de $X'$ domina uma componente irredutível de $X$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A afirmação~(i) resulta de \sref{IV.11.10.5}[(ii), \emph{b)}]; a afirmação~(ii) resulta de \sref{IV.11.10.5}[(ii), \emph{a)}], pois então todo aberto $V$ em $U$ é \emph{retrocompacto}, isto é, a inclusão canônica $j:V\to U$ é um morfismo quase-compacto.
+Finalmente, para provar~(iii), observemos que, como $X'$ é reduzido, basta mostrar que, para todo aberto $U$ de $X$ e todo aberto $V$ \emph{denso} em $U$, $f^{-1}(V)$ é \emph{denso} em $f^{-1}(U)$.
+Ora, para que $f^{-1}(V)$ seja denso em $f^{-1}(U)$, basta que $f^{-1}(V)$ contenha todos os pontos maximais de $X'$ que pertencem a $f^{-1}(U)$; a conclusão resulta, portanto, da hipótese de que a imagem por $f$ de todo ponto
+\oldpage[IV-4]{239}
+maximal de $X'$ pertencente a $f^{-1}(U)$ é um ponto maximal de $X$ pertencente a $U$, e portanto a $V$, pois o conjunto das componentes irredutíveis de $X$ é localmente finito.
+\end{proof}
+
+\begin{env}[20.3.6]
+\EGAReaderTarget{ega4.c04.statement.20-3-6}{IV.20.3.6}
+Sejam $X$, $Y$ dois $S$-pré-esquemas; suponhamos que $X$ satisfaça uma das duas hipóteses seguintes:
+\begin{enumerate}[label=\alph*)]
+  \item $X$ \emph{é localmente noetheriano};
+  \item $X$ \emph{é reduzido e o conjunto de suas componentes irredutíveis é localmente finito}.
+\end{enumerate}
+Então, para todo $x\in X$, o $S$-morfismo canônico $j:\Spec(\sh{O}_{X,x})\to X$ é plano e satisfaz a condição~(ii) de \sref{IV.20.3.5} no caso~\emph{a)}, e a condição~(iii) de \sref{IV.20.3.5} no caso~\emph{b)}.
+Para \emph{todo} pseudo-$S$-morfismo $\omega$ de $X$ em $Y$, o composto $\omega\circ j$ está, pois, definido e é um pseudo-$S$-morfismo de $\Spec(\sh{O}_{X,x})$ em $Y$, chamado a \emph{restrição} de $\omega$ a $\Spec(\sh{O}_{X,x})$.
+Observemos agora que, se $X$ satisfaz a condição~\emph{a)} (resp. \emph{b)}) de \sref{IV.20.3.6}, o mesmo ocorre com todo pré-esquema induzido sobre um aberto $U$ de $X$ que contenha $x$.
+Por passagem ao limite indutivo, deduz-se, das aplicações canônicas $\operatorname{Ps.hom}_S(U,Y)\to\operatorname{Ps.hom}_S(\Spec(\sh{O}_{X,x}),Y)$ assim obtidas, uma aplicação canônica
+\[
+\label{IV.20.3.6.1}
+  (\mathscr{P}\!s.\mathit{hom}_S(X,Y))_x\to\operatorname{Ps.hom}_S(\Spec(\sh{O}_{X,x}),Y)
+  \tag{20.3.6.1}
+\]
+em que o primeiro membro é o talo no ponto $x$ do feixe $\mathscr{P}\!s.\mathit{hom}_S(X,Y)$, conjunto dos germes em $x$ de pseudo-$S$-morfismos de vizinhanças abertas de $x$ em $Y$.
+\end{env}
+
+\begin{proposition}[20.3.7]
+\label{IV.20.3.7}
+Sob as hipóteses de \sref{IV.20.3.6}, a aplicação canônica \sref{IV.20.3.6.1} é injetiva.
+Se, além disso, $Y$ é localmente de apresentação finita sobre $S$, a aplicação \sref{IV.20.3.6.1} é bijetiva.
+\end{proposition}
+
+\begin{proof}
+Pela aplicação do método de \sref{IV.8.1.2}[\emph{a)}], esta proposição será um caso particular da seguinte:
+\end{proof}
+
+\begin{proposition}[20.3.8]
+\EGAReaderTarget{ega4.c04.prop.20-3-8}{IV.20.3.8}
+Com as notações de \sref{IV.8.8.1}, suponhamos $X_\alpha$ quase-compacto \textup{(resp.}, quase-compacto e quase-separado) e $Y_\alpha$ localmente de tipo finito \textup{(resp.}, localmente de apresentação finita) sobre $S_\alpha$.
+Suponhamos, além disso, que uma das condições seguintes seja satisfeita:
+\begin{enumerate}[label=\emph{(\roman*)}]
+  \item Os morfismos de transição $S_\mu\to S_\lambda$ (para $\lambda\leq\mu$) são planos, e os $X_\lambda$ e $X$ são noetherianos.
+  \item Os $X_\lambda$ são reduzidos, o conjunto das componentes irredutíveis de $X$ e de cada um dos $X_\lambda$ é finito, e, para $\lambda\leq\mu$, toda componente irredutível de $X_\mu$ domina uma componente irredutível de $X_\lambda$.
+\end{enumerate}
+Então, a aplicação canônica
+\[
+\label{IV.20.3.8.1}
+  \varinjlim\operatorname{Ps.hom}_{S_\lambda}(X_\lambda,Y_\lambda)\to\operatorname{Ps.hom}_S(X,Y)
+  \tag{20.3.8.1}
+\]
+é injetiva \textup{(resp.}, bijetiva).
+\end{proposition}
+
+\begin{proof}
+Observemos primeiro que, no caso~(i), os morfismos $X_\mu\to X_\lambda$ (para $\lambda\leq\mu$) e $X\to X_\lambda$ são planos; portanto, de \sref{IV.20.3.4} e \sref{IV.20.3.5} resulta que as aplicações canônicas
+\[
+  \operatorname{Ps.hom}_{S_\lambda}(X_\lambda,Y_\lambda)\to\operatorname{Ps.hom}_{S_\mu}(X_\mu,Y_\mu)
+\]
+\oldpage[IV-4]{240}
+para $\lambda\leq\mu$, e $\operatorname{Ps.hom}_{S_\lambda}(X_\lambda,Y_\lambda)\to\operatorname{Ps.hom}_S(X,Y)$ estão definidas (sem hipótese de separação sobre os $Y_\lambda$ nem sobre $Y$); por conseguinte, o mesmo vale para a aplicação \sref{IV.20.3.8.1}.
+A proposição decorrerá do lema seguinte:
+
+\begin{lemma}[20.3.8.2]
+\label{IV.20.3.8.2}
+Com as notações de \sref{IV.8.8.1}, suponhamos que $X_\alpha$ seja quase-compacto, e seja $U_\alpha$ um aberto de $X_\alpha$; sejam $U_\lambda$ e $U$ suas imagens inversas em $X_\lambda$ e $X$ para $\lambda\geq\alpha$.
+Suponhamos que uma das condições~\textup{(i)},~\textup{(ii)} de \sref{IV.20.3.8} seja satisfeita.
+Então, para que $U$ seja esquematicamente denso em $X$, é necessário e suficiente que exista $\lambda\geq\alpha$ tal que $U_\lambda$ seja esquematicamente denso em $X_\lambda$; nesse caso, $U_\mu$ é esquematicamente denso em $X_\mu$ para $\mu\geq\lambda$.
+\end{lemma}
+
+Suponhamos primeiro satisfeita a condição~(i); designemos por $j_\lambda:U_\lambda\to X_\lambda$ e $j:U\to X$ as inclusões canônicas, e por $\sh{J}_\lambda$ o núcleo do homomorfismo canônico $\sh{O}_{X_\lambda}\to(j_\lambda)_*(\sh{O}_{U_\lambda})$.
+Como a imersão $j_\lambda$ é quase-compacta e quase-separada, $(j_\lambda)_*(\sh{O}_{U_\lambda})$ é um $\sh{O}_{X_\lambda}$-módulo quase-coerente; portanto, $\sh{J}_\lambda$ é um ideal quase-coerente de $\sh{O}_{X_\lambda}$, e, como $X_\lambda$ é noetheriano, $\sh{J}_\lambda$ é coerente e, por conseguinte, de tipo finito.
+Por outro lado, como o morfismo de transição $p_{\lambda\mu}:X_\mu\to X_\lambda$ (resp., $p_\lambda:X\to X_\lambda$) é plano, resulta de \sref{IV.2.3.1} que se pode identificar $(j_\mu)_*(\sh{O}_{U_\mu})$ com $p_{\lambda\mu}^*((j_\lambda)_*(\sh{O}_{U_\lambda}))$ (resp., $j_*(\sh{O}_U)$ com $p_\lambda^*((j_\lambda)_*(\sh{O}_{U_\lambda}))$).
+A afirmação resulta, então, da definição de aberto esquematicamente denso e de \sref{IV.8.5.8}[(ii)].
+
+Para estabelecer \sref{IV.20.3.8.2} quando a condição~(ii) é satisfeita, demonstraremos primeiro dois lemas.
+
+\begin{lemma}[20.3.8.3]
+\label{IV.20.3.8.3}
+Sob as hipóteses de \sref{IV.8.2.2}, seja $M_\lambda$ \textup{(resp., $M$)} o conjunto dos pontos maximais de $S_\lambda$ \textup{(resp., $S$)}.
+Suponhamos que, para todo $\lambda$, o conjunto $M_\lambda$ seja finito e que os $M_\lambda$ formem um sistema projetivo de conjuntos.
+Então, $M$ é o limite projetivo do sistema dos $M_\lambda$.
+\end{lemma}
+
+Demonstremos primeiro que um ponto $s\in\varprojlim M_\lambda$ é maximal em $S$: com efeito, se $s'$ é uma generalização de $s$, a imagem $s'_\lambda$ de $s'$ em $S_\lambda$ é uma generalização da imagem $s_\lambda$ de $s$ e, portanto, é igual a $s_\lambda$ para todo $\lambda$; isso implica $s'=s$, pois o conjunto subjacente a $S$ é o limite projetivo dos conjuntos subjacentes aos $S_\lambda$ \sref{IV.8.2.9}.
+Reciprocamente, seja $s$ um ponto maximal de $S$ e demonstremos que ele pertence a $\varprojlim M_\lambda$.
+Sejam $s_\lambda$ a imagem de $s$ em $S_\lambda$ e $M'_\lambda$ o conjunto dos pontos maximais de $S_\lambda$ que são generalizações de $s_\lambda$; os $M'_\lambda$ são conjuntos finitos não vazios que formam um sistema projetivo; portanto, $M'=\varprojlim M'_\lambda$ não é vazio e a aplicação $M'\to M'_\lambda$ é sobrejetiva (Bourbaki, \emph{Ens.}, cap.~III, 2\textsuperscript{a} ed., \textsection~7, n\textsuperscript{o}~4, Exemplo~I).
+Por outro lado, tem-se $\Spec(\sh{O}_{S,s})=\varprojlim\Spec(\sh{O}_{S_\lambda,s_\lambda})$ em virtude de \sref{IV.8.2.12} e \sref{IV.8.2.9}; portanto, os pontos de $\varprojlim M'_\lambda$ também são pontos maximais de $\Spec(\sh{O}_{S,s})$, pela primeira parte do raciocínio.
+Assim, $M'=\varprojlim M'_\lambda$ reduz-se necessariamente ao ponto $s$; conclui-se que $M'_\lambda$ se reduz ao ponto $s_\lambda$ e, por conseguinte, os $s_\lambda$ são maximais nos $S_\lambda$, o que conclui a demonstração do lema.
+
+\begin{lemma}[20.3.8.4]
+\label{IV.20.3.8.4}
+Sendo as hipóteses as de \sref{IV.20.3.8.3}, suponhamos, além disso, que $S_\alpha$ seja quase-compacto; seja $U_\alpha$ um conjunto aberto de $S_\alpha$, e sejam $U_\lambda$ e $U$ suas imagens inversas em $S_\lambda$ para $\lambda\geq\alpha$ e em $S$\footnote{O texto francês impresso introduz aqui $V_\alpha,V_\lambda,V$, mas o enunciado e toda a demonstração empregam imediatamente e de maneira coerente $U_\alpha,U_\lambda,U$; o testemunho inglês mantido corrige a terna.}.
+Se $U_\alpha$ é denso em $S_\alpha$, $U_\lambda$ é denso em $S_\lambda$ para $\lambda\geq\alpha$ e $U$ é denso em $S$.
+Reciprocamente, se $U$ é denso em $S$ e, além disso, o conjunto $M$ dos pontos maximais de $S$ é finito, existe $\lambda\geq\alpha$ tal que $U_\lambda$ seja denso em $S_\lambda$.
+\end{lemma}
+
+Com efeito, como $M_\alpha$ é finito, a hipótese de que $U_\alpha$ é denso em $S_\alpha$ implica que
+\oldpage[IV-4]{241}
+ $M_\alpha\subset U_\alpha$; portanto, $M_\lambda\subset U_\lambda$ para $\lambda\geq\alpha$ e $M\subset U$ em virtude de \sref{IV.20.3.8.3}, o que demonstra a primeira afirmação.
+Reciprocamente, suponhamos $M$ finito e $U$ denso em $S$; então $M\subset U$; observemos que os $U_\lambda$ são abertos e, portanto, ind-construtíveis, e que os $M_\lambda$ são finitos e, portanto, proconstrutíveis \sref{IV.1.9.6}.
+A segunda afirmação resulta, então, de \sref{IV.8.3.2}.
+
+\phantomsection\label{IV.20.3.8.5}
+\textbf{(20.3.8.5)} \emph{Fim da demonstração de \sref{IV.20.3.8.2}.}
+Suponhamos satisfeita a condição~(ii) e observemos que, então, $X$ é \emph{reduzido} em virtude de \sref{IV.8.7.1}; portanto, é equivalente dizer que $U_\lambda$ (resp., $U$) é esquematicamente denso em $X_\lambda$ (resp., $X$) ou que é denso em $X_\lambda$ (resp., $X$), e a conclusão resulta de \sref{IV.20.3.8.4} aplicado aos $X_\lambda$ e a $X$.
+
+\phantomsection\label{IV.20.3.8.6}
+\textbf{(20.3.8.6)} \emph{Fim da demonstração de \sref{IV.20.3.8}.}
+Para demonstrar que a aplicação \sref{IV.20.3.8.1} é injetiva, consideremos dois morfismos $u'_\lambda$, $u''_\lambda$ de um aberto esquematicamente denso $U_\lambda\subset X_\lambda$ em $Y_\lambda$, e suponhamos que suas imagens $u'$, $u''$, morfismos de $U$ em $Y$, coincidam em um aberto esquematicamente denso $V$ de $U$.
+Além disso, sob qualquer uma das hipóteses~(i),~(ii), pode-se supor que $V$ seja \emph{quase-compacto}; isso é evidente se $X$ é noetheriano; caso contrário, como $X$ tem apenas um número finito de pontos maximais e é reduzido, basta substituir $V$ pela união de um número finito de vizinhanças abertas afins desses pontos maximais (contidas em $V$ por hipótese).
+Existe, então, um $\lambda\geq\alpha$ tal que $V$ seja a imagem inversa de um aberto quase-compacto $V_\lambda$ de $X_\lambda$ \sref{IV.8.2.11}, e resulta de \sref{IV.20.3.8.2} que, tomando $\lambda$ suficientemente grande, pode-se supor que $V_\lambda$ seja esquematicamente denso em $X_\lambda$.
+Resulta, então, de \sref{IV.8.8.2}[(i)] que, tomando $\lambda$ suficientemente grande, $u'_\lambda$ e $u''_\lambda$ coincidem em $V_\lambda$ e, portanto, pertencem ao mesmo pseudomorfismo.\footnote{A transcrição francesa diz aqui, uma única vez, «pseudo-homomorfismo»; o objeto considerado é o pseudomorfismo definido nesta seção, como confirma o testemunho inglês mantido.}
+
+Demonstremos, por fim, que a aplicação \sref{IV.20.3.8.1} é sobrejetiva.
+Considera-se agora um morfismo $u$ de um aberto esquematicamente denso $U$ de $X$ em $Y$; como acima, pode-se supor que $U$ seja quase-compacto e quase-separado ($U$ pode ser substituído, no caso~(ii), por uma união de um número finito de abertos afins dois a dois disjuntos).
+Pode-se, pois, supor ainda que exista um $\lambda\geq\alpha$ tal que $U$ seja a imagem inversa de um aberto quase-compacto $U_\lambda$ de $X_\lambda$ \sref{IV.8.2.11}, automaticamente quase-separado, e, por \sref{IV.20.3.8.2}, pode-se supor, além disso, que $U_\lambda$ seja esquematicamente denso em $X_\lambda$.
+Como se supõe que os $Y_\lambda$ sejam localmente de apresentação finita, resulta de \sref{IV.8.8.2}[(i)] que existe um $\lambda$ tal que $u$ seja a imagem de um morfismo $u_\lambda:U_\lambda\to Y_\lambda$; daí a conclusão.
+
+\begin{remarks}[20.3.8.7]
+\label{IV.20.3.8.7}
+\begin{enumerate}[label=(\roman*)]
+  \item Para demonstrar que a aplicação \sref{IV.20.3.8.1} é \emph{injetiva}, não é necessário, sob a hipótese~(i) de \sref{IV.20.3.8}, supor que $X$ seja noetheriano.
+  Com efeito, o lema \sref{IV.20.3.8.2} não utiliza essa hipótese.
+  Com as notações de \sref{IV.20.3.8.6}, seja $Z_\lambda$ o subpré-esquema de coincidências de $u'_\lambda$ e $u''_\lambda$, e seja $Z$ o subpré-esquema de coincidências de $u'$ e $u''$; resulta da definição \sref{IV.17.4.5} e de \sref[I]{I.3.3.10.1} que $Z$ é o limite projetivo dos $Z_\mu$ para $\mu\geq\lambda$.
+  Ora, por hipótese, $Z$ contém um aberto esquematicamente denso em $X$; deduz-se que o próprio $Z$ é induzido sobre um aberto de $X$ em virtude do lema seguinte:
+
+\begin{lemma}[20.3.8.8]
+\label{IV.20.3.8.8}
+Seja $T$ um pré-esquema.
+Então, todo subpré-esquema $W$ de $T$ que contém um aberto esquematicamente denso $V$ de $T$ é induzido sobre um aberto (esquematicamente denso) de $T$.
+\end{lemma}
+
+  Com efeito, o subespaço de $T$ subjacente a $W$ é localmente fechado e, portanto, aberto
+  \oldpage[IV-4]{242}
+  em seu fecho, o que já demonstra que o espaço subjacente a $W$ é aberto em $T$; a conclusão resulta, então, de \sref{IV.11.10.1}[\emph{c)}].
+
+  Estabelecido esse lema, conclui-se que, para $\mu\geq\lambda$ suficientemente grande, $Z_\mu$ é induzido sobre um aberto de $X_\mu$ em virtude de \sref{IV.8.6.3}, pois $Z_\lambda$, como subpré-esquema de um pré-esquema noetheriano, é de apresentação finita sobre $X_\lambda$ \sref{IV.1.6.2}; portanto, o mesmo vale para os $Z_\mu$, com $\mu\geq\lambda$, sobre $X_\mu$, e para $Z$ sobre $X$.
+  Pode-se agora aplicar \sref{IV.20.3.8.2}, que mostra que, para $\mu\geq\lambda$ suficientemente grande, $Z_\mu$ é esquematicamente denso em $X_\mu$; daí a conclusão.
+
+  \item Se, na hipótese~(i) de \sref{IV.20.3.8}, se suprimir a condição de que $X$ seja noetheriano, o raciocínio de \sref{IV.20.3.8.6} mostra ainda que a imagem de \sref{IV.20.3.8.1} é formada pelos pseudo-$S$-morfismos que possuem um representante que é um $S$-morfismo $U\to Y$, em que $U$ é esquematicamente denso em $X$ e \emph{quase-compacto e quase-separado}.
+\end{enumerate}
+\end{remarks}
+\end{proof}
+
+\begin{corollary}[20.3.9]
+\label{IV.20.3.9}
+Suponhamos satisfeita uma ou outra das hipóteses~\textup{a)},~\textup{b)} de \sref{IV.20.3.6} em $X$, e que $Y$ seja localmente de apresentação finita sobre $S$.
+Então, para que um pseudo-$S$-morfismo $\omega$ de $X$ em $Y$ esteja definido no ponto $x$ \sref{IV.20.2.3}, é necessário e suficiente que sua restrição a $\Spec(\sh{O}_{X,x})$ esteja definida em toda parte \textup{(isto é, seja um $S$-\emph{morfismo} de $\Spec(\sh{O}_{X,x})$ em $Y$)}.
+\end{corollary}
+
+O resultado seguinte, que utilizaremos na demonstração de \sref{IV.20.3.11}, utiliza a teoria da descida fielmente plana do cap.~VI.
+O leitor poderá verificar que os resultados de \sref{IV.20.3} não serão utilizados nessa teoria.
+
+\begin{lemma}[20.3.10]
+\label{IV.20.3.10}
+Sejam $f:X'\to X$ um $S$-morfismo fielmente plano e quase-compacto, $X''=X'\times_X X'$, $p_1$ e $p_2$ as projeções canônicas de $X''$ em $X'$, e $Y$ um pré-esquema separado sobre $S$.
+Sejam $U$ um aberto de $X$, $U'=f^{-1}(U)$, $U''=p_1^{-1}(U')=p_2^{-1}(U')$, e suponhamos que $U''$ seja esquematicamente denso em $X''$.
+Seja $g:U\to Y$ um $S$-morfismo; então, se $g\circ(f|U')$ se prolongar a um $S$-morfismo $X'\to Y$, $g$ se prolonga a um $S$-morfismo $X\to Y$.
+\end{lemma}
+
+Observe-se que as hipóteses implicam que $U$ (resp., $U'$) é esquematicamente denso em $X$ (resp., $X'$) \sref{IV.11.10.5}[(i)]; pode-se, portanto, dizer também que, se $\omega$ denota o pseudo-$S$-morfismo classe de $g$, o enunciado de \sref{IV.20.3.10} significa que \emph{se $\omega\circ f$ está definido em toda parte, o mesmo ocorre com $\omega$}.
+
+\begin{proof}
+Para demonstrar \sref{IV.20.3.10}, denotemos por $g'$ um $S$-morfismo $X'\to Y$ que prolonga $g\circ(f|U')$, e ponhamos $g''_i=g'\circ p_i:X''\to Y$ ($i=1,2$).
+Se se puser $f''=f\circ p_1=f\circ p_2:X''\to X$, é claro que $g''_1$ e $g''_2$ coincidem em $U''$ com $g\circ(f''|U'')$.
+Mas, como $Y$ é separado sobre $S$ e $U''$ é esquematicamente denso em $X''$, tem-se $g''_1=g''_2$ \sref{IV.11.10.1}[\emph{d)}].
+Como $f$ é fielmente plano e quase-compacto, resulta da teoria da descida (cap.~VI) que existe um único $S$-morfismo $h:X\to Y$ tal que $h\circ f=g'$; como a restrição $U'\to U$ de $f$ é um morfismo fielmente plano e quase-compacto e $U''=U'\times_U U'$, o resultado de unicidade anterior, aplicado a $U$ em lugar de $X$, mostra que $h|U=g$, o que demonstra o lema.
+\end{proof}
+
+\begin{proposition}[20.3.11]
+\label{IV.20.3.11}
+Sejam $Y$ um $S$-pré-esquema separado sobre $S$, $\omega$ um pseudo-$S$-morfismo de $X$ em $Y$, e $f:X'\to X$ um $S$-morfismo.
+Suponhamos que $f$ seja \emph{plano} e que se verifique \emph{uma} das condições seguintes:
+\begin{enumerate}[label=\emph{(\roman*)}]
+\oldpage[IV-4]{243}
+  \item $f$ é um morfismo aberto, ou sobrejetivo e quase-compacto, e $\operatorname{dom}_S(\omega)$ contém um aberto $U$ esquematicamente denso em $X$ e retrocompacto em $X$.
+  \item $f$ é localmente de apresentação finita.
+  \item $Y$ é localmente de apresentação finita sobre $S$, e $X$ satisfaz uma das condições~\textup{a)},~\textup{b)} de \sref{IV.20.3.6}.
+\end{enumerate}
+Então, $f^{-1}(\operatorname{dom}_S(\omega))$ é esquematicamente denso em $X'$, de modo que $\omega\circ f$ está definido \sref{IV.20.3.2} e tem-se
+\[
+\label{IV.20.3.11.1}
+  \operatorname{dom}_S(\omega\circ f)=f^{-1}(\operatorname{dom}_S(\omega)).
+  \tag{20.3.11.1}
+\]
+\end{proposition}
+
+\begin{proof}
+Demonstremos primeiro que $f^{-1}(\operatorname{dom}_S(\omega))$ é esquematicamente denso em $X'$.
+Como a questão é local em $X$ e $X'$, pode-se supor que $X$ e $X'$ sejam afins e, como $f$ é plano, basta ver, em virtude de \sref{IV.11.10.5}[(ii), \emph{a)}], que $\operatorname{dom}_S(\omega)$ contém um aberto $U$ \emph{retrocompacto} e esquematicamente denso em $X$.
+Isso resulta da hipótese no caso~(i), e de \sref{IV.20.2.12} no caso~(iii), levando em conta que, em um esquema afim, todo aberto da forma $\mathrm{D}(t)$ é retrocompacto; por fim, no caso~(ii), vê-se diretamente que $f^{-1}(\operatorname{dom}_S(\omega))$ é esquematicamente denso em $X'$ aplicando \sref{IV.20.3.5}[(i)].
+
+Demonstremos agora \sref{IV.20.3.11.1}, isto é, que, para todo ponto \[
+  x'\in\operatorname{dom}_S(\omega\circ f),
+\], tem-se $x=f(x')\in\operatorname{dom}_S(\omega)$.
+Observemos primeiro que se pode restringir ao caso em que $f$ seja \emph{fielmente plano e quase-compacto}.
+Essa é, com efeito, a hipótese no segundo caso de~(i); nos demais casos, a questão é local em $X'$, e pode-se supor desde já que $X$ e $X'$ sejam afins, de modo que $f$ seja \emph{quase-compacto}.
+No primeiro caso de~(i) e no caso~(ii), $f$ é um morfismo aberto \sref{IV.11.3.1}; portanto, substituindo $X$ pelo aberto $f(X')$, pode-se supor que $f$ seja sobrejetivo e, por conseguinte, fielmente plano.
+No caso~(iii), utilizando \sref{IV.20.3.9}, pode-se limitar a provar que a restrição de $\omega$ a $\Spec(\sh{O}_{X,x})$ está definida em toda parte, e pode-se substituir $X$ por $\Spec(\sh{O}_{X,x})$, $X'$ por $X'\times_X\Spec(\sh{O}_{X,x})$ e $f$ por sua restrição a este último pré-esquema, que é um morfismo sobrejetivo \sref{IV.2.3.4} e, portanto, fielmente plano.
+
+Suponhamos, pois, que $f$ seja fielmente plano e quase-compacto; com as notações do lema \sref{IV.20.3.10}, basta então ver que $U''$ é esquematicamente denso em $X''$, tomando para $U$ um aberto esquematicamente denso em $X$, contido em $\operatorname{dom}_S(\omega)$; isso ocorrerá, em virtude de \sref{IV.11.10.5}[(ii), \emph{a)}], se $U$ for tomado \emph{retrocompacto} em $X$ (pois o morfismo $f'':X''\to X$ é plano).
+Ora, a existência de tal aberto $U$ faz parte da hipótese no caso~(i); no caso~(iii), ela resulta de \sref{IV.20.2.12} e do fato de que, em um esquema afim $\Spec(A)$, todo aberto da forma $\mathrm{D}(t)$ é retrocompacto.
+Finalmente, no caso~(ii), tomemos $U=\operatorname{dom}_S(\omega)$ e mostremos diretamente que $U''$ é esquematicamente denso em $X''$; para isso, basta observar que $f'':X''\to X$ é plano e localmente de apresentação finita e aplicar \sref{IV.11.10.5}[(ii), \emph{b)}].
+\end{proof}
+
+\begin{corollary}[20.3.12]
+\label{IV.20.3.12}
+Seja $\vphi$ uma pseudofunção sobre um pré-esquema $X$.
+Então, para todo morfismo plano e localmente de apresentação finita $f:X'\to X$, a pseudofunção $\vphi\circ f$ está definida e tem-se $\operatorname{dom}(\vphi\circ f)=f^{-1}(\operatorname{dom}(\vphi))$.
+\end{corollary}
+
+
+\oldpage[IV-4]{244}
+\begin{remark}[20.3.13]
+\label{IV.20.3.13}
+
+Quando $X$ satisfaz uma das condições~\emph{a)},~\emph{b)} de \sref{IV.20.3.6}, viu-se em \sref{IV.20.2.11} que as pseudofunções sobre $X$ se identificam com as funções meromorfas sobre $X$.
+Em virtude de \sref{IV.20.1.12} e de \sref{IV.20.2.13}[(i)], se se supuser apenas que o morfismo $f:X'\to X$ seja \emph{plano}, então, para toda pseudofunção $\vphi$ sobre $X$, $\vphi\circ f$ está definida e tem-se $\operatorname{dom}(\vphi\circ f)=f^{-1}(\operatorname{dom}(\vphi))$.
+\end{remark}

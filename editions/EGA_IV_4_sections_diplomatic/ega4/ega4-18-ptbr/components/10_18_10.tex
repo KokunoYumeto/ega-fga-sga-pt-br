@@ -1,0 +1,263 @@
+\subsection{Pré-esquemas étale sobre um pré-esquema geometricamente unirrama ou normal.}
+\EGAReaderTarget{ega4.c04.subsec.18-10}{subsection:IV.18.10}
+
+\begin{theorem}[18.10.1]
+\label{IV.18.10.1}
+Sejam $f:X\to Y$ um morfismo localmente de apresentação finita, $x$ um ponto de $X$ e $y=f(x)$. Suponhamos que $Y$ seja íntegro e geometricamente unirrama no ponto $y$. Então, para que $f$ seja étale no ponto $x$, é necessário e suficiente que se verifiquem as duas condições seguintes:
+\begin{enumerate}
+  \item[\textup{(i)}] $f$ é não ramificado no ponto $x$;
+  \item[\textup{(ii)}] o homomorfismo $\sh{O}_{Y,y}\to\sh{O}_{X,x}$ é injetivo.
+\end{enumerate}
+Além disso, se isso ocorrer, $X$ é íntegro e geometricamente unirrama no ponto $x$.
+
+Por fim, se $\sh{O}_{Y,y}$ for noetheriano, no critério anterior pode-se substituir a condição \textup{(ii)} pela condição
+
+\textup{(ii \emph{bis})} Tem-se $\dim\sh{O}_{Y,y}\leq\dim\sh{O}_{X,x}$.
+\end{theorem}
+
+O fato de que, se $f$ for étale, $X$ seja íntegro e geometricamente unirrama no ponto $x$ é um caso particular de (17.5.7). Por outro lado, é claro que as condições (i) e (ii) são necessárias para que $f$ seja étale no ponto $x$, pois $\sh{O}_{X,x}$ é então um $\sh{O}_{Y,y}$-módulo fielmente plano (17.6.1). Provemos que essas condições são suficientes.
+
+Ponhamos $A=\sh{O}_{Y,y}$, $A'={}^{hs}\!A$ (18.8.7), $Y'=\Spec(A')$, $X'=X\times_Y Y'$, $f'=f_{(Y)}:X'\to Y'$. Sejam $y'$ o ponto fechado de $Y'$ e $x'$ um ponto de $X'$ situado sobre $x$ e sobre $y'$; visto que o morfismo $g:Y'\to Y$ é \emph{plano} (18.8.8), tudo se reduz a verificar que $f'$ é étale no ponto $x'$ (17.7.1, (ii)). A hipótese (ii) implica que o morfismo $\Spec(\sh{O}_{X,x})\to\Spec(\sh{O}_{Y,y})$ é dominante (\textbf{I}, 1.2.7); como $\sh{O}_{Y,y}$ é íntegro, $\Spec(\sh{O}_{Y,y})$ tem um único ponto genérico $y_1$ e, portanto, existe uma generalização $x_1$ de $x$ em $X$ situada sobre $y_1$. Visto que o morfismo de projeção $X'\to X$ é plano, existe uma generalização $x'_1$ de $x'$ situada sobre $x_1$ (2.3.4); ponhamos $y'_1=f'(x'_1)$; tem-se então $g(y'_1)=y_1$. Ora, a hipótese sobre $y$ implica que $A'$ é \emph{íntegro} (18.8.15), de modo que $Y'$ tem um único ponto genérico $\eta$, necessariamente situado sobre $y_1$, visto que $g$
+\oldpage[IV-4]{158}
+é plano (2.3.4); por outro lado, $\eta$ é também o ponto genérico de $g^{-1}(y_1)$ ($\mathbf{0}_{\mathrm I}$, 2.1.8), e sabe-se ainda que as fibras de $g$ são espaços \emph{discretos} (18.8.12), logo $g^{-1}(y_1)=\{\eta\}$ e, consequentemente, $y'_1=\eta$. Portanto, o morfismo $\Spec(\sh{O}_{X',x'})\to\Spec(\sh{O}_{Y',y'})$, restrição de $f'$, é dominante e, como $\sh{O}_{Y',y'}=A'$ é íntegro, o homomorfismo correspondente $\sh{O}_{Y',y'}\to\sh{O}_{X',x'}$ é injetivo (\textbf{I}, 1.2.7). Por outro lado, $f'$ é não ramificado no ponto $x'$, (portanto, (18.8.3, \emph{d)}), existe uma vizinhança $U$ de $x'$ em $X'$ tal que $f'|U$ seja uma \emph{imersão fechada} de $U$ em $Y'$; \emph{a fortiori}, o homomorfismo $\sh{O}_{Y',y'}\to\sh{O}_{X',x'}$ é sobrejetivo e, como é injetivo, é \emph{bijetivo}. Mas então $\sh{O}_{X',x'}$ é um $\sh{O}_{Y',y'}$-módulo \emph{plano} e, portanto, $f'$ é étale no ponto $x'$ (17.6.1).
+
+Finalmente, quando $\sh{O}_{Y,y}$ é noetheriano, sabe-se que, se $f$ é étale no ponto $x$, tem-se $\dim\sh{O}_{Y,y}=\dim\sh{O}_{X,x}$ (17.6.4). Reciprocamente, suponhamos verificadas as condições (i) e (ii \emph{bis}) e demonstremos que elas implicam (ii). Seja $\mathfrak J$ o núcleo do homomorfismo canônico $\sh{O}_{Y,y}\to\sh{O}_{X,x}$; restringindo $Y$ a uma vizinhança de $y$, se necessário, pode-se supor que $\mathfrak J=\mathscr{J}_y$, onde $\mathscr{J}$ é um ideal de $\sh{O}_Y$; se $Y_1$ é o subpré-esquema fechado de $Y$ definido por $\mathscr{J}$, restringindo ainda mais $X$ e $Y$ a vizinhanças de $x$ e $y$, respectivamente, pode-se supor que $f$ se fatora como $X\xrightarrow{f_1}Y_1\to Y$ (\textbf{I}, 6.5.1). É claro que $f_1$ continua sendo não ramificado no ponto $x$, logo é quase-finito nesse ponto por (17.4.1); a demonstração de (5.4.1, (i)) prova então que $\dim(\sh{O}_{X,x})\leq\dim(\sh{O}_{Y,y}/\mathfrak J)$. Mas, se $\mathfrak J\neq0$, deduzir-se-ia que $\dim(\sh{O}_{Y,y}/\mathfrak J)<\dim(\sh{O}_{Y,y})$, visto que $Y$ é íntegro (\textbf{0}, 16.1.2.2); ter-se-ia, portanto, $\dim\sh{O}_{X,x}<\dim\sh{O}_{Y,y}$, em contradição com a hipótese, o que demonstra (ii).
+
+\begin{remarks}[18.10.2]
+\label{IV.18.10.2}
+\begin{enumerate}
+  \item[(i)] Quando $A=\sh{O}_{Y,y}$ é noetheriano e se sabe que seu completamento $\widehat A$ é íntegro (por exemplo, se $A$ é regular), na demonstração anterior pode-se substituir $A'$ por $\widehat A$.
+  \item[(ii)] Quando $Y$ é localmente noetheriano, pode-se dar de (18.10.1) uma demonstração mais rápida, que não utiliza a henselização estrita, mas que faz intervir os resultados bastante delicados das \textsection\textsection~14 e 15. Como $f$ é quase-finito no ponto $x$ por hipótese (17.4.1), substituindo $X$ por uma vizinhança aberta de $x$, pode-se supor que $f^{-1}(y)=\{x\}$. A hipótese (ii) implica, como se viu, que existe uma componente irredutível $Z$ de $X$ que contém $x$ e domina a única componente irredutível $Y_0$ de $Y$ que contém $y$. Visto que o morfismo $f|Z$ é quase-finito no ponto $x$ e, portanto, equidimensional nesse ponto (13.2.2), deduz-se da hipótese sobre $Y$ e do critério de Chevalley (14.4.4) que $g=f|Z$ é universalmente aberto no ponto $x$. Além disso, como $f$ (e, portanto, também $g$) é não ramificado no ponto $x$, $g^{-1}(y)$ é geometricamente reduzido sobre $\boldsymbol{k}(y)$ (17.4.1); como $\sh{O}_{Y,y}$ é íntegro, conclui-se de (15.2.3) que $g$ é \emph{plano} no ponto $x$ e, portanto, $f$ é \emph{étale} nesse ponto (18.4.9).
+  \item[(iii)] Se as notações e as hipóteses sobre $Y$ são as de (18.10.1), suponhamos apenas que $f$ seja \emph{localmente de tipo finito} (e não necessariamente localmente de apresentação finita). Então, para que $\sh{O}_{X,x}$ seja uma $\sh{O}_{Y,y}$-álgebra \emph{essencialmente étale} (18.6.1), é necessário e suficiente que $f$ satisfaça as duas condições seguintes:
+
+\oldpage[IV-4]{159}
+
+\begin{enumerate}
+  \item[$1^\circ$] \itshape $f$ é formalmente não ramificado no ponto $x$;
+  \item[$2^\circ$] o homomorfismo $\sh{O}_{Y,y}\to\sh{O}_{X,x}$ é injetivo.
+\end{enumerate}
+
+Resta apenas demonstrar a suficiência dessas condições. Levando em conta (18.4.12), basta demonstrar que $f$ é \emph{plano} no ponto $x$. Ora, retomando a demonstração de (18.10.1) e as notações nela utilizadas, basta demonstrar que $f'$ é plano no ponto $x'$ (2.5.1); por outro lado, $f'$ é formalmente não ramificado no ponto $x'$ (17.1.3). Portanto, pode-se restringir a demonstração ao caso em que $Y=\Spec(A)$, onde $A$ é \emph{estritamente local} e $y=f(x)$ é o ponto fechado de $Y$. Usando então (18.8.3), vê-se que o homomorfismo $\sh{O}_{Y,y}\to\sh{O}_{X,x}$ é sobrejetivo, logo \emph{bijetivo} pela hipótese, e isso basta para demonstrar que $f$ é plano no ponto $x$.
+
+Suponhamos, além disso, que $Y$ seja \emph{localmente íntegro} no ponto $y$ (\textbf{I}, 2.1.8). Então, as condições $1^\circ$ e $2^\circ$ anteriores (associada ao fato de que $Y$ seja geometricamente unirrama no ponto $y$ e de que $f$ seja localmente de tipo finito) já implicam que $f$ é \emph{étale no ponto $x$}. De fato, isso decorre do que precede e de (18.4.13).
+\end{enumerate}
+\end{remarks}
+
+\begin{corollary}[18.10.3]
+\label{IV.18.10.3}
+Sejam $Y$ um pré-esquema íntegro e geometricamente unirrama, $\eta$ seu ponto genérico, $X$ um pré-esquema conexo e $f:X\to Y$ um morfismo localmente de tipo finito tal que $f^{-1}(\eta)$ não seja vazio. Então, se $f$ é formalmente não ramificado, $f$ é étale e $X$ é íntegro e geometricamente unirrama.
+\end{corollary}
+
+Da hipótese e de (18.4.13) deduz-se que $f$ é étale em todos os pontos em que é \emph{plano} e, em particular, nos pontos de $f^{-1}(\eta)$, visto que $\sh{O}_{Y,\eta}=\boldsymbol{k}(\eta)$ é um corpo. Portanto, o conjunto aberto $U$ dos pontos de $X$ em que $f$ é étale \emph{não é vazio}. Mostremos, por outro lado, que, para todo $x\in\overline U$, o homomorfismo $\sh{O}_{Y,f(x)}\to\sh{O}_{X,x}$ é \emph{injetivo}. Seja, com efeito, $s$ uma seção de $\sh{O}_Y$ sobre uma vizinhança aberta de $f(x)$, que se pode sempre supor ser o próprio $Y$ (a questão é local em $X$ e $Y$), e suponhamos que sua imagem $t\in\Gamma(Y,f_*(\sh{O}_X))=\Gamma(X,\sh{O}_X)$ tenha germe nulo no ponto $x$, de modo que se anule em uma vizinhança aberta $V$ de $x$; então, a restrição de $t$ ao aberto $U\cap V\neq\varnothing$ é nula. Mas a restrição $f|(U\cap V)$ é étale, logo $W=f(U\cap V)$ é aberto em $Y$ e, por conseguinte, contém o ponto genérico $\eta$. Como o homomorfismo $\sh{O}_{Y,\eta}\to\sh{O}_{X,z}$ é injetivo para todo ponto $z\in f^{-1}(\eta)$, a hipótese $t|(U\cap V)=0$ implica que $s_\eta=0$; e, como $Y$ é íntegro, isso implica $s=0$, o que prova nossa afirmação. Aplicando agora (18.10.2, (iii)), conclui-se que $f$ é \emph{plano} no ponto $x$, isto é, $x\in U$ e, portanto, $U$ é ao mesmo tempo aberto e fechado em $X$; como não é vazio e $X$ é conexo, tem-se $U=X$.
+
+Observemos agora que, como $f$ é étale, logo localmente quase-finito, e $Y$ é irredutível, os pontos maximais de $X$ pertencem a $f^{-1}(\eta)$ (2.3.4), e para todo $x\in X$ existe uma vizinhança de $x$ que contém apenas um número finito desses pontos maximais; em outras palavras, o conjunto das componentes irredutíveis de $X$ é localmente finito. Mas, por (18.10.1), $X$ é íntegro e geometricamente unirrama em todo ponto; portanto, cada ponto de $X$ pertence a uma única componente irredutível e, como estas formam uma família localmente finita, são abertas (e fechadas) em $X$; como $X$ é conexo, é íntegro.
+
+\oldpage[IV-4]{160}
+
+\begin{remark}[18.10.3.1]
+\label{IV.18.10.3.1}
+Se $f:X\to Y$ é localmente de apresentação finita, \emph{dominante e quase-compacto}, a fibra $f^{-1}(\eta)$ não é vazia por (1.1.5). Em contrapartida, se não se supuser que $f$ seja quase-compacto, \emph{$f$ pode ser não ramificado e dominante sem que $f$ seja étale} (mantendo-se sempre as hipóteses de (18.10.3) para $X$ e $Y$). Isso é o que mostra o exemplo seguinte: toma-se como $Y$ o plano afim $\Spec(\mathbf C[T,U])$; considera-se, por outro lado, uma família $(X_j)_{j\in\mathbf Z}$ de pré-esquemas isomorfos à reta afim $\Spec(\mathbf C[T])$ e forma-se o pré-esquema obtido «colando» $X_{2j}$ e $X_{2j+1}$ no ponto $\setmin 1$, e $X_{2j+1}$ e $X_{2j+2}$ no ponto $+1$. Definamos ainda $f:X\to Y$ como sendo, sobre $X_{2j}$, a imersão fechada cuja imagem é a reta de equação $y=2j$, que leva o ponto $\setmin 1$ a $(2j\setmin 1,2j)$ e o ponto $+1$ a $(2j+1,2j)$; sobre $X_{2j+1}$, $f_j$ é a imersão fechada cuja imagem é a reta de equação $x=2j+1$, que leva o ponto $\setmin 1$ a $(2j+1,2j)$ e o ponto $\setmin 1$ a $(2j+1,2j+2)$.
+É claro que $f$ é uma imersão local (portanto, não ramificado) e é dominante, mas a fibra do ponto genérico de $Y$ é vazia e $f$ não é étale.
+\end{remark}
+
+\begin{corollary}[18.10.4]
+\label{IV.18.10.4}
+Sejam $g:Y\to S$ e $h:X\to S$ dois morfismos localmente de apresentação finita, $f:X\to Y$ um $S$-morfismo, $x$ um ponto de $X$, $y=f(x)$ e $s=g(y)=h(x)$. Supõe-se que $h$ seja \textup{plano} no ponto $x$ e que $g^{-1}(s)$ seja \textup{normal} no ponto $y$. Então, para que $f$ seja étale no ponto $x$, é necessário e suficiente que $f$ seja não ramificado no ponto $x$ e que $\dim_xh^{-1}(s)=\dim_yg^{-1}(s)$.
+\end{corollary}
+
+As condições são necessárias pelo fato de que, se $f$ é étale no ponto $x$, o mesmo ocorre com $f_s:h^{-1}(s)\to g^{-1}(s)$, e a conclusão decorre então do fato de que $f_s$ é plano e quase-finito no ponto $x$ (6.1.2). Reciprocamente, se as condições do enunciado forem verificadas, para ver que $f$ é étale no ponto $x$, basta, em virtude de (17.8.3), verificar que $f_s$ o é. Portanto, pode-se restringir ao caso em que $S$ é o espectro de um corpo. Da hipótese $\dim_xX=\dim_yY$ e do fato de que $f$ é não ramificado no ponto $x$, deduz-se então (por (5.2.3) e (17.4.1)) que $\dim\sh{O}_{X,x}=\dim\sh{O}_{Y,y}$; visto que $f$ é quase-finito no ponto $x$ e $\sh{O}_{Y,y}$ é íntegro, deduz-se de ($\mathbf{0}_{\mathrm I}$, 7.4.4) e ($\mathbf{0}$, 16.3.10) que o homomorfismo $\sh{O}_{Y,y}\to\sh{O}_{X,x}$ é injetivo; basta então aplicar (18.10.1) para concluir.
+
+\begin{corollary}[18.10.5]
+\label{IV.18.10.5}
+Com as notações de \textup{(18.10.4)}, supõe-se que $h$ seja plano e que $g^{-1}(s)$ seja normal para todo $s\in S$ \textup{(o que, por exemplo, ocorre se $g$ é \emph{suave})}. Para que $f$ seja uma imersão aberta, é necessário e suficiente que $f$ seja um monomorfismo e que, para todo $x\in X$, se tenha $\dim_xh^{-1}(s)=\dim_yg^{-1}(s)$, onde $y=f(x)$ e $s=g(y)=h(x)$.
+\end{corollary}
+
+Resta apenas demonstrar a suficiência das condições; ora, de (17.1.3) deduz-se que um monomorfismo localmente de apresentação finita é não ramificado, de modo que as hipóteses implicam que $f$ é étale (18.10.4); conclui-se então por (17.9.1).
+
+\begin{lemma}[18.10.6]
+\label{IV.18.10.6}
+Seja $f:X\to Y$ um morfismo plano e localmente quase-finito \textup{($\mathbf{Err}_{\mathrm{III}}$, 20)}.
+\begin{enumerate}
+  \item[\textup{(i)}] O conjunto $\operatorname{Max}(X)$ dos pontos máximos de $X$ está em correspondência bijetiva canônica com o conjunto $\coprod_{y\in\operatorname{Max}(Y)}f^{-1}(y)$.
+  \item[\textup{(ii)}] Se $Y$ é irredutível e tem ponto genérico $\eta$, o conjunto das componentes irredutíveis de $X$ está em correspondência bijetiva canônica com $f^{-1}(\eta)$ e, em particular, é finito se e somente se $f^{-1}(\eta)$ é finito.
+
+\oldpage[IV-4]{161}
+
+  \item[\textup{(iii)}] Se o conjunto das componentes irredutíveis de $Y$ é localmente finito, o mesmo ocorre com o conjunto das componentes irredutíveis de $X$ e, em particular, $X$ é localmente conexo.
+\end{enumerate}
+\end{lemma}
+
+A afirmação (i) decorre imediatamente de (2.3.4) e ($\mathbf{0}_{\mathrm I}$, 2.1.6), e do fato de que as fibras $f^{-1}(y)$ são conjuntos discretos. É claro que (ii) é um caso particular de (i). Finalmente, para demonstrar (iii), em virtude de (i) pode-se limitar ao caso em que $f$ é quase-finito e $Y$ é irredutível ($\mathbf{0}_{\mathrm I}$, 2.1.6); a conclusão decorre então de (ii) e do fato de que as fibras de $f$ são conjuntos finitos (\textbf{II}, 6.2.2).
+
+\begin{proposition}[18.10.7]
+\label{IV.18.10.7}
+Sejam $Y$ um pré-esquema geometricamente unirrama e irredutível \textup{(resp.} íntegro\textup{)}, $f:X\to Y$ um morfismo étale. Então $X$ é isomorfo a uma soma de pré-esquemas irredutíveis \textup{(resp.} íntegros\textup{)} $X_\lambda$, onde $\lambda$ percorre a fibra $f^{-1}(\eta)$ do ponto genérico $\eta$ de $Y$. Os $X_\lambda$ são geometricamente unirrama; se $Y$ é normal, os $X_\lambda$ são normais.
+\end{proposition}
+
+De fato, $X$ é geometricamente unirrama (17.5.7), de modo que cada ponto de $X$ pertence a uma única componente irredutível; além disso, em virtude de (18.10.6) e (17.6.1), o conjunto das componentes irredutíveis de $X$ é localmente finito, logo ($\mathbf{0}_{\mathrm I}$, 2.1.6) elas são as componentes conexas $X_\lambda$ de $X$ ($\lambda\in f^{-1}(\eta)$), e $X$ é a soma dos $X_\lambda$; por (17.5.7), se $Y$ é íntegro (resp. normal), os $X_\lambda$ são íntegros (resp. normais).
+
+\begin{proposition}[18.10.8]
+\label{IV.18.10.8}
+Sejam $Y$ um pré-esquema normal e íntegro, de ponto genérico $\eta$, $K=\boldsymbol{k}(\eta)$ seu corpo de funções racionais, e $f:X\to Y$ um morfismo étale. Supõe-se que $f^{-1}(\eta)$ seja finita e não vazia, de modo que o $K$-esquema $f^{-1}(\eta)$ seja o espectro de uma $K$-álgebra finita separável $L$, produto direto de um número finito de corpos $K_i$ \textup{($1\leq i\leq n$)}, extensões finitas separáveis de $K$ \textup{(17.6.2)}. Seja $Y'$ o fecho integral de $Y$ em $L$, isomorfo à soma dos fechos integrais $Y_i$ de $Y$ nos $K_i$ \textup{(\textbf{II}, 6.3.6)}. Então o morfismo $f$ se fatora de maneira única como $f:X\xrightarrow{f'}Y'\xrightarrow{g}Y$, de modo que a restrição $f'_\eta:f^{-1}(\eta)\to g^{-1}(\eta)$ seja o isomorfismo canônico. Além disso, $f'$ é um isomorfismo local; para que $f'$ seja uma imersão aberta, é necessário e suficiente que $f$ seja separado.
+\end{proposition}
+
+Em virtude de (18.10.7), pode-se limitar ao caso em que $X$ seja íntegro e normal, $L$ seu corpo de funções racionais e $f$ dominante. A existência e a unicidade da fatoração considerada de $f$ decorrem então de (\textbf{II}, 6.3.9). Como $f'$ é birracional e localmente quase-finito, as últimas afirmações decorrem de (8.12.10).
+
+\begin{corollary}[18.10.9]
+\label{IV.18.10.9}
+Sob as hipóteses de \textup{(18.10.8)}, para que $f$ seja um morfismo finito \textup{(isto é, para que $X$ seja um \emph{recobrimento étale} de $Y$)}, é necessário e suficiente que $X$ seja isomorfo ao fecho integral $Y'$ de $Y$ em $L$.
+\end{corollary}
+
+Se $f$ é finito, a injeção canônica $j:X\to Y'$ (que é uma imersão aberta) é também um morfismo finito (\textbf{II}, 6.1.5, (v)), portanto, um morfismo fechado (\textbf{II}, 6.1.10), e como $j(X)$ é denso em $Y'$ por (18.10.8), tem-se $j(X)=Y'$. Reciprocamente, como $Y$ é normal e $L$ é um produto direto de extensões finitas separáveis de $K$, $Y'$ é finito sobre $Y$ (Bourbaki, \emph{Alg. comm.}, cap.~V, \textsection~1, n\textsuperscript{o}~6, cor.~1 da prop.~18), de onde segue o corolário.
+
+\begin{env}[18.10.10]
+\label{IV.18.10.10}
+Seja $Y$ um pré-esquema normal e íntegro, $K=R(Y)$ seu corpo de funções racionais. Diremos que uma $K$-álgebra $L$ de posto finito é \emph{não ramificada sobre} $Y$ se: $1^\circ$ $L$ é uma $K$-álgebra separável, isto é, um produto direto de extensões finitas separáveis $K_i$ de $K$ ($1\leq i\leq n$); $2^\circ$ o fecho integral $Y'$ de $Y$ em $L$ (soma dos pré-esquemas que são os fechos integrais de $Y$ nos $K_i$) é \emph{não ramificado sobre} $Y$ (o que, por (18.10.3),
+\oldpage[IV-4]{162}
+equivale a dizer que $Y'$ é \emph{étale sobre} $Y$). Quando $Y=\Spec(A)$, onde $A$ é um anel íntegro e integralmente fechado e $K$ seu corpo de frações, diz-se também (por abuso de linguagem, e quando não houver risco de confusão com a terminologia de (17.3.2, (ii))) que $L$ é \emph{não ramificada sobre} $A$ em vez de «não ramificada sobre $Y$».
+\end{env}
+
+\begin{remark}[18.10.11]
+\EGAReaderTarget{ega4.c04.rem.18-10-11}{IV.18.10.11}
+Em vez de dizer que $L$ é não ramificada sobre $Y$, alguns autores também dizem que $L$ é «não ramificada sobre $K$»; não seguiremos esse uso, que gera confusões.
+\end{remark}
+
+Pode-se então expressar (18.10.9) da seguinte forma:
+
+\begin{corollary}[18.10.12]
+\label{IV.18.10.12}
+Sejam $Y$ um pré-esquema normal e íntegro, $K=R(Y)$ seu corpo de funções racionais. Então o funtor $X\rightsquigarrow R(X)$ é uma equivalência entre a categoria dos recobrimentos étale de $Y$ e a categoria das $K$-álgebras finitas étale que são \textup{não ramificadas} sobre $Y$. Obtém-se um funtor quase-inverso associando a toda $K$-álgebra finita étale $L$, não ramificada sobre $Y$, o fecho integral $Y'$ de $Y$ em $L$.
+\end{corollary}
+
+\begin{proposition}[18.10.13]
+\label{IV.18.10.13}
+Sejam $Y$ um pré-esquema normal e íntegro, $K=R(Y)$ seu corpo de funções racionais.
+\begin{enumerate}
+  \item[\textup{(i)}] O corpo $K$ é uma $K$-álgebra não ramificada sobre $Y$.
+  \item[\textup{(ii)}] Seja $L$ uma extensão finita de $K$, não ramificada sobre $Y$, e seja $Z$ o fecho integral de $Y$ em $L$. Então, se $M$ é uma $L$-álgebra não ramificada sobre $Z$, $M$ também é uma $K$-álgebra não ramificada sobre $Y$ \textup{(«transitividade» da não ramificação)}.
+  \item[\textup{(iii)}] Sejam $Y'$ um pré-esquema normal e íntegro, $K'$ seu corpo de funções racionais, e $g:Y'\to Y$ um morfismo dominante. Se $L$ é uma $K$-álgebra não ramificada sobre $Y$, então $L\otimes_K K'$ é uma $K'$-álgebra não ramificada sobre $Y'$ \textup{(propriedade de «translação»)}. Além disso, se $Y=\Spec(A)$ e $Y'=\Spec(A')$ são afins, e $C$ é o fecho integral de $A$ em $L$, então $C'=C\otimes_A A'$ é o fecho integral de $A'$ em $L\otimes_K K'$.
+\end{enumerate}
+\end{proposition}
+
+A afirmação (i) é imediata, pois, por hipótese, $Y$ é sua própria normalização em $K$. Para demonstrar (ii), seja $Z'$ o fecho integral de $Z$ em $M$, que, por hipótese, é um recobrimento étale de $Z$. Como $Z$ é étale e separado sobre $Y$, o mesmo vale para $Z'$ (17.3.3), que evidentemente é o fecho integral de $Y$ em $M$. Como $M$ é uma $K$-álgebra finita e separável, deduz-se de (18.10.10) que $M$ é não ramificada sobre $Y$. Finalmente, para demonstrar (iii), observemos que, se $Z$ é o fecho integral de $Y$ em $L$, então $Z\times_Y Y'$ é étale e separado sobre $Y'$ (17.3.3), finito sobre $Y'$ porque $Z$ é finito sobre $Y$, e tem como anel de funções racionais $L\otimes_K K'$ (\textbf{I}, 3.4.9); como $Y'$ é normal, o mesmo vale para $Z\times_Y Y'$ (17.5.7), que é, portanto, o fecho integral de $Y'$ em $L\otimes_K K'$, o que conclui a demonstração.
+
+\begin{corollary}[18.10.14]
+\label{IV.18.10.14}
+Sejam $Y$ e $Y'$ dois pré-esquemas normais e íntegros, $K$, $K'$ seus respectivos corpos de funções racionais, e $g:Y'\to Y$ um morfismo dominante, de modo que $K'$ é uma extensão de $K$. Sejam $L$ uma extensão finita de $K$ não ramificada sobre $Y$, e $L_1$ uma extensão composta \textup{(Bourbaki, \emph{Alg.}, cap.~VIII, \textsection~8, def.~1) de} $L$ e $K'$. Então $L_1$ é uma extensão de $K'$ não ramificada sobre $Y'$. Além disso, se $Y=\Spec(A)$, $Y'=\Spec(A')$ são afins, e $C$ é o fecho integral de $A$ em $L$, então o subanel $C_1=A[C,A']$ de $L_1$ é o fecho integral de $A'$ em $L_1$.
+\end{corollary}
+
+Com efeito, $L\otimes_K K'$ é um produto direto de extensões finitas separáveis de $K'$, e $L_1$
+\oldpage[IV-4]{163}
+é uma dessas extensões; portanto, o fecho integral de $Y$ em $L$ é uma soma de pré-esquemas, um dos quais é o fecho integral de $Y$ em $L_1$. O corolário decorre imediatamente de (18.10.14).
+
+Quando, por exemplo, $A$ é o anel dos inteiros de um corpo de números algébricos $K$, e $K'$ e $L$ são extensões algébricas de $K$, há exemplos clássicos que mostram que a relação $C_1=A[C,A']$ falha quando $L$ não é não ramificada sobre $A$ [\ ].
+
+\begin{env}[18.10.15]
+\label{IV.18.10.15}
+Suponhamos que $Y=\Spec(A)$ seja afim, que $A$ seja íntegro e integralmente fechado; sejam $K$ seu corpo de frações, $L$ uma extensão finita separável de $K$, e suponhamos que o fecho integral $C$ de $A$ em $L$ seja um $A$-módulo \emph{projetivo} de tipo finito (o que, por exemplo, ocorre se $A$ é um anel de Dedekind (Bourbaki, \emph{Alg. comm.}, cap.~VII, \textsection~4, n\textsuperscript{o}~10, prop.~22)). Dizer que $L$ é não ramificada sobre $A$ significa que $C$ é \emph{étale} (18.10.10) e, em virtude de (18.2.7, (ii)), isso equivale a dizer que o \emph{discriminante} $d_{C/A}$ de $\Spec(C)$ sobre $\Spec(A)$ é \emph{invertível} em $A$. No caso particular em que $C$ é um $A$-módulo \emph{livre} e $(x_i)_{1\leq i\leq n}$ é uma base de $C$ sobre $A$, isso significa que $\det(\operatorname{Tr}_{C/A}(x_ix_j))$ é invertível em $A$.
+\end{env}
+
+\begin{theorem}[18.10.16]
+\label{IV.18.10.16}
+Sejam $Y$ um pré-esquema íntegro, $\eta$ seu ponto genérico, e $f:X\to Y$ um morfismo separado e localmente de tipo finito. Supõe-se que toda componente irredutível de $X$ domine $Y$ e que a fibra genérica $X_\eta=f^{-1}(\eta)$ seja um pré-esquema finito sobre $K=\boldsymbol{k}(\eta)$, de modo que $(X_\eta)_{\mathrm{red}}$ seja igual a $\Spec(L)$, onde $L=\prod_iL_i$ é um produto de extensões finitas $L_i$ de $K$. Põe-se $n=[L:K]=\sum_i[L_i:K]$, $n_s=\sum_i[L_i:K]_s$ \textup{(soma dos graus separáveis dos $L_i$)}.
+
+Seja $y$ um ponto \textup{geometricamente unirrama} de $Y$, e designemos por $n(y)$ a soma dos graus separáveis sobre $\boldsymbol{k}(y)$ dos corpos residuais dos pontos \textup{isolados} de $f^{-1}(y)$. Então:
+\begin{enumerate}
+  \item[\textup{(i)}] Tem-se $n(y)\leq n_s\leq n$.
+  \item[\textup{(ii)}] Suponhamos que $X$ seja reduzido e que o ponto $y$ seja normal em $Y$. Para que $n(y)=n$, é necessário e suficiente que exista uma vizinhança aberta $U$ de $y$ em $Y$ tal que a restrição $f^{-1}(U)\to U$ de $f$ seja um morfismo étale e finito.
+\end{enumerate}
+\end{theorem}
+
+A) \emph{Redução ao caso em que $f$ é quase-finito.} --- Sabe-se (13.1.4) que o conjunto $Z$ dos pontos $x\in X$ isolados em $f^{-1}(f(x))$ é aberto em $X$ e, por hipótese, $Z$ contém $f^{-1}(\eta)$. Como $f^{-1}(\eta)$ é finito, $Z$ é a união filtrante crescente de abertos quase-compactos $V_\lambda$ que contêm $f^{-1}(\eta)$ (e, portanto, são densos em $X$ por hipótese). Se $n_\lambda(y)$ é a soma dos graus separáveis sobre $\boldsymbol{k}(y)$ dos corpos residuais dos pontos de $V_\lambda\cap f^{-1}(y)$, tem-se $n(y)=\sup_\lambda n_\lambda(y)$; para demonstrar (i), bastará mostrar que $n_\lambda(y)\leq n_s$. Por outro lado, se $n(y)=n$, existe um índice $\lambda$ tal que $n_\lambda(y)=n$. Suponhamos demonstrado que então existe uma vizinhança aberta $U$ de $y$ em $Y$ tal que a restrição $V_\lambda\cap f^{-1}(U)\to U$ de $f$ seja um morfismo étale e finito. Como $f$ é separado, a injeção canônica $V_\lambda\cap f^{-1}(U)\to f^{-1}(U)$ também é um morfismo finito (\textbf{II}, 6.1.5, (v)), de modo que $V_\lambda\cap f^{-1}(U)$ é fechado em $f^{-1}(U)$ (\textbf{II}, 6.1.10); mas, sendo denso em todo $f^{-1}(U)$, coincide necessariamente com ele.
+
+B) \emph{Redução ao caso em que $X$ é reduzido, $f$ finito e $Y=\Spec(\sh{O}_{Y,y})$.} --- Observe-se que a hipótese sobre $f$ implica que ela também se verifica para $f_{\mathrm{red}}$ e que a conclusão de (i) diz respeito apenas a $f_{\mathrm{red}}$. Portanto, pode-se substituir em toda parte $f$ por $f_{\mathrm{red}}$ e supor que $X$ é reduzido.
+\oldpage[IV-4]{164}
+
+Por outro lado, em virtude de (18.12.13)\footnote{O leitor verificará que (18.10.16) não é utilizado na demonstração de (18.12.13). Se $f$ é localmente de apresentação finita (resp. quase-projetivo), pode-se substituir (18.12.13) por (8.12.8) (resp. (8.12.6)).}, pode-se (após substituir $Y$ por uma vizinhança aberta afim $V$ de $y$ e $f$ por sua restrição $f^{-1}(V)\to V$) fatorar $f$ como $X\xrightarrow{j}X'\xrightarrow{g}Y$, onde $g$ é \emph{finito} e $j$ uma imersão aberta. Como $X$ é reduzido, pode-se substituir $X'$ pelo subpré-esquema fechado reduzido cujo espaço subjacente é $\overline{j(X)}$ (\textbf{I}, 5.2.2), e supor assim que $X'$ é reduzido e que toda componente irreducível de $X'$ domina $Y$. Além disso, $j(X)$ é um aberto denso de $X'$ e, por hipótese, tem apenas um número finito de componentes irreducíveis; portanto, ($\mathbf{0}_{\mathrm I}$, 1.2.7), as componentes irreducíveis de $X'$ são os fechos das de $j(X)$, e a fibra $g^{-1}(\eta)$ identifica-se com $f^{-1}(\eta)$. Se se supuser demonstrado o teorema quando, além disso, $f$ é um morfismo \emph{finito}, poder-se-á aplicá-lo a $g$ e, como $f^{-1}(y)$ se identifica com um subpré-esquema de $g^{-1}(y)$, a relação (i) para $g$ implica a mesma relação para $f$. Suponhamos, por outro lado, que $n(y)=n$; então, pelo exposto, pode-se aplicar a conclusão de (ii) ao morfismo $g$ e, substituindo $Y$ por uma vizinhança aberta de $y$ se necessário, supor que $g$ é étale e, portanto, também $f$; além disso, tem-se então $f^{-1}(y)=g^{-1}(y)$. Como o morfismo $g$ é fechado e $j(X)$ é aberto em $X'$, existe uma vizinhança $U$ de $y$ em $Y$ tal que $j(X)\cap g^{-1}(U)=j(f^{-1}(U))$, o que demonstra que (ii) também vale para $f$.
+
+Assim, reduz-se ao caso em que $f$ é, além disso, um morfismo \emph{finito}. É imediato que, para demonstrar (i), pode-se restringir ao caso $Y=\Spec(\sh{O}_{Y,y})$. Mostremos que o mesmo vale para demonstrar (ii). Com efeito, suponhamos demonstrado que a condição $n(y)=n$ implica que $X\times_Y\Spec(\sh{O}_{Y,y})$ é étale e finito sobre $\Spec(\sh{O}_{Y,y})$; como isso implica que $f$ é plano e formalmente não ramificado nos pontos de $f^{-1}(y)$, e $Y$ é \emph{íntegro}, conclui-se de (18.4.13) que $f$ é \emph{étale nos pontos de} $f^{-1}(y)$ e, portanto, também em uma vizinhança aberta $V$ de $f^{-1}(y)$ em $X$; mas, como $f$ é um morfismo finito, logo fechado, $V$ contém um aberto da forma $f^{-1}(U)$, onde $U$ é uma vizinhança aberta de $y$ em $Y$.
+
+C) \emph{Redução ao caso em que $Y=\Spec(\sh{O}_{Y,y})$ e $\sh{O}_{Y,y}$ é estritamente local.} --- Ponhamos $A=\sh{O}_{Y,y}$, e seja $A'={}^{hs}\!A$ a henselização estrita de $A$ (18.8.7), que é um anel local íntegro e geometricamente unirrama (18.8.16). Seja $Y'=\Spec(A')$, e sejam $y'$ o ponto fechado e $\eta'$ o ponto genérico de $Y'$; $y'$ está sobre $y$ e, como o morfismo $g:Y'\to Y$ é plano (18.8.8), $\eta'$ está sobre $\eta$ (2.3.4). Ponhamos $X'=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$; $f'$ é finito e, como $g$ é plano, toda componente irreducível de $X'$ domina $Y'$ (2.3.7).
+Se $n'(y')$, $n'$ e $n'_s$ são os números definidos para $f'$ da mesma maneira que $n(y)$, $n$ e $n_s$ para $f$, tem-se $n'_s=n_s$ e $n'(y')=n(y)$ (\textbf{I}, 6.4.8) e, portanto, é equivalente demonstrar a afirmação (i) do enunciado para $f$ ou para $f'$. Além disso, se $X$ é reduzido e $y$ um ponto normal de $Y$ (logo $A$ integralmente fechado), então $A'$ é integralmente fechado (18.8.12). Por outro lado, deduz-se da definição (18.8.7), da observação (8.1.2, \emph{a)}) e do teorema do limite indutivo duplo que $A'$ é um limite indutivo de anéis $A_\alpha$ tais que os morfismos $\Spec(A_\alpha)\to\Spec(A)=Y$ são étale; por conseguinte, $X'$ é o limite projetivo dos $X_\alpha=X\otimes_A A_\alpha$, que são étale sobre $X$ e, portanto, reduzidos, pois $X$ o é (17.5.7); passando ao limite,
+\oldpage[IV-4]{165}
+deduz-se que $X'$ é reduzido (8.7.1). Ora, se $n(y)=n$, tem-se $n_s=n$ e, por conseguinte, os corpos residuais nos pontos de $X_\eta$ são necessariamente separáveis sobre $\boldsymbol{k}(\eta)$; os corpos residuais nos pontos de $X'_{\eta'}$ são, portanto, algébricos e separáveis sobre $\boldsymbol{k}(\eta')$ (4.6.1), isto é, $n'_s=n'=n$, e, pelo exposto, $n'(y')=n'$. O morfismo $f'$ tem, assim, as mesmas propriedades que $f$ e, se se demonstrar que $f'$ é étale, deduzir-se-á que $f$ é étale por (17.7.1).
+
+D) \emph{Fim da demonstração.} --- Suponhamos, portanto, que $A$ seja estritamente local. Como $A$ é henseliano e o morfismo $f$ é finito, deduz-se de (18.5.11) que, se $x_j$ ($1\leq j\leq m$) são os pontos distintos de $f^{-1}(y)$, $X$ é a \emph{soma} dos subpré-esquemas abertos $\Spec(\sh{O}_{X,x_j})=X_j$, que são, portanto, as componentes conexas de $X$. Por hipótese, cada um deles domina $Y$, logo intersecta $f^{-1}(\eta)$, e, por conseguinte, o número de pontos de $f^{-1}(\eta)$ é $\geq m$; \emph{a fortiori}, tem-se $n_s\geq m$. Mas, como $\boldsymbol{k}(y)$ é separavelmente fechado e os $\boldsymbol{k}(x_j)$ são algébricos sobre $\boldsymbol{k}(y)$, são necessariamente extensões \emph{radiciais} de $\boldsymbol{k}(y)$, logo $m=n(y)$, o que demonstra (i). Suponhamos agora satisfeitas as hipóteses de (ii); as relações $n(y)=n_s=n$ implicam, em primeiro lugar, como toda componente irreducível de $X$ domina $Y$, que cada $X_j$ é \emph{irredutível}; além disso, como os $X_j$ são \emph{reduzidos}, são \emph{íntegros}; finalmente, as relações $m=n_s=n$ implicam que, para o ponto genérico $\xi_j$ de $X_j$, $\boldsymbol{k}(\xi_j)$ é uma extensão separável de $\boldsymbol{k}(\eta)$ de grau 1 e, portanto, isomorfa a $\boldsymbol{k}(\eta)$; em outras palavras, a restrição $f|X_j:X_j\to Y$ de $f$ é um morfismo \emph{finito e birracional}; além disso, $X_j$ é \emph{íntegro} e, por hipótese, $Y$ é \emph{normal}; portanto, (8.12.10.1) $f|X_j$ é um \emph{isomorfismo}, o que demonstra que $f$ é \emph{étale} e conclui a demonstração de (18.10.16).
+
+\begin{remark}[18.10.17]
+\label{IV.18.10.17}
+O método de «localização étale» utilizado na demonstração de (18.10.16) também permite aprimorar os resultados de (15.5.1), eliminando a hipótese noetheriana. Tem-se primeiro o seguinte resultado, que generaliza (15.5.2):
+\end{remark}
+
+\begin{env}[18.10.17.1]
+\label{IV.18.10.17.1}
+\emph{Seja $f:X\to Y$ um morfismo separado e quase-finito, e seja $y$ um ponto de $Y$ tal que $f$ seja universalmente aberto nos pontos de $f^{-1}(y)$. Então, para toda generalização $y'$ de $y$, tem-se $n(y)\leq n(y')$.}
+\end{env}
+
+Pode-se substituir $Y$ pelo subpré-esquema fechado reduzido $Z$ cujo espaço subjacente é $\overline{\{y'\}}$ e $X$ por $f^{-1}(Z)$, e supor assim que $Y$ é íntegro com ponto genérico $y'$. Usando (18.12.13) como em (18.10.16, B)), pode-se supor que $X$ é um aberto denso de um pré-esquema $X'$ e que $f$ é a restrição a $X$ de um morfismo \emph{finito} $g:X'\to Y$. Mostremos que $g^{-1}(y')=f^{-1}(y')$. Com efeito, seja $i:g^{-1}(y')\to X'$ a injeção canônica, que é um morfismo plano porque $y'$ é o ponto genérico de $Y$ (\textbf{I}, 3.6.5); pode-se escrever $f^{-1}(y')=i^{-1}(X)$. Por outro lado, a injeção canônica $j:X\to X'$ é um morfismo de tipo finito, pois o composto $g\circ j=f$ é de tipo finito e $g$ é separado (1.5.4); portanto, $X$ é um aberto retrocompacto de $X'$ e, por conseguinte, é proconstrutível em $X'$ (1.9.5, (v)). Deduz-se então de (2.3.10) que $i^{-1}(\overline{X})=\overline{i^{-1}(X)}$ isto é, $f^{-1}(y')$ é denso em $g^{-1}(y')$; mas, como $g^{-1}(y')$ é discreto, necessariamente $f^{-1}(y')=g^{-1}(y')$.
+
+Assim, reduz-se a demonstrar que a soma dos números $[\boldsymbol{k}(x):\boldsymbol{k}(y)]_s$, quando $x$ percorre o conjunto dos pontos de $g^{-1}(y)$ nos quais $g$ é universalmente aberto, é no máximo igual
+\oldpage[IV-4]{166}
+ao número $n(y')$ (para o morfismo $g$). Usando, em seguida, o fato de que a propriedade de ser universalmente aberto em um ponto é preservada por mudança de base, mostra-se, como em (18.10.16, C)) que se pode reduzir ao caso $Y=\Spec(\sh{O}_{Y,y})$, com $\sh{O}_{Y,y}$ \emph{estritamente local}. Então, com as notações de (18.10.16, D)), $X$ é a soma dos subpré-esquemas abertos $X_j=\Spec(\sh{O}_{X,x_j})$, onde $x_j$ percorre $g^{-1}(y)$; a hipótese de que $g$ seja \emph{aberto} em um desses pontos $x_j$ implica que o subpré-esquema $X_j$ correspondente domina $Y$ (1.10.3); conclui-se como em (18.10.16, D)).
+
+Deduz-se, em seguida, de (18.10.17.1) que \emph{as conclusões de} (15.5.1) \emph{continuam válidas quando já não se supõe que $Y$ seja localmente noetheriano, mas apenas que $f$ seja separado, quase-finito e de apresentação finita.}
+
+Com efeito, para demonstrar a afirmação (i) de (15.5.1), observa-se que, como $f$ é de apresentação finita, o conjunto $E$ dos pontos $z\in Y$ tais que $n(z)\geq n(y)$ é localmente construtível (9.7.9); para mostrar que $y$ é interior a $E$, basta, em virtude de (1.10.1), ver que toda generalização $y'$ de $y$ pertence a $E$, o que não é senão (18.10.17.1).
+
+Para demonstrar a afirmação (ii) de (15.5.1), como $f$ é de apresentação finita, pode-se usar (8.10.5, (xii)) aplicado segundo o método de (8.1.2, \emph{a)}) e, portanto, supor desde já que $Y=\Spec(\sh{O}_{Y,y})$. Aplicando, em seguida, (2.7.1, (vii)), vê-se que, mediante a mudança de base fielmente plana $Y'\to Y$, onde $Y'=\Spec({}^{hs}\!\sh{O}_{Y,y})$, pode-se supor que o anel $\sh{O}_{Y,y}$ é \emph{estritamente local}. Aplicando (18.5.11, \emph{c)}), vê-se então que, se $x_j$ ($1\leq j\leq n$) são os pontos de $f^{-1}(y)$, $X$ é a \emph{soma} de $n$ subpré-esquemas abertos $X_j=\Spec(\sh{O}_{X,x_j})$ que são \emph{finitos} sobre $Y$, e de um pré-esquema aberto $X''$. Se se demonstrar que $X''=\varnothing$, ter-se-á demonstrado que $f$ é finito e, portanto, próprio. Ora, como os corpos $\boldsymbol{k}(x_j)$ são extensões algébricas de $\boldsymbol{k}(y)$, são \emph{radiciais} e, por conseguinte, $n(y)=n$; como $f$ é aberto em cada um dos pontos $x_j$, $X_j$ domina $Y$ (1.10.3), logo a restrição de $f$ a $X_j$, por ser um morfismo \emph{finito}, é \emph{sobrejetivo} (\textbf{II}, 6.1.10). A hipótese de que $z\leadsto n(z)$ é constante em $Y$ implica, portanto, que $X''\cap f^{-1}(z)=\varnothing$ para todo $z\in Y$, isto é, $X''=\varnothing$.
+
+Finalmente, a demonstração de (iii) reproduz sem alterações a que foi dada em (15.5.1).
+
+\begin{env}[18.10.17.2]
+\label{IV.18.10.17.2}
+Por métodos análogos que utilizam a henselização estrita, na maioria dos resultados das \textsection\textsection~14 e 15 podem-se eliminar as hipóteses noetherianas.
+\end{env}
+
+\begin{lemma}[18.10.18]
+\label{IV.18.10.18}
+Sejam $X$, $Y$ dois pré-esquemas, $f:X\to Y$ um morfismo birracional\footnote{Entendemos por isso a noção definida em (6.15.4), mas sem supor que $X$ e $Y$ sejam reduzidos.}, $x$ um ponto de $X$. Para que $f$ seja um isomorfismo local no ponto $x$, é necessário e suficiente que $f$ seja étale no ponto $x$. Para que $f$ seja uma imersão aberta, é necessário e suficiente que $f$ seja étale e separado.
+\end{lemma}
+
+As condições enunciadas são trivialmente necessárias; tudo se reduz a ver que são suficientes. Para a primeira afirmação, a questão é local em $X$ e $Y$, de modo que se pode supor que $f$ é étale e que $X$ e $Y$ são afins, logo $f$ \emph{separado}, e reduz-se a demonstrar a segunda afirmação. Em virtude de (17.9.1), é preciso demonstrar que $f$ é \emph{radicial}. Seja, pois, $y\in Y$ e demonstremos que $f^{-1}(y)$ é radicial sobre $\boldsymbol{k}(y)$. A mudança de base $\Spec(\sh{O}_{Y,y})\to Y$ não altera o fato de que $f$ seja étale, separado e birracional, de modo que se pode limitar ao caso $Y=\Spec(A)$, com $A=\sh{O}_{Y,y}$.
+Seja então $A'={}^{hs}\!A$, que é um anel local e um $A$-módulo
+\oldpage[IV-4]{167}
+fielmente plano (18.8.8), sendo local o homomorfismo $A\to A'$. Ponhamos $Y'=\Spec(A')$, $X'=X_{(Y')}$, $f'=f_{(Y')}:X'\to Y'$, de modo que $f'$ é étale e separado; além disso, como o morfismo $Y'\to Y$ é plano, o raciocínio de (6.15.4.1) mostra que $f'$ também é birracional. Se $y'$ é o ponto fechado de $Y'$, bastará, em virtude de (2.6.1, (v)), demonstrar que $f'^{-1}(y')$ é radicial sobre $\boldsymbol{k}(y')$; como $f'$ é étale, bastará demonstrar que $f'^{-1}(y')$ contém \emph{no máximo um ponto} (17.6.1, \emph{c$'$)}).
+
+Suponhamos, pois, que $Y=\Spec(A)$, que $A$ é estritamente local e que $f$ é separado, étale e birracional e demonstremos que $f^{-1}(y)$ não pode conter mais de um ponto. Com efeito, se em $f^{-1}(y)$ existissem dois pontos distintos $x_1$, $x_2$, existiriam duas $Y$-seções $u_1$, $u_2$ de $f$ tais que $u_1(y)=x_1$ e $u_2(y)=x_2$ (18.8.1); mas, como $f$ é étale e separado, $u_1$ e $u_2$ seriam isomorfismos de $Y$ sobre duas componentes conexas (abertas) de $X$ (17.9.4), e haveria, portanto, pelo menos dois pontos máximos de $X$ sobre todo ponto máximo de $Y$, o que contradiz a hipótese de que $f$ é \emph{birracional}.
+
+\begin{proposition}[18.10.19]
+\label{IV.18.10.19}
+Seja $Y$ um pré-esquema reduzido cujo conjunto de componentes irredutíveis é localmente finito, $f:X\to Y$ um morfismo separado, localmente de tipo finito e formalmente não ramificado, $g$ uma $Y$-seção racional de $f$ \textup{(isto é,} uma $Y$-aplicação racional de $Y$ em $X$\textup{)}, $U$ o domínio de definição de $g$ \textup{(\textbf{I}, 7.2.1)}, e seja $Z$ o fecho de $g(U)$ em $X$. Então, para todo ponto $y\in Y\setmin U$ tal que $Y$ seja geometricamente unirrama no ponto $y$, tem-se $Z_y=Z\cap f^{-1}(y)=\varnothing$. Em particular, se $Y$ é geometricamente unirrama, $g(U)$ é uma parte simultaneamente aberta e fechada de $X$. Se, para toda parte fechada \emph{irredutível} $T$ de $X$, $f(T)$ é fechada em $Y$, $g$ está definida em todo ponto geometricamente unirrama de $Y$.
+\end{proposition}
+
+Como $Y$ é reduzido e $f$ separado, deduz-se de (\textbf{I}, 7.2.2) que existe uma $U$-seção $u$ de $f^{-1}(U)$ pertencente à classe $g$; além disso, por (17.4.1.2), como $f$ é formalmente não ramificado, $u$ é um isomorfismo de $U$ sobre o pré-esquema induzido no aberto $u(U)$ de $X$. Se se continuar a denotar por $Z$ o subpré-esquema reduzido de $X$ cujo espaço subjacente é $Z$, $g(U)=u(U)$, por ser reduzido, também é induzido por $Z$; portanto, a restrição $f'=f|Z$ de $f$ é um morfismo \emph{birracional} de $Z$ em $Y$ e, além disso, formalmente não ramificado, pois $f$ o é (17.1.3). Como a questão é local em $Y$, e $Y$ é reduzido e geometricamente unirrama (logo, íntegro) no ponto $y$, pode-se limitar (substituindo $Y$ por uma vizinhança aberta de $y$) ao caso em que $Y$ seja \emph{íntegro}; então $u(U)$ é irredutível, assim como $Z$, de modo que $Z$ também é íntegro. Então (\textbf{I}, 8.2.7), como $f'$ é dominante, o homomorfismo $\sh{O}_{Y,y}\to\sh{O}_{Z,x}$ é injetivo para todo $x\in Z_y$, e conclui-se de (18.10.2, (iii)) que $f'$ é um morfismo \emph{étale}; por ser separado e birracional, é um isomorfismo local no ponto $x$ em virtude de (18.10.18); mas isso implicaria que a $U$-seção $u$ poderia ser prolongada a um aberto distinto de $U$, em contradição com a definição deste último. Portanto, necessariamente $Z_y=\varnothing$, o que estabelece a primeira afirmação; a segunda é uma consequência evidente. Além disso, sob as hipóteses da última afirmação do enunciado, como $Z$ é fechado e irredutível, $f(Z)$ é fechado em $Y$ e, portanto, igual a $Y$, isto é, tem-se $Z_y\ne\varnothing$ para todo $y\in Y$, o que encerra a demonstração.
+
+\begin{remark}[18.10.20]
+\EGAReaderTarget{ega4.c04.rem.18-10-20}{IV.18.10.20}
+Seja $Y$ um pré-esquema localmente noetheriano. Diz-se que um morfismo $f:X\to Y$ é \emph{essencialmente próprio} se é \emph{localmente de tipo finito} e se,
+\oldpage[IV-4]{168}
+para todo $Y$-esquema da forma $Y'=\Spec(A)$, onde $A$ é um anel de valorização discreta, a aplicação canônica (\textbf{II}, 7.3.2.2) relativa ao $Y'$-pré-esquema $X\times_Y Y'$, é bijetiva.
+O raciocínio de (\textbf{II}, 7.3.8) demonstra que isso equivale a dizer que $f$ (suposto localmente de tipo finito) é \emph{separado} e que para toda mudança de base $Y''\to Y$, onde $Y''$ é \emph{localmente noetheriano}, a imagem por $f_{(Y'')}:X_{(Y'')}\to Y''$ de toda parte fechada \emph{irredutível} de $X''$ é \emph{fechada}. Dizer que $f$ é \emph{próprio} (para $Y$ localmente noetheriano) significa, portanto, que $f$ é \emph{essencialmente próprio e de tipo finito} (\textbf{II}, 7.3.8); mas encontram-se exemplos importantes de morfismos essencialmente próprios que não são de tipo finito (por exemplo, certos «pré-esquemas de Picard» ou certos «pré-esquemas de Néron-Severi» (cap. VI)). Deduz-se evidentemente de (18.10.19) que, se $Y$ é \emph{localmente noetheriano, reduzido e geometricamente unirrama}, e se o morfismo $f:X\to Y$ é \emph{essencialmente próprio e não ramificado}, então \emph{toda $Y$-seção racional de $f$ está definida em toda parte}.
+\end{remark}
+
+A proposição seguinte generaliza o critério (17.15.5) de suavidade de um morfismo $X\to Y$ quando $Y$ não é o espectro de um corpo:
+
+\begin{proposition}[18.10.21]
+\label{IV.18.10.21}
+Seja $f:X\to Y$ um morfismo localmente de apresentação finita, $x$ um ponto de $X$, $y=f(x)$, e suponhamos que o anel $\sh{O}_{Y,y}$ seja \emph{íntegro} e \emph{geometricamente unirrama}. Seja $r$ o número mínimo de geradores do $\sh{O}_{X,x}$-módulo $(\varOmega^1_{X/Y})_x$ \textup{(igual ao \emph{posto} do espaço vetorial sobre $\boldsymbol{k}(x)$ $(\varOmega^1_{X/Y})_x\otimes_{\sh{O}_{X,x}}\boldsymbol{k}(x))$)}. Então, para que $f$ seja suave no ponto $x$, é necessário e suficiente que, se $y'$ é o ponto genérico da única componente irredutível de $Y$ que contém $y$, exista uma generalização $x'$ de $x$ tal que $f(x')=y'$ e $\dim_{x'}f^{-1}(y')\geq r$.
+\end{proposition}
+
+Se $f$ é suave no ponto $x$, também o é em uma vizinhança aberta $U$ de $x$ e, portanto, em toda generalização $x'$ de $x$, e $\dim_{x'}(f^{-1}(f(x')))=r$ em cada um desses pontos, em virtude de (17.10.2). Como, além disso, $f$ é plano em $U$, existe uma generalização de $x$ situada sobre toda generalização de $y$ (2.3.4), o que demonstra que a condição é necessária. Para demonstrar que é suficiente, observemos primeiro que, por (17.5.1), basta demonstrar que o morfismo obtido de $f$ mediante a mudança de base $\Spec(\sh{O}_{Y,y})\to Y$ é suave no ponto $x$; portanto, pode-se supor que $Y=\Spec(\sh{O}_{Y,y})$.
+
+A questão é local em $X$; portanto (por (16.4.22) e ($\mathbf{0}_{\mathrm I}$, 5.2.2)), pode-se supor que $X$ é afim e que existem $r$ seções $s_i$ ($1\leq i\leq r$) de $\sh{O}_X$ sobre $X$ tais que as seções $d_{X/Y}(s_i)$ geram $\varOmega^1_{X/Y}$. Seja
+\[
+  g:X\to Z=Y[T_1,\ldots,T_r]=\mathbf V^r_Y
+\]
+o $Y$-morfismo correspondente ao homomorfismo $\sh{O}_Y^r\to f_*(\sh{O}_X)$ de $\sh{O}_Y$-módulos definido pelas $s_i$ (consideradas como seções de $f_*(\sh{O}_X)$ sobre $Y$) (\textbf{II}, 1.2.7). Tem-se a sequência exata (16.4.19)
+\[
+  g^*(\varOmega^1_{Z/Y})\longrightarrow\varOmega^1_{X/Y}\longrightarrow\varOmega^1_{X/Z}\longrightarrow0.
+\]
+Como os $dT_i$ ($1\leq i\leq r$) geram $\varOmega^1_{Z/Y}$, deduz-se da definição de $g$ que o homomorfismo $g^*(\varOmega^1_{Z/Y})\to\varOmega^1_{X/Y}$ é sobrejetivo, logo $\varOmega^1_{X/Z}=0$, e $g$ é, portanto, \emph{não ramificado} (17.4.1). Vamos demonstrar que $g$ é \emph{étale} no ponto $x$, e, levando em conta (17.3.8), isso provará que $f$ é suave no ponto $x$. Como se supõe que $\sh{O}_{Y,y}$ é íntegro e geometricamente
+\oldpage[IV-4]{169}
+unirrama, o mesmo ocorre com $\sh{O}_{Z,z}$ (17.5.7), onde $z=g(x)$, pois o morfismo estrutural $Z\to Y$ é suave (17.3.8). Em virtude de (18.10.1), basta demonstrar que o homomorfismo $\sh{O}_{Z,z}\to\sh{O}_{X,x}$ é injetivo; isso equivale a ver que o morfismo correspondente $\Spec(\sh{O}_{X,x})\to\Spec(\sh{O}_{Z,z})$ é \emph{dominante}, uma vez que $\sh{O}_{Z,z}$ é íntegro (\textbf{I}, 1.2.7).
+Seja $y'$ o ponto genérico de $Y=\Spec(\sh{O}_{Y,y})$ e seja $z'$ o ponto genérico de $Z=\Spec(\sh{O}_{Y,y}[T_1,\ldots,T_n])$, que é íntegro; se $h:Z\to Y$ é o morfismo estrutural, tem-se $h(z')=y'$. Basta demonstrar que existe em $f^{-1}(y')$ uma generalização $x'$ de $x$ tal que a imagem de $x'$ pelo morfismo $g_{y'}:f^{-1}(y')\to h^{-1}(y')$ seja igual a $z'$. Além disso, $z'$ é também o ponto genérico de $h^{-1}(y')=\Spec(\boldsymbol{k}(y')[T_1,\ldots,T_r])$; como o morfismo $g_{y'}$ é não ramificado, logo quase-finito (17.4.2), o mesmo vale para sua restrição a toda componente irredutível de $f^{-1}(y')$; como $f^{-1}(y')$ e $h^{-1}(y')$ são localmente noetherianos e $\dim(h^{-1}(y'))=r$, deduz-se de (5.4.1) que a restrição de $g_{y'}$ a toda componente irredutível \emph{de dimensão} $\geq r$ de $f^{-1}(y')$ é um morfismo dominante. Ora, por hipótese, existe uma componente desse tipo que contém uma generalização de $x$; \emph{a fortiori}, seu ponto genérico é uma generalização de $x$, de onde se segue a conclusão.

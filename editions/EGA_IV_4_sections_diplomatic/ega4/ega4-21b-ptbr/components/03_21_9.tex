@@ -1,0 +1,249 @@
+\subsection{Divisores sobre os pré-esquemas de dimensão 1}
+\EGAReaderTarget{ega4.c04.subsec.21-9}{subsection:IV.21.9}
+\label{IV.21.9}
+
+\begin{env}[21.9.1]
+\label{IV.21.9.1}
+Sejam $X$ um espaço topológico, $x$ um ponto de $X$ e $i_x:\{x\}\to X$ a injeção canônica.
+Se $A(x)$ é um grupo abeliano, pode-se considerá-lo como um feixe de grupos abelianos sobre o espaço $\{x\}$ reduzido a um só ponto e tomar sua imagem direta $(i_x)_*(A(x))$, que é um feixe de grupos abelianos sobre $X$ \sref[$\mathbf{0}_{\mathrm I}$]{0.3.4.1};
+das definições resulta imediatamente que, para todo aberto $U$ de $X$, $\Gamma(U,(i_x)_*(A(x)))=A(x)$ se $x\in U$, e é $0$ no caso contrário;
+portanto, para $y\in\overline{\{x\}}$ tem-se $((i_x)_*(A(x))_y=A(x)$, e para $y\notin\overline{\{x\}}$, $((i_x)_*(A(x))_y=0$.
+
+Se agora $\sh{F}$ é um feixe de grupos abelianos sobre $X$ e $Y$ um subconjunto de $X$, para todo aberto $U$ de $X$ há um homomorfismo canônico
+\[
+\label{IV.21.9.1.1}
+  \Gamma(U,\sh{F})\to\prod_{x\in U\cap Y}\sh{F}_x
+  =\prod_{x\in Y}\Gamma(U,(i_x)_*(\sh{F}_x))
+  \tag{21.9.1.1}
+\]
+e, como esses homomorfismos comutam com as aplicações de restrição, definem um homomorfismo canônico de \emph{feixes}
+\[
+\label{IV.21.9.1.2}
+  j_Y:\sh{F}\to\prod_{x\in Y}(i_x)_*(\sh{F}_x).
+  \tag{21.9.1.2}
+\]
+\end{env}
+
+\begin{lemma}[21.9.2]
+\label{IV.21.9.2}
+Sejam $X$ um espaço topológico localmente noetheriano, $X_0$ o conjunto de seus pontos fechados e $\sh{F}$ um feixe de grupos abelianos sobre $X$.
+As condições seguintes são equivalentes:
+\begin{enumerate}[label=\emph{\alph*)}]
+  \item O homomorfismo canônico $j_{X_0}:\sh{F}\to\prod_{x\in X_0}(i_x)_*(\sh{F}_x)$ é injetivo e tem por imagem $\bigoplus_{x\in X_0}(i_x)_*(\sh{F}_x)$.
+  \item[\rm a$'$)] Existe uma família de grupos abelianos $(A(x))_{x\in X_0}$ tal que $\sh{F}$ seja isomorfo a $\bigoplus_{x\in X_0}(i_x)_*(A(x))$.
+  \item Toda seção de $\sh{F}$ sobre um aberto $U$ de $X$ tem suporte discreto contido em $X_0$.
+\end{enumerate}
+Quando isso ocorre, para todo $x\in X_0$, o grupo $A(x)$ é determinado a menos de um único isomorfismo e é isomorfo a $\sh{F}_x$.
+Além disso, o feixe $\sh{F}$ é então flácido.
+\end{lemma}
+
+\begin{proof}
+
+Como os pontos de $X_0$ são fechados em $X$, tem-se $((i_x)_*(A(x))_y=0$ para todo 
+\oldpage[IV-4]{285}
+$y\neq x\in X_0$;
+essa observação prova a afirmação de unicidade relativa aos grupos $A(x)$ e, por outro lado, é claro que \emph{a)} implica \emph{a$'$)}.
+Para ver que \emph{a$'$)} implica \emph{b)}, pode-se limitar ao caso em que $U$ é noetheriano;
+então (G, II, 3.10) tem-se
+\[
+  \Gamma(U,\bigoplus_{x\in X_0}(i_x)_*(A(x)))
+  =\bigoplus_{x\in X_0}\Gamma(U,(i_x)_*(A(x))),
+\]
+portanto, toda seção $s$ de $\sh{F}$ sobre $U$ é soma direta de um número \emph{finito} de seções $s_k\in\Gamma(U,(i_{x_k})_*(A(x_k)))$ ($1\leq k\leq n$), com $x_k\in X_0$.
+Mas, como $x_k$ é fechado em $X$, o suporte de $s_k$ se reduz a $x_k$; portanto, o suporte de $s$ está contido no conjunto finito dos $x_k$, que é evidentemente discreto, pois os pontos $x_k$ são fechados em $X$.
+Demonstremos enfim que \emph{b)} implica \emph{a)};
+para todo aberto noetheriano $U$, todo suporte de uma seção de $\sh{F}$ sobre $U$, sendo discreto e quase-compacto, é \emph{finito}.
+Deduz-se, portanto, da hipótese \emph{b)} que, para todo aberto noetheriano $U$, a imagem do homomorfismo \sref{IV.21.9.1.1} (para $Y=X_0$) está contida em $\bigoplus_{x\in X_0}\Gamma(U,(i_x)_*(\sh{F}_x))$ e que esse homomorfismo é injetivo, o que estabelece \emph{a)}.
+
+Por fim, para mostrar que $\sh{F}$ é flácido, consideremos uma seção $s$ de $\sh{F}$ sobre um aberto $U$ de $X$;
+como o suporte de $s$ é um subespaço discreto e fechado de $X$, prolonga-se $s$ a uma seção $s'$ de $\sh{F}$ sobre $X$ pondo $s'_x=0$ em $X\setmin U$.
+\end{proof}
+
+\begin{remarks}[21.9.3]
+\label{IV.21.9.3}
+\begin{enumerate}[label=(\roman*)]
+  \item Na condição \emph{b)} de \sref{IV.21.9.2}, não basta supor que o suporte de toda seção de $\sh{F}$ sobre um aberto qualquer de $X$ seja \emph{discreto};
+é o que mostra o exemplo em que se toma $X$ como o espectro de um anel de valorização discreta, com um ponto fechado $b$ e um ponto genérico $a$, e $\sh{F}$ como o feixe de grupos abelianos tal que $\sh{F}_b=0$ e $\sh{F}_a=\bb{Z}$.
+
+  \item Supondo satisfeitas as condições de \sref{IV.21.9.2}, seja $E$ um subconjunto discreto de $X_0$ e, para todo $x\in E$, seja $a(x)$ um elemento de $A(x)$.
+Existe então uma única seção $t$ de $\bigoplus_{x\in X_0}(i_x)_*(A(x))$ sobre $X$ tal que $t_x=a(x)$ para todo $x\in E$ e que o suporte de $t$ esteja contido em $E$.
+Com efeito, para todo aberto noetheriano $U$, $E\cap U$ é finito, e basta tomar como $t$ a seção de $\bigoplus_{x\in X_0}(i_x)_*(A(x))$ cuja restrição a cada aberto noetheriano $U$ seja a soma dos $a(x)$ para $x\in E\cap U$.
+\end{enumerate}
+\end{remarks}
+
+\begin{proposition}[21.9.4]
+\label{IV.21.9.4}
+Sejam $X$ um pré-esquema localmente noetheriano de dimensão $\leq1$ e $X^{(1)}$ o conjunto dos pontos $x\in X$ tais que $\dim(\sh{O}_{X,x})=1$.
+Tem-se então um isomorfismo canônico
+\[
+\label{IV.21.9.4.1}
+  \sh{D}iv_X\simto\bigoplus_{x\in X^{(1)}}(i_x)_*(\operatorname{Div}(\sh{O}_{X,x}))
+  \tag{21.9.4.1}
+\]
+e $\sh{D}iv_X$ é flácido.
+\end{proposition}
+
+\begin{proof}
+Tendo em conta o isomorfismo \sref{IV.21.4.6.1}, o homomorfismo \sref{IV.21.9.4.1} é definido por \sref{IV.21.9.1.2}:
+demonstremos que é uma bijeção.
+Como $\dim(X)\leq1$, os pontos de $X^{(1)}$ são os \emph{pontos fechados não isolados} de $X$.
+Reduz-se a demonstrar que:
+1\textsuperscript{o} $\sh{D}iv_X$ verifica a condição \emph{b)} de \sref{IV.21.9.2};
+2\textsuperscript{o} para todo ponto isolado $x\in X$, tem-se $(\sh{D}iv_X)_x=0$.
+O segundo ponto decorre de que então $\sh{O}_{X,x}$ é um anel artiniano e de que todo elemento regular de $\sh{O}_{X,x}$ é, portanto, invertível.
+
+Para 1\textsuperscript{o}, basta observar que, para todo aberto $U$ de $X$ e todo divisor $D\in\operatorname{Div}(U)$, os pontos maximais do suporte $S$ de $D$ são tais que 
+\oldpage[IV-4]{286}
+$\operatorname{prof}(\sh{O}_{X,x})=1$ \sref{IV.21.1.9} e, portanto, \emph{a fortiori}, pertencem a $X^{(1)}\cap U$;
+como $\dim(X)\leq1$, o conjunto desses pontos é igual a $S$, e $S$ é, por conseguinte, discreto, pois o conjunto das componentes irredutíveis de $S$ é localmente finito.
+\end{proof}
+
+\begin{corollary}[21.9.5]
+\label{IV.21.9.5}
+Seja $X$ um pré-esquema localmente noetheriano de dimensão $\leq1$.
+Para todo subconjunto discreto $E\subset X^{(1)}$ e toda família $(D(x))_{x\in E}$ com $D(x)\in\operatorname{Div}(\sh{O}_{X,x})$, existe um único divisor $D$ sobre $X$ tal que o suporte de $D$ esteja contido em $E$ e $D_x=D(x)$ para todo $x\in E$.
+\end{corollary}
+
+\begin{proof}
+Isso decorre de \sref{IV.21.9.4} e de \sref{IV.21.9.3}[(ii)].
+\end{proof}
+
+\begin{corollary}[21.9.6]
+\label{IV.21.9.6}
+Seja $X$ um pré-esquema localmente noetheriano de dimensão $\leq1$;
+todo divisor $D$ sobre $X$ é da forma $D'\setmin D''$, em que $D'$ e $D''$ são dois divisores $\geq0$ cujos suportes estão contidos no de $D$.
+\end{corollary}
+
+\begin{proof}
+Em virtude de \sref{IV.21.9.5}, reduz-se imediatamente ao caso em que $X=\Spec(A)$, sendo $A$ um anel local noetheriano;
+basta então observar que $M(X)$ é o anel total de frações de $A$, e que uma seção de $\sh{M}^*_X$ sobre $X$ se escreve, por definição, como quociente $b/a$ de dois elementos regulares de $A$.
+\end{proof}
+
+\begin{corollary}[21.9.7]
+\label{IV.21.9.7}
+Sejam $X$ um pré-esquema localmente noetheriano de dimensão $\leq1$, sem pontos isolados, e $U$ um aberto denso em $X$.
+Existe então um divisor $D\geq0$ sobre $X$, cujo suporte está contido em $U$ e que encontra cada uma das componentes irredutíveis de $X$.
+\end{corollary}
+
+\begin{proof}
+Pode-se supor que $U$ é união de abertos disjuntos não vazios $U_\alpha$, cada um dos quais está contido em uma única componente irredutível de $X$;
+basta então tomar em cada $U_\alpha$ um ponto $x_\alpha$ fechado em $X$ (existe um, pois o único ponto genérico de $U_\alpha$ não pode ser isolado por hipótese) e aplicar \sref{IV.21.9.5} ao conjunto discreto dos $x_\alpha$.
+\end{proof}
+
+O interesse deste corolário é que ele permitirá demonstrar que uma curva algébrica separada $X$ sobre um corpo $k$ é quase-projetiva, pois o divisor $D\geq0$ definido em \sref{IV.21.9.7} é então necessariamente \emph{amplo} em virtude do teorema de Riemann-Roch para as curvas (cap.~V).
+
+\begin{env}[21.9.8]
+\label{IV.21.9.8}
+Para os pré-esquemas localmente noetherianos $X$ de dimensão $\leq1$, a prop.~\sref{IV.21.9.4} reduz a determinação de $\sh{D}iv_X$ ao caso em que $X=\Spec(A)$, sendo $A$ um anel local noetheriano de dimensão $1$.
+
+Quando $A$ é um anel local \emph{regular} de dimensão $1$ (isto é, um anel de valorização discreta), o grupo $\operatorname{Div}(A)$ se identifica canonicamente com $\bb{Z}$ \sref{IV.21.6.8};
+portanto, em virtude de \sref{IV.21.9.2}:
+\end{env}
+
+\begin{proposition}[21.9.9]
+\label{IV.21.9.9}
+Seja $X$ um pré-esquema localmente noetheriano \textup{regular} de dimensão $\leq1$.
+Então o feixe $\sh{D}iv_X$ é canonicamente isomorfo a $\bigoplus_{x\in X^{(1)}}(i_x)_*(\bb{Z}(x))$, onde $\bb{Z}(x)$ é o grupo aditivo $\bb{Z}$ considerado como feixe de grupos sobre o espaço $\{x\}$.
+\end{proposition}
+
+\begin{env}[21.9.10]
+\label{IV.21.9.10}
+Suponhamos apenas que o anel local noetheriano $A$ de dimensão $1$ seja \emph{reduzido};
+então, se $A'$ é a \emph{normalização} de $A$ (o fecho integral de $A$ em seu anel total de frações), $A'$ é noetheriano em virtude do teorema de Krull-Akizuki (Bourbaki, \emph{Alg.\ comm.}, cap.~VII, \textsection~2, n\textsuperscript{o}~5, prop.~5), e viu-se em \sref{IV.21.8.6} como
+\oldpage[IV-4]{287}
+$\operatorname{Div}(A)$ pode ser obtido como \emph{extensão} de $\operatorname{Div}(A')$, e este último grupo é da forma $\bb{Z}^r$.
+\end{env}
+
+\begin{proposition}[21.9.11]
+\label{IV.21.9.11}
+Sejam $X$ um pré-esquema noetheriano e $X_0$ um subpré-esquema fechado de $X$ que tenha as seguintes propriedades:
+\begin{enumerate}
+  \item[\rm 1\textsuperscript{o}] $\dim(X_0)\leq1$.
+  \item[\rm 2\textsuperscript{o}] Para todo subconjunto localmente fechado $Y$ de $X$ tal que $Y\cap X_0$ seja discreto, existe um subconjunto $Y'$ de $Y$, fechado em $X$ e aberto em $Y$, que contém $Y\cap X_0$.
+\end{enumerate}
+Nessas condições:
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item Seja $Z_0$ a união dos conjuntos $\overline{\{x\}}\cap X_0$ quando $x$ percorre o subconjunto de $\operatorname{Ass}(\sh{O}_X)$ formado pelos pontos tais que $\overline{\{x\}}\cap X_0$ seja finito.
+Então, para todo divisor $D_0$ sobre $X_0$ cujo suporte não encontre $Z_0$, existe um divisor $D$ sobre $X$ cuja imagem inversa pela injeção canônica $X_0\to X$ existe \sref{IV.21.4} e é igual a $D_0$;
+se, além disso, $D_0\geq0$, pode-se supor $D\geq0$.
+
+  \item Suponhamos ainda que exista em $X_0$ um aberto afim $U_0$ que contenha $(\operatorname{Ass}(\sh{O}_{X_0}))\cup Z_0$ \textup{(}condição automaticamente verificada quando existe um $\sh{O}_{X_0}$-módulo amplo \sref[II]{II.4.5.4}\textup{)}.
+Então o homomorfismo canônico \sref{IV.21.3.2.4} $\operatorname{Pic}(X)\to\operatorname{Pic}(X_0)$ é sobrejetivo.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\begin{enumerate}[label=(\roman*)]
+  \item Tendo em conta \sref{IV.21.9.6}, pode-se limitar a demonstrar a afirmação relativa aos divisores $D_0\geq0$;
+em virtude de \sref{IV.21.9.4}, o suporte $T$ de $D_0$ é um conjunto \emph{finito} discreto e fechado em $X_0$.
+Pode-se supor $D_0\neq0$, isto é, $T\neq\emp$, pois, do contrário, nada há a demonstrar.
+Para todo $x\in T$, existe um elemento $s_x\in\sh{O}_{X_0,x}$ que não é divisor de zero nesse anel, pertence a seu ideal maximal e cuja imagem em $(\sh{D}iv_{X_0})_x$ é $(D_0)_x$.
+Existe uma vizinhança aberta afim $U^{(x)}$ de $x$ em $X$ e uma seção $g^{(x)}$ de $\sh{O}_X$ sobre $U^{(x)}$ tais que $s_x$ seja a imagem em $\sh{O}_{X_0,x}$ do germe $(g^{(x)})_x\in\sh{O}_{X,x}$;
+veremos que, tomando $U^{(x)}$ suficientemente pequeno, pode-se conseguir que $g^{(x)}$ não seja divisor de zero em $\Gamma(U^{(x)},\sh{O}_X)$, isto é, \sref{IV.3.1.9}, que, se $V^{(x)}$ designa o subconjunto fechado de $U^{(x)}$ formado pelos $y$ tais que $g^{(x)}(y)=0$, se tenha $V^{(x)}\cap\operatorname{Ass}(\sh{O}_X)=\emp$.
+
+Ora, se $z\in\operatorname{Ass}(\sh{O}_X)$, a hipótese $x\notin Z_0$ implica que, ou $x\notin\overline{\{z\}}$, ou $x$ não está isolado em $\overline{\{z\}}\cap X_0$.
+Substituindo $U^{(x)}$ por um aberto menor, pode-se supor que o segundo caso ocorre para um $z\in V^{(x)}\cap\operatorname{Ass}(\sh{O}_X)$;
+$V^{(x)}$ conteria então uma componente irredutível de dimensão $1$ de $X_0\cap U^{(x)}$ que contém $x$;
+mas isso significaria que a imagem $\overline{g}^{(x)}$ de $g^{(x)}$ em $\Gamma(U\cap X_0,\sh{O}_{X_0})$ estaria no nilradical desse anel e, por conseguinte, $s_x$ pertenceria ao nilradical de $\sh{O}_{X_0,x}$, o que é absurdo.
+Tem-se, pois, $x\notin\overline{\{z\}}$ para todo ponto $z\in V^{(x)}\cap\operatorname{Ass}(\sh{O}_X)$ e, como esse conjunto é finito, pode-se supor, substituindo $U^{(x)}$ por uma vizinhança aberta menor de $x$, que $V^{(x)}\cap\operatorname{Ass}(\sh{O}_X)=\emp$.
+
+Em virtude da escolha de $U^{(x)}$, pode-se definir um divisor $D'^{(x)}$ sobre $U^{(x)}$ por $D'^{(x)}=\operatorname{div}(g^{(x)})$;
+por outro lado, viu-se acima que $x$ está necessariamente isolado em $V^{(x)}\cap X_0$, de modo que, substituindo novamente $U^{(x)}$ por uma vizinhança aberta menor de $x$, pode-se supor que $V^{(x)}\cap X_0$ se reduz ao ponto $x$.
+Mas existe então, em virtude da condição 2\textsuperscript{o}, um subconjunto $W^{(x)}$ de $V^{(x)}$, fechado em $X$ e aberto em $V^{(x)}$, tal que $W^{(x)}\cap X_0=\{x\}$.
+Substituindo novamente $U^{(x)}$ por uma vizinhança aberta menor de $x$, pode-se, portanto, supor
+\oldpage[IV-4]{288}
+que $W^{(x)}=V^{(x)}$, isto é, que $V^{(x)}$ é \emph{fechado em} $X$.
+Pode-se então definir um divisor $D^{(x)}$ \emph{sobre} $X$ pela condição de que $D^{(x)}|U^{(x)}=D'^{(x)}$ e $D^{(x)}|(X\setmin V^{(x)})=0$, o que faz sentido porque, em $U^{(x)}\cap(X\setmin V^{(x)})$, a restrição de $g^{(x)}$ é uma seção \emph{invertível}, de modo que as restrições a esse aberto dos dois divisores considerados sobre $U^{(x)}$ e $X\setmin V^{(x)}$ são iguais.
+Basta então, para responder à questão, tomar $D=\sum_{x\in T}D^{(x)}$, o que faz sentido porque $T$ é finito.
+
+  \item Levando em conta o diagrama comutativo \sref{IV.21.4.2.1}, a conclusão decorrerá de (i) se se demonstrar que todo $\sh{O}_{X_0}$-módulo invertível $\sh{L}_0$ é isomorfo a um $\sh{O}_{X_0}$-módulo da forma $\sh{O}_{X_0}(D_0)$ \sref{IV.21.2.8}, em que $D_0$ é um divisor sobre $X_0$ cujo suporte não encontre $Z_0$.
+Ora, como $U_0$ é esquematicamente denso em $X_0$ \sref{IV.20.2.13}[(iv)] basta, para isso, provar que existe uma seção $t\in\Gamma(U_0,\sh{L}_0)$ tal que $t(z_0)\neq0$ em cada ponto de $(\operatorname{Ass}(\sh{O}_{X_0}))\cup Z_0$ \sref{IV.3.1.9}.
+Pode-se, portanto, limitar ao caso em que $X_0=\Spec(A_0)$ é afim;
+mas então $\sh{L}_0$ é amplo \sref[II]{II.5.1.4} e, como o conjunto $\operatorname{Ass}(\sh{O}_{X_0})\cup Z_0$ é finito, a conclusão decorre de \sref[II]{II.4.5.4}.
+\end{enumerate}
+\end{proof}
+
+\begin{corollary}[21.9.12]
+\label{IV.21.9.12}
+Sejam $A$ um anel local henseliano \sref{IV.18.5.8}, $S=\Spec(A)$, $s_0$ o ponto fechado de $S$, $f:X\to S$ um morfismo separado de apresentação finita, e suponhamos que o conjunto $X_0=f^{-1}(s_0)$ tenha dimensão $\leq1$.
+Então, para todo subesquema fechado $X'_0$ de $X$ que tenha $X_0$ como conjunto subjacente e seja de apresentação finita sobre $S$, o homomorfismo canônico \sref{IV.21.3.2.4} $\operatorname{Pic}(X)\to\operatorname{Pic}(X'_0)$ é sobrejetivo.
+\end{corollary}
+
+\begin{proof}
+Mostremos primeiro que basta provar o corolário quando o anel local henseliano $A$ é, além disso, \emph{noetheriano}.
+Com efeito, sabe-se \sref{IV.18.6.15} que se pode escrever $A=\varinjlim A_\lambda$, em que os $A_\lambda$ são anéis locais noetherianos e henselianos, e os homomorfismos $A_\lambda\to A$ são locais;
+existe, além disso, um índice $\alpha$ e um morfismo separado de apresentação finita $f_\alpha:X_\alpha\to S_\alpha=\Spec(A_\alpha)$ tais que $X$ e $f$ se obtêm de $X_\alpha$ e $f_\alpha$ por mudança de base $S\to S_\alpha$ \sref{IV.8.10.5}[(\textbf{v})];
+com as notações habituais \sref{IV.8.8.1}, os morfismos $f_\lambda:X_\lambda\to S_\lambda$ serão separados para $\lambda\geq\alpha$ e ter-se-á $X=X_\lambda\times_{S_\lambda}S$.
+Além disso, pode-se supor que, se $s_{0\alpha}$ é o único ponto fechado de $S_\alpha$, existe um subesquema fechado $X'_{0\alpha}$ de $X_\alpha$, com o mesmo conjunto subjacente que $f_\alpha^{-1}(s_{0\alpha})$, tal que $X'_0=X'_{0\alpha}\times_{S_\alpha}S$ \sref{IV.8.6.3};
+tem-se, para $\lambda\geq\alpha$, $\dim(X'_{0\lambda})=\dim(X'_0)\leq1$ pela transitividade das fibras e por \sref{IV.4.1.4}.
+Trata-se de mostrar que, se foi provado que o homomorfismo $\operatorname{Pic}(X_\lambda)\to\operatorname{Pic}(X'_{0\lambda})$ é sobrejetivo para todo $\lambda\geq\alpha$, o mesmo vale para $\operatorname{Pic}(X)\to\operatorname{Pic}(X'_0)$.
+Tem-se evidentemente o diagrama comutativo de homomorfismos canônicos
+\[
+  \xymatrix{
+    \operatorname{Pic}(X_\lambda) \ar[r] \ar[d] & \operatorname{Pic}(X) \ar[d]\\
+    \operatorname{Pic}(X'_{0\lambda}) \ar[r] & \operatorname{Pic}(X'_0)
+  }
+\]
+Para todo $\sh{O}_{X'_0}$-módulo invertível $\sh{L}'_0$, existem um índice $\lambda\geq\alpha$ e um $\sh{O}_{X'_{0\lambda}}$-módulo invertível $\sh{L}'_{0\lambda}$ tais que $\sh{L}'_0$ se obtém deste por mudança de base $S\to S_\lambda$ \EGAUnavailableHyperref{IV.8.5.2}{8.5.2} e \EGAUnavailableHyperref{IV.8.5.5}{8.5.5};
+basta 
+\oldpage[IV-4]{289}
+considerar um $\sh{O}_{X_\lambda}$-módulo invertível $\sh{L}_\lambda$ tal que $\operatorname{cl}(\sh{L}'_{0\lambda})$ seja a imagem de $\operatorname{cl}(\sh{L}_\lambda)$ em $\operatorname{Pic}(X'_{0\lambda})$, e tomar então o $\sh{O}_X$-módulo invertível $\sh{L}$ obtido de $\sh{L}_\lambda$ por mudança de base;
+em virtude da comutatividade do diagrama anterior, $\operatorname{cl}(\sh{L}'_0)$ será a imagem de $\operatorname{cl}(\sh{L})$.
+
+Suponhamos, portanto, que $A$ é noetheriano, e por conseguinte $X$ também, e verifiquemos que $X$ e $X_0$ satisfazem as condições de \sref{IV.21.9.11}[(ii)].
+Por hipótese, tem-se $\dim(X'_0)\leq1$;
+por outro lado, para verificar a condição 2\textsuperscript{o} de \sref{IV.21.9.11}, consideremos um subpré-esquema $Y$ de $X$ que tenha $Y$ como conjunto subjacente;
+como o morfismo $g:Y\to S$, restrição de $f$, é quase-finito em cada um dos pontos $x_i$ de $Y\cap X_0$ ($1\leq i\leq n$), pode-se aplicar \sref{IV.18.5.11}[\emph{c)}] e vê-se que $Y$ é \emph{soma} dos subpré-esquemas \emph{abertos} $Y_i=\Spec(\sh{O}_{Y,x_i})$ ($1\leq i\leq n$) e de um pré-esquema $Y''$ tal que $Y''\cap X_0=\emp$, e, além disso, que as injeções canônicas $j_i:Y_i\to X$ são tais que $f\circ j_i$ é um morfismo \emph{finito}.
+Como $f$ é separado, $j_i$ também é um morfismo finito, de modo que $Y_i$ é \emph{fechado em} $X$;
+responde-se, portanto, à questão tomando $Y'=\bigcup_{1\leq i\leq n}Y_i$.
+
+Resta verificar a hipótese suplementar de \sref{IV.21.9.11}[(ii)].
+Ora, como $X'_0$ é uma curva separada sobre o corpo $\boldsymbol{k}(s_0)$, é um $\boldsymbol{k}(s_0)$-esquema quase-projetivo (cap.~V)\footnote{O leitor verificará que \sref{IV.21.9.12} não é utilizado para demonstrar esta propriedade no cap.~V.}, de modo que existe um $\sh{O}_{X'_0}$-módulo amplo \sref[II]{II.5.3.1}, e isso conclui a demonstração.
+\end{proof}
+
+\begin{remark}[21.9.13]
+\label{IV.21.9.13}
+Sob as condições de \sref{IV.21.9.12}, supondo ainda que $f$ seja próprio, o morfismo $f$ é até \emph{projetivo}:
+com efeito, se $\sh{L}_0$ é um $\sh{O}_{X'_0}$-módulo amplo, existe, em virtude de \sref{IV.21.9.12}, um $\sh{O}_X$-módulo invertível $\sh{L}$ cuja imagem inversa em $X'_0$ é isomorfa a $\sh{L}_0$, sendo portanto ampla.
+Como toda vizinhança de $s_0$ em $S$ é necessariamente $S$ inteiro, deduz-se então de \sref{IV.9.6.4} que $\sh{L}$ é um $\sh{O}_X$-módulo amplo, donde resulta a conclusão (\textbf{II}, \EGAUnavailableHyperref{II.5.3.1}{5.3.1} e \textbf{II}, \EGAUnavailableHyperref{II.5.5.3}{5.5.3}).
+\end{remark}

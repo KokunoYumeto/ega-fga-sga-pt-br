@@ -1,0 +1,60 @@
+\subsection{Morfismos étale e imersões abertas.}
+\EGAReaderTarget{ega4.c04.subsec.17-9}{subsection:IV.17.9}
+\label{IV.17.9}
+
+\begin{theorem}[17.9.1]
+\label{IV.17.9.1}
+Seja $f:X\to Y$ um morfismo. As propriedades seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $f$ é uma imersão aberta.
+  \item[\textup{b)}] $f$ é um monomorfismo plano localmente de apresentação finita.
+  \item[\textup{c)}] $f$ é étale e radicial.
+\end{enumerate}
+\end{theorem}
+
+Resulta de (1.4.3, (i)) que \emph{a)} implica \emph{b)}. A condição \emph{b)} implica que, para todo $y\in Y$, a fibra $f^{-1}(y)$ é vazia ou isomorfa a $\Spec(\boldsymbol{k}(y))$ (8.11.5.1), de modo que \emph{b)} implica \emph{c)}, em virtude de (17.6.2, \emph{c)}). Resta ver que \emph{c)} implica \emph{a)}.
+
+Como a questão é local sobre $X$ e sobre $Y$ (uma vez que $f$ é injetivo), pode-se limitar ao caso em que $Y$ é afim e $f$ de apresentação finita. Como $f$ é plano, é um morfismo \emph{aberto} (2.4.6), portanto, substituindo $Y$ por $f(X)$, pode-se supor que $f$ é \emph{sobrejetivo}. Para todo morfismo $Y'\to Y$, $f'=f_{(Y')}:X_{(Y')}\to Y'$ continua sendo étale, radicial, sobrejetivo e de apresentação finita e, portanto, aberto e, consequentemente, um homeomorfismo; em outras palavras, $f$ é um \emph{homeomorfismo universal} e, por ser de tipo finito e separado (1.8.7.1), $f$ é \emph{próprio}. A hipótese de que $f$ é radicial e de tipo finito implica então que $f$ é quase-finito; portanto, por (8.11.1), $f$ é um morfismo \emph{finito}. Para provar que $f$ é um isomorfismo, pode-se limitar ao caso
+\oldpage[IV-4]{80}
+em que $Y=\Spec(A)$, sendo $A$ um anel local. Como $f$ é de apresentação finita, tem-se $X=\Spec(B)$, onde $B$ é um $A$-módulo plano de apresentação finita (1.4.7) e, portanto, \emph{livre} (Bourbaki, \emph{Alg. comm.}, cap. II, § 5, n\textsuperscript{o} 2, cor. 2 do teorema 1). Além disso, se $\mathfrak m$ é o ideal maximal de $A$ e $k$ seu corpo residual, $B/\mathfrak mB$ é, por hipótese, um corpo, ao mesmo tempo extensão radicial e extensão finita separável de $k$, uma vez que $f$ é étale e radicial (17.6.1); portanto, $B/\mathfrak mB$ é isomorfo a $k$ e, como $B$ é um $A$-módulo livre, $B$ é isomorfo a $A$. C.Q.D.
+
+\begin{corollary}[17.9.2]
+\label{IV.17.9.2}
+Seja $X$ um pré-esquema conexo; se $f:X\to Y$ é uma imersão fechada étale, então $f$ é um isomorfismo de $X$ sobre uma componente conexa aberta de $Y$.
+\end{corollary}
+
+Com efeito, $f$ é étale e radicial e, portanto, um isomorfismo de $X$ sobre um pré-esquema induzido em um subconjunto aberto de $Y$; mas, por hipótese, $f(X)$ é fechado em $Y$ e, portanto, ao mesmo tempo aberto e fechado e, como $f(X)$ é conexo, é uma componente conexa de $Y$.
+
+\begin{corollary}[17.9.3]
+\label{IV.17.9.3}
+Seja $f:X\to Y$ um morfismo étale \textup{(resp.}\ étale e separado\textup{)}. Então toda $Y$-seção $g:Y\to X$ de $X$ é uma imersão aberta \textup{(resp.}\ aberta e fechada\textup{)}; além disso, a aplicação $g\leadsto g(Y)$ é uma bijeção do conjunto $\Gamma(X/Y)$ das $Y$-seções de $X$ sobre o conjunto dos subconjuntos abertos $Z$ \textup{(resp.}\ abertos e fechados\textup{)} de $X$ tais que a restrição de $f$ a $Z$ seja um morfismo sobrejetivo e radicial de $Z$ sobre $Y$.
+\end{corollary}
+
+Com efeito, o fato de que $g$ é uma imersão aberta já resulta de que $f$ é não ramificado (17.4.1, \emph{b$''$)}), e a restrição de $f$ ao aberto $g(Y)$ de $X$ é um isomorfismo. Reciprocamente, se $Z$ é um aberto de $X$ tal que $f|Z$ seja um morfismo sobrejetivo e radicial de $Z$ sobre $Y$, $f|Z$ é um isomorfismo em virtude de (17.9.1), uma vez que é étale. Se, além disso, $f$ é separado, sabe-se que $g$ é uma imersão fechada (\textbf{I}, 5.4.6), o que conclui a prova do corolário.
+
+\begin{corollary}[17.9.4]
+\label{IV.17.9.4}
+Sejam $Y$ um pré-esquema conexo e $f:X\to Y$ um morfismo étale e separado. Então toda $Y$-seção $g$ de $X$ é um isomorfismo de $Y$ sobre uma componente conexa aberta de $X$, e a aplicação $g\leadsto g(Y)$ é uma bijeção de $\Gamma(X/Y)$ sobre o conjunto das componentes conexas abertas $Z$ de $X$ tais que a restrição de $f$ a $Z$ seja um morfismo sobrejetivo e radicial de $Z$ sobre $Y$.
+\end{corollary}
+
+\begin{corollary}[17.9.5]
+\label{IV.17.9.5}
+Sejam $g:Y\to S$, $h:X\to S$ dois morfismos localmente de apresentação finita; supõe-se, além disso, que $h$ é \textup{plano}. Para que um $S$-morfismo $f:X\to Y$ seja uma imersão aberta \textup{(resp.}\ um isomorfismo\textup{)}, é necessário e suficiente que, para todo $s\in S$, o morfismo $f_s:h^{-1}(s)\to g^{-1}(s)$ deduzido de $f$ pela mudança de base $\Spec(\boldsymbol{k}(s))\to S$ seja uma imersão aberta \textup{(resp.}\ um isomorfismo\textup{)}.
+\end{corollary}
+
+Com efeito, se $f_s$ é uma imersão aberta para todo $s\in S$, resulta de (17.8.3) que $f$ é um morfismo étale; como, para todo $y\in Y$, tem-se $f^{-1}(y)=f_s^{-1}(y)$ com $s=g(y)$, $f$ é radicial; portanto, $f$ é uma imersão aberta em virtude de (17.9.1). Se, além disso, $f_s$ é sobrejetivo para todo $s\in S$, $f$ é sobrejetivo e, portanto, um isomorfismo.
+
+A proposição seguinte torna (10.4.11) mais precisa:
+
+\begin{proposition}[17.9.6]
+\EGAReaderTarget{ega4.c04.prop.17-9-6}{IV.17.9.6}
+Sejam $S$ um pré-esquema e $X$ um $S$-pré-esquema de apresentação finita. Todo $S$-endomorfismo de $X$ que seja um monomorfismo é um automorfismo de $X$.
+\end{proposition}
+
+Sejam $f:X\to S$ o morfismo estrutural e $g$ o $S$-endomorfismo considerado. A questão é local sobre $S$, portanto, pode-se supor que $S$ é afim. Utilizando (8.9.1) e (8.10.5, (i \emph{bis})), reduz-se ao caso em que $S=\Spec(A)$, onde $A$ é uma $\mathbb{Z}$-álgebra de tipo finito e, portanto, $X$ é um $\mathbb{Z}$-pré-esquema de tipo finito. Já resulta de (10.4.11) que $g$ é um morfismo bijetivo, uma vez que um monomorfismo é radicial (8.11.5.1); bastará, portanto, mostrar
+\oldpage[IV-4]{81}
+que $g$ é uma imersão aberta e, uma vez que $g$ é radicial, bastará, em virtude de (17.9.1), provar que $g$ é \emph{étale}. Além disso, como o conjunto dos pontos onde $g$ é étale é aberto e $X$ é um pré-esquema de Jacobson (10.4.7), bastará mostrar que $g$ é étale em todo ponto \emph{fechado} $z$ de $X$ (10.3.1). Ponhamos $z'=g(z)$; resulta de (10.4.11.1, (i)) que $z'$ também é um ponto fechado de $X$ e, uma vez que $g$ é um monomorfismo, a aplicação $\boldsymbol{k}(z')\to\boldsymbol{k}(z)$ deduzida de $g$ é um \emph{isomorfismo}. Para que $g$ seja étale no ponto $z$, é necessário e suficiente, portanto, que o homomorfismo canônico $\widehat{\sh{O}}_{X,z'}\to\widehat{\sh{O}}_{X,z}$ seja bijetivo (17.6.3, \emph{e$''$)}). Para isso, provaremos que, para todo inteiro $n$, o homomorfismo canônico $\sh{O}_{X,z'}/\mathfrak m_{z'}^{n+1}\to\sh{O}_{X,z}/\mathfrak m_z^{n+1}$ é \emph{bijetivo}, do que resultará imediatamente a conclusão. Pode-se supor que $z$ pertence ao conjunto finito $T_{p,d}$ dos pontos fechados $t$ de $X$ tais que $\boldsymbol{k}(t)$ seja uma extensão de $\mathbb{F}_p$ cujo grau divide $d$; nesse caso, o mesmo ocorre com $z'$. Designemos por $\sh{J}$ o Ideal coerente de $\sh{O}_X$ tal que $\sh{J}_x=\sh{O}_x$ para $x\notin T_{p,d}$, e $\sh{J}_x=\mathfrak m_x^{n+1}$ para $x\in T_{p,d}$. Sejam $T_{p,d,n}$ o subpré-esquema fechado de $X$ definido por $\sh{J}$, e $j:T_{p,d,n}\to X$ a injeção canônica; o morfismo composto $g\circ j:T_{p,d,n}\to X$ leva o conjunto $T_{p,d}$ em si mesmo e, para todo $x\in T_{p,d}$, o homomorfismo $\sh{O}_{X,g(x)}\to\sh{O}_{X,x}/\mathfrak m^{n+1}$ se fatora como
+\[
+\sh{O}_{X,g(x)}\to\sh{O}_{X,g(x)}/\mathfrak m_{g(x)}^{n+1}\to\sh{O}_{X,x}/\mathfrak m_x^{n+1}.
+\]
+Portanto (\textbf{I}, 4.1.9) existe um único endomorfismo $g'$ de $T_{p,d,n}$ tal que $j\circ g'=g\circ j$. Como $j$ é um monomorfismo, e o mesmo ocorre com $g$ por hipótese, deduz-se que $g'$ também é um monomorfismo, e a proposição estará provada se for mostrado que $g'$ é um \emph{automorfismo} de $T_{p,d,n}$. Ora, para todo $x\in T_{p,d,n}$, viu-se que $\boldsymbol{k}(x)$ é um corpo finito e, como $\sh{O}_{X,x}$ é noetheriano, cada um dos $\mathfrak m_x^h/\mathfrak m_x^{h+1}$ é um $\boldsymbol{k}(x)$-espaço vetorial de dimensão finita; daí se conclui imediatamente que o anel local $\sh{O}_{X,x}/\mathfrak m_x^{n+1}$ de $T_{p,d,n}$ no ponto $x$ tem um número \emph{finito} de elementos e, \emph{a fortiori}, é um $\mathbb{Z}$-módulo de tipo finito. Como $T_{p,d,n}$ é soma de um número finito de pré-esquemas $\Spec(\sh{O}_{X,x}/\mathfrak m_x^{n+1})$, é um $\mathbb{Z}$-pré-esquema \emph{finito}; o endomorfismo $g'$ é, portanto, também \emph{finito} (\textbf{II}, 6.1.\textbf{5}, (v)) e, consequentemente, próprio. Mas um monomorfismo próprio é uma \emph{imersão fechada} (8.11.5); se $T_{p,d,n}=\Spec(B)$, $g'$ corresponde então a um endomorfismo sobrejetivo $\varphi:B\to B$ do anel $B$. Ora, o conjunto $B$ é finito, portanto, $\varphi$ é necessariamente bijetivo. C.Q.D.

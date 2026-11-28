@@ -1,0 +1,435 @@
+\subsection{O teorema de pureza de Van der Waerden para o conjunto de
+ramificação de um morfismo birracional}
+\EGAReaderTarget{ega4.c04.subsec.21-12}{subsection:IV.21.12}
+\label{IV.21.12}
+
+\begin{env}[21.12.1]
+\EGAReaderTarget{ega4.c04.statement.21-12-1}{IV.21.12.1}
+Sejam $X$ e $U$ dois pré-esquemas, e seja $f:U\to X$ um morfismo quase-compacto e
+quase-separado, de modo que $f_*(\mathcal O_U)$ é uma $\mathcal O_X$-álgebra
+quase-coerente (1.7.4). Chama-se \emph{envoltória afim} do $X$-pré-esquema $U$ o
+$X$-pré-esquema afim sobre $X$
+\[
+  U^0=\operatorname{Aff}(U/X)=\operatorname{Spec}(f_*(\mathcal O_U))
+  =\operatorname{Spec}(\mathscr A(U))\qquad(\mathbf{II}, 1.1.1).
+\]
+Se $f^0:U^0\to X$ é o morfismo estrutural, tem-se, por definição,
+\[
+  \mathscr A(U^0)=f^0_*(\mathcal O_{U^0})=f_*(\mathcal O_U)=\mathscr A(U),
+\]
+e ao isomorfismo identidade de $f_*(\mathcal O_U)$ corresponde, por
+$(\mathbf{II}, 1.2.7)$, um $X$-morfismo canônico
+\[
+\label{IV.21.12.1.1}
+  i_U:U\to U^0.
+  \tag{21.12.1.1}
+\]
+
+Para que $i_U$ seja um \emph{isomorfismo}, é evidentemente necessário e suficiente que o
+morfismo $f:U\to X$ seja \emph{afim}. Para todo $X$-pré-esquema $V$ \emph{afim} sobre
+$X$, a aplicação $u\leadsto u\circ i_U$ é uma \emph{bijeção}
+\[
+  \operatorname{Hom}_X(U^0,V)\xrightarrow{\sim}\operatorname{Hom}_X(U,V)
+\]
+funtorial em $V$: isso resulta da existência das bijeções canônicas
+\[
+  \operatorname{Hom}_X(U,V)\xrightarrow{\sim}
+  \operatorname{Hom}_{\mathcal O_X}(\mathscr A(V),\mathscr A(U))
+\]
+e
+$\operatorname{Hom}_X(U^0,V)\xrightarrow{\sim}
+\operatorname{Hom}_{\mathcal O_X}(\mathscr A(V),\mathscr A(U^0))$
+$(\mathbf{II}, 1.2.7)$.
+
+Pode-se, portanto, dizer que $U^0$ \emph{representa} o funtor covariante
+$V\leadsto\operatorname{Hom}_X(U,V)$ na categoria dos $X$-pré-esquemas afins sobre
+$X$ $(\mathbf 0_{\mathrm{III}}, 8.1.11)$. Disto se deduz
+$(\mathbf 0_{\mathrm{III}}, 8.1.7)$ que, para $X$ fixo,
+$U\leadsto\operatorname{Aff}(U/X)$ é um funtor covariante da categoria dos
+$X$-pré-esquemas quase-compactos e quase-separados sobre $X$ para a categoria dos
+$X$-pré-esquemas afins sobre $X$; mais precisamente, se $U_1$, $U_2$ são dois
+$X$-pré-esquemas quase-compactos e quase-separados sobre $X$, a cada $X$-morfismo
+$g:U_1\to U_2$ corresponde o único $X$-morfismo $g^0:U_1^0\to U_2^0$ que torna
+comutativo o diagrama
+\[
+  \xymatrix{
+    U_1 \ar[r]^g \ar[d]_{i_{U_1}} & U_2 \ar[d]^{i_{U_2}} \\
+    U_1^0 \ar[r]_{g^0} & U_2^0
+  }
+\]
+\end{env}
+
+\oldpage[IV-4]{305}
+Mais geralmente, consideremos um diagrama comutativo
+\[
+  \xymatrix{
+    U \ar[r]^v \ar[d]_f & U' \ar[d]^{f'} \\
+    X \ar[r]_u & X'
+  }
+\]
+em que os morfismos $f$, $f'$ são quase-compactos e quase-separados e o morfismo $u$ é
+\emph{afim}. Se se puser $h=u\circ f$, tem-se
+$h_*(\mathcal O_U)=u_*(f_*(\mathcal O_U))=u_*(f^0_*(\mathcal O_{U^0}))$ e
+$u\circ f^0$ é um morfismo afim; por conseguinte, tem-se
+$U^0=\operatorname{Aff}(U/X')$ (relativamente ao morfismo $h$), de onde resulta um único
+$X'$-morfismo $v^0:U^0\to U'^0$ que torna comutativo o diagrama
+\[
+  \xymatrix{
+    U \ar[r]^v \ar[d]_{i_U} & U' \ar[d]^{i_{U'}} \\
+    U^0 \ar[r]_{v^0} & U'^0
+  }
+\]
+
+\begin{proposition}[21.12.2]
+\label{IV.21.12.2}
+Sejam $f:U\to X$ um morfismo quase-compacto e quase-separado e
+$h:X'\to X$ um morfismo \textup{plano}; ponha-se $U'=U\times_X X'$,
+$f'=f_{(X')}:U'\to X'$. Então existe um $X'$-isomorfismo canônico
+\[
+\label{IV.21.12.2.1}
+  \operatorname{Aff}(U'/X')\xrightarrow{\sim}
+  \operatorname{Aff}(U/X)\times_X X'.
+  \tag{21.12.2.1}
+\]
+\end{proposition}
+
+\begin{proof}
+Com efeito, tem-se
+$\operatorname{Aff}(U'/X')=\operatorname{Spec}(f'_*(\mathcal O_{U'}))$, e
+$\operatorname{Aff}(U/X)\times_X X'=\operatorname{Spec}(h^*(f_*(\mathcal O_U)))$
+$(\mathbf{II}, 1.5.1)$; o isomorfismo do enunciado provém do isomorfismo canônico
+$h^*(f_*(\mathcal O_U))\xrightarrow{\sim}f'_*(\mathcal O_{U'})$ (2.3.1).
+\end{proof}
+
+\begin{corollary}[21.12.3]
+\label{IV.21.12.3}
+Para todo morfismo quase-compacto e quase-separado $f:U\to X$ e todo $x\in X$, tem-se,
+a menos de isomorfismo canônico,
+\[
+  U^0\times_X\operatorname{Spec}(\mathcal O_{X,x})
+  =(U\times_X\operatorname{Spec}(\mathcal O_{X,x}))^0.
+\]
+\end{corollary}
+
+Resulta também de (21.12.2) que se tem, a menos de isomorfismo canônico, para todo
+aberto $V$ de $X$,
+\[
+\label{IV.21.12.4}
+  (f^{-1}(V))^0=(f^0)^{-1}(V).
+  \tag{21.12.4}
+\]
+
+\begin{env}[21.12.5]
+\EGAReaderTarget{ega4.c04.statement.21-12-5}{IV.21.12.5}
+Consideraremos, em particular, o caso em que $f:U\to X$ é uma \emph{imersão
+aberta}, identificando-se assim $U$ com um pré-esquema induzido sobre um aberto de $X$.
+Como o
+morfismo $f^{-1}(U)\to U$ é a identidade, resulta de (21.12.4) que o morfismo
+$(f^0)^{-1}(U)\to U$, restrição de $f^0$, é um isomorfismo, sendo então
+$i_U:U\to U^0$ uma \emph{imersão aberta} que permite identificar $U$ com um
+pré-esquema induzido sobre um aberto de $U^0$.
+
+Mais geralmente, para um aberto $V$ de $X$, a restrição $(f^0)^{-1}(V)\to V$ de
+$f^0$ é um isomorfismo de $(f^0)^{-1}(V)$ com o pré-esquema induzido sobre o aberto
+$V\cap U$ se e somente se a imersão aberta $U\cap V\to V$ é um morfismo
+\emph{afim}. É claro $(\mathbf{II}, 1.2.1)$
+\oldpage[IV-4]{306}
+que a união desses abertos $V$ é o \emph{maior} deles, $U_1$, que
+contém $U$; em virtude do precedente, $U_1$ é também o maior aberto que não
+intersecta o conjunto
+\[
+  \operatorname{Daf}(U/X)=f^0(U^0)\setmin U
+\]
+(«defeito de afinidade» do aberto $U$ relativamente a $X$, que é vazio se e somente
+se $U$ é afim sobre $X$); em outras palavras, o conjunto fechado $Z=X\setmin U_1$ é o
+\emph{fecho} do conjunto $\operatorname{Daf}(U/X)$.
+
+Observe-se que, para todo morfismo \emph{plano} $h:X'\to X$, ao definir
+$U'=h^{-1}(U)$, obtém-se
+\[
+\label{IV.21.12.5.1}
+  \operatorname{Daf}(U'/X')=h^{-1}(\operatorname{Daf}(U/X))
+  \tag{21.12.5.1}
+\]
+como decorre imediatamente de (21.12.2.1) e de $(\mathbf I, 3.4.8)$. Em particular,
+para todo aberto $V$ de $X$, tem-se
+\[
+\label{IV.21.12.5.2}
+  \operatorname{Daf}((U\cap V)/V)=\operatorname{Daf}(U/X)\cap V
+  \tag{21.12.5.2}
+\]
+e, para todo $x\in X$,
+\[
+\label{IV.21.12.5.3}
+  \operatorname{Daf}((U\cap\operatorname{Spec}(\mathcal O_{X,x}))
+  /\operatorname{Spec}(\mathcal O_{X,x}))
+  =\operatorname{Daf}(U/X)\cap\operatorname{Spec}(\mathcal O_{X,x}).
+  \tag{21.12.5.3}
+\]
+\end{env}
+
+Quando $X$ for localmente noetheriano, daremos algumas precisões sobre a natureza
+do conjunto $\operatorname{Daf}(U/X)$, que mostrarão, por exemplo, que, quando $U$ é denso em
+todo $X$, $\operatorname{Daf}(U/X)$ não é um conjunto fechado raro
+arbitrário:
+
+\begin{theorem}[21.12.6]
+\label{IV.21.12.6}
+Sejam $X$ um pré-esquema localmente noetheriano, $U$ um aberto não vazio de $X$ e
+$f:U\to X$ a injeção canônica. Então:
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item O fecho $Z=X\setmin U_1$ de $\operatorname{Daf}(U/X)$ tem codimensão
+  $\geq2$ em $X$.
+  \item Se $T=X\setmin U\supset Z$ tem codimensão $\geq2$, o morfismo
+  $f^0:U^0\to X$ é sobrejetivo.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) Mostremos primeiro que, para todo ponto $x\in\operatorname{Daf}(U/X)$, tem-se
+necessariamente $\dim(\mathcal O_{X,x})>1$. Com efeito, $x$ evidentemente não pode ser um ponto
+maximal de $X$, pois está contido em $\overline U\setmin U$; trata-se, portanto, de ver que não se
+pode ter $\dim(\mathcal O_{X,x})=1$. Ora, essa relação implicaria, por (21.12.5.3),
+$x\in\operatorname{Daf}(U^{(x)}/\operatorname{Spec}(\mathcal O_{X,x}))$, onde
+$U^{(x)}=U\cap\operatorname{Spec}(\mathcal O_{X,x})$. Mas os únicos abertos de
+$\operatorname{Spec}(\mathcal O_{X,x})$ são o próprio $\operatorname{Spec}(\mathcal O_{X,x})$
+e os subconjuntos do conjunto (finito) dos pontos maximais de
+$\operatorname{Spec}(\mathcal O_{X,x})$. Ora, o aberto reduzido a um ponto maximal
+de $\operatorname{Spec}(\mathcal O_{X,x})$ é afim, pela definição de pré-esquemas;
+conclui-se daí que \emph{todos} os abertos de
+$\operatorname{Spec}(\mathcal O_{X,x})$ são afins e, portanto,
+$\operatorname{Daf}(U^{(x)}/\operatorname{Spec}(\mathcal O_{X,x}))=\varnothing$
+contrariamente à hipótese formulada.
+
+Para demonstrar (i), é preciso provar algo mais, a saber, que, se $x\in X$ é tal que
+$\dim(\mathcal O_{X,x})=1$, existe uma vizinhança aberta $W$ de $x$ em $X$ tal que
+$W$ não intersecta $\operatorname{Daf}(U/X)$, isto é, tal que a injeção
+canônica $f_W:U\cap W\to W$ seja afim. Mas, com as mesmas notações anteriores,
+acaba-se de ver que a injeção canônica
+$f^{(x)}:U^{(x)}\to\operatorname{Spec}(\mathcal O_{X,x})$ é afim. Evidentemente,
+pode-se restringir ao caso em que $X$ é noetheriano; como o morfismo $f$ é de
+apresentação finita, a conclusão decorre de (8.10.5, (viii)), aplicado segundo o
+método de (8.1.2, \emph{a)}).
+
+\oldpage[IV-4]{307}
+(ii) Trata-se de demonstrar que, para todo ponto $x\in T$, tem-se $x\in f^0(U^0)$;
+mostraremos primeiro que se pode reduzir ao caso em que $X=\operatorname{Spec}(A)$, onde
+$A$ é um anel local noetheriano \emph{completo}, e $x$ é o ponto fechado de $X$. Para
+isso, basta efetuar a mudança de base
+$h:X'=\operatorname{Spec}(A)\to X$, onde $A=\widehat{\mathcal O}_{X,x}$; se se puser
+$U'=h^{-1}(U)$; $f'=f_{(X')}$ é a injeção canônica $U'\to X'$ e, visto que o
+morfismo $h$ é \emph{plano}, decorre de (21.12.2) que, se se demonstrar que $x$ pertence a
+$f^{\prime 0}(U^{\prime 0})$, deduz-se que $x\in f^0(U^0)$. Em virtude de (6.1.1),
+obteve-se assim a redução pretendida.
+
+Seja então $X_1$ um subpré-esquema fechado reduzido de $X$ cujo espaço subjacente
+seja uma componente irredutível de $X$, de dimensão \emph{máxima} entre as que
+contêm uma componente irredutível de $T$, e ponhamos
+$U_1=U\cap X_1$, $T_1=T\cap X_1=X_1\setmin U_1$; tem-se então
+$\operatorname{codim}(T_1,X_1)\geq2$ $(\mathbf 0, 14.2.1)$, e o par $(U_1,X_1)$
+satisfaz as mesmas hipóteses que o par $(U,X)$ (pois $X_1$ é o espectro de um
+anel quociente de $A$ e, portanto, local noetheriano e completo). Há, além disso, um
+diagrama comutativo
+\[
+  \xymatrix{
+    U_1 \ar[r]^j \ar[d]_{f_1} & U \ar[d]^f \\
+    X_1 \ar[r]_i & X
+  }
+\]
+em que $i$ e $j$ são as inclusões canônicas, sendo $i$, portanto, um morfismo \emph{afim}; de
+(21.12.1) deduz-se a existência de um morfismo $j^0:U_1^0\to U^0$ que torna comutativo o
+diagrama
+\[
+  \xymatrix{
+    U_1^0 \ar[r]^{j^0} \ar[d]_{f_1^0} & U^0 \ar[d]^{f^0} \\
+    X_1 \ar[r]_i & X
+  }
+\]
+e, por conseguinte, para demonstrar que $x\in f^0(U^0)$, basta demonstrar que
+$x\in f_1^0(U_1^0)$. Pode-se, pois, substituir $X$ por $X_1$ e supor, por conseguinte,
+que o anel $A$ é, além disso, \emph{íntegro}. Mas $A$ é quociente de um
+anel noetheriano regular em virtude do teorema de Cohen $(\mathbf 0, 19.8.8$, (i)) e,
+como é íntegro, pode-se aplicar (5.11.1) com a família $(x_\alpha)$ reduzida ao
+único ponto maximal de $X$; como $\operatorname{codim}(T,X)\geq2$ por hipótese, vê-se
+que $f_*(\mathcal O_U)$ é um $\mathcal O_X$-módulo \emph{coerente}, de modo que o
+morfismo $f^0:U^0\to X$ é \emph{finito}; como esse morfismo é dominante (pois $U$ é denso em
+toda parte), é sobrejetivo $(\mathbf{II}, 6.1.10)$ e, portanto, $x\in f^0(U^0)$. C.Q.D.
+\end{proof}
+
+\begin{corollary}[21.12.7]
+\label{IV.21.12.7}
+Seja $X$ um pré-esquema localmente noetheriano, $U$ um subpré-esquema induzido sobre um
+aberto de $X$ e $j:U\to X$ a imersão canônica; suponhamos que $j$ seja um morfismo
+\textup{afim}. Então toda componente irredutível de $T=X\setmin U$ tem codimensão $\leq1$
+(e, portanto, codimensão $1$ se $U$ é denso em toda parte).
+\end{corollary}
+
+\begin{proof}
+Suponhamos, com efeito, que uma das componentes irredutíveis $T_1$ de $T$ tenha
+codimensão $\geq2$ em $X$. Substituindo, se necessário, $X$ por uma vizinhança aberta do
+ponto genérico de $T_1$, pode-se supor que $T$ é irredutível e de codimensão $\geq2$.
+Mas então a hipótese
+\oldpage[IV-4]{308}
+de que $j:U\to X$ é afim implica que $U^0$ se identifica com $U$ e $j^0$ com $j$,
+isto é, que $j^0(U^0)=U$; ora, isso contradiz a conclusão de (21.12.6), que,
+sob a hipótese de dimensão formulada, implica que $j^0$ deve ser sobrejetivo.
+\end{proof}
+
+\begin{env}[21.12.8]
+\label{IV.21.12.8}
+Seja $A$ um anel local noetheriano, $Y=\operatorname{Spec}(A)$, $y$ o único ponto
+fechado de $Y$ e $Y'=Y\setmin\{y\}$. Consideremos a seguinte condição:
+\begin{itemize}
+  \item[\textup{(W)}] \emph{Para todo aberto $U$ de $Y$ contido em $Y'$, que não
+  contenha nenhuma componente irredutível de $Y'$ e tal que a imersão canônica
+  $U\to Y'$ seja afim, $U$ é, por sua vez, um aberto afim.}
+\end{itemize}
+Esta condição decorre da seguinte:
+\begin{itemize}
+  \item[\textup{(W')}] \emph{Para toda parte fechada $T$ de $Y$ cujas componentes
+  irredutíveis tenham todas codimensão $1$ em $Y$, e tal que, para toda componente
+  irredutível $Y_i$ de $Y$, se tenha $Y_i\cap T\ne\{y\}$, o aberto $U=Y\setmin T$ é afim.}
+\end{itemize}
+De fato, se (W') é satisfeita e se o aberto $U$ de $Y$ satisfaz a hipótese de (W),
+segue de (21.12.7) que nenhuma componente irredutível de $T=Y\setmin U$ pode ter
+codimensão $\geq2$; como, além disso, $U$ não contém nenhuma das componentes
+irredutíveis $Y_i\setmin\{y\}$ de $Y'$, a condição (W') mostra que $U$ é afim.
+
+Observe-se que a condição (W') se simplifica quando $Y$ é \emph{irredutível} e é
+então equivalente à seguinte:
+\begin{itemize}
+  \item[\textup{(W'')}] \emph{Para toda parte fechada irredutível $T$ de $Y$, de
+  codimensão $1$ em $Y$, $Y\setmin T$ é um aberto afim.}
+\end{itemize}
+De fato, é claro que (W') implica (W'') quando $Y$ é irredutível, e a
+recíproca vale considerando as componentes irredutíveis de $T$ e observando
+que a interseção de um número finito de abertos afins é um aberto afim
+$(\mathbf I, 5.5.6)$.
+\end{env}
+
+\begin{examples}[21.12.9]
+\label{IV.21.12.9}
+Exemplos. ---
+Se $A$ é um anel local noetheriano \emph{fatorial}, satisfaz (W') (e
+\emph{a fortiori} (W)), pois todo ideal primo de altura $1$ é principal
+$(\mathbf I, 1.3.6)$. Mas existem anéis locais noetherianos não fatoriais que
+satisfazem (W'), por exemplo os de dimensão $\leq1$: de fato, observou-se na
+demonstração de (21.12.6, (i)) que \emph{todos} os abertos de $Y$ são então afins.
+Por outro lado, usando a teoria da dualidade local (cap.~III,
+3\textsuperscript{a} parte), pode-se demonstrar que todo anel local noetheriano de dimensão $2$
+satisfaz (W').
+\end{examples}
+
+O interesse da condição (W) reside no resultado seguinte:
+
+\begin{proposition}[21.12.10]
+\label{IV.21.12.10}
+Sejam $X$, $Y$ dois pré-esquemas localmente noetherianos, $g:X\to Y$ um morfismo,
+$y$ um ponto fechado de $Y$, $Y'=Y\setmin\{y\}$ e $X'=g^{-1}(Y')$; suponhamos que o morfismo
+$g':X'\to Y'$, restrição de $g$, seja uma imersão aberta, e que o anel local
+$\mathcal O_{Y,y}$ satisfaça a condição \textup{(W) (21.12.8)}. Então, para toda componente
+irredutível $Z$ de $X_y=g^{-1}(y)$, \textup{ou} $Z$ tem codimensão $\leq1$ em $X$,
+\textup{ou} seu ponto genérico está isolado em $Z$. Se $Z$ é localmente de tipo finito sobre
+$\boldsymbol{k}(y)$, a segunda alternativa implica que $Z$ consiste em um único ponto.
+\end{proposition}
+
+\begin{proof}
+A última afirmação do enunciado decorre de que $Z$ é então um pré-esquema de
+Jacobson (10.4.7) e, como o conjunto dos pontos fechados de $Z$ é então denso em
+$Z$, o ponto genérico de $Z$ só pode estar isolado em $Z$ se $Z$ consiste em um
+único ponto.
+
+
+Suponhamos que exista em $X_y$ uma componente irredutível $Z$ cujo ponto
+genérico $z$ não está isolado em $Z$, e tal que $\operatorname{codim}(Z,X)\geq2$.
+Como a questão é local 
+\oldpage[IV-4]{309}
+em $X$ e $Y$, visto que $z$ não está isolado em $Z$, pode-se,
+substituindo $X$ por uma vizinhança aberta de $z$ em $X$, supor que $X$ e $Y$ são afins,
+que $X_y=Z$ é \emph{irredutível, não consiste em um único ponto} e satisfaz
+$\operatorname{codim}(X_y,X)\geq2$. A imagem $g(X\setmin X_y)=U$ é um aberto de $Y'$
+isomorfo a $X\setmin X_y$ por hipótese; mostremos que, substituindo se necessário $X$ por uma
+vizinhança aberta de $z$ em $X$, pode-se supor que $U$ não contém nenhuma das
+componentes irredutíveis de $Y'$ cujo fecho contém $y$.
+
+De fato, pode-se primeiro supor que todos os pontos maximais de $X$ são
+generalizações de $z$, pois o conjunto desses pontos é finito; portanto, o conjunto dos pontos
+maximais de $U$ é o conjunto das imagens $y_i$ por $g$ dos pontos maximais $x_i$ de
+$X$ (pois, por hipótese, nenhum ponto maximal de $X$ pode estar contido em $X_y$,
+visto que $\dim(\mathcal O_{X,z})\geq2$). Ponhamos $X_i=\overline{\{x_i\}}$. Por
+hipótese, tem-se $z\in X_i$ e, como $z$ não está isolado em $X_y$, existe em
+$X_y$ um ponto $x\ne z$. Como $X_i\ne Z$, existe em $X_i$ um ponto $t_i$ tal
+que, se se puser $T_i=\overline{\{t_i\}}$, se tenha $\dim(\mathcal O_{T_i,x})=1$
+(10.5.9); isso implica, por hipótese, $t_i\notin Z$, de modo que $t_i$ não é uma
+generalização de $z$. Substituindo $X$ por $X'=X\setmin\bigcup_iT_i$, vê-se que a imagem por
+$g$ de $X'\setmin X'_y$ não contém as imagens $g(t_i)$ e, portanto, não contém nenhuma das
+componentes irredutíveis de $Y'$ cujo fecho contém $y$.
+
+Feito isso, como $X$ e $Y$ são afins, o morfismo $g:X\to Y$ é afim, e o
+mesmo vale para a restrição $g':X'\to Y'$; como $g'$ é uma imersão aberta,
+a imersão canônica $U\to Y'$ é afim. Ponhamos
+$Y_1=\operatorname{Spec}(\mathcal O_{Y,y})$, $Y'_1=Y_1\setmin\{y\}=Y'\cap Y_1$,
+$U_1=U\cap Y_1$. O que precede mostra que a imersão canônica $U_1\to Y'_1$ é
+afim; portanto, $U_1$ é um aberto afim de $Y_1$ em virtude de (W), isto é, a
+imersão canônica $U_1\to Y_1$ é afim. Mas, como essa imersão é de
+apresentação finita (1.6.2), resulta de (8.10.5, (viii)), aplicado segundo o método de
+(8.1.2, \emph{a)}), que, restringindo se necessário $Y$ a uma vizinhança aberta afim de $y$, pode-se
+supor que a imersão $U\to Y$ é afim. Concluir-se-ia que o aberto $X\setmin X_y$ de
+$X$, isomorfo a $U$, seria afim, o que contradiz (21.12.7); fica assim demonstrada a
+proposição.
+\end{proof}
+
+\begin{corollary}[21.12.11]
+\label{IV.21.12.11}
+Sejam $X$, $Y$ dois pré-esquemas localmente noetherianos, supondo-se que $X$ seja
+irredutível; seja $g:X\to Y$ um morfismo localmente de tipo finito, e seja $V$ o maior
+aberto de $X$ tal que a restrição $g|V:V\to Y$ seja um isomorfismo local.
+Suponhamos que, para todo ponto $y\in Y$, o anel local $\mathcal O_{Y,y}$ satisfaça a
+condição \textup{(W) (21.12.8)}. Então toda componente irredutível de $T=X\setmin V$ \textup{ou}
+tem codimensão $\leq1$, \textup{ou} tem seu ponto genérico $z$ isolado em
+$g^{-1}(g(z))$.
+\end{corollary}
+
+\begin{proof}
+Ponhamos $g(z)=y$. Como a questão depende apenas da fibra $g^{-1}(y)$ e do anel
+$\mathcal O_{X,z}$, por uma mudança de base, pode-se limitar ao caso em que
+$Y=\operatorname{Spec}(\mathcal O_{Y,y})$ e $X$ é afim
+$((\mathbf I, 3.6.5)$ e $(\mathbf I, 4.5.5))$; substituindo eventualmente $X$ por uma
+vizinhança aberta de $z$ em $X$, pode-se supor que $T$ é irredutível; além disso,
+pode-se limitar ao caso em que $V$ não é vazio. O morfismo $g$ pode, pois, ser suposto
+\emph{separado} e $y$ fechado em $Y$; como a restrição $g|V:V\to Y$ é um isomorfismo
+local e o aberto não vazio $V$ de $X$ é irredutível, resulta de
+$(\mathbf I, 8.2.8)$ que $g|V:V\to Y$ é uma \emph{imersão aberta}. A restrição
+$g|(V\cap X_y):V\cap X_y\to\{y\}=\operatorname{Spec}(\boldsymbol{k}(y))$ é, portanto, também uma
+imersão aberta, o que mostra que $V\cap X_y$ ou é vazio ou se reduz a um ponto
+$x$ racional
+\oldpage[IV-4]{310}
+sobre $\boldsymbol{k}(y)$ e, portanto, \emph{fechado} em $X_y$ $(\mathbf I, 6.4.2)$. Substituindo novamente,
+se necessário, $X$ por uma vizinhança aberta menor de $z$ em $X$, pode-se, pois,
+limitar ao caso em que $V\cap X_y=\varnothing$, isto é, $T\supset X_y$; como, além disso,
+$z\in X_y$ é o ponto genérico de $T$, tem-se
+$g(T)\subset\overline{\{y\}}=\{y\}$, isto é, $T=X_y$. Está-se então exatamente
+nas condições de aplicação de (21.12.10), de onde resulta a conclusão.
+\end{proof}
+
+\begin{theorem}[21.12.12]
+\label{IV.21.12.12}
+\textup{(van der Waerden)}. ---
+Sejam $X$, $Y$ dois pré-esquemas localmente noetherianos íntegros, e seja $g:X\to Y$ um
+morfismo birracional e localmente de tipo finito. Supõe-se ainda que $Y$ é
+normal e que, para todo $y\in Y$, o anel $\mathcal O_{Y,y}$ satisfaz a condição \textup{(W)}
+de \textup{(21.12.8)} \textup{(condições satisfeitas, em particular, quando $Y$ é \emph{localmente fatorial}
+(21.12.9))}. Se $V$ é o maior aberto de $X$ tal que a restrição
+$g|V:V\to Y$ seja um isomorfismo local, todas as componentes irredutíveis de
+$T=X\setmin V$ têm codimensão $1$ em $X$.
+\end{theorem}
+
+\begin{proof}
+Como $g$ é birracional, o aberto $V$ não é vazio. Basta, portanto,
+demonstrar que nenhum ponto maximal $z$ de $T$ é isolado em $X_y$,
+onde $y=g(z)$. Restringindo-se, se necessário, a uma vizinhança aberta de $z$, pode-se
+supor que $T=X_y$. Todas as fibras $g^{-1}(y')$ ($y'\in Y$) seriam então
+vazias ou teriam um único ponto; pelo «teorema principal» (8.12.10), $g$
+seria um isomorfismo local, em contradição com $z\in T$.
+\end{proof}
+

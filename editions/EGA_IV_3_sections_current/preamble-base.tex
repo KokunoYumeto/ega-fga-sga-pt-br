@@ -21,7 +21,7 @@
 \renewcommand{\geq}{\geqslant}
 \ega@define{\setmin}{-}
 \ega@define{\emp}{\varnothing}
-\ega@define{\vphi}{\phi}
+\ega@define{\vphi}{\varphi}
 \ega@define{\kres}{k}
 \ega@define{\rad}{\mathfrak{r}}
 \ega@define{\nilrad}{\mathfrak{N}}
@@ -59,16 +59,14 @@
 \ega@operator{\Tr}{Tr}
 
 % arrows: long in displays, short in text, scripts and subscripts
-\newcommand{\ega@arrow}[2]{\mathchoice{#1}{#2}{#2}{#2}}
 \let\ega@shortmapsto\mapsto
-\renewcommand{\to}{\ega@arrow{\longrightarrow}{\rightarrow}}
-\providecommand{\from}{}\renewcommand{\from}{\ega@arrow{\longleftarrow}{\leftarrow}}
-\renewcommand{\mapsto}{\ega@arrow{\longmapsto}{\ega@shortmapsto}}
+\renewcommand{\to}{\mathchoice{\longrightarrow}{\rightarrow}{\rightarrow}{\rightarrow}}
+\providecommand{\from}{}\renewcommand{\from}{\mathchoice{\longleftarrow}{\leftarrow}{\leftarrow}{\leftarrow}}
+\renewcommand{\mapsto}{\mathchoice{\longmapsto}{\ega@shortmapsto}{\ega@shortmapsto}{\ega@shortmapsto}}
 \ega@define{\isoto}{\simeq}
 \ega@define{\simto}{\xrightarrow{\sim}}
 
 % wide accents
-\newcommand{\ega@wide}[2]{\renewcommand{#1}[1]{#2{##1}}}
-\ega@wide{\hat}{\widehat}
-\ega@wide{\tilde}{\widetilde}
+\renewcommand{\hat}[1]{\widehat{#1}}
+\renewcommand{\tilde}[1]{\widetilde{#1}}
 \makeatother

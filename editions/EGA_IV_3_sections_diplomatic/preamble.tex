@@ -1,0 +1,134 @@
+% Brazilian Portuguese reader layout, GPT-6 Astra, OpenAI, 2026-11-28.
+% AI-produced typesetting. CC0 1.0 to the extent any rights exist.
+\documentclass[10pt,oneside,openany]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{babel}
+\babelprovide[import,main]{brazilian}
+\usepackage{amsmath,amssymb,amsthm,mathrsfs}
+\usepackage[all]{xy}
+\usepackage{tikz-cd}
+\usepackage[shortlabels]{enumitem}
+\usepackage{xparse,xstring}
+\usepackage[a4paper,left=21mm,right=23mm,top=22mm,bottom=23mm,marginparwidth=17mm,marginparsep=3mm]{geometry}
+\usepackage[expansion=false]{microtype}
+\usepackage{xurl,pdfrender}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black,hypertexnames=false,unicode=true,pdfencoding=auto]{hyperref}
+\urlstyle{same}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\input{preamble-base.tex}
+\newcommand{\shHom}{\mathcal{H}\!om}
+\newtheoremstyle{egaitem}{}{}{\rmfamily}{}{\bfseries}{.}{ }{\thmnote{(#3)}}
+\newtheoremstyle{egastatement}{}{}{\itshape}{}{\bfseries}{. --- }{ }{\thmname{#1}\thmnote{ (#3)}}
+\newtheoremstyle{egadescription}{}{}{\rmfamily}{}{\bfseries}{. --- }{ }{\thmname{#1}\thmnote{ (#3)}}
+\newtheoremstyle{egaexample}{}{}{\rmfamily}{}{\itshape}{. --- }{ }{\thmname{#1}\thmnote{ (#3)}}
+\theoremstyle{egaitem}\newtheorem*{env}{---}
+\theoremstyle{egastatement}
+\newtheorem*{theorem}{Teorema}
+\newtheorem*{proposition}{Proposição}
+\newtheorem*{lemma}{Lema}
+\newtheorem*{corollary}{Corolário}
+\theoremstyle{egadescription}
+\newtheorem*{definition}{Definição}
+\theoremstyle{egaexample}
+\newtheorem*{example}{Exemplo}
+\newtheorem*{examples}{Exemplos}
+\theoremstyle{egadescription}
+\newtheorem*{remark}{Observação}
+\newtheorem*{remarks}{Observações}
+\newtheorem*{scholium}{Escólio}
+\newtheorem*{notation}{Notação}
+\renewcommand{\proofname}{Demonstração}
+\newcommand{\oldpage}[2][]{\setcounter{footnote}{0}\marginpar{\raggedright\normalfont\scriptsize\textbf{#1}~|~#2}\ignorespaces}
+\makeatletter
+% Latin Modern has no bold small caps: preserve both source styles in the colophon.
+\NewCommandCopy\EGAOriginalTextsc\textsc
+\newcommand{\EGABoldSmallCaps}[1]{{\mdseries\pdfrender{TextRenderingMode=FillStroke,LineWidth=.18pt}\EGAOriginalTextsc{#1}}}
+\RenewDocumentCommand{\textsc}{m}{\IfStrEq{\f@series}{bx}{\EGABoldSmallCaps{#1}}{\EGAOriginalTextsc{#1}}}
+\NewCommandCopy\EGARawHyperref\hyperref
+\RenewDocumentCommand{\hyperref}{o m}{\IfNoValueTF{#1}{\EGARawHyperref{#2}}{\@ifundefined{r@#1}{#2}{\EGARawHyperref[#1]{#2}}}}
+\newcommand{\EGAUnavailableHyperref}[2]{\hyperref[#1]{#2}}
+\newcommand{\EGARefText}[1]{\begingroup\StrBehind{#1}{.}[\EGARefNumber]\StrSubstitute{\EGARefNumber}{-fr}{}[\EGARefNumber]\StrSubstitute{\EGARefNumber}{-ptbr}{}[\EGARefNumber]\EGARefNumber\endgroup}
+\NewDocumentCommand{\sref}{o m o}{\hyperref[#2]{\normalfont(\IfValueT{#1}{\textbf{#1},~}\EGARefText{#2}\IfValueT{#3}{,~#3})}}
+\newcommand{\eref}[1]{\hyperref[#1]{\normalfont(\EGARefText{#1})}}
+\newif\ifEGAExplicitTarget
+\newcommand{\EGAReaderTarget}[2]{\@ifundefined{EGASeenTarget@#1}{\expandafter\gdef\csname EGASeenTarget@#1\endcsname{1}\hypertarget{#1}{}\@bsphack\begingroup\EGAExplicitTargettrue\def\@currentHref{#1}\label{#2}\label{canon-index.#1}\endgroup\@esphack}{}}
+\newcommand{\EGAReaderExtraAnchor}[2]{\expandafter\g@addto@macro\csname EGAExtra@#1\endcsname{\hypertarget{#2}{}\EGAOriginalLabel{canon-index.#2}}}
+\NewCommandCopy\EGAOriginalLabel\label
+\newcommand{\EGAWriteLabel}[1]{\@ifundefined{EGALabelSeen@#1}{\expandafter\gdef\csname EGALabelSeen@#1\endcsname{1}\ifEGAExplicitTarget\else\phantomsection\fi\EGAOriginalLabel{#1}\@ifundefined{EGAExtra@#1}{}{\csname EGAExtra@#1\endcsname}}{}}
+\renewcommand{\label}[1]{\EGAWriteLabel{#1}\begingroup\StrSubstitute{#1}{-fr}{}[\EGABareLabel]\StrSubstitute{\EGABareLabel}{-ptbr}{}[\EGABareLabel]\expandafter\EGAWriteLabel\expandafter{\EGABareLabel}\endgroup}
+\NewCommandCopy\EGARawHyperlink\hyperlink
+\newcommand{\EGAReaderKnownTarget}[1]{\expandafter\gdef\csname EGAKnown@#1\endcsname{1}}
+\renewcommand{\hyperlink}[2]{\@ifundefined{EGAKnown@#1}{#2}{\EGARawHyperlink{#1}{#2}}}
+% Citation 37 belongs to an earlier part; retain its printed number without a false local link.
+\NewCommandCopy\EGARawCite\cite
+\RenewDocumentCommand{\cite}{o m}{\IfStrEq{#2}{IV-37}{[37\IfValueT{#1}{, #1}]}{\IfNoValueTF{#1}{\EGARawCite{#2}}{\EGARawCite[#1]{#2}}}}
+\makeatother
+\setlength{\emergencystretch}{4em}
+\tolerance=2000
+\hfuzz=0pt
+\vfuzz=0pt
+\allowdisplaybreaks[2]
+\raggedbottom
+\pagestyle{plain}
+
+\EGAReaderKnownTarget{ega4.c04.cor.13-1-4}
+\EGAReaderKnownTarget{ega4.c04.cor.14-4-4}
+\EGAReaderKnownTarget{ega4.c04.cor.14-4-6}
+\expandafter\providecommand\csname EGAExtra@IV.14.4.6-fr\endcsname{}
+\EGAReaderExtraAnchor{IV.14.4.6-fr}{ega4.c04.cor.14-4-6}
+\EGAReaderKnownTarget{ega4.c04.cor.14-5-11}
+\EGAReaderKnownTarget{ega4.c04.cor.15-5-2}
+\EGAReaderKnownTarget{ega4.c04.cor.15-6-2}
+\EGAReaderKnownTarget{ega4.c04.cor.8-12-10}
+\EGAReaderKnownTarget{ega4.c04.cor.8-12-11}
+\EGAReaderKnownTarget{ega4.c04.cor.8-2-11}
+\EGAReaderKnownTarget{ega4.c04.cor.8-5-8}
+\EGAReaderKnownTarget{ega4.c04.item.12-1-2}
+\EGAReaderKnownTarget{ega4.c04.item.14-4-10}
+\expandafter\providecommand\csname EGAExtra@IV.14.4.10-fr\endcsname{}
+\EGAReaderExtraAnchor{IV.14.4.10-fr}{ega4.c04.item.14-4-10}
+\EGAReaderKnownTarget{ega4.c04.item.15-6-10}
+\EGAReaderKnownTarget{ega4.c04.prop.10-2-1}
+\EGAReaderKnownTarget{ega4.c04.prop.11-3-4}
+\EGAReaderKnownTarget{ega4.c04.prop.13-3-1}
+\expandafter\providecommand\csname EGAExtra@IV.13.3.1-fr\endcsname{}
+\EGAReaderExtraAnchor{IV.13.3.1-fr}{ega4.c04.prop.13-3-1}
+\EGAReaderKnownTarget{ega4.c04.prop.14-1-2}
+\expandafter\providecommand\csname EGAExtra@IV.14.1.2-fr\endcsname{}
+\EGAReaderExtraAnchor{IV.14.1.2-fr}{ega4.c04.prop.14-1-2}
+\EGAReaderKnownTarget{ega4.c04.prop.14-3-8}
+\EGAReaderKnownTarget{ega4.c04.prop.15-4-2}
+\EGAReaderKnownTarget{ega4.c04.prop.15-6-6}
+\EGAReaderKnownTarget{ega4.c04.prop.8-10-1}
+\EGAReaderKnownTarget{ega4.c04.prop.8-10-3}
+\EGAReaderKnownTarget{ega4.c04.prop.8-12-3}
+\EGAReaderKnownTarget{ega4.c04.prop.8-9-1}
+\EGAReaderKnownTarget{ega4.c04.rem.14-5-7}
+\EGAReaderKnownTarget{ega4.c04.statement.10-4-11}
+\EGAReaderKnownTarget{ega4.c04.statement.11-7-5}
+\EGAReaderKnownTarget{ega4.c04.statement.13-3-9}
+\EGAReaderKnownTarget{ega4.c04.statement.8-1-2}
+\EGAReaderKnownTarget{ega4.c04.subsec.10-4}
+\EGAReaderKnownTarget{ega4.c04.subsec.14-3-3-1}
+\expandafter\providecommand\csname EGAExtra@IV.14.3.3.1-fr\endcsname{}
+\EGAReaderExtraAnchor{IV.14.3.3.1-fr}{ega4.c04.subsec.14-3-3-1}
+\EGAReaderKnownTarget{ega4.c04.subsec.8-11}
+\expandafter\providecommand\csname EGAExtra@IV.8.11-fr\endcsname{}
+\EGAReaderExtraAnchor{IV.8.11-fr}{ega4.c04.subsec.8-11}
+\EGAReaderKnownTarget{ega4.c04.subsec.8-12}
+\expandafter\providecommand\csname EGAExtra@IV.8.12-fr\endcsname{}
+\EGAReaderExtraAnchor{IV.8.12-fr}{ega4.c04.subsec.8-12}
+\EGAReaderKnownTarget{ega4.c04.thm.11-2-9}
+\EGAReaderKnownTarget{ega4.c04.thm.11-3-10}
+\EGAReaderKnownTarget{ega4.c04.thm.12-1-1}
+\EGAReaderKnownTarget{ega4.c04.thm.14-2-1}
+\EGAReaderKnownTarget{ega4.c04.thm.14-4-1}
+\EGAReaderKnownTarget{ega4.c04.thm.8-10-5}
+\EGAReaderKnownTarget{ega4.c04.thm.8-11-1}
+\EGAReaderKnownTarget{ega4.c04.thm.8-3-11}
+\expandafter\providecommand\csname EGAExtra@IV.8.3.11-fr\endcsname{}
+\EGAReaderExtraAnchor{IV.8.3.11-fr}{ega4.c04.thm.8-3-11}
+\EGAReaderKnownTarget{ega4.c04.thm.8-8-2}

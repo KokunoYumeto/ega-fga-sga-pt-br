@@ -1,0 +1,113 @@
+\subsection{Imagens inversas de divisores}
+\EGAReaderTarget{ega4.c04.subsec.21-4}{subsection:IV.21.4}
+\label{IV.21.4}
+
+\begin{env}[21.4.1]
+\EGAReaderTarget{ega4.c04.statement.21-4-1}{IV.21.4.1}
+Seja $f:X'\to X$ um morfismo de espaços anelados;
+propomo-nos dar condições que permitam associar a um divisor $D$ sobre $X$ um divisor $D'$ sobre $X'$, \emph{imagem inversa} de $D$ por $f$.
+Observemos primeiro que, para toda seção $t\in\Gamma(X,\sh{O}_X^*)$, a imagem de $t$ pelo homomorfismo canônico $\Gamma(X,\sh{O}_X)\to\Gamma(X',\sh{O}_{X'})$ permanece invertível; isto é, pertence a $\Gamma(X',\sh{O}_{X'}^*)$.
+Consideremos então $D$ dado pela classe de equivalência de um par $(\sh{L},s)$, onde $\sh{L}$ é um $\sh{O}_X$-módulo invertível e $s$ uma seção meromorfa regular de $\sh{L}$ sobre $X$ \sref{IV.21.2.11}.
+Formemos o $\sh{O}_{X'}$-módulo invertível $f^*(\sh{L})=\sh{L}'$;
+dizer que a imagem inversa $s\circ f$ de $s$ por $f$ existe \sref{IV.20.1.11} e é uma seção meromorfa regular de $\sh{L}'$ sobre $X'$ equivale a dizer que existem as imagens inversas por $f$ de $s$ e de $s^{\otimes(-1)}$; isto é, que $s\in\Gamma(X,\sh{M}_f(\sh{L}))$ e $s^{\otimes(-1)}\in\Gamma(X,\sh{M}_f(\sh{L}^{-1}))$;
+a observação anterior mostra então que, se $(\sh{L}_1,s_1)$ é um par equivalente a $(\sh{L},s)$ no sentido de \sref{IV.21.2.10}, a imagem inversa $s_1\circ f$ existe e é uma seção meromorfa regular de $\sh{L}_1'=f^*(\sh{L}_1)$ sobre $X'$, e os pares $(\sh{L}',s\circ f)$ e $(\sh{L}_1',s_1\circ f)$ são equivalentes.
+Pode-se, portanto, dar a seguinte definição:
+\end{env}
+
+\begin{definition}[21.4.2]
+\EGAReaderTarget{ega4.c04.def.21-4-2}{IV.21.4.2}
+Dado um morfismo $f:X'\to X$ de espaços anelados, diz-se que a imagem inversa por $f$ de um divisor $D$ sobre $X$ existe se se tem $s_D\in\Gamma(X,\sh{M}_f(\sh{O}_X(D)))$ e $s_{-D}\in\Gamma(X,\sh{M}_f(\sh{O}_X(\setmin D)))$ \textup{(cf. \sref{IV.20.1.11})}.
+Chama-se então imagem inversa de $D$ por $f$ e denota-se por $f^*(D)$ o divisor sobre $X'$ que corresponde canonicamente \sref{IV.21.2.11} à classe do par $(f^*(\sh{O}_X(\mathbf{D})),s_D\circ f)$.
+\end{definition}
+
+Dessa definição deduz-se imediatamente que, se $D$ e $D'$ têm imagens inversas por $f$, o mesmo ocorre com $\setmin D$ e com $D+D'$ (levando em conta \sref{IV.21.2.9.4}), e que se tem
+\oldpage[IV-4]{266}
+$f^*(D+D')=f^*(D)+f^*(D')$.
+Em outras palavras, o conjunto $\operatorname{Div}^f(X)$ dos divisores sobre $\mathbf{X}$ cuja imagem inversa por $f$ existe é um \emph{subgrupo} de $\operatorname{Div}(X)$, e a aplicação $D\leadsto f^*(D)$ é um \emph{homomorfismo crescente} do subgrupo ordenado $\operatorname{Div}^f(X)$ no grupo ordenado $\operatorname{Div}(X')$, que torna comutativo o diagrama
+\[
+\label{IV.21.4.2.1}
+  \xymatrix{
+    \operatorname{Div}^f(X) \ar[r]^{l_X} \ar[d]_{f^*} & \operatorname{Pic}(X) \ar[d]^{\operatorname{Pic}(f)} \\
+    \operatorname{Div}(X') \ar[r]_{l_{X'}} & \operatorname{Pic}(X')
+  }
+  \tag{21.4.2.1}
+\]
+
+\begin{env}[21.4.3]
+\label{IV.21.4.3}
+A definição \sref{IV.21.4.2} mostra imediatamente que, para que $f^*(D)$ exista, é necessário e suficiente que, para todo aberto $U$ de $X$, exista a imagem inversa por $f^U:f^{-1}(U)\to U$ (restrição de $f$) de $D|U$.
+Ora, se $D=\operatorname{div}(g)$, onde $g$ é uma função meromorfa regular sobre $X$, dizer que a imagem inversa de $s_D$ por $f$ existe e é uma seção meromorfa regular de $f^*(\sh{O}_X(D))$ significa \sref{IV.21.2.9} que a imagem inversa de $g$ por $f$ existe e é uma função meromorfa regular sobre $X'$.
+Daí se deduz imediatamente uma segunda descrição de $\operatorname{Div}^f(X)$ e de $f^*(D)$: considera-se o subfeixe de grupos de $\sh{M}_X^*$, denotado por $\sh{M}_f^{**}$, formado pelos germes de funções meromorfas regulares definidas sobre um aberto de $X$ cujas imagens inversas por $f$ existem e são regulares sobre o aberto obtido por imagem inversa \sref{IV.20.1.11}.
+Então, se $f=(\psi,\theta)$, o homomorfismo canônico \sref{IV.20.1.11} $\psi^*(\sh{M}_f)\to\sh{M}_{X'}$ induz, por restrição, um homomorfismo de feixes de grupos $\psi^*(\sh{M}_f^{**})\to\sh{M}_{X'}^*$.
+Pondo $\sh{D}iv_X^f=\sh{M}_f^{**}/\sh{O}_X^*$, tem-se $\operatorname{Div}^f(X)=\Gamma(X,\sh{D}iv_X^f)$, e a aplicação $D\leadsto f^*(D)$ corresponde ao homomorfismo de feixes de grupos $\psi^*(\sh{M}_f^{**})/\psi^*(\sh{O}_X^*)\to\sh{M}_{X'}^*/\sh{O}_{X'}^*=\sh{D}iv_{X'}$ deduzido do anterior por passagem aos quocientes.
+\end{env}
+
+\begin{env}[21.4.4]
+\EGAReaderTarget{ega4.c04.statement.21-4-4}{IV.21.4.4}
+Das definições anteriores deduz-se imediatamente que, se $f':X''\to X'$ é um segundo morfismo de espaços anelados e $D$ é um divisor sobre $X$ tal que existem as imagens inversas $f^*(D)$ e $f'^*(f^*(D))$, então $(f\circ f')^*(D)$ existe e é igual a $f'^*(f^*(D))$.
+\end{env}
+
+\begin{proposition}[21.4.5]
+\label{IV.21.4.5}
+Seja $f:X'\to X$ um morfismo de espaços anelados.
+Em cada um dos três casos seguintes, está definida a imagem inversa por $f$ de todo divisor sobre $X$:
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item $f$ é plano.
+  \item $X$ e $X'$ são pré-esquemas localmente noetherianos e tem-se $f(\operatorname{Ass}(\sh{O}_{X'}))\subset\operatorname{Ass}(\sh{O}_X)$.
+  \item $X$ e $X'$ são pré-esquemas, o conjunto das componentes irredutíveis de $X$ é localmente finito, $X'$ é reduzido e toda componente irredutível de $X'$ domina uma componente irredutível de $X$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Com efeito, basta mostrar que, nos três casos, se tem $\sh{M}_f=\sh{M}_X$;
+no caso (i), isso resulta de \sref{IV.20.1.12}.
+No caso (iii), pode-se limitar ao caso em que $X=\operatorname{Spec}(A)$ e $X'=\operatorname{Spec}(A')$ são afins;
+se $s\in A$ é regular, ele não pertence a nenhum ideal primo minimal de $A$ \sref{IV.20.1.3.1}, logo a hipótese implica que sua imagem em $A'$ não pertence a nenhum ideal primo minimal de $A'$ e é, portanto, um elemento regular de $A'$ \sref{IV.20.1.3.1}.
+No caso (ii), as funções meromorfas sobre $X'$ identificam-se com as pseudofunções sobre $X'$ \sref{IV.20.2.11}, e a hipótese, juntamente com \sref{IV.20.2.13}[(iv)] assegura que a imagem inversa
+\oldpage[IV-4]{267}
+por $f$ de todo aberto esquematicamente denso em $X$ é um aberto esquematicamente denso em $X'$;
+conclui-se, portanto, por \sref{IV.20.3.12}.
+\end{proof}
+
+\begin{corollary}[21.4.6]
+\label{IV.21.4.6}
+Seja $X$ um pré-esquema que possua uma das propriedades seguintes:
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item $X$ é localmente noetheriano.
+  \item $X$ é reduzido e o conjunto de suas componentes irredutíveis é localmente finito.
+\end{enumerate}
+Então, para todo $x\in X$, tem-se um isomorfismo canônico
+\[
+\label{IV.21.4.6.1}
+  (\sh{D}iv_X)_x\xrightarrow{\sim}\operatorname{Div}(\sh{O}_{X,x}).
+  \tag{21.4.6.1}
+\]
+\end{corollary}
+
+\begin{proof}
+Isto decorre, com efeito, de \sref{IV.20.2.11}, \sref{IV.20.3.7} e do fato de que $(\sh{O}_X^*)_x$ se identifica com o grupo dos elementos invertíveis do anel $\sh{O}_{X,x}$.
+\end{proof}
+
+\begin{env}[21.4.7]
+\label{IV.21.4.7}
+Sejam $X$, $X'$ dois pré-esquemas e $f:X'\to X$ um morfismo.
+Se $D$ é um divisor \emph{positivo} sobre $X$ tal que a imagem inversa $f^*(D)$ esteja definida \sref{IV.21.4.2}, então o subpré-esquema fechado $\boldsymbol{\mathsf{Y}}(f^*(D))$ de $X'$ não é senão a imagem inversa $f^{-1}(\boldsymbol{\mathsf{Y}}(D))$;
+isto decorre imediatamente das definições \sref{IV.21.4.2} e \sref{IV.21.2.12}.
+\end{env}
+
+\begin{proposition}[21.4.8]
+\EGAReaderTarget{ega4.c04.prop.21-4-8}{IV.21.4.8}
+Sejam $X$, $Y$ dois pré-esquemas;
+seja $f:X\to Y$ um morfismo fielmente plano.
+Então, se um divisor $D$ sobre $Y$ é tal que $f^*(D)\geq0$ \textup{(a existência de $f^*(D)$ decorre de \sref{IV.21.4.5})}, tem-se $D\geq0$.
+Em particular, a aplicação $D\leadsto f^*(D)$ de $\operatorname{Div}(Y)$ em $\operatorname{Div}(X)$ é injetiva.
+\end{proposition}
+
+\begin{proof}
+Como a questão é local sobre $Y$, pode-se limitar ao caso em que $D=\operatorname{div}(w)$, com $w=uv^{-1}$, sendo $u$ e $v$ duas seções regulares de $\sh{O}_Y$ sobre $Y$.
+Por hipótese, tem-se $u\sh{O}_X\subset v\sh{O}_X$; portanto, para todo $x\in X$, pondo $y=f(x)$, tem-se $u_y\sh{O}_{X,x}\subset v_y\sh{O}_{X,x}$;
+conclui-se que $u_y\sh{O}_{Y,y}\subset v_y\sh{O}_{Y,y}$, em virtude da hipótese de que $\sh{O}_{X,x}$ é um $\sh{O}_{Y,y}$-módulo fielmente plano e do resultado de Bourbaki, \emph{Alg. comm.}, cap.~I, \textsection~3, n\textsuperscript{o}~5, prop.~10,~(ii);
+daí $u\sh{O}_Y\subset v\sh{O}_Y$ pois $f$ é sobrejetivo e, por conseguinte, $D\geq0$.
+\end{proof}
+
+\input{ega4/ega4-21-erratum53-insertion-ptbr}

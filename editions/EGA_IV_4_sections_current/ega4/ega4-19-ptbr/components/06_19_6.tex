@@ -1,0 +1,113 @@
+\subsection{Sequências regulares relativamente a um módulo filtrado quociente.}
+\EGAReaderTarget{ega4.c04.subsec.19-6}{subsection:IV.19.6}
+
+\begin{env}[19.6.1]
+\label{IV.19.6.1}
+Sejam $A$ um anel, $\mathbf f=(f_1,\ldots,f_n)$ uma sequência finita de elementos de $A$, $\mathfrak J=f_1A+\ldots+f_nA$ o ideal que ela gera, e consideremos uma sequência exata de $A$-módulos
+\[
+  0\longrightarrow R\xrightarrow{j}N\xrightarrow{p}M\longrightarrow0
+\]
+onde se supõe que $N$ esteja munido de uma filtração decrescente $(N_k)$ formada por sub-$A$-módulos, com $N_0=N$. Põe-se $R_k=R\cap N_k$ (filtração induzida por $(N_k)$), $M_k=p(N_k)$ (filtração quociente de $(N_k)$), e denota-se por $\operatorname{gr}_\bullet(N)$, $\operatorname{gr}_\bullet(R)$ e $\operatorname{gr}_\bullet(M)$ os $A$-módulos graduados associados a essas três filtrações. Põe-se, além disso, para todo $k$,
+\[
+  N_k'=N_k+\mathfrak JN_{k-1}+\ldots+\mathfrak J^{k-1}N_1+\mathfrak J^kN_0
+\]
+de modo que $M_k'=p(N_k')=M_k+\mathfrak JM_{k-1}+\ldots+\mathfrak J^{k-1}M_1+\mathfrak J^kM_0$; põe-se, além disso, $R_k'=R\cap N_k'$ (filtração \emph{induzida} por $(N_k')$), e denota-se por $\operatorname{gr}_\bullet'(N)$, $\operatorname{gr}_\bullet'(M)$ e $\operatorname{gr}_\bullet'(R)$ os $A$-módulos graduados associados a essas três filtrações; tem-se então um diagrama comutativo de sequências exatas
+\begin{equation}
+\xymatrix{
+  0 \ar[r] & \operatorname{gr}_\bullet(R) \ar[r]^-{\operatorname{gr}(j)} \ar[d] & \operatorname{gr}_\bullet(N) \ar[r]^-{\operatorname{gr}(p)} \ar[d] & \operatorname{gr}_\bullet(M) \ar[r] \ar[d] & 0 \\
+  0 \ar[r] & \operatorname{gr}_\bullet'(R) \ar[r]_-{\operatorname{gr}'(j)} & \operatorname{gr}_\bullet'(N) \ar[r]_-{\operatorname{gr}'(p)} & \operatorname{gr}_\bullet'(M) \ar[r] & 0
+}
+\tag{19.6.1.1}\label{IV.19.6.1.1}
+\end{equation}
+
+\oldpage[IV-4]{210}
+
+onde as setas verticais são os homomorfismos canônicos de um módulo graduado associado a uma filtração no módulo graduado associado a uma filtração menos fina.
+
+Observe-se que, se se puser
+\[
+  R_k''=R_k+\mathfrak JR_{k-1}+\ldots+\mathfrak J^{k-1}R_1+\mathfrak J^kR_0
+\]
+tem-se evidentemente $R_k''\subset R_k'$, mas as filtrações $(R_k'')$ e $(R_k')$ são em geral distintas; denota-se por $\operatorname{gr}_\bullet''(R)$ o $A$-módulo graduado associado à filtração $(R_k'')$.
+\end{env}
+
+\begin{env}[19.6.2]
+\label{IV.19.6.2}
+Em (\textbf{0}, 15.1.5.2) foram definidos os homomorfismos graduados sobrejetivos de grau $0$
+\begin{align*}
+  \psi_N&:(\operatorname{gr}_\bullet(N)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]\longrightarrow\operatorname{gr}_\bullet'(N)\\
+  \psi_M&:(\operatorname{gr}_\bullet(M)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]\longrightarrow\operatorname{gr}_\bullet'(M)\\
+  \psi_R&:(\operatorname{gr}_\bullet(R)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]\longrightarrow\operatorname{gr}_\bullet''(R)
+\end{align*}
+dos quais os dois primeiros se deduzem das duas últimas setas verticais de (19.6.1.1).
+
+Como a filtração $(R_k'')$ é mais fina que $(R_k')$ sobre $R$, tem-se um homomorfismo canônico $\gamma:\operatorname{gr}_\bullet''(R)\to\operatorname{gr}_\bullet'(R)$; denotaremos por $\psi_R'$ o homomorfismo composto $\gamma\circ\psi_R$. Deduz-se então imediatamente das definições que se tem um diagrama comutativo
+\begin{equation}
+\xymatrix{
+  & 0 \ar[d] \\
+  (\operatorname{gr}_\bullet(R)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n] \ar[r]^-{\psi_R'} \ar[d]_{j'} & \operatorname{gr}_\bullet'(R) \ar[d]^{\operatorname{gr}'(j)} \\
+  (\operatorname{gr}_\bullet(N)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n] \ar[r]^-{\psi_N} \ar[d]_{p'} & \operatorname{gr}_\bullet'(N) \ar[d]^{\operatorname{gr}'(p)} \\
+  (\operatorname{gr}_\bullet(M)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n] \ar[r]^-{\psi_M} \ar[d] & \operatorname{gr}_\bullet'(M) \ar[d] \\
+  0 & 0
+}
+\tag{19.6.2.1}\label{IV.19.6.2.1}
+\end{equation}
+onde as colunas são exatas.
+\end{env}
+
+\begin{proposition}[19.6.3]
+\label{IV.19.6.3}
+Com as notações anteriores, suponhamos que a sequência $\mathbf f$ seja $\operatorname{gr}_\bullet(N)$-regular. Consideremos as seguintes propriedades:
+\begin{enumerate}
+  \item[\textup{a)}] $\mathbf f$ é $\operatorname{gr}_\bullet(M)$-regular.
+  \item[\textup{b)}] $\psi_M$ é bijetivo.
+  \item[\textup{c)}] $\psi_R'$ é sobrejetivo \textup{(dito de outro modo, $\operatorname{gr}_\bullet'(R)$ é gerado, como $\operatorname{gr}_{\mathfrak J}^\bullet(A)$-módulo, por $\operatorname{Im}(\operatorname{gr}_\bullet(R)\to\operatorname{gr}_\bullet'(R))$)}.
+  \item[\textup{d)}] $\psi_R'$ é injetivo.
+  \item[\textup{d$'$)}] O homomorfismo $(\psi_R')_0:\operatorname{gr}_\bullet(R)\otimes_A(A/\mathfrak J)\to\operatorname{gr}_\bullet'(R)$ obtido restringindo $\psi_R'$ aos polinômios de grau $0$ é injetivo.
+  \item[\textup{e)}] $\psi_R'$ é bijetivo.
+  \item[\textup{f)}] $j'$ é injetivo.
+
+\oldpage[IV-4]{211}
+
+  \item[\textup{f$'$)}] O homomorfismo $\operatorname{gr}_\bullet(R)\otimes_A(A/\mathfrak J)\to\operatorname{gr}_\bullet(N)\otimes_A(A/\mathfrak J)$ obtido restringindo $j'$ aos polinômios de grau $0$ é injetivo.
+  \item[\textup{g)}] A filtração $\mathfrak J$-pré-ádica de $\operatorname{gr}_\bullet(R)$ é induzida pela de $\operatorname{gr}_\bullet(N)$.
+  \item[\textup{h)}] As filtrações $(R_k')$ e $(R_k'')$ em $R$ são idênticas.
+\end{enumerate}
+Têm-se então as seguintes implicações:
+\[
+\xymatrix@C=2.4em@R=1.8em{
+  \textup{a)} \ar@{=>}[r] \ar@{=>}[dr] & \textup{e)} \ar@{=>}[r] \ar@{=>}[dr] & \textup{b)} \ar@{<=>}[r] & \textup{c)} \ar@{<=>}[r] & \textup{h)} \\
+  & \textup{g)} \ar@{=>}[r] & \textup{d)} \ar@{<=>}[r] & \textup{d$'$)} \ar@{<=>}[r] & \textup{f)} \ar@{<=>}[r] & \textup{f$'$)}
+}
+\]
+Além disso, quando todo módulo quociente de um submódulo de algum $\operatorname{gr}_k(M)$ é separado para a topologia $\mathfrak J$-pré-ádica \textup{(o que ocorre quando $A$ é noetheriano, os $f_i$ pertencem ao radical de $A$ e os $\operatorname{gr}_k(M)$ são $A$-módulos de tipo finito)}, as condições \textup{a)} a \textup{h)} são todas equivalentes.
+\end{proposition}
+
+Observemos que, segundo (19.5.5), da hipótese de que $\mathbf f$ é $\operatorname{gr}_\bullet(N)$-regular resulta que $\psi_N$ é \emph{bijetivo}; como $\operatorname{gr}'(j)$ é injetivo, a equivalência de \emph{d)} e \emph{f)} resulta do diagrama (19.6.2.1), assim como a de \emph{d$'$)} e \emph{f$'$)}; por outro lado, \emph{f)} e \emph{f$'$)} são trivialmente equivalentes, o que demonstra a equivalência de \emph{d)}, \emph{d$'$)}, \emph{f)} e \emph{f$'$)}.
+
+Como já se sabe que $\psi_M$ é sobrejetivo e $\psi_N$ bijetivo, a equivalência de \emph{b)} e \emph{c)} também decorre do diagrama (19.6.2.1), por um caso particular do lema dos cinco.
+
+A relação $\psi_R'=\gamma\circ\psi_R$ (19.6.2) e o fato de que $\psi_R$ é sobrejetivo mostram que a condição \emph{c)} equivale a dizer que $\gamma$ é sobrejetivo, o que equivale também à condição \emph{h)}; demonstrou-se, portanto, a equivalência de \emph{b)}, \emph{c)} e \emph{h)}.
+
+É trivial que \emph{e)} equivale à conjunção de \emph{c)} e \emph{d)}, e, portanto, também à de \emph{b)} e \emph{d)}. Observemos agora que \emph{a)} implica \emph{b)} e que \emph{b)} implica \emph{a)} sob a hipótese de separação (19.5.5). Por outro lado, as implicações \emph{a)} $\Rightarrow$ \emph{g)} $\Rightarrow$ \emph{f$'$)}, e a implicação \emph{f$'$)} $\Rightarrow$ \emph{a)} sob a hipótese de separação, resultam de (19.5.3). Demonstrou-se, portanto, que \emph{a)} implica \emph{e)} (equivalente à conjunção de \emph{b)} e \emph{f$'$)}), e também que todas as condições são equivalentes sob a hipótese de separação. C.Q.D.
+
+\begin{corollary}[19.6.4]
+\label{IV.19.6.4}
+Sejam $\mathfrak K$ um ideal de $A$ e $\mathfrak L=\mathfrak J+\mathfrak K$. Suponhamos que a filtração $(N_k)$ (e, portanto, também $(M_k)$) seja a filtração $\mathfrak K$-pré-ádica, de modo que as filtrações $(M_k')$ e $(N_k')$ sejam as filtrações $\mathfrak L$-pré-ádicas. Consideremos $\operatorname{gr}_\bullet(R)$ \textup{(resp. $\operatorname{gr}_\bullet'(R)$)} como um módulo graduado sobre $\operatorname{gr}_{\mathfrak K}^\bullet(A)$ \textup{(resp. $\operatorname{gr}_{\mathfrak L}^\bullet(A)$)}.
+\begin{enumerate}
+  \item[\textup{(i)}] Seja $S$ um subconjunto de $\operatorname{gr}_\bullet(R)$ que gera $\operatorname{gr}_\bullet(R)$ como $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-módulo. Então a condição \textup{c)} de \textup{(19.6.3)} equivale à seguinte condição:
+  \item[\textup{c$'$)}] A imagem de $S$ em $\operatorname{gr}_\bullet'(R)$ por $\psi_R'$ gera $\operatorname{gr}_\bullet'(R)$ como $\operatorname{gr}_{\mathfrak L}^\bullet(A)$-módulo.
+  \item[\textup{(ii)}] Suponhamos satisfeita a condição \textup{e)} de \textup{(19.6.3)}, e, além disso, que os módulos quocientes dos $\operatorname{gr}_k(R)$ sejam separados para a topologia $\mathfrak J$-pré-ádica \textup{(o que ocorre quando $A$ é noetheriano, os $f_i$ pertencem ao radical de $A$ e os $\operatorname{gr}_k(N)$ são $A$-módulos de tipo finito)}. Então, para que um subconjunto $S$ de $\operatorname{gr}_\bullet(R)$ formado por elementos homogêneos gere $\operatorname{gr}_\bullet(R)$ como $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-módulo, é necessário e suficiente que sua imagem por $\psi_R'$ gere $\operatorname{gr}_\bullet'(R)$ como $\operatorname{gr}_{\mathfrak L}^\bullet(A)$-módulo.
+\end{enumerate}
+\end{corollary}
+
+\oldpage[IV-4]{212}
+
+\begin{enumerate}
+  \item[(i)] Consideremos o homomorfismo de grau $0$
+  \[
+    \psi_A:(\operatorname{gr}_{\mathfrak K}^\bullet(A)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]\longrightarrow\operatorname{gr}_\bullet'(A)=\operatorname{gr}_{\mathfrak L}^\bullet(A)
+  \]
+  (\textbf{0}, 15.1.5.2). O fato de esse homomorfismo ser \emph{sobrejetivo} implica que o $\operatorname{gr}_{\mathfrak L}^\bullet(A)$-submódulo\footnote{O texto impresso diz «sous-algèbre»; como $\operatorname{gr}_\bullet'(R)$ é considerado aqui somente como módulo e a conclusão é $\operatorname{Im}(\psi_R')$, deve-se ler «sous-module».} de $\operatorname{gr}_\bullet'(R)$ gerado por $S'=\psi_R'(S)$ não é outro senão $\operatorname{Im}(\psi_R')$, donde resulta a equivalência de \emph{c)} e \emph{c$'$)}.
+  \item[(ii)] Como \emph{e)} é satisfeita, \emph{c)} também o é, e, em virtude de (i), resta demonstrar a suficiência da condição do enunciado. Ora, como $\psi_R'$ é bijetivo, dizer que $S'$ gera $\operatorname{gr}_\bullet'(R)$ considerado como $\operatorname{gr}_{\mathfrak L}^\bullet(A)$-módulo equivale a dizer que $S$ gera $(\operatorname{gr}_\bullet(R)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]$ como $\operatorname{gr}_{\mathfrak L}^\bullet(A)$-módulo e, em virtude da sobrejetividade de $\psi_A$, pode-se substituir, nesse enunciado, o anel $\operatorname{gr}_{\mathfrak L}^\bullet(A)$ por $(\operatorname{gr}_{\mathfrak K}^\bullet(A)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]$. Evidentemente, isso equivale a dizer que $S$ gera $\operatorname{gr}_\bullet(R)\otimes_A(A/\mathfrak J)$ como módulo sobre o anel $\operatorname{gr}_{\mathfrak K}^\bullet(A)\otimes_A(A/\mathfrak J)$, ou também como $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-módulo. Ora, se $T$ é o $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-submódulo graduado de $\operatorname{gr}_\bullet(R)$ gerado por $S$, e se se puser $T'=\operatorname{gr}_\bullet(R)/T$, tem-se, por hipótese, $T'/\mathfrak JT'=0$, ou $\mathfrak JT'=T'$; mas $T'$ é um módulo graduado, e cada $T_p'$ é um quociente de $\operatorname{gr}_p(R)$, portanto separado para a topologia $\mathfrak J$-pré-ádica; a hipótese $\mathfrak JT_p'=T_p'$ implica, portanto, $T_p'=0$ para todo inteiro $p$, e, por conseguinte, $T'=0$, o que conclui a demonstração do corolário.
+\end{enumerate}

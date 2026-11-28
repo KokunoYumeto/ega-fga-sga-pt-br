@@ -1,0 +1,146 @@
+\oldpage[IV-4]{111}
+
+\subsection{Recobrimentos étale.}
+\EGAReaderTarget{ega4.c04.subsec.18-2}{subsection:IV.18.2}
+
+\begin{env}[18.2.1]
+\EGAReaderTarget{ega4.c04.statement.18-2-1}{IV.18.2.1}
+Dados um anel $A$ e uma $A$-álgebra comutativa $B$ que é \emph{finita} e é um $A$-módulo \emph{livre}, recordemos (Bourbaki, \emph{Alg.}, cap. VIII, \textsection~12, n.\textsuperscript{o}~2) que se define sobre $B$ uma \emph{forma $A$-linear} $\operatorname{Tr}_{B/A}$, a «forma traço»; dela se deduz a definição de uma \emph{forma $A$-bilinear simétrica} (também chamada «forma traço»)
+\begin{equation}
+  (x,y)\leadsto\operatorname{Tr}_{B/A}(xy)
+  \tag{18.2.1.1}\label{IV.18.2.1.1}
+\end{equation}
+cujo dado equivale ao da aplicação $A$-linear associada $\operatorname{astr}_{B/A}:B\to\check B$ do $A$-módulo $B$ ao seu \emph{dual} $\check B$, igual à sua transposta. Quando $A$ é um \emph{corpo}, equivale dizer que essa forma bilinear é \emph{não degenerada} ou que $B$ é uma $A$-álgebra \emph{separável} (Bourbaki, \emph{Alg.}, cap. IX, \textsection~2, prop. 5).
+
+Seja $f:A\to A'$ um homomorfismo de anéis; ponhamos $B'=B\otimes_A A'$, e seja $g:B\to B'$ o homomorfismo canônico; a imagem por $g$ de uma base do $A$-módulo $B$ é então uma base do $A'$-módulo $B'$, e decorre das definições que se tem, para todo $x\in B$,
+\begin{equation}
+  \operatorname{Tr}_{B'/A'}(g(x))=f(\operatorname{Tr}_{B/A}(x)).
+  \tag{18.2.1.2}\label{IV.18.2.1.2}
+\end{equation}
+\end{env}
+
+\begin{env}[18.2.2]
+\EGAReaderTarget{ega4.c04.statement.18-2-2}{IV.18.2.2}
+Consideremos agora um \emph{espaço anelado} $(X,\sh{O}_X)$ e seja $\sh{B}$ uma $\sh{O}_X$-\emph{Álgebra} que, como $\sh{O}_X$-\emph{Módulo}, é \emph{localmente livre de posto finito}; então, para todo aberto $U\subset X$ tal que $\sh{B}|U$ seja (como $\sh{O}_U$-Módulo) isomorfa a $\sh{O}_U^n$ (para um $n$ que depende de $U$), $\Gamma(U,\sh{B})$ é uma $\Gamma(U,\sh{O}_X)$-álgebra que, como $\Gamma(U,\sh{O}_X)$-módulo, é livre de posto finito e define, portanto, uma forma $\Gamma(U,\sh{O}_X)$-linear $\operatorname{Tr}_{\Gamma(U,\sh{B})/\Gamma(U,\sh{O}_X)}$, que denotaremos também por $\operatorname{Tr}_{\sh{B}/\sh{O}_X,U}$; dela se deduz uma aplicação linear associada
+\[
+  \operatorname{astr}_{\sh{B}/\sh{O}_X,U}:\Gamma(U,\sh{B})\longrightarrow\Gamma(U,\sh{B})^\vee=\Gamma(U,\check{\sh{B}}).
+\]
+
+Além disso, decorre de (18.2.1.2) que essas aplicações lineares são compatíveis com as operações de restrição de $U$ a um aberto menor e definem, por um lado, um \emph{homomorfismo de $\sh{O}_X$-Módulos}, também chamado \emph{homomorfismo traço}:
+\begin{equation}
+  \operatorname{Tr}_{\sh{B}/\sh{O}_X}:\sh{B}\longrightarrow\sh{O}_X
+  \tag{18.2.2.1}\label{IV.18.2.2.1}
+\end{equation}
+e, por outro lado, um \emph{homomorfismo de $\sh{O}_X$-Módulos}
+\begin{equation}
+  \operatorname{astr}_{\sh{B}/\sh{O}_X}:\sh{B}\longrightarrow\check{\sh{B}}
+  \tag{18.2.2.2}\label{IV.18.2.2.2}
+\end{equation}
+chamado \emph{associado ao traço} e igual ao seu transposto. Decorre também de (18.2.1.2) que, para todo $x\in X$, se tem
+\begin{equation}
+  (\operatorname{Tr}_{\sh{B}/\sh{O}_X})_x=\operatorname{Tr}_{\sh{B}_x/\sh{O}_{X,x}}
+  \tag{18.2.2.3}\label{IV.18.2.2.3}
+\end{equation}
+\begin{equation}
+  (\operatorname{astr}_{\sh{B}/\sh{O}_X})_x=\operatorname{astr}_{\sh{B}_x/\sh{O}_{X,x}}.
+  \tag{18.2.2.4}\label{IV.18.2.2.4}
+\end{equation}
+
+Finalmente, nas condições de (18.2.1), se se põe $X=\Spec(A)$ e se $\sh{B}=\widetilde B$ é a $\sh{O}_X$-Álgebra correspondente a $B$, a forma $\operatorname{Tr}_{\sh{B}/\sh{O}_X}$ (resp. o homomorfismo $\operatorname{astr}_{\sh{B}/\sh{O}_X}$) corresponde à forma $\operatorname{Tr}_{B/A}$ (resp. ao homomorfismo de $A$-módulos $\operatorname{astr}_{B/A}$), como também decorre de (18.2.1.2).
+\end{env}
+
+
+\oldpage[IV-4]{112}
+
+\begin{proposition}[18.2.3]
+\EGAReaderTarget{ega4.c04.prop.18-2-3}{IV.18.2.3}
+Seja $f:X\to Y$ um morfismo \textup{finito} de pré-esquemas e seja $\sh{B}=f_*(\sh{O}_X)$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $f$ é étale.
+  \item[\textup{a$'$)}] $f$ é um morfismo plano de apresentação finita e, para todo $x\in X$, se se põe $y=f(x)$, $\sh{O}_{X,x}/\mathfrak m_y\sh{O}_{X,x}$ é um corpo, extensão finita separável de $\boldsymbol{k}(y)$.
+  \item[\textup{b)}] $\sh{B}$ é um $\sh{O}_Y$-Módulo localmente livre e, para todo $y\in Y$, $\sh{B}_y\otimes_{\sh{O}_{Y,y}}\boldsymbol{k}(y)$ é uma $\boldsymbol{k}(y)$-álgebra finita separável \textup{(portanto, o composto direto de um número finito de corpos, extensões finitas separáveis de $\boldsymbol{k}(y)$)}.
+  \item[\textup{c)}] $\sh{B}$ é um $\sh{O}_Y$-Módulo localmente livre, e o homomorfismo $\operatorname{astr}_{\sh{B}/\sh{O}_Y}:\sh{B}\to\check{\sh{B}}$ \textup{(18.2.2)} é bijetivo.
+\end{enumerate}
+\end{proposition}
+
+Levando em conta que $f$ é quase-compacto, a equivalência de \emph{a)} e \emph{a$'$)} já foi demonstrada (17.6.2). Para demonstrar o restante da proposição, pode-se reduzir ao caso em que $Y=\Spec(A)$ e $X=\Spec(B)$ sejam afins, sendo $B$ uma $A$-álgebra finita e $\sh{B}=\widetilde B$. Dizer que $f$ é um morfismo de apresentação finita equivale então a dizer que $B$ é um $A$-\emph{módulo de apresentação finita} (1.4.7). Se, além disso, $f$ é plano e, portanto, $B$ é um $A$-módulo plano, sabe-se (Bourbaki, \emph{Alg. comm.}, cap. II, \textsection~5, n.\textsuperscript{o}~2, cor. 2 do teorema 1) que $B$ é um $A$-módulo \emph{projetivo}, de modo que $\sh{B}$ é um $\sh{O}_Y$-módulo localmente livre (\emph{loc. cit.}, n.\textsuperscript{o}~2, teorema 1), e a recíproca é imediata. Por outro lado, $f^{-1}(y)$ nada mais é que o espectro da $\boldsymbol{k}(y)$-álgebra $\sh{B}(y)=\sh{B}_y\otimes_{\sh{O}_{Y,y}}\boldsymbol{k}(y)$, o que conclui a demonstração da equivalência de \emph{a$'$)} e \emph{b)}. Para ver que \emph{b)} equivale a \emph{c)}, observemos que a segunda afirmação de \emph{b)} equivale a que o homomorfismo $\operatorname{astr}_{\sh{B}(y)/\mathbf{k}(y)}:\sh{B}(y)\to\sh{B}(y)^\vee$ seja bijetivo; como $\sh{B}(y)=\sh{B}_y/\mathfrak m_y\sh{B}_y$ e $\sh{B}(y)^\vee=\check{\sh{B}}_y/\mathfrak m_y\check{\sh{B}}_y$ e $\sh{B}_y$ e $\check{\sh{B}}_y$ são $\sh{O}_{Y,y}$-módulos livres, decorre de (18.2.2.4) e de Bourbaki, \emph{Alg. comm.}, cap. II, \textsection~3, n.\textsuperscript{o}~3, cor. da prop. 6, que o homomorfismo $\operatorname{astr}_{\sh{B}_y/\sh{O}_{Y,y}}:\sh{B}_y\to\check{\sh{B}}_y$ também é bijetivo; sendo evidente a recíproca, isso conclui a demonstração.
+
+Quando uma $\sh{O}_X$-Álgebra $\sh{B}$ satisfaz as condições equivalentes \emph{b)} e \emph{c)} de (18.2.3), diz-se que $\sh{B}$ é uma $\sh{O}_X$-Álgebra \emph{finita e étale}. Quando $X=\Spec(A)$ é afim e se tem, portanto, $\sh{B}=\widetilde B$, onde $B$ é uma $A$-álgebra, em virtude de (18.2.3), equivale dizer que $\sh{B}$ é uma $\sh{O}_X$-Álgebra finita e étale ou que $B$ é uma $A$-álgebra finita e étale (no sentido de (17.3.2)).
+
+\begin{corollary}[18.2.4]
+\label{IV.18.2.4}
+Seja $f:X\to Y$ um morfismo finito e de apresentação finita, e ponhamos $\sh{B}=f_*(\sh{O}_X)$. Seja $y$ um ponto de $Y$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] Existe uma vizinhança aberta $U$ de $y$ em $Y$ tal que a restrição $f^{-1}(U)\to U$ de $f$ seja um morfismo étale.
+  \item[\textup{b)}] $\sh{B}_y$ é um $\sh{O}_{Y,y}$-módulo livre de tipo finito e $\sh{B}_y\otimes_{\sh{O}_{Y,y}}\boldsymbol{k}(y)$ é uma $\boldsymbol{k}(y)$-álgebra separável.
+\end{enumerate}
+\end{corollary}
+
+É claro que \emph{a)} implica \emph{b)} em virtude de (18.2.3). Por outro lado, $\sh{B}$ é um $\sh{O}_Y$-módulo de apresentação finita (1.6.3 e 1.4.7), de modo que, se $\sh{B}_y$ é um $\sh{O}_{Y,y}$-módulo livre, existe uma vizinhança aberta $U$ de $y$ em $Y$ tal que $\sh{B}|U$ seja um $\sh{O}_U$-módulo localmente livre ($\mathbf{0}_{\mathrm I}$, 5.2.7); além disso, por hipótese, como o homomorfismo $\operatorname{astr}_{\sh{B}_y/\sh{O}_{Y,y}}:\sh{B}_y\to\check{\sh{B}}_y$ é bijetivo, decorre também de ($\mathbf{0}_{\mathrm I}$, 5.2.7) que se pode supor escolhido $U$ de modo que
+\oldpage[IV-4]{113}
+o homomorfismo $\operatorname{astr}_{\sh{B}|U/\sh{O}_U}$ seja bijetivo. O fato de que \emph{b)} implica \emph{a)} decorre então de (18.2.3).
+
+\begin{corollary}[18.2.5]
+\label{IV.18.2.5}
+Sejam $Y$ um pré-esquema quase-compacto ou localmente noetheriano e $f:X\to Y$ um morfismo finito e de apresentação finita; ponhamos $\sh{B}=f_*(\sh{O}_X)$. Suponhamos que, para todo ponto fechado $y$ de $Y$, $\sh{B}_y$ seja um $\sh{O}_{Y,y}$-módulo livre e $\sh{B}_y\otimes_{\sh{O}_{Y,y}}\boldsymbol{k}(y)$ uma $\boldsymbol{k}(y)$-álgebra separável. Então $f$ é étale.
+\end{corollary}
+
+Com efeito, decorre de (18.2.4) que todo ponto fechado $y$ de $Y$ possui uma vizinhança aberta $U$ tal que a restrição $f^{-1}(U)\to U$ de $f$ seja étale; a conclusão decorre do fato de que, nos dois casos considerados, todo subconjunto fechado não vazio de $Y$ contém um ponto fechado (5.1.11 e $\mathbf{0}_{\mathrm I}$, 2.1.3).
+
+\begin{corollary}[18.2.6]
+\label{IV.18.2.6}
+Se $f:X\to Y$ é um morfismo finito e étale, e se põe $\sh{B}=f_*(\sh{O}_X)$, então o $\sh{O}_Y$-homomorfismo $\operatorname{Tr}_{\sh{B}/\sh{O}_Y}:\sh{B}\to\sh{O}_Y$ \textup{(18.2.2) (também denotado por $\operatorname{Tr}_f$)} é sobrejetivo.
+\end{corollary}
+
+Como a questão é local, em virtude de (18.2.3), pode-se supor que $Y=\Spec(A)$, $X=\Spec(B)$ com $\sh{B}=\widetilde B$, sendo $B$ um $A$-módulo livre; como, em virtude de (18.2.3), a forma bilinear (18.2.1.1) é não degenerada, isso implica, em particular, que a forma linear $\operatorname{Tr}_{B/A}$ é sobrejetiva.
+
+\begin{remarks}[18.2.7]
+\EGAReaderTarget{ega4.c04.item.18-2-7}{IV.18.2.7}
+\begin{enumerate}
+  \item[(i)] Quando $f:X\to Y$ é um morfismo finito tal que $f_*(\sh{O}_X)$ seja um $\sh{O}_Y$-módulo localmente livre (resp. localmente livre de posto $n$), diz-se também que $f$ é um morfismo \emph{finito localmente livre} (resp. \emph{localmente livre de posto $n$}). Essa condição, em virtude de (18.2.3), é satisfeita se $f$ é um morfismo finito étale, mas não implica, por si só, que $f$ seja étale, como mostra o exemplo em que $X=\Spec(K)$ e $Y=\Spec(k)$ são espectros de corpos, sendo $K$ uma extensão finita não separável de $k$. Quando $f:X\to Y$ é um morfismo finito étale, diz-se também que $X$ é um \emph{recobrimento étale} de $Y$.
+
+Observe-se que, nesse caso, $f$ é universalmente aberto e universalmente fechado e, em particular, $f(X)$ é um subconjunto simultaneamente aberto e fechado de $Y$.
+
+Diz-se que um recobrimento étale $X$ de $Y$ é \emph{trivial} se $X$ é \emph{soma} de um número finito de pré-esquemas \emph{isomorfos a} $Y$. Diz-se que um recobrimento étale $X$ de $Y$ é \emph{localmente trivial} se o morfismo $f:X\to Y$ é tal que todo ponto $y\in Y$ possui uma vizinhança aberta $U$ para a qual o recobrimento $f^{-1}(U)$ de $U$ é trivial.
+
+  \item[(ii)] Seja $f:X\to Y$ um morfismo finito, localmente livre de posto $n$; ponhamos $\sh{B}=f_*(\sh{O}_X)$ e seja $u=\operatorname{astr}_{\sh{B}/\sh{O}_Y}:\sh{B}\to\check{\sh{B}}$; dele se deduz um homomorfismo dado pela potência exterior \emph{$n$-ésima}
+$\bigwedge^n u:\bigwedge^n\sh{B}\to\bigwedge^n\check{\sh{B}}=(\bigwedge^n\sh{B})^\vee$ de $\sh{O}_Y$-Módulos \emph{invertíveis} e, por conseguinte, ($\mathbf{0}_{\mathrm I}$, 5.4.2), um elemento
+\begin{equation}
+  d_{X/Y}\in\Gamma\left(Y,(\bigwedge^n\check{\sh{B}})\otimes_{\sh{O}_Y}(\bigwedge^n\check{\sh{B}})\right)
+  \tag{18.2.7.1}\label{IV.18.2.7.1}
+\end{equation}
+que se denomina o \emph{discriminante de $X$ sobre $Y$}. Além disso, como $(\bigwedge^n\check{\sh{B}})\otimes_{\sh{O}_Y}(\bigwedge^n\check{\sh{B}})$ é o dual de $(\bigwedge^n\sh{B})\otimes_{\sh{O}_Y}(\bigwedge^n\sh{B})$, $d_{X/Y}$ pode também ser identificado com um homomorfismo
+\begin{equation}
+  (\bigwedge^n\sh{B})\otimes_{\sh{O}_Y}(\bigwedge^n\sh{B})\longrightarrow\sh{O}_Y
+  \tag{18.2.7.2}\label{IV.18.2.7.2}
+\end{equation}
+e denota-se por $\mathscr{D}_{X/Y}$ o ideal quase-coerente de tipo finito de $\sh{O}_Y$, \emph{imagem} do homomorfismo (18.2.7.2), também chamado \emph{Ideal discriminante} de $X$ sobre $Y$.
+\end{enumerate}
+\end{remarks}
+
+\oldpage[IV-4]{114}
+
+Dito isso, para que o homomorfismo $u$ seja bijetivo, é necessário e suficiente que $\bigwedge^n u$ seja bijetivo, ou, ainda, que a seção $d_{X/Y}$ tenha um germe \emph{invertível} em todo ponto $y\in Y$, o que também se escreve $d_{X/Y}(y)\neq 0$ para todo $y$ ($\mathbf{0}_{\mathrm I}$, 5.5.2). Equivale também a dizer que o ideal discriminante $\mathscr{D}_{X/Y}$ é \emph{igual a $\sh{O}_Y$}.
+
+A terminologia de «recobrimento» introduzida em (18.2.7, (i)) justifica-se pela proposição seguinte:
+
+\begin{proposition}[18.2.8]
+\label{IV.18.2.8}
+Seja $f:X\to Y$ um morfismo étale, separado e de tipo finito e, para todo $y\in Y$, seja $n(y)$ o número geométrico de pontos de $f^{-1}(y)$. Então a função $y\leadsto n(y)$ é semicontínua inferiormente em $Y$. Para que seja contínua em um ponto $y$ \textup{(portanto, \emph{constante} em uma vizinhança de $y$)}, é necessário e suficiente que exista uma vizinhança aberta $U$ de $y$ tal que a restrição $f^{-1}(U)\to U$ de $f$ seja um morfismo finito (étale).
+\end{proposition}
+
+Como $f$ é quase-finito (17.6.1) e localmente de apresentação finita, dizer que $f$ é finito equivale a dizer que $f$ é próprio (8.11.1); além disso, cada fibra $f^{-1}(y)$ é geometricamente reduzida sobre $\boldsymbol{k}(y)$. As conclusões decorrem, portanto, de (15.5.9, (i) e (ii)) e do fato de que $f$ é plano.
+
+\begin{corollary}[18.2.9]
+\label{IV.18.2.9}
+Sejam $Y$ um pré-esquema conexo e $f:X\to Y$ um morfismo étale, separado e de tipo finito. Para que $f$ seja finito \textup{(em outras palavras, para que $X$ seja um \emph{recobrimento étale} de $Y$)}, é necessário e suficiente que todas as fibras de $f$ tenham o mesmo número geométrico de pontos.
+\end{corollary}
+
+\begin{remarks}[18.2.10]
+\label{IV.18.2.10}
+\begin{enumerate}
+  \item[(i)] O exemplo da «reta afim com um ponto desdobrado» (\textbf{I}, 5.5.11) mostra que um morfismo étale de tipo finito de pré-esquemas noetherianos pode ser \emph{não separado}; para esse exemplo, a primeira afirmação de (18.2.8) já não é exata.
+
+  \item[(ii)] Para que um morfismo separado, de tipo finito e étale $f:X\to Y$ faça de $X$ um recobrimento \emph{localmente trivial}, é necessário e suficiente que, para todo $x\in X$, exista uma vizinhança aberta $U$ de $y=f(x)$ e uma $U$-seção $g$ de $f^{-1}(U)$ tal que $g(y)=x$. Com efeito, a condição é evidentemente necessária; que seja suficiente decorre do fato de que toda fibra $f^{-1}(y)$ é finita ((17.6.1) e (\textbf{I}, 6.2.2)), da caracterização das seções de um $Y$-esquema étale (17.9.3) e da prop. (18.2.8).
+\end{enumerate}
+\end{remarks}

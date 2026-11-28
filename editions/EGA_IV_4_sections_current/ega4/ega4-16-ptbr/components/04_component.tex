@@ -1,0 +1,894 @@
+\subsection{Propriedades funtoriais dos invariantes diferenciais.}
+\EGAReaderTarget{ega4.c04.subsec.16-4}{IV.16.4}
+
+\begin{env}[16.4.1]
+\label{IV.16.4.1}
+Consideremos um diagrama comutativo de morfismos de pré-esquemas
+\[
+  \xymatrix{
+    X \ar[d]_-{f} & X' \ar[l]_-u \ar[d]^-{f'} \\
+    S & S' \ar[l]^-w
+  }
+  \tag{16.4.1.1}
+  \label{IV.16.4.1.1}
+\]
+Dele se deduz um diagrama comutativo
+\[
+  \xymatrix{
+    X \ar[d]_-{\Delta_f} & X' \ar[l]_-u \ar[d]^-{\Delta_{f'}} \\
+    X\times_S X & X'\times_{S'}X' \ar[l]^-v
+  }
+\]
+onde $v$ é o morfismo composto (\textbf{I}, 5.3.5 e 5.3.15)
+\[
+  X'\times_{S'}X'
+  \xrightarrow{(p'_1,p'_2)_S}X'\times_S X'
+  \xrightarrow{u\times_S u}X\times_S X
+  \tag{16.4.1.2}
+  \label{IV.16.4.1.2}
+\]
+
+Deduzem-se, portanto, de $u$ e $v$, como explicado em (16.2.1),
+homomorfismos de feixes de anéis aumentados
+\[
+  \nu_n:\rho^*(\mathscr{P}_{X/S}^n)\longrightarrow
+  \mathscr{P}_{X'/S'}^n
+  \tag{16.4.1.3}
+  \label{IV.16.4.1.3}
+\]
+(onde se pôs $u=(\rho,\lambda)$); esses homomorfismos formam um sistema
+projetivo e dão, portanto, no limite, um homomorfismo de feixes de anéis
+aumentados
+\[
+  \nu_\infty:\rho^*(\mathscr{P}_{X/S}^\infty)\longrightarrow
+  \mathscr{P}_{X'/S'}^\infty;
+  \tag{16.4.1.4}
+  \label{IV.16.4.1.4}
+\]
+por outro lado, passando aos quocientes, os homomorfismos $\nu_n$ dão um
+di-homomorfismo de álgebras graduadas (relativo a $\lambda^\sharp$):
+\[
+  \operatorname{gr}(u):\rho^*(\mathscr{G}r_\bullet(\mathscr{P}_{X/S}))
+  \longrightarrow\mathscr{G}r_\bullet(\mathscr{P}_{X'/S'}).
+  \tag{16.4.1.5}
+  \label{IV.16.4.1.5}
+\]
+\end{env}
+
+\oldpage[IV-4]{17}
+\begin{env}[16.4.2]
+\label{IV.16.4.2}
+Se se tem um diagrama comutativo
+\[
+  \xymatrix{
+    X \ar[d]_-{f} & X' \ar[l]_-u \ar[d]_-{f'} &
+      X'' \ar[l]_-{u'} \ar[d]^-{f''} \\
+    S & S' \ar[l]^-w & S'' \ar[l]^-{w'}
+  }
+\]
+deduz-se um diagrama comutativo
+\[
+  \xymatrix{
+    X \ar[d]_-{\Delta_f} & X' \ar[l]_-u \ar[d]_-{\Delta_{f'}} &
+      X'' \ar[l]_-{u'} \ar[d]^-{\Delta_{f''}} \\
+    X\times_S X & X'\times_{S'}X' \ar[l]^-v &
+      X''\times_{S''}X'' \ar[l]^-{v'}
+  }
+\]
+onde $v'$ é definido a partir de $u'$, $w'$, $f'$, $f''$ como $v$ a partir de
+$u$, $w$, $f$, $f'$. Verifica-se imediatamente que, se $u''=u\circ u'$,
+$w''=w\circ w'$, então o morfismo composto $v\circ v'$ é igual ao morfismo
+$v''$ definido a partir de $u''$, $w''$, $f$, $f''$ como $v$ a partir de $u$,
+$w$, $f$, $f'$. Se se põe $u'=(\rho',\lambda')$,
+$u''=(\rho'',\lambda'')$, resulta então de (16.2.1) que o homomorfismo
+$\nu_n'':\rho''^*(\mathscr{P}_{X/S}^n)\to\mathscr{P}_{X''/S''}^n$ é igual ao
+composto
+\[
+  \rho'^*(\rho^*(\mathscr{P}_{X/S}^n))
+  \xrightarrow{\rho'^*(\nu_n)}
+  \rho'^*(\mathscr{P}_{X'/S'}^n)
+  \xrightarrow{\nu_n'}\mathscr{P}_{X''/S''}^n
+\]
+e têm-se propriedades de transitividade análogas para os homomorfismos
+(16.4.1.4) e (16.4.1.5), o que permite dizer que os
+$\mathscr{P}_{X/S}^n$, $\mathscr{P}_{X/S}^\infty$ e
+$\mathscr{G}r_\bullet(\mathscr{P}_{X/S})$ \emph{dependem funtorialmente de $f$}.
+\end{env}
+
+\begin{env}[16.4.3]
+\label{IV.16.4.3}
+Verifica-se imediatamente (por exemplo, reduzindo-se ao caso afim com o auxílio de
+(16.3.7)) que, com as notações de (16.4.1), o diagrama
+\[
+  \xymatrix{
+    \rho^*(\mathcal{O}_X) \ar[r]^{\lambda^\sharp} \ar[d] &
+      \mathcal{O}_{X'} \ar[d] \\
+    \rho^*(\mathscr{P}_{X/S}^n) \ar[r]_{\nu_n} &
+      \mathscr{P}_{X'/S'}^n
+  }
+  \tag{16.4.3.1}
+  \label{IV.16.4.3.1}
+\]
+onde as setas verticais são as que definem as estruturas de álgebra
+escolhidas em (16.3.5) (isto é, as provenientes das primeiras projeções),
+é comutativo; o mesmo vale para o diagrama
+\[
+  \xymatrix{
+    \rho^*(\mathcal{O}_X) \ar[r]^{\lambda^\sharp}
+      \ar[d]_{\rho^*(d_{X/S}^n)} &
+      \mathcal{O}_{X'} \ar[d]^{d_{X'/S'}^n} \\
+    \rho^*(\mathscr{P}_{X/S}^n) \ar[r]_{\nu_n} &
+      \mathscr{P}_{X'/S'}^n
+  }
+  \tag{16.4.3.2}
+  \label{IV.16.4.3.2}
+\]
+\oldpage[IV-4]{18}
+as setas verticais definem aqui as estruturas de álgebra provenientes das
+segundas projeções; além disso, se $\sigma$ e $\sigma'$ são as simetrias
+canônicas correspondentes a $f$ e $f'$ (16.3.4), tem-se
+\[
+  \nu_n\circ\rho^*(\sigma)=\sigma'\circ\nu_n
+\]
+o que permite passar de um dos diagramas precedentes ao outro. Deduz-se, portanto, de
+(16.4.3.1) um homomorfismo canônico de \emph{$\mathcal{O}_{X'}$-álgebras aumentadas}
+\[
+  P^n(u):u^*(\mathscr{P}_{X/S}^n)
+  =\mathscr{P}_{X/S}^n\otimes_{\mathcal{O}_X}\mathcal{O}_{X'}
+  \longrightarrow\mathscr{P}_{X'/S'}^n
+  \tag{16.4.3.3}
+  \label{IV.16.4.3.3}
+\]
+e resulta de (16.4.3.2) que o diagrama
+\[
+  \xymatrix{
+    \mathcal{O}_{X'} \ar[r]^{\operatorname{id}}
+      \ar[d]_{u^*(d_{X/S}^n)} &
+      \mathcal{O}_{X'} \ar[d]^{d_{X'/S'}^n} \\
+    u^*(\mathscr{P}_{X/S}^n) \ar[r]_{P^n(u)} &
+      \mathscr{P}_{X'/S'}^n
+  }
+  \tag{16.4.3.4}
+  \label{IV.16.4.3.4}
+\]
+é comutativo. Deduz-se um homomorfismo de \emph{$\mathcal{O}_{X'}$-álgebras
+graduadas}
+\[
+  \operatorname{Gr}_\bullet(u):u^*(\mathscr{G}r_\bullet(\mathscr{P}_{X/S}))
+  \longrightarrow\mathscr{G}r_\bullet(\mathscr{P}_{X'/S'})
+  \tag{16.4.3.5}
+  \label{IV.16.4.3.5}
+\]
+e, em particular, um homomorfismo de $\mathcal{O}_{X'}$-módulos
+\[
+  \operatorname{Gr}_1(u):
+  \varOmega_{X/S}^1\otimes_{\mathcal{O}_X}\mathcal{O}_{X'}
+  \longrightarrow\varOmega_{X'/S'}^1
+  \tag{16.4.3.6}
+  \label{IV.16.4.3.6}
+\]
+que dá origem a um diagrama comutativo
+\[
+  \xymatrix{
+    \mathcal{O}_{X'} \ar[r]^{\operatorname{id}}
+      \ar[d]_{d_{X/S}\otimes 1} &
+      \mathcal{O}_{X'} \ar[d]^{d_{X'/S'}} \\
+    \varOmega_{X/S}^1\otimes_{\mathcal{O}_X}\mathcal{O}_{X'} \ar[r] &
+      \varOmega_{X'/S'}^1
+  }
+  \tag{16.4.3.7}
+  \label{IV.16.4.3.7}
+\]
+\end{env}
+
+\begin{env}[16.4.4]
+\label{IV.16.4.4}
+Quando $S=\operatorname{Spec}(A)$, $S'=\operatorname{Spec}(A')$,
+$X=\operatorname{Spec}(B)$, $X'=\operatorname{Spec}(B')$ são afins, de modo
+que se tem um diagrama comutativo de homomorfismos de anéis
+\[
+  \xymatrix{
+    B \ar[r] & B' \\
+    A \ar[u] \ar[r] & A' \ar[u]
+  }
+\]
+a imagem de $\mathfrak{J}_{B/A}$ em $B'\otimes_{A'}B'$ está contida em
+$\mathfrak{J}_{B'/A'}$, e o homomorfismo $\nu_n$ corresponde ao
+homomorfismo de anéis $P_{B/A}^n\to P_{B'/A'}^n$ deduzido do homomorfismo
+$B\otimes_A B\to B'\otimes_{A'}B'$ ao passar aos quocientes. O homomorfismo
+(16.4.3.6) corresponde ao homomorfismo definido em (\textbf{0}, 20.5.4.1), e o
+diagrama comutativo (16.4.3.7) ao diagrama (\textbf{0}, 20.5.4.2).
+\end{env}
+
+\oldpage[IV-4]{19}
+\begin{proposition}[16.4.5]
+\label{IV.16.4.5}
+Suponhamos que $X'=X\times_S S'$, sendo $f'$ e $u$ as projeções canônicas.
+Então os homomorfismos canônicos $P^n(u)$ \textup{(16.4.3.3)} e
+$\operatorname{Gr}_1(u)$ \textup{(16.4.3.6)} são bijetivos.
+\end{proposition}
+
+Com efeito, tem-se então $X'\times_{S'}X'=(X\times_S X)\times_S S'$, e pode-se, portanto,
+aplicar (16.2.3, (ii)) substituindo $g$ pela primeira projeção
+$p_1:X\times_S X\to X$ e $f$ pela diagonal $\Delta_f$.
+
+Observe-se também que, sob as hipóteses de (16.4.5), o homomorfismo
+$\operatorname{Gr}_\bullet(u)$ (16.4.3.5) é \emph{sobrejetivo}, mas não bijetivo em
+geral. Contudo (16.2.4):
+
+\begin{corollary}[16.4.6]
+\label{IV.16.4.6}
+Sendo as hipóteses as de \textup{(16.4.5)}, suponhamos, além disso, que $w:S'\to S$ seja
+plano \textup{(resp.} que os $\mathscr{G}r_n(\mathscr{P}_{X/S})$ sejam
+$\mathcal{O}_X$-módulos planos para $n\leq m$); então o homomorfismo
+\[
+  \operatorname{Gr}_n(u):u^*(\mathscr{G}r_n(\mathscr{P}_{X/S}))
+  \longrightarrow\mathscr{G}r_n(\mathscr{P}_{X'/S'})
+\]
+é bijetivo para todo $n$ \textup{(resp.} para $n\leq m$).
+\end{corollary}
+
+Com efeito, se $w$ é plano, o mesmo ocorre com
+$v:X'\times_{S'}X'\to X\times_S X$, de modo que a conclusão resulta de (16.2.4).
+
+\begin{env}[16.4.7]
+\label{IV.16.4.7}
+Sejam $S$ um pré-esquema, $\mathscr{E}$ um $\mathcal{O}_S$-módulo
+quase-coerente, e ponhamos $X=\mathbf{V}(\mathscr{E})$ (\textbf{II}, 1.7.8), fibrado
+vetorial associado a $\mathscr{E}$, igual a
+$\operatorname{Spec}(\mathbf{S}_{\mathcal{O}_S}(\mathscr{E}))$. Seja
+$f:X\to S$ o morfismo estrutural. Para todo aberto $U$ de $S$, e toda
+seção $t\in\Gamma(U,\mathscr{E})$, $t$ identifica-se com uma seção de
+$\mathbf{S}_{\mathcal{O}_S}(\mathscr{E})$ sobre $U$; seja $t'$ sua
+imagem em
+$\Gamma(f^{-1}(U),\mathcal{O}_X)=\Gamma(U,f_*(\mathcal{O}_X))=
+\Gamma(U,\mathbf{S}_{\mathcal{O}_S}(\mathscr{E}))$, e ponhamos
+\[
+  \delta(t)=d_{X/S}^n(t')\setmin t'\in
+  \Gamma(f^{-1}(U),\mathscr{P}_{X/S}^n);
+  \tag{16.4.7.1}
+  \label{IV.16.4.7.1}
+\]
+é claro que $\delta$ é um di-homomorfismo de módulos (correspondente ao
+homomorfismo de anéis
+$\Gamma(U,\mathcal{O}_S)\to\Gamma(f^{-1}(U),\mathcal{O}_X)$) de
+$\Gamma(U,\mathscr{E})$ em $\Gamma(f^{-1}(U),\mathscr{P}_{X/S}^n)$, cuja
+imagem pertence, além disso, ao ideal de aumentação de
+$\Gamma(f^{-1}(U),\mathscr{P}_{X/S}^n)$. Deduz-se (fazendo variar $U$)
+um homomorfismo canônico de $\mathcal{O}_X$-álgebras
+\[
+  f^*(\mathbf{S}_{\mathcal{O}_S}(\mathscr{E}))
+  \longrightarrow\mathscr{P}_{X/S}^n
+  \tag{16.4.7.2}
+  \label{IV.16.4.7.2}
+\]
+e, de acordo com a observação precedente, se $\mathscr{K}$ é o ideal núcleo da
+aumentação $\mathbf{S}_{\mathcal{O}_S}(\mathscr{E})\to\mathcal{O}_S$,
+a imagem de $\mathscr{K}^{n+1}$ por (16.4.7.2) é nula, de modo que, ao
+fatorar por $\mathscr{K}^{n+1}$, obtém-se finalmente um homomorfismo canônico
+\[
+  \delta_n:f^*(\mathbf{S}_{\mathcal{O}_S}(\mathscr{E})/
+  \mathscr{K}^{n+1})\longrightarrow\mathscr{P}_{X/S}^n.
+  \tag{16.4.7.3}
+  \label{IV.16.4.7.3}
+\]
+\end{env}
+
+\begin{proposition}[16.4.8]
+\label{IV.16.4.8}
+Nas condições de \textup{(16.4.7)}, os homomorfismos $\delta_n$ são bijetivos e
+formam um sistema projetivo de isomorfismos; deduz-se um isomorfismo de
+$\mathcal{O}_X$-álgebras graduadas
+\[
+  f^*(\mathbf{S}_{\mathcal{O}_S}^{\bullet}(\mathscr{E}))
+  \longrightarrow\mathscr{G}r_\bullet(\mathscr{P}_{X/S}).
+  \tag{16.4.8.1}
+  \label{IV.16.4.8.1}
+\]
+\end{proposition}
+
+O fato de os homomorfismos (16.4.7.3) formarem um sistema projetivo resulta
+imediatamente de sua definição. Para provar que são isomorfismos, bastará
+\oldpage[IV-4]{20}
+provar que (16.4.8.1) é um isomorfismo, pois as filtrações dos dois membros de
+(16.4.7.3) são finitas (Bourbaki, \emph{Alg. comm.}, cap. III, \S~2,
+n\textsuperscript{o} 8, cor. 3 do teor. 1). Para isso, consideremos a sequência exata
+cindida de $\mathcal{O}_S$-módulos
+\[
+  \xymatrix{
+    0 \ar[r] & \mathscr{E} \ar[r]^{u} &
+    \mathscr{E}\oplus\mathscr{E} \ar[r]^{v} &
+    \mathscr{E} \ar[r] & 0
+  }
+  \tag{16.4.8.2}
+  \label{IV.16.4.8.2}
+\]
+em que, para todo par de seções $s$, $t$ de $\mathscr{E}$ sobre um aberto
+$U$ de $S$, toma-se $u(s)=(\setmin s,s)$ e $v(s,t)=s+t$. Tem-se
+\[
+  X\times_S X=\operatorname{Spec}
+  (\mathbf{S}_{\mathcal{O}_S}(\mathscr{E})\otimes_{\mathcal{O}_S}
+  \mathbf{S}_{\mathcal{O}_S}(\mathscr{E}))
+  =\operatorname{Spec}(\mathbf{S}_{\mathcal{O}_S}
+  (\mathscr{E}\oplus\mathscr{E}))
+\]
+(\textbf{II}, 1.4.6 e 1.7.11), e o morfismo diagonal $X\to X\times_S X$ corresponde
+(\textbf{II}, 1.2.7) ao homomorfismo de $\mathcal{O}_S$-álgebras
+$\mathbf{S}(v):\mathbf{S}_{\mathcal{O}_S}(\mathscr{E}\oplus\mathscr{E})
+\to\mathbf{S}_{\mathcal{O}_S}(\mathscr{E})$ (\textbf{II}, 1.7.4), de modo que, se
+$\mathscr{J}$ é o núcleo desse homomorfismo, tem-se
+\[
+  \mathscr{P}_{X/S}^n=f^*(\mathbf{S}_{\mathcal{O}_S}
+  (\mathscr{E}\oplus\mathscr{E})/\mathscr{J}^{n+1}).
+\]
+
+A proposição será consequência do lema seguinte:
+
+\begin{lemma}[16.4.8.3]
+\label{IV.16.4.8.3}
+Sejam $Y$ um espaço anelado,
+$0\to\mathscr{F}'\xrightarrow{u}\mathscr{F}\xrightarrow{v}\mathscr{F}''\to0$
+uma sequência exata de $\mathcal{O}_Y$-módulos tal que todo ponto $y\in Y$
+possua uma vizinhança aberta $V$ tal que a sequência
+$0\to\mathscr{F}'|V\to\mathscr{F}|V\to\mathscr{F}''|V\to0$ seja cindida.
+Seja $\mathscr{I}$ o ideal núcleo de
+$\mathbf{S}(v)$:
+\[
+  \mathbf{S}_{\mathcal{O}_Y}(\mathscr{F})\to\mathbf{S}_{\mathcal{O}_Y}(\mathscr{F}''),
+\]
+e seja
+$\operatorname{gr}_{\mathscr{I}}^\bullet
+(\mathbf{S}_{\mathcal{O}_Y}(\mathscr{F}))$ a $\mathcal{O}_Y$-álgebra graduada
+associada à $\mathcal{O}_Y$-álgebra
+$\mathbf{S}_{\mathcal{O}_Y}(\mathscr{F})$ \textup{munida da filtração
+$\mathscr{I}$-pré-ádica}. Então o homomorfismo de $\mathcal{O}_Y$-álgebras
+graduadas
+\[
+  \mathbf{S}_{\mathcal{O}_Y}^{\bullet}(\mathscr{F}')
+  \otimes_{\mathcal{O}_Y}
+  \mathbf{S}_{\mathcal{O}_Y}^{\bullet}(\mathscr{F}'')
+  \longrightarrow
+  \operatorname{gr}_{\mathscr{I}}^\bullet
+  (\mathbf{S}_{\mathcal{O}_Y}(\mathscr{F}))
+  \tag{16.4.8.4}
+  \label{IV.16.4.8.4}
+\]
+(em que o primeiro membro é o produto tensorial graduado das
+$\mathcal{O}_Y$-álgebras simétricas munidas de sua graduação canônica
+\textup{(\textbf{II}, 1.7.4 e 2.1.2)}), proveniente da injeção canônica
+\[
+  \mathscr{F}'\longrightarrow\mathscr{I}
+  =\operatorname{gr}_{\mathscr{I}}^1
+  (\mathbf{S}_{\mathcal{O}_Y}(\mathscr{F})),
+\]
+é bijetivo.
+\end{lemma}
+
+Com efeito, a injeção $\mathscr{F}'\to\mathscr{I}$ fornece canonicamente um
+homomorfismo de $\mathcal{O}_Y$-álgebras graduadas\linebreak
+$\mathbf{S}_{\mathcal{O}_Y}^{\bullet}(\mathscr{F}')\to\allowbreak
+\operatorname{gr}_{\mathscr{I}}^\bullet
+(\mathbf{S}_{\mathcal{O}_Y}(\mathscr{F}))$, e, como o segundo membro é, por
+definição, uma $\mathbf{S}_{\mathcal{O}_Y}^{\bullet}(\mathscr{F}'')$-álgebra
+graduada, deduz-se o homomorfismo canônico (16.4.8.4) tensorizando o
+precedente com $\mathbf{S}_{\mathcal{O}_Y}^{\bullet}(\mathscr{F}'')$. Para
+provar o lema, como a questão é local, basta considerar o caso em que
+$\mathscr{F}=\mathscr{F}'\oplus\mathscr{F}''$, sendo $u$ e $v$ os
+homomorfismos canônicos. Então a álgebra graduada
+$\mathbf{S}_{\mathcal{O}_Y}^{\bullet}(\mathscr{F})$ identifica-se canonicamente com o
+produto tensorial graduado
+$\mathbf{S}_{\mathcal{O}_Y}^{\bullet}(\mathscr{F}')
+\otimes_{\mathcal{O}_Y}
+\mathbf{S}_{\mathcal{O}_Y}^{\bullet}(\mathscr{F}'')$ (\textbf{II}, 1.7.4), e é
+imediato que $\mathscr{I}$ é então o ideal
+$\mathscr{J}'\otimes_{\mathcal{O}_Y}
+\mathbf{S}_{\mathcal{O}_Y}^{\bullet}(\mathscr{F}'')$, em que $\mathscr{J}'$ é
+o ideal de aumentação de
+$\mathbf{S}_{\mathcal{O}_Y}^{\bullet}(\mathscr{F}')$, isto é, a soma
+(direta) dos $\mathbf{S}_{\mathcal{O}_Y}^m(\mathscr{F}')$ para $m\geq1$. Conclui-se
+que $\mathscr{I}^n=\mathscr{J}'^n\otimes_{\mathcal{O}_Y}
+\mathbf{S}_{\mathcal{O}_Y}^{\bullet}(\mathscr{F}'')$, em que desta vez
+$\mathscr{J}'^n$ é a soma (direta) dos
+$\mathbf{S}_{\mathcal{O}_Y}^m(\mathscr{F}')$ para $m\geq n$; tem-se, por conseguinte,
+$\mathscr{I}^n/\mathscr{I}^{n+1}=
+\mathbf{S}_{\mathcal{O}_Y}^n(\mathscr{F}')\otimes_{\mathcal{O}_Y}
+\mathbf{S}_{\mathcal{O}_Y}^{\bullet}(\mathscr{F}'')$, o que prova que
+(16.4.8.4) é bijetivo.
+
+\oldpage[IV-4]{21}
+Demonstrado esse lema, resta ver que o homomorfismo (16.4.8.1) é
+efetivamente a imagem por $f^*$ do homomorfismo (16.4.8.4) correspondente à sequência
+exata (16.4.8.2); verifica-se facilmente que isso resulta da definição de
+$u$ (16.4.8.2) e da de $\delta$ (16.4.7.1), levando em conta a definição
+da estrutura de $\mathcal{O}_X$-álgebra sobre $\mathscr{P}_{X/S}^n$ e
+a de $d_{X/S}^n$ (16.3.5 e 16.3.6).
+
+Em particular:
+
+\begin{corollary}[16.4.9]
+\label{IV.16.4.9}
+Nas condições de \textup{(16.4.7)}, tem-se um isomorfismo canônico
+\[
+  \operatorname{gr}_1(\delta):f^*(\mathscr{E})
+  \xrightarrow{\sim}\varOmega_{X/S}^1.
+  \tag{16.4.9.1}
+  \label{IV.16.4.9.1}
+\]
+\end{corollary}
+
+\begin{corollary}[16.4.10]
+\label{IV.16.4.10}
+Se $S=\operatorname{Spec}(A)$, $\mathscr{E}=\mathcal{O}_S^m$, de modo que
+\[
+  X=\operatorname{Spec}(A[T_1,\ldots,T_m]),
+\]
+$\mathscr{P}_{X/S}^n$ identifica-se canonicamente com a
+$\mathcal{O}_X$-álgebra correspondente à $A[T_1,\ldots,T_m]$-álgebra quociente
+$A[T_1,\ldots,T_m,U_1,\ldots,U_m]/\mathfrak{K}^{n+1}$, em que as $U_i$ \textup{(}$1\leq i\leq m$\textup{)} são $m$ novas indeterminadas e
+$\mathfrak{K}$ é o ideal gerado por $U_1,\ldots,U_m$.
+\end{corollary}
+
+Recupera-se assim, em particular, a estrutura de $\varOmega_{X/S}^1$ neste caso
+(\textbf{0}, 20.5.13).
+
+Observemos, além disso, que $d_{X/S}^n$ faz corresponder então a um polinômio
+$F(T_1,\ldots,T_m)$, a classe mód.\ $\mathfrak{K}^{n+1}$ de
+$F(T_1+U_1,\ldots,T_m+U_m)$, como resulta da definição (16.4.7.1).
+
+\begin{proposition}[16.4.11]
+\label{IV.16.4.11}
+Sejam $f:X\to S$ um morfismo, $g:S\to X$ uma seção sobre $S$ de $X$,
+$S^{(n)}$ a $n$-ésima vizinhança infinitesimal de $S$ relativamente à imersão $g$
+\textup{(16.1.2)}. Existe então um único isomorfismo de
+$\mathcal{O}_S$-álgebras
+\[
+  \varpi_n:g^*(\mathscr{P}_{X/S}^n)\longrightarrow
+  \mathcal{O}_{S_g^{(n)}}
+  \tag{16.4.11.1}
+  \label{IV.16.4.11.1}
+\]
+(para a estrutura de $\mathcal{O}_S$-álgebra sobre
+$\mathcal{O}_{S_g^{(n)}}$ definida por $f$ \textup{(16.1.7)}), que torna comutativo o
+diagrama
+\[
+  \xymatrix{
+    \mathcal{O}_S=g^*(\mathcal{O}_X)
+      \ar[rr]^-{\lambda_n}\ar[dr]_-{g^*(d_{X/S}^n)}
+      &&\mathcal{O}_{S_g^{(n)}}\\
+    &g^*(\mathscr{P}_{X/S}^n)\ar[ur]_-{\varpi_n}
+  }
+  \tag{16.4.11.2}
+  \label{IV.16.4.11.2}
+\]
+(em que $\lambda_n$ é o homomorfismo estrutural).
+\end{proposition}
+
+Em virtude de (\textbf{I}, 5.3.7), em que $X$, $Y$, $S$ são substituídos por $S$, $X$, $S$,
+respectivamente, e $f$ por $g$, os diagramas
+\[
+  \xymatrix@=3pc{
+    S\ar[r]^-g\ar[d]_-g&X\ar[d]^-{\Delta_f}
+      &S\ar[r]^-g\ar[d]_-g&X\ar[d]^-{\Delta_f}\\
+    X\ar[r]_{(g\circ f,1_X)_S}&X\times_S X
+      &X\ar[r]_{(1_X,g\circ f)_S}&X\times_S X
+  }
+  \tag{16.4.11.3}
+  \label{IV.16.4.11.3}
+\]
+\oldpage[IV-4]{22}
+identificam $S$ com o produto fibrado dos $(X\times_S X)$-pré-esquemas $X$ e $X$ para os
+morfismos $\Delta_f$ e $(g\circ f,1_X)_S$ (resp.\ $(1_X,g\circ f)_S$).
+Por outro lado, os diagramas
+\[
+  \xymatrix@=3pc{
+    X\ar[r]^{(g\circ f,1_X)_S}\ar[d]_-f&X\times_S X\ar[d]^-{p_1}
+      &X\ar[r]^{(1_X,g\circ f)_S}\ar[d]_-f&X\times_S X\ar[d]^-{p_2}\\
+    S\ar[r]_{g}&X&S\ar[r]_{g}&X
+  }
+  \tag{16.4.11.4}
+  \label{IV.16.4.11.4}
+\]
+identificam $X$ com o produto fibrado dos $X$-pré-esquemas $S$ e $X\times_S X$ para os
+morfismos $g$ e $p_1$ (resp.\ $p_2$) (caso particular da fórmula
+de associatividade (\textbf{I}, 3.3.9.1)). Pode-se dizer que $\Delta_f$, considerado como
+seção sobre $X$ de $X\times_S X$ (relativamente a $p_1$ ou $p_2$), desempenha o papel
+de uma «\emph{seção universal}» para as seções sobre $S$ de $X$: cada uma dessas
+seções $g$ deduz-se, com efeito, dela pela \emph{mudança de base}
+$(g\circ f,1_X)_S:X\to X\times_S X$. A definição do homomorfismo
+$\varpi_n$ e o fato de ele ser bijetivo resultam, portanto, dessas observações e de
+(16.2.3, (ii)) aplicado ao primeiro diagrama (16.4.11.4). A comutatividade do
+diagrama (16.4.11.2) resulta igualmente de (16.2.3, (ii)) aplicado desta vez ao
+segundo diagrama (16.4.11.4). Para explicitar $\varpi_n$, basta considerar o
+caso em que $g$ é uma imersão \emph{fechada}: com efeito, para todo $s\in S$, há
+uma vizinhança aberta $W$ de $s$ em $S$ tal que $g(W)$ é fechado em um
+aberto $U$ de $X$, e é claro que $g|W$ é uma seção sobre $W$ do morfismo
+$U\cap f^{-1}(W)\to W$, restrição de $f$, e $g(W)$ é \emph{a fortiori}
+fechado em $U\cap f^{-1}(W)$. Pode-se, portanto, supor que $S$ é um
+subpré-esquema fechado de $X$ definido por um ideal quase-coerente $\mathscr{K}$.
+Então as definições precedentes mostram que, se $W$ é um aberto de $S$,
+$t$ uma seção de $\mathcal{O}_X$ sobre $f^{-1}(W)$,
+$\varpi_n(d^n t|W)$ é igual à imagem canônica de $t$ em
+$\Gamma(W,(\mathcal{O}_X/\mathscr{K}^{n+1})|W)$. A unicidade de $\varpi_n$
+resulta, portanto, do fato de que a imagem de $\mathcal{O}_X$ por $d_{X/S}^n$ gera o
+$\mathcal{O}_X$-módulo $\mathscr{P}_{X/S}^n$ (16.3.8).
+
+\begin{corollary}[16.4.12]
+\label{IV.16.4.12}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema, $x$ um ponto de $X$ \textup{racional sobre}
+$k$. Então $(\mathscr{P}_{X/k}^n)_x\otimes_{\mathcal{O}_x}\boldsymbol{k}(x)$ é
+canonicamente isomorfo (como $\boldsymbol{k}(x)$-álgebra aumentada) a
+$\mathcal{O}_x/\mathfrak{m}_x^{n+1}$.
+\end{corollary}
+
+Basta considerar sobre $k$ a única seção $g$ de $X$ tal que
+$g(\operatorname{Spec}(k))=\{x\}$.
+
+\begin{corollary}[16.4.13]
+\label{IV.16.4.13}
+Sejam $f:X\to S$ um morfismo, $s$ um ponto de $S$,
+$X_s=X\times_S\operatorname{Spec}(\boldsymbol{k}(s))$ a fibra de $f$ em $s$. Se
+$x\in X_s$ é \textup{racional sobre} $\boldsymbol{k}(s)$,
+$(\mathscr{P}_{X/S}^n)_x\otimes_{\mathcal{O}_s}\boldsymbol{k}(s)$ é canonicamente
+isomorfo a $\mathcal{O}_{X_s,x}/\mathfrak{m}'_x{}^{\,n+1}$, em que
+$\mathfrak{m}'_x$ é o ideal maximal de $\mathcal{O}_{X_s,x}$; mais
+precisamente, esse isomorfismo faz corresponder a $(d^n t)_x\otimes1$ \textup{(em que $t$ é
+uma seção de $\mathcal{O}_X$ sobre uma vizinhança aberta de $x$ em
+$X$)} a classe de $t_x\otimes1$ módulo $\mathfrak{m}'_x{}^{\,n+1}$.
+\end{corollary}
+
+Isso resulta de (16.4.5) e (16.4.12).
+
+Os corolários precedentes justificam a terminologia de «feixe de partes
+principais de ordem $n$».
+
+\begin{proposition}[16.4.14]
+\label{IV.16.4.14}
+Seja $\rho:A\to B$ um homomorfismo de anéis, $S$ um subconjunto
+multiplicativamente estável de $B$. Então os homomorfismos canônicos
+\[
+  S^{-1}P_{B/A}^n\longrightarrow P_{S^{-1}B/A}^n
+  \tag{16.4.14.1}
+  \label{IV.16.4.14.1}
+\]
+\oldpage[IV-4]{23}
+deduzidos dos homomorfismos canônicos
+$P_{B/A}^n\to P_{S^{-1}B/A}^n$ \textup{(16.4.4)}, formam um sistema projetivo e são
+bijetivos.
+\end{proposition}
+
+Basta observar que
+$S^{-1}((B\otimes_A B)/\mathfrak{J}^{n+1})
+=S^{-1}(B\otimes_A B)/(S^{-1}\mathfrak{J})^{n+1}$
+por planicidade, e que
+$S^{-1}(B\otimes_A B)=(S^{-1}B)\otimes_A(S^{-1}B)$ (\textbf{I}, 1.3.4).
+
+\begin{corollary}[16.4.15]
+\label{IV.16.4.15}
+Com as notações de \textup{(16.4.14)}, seja $R$ um subconjunto multiplicativo de
+$A$ tal que $\rho(R)\subset S$. Então, têm-se isomorfismos canônicos
+\[
+  S^{-1}P_{B/A}^n\xrightarrow{\sim}P_{S^{-1}B/R^{-1}A}^n
+  \tag{16.4.15.1}
+  \label{IV.16.4.15.1}
+\]
+que formam um sistema projetivo.
+\end{corollary}
+
+Basta, evidentemente, definir isomorfismos canônicos
+\[
+  P_{S^{-1}B/A}^n\xrightarrow{\sim}P_{S^{-1}B/R^{-1}A}^n
+  \tag{16.4.15.2}
+  \label{IV.16.4.15.2}
+\]
+isto é, reduz-se ao caso em que $\rho(R)$ é formado por elementos
+\emph{invertíveis} de $B$. Mas então o isomorfismo (16.4.15.2) se
+deduz simplesmente do isomorfismo canônico
+$B\otimes_A B\to B\otimes_{R^{-1}A}B$ passando aos quocientes
+(\textbf{0}$_{\rm I}$, 1.5.3).
+
+\begin{corollary}[16.4.16]
+\label{IV.16.4.16}
+Sejam $f:X\to S$ um morfismo de pré-esquemas, $x$ um ponto de $X$,
+$s=f(x)$. Então, têm-se isomorfismos canônicos
+\[
+  (\mathscr{P}_{X/S}^n)_x\xrightarrow{\sim}
+  P_{\mathcal{O}_x/\mathcal{O}_s}^n
+  \tag{16.4.16.1}
+  \label{IV.16.4.16.1}
+\]
+que formam um sistema projetivo.
+\end{corollary}
+
+Daí se deduzem isomorfismos para os graduados associados e, em particular,
+um isomorfismo canônico
+\[
+  (\varOmega_{X/S}^1)_x\xrightarrow{\sim}
+  \Omega_{\mathcal{O}_x/\mathcal{O}_s}^1.
+  \tag{16.4.16.2}
+  \label{IV.16.4.16.2}
+\]
+
+\begin{corollary}[16.4.17]
+\label{IV.16.4.17}
+Sejam $k$ um corpo, $K$ o corpo de frações racionais
+$k(T_1,\ldots,T_r)$. Então, para todo inteiro $n$, o homomorfismo de
+$K[U_1,\ldots,U_r]$ (sendo os $U_i$ indeterminados) em $P_{K/k}^n$ que faz corresponder a cada $U_i$
+$d^nT_i\setmin T_i.1$ é sobrejetivo e define um isomorfismo
+do quociente $K[U_1,\ldots,U_r]/\mathfrak{m}^{n+1}$ (onde $\mathfrak{m}$ é
+o ideal gerado pelos $U_i$) sobre $P_{K/k}^n$.
+\end{corollary}
+
+Isto resulta de (16.4.8), (16.4.10) e (16.4.14), onde se toma $A=k$,
+$B=k[T_1,\ldots,T_r]$ e $S=B\setmin\{0\}$.
+
+Recupera-se assim o fato de que os $dT_i$ formam uma base do $K$-espaço
+vetorial $\Omega_{K/k}^1$ (\textbf{0}, 20.5.10).
+
+\begin{proposition}[16.4.18]
+\label{IV.16.4.18}
+Sejam $f:X\to Y$, $g:Y\to Z$ dois morfismos de pré-esquemas, e consideremos
+os homomorfismos canônicos de $\mathcal{O}_X$-álgebras aumentadas
+\textup{(16.4.3.3)}
+\[
+  g_{X/Y/Z}:\mathscr{P}_{X/Z}^n\longrightarrow\mathscr{P}_{X/Y}^n
+  \tag{16.4.18.1}
+  \label{IV.16.4.18.1}
+\]
+\[
+  f_{X/Y/Z}:f^*(\mathscr{P}_{Y/Z}^n)
+  \longrightarrow\mathscr{P}_{X/Z}^n.
+  \tag{16.4.18.2}
+  \label{IV.16.4.18.2}
+\]
+Então $g_{X/Y/Z}$ é sobrejetivo, e seu núcleo é o ideal gerado pela imagem
+por $f_{X/Y/Z}$ do ideal de aumentação de
+$f^*(\mathscr{P}_{Y/Z}^n)$.
+\end{proposition}
+
+\oldpage[IV-4]{24}
+Observemos primeiro que $g_{X/Y/Z}$ corresponde ao caso em que, em (16.4.3.3), se toma
+$X'=X$, $S'=Y$, $S=Z$ e $u=1_X$, e $f_{X/Y/Z}$ ao caso em que se substituem
+$X'$, $X$, $S$, $S'$ por $X$, $Y$, $Z$, $Z$, respectivamente, e $u$, $f$ por
+$f$, $g$, respectivamente.
+
+Tem-se um diagrama comutativo (\textbf{I}, 5.3.5)
+\[
+  \xymatrix{
+    X\ar[r]^-{\Delta_f}\ar[dr]_-f
+      &X\times_Y X\ar[d]^-p\ar[r]^-j
+      &X\times_Z X\ar[d]^-{f\times_Z f}\\
+    &Y\ar[r]_-{\Delta_g}&Y\times_Z Y
+  }
+  \tag{16.4.18.3}
+  \label{IV.16.4.18.3}
+\]
+onde $j=(1_X,1_X)_Z$ é uma imersão, $j\circ\Delta_f=\Delta_{g\circ f}$ e
+$p$ é o morfismo estrutural. Como basta considerar o caso em que $X$, $Y$,
+$Z$ são afins, pode-se supor que as imersões $\Delta_f$, $\Delta_g$ e
+$j$ são fechadas, de modo que $\mathcal{O}_X$ e
+$\mathcal{O}_{X\times_Y X}$ se identificam, respectivamente, com
+$\mathcal{O}_{X\times_Z X}/\mathscr{J}$ e
+$\mathcal{O}_{X\times_Z X}/\mathscr{L}$, onde
+$\mathscr{J}\supset\mathscr{L}$ são os dois ideais quase-coerentes
+correspondentes, respectivamente, às imersões $\Delta_{g\circ f}$ e $j$. A
+$\mathcal{O}_X$-álgebra $\mathscr{P}_{X/Z}^n$ identifica-se, portanto, com
+$\mathcal{O}_{X\times_Z X}/\mathscr{J}^{n+1}$, e
+$\mathscr{P}_{X/Y}^n$ identifica-se com
+$\mathcal{O}_{X\times_Y X}/(\mathscr{J}/\mathscr{L})^{n+1}$, isto é, com
+$\mathcal{O}_{X\times_Z X}/(\mathscr{J}^{n+1}+\mathscr{L})$, e, por conseguinte, com o
+quociente de $\mathscr{P}_{X/Z}^n$ por
+$(\mathscr{J}^{n+1}+\mathscr{L})/\mathscr{J}^{n+1}$. Mas sabe-se
+\emph{(loc. cit.)} que $p$ e $j$ fazem de $X\times_Y X$ o produto fibrado dos
+$(Y\times_Z Y)$-pré-esquemas $Y$ e $X\times_Z X$; portanto, se $\mathcal{O}_Y$ se
+identifica com $\mathcal{O}_{Y\times_Z Y}/\mathscr{K}$, onde $\mathscr{K}$ é
+o ideal correspondente a $\Delta_g$, $\mathscr{L}$ é igual a
+$(f\times_Z f)^*(\mathscr{K}).\mathcal{O}_{X\times_Z X}$ (\textbf{I}, 4.4.5).
+Como $(\mathscr{J}^{n+1}+\mathscr{L})/\mathscr{J}^{n+1}$ é o ideal de
+$\mathscr{P}_{X/Z}^n$ gerado pela imagem de $\mathscr{L}$, deduz-se a
+proposição.
+
+\begin{corollary}[16.4.19]
+\label{IV.16.4.19}
+Com as notações de \textup{(16.4.18)}, tem-se uma sequência exata de
+$\mathcal{O}_X$-módulos quase-coerentes
+\[
+  \xymatrix{
+    f^*(\varOmega_{Y/Z}^1)\ar[r]^-{f_{X/Y/Z}}&
+    \varOmega_{X/Z}^1\ar[r]^-{g_{X/Y/Z}}&
+    \varOmega_{X/Y}^1\ar[r]&0.
+  }
+  \tag{16.4.19.1}
+  \label{IV.16.4.19.1}
+\]
+\end{corollary}
+
+Quando $X$, $Y$, $Z$ são afins, recupera-se assim a sequência exata
+(\textbf{0}, 20.5.7.1).
+
+\begin{proposition}[16.4.20]
+\label{IV.16.4.20}
+Sejam $f:Y\to Z$ um morfismo, $j:X\to Y$ uma imersão fechada,
+$\mathscr{K}$ o ideal quase-coerente de $\mathcal{O}_Y$ correspondente a $j$.
+Então, tem-se
+$\mathscr{P}_{X/Y}^n=\mathcal{O}_X=\mathcal{O}_Y/\mathscr{K}$,
+o homomorfismo canônico
+$j_{X/Y/Z}:j^*(\mathscr{P}_{Y/Z}^n)\to\mathscr{P}_{X/Z}^n$ é sobrejetivo, e
+seu núcleo é o ideal de $j^*(\mathscr{P}_{Y/Z}^n)$ gerado por
+$j^*(\mathcal{O}_Y.d_{Y/Z}^n(\mathscr{K}))$ (deve-se observar que
+$d_{Y/Z}^n(\mathscr{K})$ é um subfeixe de grupos comutativos de
+$\mathscr{P}_{Y/Z}^n$, mas não um $\mathcal{O}_Y$-módulo em geral).
+\end{proposition}
+
+Sabe-se (\textbf{I}, 5.3.8) que a diagonal
+$\Delta_j:X\to X\times_Y X$ é um isomorfismo, de onde decorre a primeira afirmação.
+Se $\varpi_1$ e $\varpi_2$ são os dois homomorfismos de álgebras
+$\mathcal{O}_Y\to\mathscr{P}_{Y/Z}^n$ correspondentes, respectivamente, às duas
+projeções canônicas $p_1$, $p_2$ de $Y\times_Z Y$ sobre $Y$, recordemos que,
+por definição (16.3.5 e 16.3.6), $\varpi_1$ é o homomorfismo estrutural da
+$\mathcal{O}_Y$-álgebra $\mathscr{P}_{Y/Z}^n$ e
+$\varpi_2=d_{Y/Z}^n$. A $\mathcal{O}_X$-álgebra
+$j^*(\mathscr{P}_{Y/Z}^n)$ identifica-se, portanto, com
+$\mathscr{P}_{Y/Z}^n/\varpi_1(\mathscr{K})\mathscr{P}_{Y/Z}^n$ e seu quociente
+pelo ideal gerado por $j^*(d_{Y/Z}^n(\mathscr{K}))$ identifica-se com
+$\mathscr{P}_{Y/Z}^n/(\varpi_1(\mathscr{K})+\varpi_2(\mathscr{K}))\mathscr{P}_{Y/Z}^n$.
+Observemos agora que se tem um diagrama comutativo
+\oldpage[IV-4]{25}
+\[
+  \xymatrix{
+    Y\ar[d]_-{\Delta_f}&X\ar[l]_-j\ar[d]^-{\Delta_{f\circ j}}\\
+    Y\times_Z Y&X\times_Z X\ar[l]^-{j\times_Z j}
+  }
+\]
+que identifica $X$ com o produto fibrado dos $(Y\times_Z Y)$-pré-esquemas $Y$ e
+$X\times_Z X$ (\textbf{I}, 5.3.7). Como $j\times_Z j$ é uma imersão, deduz-se
+desta observação e de (16.2.2) que, se $\Delta_{Y/Z}^n$ e
+$\Delta_{X/Z}^n$ denotam as vizinhanças infinitesimais de ordem $n$ de $Y$
+e $X$ relativas às imersões canônicas $\Delta_f$ e $\Delta_{f\circ j}$,
+respectivamente, tem-se um diagrama
+\[
+  \xymatrix{
+    \Delta_{Y/Z}^n\ar[d]&\Delta_{X/Z}^n\ar[l]\ar[d]\\
+    Y\times_Z Y&X\times_Z X\ar[l]^-{j\times_Z j}
+  }
+\]
+que faz de $\Delta_{X/Z}^n$ o produto fibrado dos $(Y\times_Z Y)$-pré-esquemas
+$\Delta_{Y/Z}^n$ e $X\times_Z X$. Também se pode dizer que
+$\mathscr{P}_{X/Z}^n$ se identifica com o feixe de anéis
+$\mathscr{P}_{Y/Z}^n\otimes_{\mathcal{O}_{Y\times_Z Y}}
+\mathcal{O}_{X\times_Z X}$. Mas vê-se imediatamente (por exemplo, reduzindo-se
+ao caso afim) que
+$\mathcal{O}_{X\times_Z X}=\mathcal{O}_{Y\times_Z Y}/(p_1^*(\mathscr{K})+p_2^*(\mathscr{K}))\mathcal{O}_{Y\times_Z Y}$.
+Por conseguinte, $\mathscr{P}_{X/Z}^n$ se identifica com o quociente de
+$\mathscr{P}_{Y/Z}^n$ pelo ideal gerado pela imagem em
+$\mathscr{P}_{Y/Z}^n$ de $p_1^*(\mathscr{K})+p_2^*(\mathscr{K})$. Mas, por
+definição, este ideal também é gerado por
+$\varpi_1(\mathscr{K})+\varpi_2(\mathscr{K})$. C.Q.D.
+
+\begin{corollary}[16.4.21]
+\label{IV.16.4.21}
+Sejam $f:Y\to Z$ um morfismo, $j:X\to Y$ uma imersão. Tem-se uma sequência exata de $\mathcal{O}_X$-módulos quase-coerentes
+\[
+  \xymatrix{
+    \mathscr{N}_{X/Y}\ar[r]&j^*(\varOmega_{Y/Z}^1)\ar[r]&
+    \varOmega_{X/Z}^1\ar[r]&0.
+  }
+  \tag{16.4.21.1}
+  \label{IV.16.4.21.1}
+\]
+\end{corollary}
+
+Quando $X$, $Y$ e $Z$ são afins, recupera-se assim a sequência exata
+(\textbf{0}, 20.5.12.1).
+
+\begin{corollary}[16.4.22]
+\label{IV.16.4.22}
+Se $f:X\to S$ é um morfismo localmente de apresentação finita,
+$\mathscr{P}_{X/S}^n$ e $\varOmega_{X/S}^1$ são
+$\mathcal{O}_X$-módulos quase-coerentes de apresentação finita.
+\end{corollary}
+
+Reduz-se imediatamente ao caso em que $S=\operatorname{Spec}(A)$ é afim,
+$X=\operatorname{Spec}(B)$, onde
+$B=A[T_1,\ldots,T_r]/\mathfrak{K}$, sendo $\mathfrak{K}$ um ideal de tipo
+finito de $C=A[T_1,\ldots,T_r]$. Aplica-se então (16.4.20) com $Z=S$,
+$Y=\operatorname{Spec}(C)$ e $\mathscr{K}=\widetilde{\mathfrak{K}}$. Então
+$j^*(\mathscr{P}_{Y/Z}^n)$ é um $\mathcal{O}_X$-módulo livre de posto finito
+(16.4.10), e a hipótese sobre $\mathfrak{K}$ implica que
+$j^*(\mathcal{O}_Y\cdot d_{Y/Z}^n(\mathscr{K}))$ gera um
+$\mathcal{O}_X$-módulo quase-coerente de tipo finito; de onde decorre a conclusão.
+
+\begin{proposition}[16.4.23]
+\label{IV.16.4.23}
+Sejam $X$, $Y$ dois $S$-pré-esquemas, $Z=X\times_S Y$ seu produto fibrado,
+$p:X\times_S Y\to X$ e $q:X\times_S Y\to Y$ as projeções canônicas.
+Então, o homomorfismo canônico
+\[
+  p_{Z/X/S}\oplus q_{Z/Y/S}:
+  p^*(\varOmega_{X/S}^1)\oplus q^*(\varOmega_{Y/S}^1)
+  \longrightarrow\varOmega_{(X\times_S Y)/S}^1
+  \tag{16.4.23.1}
+  \label{IV.16.4.23.1}
+\]
+é bijetivo.
+\end{proposition}
+
+\oldpage[IV-4]{26}
+O diagrama comutativo
+\[
+  \xymatrix{
+    Y\ar[d]_-g&X\times_S Y\ar[l]_-q\ar[d]_-h&
+      X\times_S Y\ar[l]_-{\operatorname{id}}\ar[d]^-p\\
+    S&S\ar[l]^-{\operatorname{id}}&X\ar[l]^-f
+  }
+\]
+fornece uma fatoração do \emph{isomorfismo} canônico $P^n(p)$ (16.4.5)
+\[
+  p^*(\mathscr{P}_{X/S}^n)\longrightarrow
+  \mathscr{P}_{Z/S}^n\longrightarrow\mathscr{P}_{Z/Y}^n
+\]
+e, do mesmo modo, trocando os papéis de $X$ e $Y$, tem-se uma fatoração
+do \emph{isomorfismo} $P^n(q)$
+\[
+  q^*(\mathscr{P}_{Y/S}^n)\longrightarrow
+  \mathscr{P}_{Z/S}^n\longrightarrow\mathscr{P}_{Z/X}^n.
+\]
+Isto prova que o homomorfismo canônico (16.4.18.1)
+\[
+  p_{Z/X/S}:p^*(\mathscr{P}_{X/S}^n)\longrightarrow\mathscr{P}_{Z/S}^n
+  \quad\text{(resp.\
+  $q_{Z/Y/S}:q^*(\mathscr{P}_{Y/S}^n)\to\mathscr{P}_{Z/S}^n$)}
+\]
+é \emph{injetivo}, e o núcleo do homomorfismo canônico sobrejetivo
+(16.4.18.2)
+\[
+  \mathscr{P}_{Z/S}^n\longrightarrow\mathscr{P}_{Z/Y}^n
+  \quad\text{(resp.\
+  $\mathscr{P}_{Z/S}^n\to\mathscr{P}_{Z/X}^n$)}
+\]
+é suplementar à imagem de $p_{Z/X/S}$ (resp.\ $q_{Z/Y/S}$). Mas,
+por outro lado, esse núcleo é, em virtude de (16.4.18), gerado pela imagem por
+$q_{Z/Y/S}$ (resp.\ $p_{Z/X/S}$) do ideal de aumentação de
+$q^*(\mathscr{P}_{Y/S}^n)$ (resp.\ $p^*(\mathscr{P}_{X/S}^n)$). Conclui-se
+a proposição considerando o caso $n=1$.
+
+Generaliza-se imediatamente (16.4.23) ao caso de um produto fibrado de um número finito
+arbitrário de $S$-pré-esquemas.
+
+\begin{remarks}[16.4.24]
+\label{IV.16.4.24}
+\begin{enumerate}
+\item[(i)] Veremos (17.2.3) que, quando o morfismo $f:X\to Y$ de
+(16.4.18) é \emph{suave}, o homomorfismo $f_{X/Y/Z}$ de (16.4.19.1) é
+localmente \emph{invertível à esquerda} e, em particular, injetivo. Do mesmo modo,
+quando o morfismo $f\circ j:X\to Z$ de (16.4.20) é \emph{suave},
+o homomorfismo da esquerda em (16.4.21.1) é localmente
+\emph{invertível à esquerda} e \emph{a fortiori} injetivo (17.2.5). No cap. V,
+daremos também uma variante, para módulos sobre
+pré-esquemas, dos «módulos de imperfeição» estudados em (\textbf{0}, 20.6), e das sequências exatas em que figuram.
+
+\item[(ii)] Sejam $X$ um espaço topológico, $\mathscr{A}$ um feixe
+de anéis sobre $X$ e $\mathscr{B}$ uma $\mathscr{A}$-álgebra sobre $X$. Então é
+claro que
+\[
+  U\leadsto
+  P_{\Gamma(U,\mathscr{B})/\Gamma(U,\mathscr{A})}^n
+  \qquad (U\text{ aberto em }X)
+\]
+é um pré-feixe de $\Gamma(U,\mathscr{B})$-álgebras aumentadas; portanto, o
+feixe associado $\mathscr{P}_{\mathscr{B}/\mathscr{A}}^n$ é uma
+$\mathscr{B}$-álgebra aumentada. No caso particular em que $X$ é um
+pré-esquema, $f=(\psi,\theta):X\to S$ um morfismo de pré-esquemas, resulta
+facilmente de (16.4.16) e da exatidão do funtor $\varinjlim$ que
+$\mathscr{P}_{X/S}^n$ é canonicamente isomorfo a
+$\mathscr{P}_{\mathcal{O}_X/\psi^*(\mathcal{O}_S)}^n$. Daí se segue que o
+formalismo desenvolvido no presente parágrafo poderia ser considerado como
+um
+\oldpage[IV-4]{27}
+caso particular de um formalismo diferencial para espaços anelados dotados
+de um feixe de álgebras sobre o feixe estrutural. Contudo, não
+quisemos partir desse ponto de vista, menos intuitivo e menos cômodo para as
+aplicações. Parece, além disso, que, para as diversas espécies de
+«variedades», a construção «global» dos $\mathscr{P}^n$, análoga à que
+utilizamos aqui, também está mais bem adaptada às aplicações.
+\end{enumerate}
+\end{remarks}

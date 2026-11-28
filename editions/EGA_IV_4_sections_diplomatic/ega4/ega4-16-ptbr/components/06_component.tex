@@ -1,0 +1,200 @@
+\subsection{\texorpdfstring{Feixes de $p$-formas diferenciais e diferencial exterior.}{Feixes de p-formas diferenciais e diferencial exterior.}}
+\EGAReaderTarget{ega4.c04.subsec.16-6}{IV.16.6}
+
+\begin{env}[16.6.1]
+\EGAReaderTarget{ega4.c04.statement.16-6-1}{IV.16.6.1}
+Seja $f:X\to S$ um morfismo de pré-esquemas. Chama-se \emph{feixe de
+$p$-formas diferenciais de $X$ relativo a $S$} ($p$ inteiro) a
+\emph{$p$-ésima potência exterior} ($\mathbf{0}_{\mathrm I}$, 4.1.5) do $\mathcal{O}_X$-módulo
+$\varOmega_{X/S}^1$, denotada por
+\[
+  \varOmega_{X/S}^p=\bigwedge^p(\varOmega_{X/S}^1).
+  \tag{16.6.1.1}
+  \label{IV.16.6.1.1}
+\]
+Tem-se, portanto, $\varOmega_{X/S}^0=\mathcal{O}_X$, e $\varOmega_{X/S}^p=0$ para $p<0$;
+os $\varOmega_{X/S}^p$ são as componentes homogêneas da álgebra exterior
+de $\varOmega_{X/S}^1$
+\[
+  \varOmega_{X/S}^{\bullet}=\bigwedge(\varOmega_{X/S}^1)
+  =\bigoplus_{p\in\mathbf{Z}}\bigwedge^p(\varOmega_{X/S}^1),
+  \tag{16.6.1.2}
+  \label{IV.16.6.1.2}
+\]
+que é, portanto, uma $\mathcal{O}_X$-álgebra graduada quase-coerente,
+anticomutativa e cujos elementos de grau 1 têm quadrado nulo. Para todo
+aberto afim $U$ de $X$, tem-se
+$\Gamma(U,\varOmega_{X/S}^{\bullet})=\bigwedge(\Gamma(U,\varOmega_{X/S}^1))$,
+em que $\Gamma(U,\varOmega_{X/S}^1)$ é considerado como
+$\Gamma(U,\mathcal{O}_X)$-módulo.
+
+Quando $S=\operatorname{Spec}(A)$ e $X=\operatorname{Spec}(B)$ são
+afins, sendo $B$ uma $A$-álgebra, tem-se ($\mathbf{0}_{\mathrm I}$, 4.1.5)
+$\varOmega_{X/S}^p=(\Omega_{B/A}^p)^{\sim}$, pondo
+$\Omega_{B/A}^p=\bigwedge^p\Omega_{B/A}^1$.
+\end{env}
+
+\begin{theorem}[16.6.2]
+\label{IV.16.6.2}
+Existe um único endomorfismo $d$ do feixe de grupos aditivos
+$\varOmega_{X/S}^{\bullet}$ que possui as propriedades seguintes:
+\begin{enumerate}
+\item[\textup{(i)}] $d\circ d=0$.
+\item[\textup{(ii)}] Para todo aberto $U$ de $X$ e toda seção
+$f\in\Gamma(U,\mathcal{O}_X)$, tem-se $df=d_{X/S}f$.
+\oldpage[IV-4]{35}
+\item[\textup{(iii)}] Para todo aberto $U$ de $X$, todo par de inteiros $p$, $q$ e
+todo par de seções
+$\omega'_p\in\Gamma(U,\varOmega_{X/S}^p)$,
+$\omega''_q\in\Gamma(U,\varOmega_{X/S}^q)$, tem-se
+\[
+  d(\omega'_p\wedge\omega''_q)
+  =(d\omega'_p)\wedge\omega''_q
+  +(\setmin 1)^p\omega'_p\wedge d\omega''_q.
+  \tag{16.6.2.1}
+  \label{IV.16.6.2.1}
+\]
+\end{enumerate}
+Além disso, $d$ é um endomorfismo de $\psi^*(\mathcal{O}_X)$-módulos
+graduados, de grau $+1$.
+\end{theorem}
+
+Suponhamos provada a existência do endomorfismo $d$. Para todo aberto afim
+$U$ de $X$, toda seção de $\varOmega_{X/S}^p$ sobre $U$ é (em virtude
+de (i)) combinação linear de um número finito de elementos da forma
+$g(df_1\wedge df_2\wedge\ldots\wedge df_p)$, em que $g$ e os $f_i$ são
+seções de $\mathcal{O}_X$ sobre $U$ (\textbf{0}, 20.4.7). As condições (i)
+e (iii) mostram então, por indução sobre $p$, que se tem necessariamente
+\[
+  d(g(df_1\wedge df_2\wedge\ldots\wedge df_p))
+  =dg\wedge df_1\wedge df_2\wedge\ldots\wedge df_p.
+  \tag{16.6.2.2}
+  \label{IV.16.6.2.2}
+\]
+Isso prova, portanto, a \emph{unicidade} de $d$ e a última afirmação do teorema.
+Em virtude dessa propriedade de unicidade, para demonstrar a existência de $d$, pode-se
+reduzir ao caso em que $S=\operatorname{Spec}(A)$ e
+$X=\operatorname{Spec}(B)$ são afins. Ora (Bourbaki, \emph{Alg.}, cap.
+III, 3\textsuperscript{a} ed., \S~10), para definir uma $A$-antiderivação
+$D$ de grau $+1$ de uma álgebra exterior $\bigwedge(M)$ (em que $M$ é um
+$B$-módulo e $B$ uma $A$-álgebra), com valores em uma
+$A$-álgebra \emph{graduada anticomutativa}
+$C=\bigoplus_{n=0}^{\infty}C_n$, cujos elementos de grau 1 têm quadrado
+nulo, basta escolher arbitrariamente uma $A$-derivação $D_0$ de $B$
+em $C_1$ e um $A$-homomorfismo $D_1$ de $M$ em $C_2$; existe então
+uma única $A$-antiderivação $D$ de $\bigwedge(M)$ em $C$
+que coincide com $D_0$ em $B$ e com $D_1$ em $M$.
+
+No caso atual, $D_0$ é necessariamente igual a $d_{B/A}$ em virtude de
+(ii); tudo se reduz a ver, levando em conta (16.6.2.2), que existe um
+$A$-homomorfismo $u$ de $\Omega_{B/A}^1$ em $\Omega_{B/A}^2$ tal que
+se tenha
+\[
+  u(g.df)=dg\wedge df
+  \tag{16.6.2.3}
+  \label{IV.16.6.2.3}
+\]
+para quaisquer $f$, $g$ em $A$; para isso bastará mostrar que
+existe um $A$-homomorfismo
+$v:B\otimes_A\Omega_{B/A}^1\to\Omega_{B/A}^2$ tal que
+\[
+  v(g.\omega)=dg\wedge\omega
+  \tag{16.6.2.4}
+  \label{IV.16.6.2.4}
+\]
+para $g\in B$ e $\omega\in\Omega_{B/A}^1$. Finalmente, como
+$\Omega_{B/A}^1=\mathfrak{J}/\mathfrak{J}^2$ (em que
+$\mathfrak{J}=\mathfrak{J}_{B/A}$ é o núcleo do homomorfismo canônico
+$B\otimes_A B\to B$) e $\Omega_{B/A}^1$ é gerado pelos elementos
+da forma $g.df$, basta definir um $A$-homomorfismo
+$w:B\otimes_A(B\otimes_A B)\to\Omega_{B/A}^2$ tal que
+\[
+  w(g'\otimes g\otimes f)=dg'\wedge(g.df)
+  \tag{16.6.2.5}
+  \label{IV.16.6.2.5}
+\]
+e tal que $w$ seja nulo sobre a imagem de $B\otimes_A\mathfrak{J}^2$. Ora,
+como o segundo membro de (16.6.2.5) é $A$-trilinear em $g'$, $g$, $f$,
+a existência de $w$ que satisfaz (16.6.2.5) é imediata. Como, por outro lado,
+$\mathfrak{J}$ é gerado pelos elementos $1\otimes x\setmin x\otimes1$
+($x\in B$), tudo se reduz a verificar que, quando
+$z=(1\otimes x\setmin x\otimes1)(1\otimes y\setmin y\otimes1)$, tem-se
+$w(g'\otimes z)=0$. Ora, como
+$z=1\otimes(xy)+(xy)\otimes1\setmin x\otimes y\setmin y\otimes x$, a fórmula (16.6.2.4)
+mostra que
+\oldpage[IV-4]{36}
+basta ver que se tem $d(xy)\setmin x.dy\setmin y.dx=0$, o que expressa que $d$ é uma
+derivação.
+
+Resta provar que $d$ satisfaz a condição (i). Ora, o quadrado de uma
+antiderivação é uma derivação (Bourbaki, \emph{loc. cit.}), e, como
+$\Omega_{B/A}^{\bullet}$ é gerado por $\Omega_{B/A}^1$ como
+$B$-álgebra, basta verificar que $d(dz)=0$ para $z\in B$ e para
+$z\in\Omega_{B/A}^1$; no primeiro caso, isso resulta da fórmula
+(16.6.2.3) com $g=1$; no segundo, pode-se reduzir ao caso em que $z=g.df$
+com $f$, $g$ em $B$, e então, em virtude de (16.6.2.1) e (16.6.2.3), tem-se
+\[
+  d(d(g.df))=d(dg\wedge df)
+  =(d(dg))\wedge(df)\setmin(dg)\wedge(d(df))=0.
+\]
+\hfill C.Q.D.
+
+\begin{definition}[16.6.3]
+\EGAReaderTarget{ega4.c04.def.16-6-3}{IV.16.6.3}
+A antiderivação $d$ definida em \textup{(16.6.2)} (denotada também por $d_{X/S}$)
+chama-se \emph{diferencial exterior} sobre $X$ (relativo a $S$).
+\end{definition}
+
+\begin{proposition}[16.6.4]
+\label{IV.16.6.4}
+Para toda mudança de base $g:S'\to S$, se se põe
+$X'=X\times_S S'$, o homomorfismo canônico
+\[
+  \varOmega_{X/S}^{\bullet}\otimes_S S'
+  \longrightarrow\varOmega_{X'/S'}^{\bullet}
+  \tag{16.6.4.1}
+  \label{IV.16.6.4.1}
+\]
+deduzido do isomorfismo \textup{(16.5.9.1)} é bijetivo. Além disso, se $s$ é uma
+seção de $\varOmega_{X/S}^{\bullet}$ sobre um aberto $U$ de $X$,
+$s\otimes1$ sua imagem inversa, seção de $\varOmega_{X'/S'}^{\bullet}$
+sobre a imagem inversa $U'$ de $U$ em $X'$, tem-se
+$d_{X'/S'}(s\otimes1)=d_{X/S}(s)\otimes1$.
+\end{proposition}
+
+A primeira afirmação é imediata, pois a formação da álgebra exterior
+de um módulo comuta com toda extensão do anel de escalares. Para
+provar a segunda, pode-se, em virtude de (16.6.2.2), reduzir ao caso em que
+$s\in\Gamma(U,\mathcal{O}_X)$, e, nesse caso, a afirmação já foi provada
+(16.4.3.7).
+
+\begin{env}[16.6.5]
+\label{IV.16.6.5}
+Suponhamos que $\boldsymbol{\varOmega}_{X/S}^1$ seja um $\mathcal{O}_X$-módulo \emph{localmente livre
+de posto $n$} em um ponto $x$, de modo que haja $n$ seções
+$s_i\in\Gamma(U,\mathcal{O}_X)$ tais que os $ds_i$ formem uma base do
+$\Gamma(U,\mathcal{O}_X)$-módulo $\Gamma(U,\varOmega_{X/S}^1)$ (16.5.8).
+Então, para todo inteiro $p\geq1$, as $p$-formas diferenciais
+$ds_{i_1}\wedge ds_{i_2}\wedge\ldots\wedge ds_{i_p}$ (para
+$i_1<i_2<\ldots<i_p$, elementos de $[1,n]$) formam uma base de
+$\binom{n}{p}$ elementos de $\Gamma(U,\varOmega_{X/S}^p)$ sobre
+$\Gamma(U,\mathcal{O}_X)$. Além disso, a fórmula (16.6.2.2) mostra que, para
+toda seção $g\in\Gamma(U,\mathcal{O}_X)$, tem-se
+\[
+  d(g.ds_{i_1}\wedge ds_{i_2}\wedge\ldots\wedge ds_{i_p})
+  =\sum_k(\setmin 1)^r\frac{\partial g}{\partial s_k}
+  ds_{i_1}\wedge\ldots\wedge ds_{i_r}\wedge ds_k\wedge
+  ds_{i_{r+1}}\wedge\ldots\wedge ds_{i_p}
+  \tag{16.6.5.1}
+  \label{IV.16.6.5.1}
+\]
+em que, no segundo membro, $k$ percorre o conjunto dos $n\setmin p$ índices distintos dos
+$i_h$, sendo $i_r$ o maior índice $<k$.
+
+Observe-se que a relação $d(dg)=0$ para toda seção
+$g\in\Gamma(U,\mathcal{O}_X)$ se expressa na forma
+\[
+  D_i(D_jg)=D_j(D_ig)\qquad\text{para $i\neq j$};
+\]
+isto é, as derivações $D_i$ definidas em (16.5.7) comutam duas a duas.
+\end{env}

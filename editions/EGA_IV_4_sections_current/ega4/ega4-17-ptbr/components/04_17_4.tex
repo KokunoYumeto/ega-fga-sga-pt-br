@@ -1,0 +1,137 @@
+\subsection{Caracterizações dos morfismos não ramificados.}
+\EGAReaderTarget{ega4.c04.subsec.17-4}{subsection:IV.17.4}
+
+\begin{theorem}[17.4.1]
+\label{IV.17.4.1}
+Sejam $f:X\to Y$ um morfismo localmente de apresentação finita e $x$ um ponto de $X$. As propriedades seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $f$ é não ramificado no ponto $x$.
+  \item[\textup{b)}] O morfismo diagonal $\Delta_f:X\to X\times_Y X$ é um isomorfismo local no ponto $x$.
+  \item[\textup{b$'$)}] Se se põe $\Delta_f=(\psi,\theta)$, $Z=X\times_Y X$ e $z=\psi(x)$, o homomorfismo $\theta_x^\sharp:\sh{O}_{Z,z}\to\sh{O}_{X,x}$ é bijetivo.
+  \item[\textup{b$''$)}] Para todo morfismo $g:Y'\to Y$ e todo ponto $y'\in Y'$ situado sobre $y=f(x)$, toda $Y'$-seção $s'$ de $X'=X\times_Y Y'$ tal que $x'=s'(y')$ esteja situado sobre $x$ é um isomorfismo local no ponto $y'$.
+  \item[\textup{c)}] Tem-se $(\varOmega^1_{X/Y})_x=0$.
+  \item[\textup{d)}] O $\boldsymbol{k}(y)$-pré-esquema $f^{-1}(y)$ é não ramificado sobre $\boldsymbol{k}(y)$ no ponto $x$.
+  \item[\textup{d$'$)}] O ponto $x$ é isolado em $X_y=f^{-1}(y)$ \textup{(isto é (\textbf{Err}$_{\mathrm{III}}$, 20), o morfismo $f$ é \emph{quase-finito no ponto} $x$)} e o anel $\sh{O}_{X_y,x}$ é um corpo, extensão separável de $\boldsymbol{k}(y)$.
+  \item[\textup{d$''$)}] O anel $\sh{O}_{X_y,x}=\sh{O}_{X,x}/\mathfrak{m}_y\sh{O}_{X,x}$ é um corpo, extensão finita separável de $\boldsymbol{k}(y)$.
+  \item[\textup{e)}] O anel $\sh{O}_{X,x}$ é uma $\sh{O}_{Y,y}$-álgebra formalmente não ramificada para as topologias discretas.
+\end{enumerate}
+\end{theorem}
+
+Como $f$ é localmente de tipo finito, o $\sh{O}_X$-módulo $\varOmega^1_{X/Y}$ é de tipo finito (16.3.9), de modo que dizer que $(\varOmega^1_{X/Y})_x=0$ equivale a dizer que existe uma vizinhança aberta $U$ de $x$ tal que $\varOmega^1_{X/Y}|U=0$. Levando em conta (17.2.1), isto demonstra a equivalência de \emph{a)} e \emph{c)}. Por outro lado, se se põe $A=\sh{O}_{Y,y}$, $B=\sh{O}_{X,x}$, tem-se $(\varOmega^1_{X/Y})_x=\Omega^1_{B/A}$ (16.4.15), e a equivalência de \emph{c)} e \emph{e)} resulta, portanto, de (\textbf{0}, 20.7.4).
+
+Como \emph{d')} concerne apenas a propriedades do morfismo $X_y\to\Spec(\boldsymbol{k}(y))$, a equivalência de \emph{a)} e \emph{d')} implicará \emph{ipso facto} a de \emph{d)} e \emph{d')}. Por outro lado, \emph{d')} e \emph{d'')} são equivalentes, pois dizer que $\sh{O}_{X_y,x}$ é uma $\boldsymbol{k}(y)$-álgebra \emph{finita} equivale a dizer que $x$ é um ponto isolado de $X_y$, já que $X_y$ é um $\boldsymbol{k}(y)$-pré-esquema localmente de tipo finito (\textbf{I}, 6.4.4).
+
+Demonstremos agora a equivalência de \emph{b)} e \emph{b')}. Pode-se restringir ao caso em que $Y=\Spec(R)$ e $X=\Spec(S)$ são afins e $f$ é de apresentação finita; então, tem-se $Z=\Spec(S\otimes_R S)$ e $\Delta_f$ corresponde ao homomorfismo canônico sobrejetivo $S\otimes_R S\to S$, cujo núcleo $\mathfrak{J}$ é, como se sabe, um ideal \emph{de tipo finito} (\textbf{0}, 20.4.4). Se se põe $\sh{J}=\widetilde{\mathfrak{J}}$, o $\sh{O}_Z$-módulo $\psi_*(\sh{O}_X)=\sh{O}_Z/\sh{J}$ é, portanto, de apresentação finita, e a hipótese de que o homomorfismo $\theta_z: \sh{O}_{Z,z}\to(\psi_*(\sh{O}_X))_z$ é bijetivo implica que, substituindo, se necessário, $X$ por uma vizinhança aberta de $x$, o próprio homomorfismo $\theta:\sh{O}_Z\to\psi_*(\sh{O}_X)$ é bijetivo ($\mathbf{0}_{\mathrm I}$, 5.2.7). Isto demonstra que \emph{b')} implica \emph{b)}; a recíproca é evidente.
+
+Por outro lado, a equivalência de \emph{b)} e \emph{b'')} resulta de (\textbf{I}, 5.3.7) sem hipótese de finitude sobre $f$: dar uma $Y'$-seção $s':Y'\to X'$ equivale, com efeito, a dar um
+
+\oldpage[IV-4]{64}
+$Y$-morfismo $h=g'\circ s':Y'\to X$ (onde $g':X'\to X$ é a projeção canônica), de modo que $s'=(1_{Y'},h)_Y$, e então o diagrama
+\[
+\tag{17.4.1.1}
+\label{IV.17.4.1.1}
+\xymatrix{
+Y' \ar[r]^{s'} \ar[d]_h & X'=Y'\times_Y X \ar[d]^{h\times_Y 1_X}\\
+X \ar[r]_{\Delta_f} & X\times_Y X
+}
+\]
+identifica $Y'$ com o produto dos $(X\times_Y X)$-pré-esquemas $X$ e $X'$. Por conseguinte (\textbf{I}, 4.3.2), se $\Delta_f$ é um isomorfismo local no ponto $x$, $s'$ é um isomorfismo local no ponto $y'$ (pois $x=h(y')$), o que demonstra que \emph{b)} implica \emph{b'')}. A recíproca é obtida aplicando \emph{b'')} ao caso em que se tomam $Y'=X$, $y'=x$, $g=f$ e $s'=\Delta_f$.
+
+Para terminar a demonstração de (17.4.1), basta provar as implicações
+\[
+\textit{d'')}\Rightarrow\textit{c)}\Rightarrow\textit{b)}\Rightarrow\textit{d'')}
+\]
+
+$\textit{d'')}\Rightarrow\textit{c)}$: Como $\varOmega^1_{X/Y}$ é um $\sh{O}_X$-módulo de tipo finito, resulta do lema de Nakayama que a condição \emph{c)} equivale a $(\varOmega^1_{X/Y})_x/\mathfrak{m}_y(\varOmega^1_{X/Y})_x=0$, isto é (16.4.5), a $(\varOmega^1_{X_y/\Spec(\mathbf{k}(y))})_x=0$. Reduz-se, portanto, ao caso em que $Y$ é o espectro de um corpo $k$ e $X$ um $k$-pré-esquema algébrico. A hipótese de que $\sh{O}_{X,x}$ é um corpo $k'$, extensão \emph{finita} de $k$, implica primeiro que $x$ é \emph{fechado} em $X$ (\textbf{I}, 6.4.2), e depois que $x$ é um ponto \emph{maximal} do pré-esquema noetheriano $X$, de modo que é um ponto \emph{isolado} de $X$. Substituindo $X$ pelo aberto $\{x\}$ de $X$, pode-se supor que $X=\Spec(k')$; mas então a hipótese de que $k'$ é uma extensão \emph{finita separável} de $k$ implica $\Omega^1_{k'/k}=0$ (\textbf{0}, 20.6.20), o que demonstra \emph{c)}.
+
+$\textit{c)}\Rightarrow\textit{b)}$: Viu-se acima que se tem então $\varOmega^1_{X/Y}|U=0$ para uma vizinhança aberta $U$ de $x$ em $X$; a afirmação \emph{b)} resulta então da definição de $\varOmega^1_{X/Y}$ (16.3.1) e de (16.1.9).
+
+$\textit{b)}\Rightarrow\textit{d'')}$: Substituindo $X$ por uma vizinhança aberta de $x$, pode-se supor que $\Delta_f$ é uma imersão aberta; se se designa por $f_y:X_y\to\Spec(\boldsymbol{k}(y))$ o morfismo deduzido de $f$ por mudança de base, $\Delta_{f_y}$ também é então uma imersão aberta (\textbf{I}, 5.3.4), e como a condição \emph{d'')} concerne apenas ao pré-esquema $X_y$, vê-se que se pode restringir ao caso em que $Y$ é o espectro de um corpo $k$, $X$ o espectro de uma $k$-álgebra $A$ de tipo finito; a propriedade \emph{d'')} ficará estabelecida se se demonstrar que $A$ é uma $k$-álgebra \emph{finita e separável}, pois tal álgebra é um produto direto de extensões finitas separáveis de $k$. Se $K$ é uma extensão algebricamente fechada de $k$, isto equivale a dizer que $A\otimes_k K$ é uma $K$-álgebra finita e separável (4.6.1), de modo que se vê que se pode restringir ao caso em que $k$ é \emph{algebricamente fechado}. Demonstremos primeiro que $A$ é uma $k$-álgebra \emph{finita}: bastará demonstrar que todo ponto \emph{fechado} $x$ de $X$ é \emph{isolado}, pois então o conjunto desses pontos é aberto em $X$ e discreto, e, portanto, finito, já que é quase-compacto ($X$ é noetheriano), o que estabelecerá nossa afirmação em virtude de (\textbf{I}, 6.4.4). Ora, tem-se então $\boldsymbol{k}(x)=k$ porque $k$ é algebricamente fechado (\textbf{I}, 6.4.3), de modo que existe uma $Y$-seção $s$ de $X$ tal que $s(Y)=\{x\}$, e, em virtude de (17.4.1.1), $\{x\}$ é a imagem inversa da diagonal $\Delta_X(X)$ por um morfismo $X\to X\times_Y X$; portanto, $\{x\}$ é aberto em $X$ em virtude da hipótese \emph{b)}. Demonstrou-se assim que $A$ é uma
+
+\oldpage[IV-4]{65}
+$k$-álgebra \emph{finita}, produto direto de $k$-álgebras finitas locais. Para exprimir que $\Delta_f$ é uma imersão aberta, pode-se, portanto, restringir ao caso em que $A$ é uma $k$-álgebra local finita, de modo que $X=\Spec(A)$ se reduz a um único ponto; o corpo residual de $A$, sendo uma extensão finita de $k$, é necessariamente idêntico a $k$, e, por conseguinte (\textbf{I}, 3.4.9), $X\times_k X$ se reduz a um único ponto e $\Delta_f$ é necessariamente um \emph{isomorfismo}. Ora, como $A$ é uma $k$-álgebra, o homomorfismo canônico $A\otimes_k A\to A$ só pode ser bijetivo se $A=k$. C.Q.D.
+
+\begin{remark}[17.4.1.2]
+\label{IV.17.4.1.2}
+Suponhamos apenas que $f$ seja \emph{localmente de tipo finito}. Então, $\varOmega^1_{X/Y}$ continua sendo um $\sh{O}_X$-módulo de tipo finito (16.3.9), e $\Delta_f$ um morfismo localmente de apresentação finita (1.4.3.1). Toda a demonstração de (17.4.1) é, portanto, válida, com a condição de substituir \emph{a)} por: \emph{a restrição de $f$ a uma vizinhança adequada de $x$ é um morfismo formalmente não ramificado}. Vê-se, além disso, que, nesse caso, a restrição de $f$ a uma vizinhança adequada de $x$ é um morfismo \emph{localmente quase-finito}.
+\end{remark}
+
+\begin{corollary}[17.4.2]
+\label{IV.17.4.2}
+Seja $f:X\to Y$ um morfismo localmente de apresentação finita. As propriedades seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $f$ é não ramificado.
+  \item[\textup{b)}] O morfismo diagonal $\Delta_f:X\to X\times_Y X$ é uma imersão aberta.
+  \item[\textup{b$'$)}] Para todo morfismo $Y'\to Y$, toda $Y'$-seção de $X'=X\times_Y Y'$ é uma imersão aberta.
+  \item[\textup{c)}] Tem-se $\varOmega^1_{X/Y}=0$.
+  \item[\textup{d)}] Para todo $y\in Y$, o $\boldsymbol{k}(y)$-pré-esquema $f^{-1}(y)$ é não ramificado sobre $\boldsymbol{k}(y)$.
+  \item[\textup{d$'$)}] Para todo $y\in Y$, o $\boldsymbol{k}(y)$-pré-esquema $f^{-1}(y)$ é isomorfo a um pré-esquema da forma $\coprod_{\lambda\in L}\Spec(K_\lambda)$, onde, para todo $\lambda\in L$, $K_\lambda$ é uma extensão finita e separável de $\boldsymbol{k}(y)$.
+  \item[\textup{e)}] Para todo $x\in X$, o anel $\sh{O}_{X,x}$ é uma $\sh{O}_{Y,f(x)}$-álgebra formalmente não ramificada para as topologias discretas.
+\end{enumerate}
+\end{corollary}
+
+\begin{corollary}[17.4.3]
+\label{IV.17.4.3}
+Se $f:X\to Y$ é não ramificado, então $f$ é localmente quase-finito \textup{(\textbf{Err}$_{\mathrm{III}}$, 20)}.
+\end{corollary}
+
+\begin{proposition}[17.4.4]
+\label{IV.17.4.4}
+Sejam $Y$ um pré-esquema \textup{localmente noetheriano}, $f:X\to Y$ um morfismo localmente de tipo finito, $x$ um ponto de $X$, $y=f(x)$. Ponhamos $A=\sh{O}_{Y,y}$, $B=\sh{O}_{X,x}$, que são anéis locais noetherianos, e seja $k$ o corpo residual de $A$. Então, as condições equivalentes \textup{a)} a \textup{e)} do teorema \textup{(17.4.1)} são também equivalentes a cada uma das seguintes:
+\begin{enumerate}
+  \item[\textup{f)}] $\widehat{B}\otimes_{\widehat{A}}k$ é um corpo, extensão finita separável de $k$ \textup{(o que implica que $\widehat{B}$ é uma $\widehat{A}$-álgebra \emph{finita})}.
+  \item[\textup{f$'$)}] $\widehat{B}$ é uma $\widehat{A}$-álgebra formalmente não ramificada para as topologias ádicas.
+\end{enumerate}
+Se, além disso, $\boldsymbol{k}(x)=\boldsymbol{k}(y)$, ou se $k$ é separavelmente fechado, essas condições são também equivalentes a:
+\begin{enumerate}
+  \item[\textup{f$''$)}] O homomorfismo $\widehat{A}\to\widehat{B}$ é sobrejetivo.
+\end{enumerate}
+\end{proposition}
+
+Observemos primeiro, pelo mesmo raciocínio que em (\textbf{0}, 19.3.6), que dizer que $B$ é uma $A$-álgebra formalmente não ramificada para as topologias pré-ádicas equivale a dizer que $\widehat{B}$ é uma $\widehat{A}$-álgebra formalmente não ramificada para as topologias ádicas. Por outro lado, a hipótese de que $f$ é localmente de tipo finito implica que $\Omega^1_{B/A}$
+
+\oldpage[IV-4]{66}
+é um $B$-módulo de tipo finito (16.3.9), portanto \emph{separado} para a topologia $\mathfrak n$-pré-ádica (onde $\mathfrak n$ é o ideal maximal de $B$) ($\mathbf{0}_{\mathrm I}$, 7.3.5); por conseguinte, dizer que $\Omega^1_{B/A}=0$ equivale a dizer que $\widehat{\Omega}^1_{B/A}=0$; assim, por (\textbf{0}, 20.7.4), dizer que $B$ é uma $A$-álgebra formalmente não ramificada para as topologias \emph{discretas} equivale a dizer que o é para as topologias \emph{pré-ádicas}. Isto demonstra a equivalência das condições \emph{e)} e \emph{f')}. Se $\mathfrak m$ é o ideal maximal de $A$, tem-se $k=A/\mathfrak m=\widehat A/\mathfrak m\widehat A$, portanto
+$\widehat B\otimes_{\widehat A}k=\widehat B/\mathfrak m\widehat B=\widehat B\otimes_B(B/\mathfrak m B)$,
+e, portanto ($\mathbf{0}_{\mathrm I}$, 7.3.5), $\widehat B/\mathfrak m\widehat B$ é o completamento de $B/\mathfrak m B=B\otimes_A k$ para a topologia $\mathfrak n$-pré-ádica; isto demonstra a equivalência de \emph{d'')} e \emph{f)}. Finalmente, quando $\boldsymbol{k}(x)=\boldsymbol{k}(y)$ ou quando $k$ é separavelmente fechado, a condição \emph{f)} implica que o homomorfismo $\widehat A/\mathfrak m\widehat A\to\widehat B/\mathfrak m\widehat B$ é bijetivo; por outro lado, a condição \emph{f)} implica que $\widehat B$ é uma $\widehat A$-álgebra \emph{quase-finita} ($\mathbf{0}_{\mathrm I}$, 7.4.4), portanto \emph{finita}, já que $\widehat A$ é completo e $\widehat B$ está separado para a topologia $\mathfrak m$-pré-ádica, sendo $\mathfrak m\widehat B$ um ideal de definição de $\widehat B$ ($\mathbf{0}_{\mathrm I}$, 7.4.1). O homomorfismo $\widehat A\to\widehat B$ é, portanto, sobrejetivo em virtude do lema de Nakayama. Portanto, \emph{f)} implica \emph{f'')}, e a recíproca é evidente.
+
+\begin{env}[17.4.5]
+\EGAReaderTarget{ega4.c04.statement.17-4-5}{IV.17.4.5}
+Dados um $S$-pré-esquema $Y$ e dois $S$-morfismos $f:X\to Y$, $g:X\to Y$, deduz-se canonicamente um $S$-morfismo $(f,g)_S:X\to Y\times_S Y$. Chamaremos de \emph{pré-esquema de coincidências} de $f$ e $g$ a imagem inversa por $(f,g)_S$ da \emph{diagonal} $\Delta_{Y|S}$; é, portanto, um subpré-esquema de $X$, que é \emph{fechado} quando $Y$ é um $S$-\emph{esquema} (\textbf{I}, 5.4.1).
+\end{env}
+
+\begin{proposition}[17.4.6]
+\label{IV.17.4.6}
+Sejam $h:Y\to S$ um morfismo não ramificado, e sejam $f:X\to Y$, $g:X\to Y$ dois $S$-morfismos. Então, o pré-esquema $C$ de coincidências de $f$ e $g$ é um subpré-esquema induzido sobre um aberto de $X$; se, além disso, $Y$ é um $S$-esquema \textup{(\textbf{I}, 5.4.1)}, $C$ é um subpré-esquema fechado de $X$.
+\end{proposition}
+
+Com efeito, como $\Delta_h:Y\to Y\times_S Y$ é uma imersão aberta (17.4.2), a imagem inversa por $(f,g)_S$ de $\Delta_{Y|S}$ é um subpré-esquema induzido sobre um aberto de $X$ (\textbf{I}, 4.4.1). A última afirmação resulta de (17.4.5).
+
+\begin{corollary}[17.4.7]
+\label{IV.17.4.7}
+Sob as hipóteses de \textup{(17.4.6)}, seja $x$ um ponto de $X$ tal que os dois morfismos compostos $\Spec(\boldsymbol{k}(x))\to X\xrightarrow{f}Y$ e $\Spec(\boldsymbol{k}(x))\to X\xrightarrow{g}Y$ sejam iguais. Então, existe uma vizinhança aberta $U$ de $x$ tal que $f|U=g|U$. Se, além disso, $Y$ é um $S$-esquema, existe uma vizinhança aberta e fechada $X'$ de $x$ em $X$ tal que $f|X'=g|X'$. Se, por fim, se supuser ainda que $X$ é conexo, tem-se $f=g$.
+\end{corollary}
+
+Isto resulta de (17.4.6) e de (\textbf{I}, 5.3.17).
+
+\begin{corollary}[17.4.8]
+\label{IV.17.4.8}
+Sob as hipóteses de \textup{(17.4.6)}, suponhamos que o morfismo estrutural $\varphi=h\circ f=h\circ g$ de $X$ em $S$ seja fechado. Seja $s$ um ponto de $S$; seja $X_s$ o $\boldsymbol{k}(s)$-pré-esquema $\varphi^{-1}(s)$ e suponhamos que os dois morfismos compostos $X_s\to X\xrightarrow{f}Y$ e $X_s\to X\xrightarrow{g}Y$ sejam iguais. Então, existe uma vizinhança aberta $V$ de $s$ em $S$ tal que $f|\varphi^{-1}(V)=g|\varphi^{-1}(V)$. Se, além disso, $Y$ é um $S$-esquema e se $\varphi$ é aberto, pode-se tomar $V$ aberto e fechado. Se, por fim, se supuser ainda que $S$ é conexo, tem-se $f=g$.
+\end{corollary}
+
+De (17.4.7) resulta que o pré-esquema $C$ de coincidências de $f$ e $g$ é induzido sobre um aberto de $X$ e contém $X_s$. Como $\varphi$ é fechado, existe uma vizinhança aberta $V$ de $s$ tal que $\varphi^{-1}(V)\subset C$. Se, além disso, $Y$ é um $S$-esquema, $C$ é fechado, de modo que $\varphi(X\setmin C)$ é ao
+
+\oldpage[IV-4]{67}
+mesmo tempo aberto e fechado em $S$, e seu complemento $V$ em $S$ é, portanto, uma vizinhança aberta e fechada de $s$ tal que $\varphi^{-1}(V)\subset C$.
+
+\begin{proposition}[17.4.9]
+\label{IV.17.4.9}
+Sejam $Y$ um pré-esquema conexo e $f:X\to Y$ um morfismo não ramificado e separado. Então, toda $Y$-seção $g$ de $X$ é um isomorfismo de $Y$ sobre uma componente conexa aberta de $X$, e a aplicação $g\leadsto g(Y)$ é uma bijeção de $\Gamma(X/Y)$ sobre o conjunto das componentes conexas $Z$ de $X$ \textup{(necessariamente \emph{abertas} em $X$)} tais que a restrição de $f$ a $Z$ seja um isomorfismo de $Z$ sobre $Y$. Em particular, se $g'$ e $g''$ são duas $Y$-seções de $X$ tais que $g'(y)=g''(y)$ para um $y\in Y$, tem-se $g'=g''$.
+\end{proposition}
+
+Com efeito, de (17.4.1, \emph{b'')}) resulta que uma $Y$-seção $s$ de $X$ é uma imersão aberta, e, como $X$ é um $Y$-esquema, $s$ é também uma imersão fechada (\textbf{I}, 5.4.7); daí resulta que $s$ é um isomorfismo de $Y$ sobre um subpré-esquema de $X$ induzido sobre uma parte aberta e fechada de $X$, e, como $s(Y)$ é conexo, trata-se necessariamente de uma componente conexa de $X$. O restante da proposição é imediato.
+
+\begin{remark}[17.4.10]
+\label{IV.17.4.10}
+Levando em conta a observação (17.4.1.2), vê-se que, nos enunciados (17.4.6) a (17.4.9), podem-se substituir em toda parte as palavras «não ramificado» por «formalmente não ramificado e localmente de tipo finito».
+\end{remark}

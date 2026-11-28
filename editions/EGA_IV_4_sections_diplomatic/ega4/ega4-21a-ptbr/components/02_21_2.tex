@@ -1,0 +1,246 @@
+\subsection{Divisores e ideais fracionários invertíveis}
+\EGAReaderTarget{ega4.c04.subsec.21-2}{subsection:IV.21.2}
+
+\begin{env}[21.2.1]
+\EGAReaderTarget{ega4.c04.statement.21-2-1}{IV.21.2.1}
+Seja $(X,\sh{O}_X)$ um espaço anelado.
+Chama-se \emph{ideal fracionário} sobre $X$ a um \emph{sub-$\sh{O}_X$-módulo} do $\sh{O}_X$-módulo $\sh{M}_X$ dos germes de funções meromorfas sobre $X$.
+Um ideal fracionário $\sh{J}$ sobre $X$ que seja um \emph{$\sh{O}_X$-módulo invertível} chama-se \emph{ideal fracionário invertível}.
+\end{env}
+
+\begin{proposition}[21.2.2]
+\label{IV.21.2.2}
+Para que um ideal fracionário $\sh{J}$ sobre $X$ seja invertível, é necessário e suficiente que, para todo $x\in X$, existam uma vizinhança aberta $U$ de $x$ e uma seção $f\in\Gamma(U,\sh{M}_X^*)$ tais que $\sh{J}|U=\sh{O}_U.f$.
+\end{proposition}
+
+\begin{proof}
+A condição é evidentemente suficiente, pois a aplicação $s\leadsto s(f|V)$ de $\Gamma(V,\sh{O}_X)$ em $\Gamma(V,\sh{J})$ é evidentemente bijetiva para todo aberto $V\subset U$.
+Para ver que é necessária, observemos que, por hipótese, existe uma vizinhança aberta $U$ de $x$ e um isomorfismo de $\sh{O}_X$-módulos $\sh{O}_U\xrightarrow{\sim}\sh{J}|U$.
+Se $f$ é a imagem da seção $1\in\Gamma(U,\sh{O}_X)$ por esse isomorfismo, pode-se supor, restringindo $U$, que $f=u/s$, onde $u\in\Gamma(U,\sh{O}_X)$ e $s\in\Gamma(U,\sh{S}(\sh{O}_X))$, e o isomorfismo considerado faz então corresponder, a toda seção $v\in\Gamma(V,\sh{O}_X)$ (onde $V$ é um aberto contido em $U$) a seção $v(u|V)/(s|V)$;
+dizer que a aplicação assim definida é bijetiva significa que $u|V$ é um elemento regular de $\Gamma(V,\sh{O}_X)$ e, portanto, $f\in\Gamma(U,\sh{M}_X^*)$.
+\end{proof}
+
+Observe-se que, para todo aberto $U$ de $X$ tal que $\sh{J}|U=\sh{O}_U.f$, com $f\in\Gamma(U,\sh{M}_X^*)$, a seção $f$ está determinada \emph{a menos de multiplicação por um elemento de} $\Gamma(U,\sh{O}_X^*)$, pois a
+\oldpage[IV-4]{259}
+multiplicação por esses elementos fornece todos os automorfismos do $\sh{O}_U$-módulo $\sh{O}_U$ (\hyperref[0.5.4.3]{$\mathbf{0}_{\mathrm I}$, 5.4.3}).
+
+\begin{corollary}[21.2.3]
+\label{IV.21.2.3}
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item Seja $\sh{J}$ um ideal fracionário invertível;
+  então o $\sh{O}_X$-módulo invertível $\sh{J}^{-1}$ identifica-se canonicamente com o ideal fracionário $\sh{J}'$ (o transportador de $\sh{J}$ em $\sh{O}_X$) definido da seguinte maneira: para todo aberto $U$ de $X$ tal que $\sh{J}|U=\sh{O}_U.f$, onde $f\in\Gamma(U,\sh{M}_X^*)$, tem-se $\sh{J}'|U=\sh{O}_U.f^{-1}$.
+  \item Se $\sh{J}_1$ e $\sh{J}_2$ são dois ideais fracionários invertíveis, a aplicação canônica $\sh{J}_1\otimes\sh{J}_2\to\sh{J}_1\sh{J}_2$ é um isomorfismo de $\sh{O}_X$-módulos.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+A afirmação (ii) resulta imediatamente de \sref{IV.21.2.2}.
+Por outro lado, a observação feita ao final de \sref{IV.21.2.2} prova que existe de fato um único ideal fracionário $\sh{J}'$ definido pela condição do enunciado;
+o isomorfismo canônico de $\sh{J}'$ sobre $\sh{J}^{-1}=\shHom_{\sh{O}_X}(\sh{J},\sh{O}_X)$ obtém-se fazendo corresponder a toda seção $s(f^{-1}|V)$ de $\Gamma(V,\sh{J}')$ (onde $V$ é um aberto contido em $U$ e $s\in\Gamma(V,\sh{O}_X)$) o homomorfismo $t(f|V)\leadsto st$ de $\Gamma(V,\sh{J})$ em $\Gamma(V,\sh{O}_X)$.
+\end{proof}
+
+Em virtude de \sref{IV.21.2.3}[(i)], identificam-se em geral os $\sh{O}_X$-módulos invertíveis $\sh{J}'$ e $\sh{J}^{-1}$, considerando-se, portanto, $\sh{J}^{-1}$ como um \emph{sub-$\sh{O}_X$-módulo} de $\sh{M}_X^*$.
+
+\begin{env}[21.2.4]
+\label{IV.21.2.4}
+Resulta de \sref{IV.21.2.3} que o conjunto $\operatorname{Id.inv}(X)$ dos ideais fracionários invertíveis sobre $X$ é munido de uma estrutura de \emph{grupo comutativo} para a lei de composição $(\sh{J}_1,\sh{J}_2)\leadsto\sh{J}_1\sh{J}_2$, sendo $\sh{O}_X$ o elemento neutro desse grupo.
+É claro que, para todo aberto $U$ de $X$, tem-se $(\sh{J}_1\sh{J}_2)|U=(\sh{J}_1|U)(\sh{J}_2|U)$, de modo que a aplicação de restrição $\sh{J}\leadsto\sh{J}|U$ é um homomorfismo de grupos $\operatorname{Id.inv}(X)\to\operatorname{Id.inv}(U)$;
+define-se assim um \emph{pré-feixe de grupos comutativos} $U\leadsto\operatorname{Id.inv}(U)$;
+é imediato que, de fato, esse pré-feixe é um \emph{feixe de grupos comutativos}, denotado por $\sh{I}d.inv_X$.
+\end{env}
+
+\begin{env}[21.2.5]
+\label{IV.21.2.5}
+Para toda função meromorfa regular $f\in\Gamma(X,\sh{M}_X^*)$, resulta de \sref{IV.21.2.2} que $\sh{J}(f)=\sh{O}_X.f$ é um ideal fracionário invertível, e tem-se evidentemente $\sh{J}(f_1f_2)=\sh{J}(f_1)\sh{J}(f_2)$; em outras palavras, a aplicação $f\leadsto\sh{J}(f)$ é um homomorfismo do grupo comutativo $\Gamma(X,\sh{M}_X^*)$ no grupo comutativo $\operatorname{Id.inv}(X)$.
+Substituindo $X$ por um aberto arbitrário $U$ de $X$ e observando que os homomorfismos obtidos são compatíveis com as operações de restrição, obtém-se um homomorfismo canônico de feixes de grupos comutativos:
+\[
+\label{IV.21.2.5.1}
+  I_0:\sh{M}_X^*\to\sh{I}d.inv_X.
+  \tag{21.2.5.1}
+\]
+Observemos que, se $f\in\Gamma(X,\sh{O}_X^*)$, tem-se $\sh{J}(f)=\sh{O}_X$;
+deduz-se imediatamente que o homomorfismo $I_0$ se fatora como
+\[
+\label{IV.21.2.5.2}
+  \sh{M}_X^*\to\sh{M}_X^*/\sh{O}_X^*=\sh{D}iv_X\xrightarrow{I}\sh{I}d.inv_X
+  \tag{21.2.5.2}
+\]
+onde $I$ é um homomorfismo do feixe de grupos aditivos $\sh{D}iv_X$ no feixe de grupos multiplicativos $\sh{I}d.inv_X$;
+tem-se, portanto, para todo aberto $U$ de $X$, um homomorfismo $\sh{I}_U:\operatorname{Div}(U)\to\operatorname{Id.inv}(U)$ de grupos comutativos tal que, para toda seção $f\in\Gamma(U,\sh{M}_X^*)$, se tem
+\[
+\label{IV.21.2.5.3}
+  \sh{I}_U(\operatorname{div}_U(f))=\sh{O}_U.f.
+  \tag{21.2.5.3}
+\]
+
+\oldpage[IV-4]{260}
+
+Conclui-se que $\sh{I}_X(D)$, para todo divisor $D\in\operatorname{Div}(X)$, é o ideal fracionário invertível definido da seguinte maneira: para todo aberto $U$ de $X$ tal que $D|U=\operatorname{div}_U(f)$, onde $f\in\Gamma(U,\sh{M}_X^*)$, $\sh{I}_X(D)|U$ é o ideal fracionário invertível $\sh{O}_U.f$.
+Tem-se, portanto, em virtude de \sref{IV.21.1.6}, para toda função meromorfa regular $f\in\Gamma(X,\sh{M}_X^*)$, a relação
+\[
+\label{IV.21.2.5.4}
+  f\in\Gamma(X,\sh{I}_X(D)) \iff \operatorname{div}(f)\geq D.
+  \tag{21.2.5.4}
+\]
+\end{env}
+
+\begin{proposition}[21.2.6]
+\label{IV.21.2.6}
+O homomorfismo $I:\sh{D}iv_X\to\sh{I}d.inv_X$ é bijetivo.
+\end{proposition}
+
+\begin{proof}
+Define-se, com efeito, um homomorfismo $I_X'$ de $\operatorname{Id.inv}(X)$ em $\operatorname{Div}(X)$ fazendo corresponder a todo ideal fracionário invertível $\sh{J}$ sobre $X$ o divisor $I_X'(\sh{J})$ definido da seguinte maneira: para todo aberto $U$ de $X$ tal que $\sh{J}|U=\sh{O}_U.f$, onde $f\in\Gamma(U,\sh{M}_X^*)$ \sref{IV.21.2.2}, toma-se $I_X'(\sh{J})|U=\operatorname{div}_U(f)$;
+em virtude da observação que segue a \sref{IV.21.2.2}, essa definição é independente do gerador $f$ escolhido em $\sh{J}|U$ e determina efetivamente um divisor sobre $X$.
+Além disso, essa definição mostra imediatamente que os homomorfismos $\sh{I}_X$ e $I_X'$ são inversos entre si.
+Substituindo $X$ por um aberto qualquer $U$, deduz-se a definição do isomorfismo $I':\sh{I}d.inv_X\to\sh{D}iv_X$ inverso de $I$, donde resulta a proposição.
+Põe-se $I_X'(\sh{J})=\operatorname{div}(\sh{J})$, de modo que, para toda função meromorfa regular $f$ sobre $X$, tem-se
+\[
+\label{IV.21.2.6.1}
+  \operatorname{div}(\sh{O}_X.f)=\operatorname{div}(f).
+  \tag{21.2.6.1}
+\]
+\end{proof}
+
+\begin{env}[21.2.7]
+\EGAReaderTarget{ega4.c04.statement.21-2-7}{IV.21.2.7}
+Identificam-se frequentemente os feixes $\sh{D}iv_X$ e $\sh{I}d.inv_X$ (resp. os grupos $\operatorname{Div}(X)$ e $\operatorname{Id.inv}(X)$) mediante os isomorfismos anteriores $I$ e $I'$ (resp. $\sh{I}_X$ e $I_X'$).
+Observe-se que se tem a relação
+\[
+\label{IV.21.2.7.1}
+  D\geq0 \iff \sh{I}_X(D)\subset\sh{O}_X \quad\text{para}\quad D\in\operatorname{Div}(X)
+  \tag{21.2.7.1}
+\]
+como resulta imediatamente das definições \sref{IV.21.1.6} e \sref{IV.21.1.5.1};
+em outras palavras, a imagem $\sh{I}_X(\operatorname{Div}^+(X))$ é o conjunto dos \emph{ideais de} $\sh{O}_X$ (também chamados às vezes ideais \emph{inteiros}) que são $\sh{O}_X$-módulos \emph{invertíveis}: tal ideal $\sh{J}$ caracteriza-se ainda pelo fato de que, para todo $x\in X$, existe uma vizinhança aberta $U$ de $x$ em $X$ tal que $\sh{J}|U=\sh{O}_U.f$, onde $f$ é um elemento \emph{regular} de $\Gamma(U,\sh{O}_X)$.
+O conjunto $\sh{I}_X(\operatorname{Div}^+(X))$ desses ideais é, portanto, um submonoide de $\operatorname{Id.inv}(X)$, igual ao conjunto dos elementos positivos para uma relação de ordem compatível com a estrutura de grupo de $\operatorname{Id.inv}(X)$, e é imediato que essa relação não é outra senão a relação \emph{oposta} à inclusão;
+em outras palavras, tem-se
+\[
+\label{IV.21.2.7.2}
+  \sh{J}_1\subset\sh{J}_2 \iff \operatorname{div}(\sh{J}_1)\geq\operatorname{div}(\sh{J}_2)
+  \tag{21.2.7.2}
+\]
+para $\sh{J}_1$, $\sh{J}_2$ em $\operatorname{Id.inv}(X)$.
+\end{env}
+
+\begin{env}[21.2.8]
+\label{IV.21.2.8}
+Para todo divisor $D$ sobre $X$, põe-se
+\[
+\label{IV.21.2.8.1}
+  \sh{O}_X(D)=(\sh{I}_X(D))^{-1};
+  \tag{21.2.8.1}
+\]
+$\sh{O}_X(D)$ é, portanto, um ideal fracionário invertível, definido da seguinte maneira: para todo aberto $U$ de $X$ tal que $D|U=\operatorname{div}_U(f)$, onde $f\in\Gamma(U,\sh{M}_X^*)$, $\sh{O}_X(D)|U$ é o ideal
+\oldpage[IV-4]{261}
+fracionário invertível $\sh{O}_U.f^{-1}$;
+em virtude de \sref{IV.21.1.6}, para toda função meromorfa regular $f$, tem-se a relação
+\[
+\label{IV.21.2.8.2}
+  f\in\Gamma(X,\sh{O}_X(D)) \iff \operatorname{div}(f)\geq\setmin D.
+  \tag{21.2.8.2}
+\]
+Além disso, é claro que se têm os isomorfismos canônicos \sref{IV.21.2.3}
+\[
+\label{IV.21.2.8.3}
+  \left\{\begin{aligned}
+    &\sh{O}_X(0)=\sh{O}_X,\quad \sh{O}_X(D+D')=\sh{O}_X(D)\sh{O}_X(D')\xrightarrow{\sim}\sh{O}_X(D)\otimes\sh{O}_X(D')\\
+    &\sh{O}_X(nD)=(\sh{O}_X(D))^n\xrightarrow{\sim}(\sh{O}_X(D))^{\otimes n}
+  \end{aligned}\right.
+  \tag{21.2.8.3}
+\]
+para todo inteiro $n\in\mathbf{Z}$ e para dois divisores quaisquer $D$, $D'$ sobre $X$.
+\end{env}
+
+\begin{env}[21.2.9]
+\label{IV.21.2.9}
+Seja $\sh{J}$ um ideal fracionário invertível sobre $X$.
+A injeção canônica $\sh{J}\to\sh{M}_X$ define, por tensorização, um homomorfismo de $\sh{O}_X$-módulos
+\[
+\label{IV.21.2.9.1}
+  \sh{M}_X(\sh{J})=\sh{J}\otimes_{\sh{O}_X}\sh{M}_X\to\sh{M}_X\otimes_{\sh{O}_X}\sh{M}_X=\sh{M}_X
+  \tag{21.2.9.1}
+\]
+que é um \emph{isomorfismo}: com efeito, se $U$ é um aberto de $X$ tal que $\sh{J}|U=\sh{O}_U.f$, onde $f\in\Gamma(U,\sh{M}_X^*)$, o homomorfismo \sref{IV.21.2.9.1} restrito a $U$ nada mais é que o isomorfismo que faz corresponder, a toda seção $t$ de $\sh{M}_X(\sh{J})|U=\sh{M}_X|U$ sobre $V\subset U$, a seção $t(f|V)^{-1}$ do mesmo feixe.
+No isomorfismo \sref{IV.21.2.9.1}, às seções meromorfas regulares de $\sh{J}$ sobre $X$ correspondem as funções meromorfas regulares sobre $X$.
+
+Consideremos, em particular, o caso em que $\sh{J}=\sh{O}_X(D)$, onde $D$ é um divisor sobre $X$;
+tem-se então um isomorfismo canônico
+\[
+\label{IV.21.2.9.2}
+  \sh{M}_X(\sh{O}_X(D))\xrightarrow{\sim}\sh{M}_X
+  \tag{21.2.9.2}
+\]
+e denota-se por $s_D$ a seção meromorfa regular de $\sh{O}_X(D)$ sobre $X$ que corresponde, por meio desse isomorfismo, à seção $1$ de $\sh{M}_X$.
+Se $U$ é um aberto de $X$ tal que $\sh{O}_X(D)|U=\sh{O}_U.f^{-1}$, onde $f\in\Gamma(U,\sh{M}_X^*)$, tem-se $s_D|U=1$ em $\Gamma(U,\sh{M}_X)$;
+como então se tem $D|U=\operatorname{div}_U(f)$, deduz-se de \sref{IV.21.1.4} que
+\[
+\label{IV.21.2.9.3}
+  \operatorname{div}(s_D)=D.
+  \tag{21.2.9.3}
+\]
+Por outro lado, deduzem-se imediatamente dos isomorfismos canônicos \sref{IV.21.2.8.3} as fórmulas
+\[
+\label{IV.21.2.9.4}
+  s_0=1,\quad s_{D+D'}=s_D\otimes s_{D'},\quad s_{nD}=s_D^{\otimes n}\quad(n\in\mathbf{Z}).
+  \tag{21.2.9.4}
+\]
+\end{env}
+
+\begin{env}[21.2.10]
+\label{IV.21.2.10}
+Consideremos, entre dois pares $(\sh{L},s)$, $(\sh{L}',s')$, onde $\sh{L}$ e $\sh{L}'$ são dois $\sh{O}_X$-módulos invertíveis, e $s$ (resp. $s'$) é uma seção meromorfa regular de $\sh{L}$ (resp. $\sh{L}'$) sobre $X$, a relação: «existe um isomorfismo $u:\sh{L}\xrightarrow{\sim}\sh{L}'$ tal que $\overline{u}(s)=s'$», onde $\overline{u}:\Gamma(X,\sh{M}_X(\sh{L}))\xrightarrow{\sim}\Gamma(X,\sh{M}_X(\sh{L}'))$ é o isomorfismo deduzido de $u$ (observe-se que o isomorfismo $u$ que satisfaz essa condição fica então unicamente determinado).
+É claro que se trata de uma relação de equivalência e, como existe um conjunto de $\sh{O}_X$-módulos invertíveis tal que todo $\sh{O}_X$-módulo invertível seja isomorfo a um elemento desse conjunto (\hyperref[0.5.4.7]{$\mathbf{0}_{\mathrm I}$, 5.4.7}), pode-se falar do \emph{conjunto} $D(X)$ \emph{das classes de equivalência} dos pares $(\sh{L},s)$ para a relação anterior.
+Para todo $\sh{O}_X$-módulo invertível $\sh{L}$ e toda seção
+\oldpage[IV-4]{262}
+meromorfa regular $s$ de $\sh{L}$ sobre $X$, denota-se por $\operatorname{cl}(\sh{L},s)$ o elemento de $D(X)$ correspondente ao par $(\sh{L},s)$.
+Resulta de (\hyperref[0.5.4.3]{$\mathbf{0}_{\mathrm I}$, 5.4.3}) que, se $s$, $s'$ são duas seções meromorfas regulares de $\sh{L}$ sobre $X$, a relação $\operatorname{cl}(\sh{L},s)=\operatorname{cl}(\sh{L},s')$ equivale à existência de uma seção $t\in\Gamma(X,\sh{O}_X^*)$ tal que $s'=ts$.
+
+É imediato que, se $(\sh{L},s)$ é equivalente a $(\sh{L}_1,s_1)$ e $(\sh{L}',s')$ a $(\sh{L}_1',s_1')$, os pares $(\sh{L}\otimes\sh{L}',s\otimes s')$ e $(\sh{L}_1\otimes\sh{L}_1',s_1\otimes s_1')$ são equivalentes;
+define-se, portanto, em $D(X)$ uma lei de composição pondo
+\[
+\label{IV.21.2.10.1}
+  \operatorname{cl}(\sh{L},s)\operatorname{cl}(\sh{L}',s')=\operatorname{cl}(\sh{L}\otimes\sh{L}',s\otimes s');
+  \tag{21.2.10.1}
+\]
+é imediato que se trata de uma lei de \emph{grupo comutativo}, cujo elemento neutro é $\operatorname{cl}(\sh{O}_X,1)$ e em que o inverso de $\operatorname{cl}(\sh{L},s)$ é $\operatorname{cl}(\sh{L}^{-1},s^{\otimes(-1)})$.
+\end{env}
+
+\begin{proposition}[21.2.11]
+\EGAReaderTarget{ega4.c04.prop.21-2-11}{IV.21.2.11}
+As aplicações
+\[
+\label{IV.21.2.11.1}
+  D\leadsto\operatorname{cl}(\sh{O}_X(D),s_D),\qquad \operatorname{cl}(\sh{L},s)\leadsto\operatorname{div}(s)
+  \tag{21.2.11.1}
+\]
+são isomorfismos inversos entre si, respectivamente, de $\operatorname{Div}(X)$ sobre $D(X)$ e de $D(X)$ sobre $\operatorname{Div}(X)$.
+\end{proposition}
+
+\begin{proof}
+Levando em conta \sref{IV.21.2.8.3}, \sref{IV.21.2.9.4} e \sref{IV.21.2.10.1}, basta ver que as compostas dessas duas aplicações são as identidades em $\operatorname{Div}(X)$ e $D(X)$, respectivamente.
+A primeira afirmação nada mais é que \sref{IV.21.2.9.3}.
+Por outro lado, seja $D=\operatorname{div}(s)$, onde $s$ é uma seção meromorfa regular de $\sh{L}$ sobre $X$, e seja $U$ um aberto de $X$ tal que exista um isomorfismo de $\sh{L}|U$ sobre $\sh{O}_U$ que transforme $s|U$ em $f\in\Gamma(U,\sh{M}_X^*)$, de modo que $D|U=\operatorname{div}_U(f)$, $\sh{O}_X(D)|U=\sh{O}_U.f^{-1}$ e $s_D|U$ seja o elemento unidade de $\Gamma(U,\sh{M}_X)$.
+Existe, portanto, um isomorfismo $v_U:\sh{L}|U\to\sh{O}_U.f^{-1}=\sh{O}_X(D)|U$ tal que $\overline{v}_U$ (notação de \sref{IV.21.2.10}) transforma $s|U$ em $f.f^{-1}=1$;
+vê-se imediatamente que esses isomorfismos são compatíveis com as operações de restrição e, portanto, definem um isomorfismo $v:\sh{L}\to\sh{O}_X(D)$ tal que $\overline{v}(s)=s_D$.
+C.Q.D.
+\end{proof}
+
+Pode-se \emph{transportar}, mediante o primeiro dos isomorfismos \sref{IV.21.2.11.1}, a estrutura de grupo ordenado de $\operatorname{Div}(X)$ a $D(X)$;
+portanto, os elementos $\geq0$ de $D(X)$ são as classes $\operatorname{cl}(\sh{L},s)$ tais que $\operatorname{div}(s)\geq0$, isto é, \sref{IV.21.1.7.1}, tais que
+\[
+  s\in\Gamma(X,\sh{L})\cap\Gamma(X,(\sh{M}_X(\sh{L}))^*).
+\]
+
+\begin{env}[21.2.12]
+\label{IV.21.2.12}
+Seja $D$ um divisor \emph{positivo} sobre um \emph{pré-esquema} $X$;
+o ideal fracionário $\sh{I}_X(D)$ é então um \emph{ideal de} $\sh{O}_X$ que é um $\sh{O}_X$-módulo \emph{invertível};
+seja $\boldsymbol{\mathsf{Y}}(D)$ o subpré-esquema fechado de $X$ que ele define.
+Para todo $x\in\boldsymbol{\mathsf{Y}}(D)$ existe, por hipótese, uma vizinhança aberta $U$ de $x$ em $X$ e uma seção \emph{regular} $t\in\Gamma(U,\sh{O}_X)$ tal que $\sh{I}_X(D)|U=\sh{O}_U.t$ \sref{IV.21.2.7};
+em outras palavras, a imersão canônica $\boldsymbol{\mathsf{Y}}(D)\to X$ é \emph{regular e de codimensão $1$} \sref{IV.19.1.4} em todo ponto de $\boldsymbol{\mathsf{Y}}(D)$.
+Reciprocamente, se $Y$ é um subpré-esquema fechado de $X$, imerso regularmente em $X$ e de codimensão $1$ em todo ponto de $Y$, existe \emph{um único divisor positivo} $D$ tal que $\boldsymbol{\mathsf{Y}}(D)=Y$, pois, para todo $x\in Y$, existe uma vizinhança $U$ de $x$ em $X$ tal que $Y\cap U$ é definido por um ideal de $\sh{O}_U$ da forma $\sh{O}_U.t$, onde $t$ é \emph{regular} em $\Gamma(U,\sh{O}_X)$.
+Observe-se que se tem então $\operatorname{Supp}(D)=\boldsymbol{\mathsf{Y}}(D)$, pois dizer que $D_x\neq0$ significa que $t_x$ (com as notações anteriores) não é invertível, isto é, que $x\in\boldsymbol{\mathsf{Y}}(D)$.
+\end{env}
+
+\oldpage[IV-4]{263}
