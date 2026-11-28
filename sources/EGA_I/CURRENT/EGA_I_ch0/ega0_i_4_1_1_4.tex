@@ -1,0 +1,172 @@
+\section{Espaços anelados}
+\label{section:0.4-fr}
+
+\subsection{Espaços anelados, $\mathcal{A}$-Módulos, $\mathcal{A}$-Álgebras}
+\label{subsection:0.4.1-fr}
+
+\begin{env}[4.1.1]
+\label{0.4.1.1-fr}
+Um \emph{espaço anelado} (resp. \emph{espaço anelado topológico}) é um par
+$(X,\mathcal{A})$ formado por um espaço topológico $X$ e um feixe de anéis
+(não necessariamente comutativos) (resp. um feixe de anéis topológicos)
+$\mathcal{A}$ sobre $X$. Diz-se que $X$ é o espaço
+\oldpage[0\textsubscript{I}]{36}
+topológico \emph{subjacente} ao espaço anelado $(X,\mathcal{A})$ e que
+$\mathcal{A}$ é o \emph{feixe estrutural}. Este último se denota por
+$\mathcal{O}_X$, e seu talo em um ponto $x\in X$ se denota por
+$\mathcal{O}_{X,x}$ ou simplesmente por $\mathcal{O}_x$, quando daí não
+resultar confusão.
+
+Denota-se por $1$ ou $e$ a \emph{seção unidade} de $\mathcal{O}_X$
+sobre $X$ (elemento unidade de $\Gamma(X,\mathcal{O}_X)$).
+
+Como neste Tratado consideraremos sobretudo feixes de anéis
+\emph{comutativos}, ao falarmos de um espaço anelado $(X,\mathcal{A})$
+sem outra especificação, ficará subentendido que $\mathcal{A}$ é um
+feixe de anéis comutativos.
+
+Os espaços anelados com feixe estrutural não necessariamente comutativo
+(resp. os espaços anelados topológicos) formam uma \emph{categoria}
+quando se define um \emph{morfismo}
+$(X,\mathcal{A})\to(Y,\mathcal{B})$ como um par
+$(\psi,\theta)=\Psi$ formado por uma aplicação contínua $\psi:X\to Y$ e um
+$\psi$-\emph{morfismo} $\theta:\mathcal{B}\to\mathcal{A}$ (3.5.1) de
+feixes de anéis (resp. de feixes de anéis topológicos). O \emph{composto}
+de um segundo morfismo
+$\Psi'=(\psi',\theta'):(Y,\mathcal{B})\to(Z,\mathcal{C})$ e de $\Psi$,
+denotado por $\Psi''=\Psi'\circ\Psi$, é o morfismo $(\psi'',\theta'')$ em
+que $\psi''=\psi'\circ\psi$, e $\theta''$ é o composto de $\theta$ e
+$\theta'$ (igual a $\psi'_*(\theta)\circ\theta'$, cf. 3.5.2). Para os
+espaços anelados, lembremos que se tem então
+$\theta''^\sharp=\theta^\sharp\circ\psi^*(\theta'^\sharp)$ (3.5.5).
+Assim, se $\theta'^\sharp$ e $\theta^\sharp$ são homomorfismos
+\emph{injetivos} (resp. \emph{sobrejetivos}), o mesmo vale para
+$\theta''^\sharp$, dado que $\psi_x\circ\rho_{\psi(x)}$ é um isomorfismo
+para todo $x\in X$ (3.7.2). Verifica-se imediatamente, pelo que precede,
+que, quando $\psi$ é uma aplicação contínua \emph{injetiva} e
+$\theta^\sharp$ é um homomorfismo \emph{sobrejetivo} de feixes de anéis,
+o morfismo $(\psi,\theta)$ é um \emph{monomorfismo} (T, 1.1) na
+categoria dos espaços anelados.
+
+Por abuso de linguagem, substitui-se frequentemente $\psi$ por $\Psi$
+nas notações, escrevendo, por exemplo, $\Psi^{-1}(U)$ em vez de
+$\psi^{-1}(U)$ para uma parte $U$ de $Y$, quando isso não puder causar
+confusão.
+\end{env}
+
+\begin{env}[4.1.2]
+\label{0.4.1.2-fr}
+Para toda parte $M$ de $X$, o par $(M,\mathcal{A}|M)$ é evidentemente um
+espaço anelado, dito \emph{induzido} sobre $M$ pelo espaço anelado
+$(X,\mathcal{A})$ (também chamado de \emph{restrição} de
+$(X,\mathcal{A})$ a $M$). Se $j$ é a injeção canônica $M\to X$ e
+$\omega$ é a aplicação identidade de $\mathcal{A}|M$, $(j,\omega^\flat)$
+é um monomorfismo $(M,\mathcal{A}|M)\to(X,\mathcal{A})$ de espaços
+anelados, chamado de \emph{injeção canônica}. O composto de um morfismo
+$\Psi:(X,\mathcal{A})\to(Y,\mathcal{B})$ e dessa injeção é chamado de
+\emph{restrição} de $\Psi$ a $M$.
+\end{env}
+
+\begin{env}[4.1.3]
+\label{0.4.1.3-fr}
+Não voltaremos à definição dos $\mathcal{A}$-\emph{Módulos} ou
+\emph{feixes algébricos} sobre um espaço anelado $(X,\mathcal{A})$
+(G, II, 2.2). Quando $\mathcal{A}$ é um feixe de anéis não
+necessariamente comutativos, por $\mathcal{A}$-Módulo deve-se sempre
+entender «$\mathcal{A}$-Módulo à esquerda», salvo menção expressa em
+contrário. Os sub-$\mathcal{A}$-Módulos de $\mathcal{A}$ serão
+chamados de \emph{feixes de ideais} (à esquerda, à direita ou bilaterais)
+em $\mathcal{A}$ ou de $\mathcal{A}$-\emph{Ideais}.
+
+Quando $\mathcal{A}$ é um feixe de anéis comutativos e, na definição dos
+$\mathcal{A}$-Módulos, se substitui em toda parte a estrutura de
+\emph{módulo} pela de \emph{álgebra}, obtém-se a definição de uma
+$\mathcal{A}$-\emph{Álgebra} sobre $X$. Equivalentemente, uma
+$\mathcal{A}$-Álgebra (não necessariamente comutativa) é um
+$\mathcal{A}$-Módulo $\mathcal{C}$ munido de um homomorfismo de
+$\mathcal{A}$-Módulos
+$\varphi:\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}\to\mathcal{C}$ e de
+uma seção $e$ sobre $X$. Valem as condições seguintes.
+1\textsuperscript{o} O diagrama
+\oldpage[0\textsubscript{I}]{37}
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}
+  \arrow[r,"\varphi\otimes 1"]
+  \arrow[d,"1\otimes\varphi"']
+&
+\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}
+  \arrow[d,"\varphi"]
+\\
+\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}
+  \arrow[r,"\varphi"']
+&
+\mathcal{C}
+\end{tikzcd}
+\]
+é comutativo. 2\textsuperscript{o} Para todo aberto $U\subset X$ e toda
+seção $s\in\Gamma(U,\mathcal{C})$, tem-se
+$\varphi((e|U)\otimes s)=\varphi(s\otimes(e|U))=s$. Dizer que
+$\mathcal{C}$ é uma $\mathcal{A}$-Álgebra comutativa equivale ainda a
+dizer que o diagrama
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}
+  \arrow[rr,"\sigma"]
+  \arrow[dr,"\varphi"']
+&&
+\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}
+  \arrow[dl,"\varphi"]
+\\
+& \mathcal{C} &
+\end{tikzcd}
+\]
+é comutativo, onde $\sigma$ denota a simetria canônica do produto
+tensorial $\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}$.
+
+Os homomorfismos de $\mathcal{A}$-Álgebras se definem também como os
+homomorfismos de $\mathcal{A}$-Módulos em (G, II, 2.2), mas naturalmente
+já não formam um grupo abeliano.
+
+Se $\mathcal{M}$ é um sub-$\mathcal{A}$-Módulo de uma
+$\mathcal{A}$-Álgebra $\mathcal{C}$, a \emph{sub-$\mathcal{A}$-Álgebra de
+$\mathcal{C}$ gerada por $\mathcal{M}$} é a soma das imagens dos
+homomorfismos $\bigotimes^n\mathcal{M}\to\mathcal{C}$ (para
+$n\geqslant 0$). É também o feixe associado ao pré-feixe
+$U\to\mathcal{B}(U)$ de álgebras, sendo $\mathcal{B}(U)$ a subálgebra
+de $\Gamma(U,\mathcal{C})$ gerada pelo submódulo
+$\Gamma(U,\mathcal{M})$.
+\end{env}
+
+\begin{env}[4.1.4]
+\label{0.4.1.4-fr}
+Diz-se que um feixe de anéis $\mathcal{A}$ sobre um espaço topológico
+$X$ é \emph{reduzido} em um ponto $x$ de $X$ se o talo $\mathcal{A}_x$ é
+um anel \emph{reduzido} (1.1.1). Diz-se que $\mathcal{A}$ é
+\emph{reduzido} se é reduzido em todo ponto de $X$. Lembremos que um
+anel $A$ é dito \emph{regular} se cada um dos anéis locais
+$A_{\mathfrak p}$ (em que $\mathfrak p$ percorre o conjunto dos ideais
+primos de $A$) é um anel local regular. Diremos que um feixe de anéis
+$\mathcal{A}$ sobre $X$ é \emph{regular em um ponto} $x$ (resp.
+\emph{regular}) se o talo $\mathcal{A}_x$ é um anel regular (resp.
+se $\mathcal{A}$ é regular em todo ponto). Por fim, diremos que um feixe
+de anéis $\mathcal{A}$ sobre $X$ é \emph{normal em um ponto} $x$ (resp.
+\emph{normal}) se seu talo $\mathcal{A}_x$ é um anel \emph{íntegro e
+integralmente fechado} (resp. se $\mathcal{A}$ é normal em todo ponto).
+Diremos que um espaço anelado $(X,\mathcal{A})$ tem uma das
+propriedades precedentes se o feixe de anéis $\mathcal{A}$ tem essa
+propriedade.
+
+Um feixe de \emph{anéis graduados} $\mathcal{A}$ é, por definição, um
+feixe de anéis que é soma direta (G, II, 2.7) de uma família
+$(\mathcal{A}_n)_{n\in\mathbf Z}$ de feixes de grupos abelianos com as
+condições $\mathcal{A}_m\mathcal{A}_n\subset\mathcal{A}_{m+n}$.
+Um $\mathcal{A}$-\emph{Módulo graduado} é um $\mathcal{A}$-Módulo
+$\mathcal{F}$ que é soma direta de uma família
+$(\mathcal{F}_n)_{n\in\mathbf Z}$ de feixes de grupos abelianos e que
+satisfaz as condições $\mathcal{A}_m\mathcal{F}_n\subset\mathcal{F}_{m+n}$.
+Além disso, é equivalente dizer que se tem
+$(\mathcal{A}_m)_x(\mathcal{A}_n)_x\subset(\mathcal{A}_{m+n})_x$
+(resp. $(\mathcal{A}_m)_x(\mathcal{F}_n)_x\subset(\mathcal{F}_{m+n})_x$)
+em todo ponto $x$.
+\end{env}

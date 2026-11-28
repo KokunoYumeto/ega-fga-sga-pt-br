@@ -1,0 +1,763 @@
+\section{Morfismos afins}
+\label{section:II.1-fr}
+
+A maior parte dos resultados desta seção consiste nas contrapartidas ``globais'' dos resultados do Capítulo~I, \textsection1; eles não são, portanto, essencialmente novos e fornecem simplesmente uma linguagem cômoda para o que segue.
+\bigskip
+
+\subsection{$S$-pré-esquemas e $\mathcal{O}_S$-álgebras}
+\label{subsection:II.1.1-fr}
+
+\begin{env}[1.1.1]
+\label{II.1.1.1-fr}
+Sejam $S$ um pré-esquema, $X$ um $S$-pré-esquema e $f:X\to S$ seu morfismo estrutural.
+Sabe-se por \sref[0]{0.4.2.4-fr} que a imagem direta $f_*(\mathcal{O}_X)$ é uma $\mathcal{O}_S$-álgebra, que
+\oldpage[II]{6}
+denotaremos por $\mathcal{A}(X)$ quando disso não resultar confusão; se $U$ é um aberto de $S$, tem-se
+\[
+  \mathcal{A}(f^{-1}(U))=\mathcal{A}(X)|U.
+\]
+Do mesmo modo, para todo $\mathcal{O}_X$-módulo $\mathcal{F}$ (resp. toda $\mathcal{O}_X$-álgebra $\mathcal{B}$), denotaremos por $\mathcal{A}(\mathcal{F})$ (resp. $\mathcal{A}(\mathcal{B})$) a imagem direta $f_*(\mathcal{F})$ (resp. $f_*(\mathcal{B})$), que é um $\mathcal{A}(X)$-módulo (resp. uma $\mathcal{A}(X)$-álgebra), e não apenas um $\mathcal{O}_S$-módulo (resp. uma $\mathcal{O}_S$-álgebra).
+\end{env}
+
+\begin{env}[1.1.2]
+\label{II.1.1.2-fr}
+Sejam $Y$ um segundo $S$-pré-esquema, $g:Y\to S$ seu morfismo estrutural e $h:X\to Y$ um $S$-morfismo; tem-se, portanto, o diagrama comutativo
+\[
+  \xymatrix{
+    X\ar[rr]^h\ar[rd]_f && Y\ar[ld]^g\\
+    & S
+  }
+  \tag{1.1.2.1}\label{II.1.1.2.1-fr}
+\]
+
+Por definição, $h=(\psi,\theta)$, onde $\theta:\mathcal{O}_Y\to h_*(\mathcal{O}_X)=\psi_*(\mathcal{O}_X)$ é um homomorfismo de feixes de anéis; deduz-se então de \sref[0]{0.4.2.2-fr} um homomorfismo de $\mathcal{O}_S$-álgebras $g_*(\theta):g_*(\mathcal{O}_Y)\to g_*(h_*(\mathcal{O}_X))=f_*(\mathcal{O}_X)$, isto é, um homomorfismo de $\mathcal{O}_S$-álgebras $\mathcal{A}(Y)\to\mathcal{A}(X)$, que denotaremos também por $\mathcal{A}(h)$.
+Se $h':Y\to Z$ é um segundo $S$-morfismo, é imediato que $\mathcal{A}(h'\circ h)=\mathcal{A}(h)\circ\mathcal{A}(h')$.
+Definimos, assim, um \emph{funtor contravariante} $\mathcal{A}(X)$ na categoria dos $S$-pré-esquemas, com valores na categoria das $\mathcal{O}_S$-álgebras.
+
+Sejam agora $\mathcal{F}$ um $\mathcal{O}_X$-módulo, $\mathcal{G}$ um $\mathcal{O}_Y$-módulo e $u:\mathcal{G}\to\mathcal{F}$ um $h$-morfismo, isto é, por \sref[0]{0.4.4.1-fr}, um homomorfismo de $\mathcal{O}_Y$-módulos $\mathcal{G}\to h_*(\mathcal{F})$.
+Então $g_*(u):g_*(\mathcal{G})\to g_*(h_*(\mathcal{F}))=f_*(\mathcal{F})$ é um homomorfismo $\mathcal{A}(\mathcal{G})\to
+\mathcal{A}(\mathcal{F})$ de $\mathcal{O}_S$-módulos, que denotaremos por $\mathcal{A}(u)$; além disso, o par $(\mathcal{A}(h),\mathcal{A}(u))$ constitui um \emph{di-homomorfismo} do $\mathcal{A}(Y)$-módulo $\mathcal{A}(\mathcal{G})$ no $\mathcal{A}(X)$-módulo $\mathcal{A}(\mathcal{F})$.
+\end{env}
+
+\begin{env}[1.1.3]
+\label{II.1.1.3-fr}
+Fixado o pré-esquema $S$, podem-se considerar os pares $(X,\mathcal{F})$, onde $X$ é um $S$-pré-esquema e $\mathcal{F}$ é um $\mathcal{O}_X$-módulo, como formando uma \emph{categoria}, definindo-se um \emph{morfismo} $(X,\mathcal{F})\to(Y,\mathcal{G})$ como um par $(h,u)$, onde $h:X\to Y$ é um $S$-morfismo e $u:\mathcal{G}\to\mathcal{F}$ é um $h$-morfismo.
+Pode-se então dizer que $(\mathcal{A}(X),\mathcal{A}(\mathcal{F}))$ é um \emph{funtor contravariante} com valores na categoria cujos objetos são os pares formados por uma $\mathcal{O}_S$-álgebra e um módulo sobre essa álgebra, e cujos morfismos são os di-homomorfismos.
+\end{env}
+
+\subsection{Pré-esquemas afins sobre um pré-esquema}
+\label{subsection:II.1.2-fr}
+
+\begin{definition}[1.2.1]
+\label{II.1.2.1-fr}
+Sejam $X$ um $S$-pré-esquema e $f:X\to S$ seu morfismo estrutural.
+Diz-se que $X$ é afim sobre $S$ se existe uma cobertura $(S_\alpha)$ de $S$ por abertos afins tal que, para todo $\alpha$, o pré-esquema induzido por $X$ no aberto $f^{-1}(S_\alpha)$ seja afim.
+\end{definition}
+
+\begin{example}[1.2.2]
+\label{II.1.2.2-fr}
+Todo subpré-esquema fechado de $S$ é um $S$-pré-esquema afim sobre $S$ (\sref[I]{I.4.2.3-fr} e \sref[I]{I.4.2.4-fr}).
+\end{example}
+
+\begin{remark}[1.2.3]
+\label{II.1.2.3-fr}
+Um pré-esquema $X$ afim sobre $S$ não é necessariamente um esquema afim, como mostra o exemplo $X=S$ \sref{II.1.2.2-fr}.
+Por outro lado, se um esquema afim $X$ é um $S$-pré-esquema, então $X$ não é necessariamente afim sobre
+\oldpage[II]{7}
+$S$ (ver o Exemplo~\sref{II.1.3.3-fr}).
+Contudo, recordemos que, se $S$ é um \emph{esquema}, todo $S$-pré-esquema que seja um esquema afim é afim sobre $S$ \sref[I]{I.5.5.10-fr}.
+\end{remark}
+
+\begin{proposition}[1.2.4]
+\label{II.1.2.4-fr}
+Todo $S$-pré-esquema que seja afim sobre $S$ é separado sobre $S$ \textup{(em outras palavras, é um $S$-\emph{esquema})}.
+\end{proposition}
+
+
+Isto decorre imediatamente de \sref[I]{I.5.5.5-fr} e \sref[I]{I.5.5.8-fr}.
+
+
+\begin{proposition}[1.2.5]
+\label{II.1.2.5-fr}
+Sejam $X$ um $S$-esquema afim sobre $S$ e $f:X\to S$ seu morfismo estrutural.
+Para todo aberto $U\subset S$, $f^{-1}(U)$ é afim sobre $U$.
+\end{proposition}
+
+
+Em virtude da Definição~\sref{II.1.2.1-fr}, pode-se reduzir ao caso em que $S=\operatorname{Spec}(A)$ e $X=\operatorname{Spec}(B)$ são afins; então $f=({}^a\varphi,\widetilde{\varphi})$, onde $\varphi:A\to B$ é um homomorfismo.
+Como os $D(g)$, para $g\in A$, formam uma base de $S$, pode-se reduzir ao caso em que $U=D(g)$; mas sabe-se então que $f^{-1}(U)=D(\varphi(g))$ (\textbf{I},~1.2.2.2), de onde resulta a proposição.
+
+
+\begin{proposition}[1.2.6]
+\label{II.1.2.6-fr}
+Sejam $X$ um $S$-esquema afim sobre $S$ e $f:X\to S$ seu morfismo estrutural.
+Para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$, $f_*(\mathcal{F})$ é um $\mathcal{O}_S$-módulo quase-coerente.
+\end{proposition}
+
+
+Levando em conta a Proposição~\sref{II.1.2.4-fr}, isto decorre de \sref[I]{I.9.2.2-fr}[\textit{a}].
+
+
+Em particular, a $\mathcal{O}_S$-álgebra $\mathcal{A}(X)=f_*(\mathcal{O}_X)$ é \emph{quase-coerente}.
+
+\begin{proposition}[1.2.7]
+\label{II.1.2.7-fr}
+Seja $X$ um $S$-esquema afim sobre $S$.
+Para todo $S$-pré-esquema $Y$, a aplicação $h\to\mathcal{A}(h)$ do conjunto $\operatorname{Hom}_S(Y,X)$ no conjunto $\operatorname{Hom}(\mathcal{A}(X),\mathcal{A}(Y))$ \sref{II.1.1.2-fr} é bijetiva.
+\end{proposition}
+
+
+Sejam $f:X\to S$ e $g:Y\to S$ os morfismos estruturais.
+Suponhamos primeiro que $S=\operatorname{Spec}(A)$ e $X=\operatorname{Spec}(B)$ sejam afins; é preciso provar que, para todo homomorfismo $\omega:f_*(\mathcal{O}_X)\to g_*(\mathcal{O}_Y)$ de $\mathcal{O}_S$-álgebras, existe um único $S$-morfismo $h:Y\to X$ tal que $\mathcal{A}(h)=\omega$.
+Por definição, para todo aberto $U\subset
+S$, $\omega$ define um homomorfismo $\omega_U=\Gamma(U,\omega):\Gamma(f^{-1}(U),\mathcal{O}_X)\to\Gamma(g^{-1}(U),\mathcal{O}_Y)$ de $\Gamma(U,\mathcal{O}_S)$-álgebras.
+Em particular, para $U=S$, isto fornece um homomorfismo $\varphi:\Gamma(X,\mathcal{O}_X)\to\Gamma(Y,\mathcal{O}_Y)$ de $\Gamma(S,\mathcal{O}_S)$-álgebras, ao qual corresponde um $S$-morfismo bem determinado $h:Y\to X$, pois $X$ é afim \sref[I]{I.2.2.4-fr}.
+Resta provar que $\mathcal{A}(h)=\omega$, ou, em outras palavras, que, para todo aberto $U$ de uma base de $S$, $\omega_U$ coincide com o homomorfismo de álgebras $\varphi_U$ correspondente ao $S$-morfismo $g^{-1}(U)\to f^{-1}(U)$ que é restrição de $h$.
+Pode-se reduzir ao caso em que $U=D(\lambda)$, com $\lambda\in A$; então, se $f=({}^a\rho,\widetilde{\rho})$, onde $\rho:A\to B$ é um homomorfismo de anéis, tem-se $f^{-1}(U)=D(\mu)$, onde $\mu=\rho(\lambda)$, e $\Gamma(f^{-1}(U),\mathcal{O}_X)$ é o anel de frações $B_\mu$; o diagrama
+\[
+  \xymatrix{
+    B\ar[r]^\varphi\ar[d] & \Gamma(Y,\mathcal{O}_Y)\ar[d]\\
+    B_\mu\ar[r]_{\varphi_U} & \Gamma(g^{-1}(U),\mathcal{O}_Y)
+  }
+\]
+é comutativo, assim como o diagrama análogo no qual $\varphi_U$ é substituído por $\omega_U$; a igualdade $\varphi_U=\omega_U$ decorre então da propriedade universal dos anéis de frações \sref[0]{0.1.2.4-fr}.
+
+Passemos agora ao caso geral; seja $(S_\alpha)$ uma cobertura de $S$ por abertos afins
+\oldpage[II]{8}
+tal que os $f^{-1}(S_\alpha)$ sejam afins.
+Então todo homomorfismo $\omega:\mathcal{A}(X)\to\mathcal{A}(Y)$ de $\mathcal{O}_S$-álgebras fornece, por restrição, uma família de homomorfismos
+\[
+  \omega_\alpha:
+  \mathcal{A}(f^{-1}(S_\alpha))\to
+  \mathcal{A}(g^{-1}(S_\alpha))
+\]
+de $\mathcal{O}_{S_\alpha}$-álgebras, portanto uma família de $S_\alpha$-morfismos $h_\alpha:g^{-1}(S_\alpha)\to f^{-1}(S_\alpha)$ pelo que precede.
+Resta ver que, para todo aberto afim $U$ de uma base de $S_\alpha\cap S_\beta$, as restrições de $h_\alpha$ e $h_\beta$ a $g^{-1}(U)$ coincidem, o que é evidente, pois, pelo que precede, ambas as restrições correspondem ao homomorfismo $\mathcal{A}(X)|U\to\mathcal{A}(Y)|U$ que é restrição de $\omega$.
+
+
+\begin{corollary}[1.2.8]
+\label{II.1.2.8-fr}
+Sejam $X$ e $Y$ dois $S$-esquemas afins sobre $S$.
+Para que um $S$-morfismo $h:Y\to X$ seja um isomorfismo, é necessário e suficiente que $\mathcal{A}(h):\mathcal{A}(X)\to\mathcal{A}(Y)$ seja um isomorfismo.
+\end{corollary}
+
+
+Isto decorre imediatamente da Proposição~\sref{II.1.2.7-fr} e do caráter funtorial de $\mathcal{A}(X)$.
+
+
+\subsection{Pré-esquema afim sobre $S$ associado a uma $\mathcal{O}_S$-álgebra}
+\label{subsection:II.1.3-fr}
+\label{II.1.3}
+
+\begin{proposition}[1.3.1]
+\label{II.1.3.1-fr}
+Seja $S$ um pré-esquema.
+Para toda $\mathcal{O}_S$-álgebra quase-coerente $\mathcal{B}$, existe um pré-esquema $X$ afim sobre $S$, determinado a menos de um $S$-isomorfismo único, tal que $\mathcal{A}(X)=\mathcal{B}$.
+\end{proposition}
+
+
+A unicidade decorre do Corolário~\sref{II.1.2.8-fr}; demonstremos a existência de $X$.
+Para todo aberto afim $U\subset S$, seja $X_U$ o pré-esquema $\operatorname{Spec}(\Gamma(U,\mathcal{B}))$; como $\Gamma(U,\mathcal{B})$ é uma $\Gamma(U,\mathcal{O}_S)$-álgebra, $X_U$ é um $S$-pré-esquema \sref[I]{I.1.6.1-fr}.
+Além disso, como $\mathcal{B}$ é quase-coerente, a $\mathcal{O}_S$-álgebra $\mathcal{A}(X_U)$ identifica-se canonicamente com $\mathcal{B}|U$ (\sref[I]{I.1.3.7-fr}, \sref[I]{I.1.3.13-fr} e \sref[I]{I.1.6.3-fr}).
+Seja $V$ um segundo aberto afim de $S$, e seja $X_{U,V}$ o pré-esquema induzido por $X_U$ em $f_U^{-1}(U\cap V)$, onde $f_U$ denota o morfismo estrutural $X_U\to S$; $X_{U,V}$ e $X_{V,U}$ são afins sobre $U\cap V$ \sref{II.1.2.5-fr}, e, por definição, $\mathcal{A}(X_{U,V})$ e $\mathcal{A}(X_{V,U})$ identificam-se canonicamente com $\mathcal{B}|(U\cap V)$.
+Existe, portanto, por \sref{II.1.2.8-fr}, um $S$-isomorfismo canônico $\theta_{U,V}:X_{V,U}\to X_{U,V}$; além disso, se $W$ é um terceiro aberto afim de $S$, e se $\theta'_{U,V}$, $\theta'_{V,W}$ e $\theta'_{U,W}$ são as restrições de $\theta_{U,V}$, $\theta_{V,W}$ e $\theta_{U,W}$ às imagens inversas de $U\cap V\cap W$ em $X_V$, $X_W$ e $X_W$, respectivamente, pelos morfismos estruturais, então $\theta'_{U,V}\circ\theta'_{V,W}=\theta'_{U,W}$.
+Por conseguinte, existe um pré-esquema $X$, uma cobertura $(T_U)$ de $X$ por abertos afins e, para cada $U$, um isomorfismo $\varphi_U:X_U\to T_U$, tais que $\varphi_U$ envia $f_U^{-1}(U\cap V)$ sobre $T_U\cap T_V$ e $\theta_{U,V}=\varphi_U^{-1}\circ\varphi_V$ \sref[I]{I.2.3.1-fr}.
+O morfismo $g_U=f_U\circ\varphi_U^{-1}$ torna $T_U$ um $S$-pré-esquema, e os morfismos $g_U$ e $g_V$ coincidem em $T_U\cap T_V$; logo, $X$ é um $S$-pré-esquema.
+Além disso, é claro por definição que $X$ é afim sobre $S$ e que $\mathcal{A}(T_U)=\mathcal{B}|U$; portanto, $\mathcal{A}(X)=\mathcal{B}$.
+
+
+Diz-se que o $S$-esquema $X$ assim definido é \emph{associado à $\mathcal{O}_S$-álgebra $\mathcal{B}$}, ou que é o \emph{espectro} de $\mathcal{B}$, e denota-se por $\operatorname{Spec}(\mathcal{B})$.
+
+\begin{corollary}[1.3.2]
+\label{II.1.3.2-fr}
+Sejam $X$ um pré-esquema afim sobre $S$ e $f:X\to S$ seu morfismo estrutural.
+Para todo aberto afim $U\subset S$, o pré-esquema induzido em $f^{-1}(U)$ é o esquema afim de anel $\Gamma(U,\mathcal{A}(X))$.
+\end{corollary}
+
+
+\oldpage[II]{9}
+Como se pode supor que $X$ esteja associado a uma $\mathcal{O}_S$-álgebra, em virtude das Proposições~\sref{II.1.2.6-fr} e \sref{II.1.3.1-fr}, o corolário decorre da construção de $X$ descrita na Proposição~\sref{II.1.3.1-fr}.
+
+
+\begin{example}[1.3.3]
+\label{II.1.3.3-fr}
+Seja $S$ o plano afim sobre um corpo $K$, no qual o ponto $0$ foi duplicado \sref[I]{I.5.5.11-fr}; com as notações de \sref[I]{I.5.5.11-fr}, $S$ é a união de dois abertos afins $Y_1$ e $Y_2$; se $f$ é a imersão aberta $Y_1\to S$, então $f^{-1}(Y_2)=Y_1\cap Y_2$ não é um aberto afim de $Y_1$ \emph{(loc. cit.)}, o que fornece um exemplo de esquema afim que não é afim sobre $S$.
+\end{example}
+
+\begin{corollary}[1.3.4]
+\label{II.1.3.4-fr}
+Seja $S$ um esquema afim; para que um $S$-pré-esquema $X$ seja afim sobre $S$, é necessário e suficiente que $X$ seja um esquema afim.
+\end{corollary}
+
+\begin{corollary}[1.3.5]
+\label{II.1.3.5-fr}
+Sejam $X$ um pré-esquema afim sobre um pré-esquema $S$ e $Y$ um $X$-pré-esquema.
+Para que $Y$ seja afim sobre $S$, é necessário e suficiente que $Y$ seja afim sobre $X$.
+\end{corollary}
+
+
+Fica-se reduzido imediatamente ao caso em que $S$ é um esquema afim, e então $X$ também é um esquema afim \sref{II.1.3.4-fr}; as duas condições do enunciado exprimem que $Y$ é um esquema afim \sref{II.1.3.4-fr}.
+
+
+\begin{env}[1.3.6]
+\label{II.1.3.6-fr}
+Seja $X$ um pré-esquema afim sobre $S$.
+Definir um pré-esquema $Y$ afim \emph{sobre $X$} equivale, em virtude do Corolário~\sref{II.1.3.5-fr}, a dar um pré-esquema $Y$ afim \emph{sobre $S$} e um $S$-morfismo $g:Y\to X$; em outras palavras (Proposição~\sref{II.1.3.1-fr} e \sref{II.1.2.7-fr}), equivale a dar uma $\mathcal{O}_S$-álgebra quase-coerente $\mathcal{B}$ e um homomorfismo $\mathcal{A}(X)\to\mathcal{B}$ de $\mathcal{O}_S$-álgebras (que se pode considerar como definindo em $\mathcal{B}$ uma estrutura de $\mathcal{A}(X)$-álgebra).
+Se $f:X\to S$ é o morfismo estrutural, tem-se então $\mathcal{B}=f_*(g_*(\mathcal{O}_Y))$.
+\end{env}
+
+\begin{corollary}[1.3.7]
+\label{II.1.3.7-fr}
+Seja $X$ um pré-esquema afim sobre $S$; para que $X$ seja de tipo finito sobre $S$, é necessário e suficiente que a $\mathcal{O}_S$-álgebra quase-coerente $\mathcal{A}(X)$ seja de tipo finito \sref[I]{I.9.6.2-fr}.
+\end{corollary}
+
+
+Por definição \sref[I]{I.9.6.2-fr}, pode-se reduzir ao caso em que $S$ é afim; então $X$ é um esquema afim \sref{II.1.3.4-fr}, e, se $S=\operatorname{Spec}(A)$ e $X=\operatorname{Spec}(B)$, $\mathcal{A}(X)$ é a $\mathcal{O}_S$-álgebra $\widetilde{B}$; como $\Gamma(U,\widetilde{B})=B$, o corolário decorre de \sref[I]{I.9.6.2-fr} e \sref[I]{I.6.3.3-fr}.
+
+
+\begin{corollary}[1.3.8]
+\label{II.1.3.8-fr}
+Seja $X$ um pré-esquema afim sobre $S$; para que $X$ seja reduzido, é necessário e suficiente que a $\mathcal{O}_S$-álgebra quase-coerente $\mathcal{A}(X)$ seja reduzida \sref[0]{0.4.1.4-fr}.
+\end{corollary}
+
+
+A questão é local sobre $S$; em virtude do Corolário~\sref{II.1.3.2-fr}, o resultado decorre de \sref[I]{I.5.1.1-fr} e \sref[I]{I.5.1.4-fr}.
+
+
+\subsection{Feixes quase-coerentes sobre um pré-esquema afim sobre $S$}
+\label{subsection:II.1.4-fr}
+
+\begin{proposition}[1.4.1]
+\label{II.1.4.1-fr}
+Sejam $X$ um pré-esquema afim sobre $S$, $Y$ um $S$-pré-esquema e $\mathcal{F}$ \textup{(resp. $\mathcal{G}$)} um $\mathcal{O}_X$-módulo \textup{(resp.} um $\mathcal{O}_Y$-módulo) quase-coerente.
+Então a aplicação $(h,u)\to(\mathcal{A}(h),\mathcal{A}(u))$ do conjunto dos morfismos $(Y,\mathcal{G})\to(X,\mathcal{F})$ no conjunto dos di-homomorfismos $(\mathcal{A}(X),\mathcal{A}(\mathcal{F}))\to
+(\mathcal{A}(Y),\mathcal{A}(\mathcal{G}))$ (\sref{II.1.1.2-fr} e \sref{II.1.1.3-fr}) é bijetiva.
+\end{proposition}
+
+
+A demonstração segue exatamente o mesmo procedimento que a da Proposição~\sref{II.1.2.7-fr}, usando \sref[I]{I.2.2.5-fr} e \sref[I]{I.2.2.4-fr}; os detalhes são deixados ao leitor.
+
+
+\begin{corollary}[1.4.2]
+\label{II.1.4.2-fr}
+Se, além das hipóteses da Proposição~\sref{II.1.4.1-fr}, se supuser que $Y$ é afim sobre $S$, então, para que $(h,u)$ seja um isomorfismo, é necessário e suficiente que $(\mathcal{A}(h),\mathcal{A}(u))$ seja um di-isomorfismo.
+\end{corollary}
+\oldpage[II]{10}
+\begin{proposition}[1.4.3]
+\label{II.1.4.3-fr}
+Para todo par $(\mathcal{B},\mathcal{M})$ constituído por uma $\mathcal{O}_S$-álgebra quase-coerente $\mathcal{B}$ e um $\mathcal{B}$-módulo quase-coerente $\mathcal{M}$ \emph{(considerado como $\mathcal{O}_S$-módulo ou como $\mathcal{B}$-módulo, o que dá no mesmo~\sref[I]{I.9.6.1-fr})}, existe um par $(X,\mathcal{F})$ constituído por um pré-esquema $X$ afim sobre $S$ e um $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$, tal que $\mathcal{A}(X)=\mathcal{B}$ e $\mathcal{A}(\mathcal{F})=\mathcal{M}$; além disso, esse par é determinado a menos de isomorfismo único.
+\end{proposition}
+
+
+A unicidade resulta de \sref{II.1.4.1-fr} e \sref{II.1.4.2-fr}; a existência se demonstra como em \sref{II.1.3.1-fr}, e deixamos novamente os detalhes ao leitor.
+
+
+Denota-se por $\widetilde{\mathcal{M}}$ o $\mathcal{O}_X$-módulo $\mathcal{F}$ e diz-se que ele está \emph{associado} ao $\mathcal{B}$-módulo quase-coerente $\mathcal{M}$; para todo aberto afim $U\subset S$, $\widetilde{\mathcal{M}}|p^{-1}(U)$ (onde $p$ é o morfismo estrutural $X\to S$) é canonicamente isomorfo a $(\Gamma(U,\mathcal{M}))^{\sim}$.
+
+\begin{corollary}[1.4.4]
+\label{II.1.4.4-fr}
+Na categoria dos $\mathcal{B}$-módulos quase-coerentes, $\widetilde{\mathcal{M}}$ é um funtor covariante aditivo exato em $\mathcal{M}$ que comuta com os limites indutivos e as somas diretas.
+\end{corollary}
+
+
+Fica-se reduzido imediatamente ao caso em que $S$ é afim, e o corolário resulta então de \sref[I]{I.1.3.5-fr}, \sref[I]{I.1.3.9-fr} e \sref[I]{I.1.3.11-fr}.
+
+
+\begin{corollary}[1.4.5]
+\label{II.1.4.5-fr}
+Sob as hipóteses de \sref{II.1.4.3-fr}, para que $\widetilde{\mathcal{M}}$ seja um $\mathcal{O}_X$-módulo de tipo finito, é necessário e suficiente que $\mathcal{M}$ seja um $\mathcal{B}$-módulo de tipo finito.
+\end{corollary}
+
+
+Fica-se reduzido imediatamente ao caso em que $S=\operatorname{Spec}(A)$ é um esquema afim.
+Então $\mathcal{B}=\widetilde{B}$, onde $B$ é uma $A$-álgebra, e $\mathcal{M}=\widetilde{M}$, onde $M$ é um $B$-módulo \sref[I]{I.1.3.13-fr}; \emph{no pré-esquema $X$}, $\mathcal{O}_X$ está associado ao anel $B$ e $\widetilde{\mathcal{M}}$ ao $B$-módulo $M$; para que $\widetilde{\mathcal{M}}$ seja de tipo finito, é, portanto, necessário e suficiente que $M$ seja de tipo finito \sref[I]{I.1.3.13-fr}, de onde resulta nossa afirmação.
+
+
+\begin{proposition}[1.4.6]
+\label{II.1.4.6-fr}
+Sejam $Y$ um pré-esquema afim sobre $S$, e $X$ e $X'$ dois pré-esquemas afins sobre $Y$ \emph{(portanto, também sobre $S$~\sref{II.1.3.5-fr})}.
+Sejam $\mathcal{B}=\mathcal{A}(Y)$, $\mathcal{A}=\mathcal{A}(X)$ e $\mathcal{A}'=\mathcal{A}(X')$.
+Então $X\times_Y X'$ é afim sobre $Y$ \emph{(portanto, também sobre $S$)}, e $\mathcal{A}(X\times_Y X')$ identifica-se canonicamente com $\mathcal{A}\otimes_{\mathcal{B}}\mathcal{A}'$.
+\end{proposition}
+
+
+Com efeito, por \sref[I]{I.9.6.1-fr}, $\mathcal{A}\otimes_{\mathcal{B}}\mathcal{A}'$ é uma $\mathcal{B}$-álgebra quase-coerente e, portanto, também uma $\mathcal{O}_S$-álgebra quase-coerente \sref[I]{I.9.6.1-fr}; seja $Z$ o espectro de $\mathcal{A}\otimes_{\mathcal{B}}\mathcal{A}'$ \sref{II.1.3.1-fr}.
+Os $\mathcal{B}$-homomorfismos canônicos $\mathcal{A}\to\mathcal{A}\otimes_{\mathcal{B}}\mathcal{A}'$ e $\mathcal{A}'\to\mathcal{A}\otimes_{\mathcal{B}}\mathcal{A}'$ correspondem, segundo \sref{II.1.2.7-fr}, a $Y$-morfismos $p:Z\to X$ e $p':Z\to X'$.
+Para ver que a terna $(Z,p,p')$ é um produto $X\times_Y X'$, pode-se limitar ao caso em que $S$ é um esquema afim de anel $C$ \sref[I]{I.3.2.6.4-fr}.
+Mas então $Y$, $X$ e $X'$ são esquemas afins \sref{II.1.3.4-fr}, cujos anéis $B$, $A$ e $A'$ são $C$-álgebras tais que $\mathcal{B}=\widetilde{B}$, $\mathcal{A}=\widetilde{A}$ e $\mathcal{A}'=\widetilde{A}'$.
+Sabe-se então, por \sref[I]{I.1.3.13-fr}, que $\mathcal{A}\otimes_{\mathcal{B}}\mathcal{A}'$ se identifica canonicamente com a $\mathcal{O}_S$-álgebra $(A\otimes_B A')\supertilde$; portanto, o anel $A(Z)$ se identifica com $A\otimes_B A'$, e os morfismos $p$ e $p'$ correspondem aos homomorfismos canônicos $A\to A\otimes_B A'$ e $A'\to A\otimes_B A'$.
+A proposição resulta então de \sref[I]{I.3.2.2-fr}.
+
+
+\begin{corollary}[1.4.7]
+\label{II.1.4.7-fr}
+Sejam $\mathcal{F}$ \textup{(resp. $\mathcal{F}'$)} um $\mathcal{O}_X$-módulo quase-coerente \textup{(resp.} um $\mathcal{O}_{X'}$-módulo quase-coerente); então $\mathcal{A}(\mathcal{F}\otimes_Y\mathcal{F}')$ identifica-se canonicamente com $\mathcal{A}(\mathcal{F})\otimes_{\mathcal{A}(Y)}
+\mathcal{A}(\mathcal{F}')$.
+\end{corollary}
+
+
+Sabe-se que $\mathcal{F}\otimes_Y\mathcal{F}'$ é quase-coerente sobre $X\times_Y X'$ \sref[I]{I.9.1.2-fr}.
+Sejam $g:Y\to S$, $f:X\to Y$ e $f':X'\to Y$ os morfismos estruturais, de modo que o morfismo estrutural
+\oldpage[II]{11}
+$h:Z\to S$ é igual a $g\circ f\circ p$ e a $g\circ f'\circ p'$.
+Define-se um homomorfismo canônico
+\[
+  \mathcal{A}(\mathcal{F})\otimes_{\mathcal{A}(Y)}\mathcal{A}(\mathcal{F}')
+  \longrightarrow \mathcal{A}(\mathcal{F}\otimes_Y\mathcal{F}')
+\]
+da maneira seguinte: para todo aberto $U\subset S$, têm-se homomorfismos canônicos
+$\Gamma(f^{-1}(g^{-1}(U)),\mathcal{F})\to\Gamma(h^{-1}(U),p^*(\mathcal{F}))$ e
+$\Gamma(f^{\prime-1}(g^{-1}(U)),\mathcal{F}')\to\Gamma(h^{-1}(U),p^{\prime*}(\mathcal{F}'))$
+(\hyperref[0.4.4.3-fr]{\textbf{0}, 4.4.3}), de onde se deduz um homomorfismo canônico
+\[
+  \begin{aligned}
+  &\Gamma(f^{-1}(g^{-1}(U)),\mathcal{F})
+    \otimes_{\Gamma(g^{-1}(U),\mathcal{O}_Y)}
+    \Gamma(f^{\prime-1}(g^{-1}(U)),\mathcal{F}')\longrightarrow\\
+  &\hspace{17em}
+    \Gamma(h^{-1}(U),p^*(\mathcal{F}))
+    \otimes_{\Gamma(h^{-1}(U),\mathcal{O}_Z)}
+    \Gamma(h^{-1}(U),p^{\prime*}(\mathcal{F}')).
+  \end{aligned}
+\]
+
+Para ver que se trata de fato de um isomorfismo de $\mathcal{A}(Z)$-módulos, pode-se limitar ao caso em que $S$ (e, por conseguinte, $X$, $X'$, $Y$ e $X\times_Y X'$) são esquemas afins e, com as notações de \sref{II.1.4.6-fr}, $\mathcal{F}=\widetilde{M}$ e $\mathcal{F}'=\widetilde{M}'$, sendo $M$ (resp. $M'$) um $A$-módulo (resp. um $A'$-módulo).
+Então $\mathcal{F}\otimes_Y\mathcal{F}'$ identifica-se com o feixe sobre $X\times_Y X'$ associado ao $(A\otimes_B A')$-módulo $M\otimes_B M'$ \sref[I]{I.9.1.3-fr}, e o corolário resulta da identificação canônica dos $\mathcal{O}_S$-módulos $(M\otimes_B M')\supertilde$ e $\widetilde{M}\otimes_{\widetilde{B}}\widetilde{M}'$ (onde $M$, $M'$ e $B$ são considerados como $C$-módulos) (\sref[I]{I.1.3.13-fr} e \sref[I]{I.1.6.3-fr}).
+
+
+Aplicando, em particular, \sref{II.1.4.7-fr} ao caso em que $X=Y$ e $\mathcal{F}'=\mathcal{O}_{X'}$, vê-se que o $\mathcal{A}'$-módulo $\mathcal{A}(f^{\prime*}(\mathcal{F}))$ se identifica com $\mathcal{A}(\mathcal{F})\otimes_{\mathcal{B}}\mathcal{A}'$.
+
+\begin{env}[1.4.8]
+\label{II.1.4.8-fr}
+Em particular, quando $X=X'=Y$ (sendo $X$ afim sobre $S$), vê-se que, se $\mathcal{F}$ e $\mathcal{G}$ são dois $\mathcal{O}_X$-módulos quase-coerentes, tem-se
+\[
+  \mathcal{A}(\mathcal{F}\otimes_{\mathcal{O}_X}\mathcal{G})
+  =\mathcal{A}(\mathcal{F})\otimes_{\mathcal{A}(X)}\mathcal{A}(\mathcal{G})
+  \tag{1.4.8.1}\label{II.1.4.8.1-fr}
+\]
+a menos de isomorfismo canônico funtorial.
+Se, além disso, $\mathcal{F}$ admite uma apresentação finita, resulta de \sref[I]{I.1.6.3-fr} e \sref[I]{I.1.3.12-fr} que
+\[
+  \mathcal{A}(\mathcal{H}om_X(\mathcal{F},\mathcal{G}))
+  =\mathcal{H}om_{\mathcal{A}(X)}
+    (\mathcal{A}(\mathcal{F}),\mathcal{A}(\mathcal{G}))
+  \tag{1.4.8.2}\label{II.1.4.8.2-fr}
+\]
+a menos de isomorfismo canônico.
+\end{env}
+
+\begin{remark}[1.4.9]
+\label{II.1.4.9-fr}
+Se $X$ e $X'$ são dois pré-esquemas afins sobre $S$, a soma disjunta $X\amalg X'$ também é afim sobre $S$, pois a soma disjunta de dois esquemas afins é um esquema afim.
+\end{remark}
+
+\begin{proposition}[1.4.10]
+\label{II.1.4.10-fr}
+Sejam $S$ um pré-esquema, $\mathcal{B}$ uma $\mathcal{O}_S$-álgebra quase-coerente e $X=\operatorname{Spec}(\mathcal{B})$.
+Para todo feixe quase-coerente de ideais $\mathcal{J}$ de $\mathcal{B}$, $\widetilde{\mathcal{J}}$ é um feixe quase-coerente de ideais de $\mathcal{O}_X$, e o subpré-esquema fechado $Y$ de $X$ definido por $\widetilde{\mathcal{J}}$ é canonicamente isomorfo a $\operatorname{Spec}(\mathcal{B}/\mathcal{J})$.
+\end{proposition}
+
+
+Resulta imediatamente de \sref[I]{I.4.2.3-fr} que $Y$ é afim sobre $S$; em virtude de \sref{II.1.3.1-fr}, fica-se reduzido, portanto, ao caso em que $S$ é afim, e a proposição resulta então imediatamente de \sref[I]{I.4.1.2-fr}.
+
+
+Pode-se também exprimir o resultado de \sref{II.1.4.10-fr} dizendo que, se $h:\mathcal{B}\to\mathcal{B}'$ é um homomorfismo \emph{sobrejetivo} de $\mathcal{O}_S$-álgebras quase-coerentes, ${}^a h:\operatorname{Spec}(\mathcal{B}')\to
+\operatorname{Spec}(\mathcal{B})$ é uma \emph{imersão fechada}.
+
+\begin{proposition}[1.4.11]
+\label{II.1.4.11-fr}
+\oldpage[II]{12}
+Sejam $S$ um pré-esquema, $\mathcal{B}$ uma $\mathcal{O}_S$-álgebra quase-coerente e $X=\operatorname{Spec}(\mathcal{B})$.
+Para todo feixe quase-coerente de ideais $\mathcal{K}$ de $\mathcal{O}_S$, tem-se (denotando por $f$ o morfismo estrutural $X\to S$)
+$f^*(\mathcal{K})\mathcal{O}_X=(\mathcal{K}\mathcal{B})\supertilde$
+a menos de isomorfismo canônico.
+\end{proposition}
+
+
+Sendo a questão local sobre $S$, fica-se reduzido ao caso em que $S=\operatorname{Spec}(A)$ é afim, e, nesse caso, a proposição não é outra senão \sref[I]{I.1.6.9-fr}.
+
+
+\subsection{Mudança do pré-esquema de base}
+\label{II.1.5-fr}
+
+\begin{proposition}[1.5.1]
+\label{II.1.5.1-fr}
+Seja $X$ um pré-esquema afim sobre $S$.
+Para toda extensão $g:S'\to S$ do pré-esquema de base, $X'=X_{(S')}=X\times_S S'$ é afim sobre $S'$.
+\end{proposition}
+
+
+Se $f'$ é a projeção $X'\to S'$, basta provar que $f^{\prime-1}(U')$ é um aberto afim para todo aberto afim $U'$ de $S'$ tal que $g(U')$ esteja contido em um aberto afim $U$ de $S$ \sref{II.1.2.1-fr}; pode-se, portanto, limitar ao caso em que $S$ e $S'$ são afins, e basta provar que $X'$ é então um esquema afim \sref{II.1.3.4-fr}.
+Mas então $X$ é um esquema afim \sref{II.1.3.4-fr} e, se $A$, $A'$ e $B$ são, respectivamente, os anéis de $S$, $S'$ e $X$, sabe-se que $X'$ é o esquema afim de anel $A'\otimes_A B$ \sref[I]{I.3.2.2-fr}.
+
+
+\begin{corollary}[1.5.2]
+\label{II.1.5.2-fr}
+Sob as hipóteses de \sref{II.1.5.1-fr}, sejam $f:X\to S$ o morfismo estrutural, e $f':X'\to S'$ e $g':X'\to X$ as projeções, de modo que o diagrama
+\[
+  \xymatrix{
+    X\ar[d]_{f} & X'\ar[l]_{g'}\ar[d]^{f'}\\
+    S & S'\ar[l]^g
+  }
+\]
+é comutativo.
+Para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$, existe um isomorfismo canônico de $\mathcal{O}_{S'}$-módulos
+\[
+  u:g^*(f_*(\mathcal{F}))\xrightarrow{\sim}
+  f'_*(g^{\prime*}(\mathcal{F})).
+  \tag{1.5.2.1}\label{II.1.5.2.1-fr}
+\]
+Em particular, existe um isomorfismo canônico de $\mathcal{A}(X')$ sobre $g^*(\mathcal{A}(X))$.
+\end{corollary}
+
+
+Para definir $u$, basta definir um homomorfismo
+\[
+  v:f_*(\mathcal{F})\longrightarrow
+  g_*(f'_*(g^{\prime*}(\mathcal{F})))
+  =f_*(g'_*(g^{\prime*}(\mathcal{F})))
+\]
+e tomar $u=v^\sharp$ \sref[0]{0.4.4.3-fr}.
+Tomaremos $v=f_*(\rho)$, onde $\rho$ é o homomorfismo canônico $\mathcal{F}\to g'_*(g^{\prime*}(\mathcal{F}))$ \sref[0]{0.4.4.3-fr}.
+Para provar que $u$ é um isomorfismo, pode-se limitar ao caso em que $S$ e $S'$ e, portanto, $X$ e $X'$, são afins; com as notações de \sref{II.1.5.1-fr}, tem-se então $\mathcal{F}=\widetilde{M}$, onde $M$ é um $B$-módulo.
+Constata-se imediatamente que $g^*(f_*(\mathcal{F}))$ e $f'_*(g^{\prime*}(\mathcal{F}))$ são ambos iguais ao $\mathcal{O}_{S'}$-módulo associado ao $A'$-módulo $A'\otimes_A M$ (onde $M$ é considerado como $A$-módulo), e que $u$ é o homomorfismo associado à identidade (\sref[I]{I.1.6.3-fr}, \sref[I]{I.1.6.5-fr} e \sref[I]{I.1.6.7-fr}).
+
+
+\begin{remark}[1.5.3]
+\label{II.1.5.3-fr}
+Não se deve supor que \sref{II.1.5.2-fr} continue válido quando já não se supõe que $X$ seja afim sobre $S$, mesmo quando $S'=\operatorname{Spec}(\boldsymbol{k}(s))$ ($s\in S$) e $S'\to S$ é o morfismo canônico \sref[I]{I.2.4.5-fr}---caso em que $X'$ não é senão a \emph{fibra} $f^{-1}(s)$ \sref[I]{I.3.6.2-fr}.
+Em outras palavras, quando $X$ não é afim sobre $S$, a operação
+\oldpage[II]{13}
+«imagem direta de feixes quase-coerentes» não comuta com a operação de «passagem às fibras».
+Veremos, contudo, no Capítulo~III \sref[III]{III.4.2.4-fr}, um resultado nesse sentido, de natureza «asintótica», válido para os feixes \emph{coerentes} sobre $X$ quando $f$ é próprio (\hyperref[subsection:II.5.4-fr]{5.4}) e $S$ é noetheriano.
+\end{remark}
+
+\begin{corollary}[1.5.4]
+\label{II.1.5.4-fr}
+Para todo pré-esquema $X$ afim sobre $S$ e todo $s\in S$, a fibra $f^{-1}(s)$ (onde $f$ denota o morfismo estrutural $X\to S$) é um esquema afim.
+\end{corollary}
+
+
+Basta aplicar \sref{II.1.5.1-fr} a $S'=\operatorname{Spec}(\boldsymbol{k}(s))$ e utilizar \sref{II.1.3.4-fr}.
+
+
+\begin{corollary}[1.5.5]
+\label{II.1.5.5-fr}
+Sejam $X$ um $S$-pré-esquema e $S'$ um pré-esquema afim sobre $S$; então $X'=X_{(S')}$ é um pré-esquema afim sobre $X$.
+Além disso, se $f:X\to S$ é o morfismo estrutural, existe um isomorfismo canônico de $\mathcal{O}_X$-álgebras
+$\mathcal{A}(X')\xrightarrow{\sim}f^*(\mathcal{A}(S'))$,
+e, para todo $\mathcal{A}(S')$-módulo quase-coerente $\mathcal{M}$, um di-isomorfismo canônico
+$f^*(\mathcal{M})\xrightarrow{\sim}
+\mathcal{A}(f^{\prime*}(\widetilde{\mathcal{M}}))$,
+denotando por $f'=f_{(S')}$ o morfismo estrutural $X'\to S'$.
+\end{corollary}
+
+
+Basta intercambiar os papéis de $X$ e $S'$ em \sref{II.1.5.1-fr} e \sref{II.1.5.2-fr}.
+
+
+\begin{env}[1.5.6]
+\label{II.1.5.6-fr}
+Sejam agora $S$ e $S'$ dois pré-esquemas, $q:S'\to S$ um morfismo, $\mathcal{B}$ (resp. $\mathcal{B}'$) uma $\mathcal{O}_S$-álgebra quase-coerente (resp. uma $\mathcal{O}_{S'}$-álgebra quase-coerente), e $u:\mathcal{B}\to\mathcal{B}'$ um $q$-morfismo (isto é, um homomorfismo $\mathcal{B}\to q_*(\mathcal{B}')$ de $\mathcal{O}_S$-álgebras).
+Se $X=\operatorname{Spec}(\mathcal{B})$ e $X'=\operatorname{Spec}(\mathcal{B}')$, deduz-se canonicamente um morfismo
+\[
+  v=\operatorname{Spec}(u):X'\to X
+\]
+tal que o diagrama
+\[
+  \xymatrix{
+    X'\ar[r]^v\ar[d] & X\ar[d]\\
+    S'\ar[r]_q & S
+  }
+  \tag{1.5.6.1}\label{II.1.5.6.1-fr}
+\]
+é comutativo (sendo as setas verticais os morfismos estruturais).
+
+Com efeito, dar $u$ equivale a dar um homomorfismo de $\mathcal{O}_{S'}$-álgebras quase-coerentes $u^\sharp:q^*(\mathcal{B})\to\mathcal{B}'$ \sref[0]{0.4.4.3-fr}; este define, portanto, canonicamente um $S'$-morfismo
+\[
+  w:\operatorname{Spec}(\mathcal{B}')\to
+  \operatorname{Spec}(q^*(\mathcal{B}))
+\]
+tal que $\mathcal{A}(w)=u^\sharp$ \sref{II.1.2.7-fr}.
+Por outro lado, resulta de \sref{II.1.5.2-fr} que $\operatorname{Spec}(q^*(\mathcal{B}))$ se identifica canonicamente com $X\times_S S'$; o morfismo $v$ é a composição
+$X'\xrightarrow{w}X\times_S S'\xrightarrow{p_1}X$
+de $w$ com a primeira projeção, e a comutatividade de \sref{II.1.5.6.1-fr} resulta das definições.
+
+Sejam $U$ (resp. $U'$) um aberto afim de $S$ (resp. de $S'$) tal que $q(U')\subset U$, $A=\Gamma(U,\mathcal{O}_S)$ e $A'=\Gamma(U',\mathcal{O}_{S'})$ seus anéis, $B=\Gamma(U,\mathcal{B})$ e $B'=\Gamma(U',\mathcal{B}')$.
+A restrição de $u$, como um $(q|U')$-morfismo $\mathcal{B}|U\to\mathcal{B}'|U'$, corresponde a um di-homomorfismo de álgebras $B\to B'$; se $V$ e $V'$ são as imagens inversas de $U$ e $U'$ em $X$ e $X'$, respectivamente, pelos morfismos estruturais, o morfismo $V'\to V$, restrição de $v$, corresponde, segundo \sref[I]{I.1.7.3-fr}, ao di-homomorfismo precedente.
+\end{env}
+
+\begin{env}[1.5.7]
+\label{II.1.5.7-fr}
+Sob as mesmas hipóteses que em \sref{II.1.5.6-fr}, seja $\mathcal{M}$ um $\mathcal{B}$-módulo quase-coerente; existe então um isomorfismo canônico de $\mathcal{O}_{X'}$-módulos
+\[
+  v^*(\widetilde{\mathcal{M}})\xrightarrow{\sim}
+  \bigl(q^*(\mathcal{M})\otimes_{q^*(\mathcal{B})}\mathcal{B}'\bigr)^{\sim}
+  \tag{1.5.7.1}\label{II.1.5.7.1-fr}
+\]
+\oldpage[II]{14}
+Com efeito, o isomorfismo canônico \sref{II.1.5.2.1-fr} fornece um isomorfismo canônico de $p_1^*(\widetilde{\mathcal{M}})$ sobre o feixe em $\operatorname{Spec}(q^*(\mathcal{B}))$ associado ao $q^*(\mathcal{B})$-módulo $q^*(\mathcal{M})$, e basta então aplicar \sref{II.1.4.7-fr}.
+\end{env}
+
+\subsection{Morfismos afins}
+\label{II.1.6-fr}
+
+\begin{env}[1.6.1]
+\label{II.1.6.1-fr}
+Diremos que um morfismo $f:X\to Y$ de pré-esquemas é \emph{afim} se define $X$ como um pré-esquema afim sobre $Y$.
+As propriedades dos pré-esquemas afins sobre outro se traduzem, nessa linguagem, da maneira seguinte:
+\end{env}
+
+\begin{proposition}[1.6.2]
+\label{II.1.6.2-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[{\rm(i)}] Uma imersão fechada é afim.
+  \item[{\rm(ii)}] A composição de dois morfismos afins é afim.
+  \item[{\rm(iii)}] Se $f:X\to Y$ é um $S$-morfismo afim, então $f_{(S')}:X_{(S')}\to Y_{(S')}$ é afim para toda extensão $S'\to S$ da base.
+  \item[{\rm(iv)}] Se $f:X\to Y$ e $f':X'\to Y'$ são dois $S$-morfismos afins, então
+    \[
+      f\times_S f':X\times_S X'\to Y\times_S Y'
+    \]
+    é afim.
+  \item[{\rm(v)}] Se $f:X\to Y$ e $g:Y\to Z$ são dois morfismos tais que $g\circ f$ é afim e $g$ é separado, então $f$ é afim.
+  \item[{\rm(vi)}] Se $f$ é afim, o mesmo vale para $f_{\mathrm{red}}$.
+\end{enumerate}
+\end{proposition}
+
+
+Em virtude de \sref[I]{I.5.5.12-fr}, basta demonstrar (i), (ii) e (iii).
+Ora, (i) não é outra coisa senão \sref{II.1.2.2-fr}, e (ii) não é outra coisa senão \sref{II.1.3.5-fr}; por fim, (iii) decorre de \sref{II.1.5.1-fr}, pois $X_{(S')}$ se identifica com o produto $X\times_Y Y_{(S')}$ \sref[I]{I.3.3.11-fr}.
+
+
+\begin{corollary}[1.6.3]
+\label{II.1.6.3-fr}
+Se $X$ é um esquema afim e $Y$ um esquema, todo morfismo $X\to Y$ é afim.
+\end{corollary}
+
+\begin{proposition}[1.6.4]
+\label{II.1.6.4-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano e $f:X\to Y$ um morfismo de tipo finito.
+Para que $f$ seja afim, é necessário e suficiente que $f_{\mathrm{red}}$ o seja.
+\end{proposition}
+
+
+Em vista de \sref{II.1.6.2-fr}[vi], temos apenas de demonstrar a suficiência da condição.
+Basta provar que, se $Y$ é afim e noetheriano, então $X$ é afim; ora, $Y_{\mathrm{red}}$ é então afim, logo o mesmo vale para $X_{\mathrm{red}}$ por hipótese.
+Ora, $X$ é noetheriano, portanto a conclusão resulta de \sref[I]{I.6.1.7-fr}.
+
+
+\subsection{Fibrado vetorial associado a um feixe de módulos}
+\label{II.1.7-fr}
+
+\begin{env}[1.7.1]
+\label{II.1.7.1-fr}
+Sejam $A$ um anel e $E$ um $A$-módulo.
+Recordemos que se denomina \emph{álgebra simétrica} sobre $E$, e se denota por $\mathbf{S}(E)$ (ou $\mathbf{S}_A(E)$), a álgebra quociente da álgebra tensorial $\mathbf{T}(E)$ pelo ideal bilateral gerado pelos elementos $x\otimes y-y\otimes x$, onde $x,y$ percorrem $E$.
+A álgebra $\mathbf{S}(E)$ é caracterizada pela seguinte propriedade universal: se $\sigma$ é a aplicação canônica $E\to\mathbf{S}(E)$ (obtida compondo $E\to\mathbf{T}(E)$ com a aplicação canônica $\mathbf{T}(E)\to\mathbf{S}(E)$), toda aplicação $A$-linear $E\to B$, onde $B$ é uma $A$-álgebra \emph{comutativa}, fatora-se de maneira única como
+$E\xrightarrow{\sigma}\mathbf{S}(E)\xrightarrow{g}B$,
+onde $g$ é um $A$-homomorfismo \emph{de álgebras}.
+Deduz-se imediatamente dessa caracterização que, para dois $A$-módulos $E$ e $F$, tem-se
+\[
+  \mathbf{S}(E\oplus F)=\mathbf{S}(E)\otimes\mathbf{S}(F)
+\]
+\oldpage[II]{15}
+a menos de isomorfismo canônico; além disso, $\mathbf{S}(E)$ é um funtor covariante em $E$, da categoria dos $A$-módulos para a das $A$-álgebras comutativas; enfim, a caracterização precedente mostra também que, se $E=\varinjlim E_\lambda$, então $\mathbf{S}(E)=\varinjlim\mathbf{S}(E_\lambda)$ a menos de isomorfismo canônico.
+Por abuso de linguagem, um produto $\sigma(x_1)\sigma(x_2)\ldots\sigma(x_n)$, em que $x_i\in E$, é frequentemente denotado por $x_1x_2\ldots x_n$ quando disso não resulta confusão.
+A álgebra $\mathbf{S}(E)$ é \emph{graduada}, sendo $\mathbf{S}_n(E)$ o conjunto das combinações lineares dos produtos de $n$ elementos de $E$ ($n\geq 0$); a álgebra $\mathbf{S}(A)$ é canonicamente isomorfa à álgebra de polinômios $A[T]$ em uma indeterminada, e a álgebra $\mathbf{S}(A^n)$, à álgebra de polinômios em $n$ indeterminadas $A[T_1,\ldots,T_n]$.
+\end{env}
+
+\begin{env}[1.7.2]
+\label{II.1.7.2-fr}
+Seja $\varphi$ um homomorfismo de anéis $A\to B$.
+Se $F$ é um $B$-módulo, a aplicação canônica $F\to\mathbf{S}(F)$ fornece uma aplicação canônica $F_{[\varphi]}\to\mathbf{S}(F)_{[\varphi]}$, que, portanto, se fatora em $F_{[\varphi]}\to\mathbf{S}(F_{[\varphi]})\to
+\mathbf{S}(F)_{[\varphi]}$; o homomorfismo canônico $\mathbf{S}(F_{[\varphi]})\to\mathbf{S}(F)_{[\varphi]}$ é sobrejetivo, mas não necessariamente bijetivo.
+Se $E$ é um $A$-módulo, todo di-homomorfismo $E\to F$ (isto é, todo $A$-homomorfismo $E\to F_{[\varphi]}$) fornece, portanto, canonicamente, um $A$-homomorfismo de álgebras $\mathbf{S}(E)\to\mathbf{S}(F_{[\varphi]})\to
+\mathbf{S}(F)_{[\varphi]}$, isto é, um di-homomorfismo de álgebras $\mathbf{S}(E)\to\mathbf{S}(F)$.
+
+Com as mesmas notações, para todo $A$-módulo $E$, $\mathbf{S}(E\otimes_A B)$ identifica-se canonicamente com a álgebra $\mathbf{S}(E)\otimes_A B$; isso resulta imediatamente da propriedade universal de $\mathbf{S}(E)$ \sref{II.1.7.1-fr}.
+\end{env}
+
+\begin{env}[1.7.3]
+\label{II.1.7.3-fr}
+Seja $R$ um subconjunto multiplicativo do anel $A$; aplicando \sref{II.1.7.2-fr} ao anel $B=R^{-1}A$ e recordando que $R^{-1}E=E\otimes_A R^{-1}A$, vê-se que $\mathbf{S}(R^{-1}E)=R^{-1}\mathbf{S}(E)$ a menos de isomorfismo canônico.
+Além disso, se $R'\supset R$ é um segundo subconjunto multiplicativo de $A$, o diagrama
+\[
+  \xymatrix{
+    R^{-1}E\ar[r]\ar[d] & {R'}^{-1}E\ar[d]\\
+    \mathbf{S}(R^{-1}E)\ar[r] & \mathbf{S}({R'}^{-1}E)
+  }
+\]
+é comutativo.
+\end{env}
+
+\begin{env}[1.7.4]
+\label{II.1.7.4-fr}
+Seja agora $(S,\mathcal{A})$ um espaço anelado, e seja $\mathcal{E}$ um $\mathcal{A}$-módulo sobre $S$.
+Se, a todo aberto $U\subset S$, se associa a $\Gamma(U,\mathcal{A})$-álgebra $\mathbf{S}(\Gamma(U,\mathcal{E}))$, obtém-se, pela funtorialidade de $\mathbf{S}(E)$ \sref{II.1.7.2-fr}, um pré-feixe de álgebras; diz-se que o feixe associado, denotado por $\mathbf{S}(\mathcal{E})$ ou $\mathbf{S}_{\mathcal{A}}(\mathcal{E})$, é a \emph{álgebra simétrica sobre $\mathcal{A}$} do $\mathcal{A}$-módulo $\mathcal{E}$.
+Resulta imediatamente de \sref{II.1.7.1-fr} que $\mathbf{S}(\mathcal{E})$ é solução de um problema universal: todo homomorfismo de $\mathcal{A}$-módulos $\mathcal{E}\to\mathcal{B}$, em que $\mathcal{B}$ é uma $\mathcal{A}$-álgebra comutativa, fatora-se de maneira única em $\mathcal{E}\to\mathbf{S}(\mathcal{E})\to\mathcal{B}$, sendo a segunda seta um homomorfismo de $\mathcal{A}$-álgebras.
+Há, portanto, uma correspondência biunívoca entre os homomorfismos $\mathcal{E}\to\mathcal{B}$ de $\mathcal{A}$-módulos e os homomorfismos $\mathbf{S}(\mathcal{E})\to\mathcal{B}$ de $\mathcal{A}$-álgebras.
+Em particular, todo homomorfismo $u:\mathcal{E}\to\mathcal{F}$ de $\mathcal{A}$-módulos define um homomorfismo $\mathbf{S}(u):\mathbf{S}(\mathcal{E})\to\mathbf{S}(\mathcal{F})$ de $\mathcal{A}$-álgebras, e $\mathbf{S}(\mathcal{E})$ é, portanto, um funtor covariante em $\mathcal{E}$.
+\oldpage[II]{16}
+Em virtude de \sref{II.1.7.2-fr} e do fato de que $\mathbf{S}$ comuta com os limites indutivos, tem-se $(\mathbf{S}(\mathcal{E}))_s=\mathbf{S}(\mathcal{E}_s)$ para todo ponto $s\in S$.
+Se $\mathcal{E}$ e $\mathcal{F}$ são dois $\mathcal{A}$-módulos, $\mathbf{S}(\mathcal{E}\oplus\mathcal{F})$ identifica-se canonicamente com $\mathbf{S}(\mathcal{E})\otimes_{\mathcal{A}}\mathbf{S}(\mathcal{F})$, como se vê nos pré-feixes correspondentes.
+
+Observemos também que $\mathbf{S}(\mathcal{E})$ é uma $\mathcal{A}$-álgebra graduada, soma direta infinita dos $\mathbf{S}_n(\mathcal{E})$, em que o $\mathcal{A}$-módulo $\mathbf{S}_n(\mathcal{E})$ é o feixe associado ao pré-feixe $U\to\mathbf{S}_n(\Gamma(U,\mathcal{E}))$.
+Tomando, em particular, $\mathcal{E}=\mathcal{A}$, vê-se que $\mathbf{S}_{\mathcal{A}}(\mathcal{A})$ se identifica com $\mathcal{A}[T]=\mathcal{A}\otimes_{\mathbf{Z}}\mathbf{Z}[T]$ ($T$ indeterminada e $\mathbf{Z}$ considerado como feixe constante).
+\end{env}
+
+\begin{env}[1.7.5]
+\label{II.1.7.5-fr}
+Sejam $(T,\mathcal{B})$ um segundo espaço anelado e $f$ um morfismo $(S,\mathcal{A})\to(T,\mathcal{B})$.
+Se $\mathcal{F}$ é um $\mathcal{B}$-módulo, $\mathbf{S}(f^*(\mathcal{F}))$ identifica-se canonicamente com $f^*(\mathbf{S}(\mathcal{F}))$; com efeito, se $f=(\psi,\theta)$, tem-se, por definição \sref[0]{0.4.3.1-fr},
+\[
+  \mathbf{S}(f^*(\mathcal{F}))
+  =\mathbf{S}(\psi^*(\mathcal{F})
+    \otimes_{\psi^*(\mathcal{B})}\mathcal{A})
+  =\mathbf{S}(\psi^*(\mathcal{F}))
+    \otimes_{\psi^*(\mathcal{B})}\mathcal{A}
+\]
+\sref{II.1.7.2-fr}; para todo aberto $U$ de $S$ e toda seção $h$ de $\mathbf{S}(\psi^*(\mathcal{F}))$ sobre $U$, $h$ coincide, em uma vizinhança $V$ de cada ponto $s\in U$, com um elemento de $\mathbf{S}(\Gamma(V,\psi^*(\mathcal{F})))$; se se reporta à definição de $\psi^*(\mathcal{F})$ \sref[0]{0.3.7.1-fr} e se leva em conta que todo elemento de $\mathbf{S}(E)$, para um módulo $E$, é combinação linear de um número finito de produtos de elementos de $E$, vê-se que existem uma vizinhança $W$ de $\psi(s)$ em $T$, uma seção $h'$ de $\mathbf{S}(\mathcal{F})$ sobre $W$ e uma vizinhança $V'\subset V\cap\psi^{-1}(W)$ de $s$, tais que $h$ coincide com $t\to h'(\psi(t))$ sobre $V'$; daí nossa afirmação.
+\end{env}
+
+\begin{proposition}[1.7.6]
+\label{II.1.7.6-fr}
+Sejam $A$ um anel, $S=\operatorname{Spec}(A)$ seu espectro primo, e $\mathcal{E}=\widetilde{M}$ o $\mathcal{O}_S$-módulo associado a um $A$-módulo $M$; então a $\mathcal{O}_S$-álgebra $\mathbf{S}(\mathcal{E})$ está associada à $A$-álgebra $\mathbf{S}(M)$.
+\end{proposition}
+
+\begin{proof}
+Com efeito, para todo $f\in A$, $\mathbf{S}(M_f)=(\mathbf{S}(M))_f$ \sref{II.1.7.3-fr}, e a proposição resulta, portanto, das definições \sref[I]{I.1.3.4-fr}.
+\end{proof}
+
+\begin{corollary}[1.7.7]
+\label{II.1.7.7-fr}
+Se $S$ é um pré-esquema e $\mathcal{E}$ um $\mathcal{O}_S$-módulo quase-coerente, a $\mathcal{O}_S$-álgebra $\mathbf{S}(\mathcal{E})$ é quase-coerente.
+Se, além disso, $\mathcal{E}$ é de tipo finito, cada um dos $\mathcal{O}_S$-módulos $\mathbf{S}_n(\mathcal{E})$ é de tipo finito.
+\end{corollary}
+
+\begin{proof}
+A primeira afirmação é consequência imediata de \sref{II.1.7.6-fr} e de \sref[I]{I.1.4.1-fr}; a segunda resulta do fato de que, se $E$ é um $A$-módulo de tipo finito, $\mathbf{S}_n(E)$ é um $A$-módulo de tipo finito; aplica-se então \sref[I]{I.1.3.13-fr}.
+\end{proof}
+
+\begin{definition}[1.7.8]
+\label{II.1.7.8-fr}
+Seja $\mathcal{E}$ um $\mathcal{O}_S$-módulo quase-coerente.
+Chama-se fibrado vetorial sobre $S$ definido por $\mathcal{E}$, e denota-se por $\mathbf{V}(\mathcal{E})$, o espectro \sref{II.1.3.1-fr} da $\mathcal{O}_S$-álgebra quase-coerente $\mathbf{S}(\mathcal{E})$.
+\end{definition}
+
+Em virtude de \sref{II.1.2.7-fr}, para todo $S$-pré-esquema $X$, há uma correspondência biunívoca canônica entre os $S$-morfismos $X\to\mathbf{V}(\mathcal{E})$ e os homomorfismos de $\mathcal{O}_S$-\emph{álgebras} $\mathbf{S}(\mathcal{E})\to\mathcal{A}(X)$, portanto também entre esses $S$-morfismos e os homomorfismos de $\mathcal{O}_S$-\emph{módulos} $\mathcal{E}\to\mathcal{A}(X)=f_*(\mathcal{O}_X)$ (em que $f$ é o morfismo estrutural $X\to S$).
+Em particular:
+\begin{env}[1.7.9]
+\label{II.1.7.9-fr}
+Tomemos para $X$ o subpré-esquema de $S$ induzido sobre um \emph{aberto} $U\subset S$.
+Então, os $S$-morfismos $U\to\mathbf{V}(\mathcal{E})$ nada mais são do que as $U$-seções \sref[I]{I.2.5.5-fr} do $U$-pré-esquema induzido por $\mathbf{V}(\mathcal{E})$ no aberto $p^{-1}(U)$ (em que $p$ é o morfismo estrutural $\mathbf{V}(\mathcal{E})\to S$).
+Segundo o que se acaba de ver, essas $U$-seções correspondem biunivocamente aos homomorfismos de $\mathcal{O}_S$-módulos $\mathcal{E}\to j_*(\mathcal{O}_S|U)$ (em que $j$ é a injeção canônica $U\to S$), ou,
+\oldpage[II]{17}
+o que é equivalente, em virtude de \sref[0]{0.4.4.3-fr}, aos homomorfismos de $(\mathcal{O}_S|U)$-módulos $j^*(\mathcal{E})=\mathcal{E}|U\to\mathcal{O}_S|U$.
+Além disso, é imediato que à restrição a um aberto $U'\subset U$ de um $S$-morfismo $U\to\mathbf{V}(\mathcal{E})$ corresponde a restrição a $U'$ do homomorfismo correspondente $\mathcal{E}|U\to\mathcal{O}_S|U$.
+Conclui-se que \emph{o feixe dos germes de $S$-seções} de $\mathbf{V}(\mathcal{E})$ se identifica canonicamente com o \emph{dual $\check{\mathcal{E}}$} de $\mathcal{E}$.
+
+Em particular, tomando $X=U=S$, ao homomorfismo \emph{nulo} $\mathcal{E}\to\mathcal{O}_S$ corresponde uma $S$-seção canônica de $\mathbf{V}(\mathcal{E})$, chamada \emph{$S$-seção nula} (cf. \sref{II.8.3.3-fr}).
+\end{env}
+
+\begin{env}[1.7.10]
+\label{II.1.7.10-fr}
+Tomemos agora para $X$ o espectro $\{\xi\}$ de um corpo $K$; o morfismo estrutural $f:X\to S$ corresponde, portanto, a um monomorfismo $\boldsymbol{k}(s)\to K$, em que $s=f(\xi)$ \sref[I]{I.2.4.6-fr}; os $S$-morfismos $\{\xi\}\to\mathbf{V}(\mathcal{E})$ nada mais são, portanto, do que os \emph{pontos geométricos de $\mathbf{V}(\mathcal{E})$ a valores na extensão $K$ de $\boldsymbol{k}(s)$} \sref[I]{I.3.4.5-fr}, pontos que se localizam nos pontos de $p^{-1}(s)$.
+O conjunto desses pontos, que ainda se pode chamar de \emph{fibra geométrica racional sobre $K$ de $\mathbf{V}(\mathcal{E})$ acima do ponto $s$}, identifica-se, segundo \sref{II.1.7.8-fr}, com o conjunto dos homomorfismos de $\mathcal{O}_S$-módulos $\mathcal{E}\to f_*(\mathcal{O}_X)$, ou, o que é equivalente \sref[0]{0.4.4.3-fr}, com o conjunto dos homomorfismos de $\mathcal{O}_X$-módulos $f^*(\mathcal{E})\to\mathcal{O}_X=K$.
+Mas tem-se, por definição \sref[0]{0.4.3.1-fr}, $f^*(\mathcal{E})=\mathcal{E}_s\otimes_{\mathcal{O}_s}K
+=\mathcal{E}^s\otimes_{\boldsymbol{k}(s)}K$, pondo $\mathcal{E}^s=\mathcal{E}_s/\mathfrak{m}_s\mathcal{E}_s$; a fibra geométrica de $\mathbf{V}(\mathcal{E})$ racional sobre $K$ acima de $s$ identifica-se, portanto, com o \emph{dual} do \emph{$K$-espaço vetorial $\mathcal{E}^s\otimes_{\boldsymbol{k}(s)}K$}; se $\mathcal{E}^s$ ou $K$ tem dimensão finita sobre $\boldsymbol{k}(s)$, esse dual identifica-se também com $(\mathcal{E}^s)\check{}\otimes_{\boldsymbol{k}(s)}K$, denotando por $(\mathcal{E}^s)\check{}$ o dual do $\boldsymbol{k}(s)$-espaço vetorial $\mathcal{E}^s$.
+\end{env}
+
+\begin{proposition}[1.7.11]
+\label{II.1.7.11-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[{\rm(i)}] $\mathbf{V}(\mathcal{E})$ é um funtor contravariante em $\mathcal{E}$, da categoria dos $\mathcal{O}_S$-módulos quase-coerentes para a categoria dos $S$-esquemas afins.
+  \item[{\rm(ii)}] Se $\mathcal{E}$ é um $\mathcal{O}_S$-módulo de tipo finito, $\mathbf{V}(\mathcal{E})$ é de tipo finito sobre $S$.
+  \item[{\rm(iii)}] Se $\mathcal{E}$ e $\mathcal{F}$ são dois $\mathcal{O}_S$-módulos quase-coerentes, $\mathbf{V}(\mathcal{E}\oplus\mathcal{F})$ identifica-se canonicamente com $\mathbf{V}(\mathcal{E})\times_S\mathbf{V}(\mathcal{F})$.
+  \item[{\rm(iv)}] Seja $g:S'\to S$ um morfismo; para todo $\mathcal{O}_S$-módulo quase-coerente $\mathcal{E}$, $\mathbf{V}(g^*(\mathcal{E}))$ identifica-se canonicamente com $\mathbf{V}(\mathcal{E})_{(S')}
+    =\mathbf{V}(\mathcal{E})\times_S S'$.
+  \item[{\rm(v)}] A um homomorfismo sobrejetivo $\mathcal{E}\to\mathcal{F}$ de $\mathcal{O}_S$-módulos quase-coerentes corresponde uma imersão fechada $\mathbf{V}(\mathcal{F})\to\mathbf{V}(\mathcal{E})$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) é consequência imediata de \sref{II.1.2.7-fr}, levando em conta que todo homomorfismo de $\mathcal{O}_S$-módulos $\mathcal{E}\to\mathcal{F}$ define canonicamente um homomorfismo de $\mathcal{O}_S$-álgebras $\mathbf{S}(\mathcal{E})\to\mathbf{S}(\mathcal{F})$.
+(ii) resulta imediatamente das definições \sref[I]{I.6.3.1-fr} e do fato de que, se $E$ é um $A$-módulo de tipo finito, $\mathbf{S}(E)$ é uma $A$-álgebra de tipo finito.
+Para demonstrar (iii), basta partir do isomorfismo canônico $\mathbf{S}(\mathcal{E}\oplus\mathcal{F})
+\xrightarrow{\sim}\mathbf{S}(\mathcal{E})
+\otimes_{\mathcal{O}_S}\mathbf{S}(\mathcal{F})$ \sref{II.1.7.4-fr} e aplicar \sref{II.1.4.6-fr}.
+Do mesmo modo, para demonstrar (iv), basta partir do isomorfismo canônico $\mathbf{S}(g^*(\mathcal{E}))
+\xrightarrow{\sim} g^*(\mathbf{S}(\mathcal{E}))$ \sref{II.1.7.5-fr} e aplicar \sref{II.1.5.2-fr}.
+Enfim, para estabelecer (v), basta observar que, se o homomorfismo $\mathcal{E}\to\mathcal{F}$ é sobrejetivo, o mesmo vale para o homomorfismo correspondente $\mathbf{S}(\mathcal{E})\to\mathbf{S}(\mathcal{F})$ de $\mathcal{O}_S$-álgebras, e a conclusão resulta de \sref{II.1.4.10-fr}.
+\end{proof}
+
+\begin{env}[1.7.12]
+\label{II.1.7.12-fr}
+Tomemos, em particular, $\mathcal{E}=\mathcal{O}_S$; o pré-esquema $\mathbf{V}(\mathcal{O}_S)$ é o $S$-esquema afim, espectro da $\mathcal{O}_S$-álgebra $\mathbf{S}(\mathcal{O}_S)$, que se identifica com a $\mathcal{O}_S$-álgebra $\mathcal{O}_S[T]=\mathcal{O}_S\otimes_{\mathbf{Z}}\mathbf{Z}[T]$
+\oldpage[II]{18}
+($T$ indeterminada); isso é evidente quando $S=\operatorname{Spec}(\mathbf{Z})$, em virtude de \sref{II.1.7.6-fr}, e daí se passa ao caso geral considerando o morfismo estrutural $S\to\operatorname{Spec}(\mathbf{Z})$ e utilizando \sref{II.1.7.11-fr}[iv].
+Em razão desse resultado, ainda se põe $\mathbf{V}(\mathcal{O}_S)=S[T]$, e tem-se, portanto, a fórmula
+\[
+  S[T]=S\otimes_{\mathbf{Z}}\mathbf{Z}[T].
+  \tag{1.7.12.1}\label{II.1.7.12.1-fr}
+\]
+
+A identificação do feixe de germes de $S$-seções de $S[T]$ com $\mathcal{O}_S$, já vista em \sref[I]{I.3.3.15-fr}, reaparece aqui, em um contexto mais geral, como caso particular de \sref{II.1.7.9-fr}.
+\end{env}
+
+\begin{env}[1.7.13]
+\label{II.1.7.13-fr}
+Para todo $S$-pré-esquema $X$, viu-se em \sref{II.1.7.8-fr} que $\operatorname{Hom}_S(X,S[T])$ se identifica canonicamente com $\operatorname{Hom}_{\mathcal{O}_S}(\mathcal{O}_S,\mathcal{A}(X))$, o qual é canonicamente isomorfo a $\Gamma(S,\mathcal{A}(X))$ e, por conseguinte, munido de uma estrutura de anel; além disso, todo $S$-morfismo $h:X\to Y$ induz um homomorfismo de anéis $\Gamma(\mathcal{A}(h)):\Gamma(S,\mathcal{A}(Y))
+\to\Gamma(S,\mathcal{A}(X))$ \sref{II.1.1.2-fr}.
+Quando se mune $\operatorname{Hom}_S(X,S[T])$ da estrutura de anel assim definida, vê-se, portanto, que se pode considerar $\operatorname{Hom}_S(X,S[T])$ como um \emph{funtor contravariante} em $X$, da categoria dos $S$-pré-esquemas para a dos anéis.
+Por outro lado, $\operatorname{Hom}_S(X,\mathbf{V}(\mathcal{E}))$ identifica-se igualmente com $\operatorname{Hom}_{\mathcal{O}_S}(\mathcal{E},\mathcal{A}(X))$ (em que $\mathcal{A}(X)$ é considerado como um \emph{$\mathcal{O}_S$-módulo}); por conseguinte, pode-se munir canonicamente esse conjunto de uma estrutura de \emph{módulo} sobre o anel $\operatorname{Hom}_S(X,S[T])$, e vê-se, como acima, que o par
+\[
+  \bigl(\operatorname{Hom}_S(X,S[T]),
+  \operatorname{Hom}_S(X,\mathbf{V}(\mathcal{E}))\bigr)
+\]
+é um funtor contravariante em $X$, com valores na categoria cujos objetos são os pares $(A,M)$ formados por um anel $A$ e um $A$-módulo $M$, sendo os morfismos os di-homomorfismos.
+
+Interpretaremos esses fatos dizendo que $S[T]$ é um \emph{$S$-esquema de anéis} e que $\mathbf{V}(\mathcal{E})$ é um \emph{$S$-esquema de módulos} sobre o $S$-esquema de anéis $S[T]$ (cf. Capítulo~0, \textsection8).
+\end{env}
+
+\begin{env}[1.7.14]
+\label{II.1.7.14-fr}
+Veremos que a estrutura de $S$-esquema de módulos definida sobre o $S$-esquema $\mathbf{V}(\mathcal{E})$ permite reconstruir o $\mathcal{O}_S$-módulo $\mathcal{E}$ a menos de isomorfismo único: para isso, mostraremos que $\mathcal{E}$ é canonicamente isomorfo a um $\mathcal{O}_S$-submódulo de $\mathbf{S}(\mathcal{E})=\mathcal{A}(\mathbf{V}(\mathcal{E}))$, definido por meio dessa estrutura.
+Com efeito, por \sref{II.1.7.4-fr}, o conjunto $\operatorname{Hom}_{\mathcal{O}_S}(\mathbf{S}(\mathcal{E}),
+\mathcal{A}(X))$ dos homomorfismos de \emph{$\mathcal{O}_S$-álgebras} identifica-se canonicamente com $\operatorname{Hom}_{\mathcal{O}_S}(\mathcal{E},\mathcal{A}(X))$, conjunto dos homomorfismos de \emph{$\mathcal{O}_S$-módulos}: se $h$ e $h'$ são dois elementos deste último conjunto, $s_i$ ($1\leq i\leq n$) são seções de $\mathcal{E}$ acima de um aberto $U\subset S$, e $t$ é uma seção de $\mathcal{A}(X)$ acima de $U$, tem-se, por definição,
+\[
+  (h+h')(s_1s_2\ldots s_n)
+  =\prod_{i=1}^n\bigl(h(s_i)+h'(s_i)\bigr)
+\]
+e
+\[
+  (t.h)(s_1s_2\ldots s_n)=t^n\prod_{i=1}^n h(s_i).
+\]
+
+Sendo assim, se $z$ é uma seção de $\mathbf{S}(\mathcal{E})$ acima de $U$, $h\to h(z)$ é uma aplicação de $\operatorname{Hom}_S(X,\mathbf{V}(\mathcal{E}))
+=\operatorname{Hom}_{\mathcal{O}_S}(\mathbf{S}(\mathcal{E}),
+\mathcal{A}(X))$ em $\Gamma(U,\mathcal{A}(X))$.
+Vamos
+\oldpage[II]{19}
+mostrar que $\mathcal{E}$ se identifica com o submódulo de $\mathbf{S}(\mathcal{E})$ tal que, \emph{para todo aberto $U\subset S$, toda seção $z$ desse $\mathcal{O}_S$-submódulo acima de $U$ e todo $S$-pré-esquema $X$, a aplicação $h\to h(z)$ de $\operatorname{Hom}_{\mathcal{O}_S|U}(\mathbf{S}(\mathcal{E})|U,
+\mathcal{A}(X)|U)$ em $\Gamma(U,\mathcal{A}(X))$ seja um homomorfismo de $\Gamma(U,\mathcal{A}(X))$-módulos}.
+
+É, com efeito, imediato que $\mathcal{E}$ possui essa propriedade; para demonstrar a recíproca, pode-se limitar a provar que, quando $S=\operatorname{Spec}(A)$ e $\mathcal{E}=\widetilde{M}$, uma seção $z$ de $\mathbf{S}(\mathcal{E})$ acima de $S$ que, para $U=S$, possui a propriedade enunciada acima é necessariamente uma seção de $\mathcal{E}$; tem-se então $z=\sum_{n=0}^{\infty}z_n$, em que $z_n\in\mathbf{S}_n(M)$, e trata-se de provar que $z_n=0$ para $n\ne1$.
+Ponhamos $B=\mathbf{S}(M)$ e tomemos para $X$ o pré-esquema $\operatorname{Spec}(B[T])$, em que $T$ é uma indeterminada.
+O conjunto $\operatorname{Hom}_{\mathcal{O}_S}(\mathbf{S}(\mathcal{E}),
+\mathcal{A}(X))$ identifica-se com o conjunto dos homomorfismos de anéis $h:B\to B[T]$ \sref[I]{I.1.3.13-fr}, e, segundo o que se viu acima, tem-se $(T.h)(z)=\sum_{n=0}^{\infty}T^nh(z_n)$; a hipótese sobre $z$ implica que $\sum_{n=0}^{\infty}T^nh(z_n)=T.\sum_{n=0}^{\infty}h(z_n)$ para todo homomorfismo $h$.
+Tomando, em particular, para $h$ a injeção canônica, obtém-se $\sum_{n=0}^{\infty}T^nz_n=T.\sum_{n=0}^{\infty}z_n$, o que acarreta de fato a conclusão $z_n=0$ para $n\ne1$.
+\end{env}
+
+\begin{proposition}[1.7.15]
+\label{II.1.7.15-fr}
+Seja $Y$ um pré-esquema cujo espaço subjacente é noetheriano, ou um esquema quase-compacto.
+Todo $Y$-esquema afim $X$ de tipo finito sobre $Y$ é $Y$-isomorfo a um $Y$-subesquema fechado de um $Y$-esquema da forma $\mathbf{V}(\mathcal{E})$, em que $\mathcal{E}$ é um $\mathcal{O}_Y$-módulo quase-coerente de tipo finito.
+\end{proposition}
+
+\begin{proof}
+Com efeito, a $\mathcal{O}_Y$-álgebra quase-coerente $\mathcal{A}(X)$ é de tipo finito \sref{II.1.3.7-fr}.
+As hipóteses feitas acarretam que $\mathcal{A}(X)$ é gerada por um $\mathcal{O}_Y$-submódulo quase-coerente de tipo finito $\mathcal{E}$ \sref[I]{I.9.6.5-fr}; por definição, isso acarreta que o homomorfismo canônico $\mathbf{S}(\mathcal{E})\to\mathcal{A}(X)$ que prolonga canonicamente a injeção $\mathcal{E}\to\mathcal{A}(X)$ é \emph{sobrejetivo}; a conclusão resulta, então, de \sref{II.1.4.10-fr}.
+\end{proof}
+

@@ -1,0 +1,1327 @@
+\section{Espectro homogêneo de um feixe de álgebras graduadas}
+\label{section:II.3-fr}
+
+\subsection{Espectro homogêneo de uma $\mathcal{O}_Y$-álgebra graduada quase-coerente}
+\label{subsection:II.3.1-fr}
+\label{II.3.1-fr}
+
+\begin{env}[3.1.1]
+\label{II.3.1.1-fr}
+Sejam $Y$ um pré-esquema, $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada e $\mathcal{M}$ um $\mathcal{S}$-módulo graduado.
+Se $\mathcal{S}$ é \emph{quase-coerente}, cada uma de suas componentes homogêneas $\mathcal{S}_n$ é um $\mathcal{O}_Y$-módulo \emph{quase-coerente}, por ser a imagem de $\mathcal{S}$ por um homomorfismo de $\mathcal{S}$ em si mesma (\sref[I]{I.1.3.8-fr} e \sref[I]{I.1.3.9-fr});
+do mesmo modo, se $\mathcal{M}$ é quase-coerente como $\mathcal{O}_Y$-módulo, suas componentes homogêneas $\mathcal{M}_n$ também o são, e reciprocamente.
+Se $d$ é um inteiro $>0$, designa-se por $\mathcal{S}^{(d)}$ a soma direta dos $\mathcal{O}_Y$-módulos $\mathcal{S}_{nd}$ ($n\in\mathbf{Z}$), que é quase-coerente se $\mathcal{S}$ o for \sref[I]{I.1.3.9-fr};
+para todo inteiro $k$ tal que $0\leq k\leq d-1$, designa-se por $\mathcal{M}^{(d,k)}$ (ou $\mathcal{M}^{(d)}$, para $k=0$) a soma direta dos $\mathcal{M}_{nd+k}$ ($n\in\mathbf{Z}$), que é um $\mathcal{S}^{(d)}$-módulo graduado, quase-coerente quando $\mathcal{S}$ e $\mathcal{M}$ são quase-coerentes \sref[I]{I.9.6.1-fr}.
+Denota-se por $\mathcal{M}(n)$ o $\mathcal{S}$-módulo graduado tal que $(\mathcal{M}(n))_k=\mathcal{M}_{\boldsymbol{n}+k}$ para todo $k\in\mathbf{Z}$;
+se $\mathcal{S}$ e $\mathcal{M}$ são quase-coerentes, $\mathcal{M}(n)$ é um $\mathcal{S}$-módulo graduado quase-coerente \sref[I]{I.9.6.1-fr}.
+
+Diremos que $\mathcal{M}$ é um $\mathcal{S}$-módulo graduado \emph{de tipo finito} (resp. que admite uma \emph{apresentação finita}) se, para todo $y\in Y$, existem uma vizinhança aberta $U$ de $y$ e inteiros $n_i$ (resp. inteiros $m_i$ e $n_j$) tais que haja um homomorfismo sobrejetivo de grau~$0$, \[
+  \bigoplus_{i=1}^r(\mathcal{S}(n_i)|U)\longrightarrow\mathcal{M}|U
+\] (resp. tais que $\mathcal{M}|U$ seja isomorfo ao conúcleo de um homomorfismo de grau~$0$, \[
+  \bigoplus_{i=1}^r(\mathcal{S}(m_i)|U)
+  \longrightarrow\bigoplus_{j=1}^s(\mathcal{S}(n_j)|U)).
+\]).
+
+Seja $U$ um aberto afim de $Y$, e seja $A=\Gamma(U,\mathcal{O}_Y)$ seu anel;
+por hipótese, a $(\mathcal{O}_Y|U)$-álgebra graduada $\mathcal{S}|U$ é isomorfa a $\widetilde{S}$, onde $S=\Gamma(U,\mathcal{S})$ é uma $A$-álgebra
+\oldpage[II]{50}
+graduada \sref[I]{I.1.4.3-fr};
+ponhamos $X_U=\operatorname{Proj}(\Gamma(U,\mathcal{S}))$.
+Seja $U'\subset U$ um segundo aberto afim de $Y$, de anel $A'$, e seja $j:U'\to U$ a injeção canônica, que corresponde ao homomorfismo de restrição $A\to A'$;
+tem-se $\mathcal{S}|U'=j^*(\mathcal{S}|U)$ e, por conseguinte, $S'=\Gamma(U',\mathcal{S})$ identifica-se canonicamente com $S\otimes_A A'$ \sref[I]{I.1.6.4-fr}.
+Conclui-se de \sref{II.2.8.10-fr} que $X_{U'}$ se identifica canonicamente com $X_U\times_U U'$ e, portanto, também com $f_U^{-1}(U')$, onde $f_U$ denota o morfismo estrutural $X_U\to U$ \sref[I]{I.4.4.1-fr}.
+Denotaremos por $\sigma_{U',U}$ o isomorfismo canônico $f_U^{-1}(U')\xrightarrow{\sim}X_{U'}$ assim definido, e por $\rho_{U',U}$ a imersão aberta $X_{U'}\to X_U$ obtida compondo $\sigma_{U',U}^{-1}$ com a injeção canônica $f_U^{-1}(U')\to X_U$.
+É imediato que, se $U''\subset U'$ é um terceiro aberto afim de $Y$, então $\rho_{U'',U}=\rho_{U'',U'}\circ\rho_{U',U}$.
+\end{env}
+
+\begin{proposition}[3.1.2]
+\label{II.3.1.2-fr}
+Seja $Y$ um pré-esquema.
+Para toda $\mathcal{O}_Y$-álgebra graduada quase-coerente em graus positivos $\mathcal{S}$, existe um pré-esquema $X$ sobre $Y$, único a menos de $Y$-isomorfismo, que possui a seguinte propriedade:
+se $f$ é o morfismo estrutural $X\to Y$, então, para todo aberto afim $U$ de $Y$, existe um isomorfismo $\eta_U$ do pré-esquema induzido $f^{-1}(U)$ sobre $X_U=\operatorname{Proj}(\Gamma(U,\mathcal{S}))$ tal que, se $V$ é um segundo aberto afim de $Y$ contido em $U$, o diagrama
+\[
+\label{II.3.1.2.1-fr}
+  \xymatrix{
+    f^{-1}(V)\ar[r]^{\overset{\eta_V}{\sim}}\ar[d]
+    & X_V\ar[d]^{\rho_{V,U}}\\
+    f^{-1}(U)\ar[r]^{\sim}_{\eta_U}
+    & X_U
+  }
+\tag{3.1.2.1}
+\]
+é comutativo.
+\end{proposition}
+
+\begin{proof}
+Para dois abertos afins $U$ e $V$ de $Y$, seja $X_{U,V}$ o pré-esquema induzido sobre $f_U^{-1}(U\cap V)$ por $X_U$;
+vamos definir um $Y$-isomorfismo $\theta_{U,V}:X_{V,U}\xrightarrow{\sim}X_{U,V}$.
+Para isso, consideremos um aberto afim $W\subset U\cap V$:
+compondo os isomorfismos
+\[
+  f_U^{-1}(W)\xrightarrow{\sigma_{W,U}}X_W
+  \xrightarrow{\sigma_{W,V}^{-1}}f_V^{-1}(W),
+\]
+obtém-se um isomorfismo $\tau_W$, e verifica-se imediatamente que, se $W'\subset W$ é um aberto afim, então $\tau_{W'}$ é a restrição a $f_U^{-1}(W')$ de $\tau_W$;
+os $\tau_W$ são, portanto, as restrições de um $Y$-isomorfismo $\theta_{V,U}$.
+Além disso, se $U$, $V$ e $W$ são três abertos afins de $Y$, e se $\theta'_{U,V}$, $\theta'_{V,W}$ e $\theta'_{U,W}$ são, respectivamente, as restrições de $\theta_{U,V}$, $\theta_{V,W}$ e $\theta_{U,W}$ às imagens inversas de $U\cap V\cap W$ em $X_V$, $X_W$ e $X_W$, resulta das definições anteriores que $\theta'_{U,V}\circ\theta'_{V,W}=\theta'_{U,W}$.
+A existência de um $X$ que satisfaça as propriedades enunciadas resulta, portanto, de \sref[I]{I.2.3.1-fr};
+sua unicidade a menos de $Y$-isomorfismo é trivial, levando-se em conta \sref{II.3.1.2.1-fr}.
+\end{proof}
+
+\begin{env}[3.1.3]
+\label{II.3.1.3-fr}
+Diremos que o pré-esquema $X$ definido em \sref{II.3.1.2-fr} é o \emph{espectro homogêneo} da $\mathcal{O}_Y$-álgebra graduada quase-coerente $\mathcal{S}$, e o denotaremos por $\operatorname{Proj}(\mathcal{S})$.
+É imediato que $\operatorname{Proj}(\mathcal{S})$ é \emph{separado sobre $Y$} (\sref{II.2.4.2-fr} e \sref[I]{I.5.5.5-fr});
+se $\mathcal{S}$ é uma $\mathcal{O}_Y$-álgebra \emph{de tipo finito} \sref[I]{I.9.6.2-fr}, então $\operatorname{Proj}(\mathcal{S})$ é \emph{de tipo finito} sobre $Y$ (\sref{II.2.7.1-fr}[(ii)] e \sref[I]{I.6.3.1-fr}).
+
+Se $f$ é o morfismo estrutural $X\to Y$, é imediato que, para todo pré-esquema induzido por $Y$ sobre um aberto $U$ de $Y$, $f^{-1}(U)$ se identifica com o espectro homogêneo $\operatorname{Proj}(\mathcal{S}|U)$.
+\end{env}
+
+\begin{proposition}[3.1.4]
+\label{II.3.1.4-fr}
+Seja $f\in\Gamma(Y,\mathcal{S}_d)$, com $d>0$.
+Existe uma parte aberta $X_f$ do espaço subjacente a $X=\operatorname{Proj}(\mathcal{S})$ que possui a seguinte propriedade:
+para todo aberto afim $U$ de $Y$,
+\oldpage[II]{51}
+tem-se $X_f\cap\varphi^{-1}(U)=D_+(f|U)$ em $\varphi^{-1}(U)$, identificado com $X_U=\operatorname{Proj}(\Gamma(U,\mathcal{S}))$, onde $\varphi$ denota o morfismo estrutural $X\to Y$.
+Além disso, o pré-esquema induzido sobre $X_f$ é afim sobre $Y$ e é canonicamente isomorfo a $\operatorname{Spec}(\mathcal{S}^{(d)}/(f-1)\mathcal{S}^{(d)})$ \sref{II.1.3.1-fr}.
+\end{proposition}
+
+\begin{proof}
+Tem-se $f|U\in\Gamma(U,\mathcal{S}_d)=(\Gamma(U,\mathcal{S}))_d$.
+Se $U$ e $U'$ são dois abertos afins de $Y$ tais que $U'\subset U$, então $f|U'$ é a imagem de $f|U$ pelo homomorfismo de restrição
+\[
+  \Gamma(U,\mathcal{S})\longrightarrow\Gamma(U',\mathcal{S}),
+\]
+portanto, $D_+(f|U')$ é igual (com as notações de \sref{II.3.1.1-fr}) ao pré-esquema induzido sobre a imagem inversa $\rho_{U',U}^{-1}(D_+(f|U))$ em $X_{U'}$ \sref{II.2.8.1-fr};
+daí a primeira afirmação.
+Além disso, o pré-esquema induzido sobre $D_+(f|U)$ por $X_U$ identifica-se canonicamente com $\operatorname{Spec}((\Gamma(U,\mathcal{S}))_{f|U})$, e essas identificações são compatíveis com os homomorfismos de restrição \sref{II.2.8.1-fr};
+a segunda afirmação resulta então de \sref{II.2.2.5-fr} e da comutatividade do diagrama \sref{II.2.8.2.1-fr}.
+\end{proof}
+
+Diz-se também que $X_f$ (como aberto no espaço subjacente $X$) é o conjunto dos $x\in X$ nos quais $f$ \emph{não se anula}.
+
+\begin{corollary}[3.1.5]
+\label{II.3.1.5-fr}
+Se $f\in\Gamma(Y,\mathcal{S}_d)$ e $g\in\Gamma(Y,\mathcal{S}_e)$, então
+\[
+\label{II.3.1.5.1-fr}
+  X_{fg}=X_f\cap X_g.
+\tag{3.1.5.1}
+\]
+\end{corollary}
+
+\begin{proof}
+Basta considerar a interseção dos dois membros com um conjunto $\varphi^{-1}(U)$, onde $U$ é um aberto afim de $Y$, e aplicar a fórmula \sref{II.2.3.3.2-fr}.
+\end{proof}
+
+\begin{corollary}[3.1.6]
+\label{II.3.1.6-fr}
+Seja $(f_\alpha)$ uma família de seções de $\mathcal{S}$ sobre $Y$ tal que $f_\alpha\in\Gamma(Y,\mathcal{S}_{d_\alpha})$;
+se o feixe de ideais de $\mathcal{S}$ gerado por essa família \sref[0]{0.5.1.1-fr} contém todos os $\mathcal{S}_n$ a partir de certo índice, então o espaço subjacente $X$ é a união dos $X_{f_\alpha}$.
+\end{corollary}
+
+\begin{proof}
+Para todo aberto afim $U$ de $Y$, $\varphi^{-1}(U)$ é a união dos $X_{f_\alpha}\cap\varphi^{-1}(U)$ \sref{II.2.3.14-fr}.
+\end{proof}
+
+\begin{corollary}[3.1.7]
+\label{II.3.1.7-fr}
+Seja $\mathcal{A}$ uma $\mathcal{O}_Y$-álgebra quase-coerente;
+ponhamos
+\[
+  \mathcal{S}=\mathcal{A}[T]
+  =\mathcal{A}\otimes_{\mathbf{Z}}\mathbf{Z}[T]
+\]
+onde $T$ é uma indeterminada (sendo $\mathbf{Z}$ e $\mathbf{Z}[T]$ considerados como feixes simples sobre $Y$).
+Então $X=\operatorname{Proj}(\mathcal{S})$ identifica-se canonicamente com $\operatorname{Spec}(\mathcal{A})$.
+Em particular, $\operatorname{Proj}(\mathcal{O}_Y[T])$ identifica-se com $Y$.
+\end{corollary}
+
+\begin{proof}
+Aplicando \sref{II.3.1.6-fr} à única seção $f\in\Gamma(Y,\mathcal{S})$ que é igual a $T$ em cada ponto de $Y$, vê-se que $X_f=X$.
+Além disso, aqui se tem $d=1$, e $\mathcal{S}^{(1)}/(f-1)\mathcal{S}^{(1)}
+=\mathcal{S}/(f-1)\mathcal{S}$ é canonicamente isomorfa a $\mathcal{A}$, donde resulta o corolário \sref{II.1.2.2-fr}.
+\end{proof}
+
+Seja $g\in\Gamma(Y,\mathcal{O}_Y)$;
+se se tomar $\mathcal{S}=\mathcal{O}_Y[T]$, então $g\in\Gamma(Y,\mathcal{S}_0)$;
+seja
+\[
+  h=gT\in\Gamma(Y,\mathcal{S}_1).
+\]
+Se $X=\operatorname{Proj}(\mathcal{S})$, a identificação canônica definida em \sref{II.3.1.7-fr} identifica $X_h$ com o aberto $Y_g$ de $Y$ (no sentido de \sref[0]{0.5.5.2-fr}):
+com efeito, pode-se restringir ao caso em que $Y=\operatorname{Spec}(A)$ é afim, e tudo se reduz então (levando-se em conta \sref{II.2.2.5-fr}) ao fato de que o anel de frações $A_g$ se identifica canonicamente com $A[T]/(gT-1)A[T]$ \sref[0]{0.1.2.3-fr}.
+
+\begin{proposition}[3.1.8]
+\label{II.3.1.8-fr}
+Seja $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente em graus positivos.
+Então:
+\begin{enumerate}
+  \item[(i)] Para todo $d>0$, existe um $Y$-isomorfismo canônico de $\operatorname{Proj}(\mathcal{S})$ sobre $\operatorname{Proj}(\mathcal{S}^{(d)})$.
+\oldpage[II]{52}
+  \item[(ii)] Seja $\mathcal{S}'$ a $\mathcal{O}_Y$-álgebra graduada que é a soma direta de $\mathcal{O}_Y$ e dos $\mathcal{S}_n$ ($n\geq0$);
+    então $\operatorname{Proj}(\mathcal{S}')$ e $\operatorname{Proj}(\mathcal{S})$ são canonicamente $Y$-isomorfos.
+  \item[(iii)] Seja $\mathcal{L}$ um $\mathcal{O}_Y$-módulo invertível \sref[0]{0.5.4.1-fr}, e seja $\mathcal{S}_{(\mathcal{L})}$ a $\mathcal{O}_Y$-álgebra graduada que é a soma direta dos $\mathcal{S}_d\otimes\mathcal{L}^{\otimes d}$ ($d\geq0$);
+    então $\operatorname{Proj}(\mathcal{S})$ e $\operatorname{Proj}(\mathcal{S}_{(\mathcal{L})})$ são canonicamente $Y$-isomorfos.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Em cada um dos três casos, basta definir o isomorfismo localmente sobre $Y$, pois a verificação das compatibilidades com as operações de restrição de um aberto a um aberto menor é trivial.
+Pode-se, portanto, supor que $Y$ é afim, e então (i) resulta de \sref{II.2.4.7-fr}[(i)] e (ii), de \sref{II.2.4.8-fr}.
+Quanto a (iii), se se supuser, além disso, que $\mathcal{L}$ é isomorfo a $\mathcal{O}_Y$ (o que é permitido, pois a questão é local sobre $Y$), o isomorfismo entre $\operatorname{Proj}(\mathcal{S})$ e $\operatorname{Proj}(\mathcal{S}_{(\mathcal{L})})$ é evidente;
+para definir um isomorfismo \emph{canônico}, sejam $Y=\operatorname{Spec}(A)$ e $\mathcal{S}=\widetilde{S}$, onde $S$ é uma $A$-álgebra graduada, e seja $c$ um gerador do $A$-módulo livre $L$ tal que $\mathcal{L}=\widetilde{L}$;
+então, para todo $n>0$, $x_n\to x_n\otimes c^{\otimes n}$ é um $A$-isomorfismo de $S_n$ sobre $S_n\otimes L^{\otimes n}$, e esses $A$-isomorfismos definem um $A$-isomorfismo de álgebras graduadas $\varphi_c:S\to S_{(L)}
+=\bigoplus_{n\geq0}S_n\otimes L^{\otimes n}$.
+Seja então $f\in S_+$ homogêneo de grau $d$;
+para todo $x\in S_{nd}$, tem-se
+$(x\otimes c^{nd})/(f\otimes c^d)^n
+=(x\otimes(\varepsilon c)^{nd})/(f\otimes(\varepsilon c)^d)^n$
+para todo elemento invertível $\varepsilon\in A$, o que mostra que o isomorfismo $S_{(f)}\to(S_{(L)})_{(f\otimes c^d)}$ deduzido de $\varphi_c$ é \emph{independente} do gerador $c$ considerado de $L$, e assim conclui a demonstração.
+\end{proof}
+
+\begin{env}[3.1.9]
+\label{II.3.1.9-fr}
+Recordemos (\sref[0]{0.4.1.3-fr} e \sref[I]{I.1.3.14-fr}) que, para que a $\mathcal{O}_Y$-álgebra graduada quase-coerente $\mathcal{S}$ seja \emph{gerada pelo $\mathcal{O}_Y$-módulo $\mathcal{S}_1$}, é necessário e suficiente que exista uma cobertura $(U_\alpha)$ de $Y$ por abertos afins tais que a álgebra graduada $\Gamma(U_\alpha,\mathcal{S})$ sobre $\Gamma(U_\alpha,\mathcal{S}_0)$ seja gerada pelo conjunto $\Gamma(U_\alpha,\mathcal{S}_1)$ de seus elementos homogêneos de grau $1$.
+Para todo aberto $V$ de $Y$, $\mathcal{S}|V$ é então gerada pelo $(\mathcal{O}_Y|V)$-módulo $\mathcal{S}_1|V$.
+\end{env}
+
+\begin{proposition}[3.1.10]
+\label{II.3.1.10-fr}
+Suponhamos que exista uma cobertura aberta afim finita $(U_i)$ de $Y$ tal que cada álgebra graduada $\Gamma(U_i,\mathcal{S})$ seja de tipo finito sobre $\Gamma(U_i,\mathcal{O}_Y)$.
+Então existe $d>0$ tal que $\mathcal{S}^{(d)}$ é gerada por $\mathcal{S}_d$, sendo $\mathcal{S}_d$ um $\mathcal{O}_Y$-módulo de tipo finito.
+\end{proposition}
+
+\begin{proof}
+Com efeito, resulta de \sref{II.2.1.6-fr}[(v)] que, para cada $i$, existe um inteiro $m_i$ tal que $\Gamma(U_i,\mathcal{S}_{nm_i})=(\Gamma(U_i,\mathcal{S}_{m_i}))^n$ para todo $n>0$;
+basta tomar para $d$ um múltiplo comum de todos os $m_i$, levando-se em conta \sref{II.2.1.6-fr}[(i)].
+\end{proof}
+
+\begin{corollary}[3.1.11]
+\label{II.3.1.11-fr}
+Sob as hipóteses de \sref{II.3.1.10-fr}, $\operatorname{Proj}(\mathcal{S})$ é $Y$-isomorfo a um espectro homogêneo $\operatorname{Proj}(\mathcal{S}')$, onde $\mathcal{S}'$ é uma $\mathcal{O}_Y$-álgebra graduada gerada por $\mathcal{S}'_1$, sendo $\mathcal{S}'_1$ um $\mathcal{O}_Y$-módulo de tipo finito.
+\end{corollary}
+
+\begin{proof}
+Basta tomar $\mathcal{S}'=\mathcal{S}^{(d)}$, onde $d$ satisfaz a propriedade de \sref{II.3.1.10-fr}, e aplicar \sref{II.3.1.8-fr}[(i)].
+\end{proof}
+
+\begin{env}[3.1.12]
+\label{II.3.1.12-fr}
+Se $\mathcal{S}$ é uma $\mathcal{O}_Y$-álgebra graduada quase-coerente em graus positivos, sabe-se, por \sref[I]{I.5.1.1-fr}, que seu \emph{nilradical} $\mathcal{N}$ é um $\mathcal{O}_Y$-módulo quase-coerente;
+diremos que $\mathcal{N}_+=\mathcal{N}\cap\mathcal{S}_+$ é o \emph{nilradical de $\mathcal{S}_+$};
+trata-se de um $\mathcal{S}_0$-módulo graduado quase-coerente, pois pode-se reduzir imediatamente ao caso em que $Y$ é afim, e a afirmação resulta então de \sref{II.2.1.10-fr}.
+Para todo $y\in Y$, $(\mathcal{N}_+)_y$ é, portanto, o nilradical de $(\mathcal{S}_+)_y=(\mathcal{S}_y)_+$ \sref[I]{I.5.1.1-fr}.
+Diz-se que a $\mathcal{O}_Y$-álgebra graduada $\mathcal{S}$ é \emph{essencialmente reduzida} se $\mathcal{N}_+=0$, o que equivale
+\oldpage[II]{53}
+a dizer que $\mathcal{S}_y$ é uma $\mathcal{O}_y$-álgebra graduada essencialmente reduzida para todo $y\in Y$.
+Para toda $\mathcal{O}_Y$-álgebra graduada $\mathcal{S}$, $\mathcal{S}/\mathcal{N}_+$ é essencialmente reduzida.
+
+Diremos que $\mathcal{S}$ é \emph{íntegra} se $\mathcal{S}_y$ é um
+anel íntegro para todo $y\in Y$ e se, além disso,
+$(\mathcal{S}_y)_+=(\mathcal{S}_+)_y\neq0$ para todo $y\in Y$.
+\end{env}
+
+\begin{proposition}[3.1.13]
+\label{II.3.1.13-fr}
+Seja $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada em graus positivos.
+Se $X=\operatorname{Proj}(\mathcal{S})$, então o $Y$-esquema $X_{\mathrm{red}}$ é canonicamente isomorfo a $\operatorname{Proj}(\mathcal{S}/\mathcal{N}_+)$;
+em particular, se $\mathcal{S}$ é essencialmente reduzida, então $X$ é reduzido.
+\end{proposition}
+
+\begin{proof}
+O fato de $X'=\operatorname{Proj}(\mathcal{S}/\mathcal{N}_+)$ ser reduzido resulta imediatamente de \sref{II.2.4.4-fr}[(i)], pois essa propriedade é local;
+além disso, para todo aberto afim $U\subset Y$, ${\varphi'}^{-1}(U)$ é igual a $(\varphi^{-1}(U))_{\mathrm{red}}$ (onde $\varphi$ e $\varphi'$ denotam, respectivamente, os morfismos estruturais $X\to Y$ e $X'\to Y$);
+verifica-se imediatamente que os $U$-morfismos canônicos ${\varphi'}^{-1}(U)\to\varphi^{-1}(U)$ são compatíveis com as operações de restrição e definem, portanto, uma imersão fechada $X'\to X$ que é um homeomorfismo dos espaços subjacentes;
+daí a conclusão \sref[I]{I.5.1.2-fr}.
+\end{proof}
+
+\begin{proposition}[3.1.14]
+\label{II.3.1.14-fr}
+Sejam $Y$ um pré-esquema íntegro e $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente tal que $\mathcal{S}_0=\mathcal{O}_Y$.
+\begin{enumerate}
+  \item[(i)] Se $\mathcal{S}$ é íntegra \sref{II.3.1.12-fr}, então $X=\operatorname{Proj}(\mathcal{S})$ é íntegro, e o morfismo estrutural $\varphi:X\to Y$ é dominante.
+  \item[(ii)] Suponhamos, além disso, que $\mathcal{S}$ seja essencialmente reduzida.
+    Então, reciprocamente, se $X$ é íntegro e $\varphi$ é dominante, $\mathcal{S}$ é íntegra.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\medskip\noindent
+\begin{enumerate}
+  \item[(i)] Se $(U_\alpha)$ é uma base de $Y$ formada por abertos afins não vazios, basta demonstrar a proposição quando se substitui $Y$ por um dos $U_\alpha$ e $\mathcal{S}$ por $\mathcal{S}|U_\alpha$:
+    com efeito, por um lado, resultará que os espaços subjacentes $\varphi^{-1}(U_\alpha)$ são abertos irredutíveis (e, portanto, não vazios) de $X$ tais que $\varphi^{-1}(U_\alpha)\cap\varphi^{-1}(U_\beta)\neq\varnothing$ para todo par de índices (pois $U_\alpha\cap U_\beta$ contém algum $U_\gamma$), de modo que $X$ é irredutível \sref[0]{0.2.1.4-fr};
+    por outro lado, $X$ será reduzido, pois essa propriedade é local, e portanto $X$ será íntegro, com $\varphi(X)$ denso em $Y$.
+
+    Suponhamos, então, que $Y=\operatorname{Spec}(A)$, onde $A$ é íntegro \sref[I]{I.5.1.4-fr}, e que $\mathcal{S}=\widetilde{S}$, onde $S$ é uma $A$-álgebra graduada;
+    a hipótese é que, para todo $y\in Y$, $\widetilde{S}_y=S_y$ é um anel graduado íntegro tal que $(S_y)_+\neq0$.
+    Basta provar que $S$ é um anel \emph{íntegro}, pois então se terá $S_+\neq0$ e poder-se-á aplicar \sref{II.2.4.4-fr}[(ii)].
+    Sejam $f$, $g$ dois elementos $\neq0$ de $S$, e suponhamos que $fg=0$;
+    para todo $y\in Y$, ter-se-á então $(f/1)(g/1)=0$ em $S_y$ e, portanto, por hipótese, $f/1=0$ ou $g/1=0$.
+    Suponhamos, por exemplo, que $f/1=0$ em $S_y$;
+    isso significa que existe $a\in A$ tal que $a\notin\mathfrak{j}_y$ e $af=0$;
+    tem-se então, para \emph{todo} $z\in Y$, $(a/1)(f/1)=0$ no anel \emph{íntegro} $S_z$ e, como $a/1\neq0$ (pois $A$ é íntegro), $f/1=0$, o que implica $f=0$.
+  \item[(ii)] Como a questão é local sobre $Y$, pode-se supor novamente que $Y=\operatorname{Spec}(A)$, com $A$ íntegro, e que $\mathcal{S}=\widetilde{S}$.
+    Por hipótese, para todo $y\in Y$, $(S_y)_+$ não contém nenhum elemento nilpotente $\neq0$, e o mesmo vale para $(S_0)_y=A_y$ por hipótese;
+    logo, $S_y$ é um anel reduzido para todo $y\in Y$, e conclui-se, antes de tudo, que o próprio $S$ é reduzido \sref[I]{I.5.1.1-fr}.
+    A hipótese de que $X$ é íntegro implica, por outro lado, que $S$ é essencialmente íntegro \sref{II.2.4.4-fr}[(ii)], e tudo se reduz então a demonstrar que o anulador $\mathfrak{J}$ de $S_+$ em $A=S_0$ se reduz
+\oldpage[II]{54}
+a $0$ \sref{II.2.1.11-fr}.
+Se não fosse assim, ter-se-ia $(S_h)_+=0$ para algum $h\neq0$ em $\mathfrak{J}$ e, portanto, por \sref{II.3.1.1-fr}, $\varphi^{-1}(D(h))=\varnothing$, e $\varphi(X)$ não seria denso em $Y$, contrariamente à hipótese (pois $D(h)\neq\varnothing$, já que $h$ não é nilpotente).
+\end{enumerate}
+\end{proof}
+
+\subsection{Feixe sobre $\operatorname{Proj}(\mathcal{S})$ associado a um $\mathcal{S}$-módulo graduado}
+\label{subsection:II.3.2-fr}
+
+\begin{env}[3.2.1]
+\label{II.3.2.1-fr}
+Sejam $Y$ um pré-esquema, $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente em graus positivos e $\mathcal{M}$ um $\mathcal{S}$-módulo graduado quase-coerente (sobre $(Y,\mathcal{O}_Y)$ ou, o que é equivalente \sref[I]{I.9.6.1-fr}, sobre o espaço anelado $(Y,\mathcal{S})$).
+Com as notações de \sref{II.3.1.1-fr}, denotaremos por $\widetilde{\mathcal{M}}_U$ o $\mathcal{O}_{X_U}$-módulo quase-coerente $(\Gamma(U,\mathcal{M}))\supertilde$;
+para $U'\subset U$, $\Gamma(U',\mathcal{M})$ identifica-se canonicamente com $\Gamma(U,\mathcal{M})\otimes_A A'$ \sref[I]{I.1.6.4-fr};
+portanto, tem-se $\widetilde{\mathcal{M}}_{U'}
+=\rho_{U',U}^*(\widetilde{\mathcal{M}}_U)$ \sref{II.2.8.11-fr}.
+\end{env}
+
+\begin{proposition}[3.2.2]
+\label{II.3.2.2-fr}
+Existe sobre $\operatorname{Proj}(\mathcal{S})=X$ um único $\mathcal{O}_X$-módulo quase-coerente $\widetilde{\mathcal{M}}$ tal que, para todo aberto afim $U$ de $Y$, tem-se $\eta_U^*((\Gamma(U,\mathcal{M}))\supertilde)
+=\widetilde{\mathcal{M}}|f^{-1}(U)$ (onde $\eta_U$ denota o isomorfismo $f^{-1}(U)\xrightarrow{\sim}\operatorname{Proj}(\Gamma(U,\mathcal{S}))$), sendo $f$ o morfismo estrutural $X\to Y$.
+\end{proposition}
+
+\begin{proof}
+Como $\rho_{U',U}$ se identifica com o morfismo de injeção $f^{-1}(U')\to f^{-1}(U)$ \sref{II.3.1.2.1-fr}, a proposição resulta imediatamente da relação $\widetilde{\mathcal{M}}_{U'}=\rho_{U',U}^*(\widetilde{\mathcal{M}}_U)$ e do princípio de colagem dos feixes \sref[0]{0.3.3.1-fr}.
+\end{proof}
+
+Diz-se que $\widetilde{\mathcal{M}}$ é o $\mathcal{O}_X$-módulo associado ao $\mathcal{S}$-módulo graduado quase-coerente $\mathcal{M}$.
+
+\begin{proposition}[3.2.3]
+\label{II.3.2.3-fr}
+Seja $\mathcal{M}$ um $\mathcal{S}$-módulo graduado quase-coerente, e seja $f\in\Gamma(Y,\mathcal{S}_d)$ ($d>0$).
+Se $\xi_f$ é o isomorfismo canônico de $X_f$ sobre o $Y$-pré-esquema $Z_f=\operatorname{Spec}(\mathcal{S}^{(d)}/(f-1)\mathcal{S}^{(d)})$ \sref{II.3.1.4-fr}, então $(\xi_f)_*(\widetilde{\mathcal{M}}|X_f)$ é o $\mathcal{O}_{Z_f}$-módulo $(\mathcal{M}^{(l)}/(f-1)\mathcal{M}^{(d)})\supertilde$ \sref{II.1.4.3-fr}.
+\end{proposition}
+
+\begin{proof}
+Como a questão é local sobre $Y$, fica-se imediatamente reduzido a \sref{II.2.2.5-fr}, levando-se em conta a comutatividade do diagrama \sref{II.2.8.12.1-fr}.
+\end{proof}
+
+\begin{proposition}[3.2.4]
+\label{II.3.2.4-fr}
+O $\mathcal{O}_X$-Módulo $\widetilde{\mathcal{M}}$ é um funtor covariante aditivo exato em $\mathcal{M}$ da categoria dos $\mathcal{S}$-módulos graduados quase-coerentes para a categoria dos $\mathcal{O}_X$-módulos quase-coerentes, e comuta com os limites indutivos e as somas diretas.
+\end{proposition}
+
+\begin{proof}
+Como a questão é local sobre $Y$, ela se reduz a \sref[I]{I.1.3.11-fr}, \sref[I]{I.1.3.9-fr} e \sref{II.2.5.4-fr}.
+\end{proof}
+
+Em particular, se $\mathcal{N}$ é um sub-$\mathcal{S}$-módulo graduado quase-coerente de $\mathcal{M}$, então $\widetilde{\mathcal{N}}$ identifica-se canonicamente com um sub-$\mathcal{O}_X$-módulo quase-coerente de $\widetilde{\mathcal{M}}$;
+mais particularmente, para todo feixe graduado quase-coerente $\mathcal{J}$ de ideais de $\mathcal{S}$, $\widetilde{\mathcal{J}}$ é um feixe quase-coerente de ideais de $\mathcal{O}_X$.
+
+Se $\mathcal{M}$ é um $\mathcal{S}$-módulo graduado quase-coerente e $\mathcal{I}$ é um feixe quase-coerente de ideais de $\mathcal{O}_Y$, então $\mathcal{I}\mathcal{M}$ é um sub-$\mathcal{S}$-módulo graduado quase-coerente de $\mathcal{M}$, e tem-se
+\[
+\label{II.3.2.4.1-fr}
+  (\mathcal{I}\mathcal{M})\supertilde
+  =\mathcal{I}.\widetilde{\mathcal{M}}
+\tag{3.2.4.1}
+\]
+(onde o segundo membro tem o sentido definido em \sref[0]{0.4.3.5-fr}).
+Basta, com efeito, verificar essa fórmula quando $Y=\operatorname{Spec}(A)$ é afim, $\mathcal{S}=\widetilde{S}$, onde $S$ é uma $A$-álgebra graduada, e $\mathcal{M}=\widetilde{M}$,
+\oldpage[II]{55}
+onde $M$ é um $S$-módulo graduado, e $\mathcal{I}=\widetilde{\mathfrak{J}}$, onde $\mathfrak{J}$ é um ideal de $A$.
+Para todo elemento homogêneo $f$ de $S_+$, a restrição a $D_+(f)=\operatorname{Spec}(S_{(f)})$ do primeiro membro de \sref{II.3.2.4.1-fr} está associada a $(\mathfrak{J}M)_{(f)}=\mathfrak{J}.M_{(f)}$, e o mesmo se dá com a restrição do segundo membro, em virtude de \sref[I]{I.1.3.13-fr} e \sref[I]{I.1.6.9-fr}.
+
+\begin{proposition}[3.2.5]
+\label{II.3.2.5-fr}
+Seja $f\in\Gamma(Y,\mathcal{S}_d)$ ($d>0$).
+Sobre o aberto $X_f$, o $(\mathcal{O}_X|X_f)$-módulo $(\mathcal{S}(nd))\supertilde|X_f$ é canonicamente isomorfo a $\mathcal{O}_X|X_f$ para todo $n\in\mathrm{Z}$.
+Em particular, se a $\mathcal{O}_Y$-álgebra $\mathcal{S}$ é gerada por $\mathcal{S}_1$ \sref{II.3.1.9-fr}, os $\mathcal{O}_X$-módulos $(\mathcal{S}(n))\supertilde$ são invertíveis para todo $n\in\mathbf{Z}$.
+\end{proposition}
+
+\begin{proof}
+Com efeito, para todo aberto afim $U$ de $Y$, definiu-se em \sref{II.2.5.7-fr} um isomorfismo canônico de $(\mathcal{S}(nd))\supertilde|(X_f\cap\varphi^{-1}(U))$ sobre $\mathcal{O}_X|(X_f\cap\varphi^{-1}(U))$, levando em conta \sref{II.3.1.4-fr} (onde $\varphi$ é o morfismo estrutural $X\to Y$);
+é imediato verificar que esses isomorfismos são compatíveis com a restrição de $U$ a um aberto afim $U'\subset U$, donde a primeira afirmação.
+Para estabelecer a segunda, basta observar que, se $\mathcal{S}$ é gerada por $\mathcal{S}_1$, existe uma cobertura $(U_\alpha)$ de $Y$ por abertos afins tais que $\Gamma(U_\alpha,\mathcal{S})$ seja gerada por $\Gamma(U_\alpha,\mathcal{S})_1=\Gamma(U_\alpha,\mathcal{S}_1)$;
+fica-se então reduzido a aplicar o resultado de \sref{II.2.5.9-fr}, pois a propriedade de ser invertível é local.
+\end{proof}
+
+Põe-se ainda, para todo $n\in\mathbf{Z}$,
+\[
+\label{II.3.2.5.1-fr}
+  \mathcal{O}_X(n)=(\mathcal{S}(n))\supertilde
+\tag{3.2.5.1}
+\]
+e, para todo $\mathcal{O}_X$-módulo $\mathcal{F}$,
+\[
+\label{II.3.2.5.2-fr}
+  \mathcal{F}(n)=\mathcal{F}\otimes_{\mathcal{O}_X}\mathcal{O}_X(n).
+\tag{3.2.5.2}
+\]
+
+Resulta imediatamente dessas definições que, para todo aberto $U$ de $Y$, se tem
+\[
+  ((\mathcal{S}|U)(n))\supertilde
+  =\mathcal{O}_X(n)|f^{-1}(U)
+\]
+onde $f$ é o morfismo estrutural $X\to Y$.
+
+\begin{proposition}[3.2.6]
+\label{II.3.2.6-fr}
+Sejam $\mathcal{M}$ e $\mathcal{N}$ dois $\mathcal{S}$-módulos graduados quase-coerentes.
+Existe um homomorfismo canônico funtorial (em $\mathcal{M}$ e $\mathcal{N}$)
+\[
+\label{II.3.2.6.1-fr}
+  \lambda:\widetilde{\mathcal{M}}
+  \otimes_{\mathcal{O}_X}\widetilde{\mathcal{N}}
+  \longrightarrow(\mathcal{M}\otimes_{\mathcal{S}}\mathcal{N})\supertilde
+\tag{3.2.6.1}
+\]
+e um homomorfismo canônico funtorial (em $\mathcal{M}$ e $\mathcal{N}$)
+\[
+\label{II.3.2.6.2-fr}
+  \mu:(\mathcal{H}om_{\mathcal{S}}(\mathcal{M},\mathcal{N}))\supertilde
+  \longrightarrow
+  \mathcal{H}om_{\mathcal{O}_X}
+  (\widetilde{\mathcal{M}},\widetilde{\mathcal{N}}).
+\tag{3.2.6.2}
+\]
+
+Além disso, se $\mathcal{S}$ é gerada por $\mathcal{S}_1$ \sref{II.3.1.9-fr}, $\lambda$ é um isomorfismo;
+se, além disso, $\mathcal{M}$ admite uma apresentação finita \sref{II.3.1.1-fr}, $\mu$ é um isomorfismo.
+\end{proposition}
+
+\begin{proof}
+Os isomorfismos $\lambda$ e $\mu$ foram definidos em \sref{II.2.5.11.2-fr} e \sref{II.2.5.12.2-fr} quando $Y$ é afim;
+como essas definições são locais, elas se transportam imediatamente ao caso geral considerado aqui, levando em conta \sref{II.2.8.14-fr}.
+\end{proof}
+
+\begin{corollary}[3.2.7]
+\label{II.3.2.7-fr}
+Se $\mathcal{S}$ é gerada por $\mathcal{S}_1$, tem-se, quaisquer que sejam $m$, $n$ em $\mathbf{Z}$,
+\[
+\label{II.3.2.7.1-fr}
+  \mathcal{O}_X(m)\otimes_{\mathcal{O}_X}\mathcal{O}_X(n)
+  =\mathcal{O}_X(m+n)
+\tag{3.2.7.1}
+\]
+\[
+\label{II.3.2.7.2-fr}
+  \mathcal{O}_X(n)=(\mathcal{O}_X(1))^{\otimes n}
+\tag{3.2.7.2}
+\]
+a menos de isomorfismos canônicos.
+\end{corollary}
+\oldpage[II]{56}
+
+\begin{corollary}[3.2.8]
+\label{II.3.2.8-fr}
+Suponhamos que $\mathcal{S}$ seja gerada por $\mathcal{S}_1$.
+Para todo $\mathcal{S}$-módulo graduado $\mathcal{M}$ e todo $n\in\mathbf{Z}$, tem-se
+\[
+\label{II.3.2.8.1-fr}
+  (\mathcal{M}(n))^{\sim}=\widetilde{\mathcal{M}}(n)
+\tag{3.2.8.1}
+\]
+a menos de isomorfismo canônico.
+\end{corollary}
+
+\begin{proof}
+Isso resulta das propriedades correspondentes para $Y$ afim (\sref{II.2.5.14-fr} e \sref{II.2.5.15-fr}), bem como de \sref{II.2.8.11-fr}.
+\end{proof}
+
+\par\medskip\noindent\textit{Observações (3.2.9). ---\ }
+\label{II.3.2.9-fr}
+
+\begin{enumerate}
+  \item[\rm{(i)}] Se $\mathcal{S}=\mathcal{A}[T]$, sendo $\mathcal{A}$ uma $\mathcal{O}_Y$-álgebra quase-coerente \sref{II.3.1.7-fr}, verifica-se imediatamente que todos os $\mathcal{O}_X$-módulos invertíveis $\mathcal{O}_X(n)$ são canonicamente isomorfos a $\mathcal{O}_X$.
+
+  Além disso, seja $\mathcal{N}$ um $\mathcal{A}$-módulo quase-coerente, e ponhamos $\mathcal{M}=\mathcal{N}\otimes_{\mathcal{A}}\mathcal{A}[T]$.
+  Resulta então de \sref{II.3.2.3-fr} e \sref{II.3.1.7-fr} que, na identificação canônica de $X=\operatorname{Proj}(\mathcal{A}[T])$ com $X'=\operatorname{Spec}(\mathcal{A})$, o $\mathcal{O}_X$-módulo $\widetilde{\mathcal{M}}$ se identifica com o $\mathcal{O}_{X'}$-módulo $\widetilde{\mathcal{N}}$ associado a $\mathcal{N}$ (no sentido de \sref{II.1.4.3-fr}).
+  \item[\rm{(ii)}] Seja $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada qualquer, e seja $\mathcal{S}'$ a $\mathcal{O}_Y$-álgebra graduada tal que $\mathcal{S}'_0=\mathcal{O}_Y$ e $\mathcal{S}'_n=\mathcal{S}_n$ para todo $n>0$;
+  então o isomorfismo canônico de $X=\operatorname{Proj}(\mathcal{S})$ sobre $X'=\operatorname{Proj}(\mathcal{S}')$ \sref{II.3.1.8-fr}[(ii)] identifica $\mathcal{O}_X(n)$ com $\mathcal{O}_{X'}(n)$ para todo $n\in\mathbf{Z}$.
+  Isso resulta da mesma proposição para o caso afim \sref{II.2.5.16-fr} e do fato de que essas identificações, para os abertos afins de $Y$, comutam com as operações de restrição.
+  Do mesmo modo, seja $X^{(d)}=\operatorname{Proj}(\mathcal{S}^{(d)})$;
+  então o isomorfismo canônico de $X$ sobre $X^{(d)}$ \sref{II.3.1.8-fr}[(i)] identifica $\mathcal{O}_X(nd)$ com $\mathcal{O}_{X^{(d)}}(n)$ para todo $n\in\mathbf{Z}$.
+\end{enumerate}
+
+
+\begin{proposition}[3.2.10]
+\label{II.3.2.10-fr}
+Seja $\mathcal{L}$ um $\mathcal{O}_Y$-módulo invertível, e seja $g$ o isomorfismo canônico $X_{(\mathcal{L})}=\operatorname{Proj}(\mathcal{S}_{(\mathcal{L})})\to X=\operatorname{Proj}(\mathcal{S})$ \sref{II.3.1.8-fr}[(iii)].
+Então, para todo $n\in\mathrm{Z}$, $g_*(\mathcal{O}_{X_{(\mathcal{L})}}(n))$ é canonicamente isomorfo a $\mathcal{O}_X(n)\otimes_Y\mathcal{L}^{\otimes n}$.
+\end{proposition}
+
+\begin{proof}
+Suponhamos primeiro que $Y$ seja afim, de anel $A$, e que $\mathcal{L}=\widetilde{L}$, onde $L$ é um $A$-módulo livre de posto um.
+Com as notações da demonstração de \sref{II.3.1.8-fr}[(iii)], define-se, para $f\in S_d$, um isomorfismo de $(S(n))_{(f)}\otimes_A L^{\otimes n}$ sobre $(S_{(L)}(n))_{(f\otimes c^d)}$ fazendo corresponder a $(x/f^k)\otimes c^n$, onde $x\in S_{kd+n}$ o elemento $(x\otimes c^{n+kd})/(f\otimes c^d)^k$;
+é imediato que esse isomorfismo independe do gerador $c$ escolhido para $L$;
+além disso, os isomorfismos assim definidos para cada $f\in S_+$ são compatíveis com as operações de restrição $D_+(f)\to D_+(fg)$.
+Por fim, no caso geral, vê-se sem dificuldade, retomando as definições de \sref{II.3.1.1-fr}, que os isomorfismos assim definidos para cada aberto afim $U$ de $Y$ são compatíveis com a passagem de $U$ a um aberto afim $U'\subset U$.
+\end{proof}
+
+\subsection{$\mathcal{S}$-módulo graduado associado a um feixe sobre $\operatorname{Proj}(\mathcal{S})$}
+\label{subsection:II.3.3-fr}
+
+\emph{Em todo este número, supõe-se que a $\mathcal{O}_Y$-álgebra graduada $\mathcal{S}$ seja gerada por $\mathcal{S}_1$} \sref{II.3.1.9-fr}.
+Recordemos que, em virtude de \sref{II.3.1.8-fr}[(i)], essa restrição não é essencial, mediante as condições de finitude de \sref{II.3.1.10-fr}.
+
+\begin{env}[3.3.1]
+\label{II.3.3.1-fr}
+Seja $p$ o morfismo estrutural $X=\operatorname{Proj}(\mathcal{S})\to Y$.
+Para todo $\mathcal{O}_X$-módulo $\mathcal{F}$, poremos
+\[
+\label{II.3.3.1.1-fr}
+  \bbGamma_*(\mathcal{F})
+  =\bigoplus_{n\in\mathbf{Z}}p_*(\mathcal{F}(n))
+\tag{3.3.1.1}
+\]
+\oldpage[II]{57}
+e, em particular,
+\[
+\label{II.3.3.1.2-fr}
+  \bbGamma_*(\mathcal{O}_X)
+  =\bigoplus_{n\in\mathbf{Z}}p_*(\mathcal{O}_X(n)).
+\tag{3.3.1.2}
+\]
+
+Sabe-se \sref[0]{0.4.2.2-fr} que existe um homomorfismo canônico
+\[
+  p_*(\mathcal{F})\otimes_{\mathcal{O}_Y}p_*(\mathcal{G})
+  \longrightarrow
+  p_*(\mathcal{F}\otimes_{\mathcal{O}_X}\mathcal{G})
+\]
+para dois $\mathcal{O}_X$-módulos $\mathcal{F}$ e $\mathcal{G}$;
+deduz-se, pois, de \sref{II.3.2.7.1-fr} que $\bbGamma_*(\mathcal{O}_X)$ é munido de uma estrutura de $\mathcal{O}_Y$-\emph{álgebra graduada}, e \sref{II.3.2.5.2-fr} define igualmente sobre $\bbGamma_*(\mathcal{F})$ uma estrutura de \emph{módulo graduado} sobre $\bbGamma_*(\mathcal{O}_X)$.
+
+Em virtude de \sref{II.3.2.5-fr} e da exatidão à esquerda do funtor $p_*$ \sref[0]{0.4.2.1-fr}, $\bbGamma_*(\mathcal{F})$ é um funtor covariante aditivo e \emph{exato à esquerda} em $\mathcal{F}$ da categoria dos $\mathcal{O}_X$-módulos para a categoria dos $\mathcal{O}_Y$-módulos graduados (onde os morfismos são os homomorfismos de grau~$0$).
+Em particular, se $\mathcal{J}$ é um feixe de ideais de $\mathcal{O}_X$, então $\bbGamma_*(\mathcal{J})$ se identifica com um \emph{feixe graduado de ideais} de $\bbGamma_*(\mathcal{O}_X)$.
+\end{env}
+
+\begin{env}[3.3.2]
+\label{II.3.3.2-fr}
+Seja $\mathcal{M}$ um $\mathcal{S}$-módulo graduado quase-coerente.
+Para todo aberto afim $U$ de $Y$, definiu-se em \sref{II.2.6.2-fr} um homomorfismo de grupos abelianos
+\[
+  \alpha_{0,U}:\Gamma(U,\mathcal{M}_0)
+  \longrightarrow\Gamma(p^{-1}(U),\widetilde{\mathcal{M}}).
+\]
+É imediato que esses homomorfismos comutam com as operações de restrição \sref{II.2.8.13.1-fr} e definem, portanto (sem utilizar a hipótese de que $\mathcal{S}$ seja gerada por $\mathcal{S}_1$), um homomorfismo de feixes de grupos abelianos
+\[
+\label{II.3.3.2.1-fr}
+  \alpha_0:\mathcal{M}_0\longrightarrow p_*(\widetilde{\mathcal{M}}).
+\tag{3.3.2.1}
+\]
+
+Aplicando esse resultado a cada um dos $\mathcal{M}_n=(\mathcal{M}(n))_0$, e levando em conta \sref{II.3.2.8.1-fr}, define-se um homomorfismo de feixes de grupos abelianos
+\[
+\label{II.3.3.2.2-fr}
+  \alpha_n:\mathcal{M}_n\longrightarrow
+  p_*(\widetilde{\mathcal{M}}(n))
+  \qquad\text{para todo }n\in\mathbf{Z},
+\tag{3.3.2.2}
+\]
+donde um homomorfismo funtorial (de grau~$0$) de feixes graduados de grupos abelianos
+\[
+\label{II.3.3.2.3-fr}
+  \alpha:\mathcal{M}\longrightarrow\bbGamma_*(\widetilde{\mathcal{M}})
+\tag{3.3.2.3}
+\]
+(também denotado por $\alpha_{\mathcal{M}}$).
+
+Tomando, em particular, $\mathcal{M}=\mathcal{S}$, verifica-se que $\alpha:\mathcal{S}\to\bbGamma_*(\mathcal{O}_X)$ é um homomorfismo de $\mathcal{O}_Y$-álgebras graduadas e que \sref{II.3.3.2.3-fr} é um di-homomorfismo de módulos graduados relativo a esse homomorfismo de álgebras graduadas.
+
+Observemos ainda que a cada $\alpha_n$ corresponde \sref[0]{0.4.4.3-fr} um homomorfismo canônico de $\mathcal{O}_X$-módulos
+\[
+\label{II.3.3.2.4-fr}
+  \alpha_n^\sharp:p^*(\mathcal{M}_n)
+  \longrightarrow\widetilde{\mathcal{M}}(n).
+\tag{3.3.2.4}
+\]
+
+Verifica-se sem dificuldade que esse homomorfismo não é outro senão aquele que corresponde funtorialmente \sref{II.3.2.4-fr} ao homomorfismo canônico (de grau~$0$) de $\mathcal{O}_Y$-módulos \emph{graduados}
+\[
+\label{II.3.3.2.5-fr}
+  \mathcal{M}_n\otimes_{\mathcal{O}_Y}\mathcal{S}
+  \longrightarrow\mathcal{M}(n)
+\tag{3.3.2.5}
+\]
+\oldpage[II]{58}
+onde a graduação do segundo membro provém naturalmente da de $\mathcal{S}$.
+Pode-se, com efeito, limitar ao caso em que $Y=\operatorname{Spec}(A)$ é afim, $\mathcal{M}=\widetilde{M}$ e $\mathcal{S}=\widetilde{S}$, sendo a $A$-álgebra graduada $S$ gerada por $S_1$, de modo que, quando $f$ percorre $S_1$, os $D_+(f)$ formam uma cobertura de $X$.
+Retomando as definições de \sref{II.2.6.2-fr}, vê-se então, levando em conta \sref[I]{I.1.6.7-fr}, que a restrição a $D_+(f)$ do homomorfismo \sref{II.3.3.2.4-fr} corresponde \sref[I]{I.1.3.8-fr} ao homomorfismo de $S_{(f)}$-módulos $M_n\otimes_A S_{(f)}\to(S(n))_{(f)}$ que faz corresponder a $x\otimes1$, onde $x\in M_n$ o elemento $x/1$;
+isso demonstra a afirmação.
+\end{env}
+
+\begin{proposition}[3.3.3]
+\label{II.3.3.3-fr}
+Para toda seção $f\in\Gamma(Y,\mathcal{S}_d)$ ($d>0$), $X_f$ é idêntico ao conjunto dos pontos de $X$ onde $\alpha_d(f)$ (considerada como seção de $\mathcal{O}_X(d)$) não se anula \sref[0]{0.5.5.2-fr}.
+\end{proposition}
+
+\begin{proof}
+($\alpha_d(f)$ é uma seção de $p_*(\mathcal{O}_X(d))$ sobre $Y$, mas, por definição, tal seção é também uma seção de $\mathcal{O}_X(d)$ sobre $X$ \sref[0]{0.4.2.1-fr}.)
+A definição de $X_f$ \sref{II.3.1.4-fr} reduz ao caso em que $Y$ é afim, já tratado em \sref{II.2.6.3-fr}.
+\end{proof}
+
+\begin{env}[3.3.4]
+\label{II.3.3.4-fr}
+Daqui por diante, suporemos, além da hipótese do início deste número, que, para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$, os $p_*(\mathcal{F}(n))$ sejam \emph{quase-coerentes} sobre $Y$, e que, por conseguinte, $\bbGamma_*(\mathcal{F})=\bigoplus_{n\in\mathbf{Z}}p_*(\mathcal{F}(n))$ seja também um $\mathcal{O}_Y$-módulo quase-coerente (\sref[I]{I.1.4.1-fr} e \sref[I]{I.1.3.9-fr});
+essa circunstância ocorrerá sempre, em particular, se $X$ for \emph{de tipo finito} sobre $Y$ \sref[I]{I.9.2.2-fr}.
+Conclui-se daí que $(\bbGamma_*(\mathcal{F}))^{\sim}$ está definido e é um $\mathcal{O}_X$-módulo quase-coerente.
+Para todo aberto afim $U$ de $Y$, tem-se (\sref[I]{I.1.3.9-fr} e \sref[I]{I.2.5.4-fr})
+\begin{align*}
+  \left(\Gamma\left(U,\bigoplus_{n\in\mathbf{Z}}
+  p_*(\mathcal{F}(n))\right)\right)^{\sim}
+  &=\bigoplus_{n\in\mathbf{Z}}
+  \bigl(\Gamma(U,p_*(\mathcal{F}(n)))\bigr)^{\sim}\\
+  &=\bigoplus_{n\in\mathbf{Z}}
+  \bigl(\Gamma(p^{-1}(U),\mathcal{F}(n))\bigr)^{\sim}\\
+  &=\left(\bigoplus_{n\in\mathbf{Z}}
+  \Gamma(p^{-1}(U),\mathcal{F}(n))\right)^{\sim}\\
+  &=\bigl(\Gamma_*(\mathcal{F}|p^{-1}(U))\bigr)^{\sim}
+\end{align*}
+e, por conseguinte, em virtude de \sref{II.2.6.4-fr}, tem-se um homomorfismo canônico
+\[
+  \beta_U:\left(\Gamma\left(U,\bigoplus_{n\in\mathbf{Z}}
+  p_*(\mathcal{F}(n))\right)\right)^{\sim}
+  \longrightarrow\mathcal{F}|p^{-1}(U).
+\]
+
+Além disso, a comutatividade de \sref{II.2.8.13.2-fr} mostra que esses homomorfismos comutam com as operações de restrição sobre $Y$;
+deduz-se, pois, um homomorfismo canônico funtorial
+\[
+\label{II.3.3.4.1-fr}
+  \beta:(\bbGamma_*(\mathcal{F}))^{\sim}\longrightarrow\mathcal{F}
+\tag{3.3.4.1}
+\]
+(também denotado por $\beta_{\mathcal{F}}$) para os $\mathcal{O}_X$-módulos quase-coerentes.
+\end{env}
+
+\begin{proposition}[3.3.5]
+\label{II.3.3.5-fr}
+Sejam $\mathcal{M}$ um $\mathcal{S}$-módulo graduado quase-coerente e $\mathcal{F}$ um $\mathcal{O}_X$-módulo quase-coerente;
+os homomorfismos compostos
+\[
+\label{II.3.3.5.1-fr}
+  \widetilde{\mathcal{M}}
+  \xrightarrow{\widetilde{\alpha}}
+  (\bbGamma_*(\widetilde{\mathcal{M}}))^{\sim}
+  \xrightarrow{\beta}\widetilde{\mathcal{M}}
+\tag{3.3.5.1}
+\]
+\[
+\label{II.3.3.5.2-fr}
+  \bbGamma_*(\mathcal{F})\xrightarrow{\alpha}
+  \bbGamma_*((\bbGamma_*(\mathcal{F}))^{\sim})
+  \xrightarrow{\bbGamma_*(\beta)}\bbGamma_*(\mathcal{F})
+\tag{3.3.5.2}
+\]
+são os isomorfismos identidade.
+\end{proposition}
+
+\begin{proof}
+A questão é, com efeito, local sobre $Y$, e fica-se reduzido a \sref{II.2.6.5-fr}.
+\end{proof}
+\subsection{Condições de finitude}
+\label{subsection:II.3.4-fr}
+
+\oldpage[II]{59}
+\begin{proposition}[3.4.1]
+\label{II.3.4.1-fr}
+Sejam $Y$ um pré-esquema e $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra quase-coerente gerada por $\mathcal{S}_1$ \sref{II.3.1.9-fr};
+supõe-se, além disso, que $\mathcal{S}_1$ seja de tipo finito.
+Então $X=\operatorname{Proj}(\mathcal{S})$ é de tipo finito sobre $Y$.
+\end{proposition}
+
+\begin{proof}
+Com efeito, como a questão é local sobre $Y$, pode-se supor que $Y$ seja afim, de anel $A$;
+tem-se então $\mathcal{S}=\widetilde{S}$, onde $S=\Gamma(Y,\mathcal{S})$, e, por hipótese, $S$ é uma $A$-álgebra gerada por $S_1=\Gamma(Y,\mathcal{S}_1)$, podendo-se supor, além disso, que $S_1$ seja um $A$-módulo de tipo finito (\sref[I]{I.1.3.9-fr} e \sref[I]{I.1.3.12-fr}).
+Por conseguinte, $S$ é uma $A$-álgebra graduada de tipo finito, e fica-se reduzido a \sref{II.2.7.1-fr}[(ii)].
+\end{proof}
+
+\begin{env}[3.4.2]
+\label{II.3.4.2-fr}
+Seja $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente;
+para um $\mathcal{S}$-módulo graduado quase-coerente $\mathcal{M}$, consideraremos as condições de finitude seguintes:
+\begin{enumerate}
+  \item[(\textbf{TF})] \emph{Existe um inteiro $n$ tal que o $\mathcal{S}$-módulo $\bigoplus_{k\geq n}\mathcal{M}_k$ seja de tipo finito.}
+  \item[(\textbf{TN})] \emph{Existe um inteiro $n$ tal que $\mathcal{M}_k=0$ para $k\geq n$.}
+\end{enumerate}
+
+Se $\mathcal{M}$ satisfaz (\textbf{TN}), então $\widetilde{\mathcal{M}}=0$, pois a questão é local sobre $Y$ \sref{II.2.7.2-fr}.
+
+Sejam $\mathcal{M}$ e $\mathcal{N}$ dois $\mathcal{S}$-módulos graduados quase-coerentes;
+diz-se que um homomorfismo $u:\mathcal{M}\to\mathcal{N}$ de grau~$0$ é (\textbf{TN})-\emph{injetivo} (resp. (\textbf{TN})-\emph{sobrejetivo}, (\textbf{TN})-\emph{bijetivo}) se existe um inteiro $n$ tal que $u_k:\mathcal{M}_k\to\mathcal{N}_k$ seja injetivo (resp. sobrejetivo, bijetivo) para $k\geq n$;
+então $\widetilde{u}:\widetilde{\mathcal{M}}\to\widetilde{\mathcal{N}}$ é injetivo (resp. sobrejetivo, bijetivo) em virtude de \sref{II.2.7.2-fr}, pois a questão é local sobre $Y$, e levando em conta \sref[I]{I.1.3.9-fr};
+quando $u$ é (\textbf{TN})-bijetivo, diz-se também que $u$ é um (\textbf{TN})-isomorfismo.
+\end{env}
+
+\begin{proposition}[3.4.3]
+\label{II.3.4.3-fr}
+Sejam $Y$ um pré-esquema e $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente gerada por $\mathcal{S}_1$, supondo-se que $\mathcal{S}_1$ seja de tipo finito.
+Seja $\mathcal{M}$ um $\mathcal{S}$-módulo graduado quase-coerente.
+\begin{enumerate}
+  \item[(i)] Se $\mathcal{M}$ satisfaz a condição \textup{(\textbf{TF})}, então $\widetilde{\mathcal{M}}$ é de tipo finito.
+  \item[(ii)] Suponhamos que $\mathcal{M}$ satisfaça \textup{(\textbf{TF})}; para que $\widetilde{\mathcal{M}}=0$, é necessário e suficiente que $\mathcal{M}$ satisfaça \textup{(\textbf{TN})}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Como as questões são locais sobre $Y$, fica-se reduzido ao caso em que $Y$ é afim, de anel $A$, $\mathcal{S}=\widetilde{S}$, onde $S$ é uma $A$-álgebra graduada tal que o ideal $S_+$ seja de tipo finito, e $\mathcal{M}=\widetilde{M}$, onde $M$ é um $S$-módulo graduado;
+a proposição resulta então de \sref{II.2.7.3-fr}.
+\end{proof}
+
+\begin{theorem}[3.4.4]
+\label{II.3.4.4-fr}
+Sejam $Y$ um pré-esquema e $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente gerada por $\mathcal{S}_1$, supondo-se que $\mathcal{S}_1$ seja de tipo finito;
+seja $X=\operatorname{Proj}(\mathcal{S})$.
+Para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$, o homomorfismo canônico $\beta$ \sref{II.3.3.4-fr} é um isomorfismo.
+\end{theorem}
+
+\begin{proof}
+Observemos primeiro que $\beta$ está definido em virtude de \sref{II.3.4.1-fr}.
+Para ver que $\beta$ é um isomorfismo, fica-se reduzido ao caso em que $Y$ é afim, de anel $A$, $\mathcal{S}=\widetilde{S}$, onde $S$ é uma $A$-álgebra graduada gerada por $S_1$, e $S_1$ é um $A$-módulo de tipo finito.
+Basta então aplicar \sref{II.2.7.5-fr}.
+\end{proof}
+
+\begin{corollary}[3.4.5]
+\label{II.3.4.5-fr}
+Sob as hipóteses de \sref{II.3.4.4-fr}, todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$ é isomorfo a um $\mathcal{O}_X$-módulo da forma $\widetilde{\mathcal{M}}$, onde $\mathcal{M}$ é um $\mathcal{S}$-módulo graduado quase-coerente.
+Se, além disso, $\mathcal{F}$ é de tipo finito, e se se supõe que $Y$ seja um esquema quase-compacto ou que o espaço subjacente a $Y$ seja noetheriano, pode-se supor que $\mathcal{M}$ seja de tipo finito.
+\end{corollary}
+\oldpage[II]{60}
+\begin{proof}
+A primeira afirmação resulta imediatamente de \sref{II.3.4.4-fr}, tomando $\mathcal{M}=\mathbf{\Gamma}_*(\mathcal{F})$.
+Para estabelecer a segunda, basta provar que $\mathcal{M}$ é o limite indutivo de seus sub-$\mathcal{S}$-módulos \emph{graduados} de tipo finito $\mathcal{N}_\lambda$: com efeito, daí resultará que $\widetilde{\mathcal{M}}$ é o limite indutivo dos $\widetilde{\mathcal{N}}_\lambda$ \sref{II.3.2.4-fr} e, portanto, que $\mathcal{F}$ é o limite indutivo dos $\beta(\widetilde{\mathcal{N}}_\lambda)$;
+como $X$ é quase-compacto (\sref{II.3.4.1-fr} e \sref[I]{I.6.3.1-fr}) e $\mathcal{F}$ é de tipo finito, $\mathcal{F}$ será necessariamente igual a um dos $\beta(\widetilde{\mathcal{N}}_\lambda)$ \sref[0]{0.5.2.3-fr}.
+
+Para definir os $\mathcal{N}_\lambda$ que têm $\mathcal{M}$ por limite indutivo, basta considerar, para cada $n\in\mathbf{Z}$, o $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{M}_n$, que é o limite indutivo de seus sub-$\mathcal{O}_Y$-módulos $\mathcal{M}_n^{(\mu_n)}$ de tipo finito, em virtude das hipóteses sobre $Y$ \sref[I]{I.9.4.9-fr};
+é imediato que $\mathcal{P}_{\mu_n}=\mathcal{S}\cdot\mathcal{M}_n^{(\mu_n)}$ é um $\mathcal{S}$-módulo graduado de tipo finito, e verifica-se imediatamente que, tomando como $\mathcal{N}_\lambda$ as somas finitas de $\mathcal{S}$-módulos da forma $\mathcal{P}_{\mu_n}$, obtêm-se os objetos procurados.
+\end{proof}
+
+\begin{corollary}[3.4.6]
+\label{II.3.4.6-fr}
+Suponhamos verificadas as hipóteses de \sref{II.3.4.4-fr} e, além disso, que o espaço subjacente a $Y$ seja quase-compacto;
+seja $\mathcal{F}$ um $\mathcal{O}_X$-módulo quase-coerente de tipo finito.
+Existe um inteiro $n_0$ tal que, para $n\geq n_0$, o homomorfismo canônico
+$\sigma:p^*(p_*(\mathcal{F}(n)))\to\mathcal{F}(n)$
+\sref[0]{0.4.4.3-fr} seja sobrejetivo.
+\end{corollary}
+
+\begin{proof}
+Para todo $y\in Y$, seja $U$ uma vizinhança aberta afim de $y$ em $Y$.
+Existe um inteiro $n_0(U)$ tal que, para $n\geq n_0(U)$, $\mathcal{F}(n)|p^{-1}(U)$ seja gerado por um número finito de suas seções sobre $p^{-1}(U)$ \sref{II.2.7.9-fr};
+mas estas últimas são imagens canônicas de seções de $p^*(p_*(\mathcal{F}(n)))$ sobre $p^{-1}(U)$ (\sref[0]{0.3.7.1-fr} e \sref[0]{0.4.4.3-fr}), logo $\mathcal{F}(n)|p^{-1}(U)$ é igual à imagem canônica de $p^*(p_*(\mathcal{F}(n)))|p^{-1}(U)$.
+Finalmente, como $Y$ é quase-compacto, existe uma cobertura finita de $Y$ por abertos afins $U_i$ e, tomando como $n_0$ o maior dos $n_0(U_i)$, conclui-se a demonstração.
+\end{proof}
+
+\par\medskip\noindent\textit{Observações (3.4.7). ---\ }
+\label{II.3.4.7-fr}
+Se $p=(\psi,\theta):X\to Y$ é um morfismo de espaços anelados e $\mathcal{F}$ um $\mathcal{O}_X$-módulo, o fato de o homomorfismo canônico $\sigma:p^*(p_*(\mathcal{F}))\to\mathcal{F}$ ser sobrejetivo explicita-se da seguinte maneira \sref[0]{0.4.4.1-fr}: para todo $x\in X$ e toda seção $s$ de $\mathcal{F}$ sobre uma vizinhança aberta $V$ de $x$, existem uma vizinhança aberta $U$ de $p(x)$ em $Y$, um número finito de seções $t_i$ ($1\leq i\leq m$) de $\mathcal{F}$ sobre $p^{-1}(U)$, uma vizinhança $W\subset V\cap p^{-1}(U)$ de $x$ e seções $a_i$ ($1\leq i\leq m$) de $\mathcal{O}_X$ sobre $W$, tais que
+\[
+  s|W=\sum_i a_i\cdot(t_i|W).
+\]
+Quando $Y$ é um \emph{esquema afim} e $p_*(\mathcal{F})$ é \emph{quase-coerente}, essa condição equivale ao fato de $\mathcal{F}$ ser \emph{gerado por suas seções sobre $X$} \sref[0]{0.5.5.1-fr}: com efeito, se $Y=\operatorname{Spec}(A)$, pode-se supor que $U=D(f)$, com $f\in A$;
+existem um inteiro $n>0$ e seções $s_i$ de $\mathcal{F}$ sobre $X$ tais que $t_i$ seja a restrição a $p^{-1}(U)$ de $s_ig^n$, com $g=\theta(f)$ (aplicando \sref[I]{I.1.4.1-fr} a $p_*(\mathcal{F})$);
+como $g$ é invertível sobre $p^{-1}(U)$, tem-se, portanto,
+\[
+  s|W=\sum_i b_i\cdot(s_i|W)
+\]
+com $b_i=a_i(g|W)^{-n}$, de onde resulta a afirmação.
+Quando $Y$ é afim, o Corolário~\sref{II.3.4.6-fr} recupera, portanto, \sref{II.2.7.9-fr}.
+
+Conclui-se daí que, quando $Y$ é um pré-esquema qualquer, as três condições
+\oldpage[II]{61}
+seguintes, para um $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$ tal que $p_*(\mathcal{F})$ seja \emph{quase-coerente}, são equivalentes:
+\begin{enumerate}
+  \item[a)] \emph{O homomorfismo canônico $\sigma:p^*(p_*(\mathcal{F}))\to\mathcal{F}$ é sobrejetivo.}
+  \item[b)] \emph{Existe um $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{G}$ e um homomorfismo sobrejetivo $p^*(\mathcal{G})\to\mathcal{F}$.}
+  \item[c)] \emph{Para todo aberto afim $U$ de $Y$, $\mathcal{F}|p^{-1}(U)$ é gerado por suas seções sobre $p^{-1}(U)$.}
+\end{enumerate}
+
+Com efeito, acaba-se de provar a equivalência entre \emph{a)} e \emph{c)}.
+Por outro lado, é claro que \emph{a)} implica \emph{b)}, pois $p_*(\mathcal{F})$ é quase-coerente por hipótese.
+Reciprocamente, todo homomorfismo $u:p^*(\mathcal{G})\to\mathcal{F}$ se fatora como
+$p^*(\mathcal{G})\to p^*(p_*(\mathcal{F}))\xrightarrow{\sigma}\mathcal{F}$
+\sref[0]{0.3.5.4.4-fr};
+se $u$ é sobrejetivo, o mesmo ocorre com $\sigma$, o que prova que \emph{b)} implica \emph{a)}.
+
+
+\begin{corollary}[3.4.8]
+\label{II.3.4.8-fr}
+Suponhamos verificadas as hipóteses de \sref{II.3.4.4-fr} e suponhamos, além disso, que $Y$ seja um esquema quase-compacto ou que o espaço subjacente a $Y$ seja noetheriano.
+Seja $\mathcal{F}$ um $\mathcal{O}_X$-módulo quase-coerente de tipo finito;
+existe então um inteiro $n_0$ tal que, para $n\geq n_0$, $\mathcal{F}$ seja isomorfo a um quociente de um $\mathcal{O}_X$-módulo da forma $(p^*(\mathcal{G}))(-n)$, onde $\mathcal{G}$ é um $\mathcal{O}_Y$-módulo quase-coerente de tipo finito (dependente de $n$).
+\end{corollary}
+
+\begin{proof}
+Como o morfismo estrutural $X\to Y$ é separado e de tipo finito, $p_*(\mathcal{F}(n))$ é quase-coerente \sref[I]{I.9.2.2-fr}[\textit{b)}] e, portanto, limite indutivo de seus sub-$\mathcal{O}_Y$-módulos quase-coerentes de tipo finito, em virtude da hipótese sobre $Y$ \sref[I]{I.9.4.9-fr}.
+Deduz-se então de \sref{II.3.4.6-fr}, \sref[0]{0.4.3.2-fr} e \sref[0]{0.5.2.3-fr} que $\mathcal{F}(n)$ é a imagem canônica de um $\mathcal{O}_X$-módulo da forma $p^*(\mathcal{G})$, onde $\mathcal{G}$ é um sub-$\mathcal{O}_Y$-módulo quase-coerente de tipo finito de $p_*(\mathcal{F}(n))$;
+o corolário resulta então de \sref{II.3.2.5.2-fr} e \sref{II.3.2.7.1-fr}.
+\end{proof}
+
+\subsection{Comportamento funtorial}
+\label{subsection:II.3.5-fr}
+
+\begin{env}[3.5.1]
+\label{II.3.5.1-fr}
+Sejam $Y$ um pré-esquema, e $\mathcal{S}$ e $\mathcal{S}'$ duas $\mathcal{O}_Y$-álgebras graduadas quase-coerentes em graus positivos;
+ponhamos $X=\operatorname{Proj}(\mathcal{S})$ e $X'=\operatorname{Proj}(\mathcal{S}')$, e sejam $p$ e $p'$ os morfismos estruturais de $X$ e $X'$ em $Y$.
+Seja $\varphi:\mathcal{S}'\to\mathcal{S}$ um $\mathcal{O}_Y$-homomorfismo de álgebras graduadas.
+Para todo aberto afim $U$ de $Y$, ponhamos $S_U=\Gamma(U,\mathcal{S})$ e $S'_U=\Gamma(U,\mathcal{S}')$;
+o homomorfismo $\varphi$ define um homomorfismo $\varphi_U:S'_U\to S_U$ de $A_U$-álgebras graduadas, pondo $A_U=\Gamma(U,\mathcal{O}_Y)$.
+Correspondem-lhe, em $p^{-1}(U)$, um subconjunto aberto $G(\varphi_U)$ e um morfismo $\Phi_U:G(\varphi_U)\to p'^{-1}(U)$ \sref{II.2.8.1-fr}.
+Além disso, se $V\subset U$ é um aberto afim, o diagrama
+\[
+\label{II.3.5.1.1-fr}
+  \xymatrix{
+    S'_U\ar[r]^{\varphi_U}\ar[d]
+    & S_U\ar[d]\\
+    S'_V\ar[r]_{\varphi_V}
+    & S_V
+  }
+\tag{3.5.1.1}
+\]
+é comutativo, e verifica-se imediatamente, a partir das definições \sref{II.2.8.1-fr}, que
+\[
+  G(\varphi_V)=G(\varphi_U)\cap p^{-1}(V)
+\]
+e que $\Phi_V$ é a restrição de $\Phi_U$ a $G(\varphi_V)$.
+Assim, definiu-se um subconjunto aberto $G(\varphi)$ de $X$ tal que $G(\varphi)\cap p^{-1}(U)=G(\varphi_U)$ para todo aberto afim $U\subset Y$, e um $Y$-morfismo
+\oldpage[II]{62}
+\emph{afim} $\Phi:G(\varphi)\to X'$, que se diz \emph{associado} a $\varphi$ e que denotaremos por $\operatorname{Proj}(\varphi)$.
+Quando, para todo $y\in Y$, existe uma vizinhança afim $U$ de $y$ tal que o $\Gamma(U,\mathcal{O}_Y)$-módulo $\Gamma(U,\mathcal{S}_+)$ seja gerado por $\varphi(\Gamma(U,\mathcal{S}'_+))$, tem-se $G(\varphi_U)=p^{-1}(U)$ e, por conseguinte, $G(\varphi)=X$.
+\end{env}
+
+\begin{proposition}[3.5.2]
+\label{II.3.5.2-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[(i)] Se $\mathcal{M}$ é um $\mathcal{S}$-módulo graduado quase-coerente, existe um isomorfismo canônico funtorial do $\mathcal{O}_{X'}$-módulo $(\mathcal{M}_{[\varphi]})^{\sim}$ sobre o $\mathcal{O}_{X'}$-módulo $\Phi_*(\widetilde{\mathcal{M}}|G(\varphi))$.
+  \item[(ii)] Se $\mathcal{M}'$ é um $\mathcal{S}'$-módulo graduado quase-coerente, existe um homomorfismo canônico funtorial $\nu$ do $(\mathcal{O}_X|G(\varphi))$-módulo $\Phi^*(\widetilde{\mathcal{M}'})$ para o $(\mathcal{O}_X|G(\varphi))$-módulo $(\mathcal{M}'\otimes_{\mathcal{S}'}\mathcal{S})^{\sim}|G(\varphi)$.
+    Se $\mathcal{S}'$ é gerada por $\mathcal{S}'_1$, $\nu$ é um isomorfismo.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Os homomorfismos considerados já foram, com efeito, definidos quando $Y$ é afim (\sref{II.2.8.7-fr} e \sref{II.2.8.8-fr});
+no caso geral, basta verificar que são compatíveis com as operações de restrição de um aberto afim de $Y$ a um aberto menor, o que resulta imediatamente da comutatividade de \sref{II.3.5.1.1-fr}.
+\end{proof}
+
+Em particular, para todo $n\in\mathbf{Z}$, tem-se um homomorfismo canônico
+\[
+\label{II.3.5.2.1-fr}
+  \Phi^*(\mathcal{O}_{X'}(n))\longrightarrow
+  \mathcal{O}_X(n)|G(\varphi).
+\tag{3.5.2.1}
+\]
+
+\begin{proposition}[3.5.3]
+\label{II.3.5.3-fr}
+Sejam $Y$ e $Y'$ dois pré-esquemas, $\psi:Y'\to Y$ um morfismo e $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente, e ponhamos $\mathcal{S}'=\psi^*(\mathcal{S})$.
+Então o $Y'$-esquema $X'=\operatorname{Proj}(\mathcal{S}')$ identifica-se canonicamente com $\operatorname{Proj}(\mathcal{S})\times_Y Y'$.
+Além disso, se $\mathcal{M}$ é um $\mathcal{S}$-módulo graduado quase-coerente, o $\mathcal{O}_{X'}$-módulo $(\psi^*(\mathcal{M}))^{\sim}$ identifica-se com $\widetilde{\mathcal{M}}\otimes_Y\mathcal{O}_{Y'}$.
+\end{proposition}
+
+\begin{proof}
+Observemos, em primeiro lugar, que $\psi^*(\mathcal{S})$ e $\psi^*(\mathcal{M})$ são $\mathcal{O}_{Y'}$-módulos quase-coerentes, assim como seus componentes homogêneos \sref[0]{0.5.1.4-fr}.
+Sejam $U$ um aberto afim de $Y$, $U'\subset\psi^{-1}(U)$ um aberto afim de $Y'$, e $A$, $A'$ os anéis de $U$ e $U'$, respectivamente;
+tem-se então $\mathcal{S}|U=\widetilde{S}$, onde $S$ é uma $A$-álgebra graduada, e $\mathcal{S}'|U'$ identifica-se com $(S\otimes_A A')^{\sim}$ \sref[I]{I.1.6.5-fr};
+a primeira afirmação resulta então de \sref{II.2.8.10-fr} e \sref[I]{I.3.2.6.2-fr}, pois se verifica imediatamente que a projeção $\operatorname{Proj}(\mathcal{S}'|U')\to
+\operatorname{Proj}(\mathcal{S}|U)$ definida pela identificação precedente é compatível com as operações de restrição em $U$ e $U'$ e define, portanto, um morfismo $\operatorname{Proj}(\mathcal{S}')\to\operatorname{Proj}(\mathcal{S})$.
+Sejam agora
+\[
+  q:\operatorname{Proj}(\mathcal{S})\to Y,
+  \qquad q':\operatorname{Proj}(\mathcal{S}')\to Y'
+\]
+os morfismos estruturais;
+$q'^{-1}(U')$ identifica-se então com $q^{-1}(U)\times_U U'$, e os dois feixes $(\psi^*(\mathcal{M}))^{\sim}|q'^{-1}(U')$ e $(\widetilde{\mathcal{M}}\otimes_Y\mathcal{O}_{Y'})|q'^{-1}(U')$ identificam-se canonicamente, ambos, com $(M\otimes_A A')^{\sim}$, onde se pôs $M=\Gamma(U,\mathcal{M})$, em virtude de \sref{II.2.8.10-fr} e \sref[I]{I.1.6.5-fr};
+daí resulta a segunda afirmação, pois se verifica ainda, de modo imediato, a compatibilidade das identificações precedentes com as operações de restrição.
+\end{proof}
+
+\begin{corollary}[3.5.4]
+\label{II.3.5.4-fr}
+Com as notações de \sref{II.3.5.3-fr}, $\mathcal{O}_{X'}(n)$ identifica-se canonicamente com $\mathcal{O}_X(n)\otimes_Y\mathcal{O}_{Y'}$ para todo $n\in\mathbf{Z}$ (com $X=\operatorname{Proj}(\mathcal{S})$).
+\end{corollary}
+
+\begin{proof}
+Com efeito, com as notações de \sref{II.3.5.3-fr}, é claro que $\psi^*(\mathcal{S}(n))=\mathcal{S}'(n)$ para todo $n\in\mathbf{Z}$.
+\end{proof}
+
+\begin{env}[3.5.5]
+\label{II.3.5.5-fr}
+Mantendo as notações precedentes, designemos por $\Psi$ a projeção canônica $X'\to X$ e ponhamos $\mathcal{M}'=\psi^*(\mathcal{M})$;
+suporemos, além disso, que $\mathcal{S}$ é gerada por $\mathcal{S}_1$
+\oldpage[II]{63}
+e que $X$ é de tipo finito sobre $Y$;
+daí resulta que $\mathcal{S}'$ é gerada por $\mathcal{S}'_1$ (como se vê reduzindo-se ao caso em que $Y$ e $Y'$ são afins) e que $X'$ é de tipo finito sobre $Y'$ \sref[I]{I.6.3.4-fr}.
+Seja $\mathcal{F}$ um $\mathcal{O}_X$-módulo e ponhamos $\mathcal{F}'=\Psi^*(\mathcal{F})$;
+resulta então de \sref{II.3.5.4-fr} e \sref[0]{0.4.3.3} que $\mathcal{F}'(n)=\Psi^*(\mathcal{F}(n))$ para todo $n\in\mathbf{Z}$.
+Define-se, além disso, um $\Psi$-homomorfismo canônico $\theta_n:q_*(\mathcal{F}(n))\to q'_*(\mathcal{F}'(n))$ da seguinte maneira: em vista da comutatividade do diagrama
+\[
+  \xymatrix{
+    X\ar[d]_{q}
+    & X'\ar[l]_{\Psi}\ar[d]^{q'}\\
+    Y
+    & Y'\ar[l]^{\psi}
+  }
+\]
+trata-se de definir um homomorfismo $q_*(\mathcal{F}(n))\to
+\psi_*(q'_*(\Psi^*(\mathcal{F}(n))))
+=q_*(\Psi_*(\Psi^*(\mathcal{F}(n))))$, e basta tomar o homomorfismo $\theta_n=q_*(\rho_n)$, onde $\rho_n$ é o homomorfismo canônico $\mathcal{F}(n)\to\Psi_*(\Psi^*(\mathcal{F}(n)))$ \sref[0]{0.4.4.3-fr}.
+É imediato que, para todo aberto afim $U$ de $Y$ e todo aberto afim $U'$ de $Y'$ tal que $U'\subset\psi^{-1}(U)$, o homomorfismo $\theta_n$ induz nas seções o homomorfismo canônico \sref[0]{0.3.7.2-fr} $\Gamma(q^{-1}(U),\mathcal{F}(n))\to
+\Gamma(q'^{-1}(U'),\mathcal{F}'(n))$.
+A comutatividade de \sref{II.2.8.13.2-fr} mostra então que, se $\mathcal{F}$ é quase-coerente, o diagrama
+\[
+  \xymatrix{
+    \mathcal{F}\ar[r]^{\rho}
+    & \mathcal{F}'\\
+    (\mathbf{\Gamma}_*(\mathcal{F}))^{\sim}
+      \ar[u]^{\beta_{\mathcal{F}}}\ar[r]_{\widetilde{\theta}}
+    & (\mathbf{\Gamma}_*(\mathcal{F}'))^{\sim}
+      \ar[u]_{\beta_{\mathcal{F}'}}
+  }
+\]
+é comutativo (sendo a seta horizontal superior o $\Psi$-morfismo canônico $\mathcal{F}\to\Psi^*(\mathcal{F})$).
+
+Do mesmo modo, a comutatividade de \sref{II.2.8.13.1-fr} mostra que o diagrama
+\[
+  \xymatrix{
+    \mathbf{\Gamma}_*(\widetilde{\mathcal{M}})\ar[r]^{\theta}
+    & \mathbf{\Gamma}_*(\widetilde{\mathcal{M}'})\\
+    \mathcal{M}\ar[r]_{\rho}\ar[u]^{\alpha_{\mathcal{M}}}
+    & \mathcal{M}'\ar[u]_{\alpha_{\mathcal{M}'}}
+  }
+\]
+é comutativo (sendo a seta horizontal inferior o $\psi$-morfismo canônico $\mathcal{M}\to\psi^*(\mathcal{M})$).
+\end{env}
+
+\begin{env}[3.5.6]
+\label{II.3.5.6-fr}
+Consideremos agora dois pré-esquemas $Y$, $Y'$, um morfismo $g:Y'\to Y$, uma $\mathcal{O}_Y$-Álgebra (resp. $\mathcal{O}_{Y'}$-Álgebra) graduada quase-coerente $\mathcal{S}$ (resp. $\mathcal{S}'$) e um $g$-morfismo de álgebras graduadas $u:\mathcal{S}\to\mathcal{S}'$, isto é, um $\mathcal{O}_Y$-homomorfismo de álgebras graduadas $\mathcal{S}\to g_*(\mathcal{S}')$;
+sabe-se, aliás, que isso equivale a dar um $\mathcal{O}_{Y'}$-homomorfismo de álgebras graduadas $u^\sharp:g^*(\mathcal{S})\to\mathcal{S}'$.
+Deduz-se então canonicamente de $u^\sharp$ um $Y'$-morfismo $W=\operatorname{Proj}(u^\sharp):G(u^\sharp)\to
+\operatorname{Proj}(g^*(\mathcal{S}))$, onde $G(u^\sharp)$ \textbf{é} um aberto de $X'=\operatorname{Proj}(\mathcal{S}')$ \sref{II.3.5.1-fr}.
+Por outro lado, $X''=\operatorname{Proj}(g^*(\mathcal{S}))$ identifica-se
+\oldpage[II]{64}
+canonicamente com $X\times_Y Y'$, pondo $X=\operatorname{Proj}(\mathcal{S})$ \sref{II.3.5.3-fr};
+compondo com $\operatorname{Proj}(u^\sharp)$ a primeira projeção $p:X\times_Y Y'\to X$, obtém-se, portanto, um morfismo $v:G(u^\sharp)\to X$, que denotaremos por $\operatorname{Proj}(u)$ e tal que o diagrama
+\[
+  \xymatrix{
+    G(u^\sharp)\ar[r]^{v}\ar[d]
+    & X\ar[d]\\
+    Y'\ar[r]_{g}
+    & Y
+  }
+\]
+é comutativo.
+
+Além disso, para todo $\mathcal{O}_Y$-módulo graduado quase-coerente $\mathcal{M}$, tem-se um $v$-morfismo canônico
+\[
+\label{II.3.5.6.1-fr}
+  \upsilon:\widetilde{\mathcal{M}}\longrightarrow
+  (g^*(\mathcal{M})\otimes_{g^*(\mathcal{S})}\mathcal{S}')^{\sim}
+  |G(u^\sharp).
+\tag{3.5.6.1}
+\]
+
+Com efeito, $\upsilon^\sharp$ obtém-se compondo os homomorfismos
+\[
+  v^*(\widetilde{\mathcal{M}})
+  =w^*(p^*(\widetilde{\mathcal{M}}))
+  \longrightarrow w^*((g^*(\mathcal{M}))^{\sim})
+  \longrightarrow
+  (g^*(\mathcal{M})\otimes_{g^*(\mathcal{S})}\mathcal{S}')^{\sim}
+  |G(u^\sharp)
+\]
+onde a primeira seta provém do isomorfismo \sref{II.3.5.3-fr}, e a segunda é o homomorfismo \sref{II.3.5.2-fr}[(i)];
+quando $\mathcal{S}$ é gerada por $\mathcal{S}_1$, resulta de \sref{II.3.5.2-fr} que $\upsilon^\sharp$ é um \emph{isomorfismo}.
+
+Como caso particular de \sref{II.3.5.6.1-fr}, tem-se, para todo $n\in\mathbf{Z}$, um $v$-morfismo canônico
+\[
+\label{II.3.5.6.2-fr}
+  \upsilon:\mathcal{O}_X(n)\longrightarrow
+  \mathcal{O}_{X'}(n)|G(u^\sharp).
+\tag{3.5.6.2}
+\]
+\end{env}
+
+\subsection{Subpré-esquemas fechados de um pré-esquema $\operatorname{Proj}(\mathcal{S})$}
+\label{subsection:II.3.6-fr}
+
+\begin{env}[3.6.1]
+\label{II.3.6.1-fr}
+Sejam $Y$ um pré-esquema e $\varphi:\mathcal{S}\to\mathcal{S}'$ um homomorfismo de $\mathcal{O}_Y$-Álgebras graduadas quase-coerentes, de grau $0$.
+Diz-se que $\varphi$ é \textbf{(TN)}-\emph{sobrejetivo} (resp. \textbf{(TN)}-\emph{injetivo}, \textbf{(TN)}-\emph{bijetivo}) se existe um inteiro $n$ tal que, para $k\geq n$, $\varphi_k:\mathcal{S}_k\to\mathcal{S}'_k$ seja sobrejetivo (resp. injetivo, bijetivo).
+Quando isso ocorre, reduz-se o estudo do morfismo correspondente $\Phi:\operatorname{Proj}(\mathcal{S}')\to\operatorname{Proj}(\mathcal{S})$ ao caso em que $\varphi$ é \emph{sobrejetivo} (resp. \emph{injetivo}, \emph{bijetivo}).
+Isso se demonstra como em \sref{II.2.9.1-fr} (que é o caso particular correspondente a $Y$ afim), utilizando \sref{II.3.1.8-fr}.
+Em vez de dizer que $\varphi$ é \textbf{(TN)}-bijetivo, diz-se também que é um \textbf{(TN)}-\emph{isomorfismo}.
+\end{env}
+
+\begin{proposition}[3.6.2]
+\label{II.3.6.2-fr}
+Sejam $Y$ um pré-esquema e $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente, e seja $X=\operatorname{Proj}(\mathcal{S})$.
+\begin{enumerate}
+  \item[(i)] Se $\varphi:\mathcal{S}\to\mathcal{S}'$ é um homomorfismo \textup{\textbf{(TN)}}-sobrejetivo de $\mathcal{O}_Y$-álgebras graduadas, o morfismo correspondente $\Phi=\operatorname{Proj}(\varphi)$ \sref{II.3.5.1-fr} está definido em todo $\operatorname{Proj}(\mathcal{S}')$ e é uma imersão fechada de $\operatorname{Proj}(\mathcal{S}')$ em $X$.
+    Se $\mathcal{J}$ é o núcleo de $\varphi$, o subpré-esquema fechado de $X$ associado a $\Phi$ é definido pelo feixe quase-coerente de ideais $\widetilde{\mathcal{J}}$ de $\mathcal{O}_X$.
+  \item[(ii)] Suponhamos, além disso, que $\mathcal{S}_0=\mathcal{O}_Y$, que $\mathcal{S}$ seja gerada por $\mathcal{S}_1$ e que $\mathcal{S}_1$ seja de tipo finito.
+    Seja $X'$ um subpré-esquema fechado de $X=\operatorname{Proj}(\mathcal{S})$, definido por um feixe quase-coerente de ideais $\mathcal{I}$ de $\mathcal{O}_X$.
+    Seja $\mathcal{J}$
+\oldpage[II]{65}
+
+o feixe graduado quase-coerente de ideais de $\mathcal{S}$, imagem inversa de $\mathbf{\Gamma}_*(\mathcal{I})$ pelo homomorfismo canônico $\alpha:\mathcal{S}\to\mathbf{\Gamma}_*(\mathcal{O}_X)$ \sref{II.3.3.2-fr}, e ponhamos $\mathcal{S}'=\mathcal{S}/\mathcal{J}$.
+Então $X'$ é o subpré-esquema associado \sref[I]{I.4.2.1-fr} à imersão fechada $\operatorname{Proj}(\mathcal{S}')\to X$ correspondente ao homomorfismo canônico $\mathcal{S}\to\mathcal{S}'$ de $\mathcal{O}_Y$-álgebras graduadas.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\medskip\noindent
+\begin{enumerate}
+  \item[(i)] Pode-se supor que $\varphi$ seja sobrejetivo \sref{II.3.6.1-fr}.
+    Então, para todo aberto afim $U$ de $Y$, $\Gamma(U,\mathcal{S})\to\Gamma(U,\mathcal{S}')$ é sobrejetivo \sref[I]{I.1.3.9-fr}; logo, $G(\varphi)=X$ por \sref{II.3.5.1-fr}.
+    Fica-se reduzido imediatamente a demonstrar a proposição quando $Y$ é afim, e então ela decorre de \sref{II.2.9.2-fr}[(i)].
+  \item[(ii)] Fica-se reduzido a provar que o homomorfismo $\widetilde{\mathcal{J}}\to\mathcal{O}_X$ deduzido da injeção canônica $\mathcal{J}\to\mathcal{S}$ é um isomorfismo de $\widetilde{\mathcal{J}}$ sobre $\mathcal{I}$;
+    como a questão é local sobre $Y$, pode-se supor que $Y$ seja afim de anel $A$, o que implica $\mathcal{S}=\widetilde{S}$, onde $S$ é uma $A$-álgebra graduada gerada por $S_1$, sendo $S_1$ de tipo finito sobre $A$.
+    Basta então aplicar \sref{II.2.9.2-fr}[(ii)].
+\end{enumerate}
+\end{proof}
+
+\begin{corollary}[3.6.3]
+\label{II.3.6.3-fr}
+Sob as condições de \sref{II.3.6.2-fr}[(i)], e supondo, além disso, que $\mathcal{S}$ seja gerada por $\mathcal{S}_1$, $\Phi^*(\mathcal{O}_X(n))$ identifica-se canonicamente com $\mathcal{O}_{X'}(n)$ para todo $n\in\mathbf{Z}$.
+\end{corollary}
+
+\begin{proof}
+Definiu-se um tal isomorfismo canônico quando $Y$ é afim \sref{II.2.9.3-fr};
+no caso geral, basta verificar que os isomorfismos assim definidos para cada aberto afim $U$ de $Y$ são compatíveis com a passagem de $U$ a um aberto afim $U'\subset U$, o que é imediato.
+\end{proof}
+
+\begin{corollary}[3.6.4]
+\label{II.3.6.4-fr}
+Sejam $Y$ um pré-esquema, $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente gerada por $\mathcal{S}_1$, $\mathcal{M}$ um $\mathcal{O}_Y$-módulo quase-coerente, $u$ um $\mathcal{O}_Y$-homomorfismo sobrejetivo $\mathcal{M}\to\mathcal{S}_1$, e $\overline{u}:\mathbf{S}_{\mathcal{O}_Y}(\mathcal{M})\to\mathcal{S}$ o homomorfismo de $\mathcal{O}_Y$-álgebras graduadas que prolonga $u$ \sref{II.1.7.4-fr}.
+Então o morfismo correspondente a $\overline{u}$ é uma imersão fechada de $\operatorname{Proj}(\mathcal{S})$ em $\operatorname{Proj}(\mathbf{S}_{\mathcal{O}_Y}(\mathcal{M}))$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, $\overline{u}$ é sobrejetivo por hipótese, e aplica-se \sref{II.3.6.2-fr}[(i)].
+\end{proof}
+
+\subsection{Morfismos de um pré-esquema em um espectro homogêneo}
+\label{subsection:II.3.7-fr}
+
+\begin{env}[3.7.1]
+\label{II.3.7.1-fr}
+Sejam $q:X\to Y$ um morfismo de pré-esquemas, $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível e $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente em graus positivos;
+então $q^*(\mathcal{S})$ é uma $\mathcal{O}_X$-álgebra graduada quase-coerente em graus positivos.
+Consideremos a $\mathcal{O}_X$-álgebra graduada quase-coerente $\mathcal{S}'=\bigoplus_{n\geq0}\mathcal{L}^{\otimes n}$ e suponhamos dado um $\mathcal{O}_X$-homomorfismo de álgebras graduadas
+\[
+  \psi:q^*(\mathcal{S})\longrightarrow
+  \mathcal{S}'=\bigoplus_{n\geq0}\mathcal{L}^{\otimes n}
+\]
+o que equivale, aliás, a dar um $q$-morfismo de álgebras graduadas
+\[
+  \psi^\flat:\mathcal{S}\longrightarrow q_*(\mathcal{S}').
+\]
+Sabe-se que $\operatorname{Proj}(\mathcal{S}')$ se identifica canonicamente com $X$ (\sref{II.3.1.7-fr} e \sref{II.3.1.8-fr}[(iii)]);
+deduzem-se canonicamente de $\psi$ um subconjunto aberto $G(\psi)$ de $X$ e um $Y$-morfismo
+\[
+\label{II.3.7.1.1-fr}
+  r_{\mathcal{L},\psi}:G(\psi)\longrightarrow
+  \operatorname{Proj}(\mathcal{S})=P
+\tag{3.7.1.1}
+\]
+\oldpage[II]{66}
+
+que chamaremos de morfismo \emph{associado a $\mathcal{L}$ e a $\psi$};
+lembremos (\hyperref[II.3.5.6-fr]{3.5.6}) que esse morfismo se obtém compondo com a primeira projeção
+$\pi:\operatorname{Proj}(q^*(\mathcal{S}))=P\times_YX\to P$ o
+$Y$-morfismo
+\[
+  \tau=\operatorname{Proj}(\psi):G(\psi)\longrightarrow
+  \operatorname{Proj}(q^*(\mathcal{S})).
+\]
+\end{env}
+
+\begin{env}[3.7.2]
+\label{II.3.7.2-fr}
+Explicitemos $r=r_{\mathcal{L},\psi}$ quando $Y=\operatorname{Spec}(A)$ é afim e, por conseguinte, $\mathcal{S}=\widetilde{S}$, onde $S$ é uma $A$-álgebra graduada em graus positivos.
+Suponhamos primeiro que $X=\operatorname{Spec}(B)$ seja também afim e que $\mathcal{L}=\widetilde{L}$, onde $L$ é um $B$-módulo livre de posto~$1$.
+Tem-se então $q^*(\mathcal{S})=(S\otimes_AB)^{\sim}$ \sref[I]{I.1.6.5-fr};
+se $c$ é um gerador de $L$, $\psi_n:q^*(\mathcal{S}_n)\to\mathcal{L}^{\otimes n}$ corresponde a um homomorfismo $w_n:s\otimes b\to bv_n(s)c^{\otimes n}$ de $S_n\otimes_AB$ em $L^{\otimes n}$, onde $v_n:S_n\to B$ é um homomorfismo de $A$-módulos, e os $v_n$ constituem um homomorfismo de álgebras $S\to B$.
+Seja $f\in S_d$ ($d>0$) e ponhamos $g=v_d(f)$;
+tem-se $\pi^{-1}(D_+(f))=D_+(f\otimes1)$ em virtude de \sref{II.2.8.10-fr} e da identificação de $D_+(f)$ com $\operatorname{Spec}(S_{(f)})$ \sref{II.2.3.6-fr};
+por outro lado, a fórmula \sref{II.2.8.1.1-fr} mostra (levando em conta a identificação canônica de $X$ com $\operatorname{Proj}(\mathcal{S}')$) que
+\[
+  \tau^{-1}(D_+(f\otimes1))=D(g)
+\]
+de onde
+\[
+\label{II.3.7.2.1-fr}
+  r^{-1}(D_+(f))=D(g).
+\tag{3.7.2.1}
+\]
+
+Além disso, o morfismo $\tau=\operatorname{Proj}(\psi)$, restrito a $D(g)$, corresponde ao homomorfismo que envia $(s\otimes1)/(f\otimes1)^n$ (para $s\in S_{nd}$) em $v_{nd}(s)/g^n$ \sref{II.2.8.1-fr}, e a projeção $\pi$, restrita a $D_+(f\otimes1)$, corresponde ao homomorfismo $s/f^n\to(s\otimes1)/(f\otimes1)^n$;
+conclui-se que $r$, restrito a $D(g)$, corresponde ao homomorfismo de $A$-álgebras $\omega:S_{(f)}\to B_g$ tal que $\omega(s/f^n)=v_{nd}(s)/g^n$ para $s\in S_{nd}$ ($n>0$).
+Passando ao caso em que $X$ é arbitrário (permanecendo $Y$ afim), obtém-se, portanto, levando em conta \sref{II.2.8.1-fr}:
+\end{env}
+
+\begin{proposition}[3.7.3]
+\label{II.3.7.3-fr}
+Se $Y=\operatorname{Spec}(A)$ é afim e $\mathcal{S}=\widetilde{S}$, onde $S$ é uma $A$-álgebra graduada, então, para todo $f\in S_d=\Gamma(Y,\mathcal{S}_d)$, tem-se
+\[
+\label{II.3.7.3.1-fr}
+  r_{\mathcal{L},\psi}^{-1}(D_+(f))=X_{\psi^\flat(f)}
+  \qquad\bigl(\text{onde }\psi^\flat(f)\in
+  \Gamma(X,\mathcal{L}^{\otimes d})\bigr)
+\tag{3.7.3.1}
+\]
+e a restrição $X_{\psi^\flat(f)}\to D_+(f)=\operatorname{Spec}(S_{(f)})$ de $r_{\mathcal{L},\psi}$ corresponde \sref[I]{I.2.2.4-fr} ao homomorfismo de álgebras
+\[
+\label{II.3.7.3.2-fr}
+  \psi_{(f)}^\flat:S_{(f)}\longrightarrow
+  \Gamma(X_{\psi^\flat(f)},\mathcal{O}_X)
+\tag{3.7.3.2}
+\]
+tal que, para $s\in S_{nd}=\Gamma(Y,\mathcal{S}_{nd})$,
+\[
+\label{II.3.7.3.3-fr}
+  \psi_{(f)}^\flat(s/f^n)
+  =(\psi^\flat(s)|X_{\psi^\flat(f)})
+   (\psi^\flat(f)|X_{\psi^\flat(f)})^{-n}.
+\tag{3.7.3.3}
+\]
+\end{proposition}
+
+Diremos que $r_{\mathcal{L},\psi}$ está \emph{definido em toda parte} se $G(\psi)=X$.
+Para que assim seja, é evidentemente necessário e suficiente que $G(\psi)\cap q^{-1}(U)=q^{-1}(U)$ para todo aberto afim $U\subset Y$;
+em outras palavras, a questão é \emph{local} sobre $Y$.
+Se $Y$ é afim, $G(\psi)$ é a reunião dos $r^{-1}(D_+(f))$, para $f$ homogêneo em $S_+$ \sref{II.2.8.1-fr};
+em virtude de \sref{II.3.7.3.1-fr}, os $X_{\psi^\flat(f)}$ devem, portanto, formar uma \emph{cobertura} de $X$;
+em outras palavras:
+
+\begin{corollary}[3.7.4]
+\label{II.3.7.4-fr}
+Sob as hipóteses de \sref{II.3.7.3-fr}, para que $r_{\mathcal{L},\psi}$ esteja definido em toda parte, é necessário e suficiente que, para todo $x\in X$, existam um inteiro $n>0$ e uma seção $s$ de $\mathcal{S}_n$ sobre $Y$ tais que, pondo $t=\psi^\flat(s)\in\Gamma(X,\mathcal{L}^{\otimes n})$, se tenha $t(x)\neq0$.
+\end{corollary}
+\oldpage[II]{67}
+
+Observe-se que esta condição é sempre satisfeita se $\psi$ é (\textbf{TN})-\emph{sobrejetivo}.
+
+Do mesmo modo, a questão de saber se $r_{\mathcal{L},\psi}$ é \emph{dominante} é local sobre $Y$, e tem-se:
+
+\begin{corollary}[3.7.5]
+\label{II.3.7.5-fr}
+Sob as hipóteses de \sref{II.3.7.3-fr}, para que $r_{\mathcal{L},\psi}$ seja dominante, é necessário e suficiente que, para todo inteiro $n>0$, toda seção $s\in S_n$ tal que $\psi^\flat(s)\in\Gamma(X,\mathcal{L}^{\otimes n})$ seja localmente nilpotente seja ela própria nilpotente.
+\end{corollary}
+
+\begin{proof}
+Deve-se, com efeito, exprimir que $r_{\mathcal{L},\psi}^{-1}(D_+(s))$ só é vazio se $D_+(s)$ for vazio, e o corolário resulta, portanto, de \sref{II.3.7.3.1-fr} e \sref{II.2.3.7-fr}.
+\end{proof}
+
+\begin{proposition}[3.7.6]
+\label{II.3.7.6-fr}
+Sejam $q:X\to Y$ um morfismo, $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível, $\mathcal{S}$ e $\mathcal{S}'$ duas $\mathcal{O}_Y$-álgebras graduadas quase-coerentes, $u:\mathcal{S}'\to\mathcal{S}$ um homomorfismo de álgebras graduadas, $\psi:q^*(\mathcal{S})\to\bigoplus_{n\geq0}\mathcal{L}^{\otimes n}$ um homomorfismo de álgebras graduadas, e $\psi'=\psi\circ q^*(u)$ o homomorfismo composto.
+Se $r_{\mathcal{L},\psi'}$ está definido em toda parte, o mesmo vale para $r_{\mathcal{L},\psi}$;
+se $u$ é \textup{\textbf{(TN)}}-sobrejetivo e $r_{\mathcal{L},\psi'}$ é dominante, o mesmo vale para $r_{\mathcal{L},\psi}$;
+inversamente, se $u$ é \textup{\textbf{(TN)}}-injetivo e $r_{\mathcal{L},\psi}$ é dominante, $r_{\mathcal{L},\psi'}$ é dominante.
+\end{proposition}
+
+\begin{proof}
+Tem-se, com efeito, $G(\psi')\subset G(\psi)$ \sref{II.2.8.4-fr}, de onde resulta a primeira afirmação;
+se $u$ é (\textbf{TN})-sobrejetivo, $\operatorname{Proj}(u):\operatorname{Proj}(S)\to
+\operatorname{Proj}(S')$ está definido em toda parte e é uma imersão fechada;
+como $r_{\mathcal{L},\psi'}$ é a composição de $\operatorname{Proj}(u)$ com a restrição de $r_{\mathcal{L},\psi}$ a $G(\psi')$, conclui-se que, se $r_{\mathcal{L},\psi'}$ é dominante, o mesmo vale para $r_{\mathcal{L},\psi}$.
+Por fim, se $u$ é (\textbf{TN})-injetivo, sabe-se que $\operatorname{Proj}(u)$ é um morfismo dominante de $G(u)$ em $\operatorname{Proj}(S')$ \sref{II.2.8.3-fr};
+como $G(\psi')$ é a imagem inversa de $G(u)$ por $r_{\mathcal{L},\psi}$, vê-se que, se $r_{\mathcal{L},\psi}$ é dominante, o mesmo vale para $r_{\mathcal{L},\psi'}$.
+\end{proof}
+
+\begin{proposition}[3.7.7]
+\label{II.3.7.7-fr}
+Sejam $Y$ um pré-esquema quase-compacto, $q:X\to Y$ um morfismo quase-compacto, $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível e $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente, limite indutivo filtrante de um sistema indutivo $(\mathcal{S}^\lambda)$ de $\mathcal{O}_Y$-álgebras graduadas quase-coerentes.
+Sejam $\varphi_\lambda:\mathcal{S}^\lambda\to\mathcal{S}$ o homomorfismo canônico, $\psi:q^*(\mathcal{S})\to\bigoplus_{n\geq0}\mathcal{L}^{\otimes n}$ um homomorfismo de álgebras graduadas, e ponhamos $\psi_\lambda=\psi\circ q^*(\varphi_\lambda)$.
+Para que $r_{\mathcal{L},\psi}$ esteja definido em toda parte, é necessário e suficiente que exista um $\lambda$ tal que $r_{\mathcal{L},\psi_\lambda}$ esteja definido em toda parte;
+então $r_{\mathcal{L},\psi_\mu}$ está definido em toda parte para $\mu\geq\lambda$.
+\end{proposition}
+
+\begin{proof}
+A condição é suficiente em virtude de \sref{II.3.7.6-fr}.
+Inversamente, suponhamos que $r_{\mathcal{L},\psi}$ esteja definido em toda parte;
+pode-se reduzir ao caso em que $Y$ é afim, pois, se para todo aberto afim $U\subset Y$ existe $\lambda(U)$ tal que a restrição de $r_{\mathcal{L},\psi_{\lambda(U)}}$ a $q^{-1}(U)$ esteja definida em toda parte, bastará (sendo $Y$ quase-compacto) recobrir $Y$ por um número finito de abertos afins $U_i$ e tomar $\lambda\geq\lambda(U_i)$ para todos os índices $i$, em virtude de \sref{II.3.7.6-fr}.
+Se $Y$ é afim, a hipótese implica que, para todo $x\in X$, há uma seção $s^{(x)}$ de um $S_n$ tal que, pondo $t^{(x)}=\psi^\flat(s^{(x)})$, se tenha $t^{(x)}(x)\neq0$ (sendo $t^{(x)}$ considerada como seção de $\mathcal{L}^{\otimes n}$ sobre $X$), o que implica $t^{(x)}(z)\neq0$ para todo $z$ em uma vizinhança $V(x)$ de $x$.
+Recubramos $X$ por um número finito de $V(x_i)$ e sejam $s^{(i)}$ as seções correspondentes de $S$;
+existe então um $\lambda$ tal que todas as $s^{(i)}$ sejam da forma $\varphi_\lambda(s_\lambda^{\prime(i)})$, com $s_\lambda^{\prime(i)}\in S^\lambda$ para todo $i$;
+resulta, portanto, de \sref{II.3.7.4-fr} que $r_{\mathcal{L},\psi_\lambda}$ está definido em toda parte.
+A última afirmação é consequência trivial de \sref{II.3.7.6-fr}.
+\end{proof}
+
+\begin{corollary}[3.7.8]
+\label{II.3.7.8-fr}
+Sob as hipóteses de \sref{II.3.7.7-fr}, se os $r_{\mathcal{L},\psi_\lambda}$ são dominantes, o mesmo vale para $r_{\mathcal{L},\psi}$;
+a recíproca é verdadeira quando os $\varphi_\lambda$ são injetivos.
+\end{corollary}
+\oldpage[II]{68}
+
+\begin{proof}
+A segunda afirmação é um caso particular de \sref{II.3.7.6-fr};
+por outro lado, para mostrar que $r_{\mathcal{L},\psi}$ é dominante, pode-se restringir ao caso em que $Y$ é afim;
+se $s\in S$ é tal que $\psi^\flat(s)$ seja localmente nilpotente, como se pode escrever $s=\varphi_\lambda(s_\lambda)$ para ao menos um $\lambda$, conclui-se da hipótese e de \sref{II.3.7.5-fr} que $s_\lambda$ é nilpotente, logo o mesmo vale para $s$, e aplica-se o critério de \sref{II.3.7.5-fr}.
+\end{proof}
+
+\begin{namedtheorem}[3.7.9]{Observações}
+\label{II.3.7.9-fr}
+
+\begin{enumerate}
+  \item[(i)] Com as notações de \sref{II.3.7.1-fr}, e levando em conta \sref{II.3.2.10-fr}, tem-se, para todo $n\in\mathbf{Z}$, um homomorfismo canônico
+    \[
+    \label{II.3.7.9.1-fr}
+      \theta:r_{\mathcal{L},\psi}^*(\mathcal{O}_P(n))\longrightarrow
+      \mathcal{L}^{\otimes n}
+    \tag{3.7.9.1}
+    \]
+    definido de maneira geral em \sref{II.3.5.6.2-fr}.
+    Vê-se imediatamente que, sob as condições de \sref{II.3.7.3-fr}, a restrição desse homomorfismo a $X_{\psi^\flat(f)}$ faz corresponder a $s/f^k$ ($s\in S_{n+kd}$) o elemento $(\psi^\flat(s)|X_{\psi^\flat(f)})
+    (\psi^\flat(f)|X_{\psi^\flat(f)})^{-k}$.
+  \item[(ii)] Seja $\mathcal{F}$ um $\mathcal{O}_X$-módulo quase-coerente, e suponhamos que $q$ seja quase-compacto e separado, de modo que, para todo $n\geq0$, $q_*(\mathcal{F}\otimes\mathcal{L}^{\otimes n})$ seja um $\mathcal{O}_Y$-módulo quase-coerente \sref[I]{I.9.2.2-fr}.
+    Seja $\mathcal{M}'=\bigoplus_{n\geq0}\mathcal{F}\otimes
+    \mathcal{L}^{\otimes n}$, que é um $\mathcal{S}'$-módulo graduado quase-coerente, e consideremos sua imagem direta $\mathcal{M}=q_*(\mathcal{M}')=
+    \bigoplus_{n\geq0}q_*(\mathcal{F}\otimes\mathcal{L}^{\otimes n})$ (que é um $\mathcal{S}$-módulo quase-coerente por meio do homomorfismo $\psi^\flat$).
+    Veremos que existe um homomorfismo canônico de $\mathcal{O}_X$-módulos
+    \[
+    \label{II.3.7.9.2-fr}
+      \xi:r_{\mathcal{L},\psi}^*(\widetilde{\mathcal{M}})
+      \longrightarrow\mathcal{F}|G(\psi).
+    \tag{3.7.9.2}
+    \]
+
+    Com efeito, definiu-se em \sref{II.3.5.6.1-fr} um homomorfismo canônico
+    \[
+    \label{II.3.7.9.3-fr}
+      r_{\mathcal{L},\psi}^*(\widetilde{\mathcal{M}})
+      \longrightarrow
+      (q^*(\mathcal{M})\otimes_{q^*(\mathcal{S})}\mathcal{S}')^{\sim}
+      |G(\psi),
+    \tag{3.7.9.3}
+    \]
+    onde o segundo membro é considerado como um feixe quase-coerente sobre $\operatorname{Proj}(\mathcal{S}')$.
+    Por outro lado, há um homomorfismo canônico
+    \[
+    \label{II.3.7.9.4-fr}
+      q^*(q_*(\mathcal{M}'))\otimes_{q^*(\mathcal{S})}\mathcal{S}'
+      \longrightarrow\mathcal{M}'
+    \tag{3.7.9.4}
+    \]
+    para todo $\mathcal{S}'$-módulo graduado quase-coerente $\mathcal{M}'$:
+    para todo aberto $U$ de $X$, toda seção $t'$ de $q^*(q_*(\mathcal{M}'_h))$ sobre $U$ e toda seção $b'$ de $\mathcal{S}'_k$ sobre $U$, faz-se corresponder a $t'\otimes b'$ a seção $b'\sigma(t')$ de $\mathcal{M}'_{h+k}$, onde $\sigma(t')$ é a seção de $\mathcal{M}'_h$ sobre $U$ que corresponde canonicamente a $t'$ \sref[0]{0.4.4.3-fr}.
+    Deduz-se daí um homomorfismo canônico
+    \[
+    \label{II.3.7.9.5-fr}
+      (q^*(q_*(\mathcal{M}'))\otimes_{q^*(\mathcal{S})}\mathcal{S}')^{\sim}
+      |G(\psi)\longrightarrow\widetilde{\mathcal{M}}'|G(\psi)
+    \tag{3.7.9.5}
+    \]
+    e, como finalmente $\widetilde{\mathcal{M}}'$ se identifica canonicamente com $\mathcal{F}$ \sref{II.3.2.9-fr}[(i)], obtém-se precisamente o homomorfismo canônico procurado.
+
+    Sob as condições de \sref{II.3.7.3-fr}, a restrição desse homomorfismo a $X_{\psi^\flat(f)}$ explicita-se da seguinte maneira:
+    dada uma seção $t_{nd}$ de $\mathcal{F}\otimes\mathcal{L}^{\otimes nd}$ sobre $X$, se $t'_{nd}$ é a seção $t_{nd}$ considerada como seção de $q_*(\mathcal{F}\otimes\mathcal{L}^{\otimes n})$ sobre $Y$, ao elemento $t'_{nd}/f^n$ corresponde a seção $(t_{nd}|X_{\psi^\flat(f)})
+    (\psi^\flat(f)|X_{\psi^\flat(f)})^{-n}$ de $\mathcal{F}$ sobre $X_{\psi^\flat(f)}$.
+\end{enumerate}
+\end{namedtheorem}
+\oldpage[II]{69}
+
+\subsection{Critérios de imersão em um espectro homogêneo}
+\label{subsection:II.3.8-fr}
+
+\begin{env}[3.8.1]
+\label{II.3.8.1-fr}
+Com as notações de \sref{II.3.7.1-fr}, a questão de saber se $r_{\mathcal{L},\psi}$ é uma imersão (resp. uma imersão aberta, uma imersão fechada) é evidentemente \emph{local sobre $Y$}.
+\end{env}
+
+\begin{proposition}[3.8.2]
+\label{II.3.8.2-fr}
+Sob as hipóteses de \sref{II.3.7.3-fr}, para que $r_{\mathcal{L},\psi}$ esteja definido em toda parte e seja uma imersão, é necessário e suficiente que exista uma família de seções $s_\alpha\in S_{n_\alpha}$ ($n_\alpha>0$) tal que, pondo $f_\alpha=\psi^\flat(s_\alpha)$, sejam satisfeitas as condições seguintes:
+\begin{enumerate}
+  \item[\textup{(i)}] Os $X_{f_\alpha}$ formam uma cobertura de $X$.
+  \item[\textup{(ii)}] Os $X_{f_\alpha}$ são abertos afins.
+  \item[\textup{(iii)}] Para todo $\alpha$ e todo $t\in\Gamma(X_{f_\alpha},\mathcal{O}_X)$, existem um inteiro $m>0$ e um $s\in S_{mn_\alpha}$ tais que $t=(\psi^\flat(s)|X_{f_\alpha})(f_\alpha|X_{f_\alpha})^{-m}$.
+\end{enumerate}
+
+Para que $r_{\mathcal{L},\psi}$ esteja definido em toda parte e seja uma imersão aberta, é necessário e suficiente que exista uma família $(s_\alpha)$ que satisfaça as condições \textup{(i)}, \textup{(ii)}, \textup{(iii)} e:
+\begin{enumerate}
+  \item[\textup{(iv)}] Para todo $n>0$ e todo $s\in S_{nn_\alpha}$ tal que $\psi^\flat(s)|X_{f_\alpha}=0$, existe um inteiro $k>0$ tal que $s_\alpha^ks=0$.
+\end{enumerate}
+
+Para que $r_{\mathcal{L},\psi}$ esteja definido em toda parte e seja uma imersão fechada, é necessário e suficiente que exista uma família $(s_\alpha)$ que satisfaça \textup{(i)}, \textup{(ii)}, \textup{(iii)} e:
+\begin{enumerate}
+  \item[\textup{(v)}] Os $D_+(s_\alpha)$ formam uma cobertura de $P=\operatorname{Proj}(S)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Com efeito, para que $r$ seja uma imersão (resp. uma imersão fechada), é necessário e suficiente que exista uma cobertura de $r(G(\psi))$ (resp. de $P$) pelos $D_+(s_\alpha)$ tal que, pondo $V_\alpha=r^{-1}(D_+(s_\alpha))$, a restrição de $r$ a $U_\alpha$ seja uma imersão \emph{fechada} de $V_\alpha$ em $D_+(s_\alpha)$ \sref[I]{I.4.2.4-fr}.
+A condição (i) exprime ao mesmo tempo que $r$ está definido em toda parte e que os $D_+(s_\alpha)$ recobrem $r(X)$, por \sref{II.3.7.3.1-fr};
+como $D_+(s_\alpha)$ é afim, as condições (ii) e (iii) exprimem que a restrição de $r$ a $X_{f_\alpha}$ é uma imersão fechada em $D_+(s_\alpha)$, por \sref[I]{I.4.2.3-fr};
+por fim, como (iii) e (iv) exprimem que $\psi_{(s_\alpha)}^\flat$ é bijetivo (notação de \sref{II.3.7.3.2-fr}), (ii), (iii) e (iv) exprimem que a restrição de $r$ a $X_{f_\alpha}$ é um isomorfismo sobre $D_+(s_\alpha)$ para todo $\alpha$;
+portanto, (i), (ii), (iii) e (iv) exprimem que $r$ é uma imersão aberta.
+\end{proof}
+
+\begin{corollary}[3.8.3]
+\label{II.3.8.3-fr}
+Sob as hipóteses de \sref{II.3.7.6-fr}, se $r_{\mathcal{L},\psi'}$ está definido em toda parte e é uma imersão, o mesmo vale para $r_{\mathcal{L},\psi}$.
+Se, além disso, $u$ é \textup{\textbf{(TN)}}-sobrejetivo e $r_{\mathcal{L},\psi'}$ é uma imersão aberta \textup{(resp.} fechada), o mesmo vale para $r_{\mathcal{L},\psi}$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, por \sref{II.3.8.2-fr}, há uma família $s'_\alpha\in S'_{n_\alpha}$ tal que, pondo $f_\alpha=\psi'^\flat(s'_\alpha)$, sejam satisfeitas as condições (i), (ii), (iii).
+Ora, se se põe $s_\alpha=u(s'_\alpha)$, tem-se também $f_\alpha=\psi^\flat(s_\alpha)$, e, se $t=(\psi'^\flat(s')|X_{f_\alpha})(f_\alpha|X_{f_\alpha})^{-m}$, tem-se também $t=(\psi^\flat(s)|X_{f_\alpha})(f_\alpha|X_{f_\alpha})^{-m}$, pondo $s=u(s')$, de onde resulta a primeira afirmação.
+A segunda resulta imediatamente do fato de que $\operatorname{Proj}(u)$ é uma imersão fechada.
+\end{proof}
+
+\begin{proposition}[3.8.4]
+\label{II.3.8.4-fr}
+Suponhamos satisfeitas as hipóteses de \sref{II.3.7.7-fr} e, além disso, que $q:X\to Y$ seja um morfismo de tipo finito.
+Então, para que $r_{\mathcal{L},\psi}$ esteja definido em toda parte e seja uma imersão, é necessário e suficiente que exista $\lambda$ tal que $r_{\mathcal{L},\psi_\lambda}$ esteja definido em toda parte e seja uma imersão;
+nesse caso, $r_{\mathcal{L},\psi_\mu}$ está definido em toda parte e é uma imersão para $\mu\geq\lambda$.
+\end{proposition}
+\oldpage[II]{70}
+\begin{proof}
+Levando em conta \sref{II.3.8.3-fr}, basta demonstrar que, se $r_{\mathcal{L},\psi}$ está definido em toda parte e é uma imersão, então o mesmo vale para $r_{\mathcal{L},\psi_\lambda}$ para ao menos um $\lambda$.
+Pelo mesmo argumento que em \sref{II.3.7.7-fr}, usando a quase-compacidade de $Y$, fica-se reduzido primeiro ao caso em que $Y$ é afim.
+Como $X$ é quase-compacto, \sref{II.3.8.2-fr} mostra então a existência de uma família \emph{finita} $(s_i)$ de elementos de $S$ ($s_i\in S_{n_i}$) que satisfazem as condições~(i), (ii) e (iii).
+O morfismo $X_{f_i}\to Y$ (onde $f_i=\psi^\flat(s_i)$) é de tipo finito: com efeito, é um morfismo de esquemas afins, portanto é quase-compacto \sref[I]{I.6.6.1-fr}, e é localmente de tipo finito, pois $q$ é de tipo finito \sref[I]{I.6.3.2-fr}; a conclusão resulta então de \sref[I]{I.6.6.3-fr}.
+O anel $B_i$ de $X_{f_i}$ é, por conseguinte, uma $A$-álgebra de tipo finito \sref[I]{I.6.3.3-fr};
+seja $(t_{ij})$ uma família de geradores dessa álgebra.
+Por hipótese, existem elementos $s'_{ij}\in S_{m_{ij}n_i}$ tais que
+\[
+  t_{ij}=(\psi^\flat(s'_{ij})|X_{f_i})
+  (\psi^\flat(s_i)|X_{f_i})^{-m_{ij}}.
+\]
+Ainda por hipótese, existem um $\lambda$ e elementos $s_{i\lambda}\in S_{n_i}^\lambda$ e $s'_{ij\lambda}\in S_{m_{ij}n_i}^\lambda$ cujas imagens por $\varphi_\lambda$ são, respectivamente, $s_i$ e $s'_{ij}$;
+é claro que $r_{\mathcal{L},\psi_\lambda}$ satisfaz as condições~(i), (ii) e (iii) de \sref{II.3.8.2-fr}.
+\end{proof}
+
+\begin{proposition}[3.8.5]
+\label{II.3.8.5-fr}
+Seja $Y$ um esquema quase-compacto, ou um pré-esquema cujo espaço subjacente seja noetheriano, seja $q:X\to Y$ um morfismo \emph{de tipo finito}, seja $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível, seja $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente, e seja $\psi:q^*(\mathcal{S})\to\bigoplus_{n\geq0}\mathcal{L}^{\otimes n}$ um homomorfismo de álgebras graduadas.
+Para que $r_{\mathcal{L},\psi}$ esteja definido em toda parte e seja uma imersão, é necessário e suficiente que existam um inteiro $n>0$ e um sub-$\mathcal{O}_Y$-módulo quase-coerente \emph{de tipo finito} $\mathcal{E}$ de $\mathcal{S}_n$ tais que
+\begin{enumerate}
+  \item[\textup{a)}] o homomorfismo $\psi_n\circ q^*(j_n):q^*(\mathcal{E})\to\mathcal{L}^{\otimes n}$ (onde $j_n:\mathcal{E}\to\mathcal{S}$ é a injeção canônica) seja sobrejetivo; e
+  \item[\textup{b)}] se se denotarem por $\mathcal{S}'$ a sub-$\mathcal{O}_Y$-álgebra (graduada) de $\mathcal{S}$ gerada por $\mathcal{E}$, e por $\psi'$ o homomorfismo $\psi\circ q^*(j')$ (onde $j'$ é a injeção de $\mathcal{S}'$ em $\mathcal{S}$), então $r_{\mathcal{L},\psi'}$ esteja definido em toda parte e seja uma imersão.
+\end{enumerate}
+
+Quando isso ocorre, todo sub-$\mathcal{O}_Y$-módulo quase-coerente $\mathcal{E}'$ de $\mathcal{S}_n$ que contenha $\mathcal{E}$ possui a mesma propriedade, e o mesmo vale para a imagem de $\bigotimes^k\mathcal{E}$ em $\mathcal{S}_{kn}$ para todo $k>0$.
+\end{proposition}
+
+\begin{proof}
+A suficiência da condição e as duas últimas afirmações são casos particulares de \sref{II.3.8.3-fr}, levando em conta o isomorfismo canônico entre $\operatorname{Proj}(\mathcal{S})$ e $\operatorname{Proj}(\mathcal{S}^{(k)})$ \sref{II.3.1.8-fr}.
+
+Seja $(U_i)$ uma cobertura aberta finita de $Y$ por abertos afins, e ponhamos $A_i=A(U_i)$.
+Como $q^{-1}(U_i)$ é quase-compacto, a hipótese de que $r_{\mathcal{L},\psi}$ esteja definido em toda parte e seja uma imersão implica, juntamente com \sref{II.3.8.2-fr}, a existência de uma família finita $(s_{ij})$ de elementos de $S^{(i)}=\Gamma(U_i,\mathcal{S})$ ($s_{ij}\in S_{n_{ij}}^{(i)}$) que satisfazem as condições~(i), (ii) e (iii).
+Vê-se, como na demonstração de \sref{II.3.8.4-fr}, que o morfismo $X_{f_{ij}}\to U_i$ (onde $f_{ij}=\psi^\flat(s_{ij})$) é de tipo finito, e que o anel $B_{ij}$ de $X_{f_{ij}}$ é, por conseguinte, uma $A_i$-álgebra de tipo finito, com um sistema de geradores da forma $(\psi^\flat(t_{ijk})|X_{f_{ij}})(f_{ij}|X_{f_{ij}})^{-m_{ijk}}$, onde $t_{ijk}\in S_{m_{ijk}n_{ij}}^{(i)}$.
+Seja $n$ um múltiplo comum dos $m_{ijk}n_{ij}$;
+substituindo (para cada $(i,j,k)$) $s_{ij}$ por uma potência $s_{ij}^\rho$ tal que $\rho m_{ijk}n_{ij}=n$, e multiplicando $t_{ijk}$ por $s_{ij}^{\rho-m_{ijk}}$, pode-se supor que, para cada $i$, todos os $s_{ij}$ e $t_{ijk}$ pertencem a $S_n^{(i)}$ e que $m_{ijk}=1$.
+Seja $E_i$ o sub-$A_i$-módulo de $S^{(i)}$ gerado por esses elementos (para $i$ fixado).
+Existe um sub-$\mathcal{O}_Y$-módulo coerente de tipo finito $\mathcal{E}_i$ de $\mathcal{S}_n$ tal que $\mathcal{E}_i|U_i=(E_i)^{\sim}$ \sref[I]{I.9.4.7-fr}.
+\oldpage[II]{71}
+É claro que o sub-$\mathcal{O}_Y$-módulo $\mathcal{E}$ de $\mathcal{S}_n$ dado pela soma dos $\mathcal{E}_i$ é o objeto procurado (pois cada seção $f_{ij}$ é tal que, para todo $x\in X_{f_{ij}}$, existe uma vizinhança afim $V\subset X_{f_{ij}}$ de $x$ tal que $f|V$ seja uma base de $\Gamma(V,\mathcal{L}^{\otimes n})$.
+\end{proof}
+

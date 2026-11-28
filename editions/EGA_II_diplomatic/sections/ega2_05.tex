@@ -1,0 +1,845 @@
+\section{Morfismos quase-afins; morfismos quase-projetivos morfismos próprios; morfismos projetivos}
+\label{section:II.5-fr}
+
+\subsection{Morfismos quase-afins}
+\label{subsection:II.5.1-fr}
+
+\begin{definition}[5.1.1]
+\label{II.5.1.1-fr}
+Chama-se esquema quase-afim todo esquema isomorfo a um subesquema induzido em um aberto quase-compacto de um esquema afim.
+Diz-se que um morfismo $f:X\to Y$ é quase-afim, ou ainda que $X$ (considerado como $Y$-pré-esquema por meio de $f$) é um $Y$-esquema quase-afim, se existe uma cobertura $(U_\alpha)$ de $Y$ por abertos afins tal que os $f^{-1}(U_\alpha)$ sejam esquemas quase-afins.
+\end{definition}
+
+É claro que um morfismo quase-afim é \emph{separado} (\sref[I]{I.5.5.5-fr} e \sref[I]{I.5.5.8-fr}) e \emph{quase-compacto} \sref[I]{I.6.6.1-fr};
+todo morfismo afim é evidentemente quase-afim.
+
+Recordemos que, para todo pré-esquema $X$, se se puser $A=\Gamma(X,\mathcal{O}_X)$, o homomorfismo identidade $A\to A=\Gamma(X,\mathcal{O}_X)$ define um morfismo $X\to\operatorname{Spec}(A)$, dito \emph{canônico} \sref[I]{I.2.2.4-fr};
+este não é senão o morfismo canônico definido em \sref{II.4.5.1-fr} para o caso particular em que $\mathcal{L}=\mathcal{O}_X$, se se lembrar de que $\operatorname{Proj}(A[T])$ se identifica canonicamente com $\operatorname{Spec}(A)$ \sref{II.3.1.7-fr}.
+
+\begin{proposition}[5.1.2]
+\label{II.5.1.2-fr}
+Sejam $X$ um esquema quase-compacto ou um pré-esquema cujo espaço subjacente seja noetheriano, e $A$ o anel $\Gamma(X,\mathcal{O}_X)$.
+As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[{\rm(a)}] $X$ é um esquema quase-afim.
+  \item[{\rm(b)}] O morfismo canônico $u:X\to\operatorname{Spec}(A)$ é uma imersão aberta.
+  \item[{\rm(b')}] O morfismo canônico $u:X\to\operatorname{Spec}(A)$ é um homeomorfismo de $X$ sobre um subespaço do espaço subjacente a $\operatorname{Spec}(A)$.
+  \item[{\rm(c)}] O $\mathcal{O}_X$-módulo $\mathcal{O}_X$ é muito amplo relativamente a $u$ \sref{II.4.4.2-fr}.
+  \item[{\rm(c')}] O $\mathcal{O}_X$-módulo $\mathcal{O}_X$ é amplo \sref{II.4.5.1-fr}.
+  \item[{\rm(d)}] Quando $f$ percorre $A$, os $X_f$ formam uma base da topologia de $X$.
+  \item[{\rm(d')}] Quando $f$ percorre $A$, aqueles $X_f$ que são afins formam uma cobertura de $X$.
+\oldpage[II]{95}
+  \item[{\rm(e)}] Todo $\mathcal{O}_X$-módulo quase-coerente é gerado por suas seções sobre $X$.
+  \item[{\rm(e')}] Todo feixe quase-coerente de ideais de $\mathcal{O}_X$ de tipo finito é gerado por suas seções sobre $X$.
+\end{enumerate}
+\end{proposition}
+
+
+É claro que \textit{(b)} implica \textit{(a)}, e \textit{(a)} implica \textit{(c)} em virtude do critério~\sref{II.4.4.4-fr}[\textit{(b)}] aplicado ao morfismo identidade (levando em conta a observação que precede o enunciado);
+por outro lado, \textit{(c)} implica \textit{(c')} \sref{II.4.5.10-fr}[(i)], e \textit{(c')}, \textit{(b)} e \textit{(b')} são equivalentes em virtude de \sref{II.4.5.2-fr}[\textit{(b)}] e \sref{II.4.5.2-fr}[\textit{(b')}].
+Por fim, \textit{(c')} equivale a cada uma das condições \textit{(d)}, \textit{(d')}, \textit{(e)} e \textit{(e')}, em virtude de \sref{II.4.5.2-fr}[\textit{(a)}], \sref{II.4.5.2-fr}[\textit{(a')}], \sref{II.4.5.2-fr}[\textit{(c)}] e \sref{II.4.5.5-fr}[\textit{(d'')}].
+
+
+Observa-se, além disso, que, com as notações anteriores, os $X_f$ que são afins formam uma \emph{base} da topologia de $X$, e que o morfismo canônico $u$ é \emph{dominante} \sref{II.4.5.2-fr}.
+
+\begin{corollary}[5.1.3]
+\label{II.5.1.3-fr}
+Seja $X$ um pré-esquema quase-compacto.
+Se existir um morfismo $v:X\to Y$ de $X$ em um esquema afim $Y$ que seja um homeomorfismo de $X$ sobre um subespaço aberto de $Y$, então $X$ é quase-afim.
+\end{corollary}
+
+
+Existe uma família $(g_\alpha)$ de seções de $\mathcal{O}_Y$ sobre $Y$ tal que os $D(g_\alpha)$ formam uma base da topologia de $v(X)$;
+se $v=(\psi,\theta)$ e se se puser $f_\alpha=\theta(g_\alpha)$, ter-se-á $X_{f_\alpha}=\psi^{-1}(D(g_\alpha))$ \sref[I]{I.2.2.4.1-fr}; portanto, os $X_{f_\alpha}$ formam uma base da topologia de $X$, e o critério~\sref{II.5.1.2-fr}[\textit{(d)}] é satisfeito.
+
+
+\begin{corollary}[5.1.4]
+\label{II.5.1.4-fr}
+Se $X$ é um esquema quase-afim, então \emph{todo} $\mathcal{O}_X$-módulo invertível é muito amplo (relativamente ao morfismo canônico) e, \emph{a fortiori}, amplo.
+\end{corollary}
+
+
+Com efeito, tal módulo $\mathcal{L}$ é gerado por suas seções sobre $X$ \sref{II.5.1.2-fr}[\textit{(e)}]; portanto, $\mathcal{L}\otimes\mathcal{O}_X=\mathcal{L}$ é muito amplo \sref{II.4.4.8-fr}.
+
+
+\begin{corollary}[5.1.5]
+\label{II.5.1.5-fr}
+Seja $X$ um pré-esquema quase-compacto.
+Se existir um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ tal que $\mathcal{L}$ e $\mathcal{L}^{-1}$ sejam amplos, então $X$ é um esquema quase-afim.
+\end{corollary}
+
+
+Com efeito, $\mathcal{O}_X=\mathcal{L}\otimes\mathcal{L}^{-1}$ é então amplo \sref{II.4.5.7-fr}.
+
+
+\begin{proposition}[5.1.6]
+\label{II.5.1.6-fr}
+Seja $f:X\to Y$ um morfismo quase-compacto.
+As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[{\rm(a)}] O morfismo $f$ é quase-afim.
+  \item[{\rm(b)}] A $\mathcal{O}_Y$-álgebra $f_*(\mathcal{O}_X)=\mathcal{A}(X)$ é quase-coerente, e o morfismo canônico $X\to\operatorname{Spec}(\mathcal{A}(X))$ correspondente ao homomorfismo identidade $\mathcal{A}(X)\to\mathcal{A}(X)$ \sref{II.1.2.7-fr} é uma imersão aberta.
+  \item[{\rm(b')}] A $\mathcal{O}_Y$-álgebra $\mathcal{A}(X)$ é quase-coerente, e o morfismo canônico $X\to\operatorname{Spec}(\mathcal{A}(X))$ é um homeomorfismo de $X$ sobre um subespaço de $\operatorname{Spec}(\mathcal{A}(X))$.
+  \item[{\rm(c)}] O $\mathcal{O}_X$-módulo $\mathcal{O}_X$ é muito amplo para $f$.
+  \item[{\rm(c')}] O $\mathcal{O}_X$-módulo $\mathcal{O}_X$ é amplo para $f$.
+  \item[{\rm(d)}] O morfismo $f$ é separado e, para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$, o homomorfismo canônico $\sigma:f^*(f_*(\mathcal{F}))\to\mathcal{F}$ \sref[0]{0.4.4.3-fr} é sobrejetivo.
+\end{enumerate}
+
+Além disso, quando $f$ é quase-afim, todo $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ é muito amplo relativamente a $f$.
+\end{proposition}
+
+
+A equivalência entre \textit{(a)} e \textit{(c')} decorre do caráter local sobre $Y$ da $f$-amplitude \sref{II.4.6.4-fr}, da definição~\sref{II.5.1.1-fr} e do critério~\sref{II.5.1.2-fr}[\textit{(c')}].
+As outras propriedades são locais sobre $Y$
+
+\oldpage[II]{96}
+e decorrem, portanto, imediatamente de \sref{II.5.1.2-fr} e \sref{II.5.1.4-fr}, levando em conta que $f_*(\mathcal{F})$ é quase-coerente quando $f$ é separado \sref[I]{I.9.2.2-fr}[\textit{(a)}].
+
+
+\begin{corollary}[5.1.7]
+\label{II.5.1.7-fr}
+Seja $f:X\to Y$ um morfismo quase-afim.
+Para todo aberto $U$ de $Y$, a restrição $f^{-1}(U)\to U$ de $f$ é quase-afim.
+\end{corollary}
+
+\begin{corollary}[5.1.8]
+\label{II.5.1.8-fr}
+Sejam $Y$ um esquema afim e $f:X\to Y$ um morfismo quase-compacto.
+Para que $f$ seja quase-afim, é necessário e suficiente que $X$ seja um esquema quase-afim.
+\end{corollary}
+
+
+É uma consequência imediata de \sref{II.5.1.6-fr} e \sref{II.4.6.6-fr}.
+
+
+\begin{corollary}[5.1.9]
+\label{II.5.1.9-fr}
+Sejam $Y$ um esquema quase-compacto ou um pré-esquema cujo espaço subjacente seja noetheriano, e $f:X\to Y$ um morfismo \emph{de tipo finito}.
+Se $f$ é quase-afim, existe uma sub-$\mathcal{O}_Y$-álgebra quase-coerente $\mathcal{B}$ de $\mathcal{A}(X)=f_*(\mathcal{O}_X)$, \emph{de tipo finito} \sref[I]{I.9.6.2-fr}, tal que o morfismo $X\to\operatorname{Spec}(\mathcal{B})$ correspondente à injeção canônica $\mathcal{B}\to\mathcal{A}(X)$ \sref{II.1.2.7-fr} seja uma imersão.
+Além disso, toda sub-$\mathcal{O}_Y$-álgebra quase-coerente de tipo finito $\mathcal{B}'$ de $\mathcal{A}(X)$ que contenha $\mathcal{B}$ possui a mesma propriedade.
+\end{corollary}
+
+
+Com efeito, $\mathcal{A}(X)$ é o limite indutivo de suas sub-$\mathcal{O}_Y$-álgebras quase-coerentes de tipo finito \sref[I]{I.9.6.5-fr};
+o resultado é então um caso particular de \sref{II.3.8.4-fr}, levando em conta a identificação de $\operatorname{Spec}(\mathcal{A}(X))$ com $\operatorname{Proj}(\mathcal{A}(X)[T])$ \sref{II.3.1.7-fr}.
+
+
+\begin{proposition}[5.1.10]
+\label{II.5.1.10-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[{\rm(i)}] Todo morfismo quase-compacto $X\to Y$ que seja um homeomorfismo do espaço subjacente a $X$ sobre um subespaço do espaço subjacente a $Y$ (em particular, toda imersão fechada) é quase-afim.
+  \item[{\rm(ii)}] O composto de dois morfismos quase-afins é quase-afim.
+  \item[{\rm(iii)}] Se $f:X\to Y$ é um $S$-morfismo quase-afim, então $f_{(S')}:X_{(S')}\to Y_{(S')}$ é um morfismo quase-afim para toda extensão $S'\to S$ do pré-esquema de base.
+  \item[{\rm(iv)}] Se $f:X\to Y$ e $g:X'\to Y'$ são dois $S$-morfismos quase-afins, então $f\times_S g$ é quase-afim.
+  \item[{\rm(v)}] Se $f:X\to Y$ e $g:Y\to Z$ são dois morfismos tais que $g\circ f$ seja quase-afim, e se $g$ é separado ou o espaço subjacente a $X$ é localmente noetheriano, então $f$ é quase-afim.
+  \item[{\rm(vi)}] Se $f$ é um morfismo quase-afim, então $f_{\mathrm{red}}$ também o é.
+\end{enumerate}
+\end{proposition}
+
+
+Levando em conta o critério~\sref{II.5.1.6-fr}[\textit{(c')}], as afirmações (i), (iii), (iv), (v) e (vi) decorrem imediatamente, respectivamente, de \sref{II.4.6.13-fr}[(i~\emph{bis})], \sref{II.4.6.13-fr}[(iii)], \sref{II.4.6.13-fr}[(iv)], \sref{II.4.6.13-fr}[(v)] e \sref{II.4.6.13-fr}[(vi)].
+Para demonstrar (ii), pode-se reduzir ao caso em que $Z$ é afim, e então a afirmação decorre diretamente de \sref{II.4.6.13-fr}[(ii)], aplicado a $\mathcal{L}=\mathcal{O}_X$ e $\mathcal{K}=\mathcal{O}_Y$.
+
+
+\begin{remark}[5.1.11]
+\label{II.5.1.11-fr}
+Sejam $f:X\to Y$ e $g:Y\to Z$ dois morfismos tais que $X\times_ZY$ seja localmente noetheriano.
+Então a imersão do gráfico $\Gamma_f:X\to X\times_ZY$ é quase-afim, pois é quase-compacta \sref[I]{I.6.3.5-fr}, e \sref[I]{I.5.5.12-fr} mostra que, em (v), a conclusão continua válida se se suprimir a hipótese de que $g$ é separado.
+\end{remark}
+
+\begin{proposition}[5.1.12]
+\label{II.5.1.12-fr}
+Sejam $f:X\to Y$ um morfismo quase-compacto e $g:X'\to X$ um morfismo quase-afim.
+Se $\mathcal{L}$ é um $\mathcal{O}_X$-módulo amplo para $f$, então $g^*(\mathcal{L})$ é um $\mathcal{O}_{X'}$-módulo amplo para $f\circ g$.
+\end{proposition}
+
+
+Como $\mathcal{O}_{X'}$ é muito amplo para $g$ e a questão é local sobre $Y$ \sref{II.4.6.4-fr}, decorre de \sref{II.4.6.13-fr}[(ii)] que existe (para $Y$ afim) um inteiro $n$ tal que
+\[
+  g^*(\mathcal{L}^{\otimes n})=(g^*(\mathcal{L}))^{\otimes n}
+\]
+seja amplo para $f\circ g$; logo, $g^*(\mathcal{L})$ é amplo para $f\circ g$ \sref{II.4.6.9-fr}.
+
+
+\oldpage[II]{97}
+\subsection{O critério de Serre}
+\label{subsection:II.5.2-fr}
+
+\begin{theorem}[5.2.1]
+\label{II.5.2.1-fr}
+\emph{(Critério de Serre).}
+Seja $X$ um esquema quase-compacto ou um pré-esquema cujo espaço subjacente seja noetheriano.
+As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[{\rm(a)}] $X$ é um esquema afim.
+  \item[{\rm(b)}] Existe uma família de elementos $f_\alpha\in A=\Gamma(X,\mathcal{O}_X)$ tal que os $X_{f_\alpha}$ sejam afins e o ideal gerado pelos $f_\alpha$ em $A$ seja igual a $A$.
+  \item[{\rm(c)}] O funtor $\Gamma(X,\mathcal{F})$ é exato em $\mathcal{F}$ na categoria dos $\mathcal{O}_X$-módulos quase-coerentes; em outras palavras, se
+    \[
+    0\to\mathcal{F}'\to\mathcal{F}\to\mathcal{F}''\to0 \tag{*}
+  \]
+    é uma sequência exata de $\mathcal{O}_X$-módulos quase-coerentes, então a sequência
+    \[
+    0\to\Gamma(X,\mathcal{F}')\to\Gamma(X,\mathcal{F})
+      \to\Gamma(X,\mathcal{F}'')\to0
+  \]
+    é exata.
+  \item[{\rm(c')}] A propriedade~{\rm\textup{(c)}} é válida para toda sequência exata \textup{(*)} de $\mathcal{O}_X$-módulos quase-coerentes tal que $\mathcal{F}$ seja isomorfo a um sub-$\mathcal{O}_X$-Módulo de um produto finito $\mathcal{O}_X^n$.
+  \item[{\rm(d)}] $\mathrm{H}^1(X,\mathcal{F})=0$ para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$.
+  \item[{\rm(d')}] $\mathrm{H}^1(X,\mathcal{J})=0$ para todo feixe quase-coerente de ideais $\mathcal{J}$ de $\mathcal{O}_X$.
+\end{enumerate}
+\end{theorem}
+
+
+É evidente que \textit{(a)} implica \textit{(b)};
+por outro lado, \textit{(b)} implica que os $X_{f_\alpha}$ recobrem $X$, pois, por hipótese, a seção $1$ é combinação linear dos $f_\alpha$, e os $D(f_\alpha)$ recobrem então $\operatorname{Spec}(A)$.
+A última afirmação de \sref{II.4.5.2-fr} implica, portanto, que $X\to\operatorname{Spec}(A)$ é um isomorfismo.
+
+Sabe-se que \textit{(a)} implica \textit{(c)} \sref[I]{I.1.3.11-fr}, e \textit{(c)} implica trivialmente \textit{(c')}.
+Demonstremos que \textit{(c')} implica \textit{(b)}.
+Primeiramente, \textit{(c')} implica que, para todo ponto \emph{fechado} $x\in X$ e toda vizinhança aberta $U$ de $x$, existe $f\in A$ tal que $x\in X_f\subset X\setmin U$.
+Com efeito, seja $\mathcal{J}$ (resp. $\mathcal{J}'$) o feixe quase-coerente de ideais de $\mathcal{O}_X$ que define o subpré-esquema fechado reduzido de $X$ cujo espaço subjacente é $X\setmin U$ (resp. $(X\setmin U)\cup\{x\}$) \sref[I]{I.5.2.1-fr};
+é claro que $\mathcal{J}'\subset\mathcal{J}$ e que $\mathcal{J}''=\mathcal{J}/\mathcal{J}'$ é um $\mathcal{O}_X$-módulo quase-coerente cujo suporte é $\{x\}$ e tal que $\mathcal{J}''_x=\boldsymbol{k}(x)$.
+A hipótese~\textit{(c')}, aplicada à sequência exata $0\to\mathcal{J}'\to\mathcal{J}\to\mathcal{J}''\to0$, mostra que $\Gamma(X,\mathcal{J})\to\Gamma(X,\mathcal{J}'')$ é sobrejetivo.
+A seção de $\mathcal{J}''$ cujo germe em $x$ é $1_x$ é, portanto, a imagem de uma seção $f\in\Gamma(X,\mathcal{J})\subset\Gamma(X,\mathcal{O}_X)$, e tem-se, por definição, $f(x)=1_x$ e $f(y)=0$ em $X\setmin U$, o que estabelece nossa afirmação.
+Além disso, se $U$ é afim, então $X_f$ também o é \sref[I]{I.1.3.6-fr}; logo, a união dos $X^f$ que são afins ($f\in A$) é um aberto $Z$ que contém \emph{todos os pontos fechados} de $X$;
+como $X$ é um espaço de Kolmogoroff quase-compacto, tem-se necessariamente $Z=X$ \sref[0]{0.2.1.3-fr}.
+Como $X$ é quase-compacto, existe um número \emph{finito} de elementos $f_i\in A$ ($1\leq i\leq n$) tais que os $X_{f_i}$ sejam afins e recubram $X$.
+Consideremos então o homomorfismo $\mathcal{O}_X^n\to\mathcal{O}_X$ definido pelas seções $f_i$ \sref[0]{0.5.1.1-fr};
+como, para todo $x\in X$, pelo menos um dos $(f_i)_x$ é invertível, esse homomorfismo é \emph{sobrejetivo}, e tem-se, portanto, uma sequência exata $0\to\mathcal{R}\to\mathcal{O}_X^n\to\mathcal{O}_X\to0$, em que $\mathcal{R}$ é um $\mathcal{O}_X$-submódulo quase-coerente de $\mathcal{O}_X$.
+Resulta então
+\oldpage[II]{98}
+de \textit{(c')} que o homomorfismo correspondente $\Gamma(X,\mathcal{O}_X^n)\to\Gamma(X,\mathcal{O}_X)$ é sobrejetivo, o que demonstra \textit{(b)}.
+
+Por fim, \textit{(a)} implica \textit{(d)} \sref[I]{I.5.1.9.2-fr}, e \textit{(d)} implica trivialmente \textit{(d')}.
+Resta mostrar que \textit{(d')} implica \textit{(c')}.
+Ora, se $\mathcal{F}'$ é um $\mathcal{O}_X$-submódulo quase-coerente de $\mathcal{O}_X^n$, a filtração $0\subset\mathcal{O}_X\subset\mathcal{O}_X^2\subset\ldots\subset
+\mathcal{O}_X^n$ define em $\mathcal{F}'$ uma filtração formada pelos $\mathcal{F}'_k=\mathcal{F}\cap\mathcal{O}_X^k$ ($0\leq k\leq n$), que são $\mathcal{O}_X$-módulos quase-coerentes \sref[I]{I.4.1.1-fr}, e $\mathcal{F}'_{k+1}/\mathcal{F}'_k$ é isomorfo a um $\mathcal{O}_X$-submódulo quase-coerente de $\mathcal{O}_X^{k+1}/\mathcal{O}_X^k=\mathcal{O}_X$, isto é, a um feixe quase-coerente de ideais de $\mathcal{O}_X$.
+A hipótese~\textit{(d')} implica, portanto, que $\mathrm{H}^1(X,\mathcal{F}'_{k+1}/\mathcal{F}'_k)=0$;
+a sequência exata de cohomologia $\mathrm{H}^1(X,\mathcal{F}'_k)\to\mathrm{H}^1(X,\mathcal{F}'_{k+1})
+\to\mathrm{H}^1(X,\mathcal{F}'_{k+1}/\mathcal{F}'_k)=0$ permite então demonstrar, por indução sobre $k$, que $\mathrm{H}^1(X,\mathcal{F}'_k)=0$ para todo $k$.
+
+
+\begin{remark}[5.2.1.1]
+\label{II.5.2.1.1-fr}
+Quando $X$ é um pré-esquema \emph{noetheriano}, pode-se substituir ``quase-coerente'' por ``coerente'' nos enunciados de \textup{(c')} e \textup{(d')}.
+Com efeito, na demonstração de que \textup{(c')} implica \textup{(b)}, $\mathcal{J}$ e $\mathcal{J}'$ são então feixes \emph{coerentes} de ideais e, por outro lado, todo submódulo quase-coerente de um módulo coerente é coerente \sref[I]{I.6.1.1-fr};
+daí a conclusão.
+\end{remark}
+
+\begin{corollary}[5.2.2]
+\label{II.5.2.2-fr}
+Seja $f:X\to Y$ um morfismo separado quase-compacto.
+As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[{\rm(a)}] $f$ é um morfismo afim.
+  \item[{\rm(b)}] O funtor $f_*$ é exato na categoria dos $\mathcal{O}_X$-módulos quase-coerentes.
+  \item[{\rm(c)}] Para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$, tem-se $\mathrm{R}^1f_*(\mathcal{F})=0$.
+  \item[{\rm(c')}] Para todo feixe quase-coerente de ideais $\mathcal{J}$ de $\mathcal{O}_X$, tem-se $\mathrm{R}^1f_*(\mathcal{J})=0$.
+\end{enumerate}
+\end{corollary}
+
+
+Todas essas condições são locais sobre $Y$, pela definição do funtor $\mathrm{R}^1f_*$ (T,~3.7.3); portanto, pode-se supor que $Y$ seja afim.
+Se $f$ é afim, então $X$ é afim, e a propriedade~\textit{(b)} não é outra senão \sref[I]{I.1.6.4-fr}.
+Reciprocamente, mostremos que \textit{(b)} implica \textit{(a)}:
+para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$, $f_*(\mathcal{F})$ é um $\mathcal{O}_Y$-módulo quase-coerente \sref[I]{I.9.2.2-fr}[\textit{(a)}].
+Por hipótese, o funtor $f_*(\mathcal{F})$ é exato em $\mathcal{F}$, e o funtor $\Gamma(Y,\mathcal{G})$ é exato em $\mathcal{G}$ (na categoria dos $\mathcal{O}_Y$-módulos quase-coerentes), pois $Y$ é afim \sref[I]{I.1.3.11-fr};
+logo, $\Gamma(Y,f_*(\mathcal{F}))=\Gamma(X,\mathcal{F})$ é exato em $\mathcal{F}$, o que demonstra nossa afirmação em virtude de \sref{II.5.2.1-fr}[\textit{(c)}].
+
+Se $f$ é afim, $f^{-1}(U)$ é afim para todo aberto afim $U$ de $Y$ \sref{II.1.3.2-fr}; portanto, $\mathrm{H}^1(f^{-1}(U),\mathcal{F})=0$ \sref{II.5.2.1-fr}[\textit{(d)}], o que, por definição, implica $\mathrm{R}^1f_*(\mathcal{F})=0$.
+Suponhamos, por fim, que a condição~\textit{(c')} seja satisfeita;
+a sequência exata dos termos de baixo grau da sequência espectral de Leray (G,~II,~4.17.1 e I,~4.5.1) fornece, em particular, a sequência exata
+\[
+  0\to\mathrm{H}^1(Y,f_*(\mathcal{J}))\to
+  \mathrm{H}^1(X,\mathcal{J})\to
+  \mathrm{H}^0(Y,\mathrm{R}^1f_*(\mathcal{J})).
+\]
+Como $Y$ é afim e $f_*(\mathcal{J})$ é quase-coerente \sref[I]{I.9.2.2-fr}[\textit{(a)}], tem-se $\mathrm{H}^1(Y,f_*(\mathcal{J}))=0$ \sref{II.5.2.1-fr};
+a hipótese~\textit{(c')} implica, portanto, $\mathrm{H}^1(X,\mathcal{J})=0$, e conclui-se por \sref{II.5.2.1-fr} que $X$ é um esquema afim.
+
+
+\begin{corollary}[5.2.3]
+\label{II.5.2.3-fr}
+Se $f:X\to Y$ é um morfismo afim, então, para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$, o homomorfismo canônico $\mathrm{H}^1(Y,f_*(\mathcal{F}))\to\mathrm{H}^1(X,\mathcal{F})$ é bijetivo.
+\end{corollary}
+
+\oldpage[II]{99}
+
+Tem-se a sequência exata
+\[
+  0\to\mathrm{H}^1(Y,f_*(\mathcal{F}))\to
+  \mathrm{H}^1(X,\mathcal{F})\to
+  \mathrm{H}^0(Y,\mathrm{R}^1f_*(\mathcal{F}))
+\]
+dos termos de baixo grau da sequência espectral de Leray, e a conclusão decorre de \sref{II.5.2.2-fr}.
+
+
+\begin{remark}[5.2.4]
+\label{II.5.2.4-fr}
+No Capítulo~III,~\textsection1, provaremos que, se $X$ é afim, então $\mathrm{H}^i(X,\mathcal{F})=0$ para todo $i>0$ e todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$.
+\end{remark}
+
+\subsection{Morfismos quase-projetivos}
+\label{subsection:II.5.3-fr}
+
+\begin{definition}[5.3.1]
+\label{II.5.3.1-fr}
+Diz-se que um morfismo $f:X\to Y$ é quase-projetivo, ou que $X$ (considerado como $Y$-pré-esquema por meio de $f$) é quase-projetivo sobre $Y$, ou que $X$ é um $Y$-esquema quase-projetivo, se $f$ é de tipo finito e existe um $\mathcal{O}_X$-módulo invertível $f$-amplo.
+\end{definition}
+
+Observa-se que essa noção \emph{não é local sobre} $Y$:
+os contraexemplos de Nagata~\cite{II-26} e de Hironaka mostram que, mesmo que $X$ e $Y$ sejam esquemas algébricos não singulares sobre um corpo algebricamente fechado, todo ponto de $Y$ pode ter uma vizinhança afim $U$ tal que $f^{-1}(U)$ seja quase-projetivo sobre $U$, sem que $f$ seja quase-projetivo.
+
+Observa-se que um morfismo quase-projetivo é necessariamente \emph{separado} \sref{II.4.6.1-fr}.
+Quando $Y$ é quase-compacto, é equivalente dizer que $f$ é quase-projetivo ou que $f$ é de tipo finito e existe um $\mathcal{O}_X$-módulo \emph{muito amplo} relativamente a $f$ (\sref{II.4.6.2-fr} e \sref{II.4.6.11-fr}).
+Além disso:
+
+\begin{proposition}[5.3.2]
+\label{II.5.3.2-fr}
+Sejam $Y$ um esquema quase-compacto ou um pré-esquema cujo espaço subjacente seja noetheriano, e $X$ um $Y$-pré-esquema.
+As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[{\rm(a)}] $X$ é um $Y$-esquema quase-projetivo.
+  \item[{\rm(b)}] $X$ é de tipo finito sobre $Y$, e existe um $\mathcal{O}_Y$-módulo quase-coerente de tipo finito $\mathcal{E}$ tal que $X$ seja $Y$-isomorfo a um subpré-esquema de $\mathbf{P}(\mathcal{E})$.
+  \item[{\rm(c)}] $X$ é de tipo finito sobre $Y$, e existe uma $\mathcal{O}_Y$-álgebra graduada quase-coerente $\mathcal{S}$ tal que $\mathcal{S}_1$ seja de tipo finito e gere $\mathcal{S}$, e tal que $X$ seja $Y$-isomorfo a um subpré-esquema induzido sobre um aberto denso em toda parte de $\operatorname{Proj}(\mathcal{S})$.
+\end{enumerate}
+\end{proposition}
+
+
+Isso decorre imediatamente da observação anterior e de \sref{II.4.4.3-fr}, \sref{II.4.4.6-fr} e \sref{II.4.4.7-fr}.
+
+
+Observa-se que, quando $Y$ é um pré-esquema \emph{noetheriano}, pode-se, nas condições~\textit{(b)} e \textit{(c)} de \sref{II.5.3.2-fr}, suprimir a hipótese de que $X$ seja de tipo finito sobre $Y$, pois ela é então automaticamente satisfeita \sref[I]{I.6.3.5-fr}.
+
+\begin{corollary}[5.3.3]
+\label{II.5.3.3-fr}
+Seja $Y$ um esquema quase-compacto tal que exista um $\mathcal{O}_Y$-módulo amplo $\mathcal{L}$ \sref{II.4.5.3-fr}.
+Para que um $Y$-esquema $X$ seja quase-projetivo, é necessário e suficiente que ele seja de tipo finito sobre $Y$ e isomorfo a um $Y$-subesquema de um fibrado projetivo da forma $\mathbf{P}_Y^r$.
+\end{corollary}
+
+
+Com efeito, se $\mathcal{E}$ é um $\mathcal{O}_Y$-módulo quase-coerente de tipo finito, $\mathcal{E}$ é isomorfo a um quociente de um $\mathcal{O}_Y$-módulo $\mathcal{L}^{\otimes(-n)}\otimes_{\mathcal{O}_Y}\mathcal{O}_Y^k$ \sref{II.4.5.5-fr}; portanto, $\mathbf{P}(\mathcal{E})$ é isomorfo a um subesquema fechado de $\mathbf{P}_Y^{k-1}$ (\sref{II.4.1.2-fr} e \sref{II.4.1.4-fr}).
+
+
+\begin{proposition}[5.3.4]
+\label{II.5.3.4-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[{\rm(i)}] Todo morfismo quase-afim de tipo finito (e, em particular, toda imersão quase-compacta ou todo morfismo afim de tipo finito) é quase-projetivo.
+  \item[{\rm(ii)}] Se $f:X\to Y$ e $g:Y\to Z$ são quase-projetivos, e se $Z$ é quase-compacto, então $g\circ f$ é quase-projetivo.
+
+\oldpage[II]{100}
+  \item[{\rm(iii)}] Se $f:X\to Y$ é um $S$-morfismo quase-projetivo, então $f_{(S')}:X_{(S')}\to Y_{(S')}$ é quase-projetivo para toda extensão $S'\to S$ do pré-esquema de base.
+  \item[{\rm(iv)}] Se $f:X\to Y$ e $g:X'\to Y'$ são dois $S$-morfismos quase-projetivos, então $f\times_Sg$ é quase-projetivo.
+  \item[{\rm(v)}] Se $f:X\to Y$ e $g:Y\to Z$ são dois morfismos tais que $g\circ f$ seja quase-projetivo, e se $g$ é separado ou $X$ localmente noetheriano, então $f$ é quase-projetivo.
+  \item[{\rm(vi)}] Se $f$ é um morfismo quase-projetivo, o mesmo vale para $f_{\mathrm{red}}$.
+\end{enumerate}
+\end{proposition}
+
+
+(i) decorre de \sref{II.5.1.6-fr} e \sref{II.5.1.10-fr}[(i)].
+As outras afirmações são consequências imediatas da definição~\sref{II.5.3.1-fr}, das propriedades dos morfismos de tipo finito \sref[I]{I.6.3.4-fr} e de \sref{II.4.6.13-fr}.
+
+
+\begin{remark}[5.3.5]
+\label{II.5.3.5-fr}
+Observa-se que pode ocorrer que $f_{\mathrm{red}}$ seja quase-projetivo sem que $f$ o seja, mesmo supondo que $Y$ seja o espectro de uma álgebra de posto finito sobre $\mathbf{C}$ e que $f$ seja próprio.
+\end{remark}
+
+\begin{corollary}[5.3.6]
+\label{II.5.3.6-fr}
+Se $X$ e $X'$ são dois $Y$-esquemas quase-projetivos, então $X\amalg X'$ é um $Y$-esquema quase-projetivo.
+\end{corollary}
+
+
+Isso decorre de \sref{II.4.6.18-fr}.
+
+
+\subsection{Morfismos próprios e morfismos universalmente fechados}
+\label{subsection:II.5.4-fr}
+\label{II.5.4-fr}
+
+\begin{definition}[5.4.1]
+\label{II.5.4.1-fr}
+Diz-se que um morfismo de pré-esquemas $f:X\to Y$ é próprio se satisfaz as duas condições seguintes:
+\begin{enumerate}
+  \item[(a)] $f$ é separado e de tipo finito;
+  \item[(b)] para todo pré-esquema $Y'$ e todo morfismo $Y'\to Y$, a projeção $f_{(Y')}:X\times_YY'\to Y'$ é um morfismo fechado \sref[I]{I.2.2.6-fr}.
+\end{enumerate}
+
+Quando assim ocorre, diz-se também que $X$ (considerado como um $Y$-pré-esquema cujo morfismo estrutural é $f$) é próprio sobre $Y$.
+\end{definition}
+
+É imediato que as condições~\textit{(a)} e \textit{(b)} são \emph{locais sobre} $Y$.
+Para verificar que a imagem de um subconjunto fechado $Z$ de $X\times_YY'$ pela projeção $q:X\times_YY'\to Y'$ é fechada em $Y'$, basta ver que $q(Z)\cap U'$ é fechado em $U'$ para todo aberto afim $U'$ de $Y'$;
+como $q(Z)\cap U'=q(Z\cap q^{-1}(U'))$, e como $q^{-1}(U')$ se identifica com $X\times_YU'$ \sref[I]{I.4.4.1-fr}, vê-se que, para verificar a condição~\textit{(b)} da Definição~\sref{II.5.4.1-fr}, pode-se limitar ao caso em que $Y'$ é um esquema \emph{afim}.
+Ver-se-á mais adiante \sref{II.5.6.3-fr} que, se $Y$ é localmente noetheriano, pode-se até restringir a verificar \textit{(b)} quando $Y'$ é de tipo finito sobre $Y$.
+
+É claro que todo morfismo próprio é \emph{fechado}.
+
+\begin{proposition}[5.4.2]
+\label{II.5.4.2-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[{\rm(i)}] Uma imersão fechada é um morfismo próprio.
+  \item[{\rm(ii)}] O composto de dois morfismos próprios é próprio.
+  \item[{\rm(iii)}] Se $X$ e $Y$ são $S$-pré-esquemas e $f:X\to Y$ é um $S$-morfismo próprio, então $f_{(S')}:X_{(S')}\to Y_{(S')}$ é próprio para toda extensão $S'\to S$ do pré-esquema de base.
+  \item[{\rm(iv)}] Se $f:X\to Y$ e $g:X'\to Y'$ são dois $S$-morfismos próprios, o $S$-morfismo $f\times_Sg:X\times_SY\to X'\times_SY'$ é próprio.
+\end{enumerate}
+\end{proposition}
+\oldpage[II]{101}
+
+Basta demonstrar (i), (ii) e (iii) \sref[I]{I.3.5.1-fr}.
+Em cada um desses três casos, a verificação da condição~\textit{(a)} de \sref{II.5.4.1-fr} decorre de resultados anteriores (\sref[I]{I.5.5.1-fr} e \sref[I]{I.6.3.4-fr}); resta verificar a condição~\textit{(b)}.
+Isso é imediato no caso (i), pois, se $X\to Y$ é uma imersão fechada, o mesmo vale para $X\times_YY'\to Y\times_YY'=Y'$ (\sref[I]{I.4.3.2-fr} e \sref[I]{I.3.3.3-fr}).
+Para demonstrar (ii), consideremos dois morfismos próprios $X\to Y$ e $Y\to Z$, e um morfismo $Z'\to Z$.
+Pode-se escrever $X\times_ZZ'=X\times_Y(Y\times_ZZ')$ \sref[I]{I.3.3.9.1-fr}; por conseguinte, a projeção $X\times_ZZ'\to Z'$ se fatora como $X\times_Y(Y\times_ZZ')\to Y\times_ZZ'\to Z'$.
+Levando em conta a observação inicial, (ii) decorre, portanto, do fato de que o composto de dois morfismos fechados é fechado.
+Finalmente, para todo morfismo $S'\to S$, $X_{(S')}$ se identifica com $X\times_YY_{(S')}$ \sref[I]{I.3.3.11-fr}; para todo morfismo $Z\to Y_{(S')}$, pode-se escrever
+\[
+  X_{(S')}\times_{Y_{(S')}}Z
+  =(X\times_YY_{(S')})\times_{Y_{(S')}}Z=X\times_YZ~;
+\]
+como, por hipótese, $X\times_YZ\to Z$ é fechado, isso demonstra (iii).
+
+
+\begin{corollary}[5.4.3]
+\label{II.5.4.3-fr}
+Sejam $f:X\to Y$ e $g:Y\to Z$ dois morfismos tais que $g\circ f$ seja próprio.
+\begin{enumerate}
+  \item[{\rm(i)}] Se $g$ é separado, então $f$ é próprio.
+  \item[{\rm(ii)}] Se $g$ é separado e de tipo finito, e se $f$ é sobrejetivo, então $g$ é próprio.
+\end{enumerate}
+\end{corollary}
+
+
+(i) decorre de \sref{II.5.4.2-fr} pelo procedimento geral \sref[I]{I.5.5.12-fr}.
+Para demonstrar (ii), basta verificar a condição~\textit{(b)} da Definição~\sref{II.5.4.1-fr}.
+Para todo morfismo $Z'\to Z$, o diagrama
+\[
+  \xymatrix{
+    X\times_ZZ'\ar[r]^{f\times1_{Z'}}\ar[dr]_p &
+    Y\times_ZZ'\ar[d]^{p'}\\
+    & Z'
+  }
+\]
+(onde $p$ e $p'$ são as projeções) é comutativo \sref[I]{I.3.2.1-fr};
+além disso, $f\times1_{Z'}$ é sobrejetivo porque $f$ o é \sref[I]{I.3.5.2-fr}, e $p$ é um morfismo fechado por hipótese.
+Todo subconjunto fechado $F$ de $Y\times_ZZ'$ é, então, a imagem por $f\times1_{Z'}$ de um subconjunto fechado $E$ de $X\times_ZZ'$; logo, $p'(F)=p(E)$ é fechado em $Z'$ por hipótese, donde o corolário.
+
+
+\begin{corollary}[5.4.4]
+\label{II.5.4.4-fr}
+Se $X$ é um pré-esquema próprio sobre $Y$, e $\mathcal{S}$ é uma $\mathcal{O}_Y$-álgebra quase-coerente, então todo $Y$-morfismo $f:X\to\operatorname{Proj}(\mathcal{S})$ é próprio (e, \emph{a fortiori}, fechado).
+\end{corollary}
+
+
+Com efeito, o morfismo estrutural $p:\operatorname{Proj}(\mathcal{S})\to Y$ é separado, e $p\circ f$ é próprio por hipótese.
+
+
+\begin{corollary}[5.4.5]
+\label{II.5.4.5-fr}
+Seja $f:X\to Y$ um morfismo separado de tipo finito.
+Sejam $(X_i)_{1\leq i\leq n}$ \textup{(resp. $(Y_i)_{1\leq i\leq n}$)} uma família finita de subpré-esquemas fechados de $X$ \textup{(resp. de $Y$)}, e $j_i$ \textup{(resp. $h_i$)} a injeção canônica $X_i\to X$ \textup{(resp. $Y_i\to Y$)}.
+Suponhamos que o espaço subjacente a $X$ seja a união dos $X_i$ e que, para todo $i$, exista um morfismo $f_i:X_i\to Y_i$ tal que o diagrama
+\[
+  \xymatrix{
+    X_i\ar[r]^{f_i}\ar[d]_{j_i} & Y_i\ar[d]^{h_i}\\
+    X\ar[r]_f & Y
+  }
+\]
+seja comutativo.
+Então, para que $f$ seja próprio, é necessário e suficiente que cada um dos $f_i$ o seja.
+\end{corollary}
+\oldpage[II]{102}
+
+Se $f$ é próprio, o mesmo vale para $f\circ j_i$, pois $j_i$ é uma imersão fechada \sref{II.5.4.2-fr};
+como $h_i$ é uma imersão fechada, e portanto um morfismo separado, $f_i$ é próprio por \sref{II.5.4.3-fr}.
+Reciprocamente, suponhamos que cada um dos $f_i$ seja próprio e consideremos o pré-esquema $Z$, \emph{soma} dos $X_i$; seja $u$ o morfismo $Z\to X$ que se reduz a $j_i$ em cada $X_i$.
+A restrição de $f\circ u$ a cada $X_i$ é igual a $f\circ j_i=h_i\circ f_i$ e, portanto, é própria, pois tanto $h_i$ quanto $f_i$ o são \sref{II.5.4.2-fr};
+decorre então imediatamente da Definição~\sref{II.5.4.1-fr} que $u$ é próprio.
+Mas, como $u$ é sobrejetivo por hipótese, conclui-se que $f$ é próprio por \sref{II.5.4.3-fr}.
+
+
+\begin{corollary}[5.4.6]
+\label{II.5.4.6-fr}
+Seja $f:X\to Y$ um morfismo separado e de tipo finito; para que $f$ seja próprio, é necessário e suficiente que $f_{\mathrm{red}}:X_{\mathrm{red}}\to Y_{\mathrm{red}}$ o seja.
+\end{corollary}
+
+
+É um caso particular de \sref{II.5.4.5-fr}, com $n=1$, $X_1=X_{\mathrm{red}}$ e $Y_1=Y_{\mathrm{red}}$ \sref[I]{I.5.1.5-fr}.
+
+
+\begin{env}[5.4.7]
+\label{II.5.4.7-fr}
+Se $X$ e $Y$ são pré-esquemas noetherianos e $f:X\to Y$ é um morfismo separado de tipo finito, pode-se, para verificar que $f$ seja próprio, reduzir ao caso de morfismos \emph{dominantes} de pré-esquemas \emph{íntegros}.
+Com efeito, sejam $X_i$ ($1\leq i\leq n$) as componentes irredutíveis, em número finito, de $X$ e consideremos, para cada $i$, o único subpré-esquema fechado reduzido de $X$ que tem $X_i$ como espaço subjacente, o qual continuaremos a denotar por $X_i$ \sref[I]{I.5.2.1-fr}.
+Seja, por outro lado, $Y_i$ o único subpré-esquema fechado reduzido de $Y$ que tem $\overline{f(X_i)}$ como espaço subjacente.
+Se $g_i$ (resp. $h_i$) é o morfismo de injeção $X_i\to X$ (resp. $Y_i\to Y$), conclui-se que $f\circ g_i=h_i\circ f_i$, onde $f_i$ é um morfismo dominante $X_i\to Y_i$ \sref[I]{I.5.2.2-fr};
+está-se, então, nas condições de aplicação de \sref{II.5.4.5-fr}, e, para que $f$ seja próprio, é necessário e suficiente que todos os $f_i$ o sejam.
+\end{env}
+
+\begin{corollary}[5.4.8]
+\label{II.5.4.8-fr}
+Sejam $X$ e $Y$ dois $S$-pré-esquemas separados de tipo finito sobre $S$, e seja $f:X\to Y$ um $S$-morfismo.
+Para que $f$ seja próprio, é necessário e suficiente que, para todo $S$-pré-esquema $S'$, o morfismo $f\times_S1_{S'}:X\times_SS'\to Y\times_SS'$ seja fechado.
+\end{corollary}
+
+
+Observemos primeiro que, se $g:X\to S$ e $h:Y\to S$ são os morfismos estruturais, tem-se, por definição, $g=h\circ f$; portanto, $f$ é separado e de tipo finito (\sref[I]{I.5.5.1-fr} e \sref[I]{I.6.3.4-fr}).
+Se $f$ é próprio, o mesmo vale para $f\times_S1_{S'}$ \sref{II.5.4.2-fr}; \emph{a fortiori}, $f\times_S1_{S'}$ é fechado.
+Reciprocamente, suponhamos satisfeita a condição do enunciado e seja $Y'$ um $Y$-pré-esquema;
+$Y'$ pode também ser considerado como um $S$-pré-esquema e, como $Y\to S$ é separado, $X\times_YY'$ se identifica com um subpré-esquema fechado de $X\times_SY'$ \sref[I]{I.5.4.2-fr}.
+No diagrama comutativo
+\[
+  \xymatrix{
+    X\times_YY'\ar[r]^{f\times1_{Y'}}\ar[d] &
+    Y\times_YY'=Y'\ar[d]\\
+    X\times_SY'\ar[r]_{f\times1_{S'}} & Y\times_SY'
+  }
+\]
+as setas verticais são imersões fechadas; decorre imediatamente que, se $f\times1_{S'}$ é um morfismo fechado, o mesmo vale para $f\times1_{Y'}$.
+
+
+\begin{remark}[5.4.9]
+\label{II.5.4.9-fr}
+Diremos que um morfismo $f:X\to Y$ é \emph{universalmente fechado} se satisfaz a condição~\textup{(b)} da Definição~\sref{II.5.4.1-fr}.
+O leitor observará que,
+\oldpage[II]{103}
+nas proposições \sref{II.5.4.2-fr} a \sref{II.5.4.8-fr}, pode-se substituir em toda parte ``próprio'' por ``universalmente fechado'' sem modificar a validade dos resultados (e, nas hipóteses de \sref{II.5.4.3-fr}, \sref{II.5.4.5-fr}, \sref{II.5.4.6-fr} e \sref{II.5.4.8-fr}, podem-se omitir as condições de finitude).
+\end{remark}
+
+\begin{env}[5.4.10]
+\label{II.5.4.10-fr}
+Seja $f:X\to Y$ um morfismo de tipo finito.
+Diremos que um subconjunto fechado $Z$ de $X$ é \emph{próprio sobre $Y$} (ou \emph{$Y$-próprio}, ou \emph{próprio para $f$}) se a restrição de $f$ a um subpré-esquema fechado de $X$ cujo espaço subjacente seja $Z$ \sref[I]{I.5.2.1-fr} é \emph{própria}.
+Como essa restrição é então separada, decorre de \sref{II.5.4.6-fr} e \sref[I]{I.5.5.1-fr}[(vi)] que a propriedade precedente \emph{não depende} do subpré-esquema fechado de $X$ que tem $Z$ como espaço subjacente.
+Se $g:X'\to X$ é um morfismo \emph{próprio}, então $g^{-1}(Z)$ é um subconjunto \emph{próprio} de $X'$:
+se $T$ é um subpré-esquema de $X$ cujo espaço subjacente é $Z$, basta observar que a restrição de $g$ ao subpré-esquema fechado $g^{-1}(T)$ de $X'$ é um morfismo próprio $g^{-1}(T)\to T$ por \sref{II.5.4.2-fr}[(iii)], e aplicar em seguida \sref{II.5.4.2-fr}[(ii)].
+Por outro lado, se $X''$ é um $Y$-\emph{esquema} de tipo finito e $u:X\to X''$ é um $Y$-morfismo, então $u(Z)$ é um subconjunto \emph{próprio} de $X''$;
+com efeito, tomemos para $T$ o subpré-esquema fechado reduzido de $X$ cujo espaço subjacente é $Z$;
+como a restrição de $f$ a $T$ é própria, o mesmo vale para a restrição de $u$ a $T$ \sref{II.5.4.3-fr}[(i)], logo $u(Z)$ é fechado em $X''$;
+seja $T''$ um subpré-esquema fechado de $X''$ cujo espaço subjacente é $u(Z)$ \sref[I]{I.5.2.1-fr}, de modo que $u|T$ se fatore como \[
+  T\xrightarrow{v}T''\xrightarrow{j}X''
+\], onde $j$ é a injeção canônica \sref[I]{I.5.2.2-fr}; então $v$ é próprio e sobrejetivo (\hyperref[II.5.4.5-fr]{5.4.5});
+se $g$ é a restrição a $T''$ do morfismo estrutural $X''\to Y$, então $g$ é separado e de tipo finito, e tem-se $f|T=g\circ v$;
+decorre, portanto, de \sref{II.5.4.3-fr}[(ii)] que $g$ é próprio, donde nossa afirmação.
+\end{env}
+
+Decorre, em particular, dessas observações que, se $Z$ é um subconjunto $Y$-próprio de $X$, então:
+\begin{enumerate}
+  \item para todo subpré-esquema fechado $X'$ de $X$, $Z\cap X'$ é um subconjunto $Y$-próprio de $X'$; e
+  \item se $X$ é um subpré-esquema de um $Y$-esquema de tipo finito $X''$, então $Z$ é também um subconjunto $Y$-próprio de $X''$ (e, em particular, é \emph{fechado em} $X''$).
+\end{enumerate}
+
+\subsection{Morfismos projetivos}
+\label{subsection:II.5.5-fr}
+
+\begin{proposition}[5.5.1]
+\label{II.5.5.1-fr}
+Seja $X$ um $Y$-pré-esquema.
+As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[{\rm(a)}] $X$ é $Y$-isomorfo a um subpré-esquema \emph{fechado} de um fibrado projetivo $\mathbf{P}(\mathcal{E})$, onde $\mathcal{E}$ é um $\mathcal{O}_Y$-módulo quase-coerente de tipo finito.
+  \item[{\rm(b)}] Existe uma $\mathcal{O}_Y$-álgebra graduada quase-coerente $\mathcal{S}$ tal que $\mathcal{S}_1$ seja de tipo finito e gere $\mathcal{S}$, e tal que $X$ seja $Y$-isomorfo a $\operatorname{Proj}(\mathcal{S})$.
+\end{enumerate}
+\end{proposition}
+
+
+A condição~\textit{(a)} implica \textit{(b)} em virtude de \sref{II.3.6.2-fr}[(ii)]: se $\mathcal{J}$ é um feixe graduado quase-coerente de ideais de $\mathbf{S}(\mathcal{E})$, a $\mathcal{O}_Y$-álgebra graduada quase-coerente $\mathcal{S}=\mathbf{S}(\mathcal{E})/\mathcal{J}$ é gerada por $\mathcal{S}_1$, e este último, imagem canônica de $\mathcal{E}$, é um $\mathcal{O}_Y$-módulo de tipo finito.
+A condição~\textit{(b)} implica \textit{(a)} em virtude de \sref{II.3.6.2-fr}, aplicado ao caso em que $\mathcal{M}\to\mathcal{S}_1$ é a aplicação identidade.
+
+\oldpage[II]{104}
+\begin{definition}[5.5.2]
+\label{II.5.5.2-fr}
+Diz-se que um $Y$-pré-esquema $X$ é projetivo sobre $Y$, ou que é um $Y$-esquema projetivo, se satisfaz as condições equivalentes~\textup{(a)} e \textup{(b)} de \sref{II.5.5.1-fr}.
+Diz-se que um morfismo $f:X\to Y$ é projetivo se faz de $X$ um $Y$-esquema projetivo.
+\end{definition}
+
+É claro que, se $f:X\to Y$ é projetivo, existe um $\mathcal{O}_X$-módulo \emph{muito amplo} relativamente a $f$ \sref{II.4.4.2-fr}.
+
+\begin{theorem}[5.5.3]
+\label{II.5.5.3-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[{\rm(i)}] Todo morfismo projetivo é quase-projetivo e próprio.
+  \item[{\rm(ii)}] Reciprocamente, seja $Y$ um esquema quase-compacto ou um pré-esquema cujo espaço subjacente seja noetheriano; então todo morfismo $f:X\to Y$ que seja quase-projetivo e próprio é projetivo.
+\end{enumerate}
+\end{theorem}
+
+
+\medskip\noindent
+\begin{enumerate}
+  \item[(i)] É claro que, se $f:X\to Y$ é projetivo, então é de tipo finito e quase-projetivo (portanto, em particular, separado); além disso, decorre imediatamente de \sref{II.5.5.1-fr}[\textit{(b)}] e de \sref{II.3.5.3-fr} que, se $f$ é projetivo, o mesmo vale para $f\times_Y1_{Y'}:X\times_YY'\to Y'$ para todo morfismo $Y'\to Y$.
+    Para mostrar que $f$ é universalmente fechado, basta, portanto, provar que todo morfismo projetivo $f$ é \emph{fechado}.
+    Como a questão é local sobre $Y$, pode-se supor que $Y=\operatorname{Spec}(A)$ e, por \sref{II.5.5.1-fr}, que $X=\operatorname{Proj}(S)$, onde $S$ é uma $A$-álgebra graduada gerada por um número finito de elementos de $S_1$.
+    Para todo $y\in Y$, a fibra $f^{-1}(y)$ se identifica com $\operatorname{Proj}(S)\times_Y\operatorname{Spec}(\boldsymbol{k}(y))$ \sref[I]{I.3.6.1-fr} e, portanto, também com $\operatorname{Proj}(S\otimes_A\boldsymbol{k}(y))$ \sref{II.2.8.10-fr};
+    assim, $f^{-1}(y)$ é vazia se, e somente se, $S\otimes_A\boldsymbol{k}(y)$ satisfaz a condição~(TN) \sref{II.2.7.4-fr}, isto é, se $S_n\otimes_A\boldsymbol{k}(y)=0$ para $n$ suficientemente grande.
+    Mas, como $(S_n)_y$ é um $\mathcal{O}_y$-módulo de tipo finito, a condição precedente implica que $(S_n)_y=0$ para $n$ suficientemente grande, em virtude do lema de Nakayama.
+    Se $\mathfrak a_n$ é o anulador, em $A$, do $A$-módulo $S_n$, a condição precedente implica ainda que $\mathfrak a_n\not\subset\mathfrak j_y$ para $n$ suficientemente grande \sref[0]{0.1.7.4-fr}.
+    Ora, como $S_nS_1=S_{n+1}$ por hipótese, tem-se $\mathfrak a_n\subset\mathfrak a_{n+1}$ e, se $\mathfrak a$ é a união dos $\mathfrak a_n$, vê-se, portanto, que $f(X)=V(\mathfrak a)$, o que demonstra que $f(X)$ é fechado em $Y$.
+    Se, agora, $X'$ é um subconjunto fechado qualquer de $X$, existe um subpré-esquema fechado de $X$ cujo espaço subjacente é $X'$ \sref[I]{I.5.2.1-fr}, e é claro, por \sref{II.5.5.1-fr}[\textit{(a)}], que o morfismo $X'\to X\xrightarrow{f}Y$ é projetivo; portanto, $f(X')$ é fechado em $Y$.
+  \item[(ii)] A hipótese sobre $Y$ e o fato de que $f$ é quase-projetivo implicam a existência de um $\mathcal{O}_Y$-módulo quase-coerente de tipo finito $\mathcal{E}$ e de uma $Y$-imersão $j:X\to\mathbf{P}(\mathcal{E})$ \sref{II.5.3.2-fr}.
+    Mas, como $f$ é próprio, $j$ é \emph{fechada} por \sref{II.5.4.4-fr}; portanto, $f$ é projetivo.
+\end{enumerate}
+
+
+\par\medskip\noindent\textit{Observações (5.5.4). ---\ }
+\label{II.5.5.4-fr}
+
+\begin{enumerate}
+  \item[(i)] Seja $f:X\to Y$ um morfismo tal que: 1\textsuperscript{o} $f$ seja \emph{próprio}; 2\textsuperscript{o} exista um $\mathcal{O}_X$-módulo $\mathcal{L}$ \emph{muito amplo} relativamente a $f$; 3\textsuperscript{o} o $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{E}=f_*(\mathcal{L})$ seja \emph{de tipo finito}.
+    Então $f$ é um morfismo \emph{projetivo}: com efeito, por \sref{II.4.4.4-fr}, existe uma $Y$-imersão $r:X\to\mathbf{P}(\mathcal{E})$ e, como $f$ é próprio, $r$ é uma imersão \emph{fechada} \sref{II.5.4.4-fr}.
+    Ver-se-á no Capítulo~III, \textsection3, que, quando $Y$ é \emph{localmente noetheriano}, a condição 3\textsuperscript{o} acima é consequência das outras duas; portanto, nesse caso, as condições 1\textsuperscript{o} e 2\textsuperscript{o} \emph{caracterizam} os morfismos projetivos e, se $Y$ é quase-compacto, pode-se substituir a condição 2\textsuperscript{o} pela hipótese de que existe um $\mathcal{O}_X$-módulo \emph{amplo} relativamente a $f$ \sref{II.4.6.11-fr}.
+  \item[(ii)] Seja $Y$ um esquema quase-compacto tal que exista um $\mathcal{O}_Y$-módulo amplo.
+    Para que um $Y$-esquema $X$ seja \emph{projetivo}, é necessário e suficiente que seja $Y$-isomorfo a um $Y$-subesquema \emph{fechado} de um fibrado projetivo da forma $\mathbf{P}_Y^r$.
+    A condição é evidentemente suficiente.
+\oldpage[II]{105}
+Reciprocamente, se $X$ é projetivo sobre $Y$, é quase-projetivo; portanto, existe uma $Y$-imersão $j$ de $X$ em algum $\mathbf{P}_Y^r$ \sref{II.5.3.3-fr}, que é \emph{fechada} por \sref{II.5.4.4-fr} e \sref{II.5.5.3-fr}.
+  \item[\rm{(iii)}] O raciocínio de \sref{II.5.5.3-fr} mostra que, para todo pré-esquema $Y$ e todo inteiro $r\geq0$, o morfismo estrutural $\mathbf{P}_Y^r\to Y$ é \emph{sobrejetivo}, pois, se se puser $\mathcal{S}=\mathbf{S}_{\mathcal{O}_Y}(\mathcal{O}_Y^{r+1})$, ter-se-á evidentemente $\mathcal{S}_y=\mathbf{S}_{\boldsymbol{k}(y)}((\boldsymbol{k}(y))^{r+1})$ \sref{II.1.7.3-fr}, e portanto $(\mathcal{S}_n)_y\neq0$ para todo $y\in Y$ e todo $n\geq0$.
+  \item[\rm{(iv)}] Resulta dos exemplos de Nagata~\cite{II-26} que existem morfismos próprios que não são quase-projetivos.
+\end{enumerate}
+
+
+\begin{proposition}[5.5.5]
+\label{II.5.5.5-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[\rm{(i)}] Uma imersão fechada é um morfismo projetivo.
+  \item[\rm{(ii)}] Se $f:X\to Y$ e $g:Y\to Z$ são morfismos projetivos, e se $Z$ é um esquema quase-compacto ou um pré-esquema cujo espaço subjacente é noetheriano, então $g\circ f$ é projetivo.
+  \item[\rm{(iii)}] Se $f:X\to Y$ é um $S$-morfismo projetivo, então $f_{(S')}:X_{(S')}\to Y_{(S')}$ é projetivo para toda extensão $S'\to S$ do pré-esquema de base.
+  \item[\rm{(iv)}] Se $f:X\to Y$ e $g:X'\to Y'$ são $S$-morfismos projetivos, o mesmo vale para $f\times_Sg$.
+  \item[\rm{(v)}] Se $g\circ f$ é um morfismo projetivo e $g$ é separado, então $f$ é projetivo.
+  \item[\rm{(vi)}] Se $f$ é projetivo, o mesmo vale para $f_{\mathrm{red}}$.
+\end{enumerate}
+\end{proposition}
+
+
+(i) resulta imediatamente de \sref{II.3.1.7-fr}.
+É preciso demonstrar aqui (iii) e (iv) separadamente, por causa da restrição introduzida sobre $Z$ em (ii) (cf.~\sref[I]{I.3.5.1-fr}).
+Para provar (iii), fica-se reduzido ao caso em que $S=Y$ \sref[I]{I.3.3.11-fr}, e a afirmação resulta então imediatamente de \sref{II.5.5.1-fr}[\textit{b}] e \sref{II.3.5.3-fr}.
+Para demonstrar (iv), fica-se reduzido imediatamente ao caso em que $X=\mathbf{P}(\mathcal{E})$ e $X'=\mathbf{P}(\mathcal{E}')$, sendo $\mathcal{E}$ (resp. $\mathcal{E}'$) um $\mathcal{O}_Y$-módulo (resp. um $\mathcal{O}_{Y'}$-módulo) quase-coerente de tipo finito.
+Sejam $p$ e $p'$ as projeções canônicas de $T=Y\times_SY'$ em $Y$ e $Y'$, respectivamente; por \sref{II.4.1.3.1-fr}, tem-se $\mathbf{P}(p^*(\mathcal{E}))=\mathbf{P}(\mathcal{E})\times_YT$ e $\mathbf{P}(p'^*(\mathcal{E}'))=\mathbf{P}(\mathcal{E}')\times_{Y'}T$; daí
+\begin{align*}
+\mathbf{P}(p^*(\mathcal{E}))\times_T\mathbf{P}(p'^*(\mathcal{E}'))
+&=(\mathbf{P}(\mathcal{E})\times_YT)\times_T
+(T\times_{Y'}\mathbf{P}(\mathcal{E}'))\\
+&=\mathbf{P}(\mathcal{E})\times_Y
+(T\times_{Y'}\mathbf{P}(\mathcal{E}'))
+=\mathbf{P}(\mathcal{E})\times_S\mathbf{P}(\mathcal{E}')
+\end{align*}
+substituindo $T$ por $Y\times_SY'$ e utilizando \sref[I]{I.3.3.9.1-fr}.
+Ora, $p^*(\mathcal{E})$ e $p'^*(\mathcal{E}')$ são de tipo finito sobre $T$ \sref[0]{0.5.2.4-fr}, e portanto o mesmo vale para $p^*(\mathcal{E})\otimes_{\mathcal{O}_T}p'^*(\mathcal{E}')$;
+como \[
+\mathbf{P}(p^*(\mathcal{E}))\times_T\mathbf{P}(p'^*(\mathcal{E}'))
+\] se identifica com um subpré-esquema fechado de $\mathbf{P}(p^*(\mathcal{E})\otimes_{\mathcal{O}_T}p'^*(\mathcal{E}'))$ \sref{II.4.3.3-fr}, isso termina de provar (iv).
+Para obter (v) e (vi), pode-se aplicar \sref[I]{I.5.5.13-fr}, pois todo subpré-esquema fechado de um $Y$-esquema projetivo é um $Y$-esquema projetivo por \sref{II.5.5.1-fr}[\textit{a}].
+
+Resta provar (ii); em virtude da hipótese sobre $Z$, isso resulta de \sref{II.5.5.3-fr}, \sref{II.5.3.4-fr}[ii] e \sref{II.5.4.2-fr}[ii].
+
+
+\begin{proposition}[5.5.6]
+\label{II.5.5.6-fr}
+Se $X$ e $X'$ são dois $Y$-esquemas projetivos, então $X\amalg X'$ é um $Y$-esquema projetivo.
+\end{proposition}
+
+
+É uma consequência evidente de \sref{II.5.5.2-fr} e \sref{II.4.3.6-fr}.
+
+
+\begin{proposition}[5.5.7]
+\label{II.5.5.7-fr}
+Sejam $X$ um $Y$-esquema projetivo e $\mathcal{L}$ um $\mathcal{O}_X$-módulo amplo relativamente a $Y$;
+para toda seção $f$ de $\mathcal{L}$ sobre $X$, $X_f$ é afim sobre $Y$.
+\end{proposition}
+\oldpage[II]{106}
+
+Como a questão é local sobre $Y$, pode-se supor que $Y=\operatorname{Spec}(A)$; além disso, $X_{f^{\otimes n}}=X_f$, logo, substituindo $\mathcal{L}$ por um $\mathcal{L}^{\otimes n}$ conveniente, pode-se supor que $\mathcal{L}$ é muito amplo relativamente ao morfismo estrutural $q:X\to Y$ \sref{II.4.6.11-fr}.
+O homomorfismo canônico $\sigma:q^*(q_*(\mathcal{L}))\to\mathcal{L}$ é, portanto, sobrejetivo, e o morfismo correspondente
+\[
+r=r_{\mathcal{L},\sigma}:X\to P=\mathbf{P}(q_*(\mathcal{L}))
+\]
+é uma imersão tal que $\mathcal{L}=r^*(\mathcal{O}_P(1))$ \sref{II.4.4.4-fr}; além disso, como $X$ é próprio sobre $Y$, a imersão $r$ é fechada \sref{II.5.4.4-fr}.
+Por outro lado, tem-se, por definição, $f\in\Gamma(Y,q_*(\mathcal{L}))$, e $\sigma^\flat$ é a identidade de $q_*(\mathcal{L})$; resulta então da fórmula \sref{II.3.7.3.1-fr} que $X_f=r^{-1}(D_+(f))$;
+$X_f$ é, por conseguinte, um subpré-esquema fechado do esquema afim $D_+(f)$ e é, portanto, um esquema afim.
+
+
+Tomando, em particular, $Y=X$, obtém-se (levando em conta \sref{II.4.6.13-fr}[i]) o corolário seguinte, cuja demonstração direta é, aliás, imediata:
+\begin{corollary}[5.5.8]
+\label{II.5.5.8-fr}
+Sejam $X$ um pré-esquema e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível.
+Para toda seção $f$ de $\mathcal{L}$ sobre $X$, $X_f$ é afim sobre $X$ (e, portanto, um esquema afim quando $X$ é um esquema afim).
+\end{corollary}
+
+\subsection{O lema de Chow}
+\label{subsection:II.5.6-fr}
+
+\begin{theorem}[5.6.1]
+\label{II.5.6.1-fr}
+(Lema de Chow).
+Sejam $S$ um pré-esquema e $X$ um $S$-esquema de tipo finito.
+Supõe-se verificada uma das hipóteses seguintes:
+\begin{enumerate}
+  \item[\rm{(a)}] $S$ é noetheriano;
+  \item[\rm{(b)}] $S$ é um esquema quase-compacto, e $X$ tem um número finito de componentes irredutíveis.
+\end{enumerate}
+Nessas condições:
+\begin{enumerate}
+  \item[\rm{(i)}] existe um $S$-esquema $X'$ \emph{quase-projetivo} sobre $S$ e um $S$-morfismo $f:X'\to X$ \emph{projetivo} e \emph{sobrejetivo};
+  \item[\rm{(ii)}] podem-se tomar $X'$ e $f$ tais que exista um aberto $U\subset X$ para o qual $U'=f^{-1}(U)$ seja denso em $X'$ e a restrição de $f$ a $U'$ seja um isomorfismo $U'\xrightarrow{\sim}U$;
+  \item[\rm{(iii)}] se $X$ é reduzido \textup{(resp.} irredutível, íntegro), pode-se supor que $X'$ é reduzido \textup{(resp.} irredutível, íntegro).
+\end{enumerate}
+\end{theorem}
+
+
+A demonstração faz-se em várias etapas.
+\begin{enumerate}
+  \item[(A)] Pode-se primeiro reduzir ao caso em que $X$ é \emph{irredutível}.
+    Com efeito, sob a hipótese~\textit{(a)}, $X$ é noetheriano; portanto, sob ambas as hipóteses, as componentes irredutíveis $X_i$ de $X$ são em número finito.
+    Se o teorema foi demonstrado para cada um dos subpré-esquemas fechados reduzidos de $X$ que têm os $X_i$ por espaços subjacentes, e se $X'_i$ e $f_i:X'_i\to X_i$ são, respectivamente, o pré-esquema e o morfismo correspondentes a $X_i$, então o pré-esquema $X'$, \emph{soma} dos $X'_i$, e o morfismo $f:X'\to X$ cuja restrição a cada $X'_i$ é $j_i\circ f_i$ (sendo $j_i$ a injeção canônica $X_i\to X$) satisfazem a conclusão do teorema.
+    É imediato, com efeito, que $X'$ é reduzido se todos os $X'_i$ o são; por outro lado, satisfaz-se (ii) tomando para $U$ a união dos conjuntos $U_i\cap\complement(\bigcup_{j\neq i}X_j)$.
+    Finalmente, como os $X'_i$ são quase-projetivos sobre $S$, também o é $X'$
+\oldpage[II]{107}
+    \sref{II.5.3.6-fr}; do mesmo modo, os morfismos $X'_i\to X$ são projetivos por \sref{II.5.5.5-fr}[i] e \sref{II.5.5.5-fr}[ii], logo $f$ é projetivo \sref{II.5.5.6-fr}, e é evidentemente sobrejetivo por definição.
+  \item[(B)] Suponhamos agora $X$ \emph{irredutível}.
+    Como o morfismo estrutural $r:X\to S$ é de tipo finito, há uma cobertura finita $(S_i)$ de $S$ por abertos afins e, para cada $i$, uma cobertura finita $(T_{ij})$ de $r^{-1}(S_i)$ por abertos afins; como o morfismo $T_{ij}\to S_i$ é afim e de tipo finito, ele é quase-projetivo \sref{II.5.3.4-fr}[i];
+    como, em cada uma das hipóteses~\textit{(a)} e \textit{(b)}, a imersão $S_i\to S$ é quase-compacta, ela é um morfismo quase-projetivo \sref{II.5.3.4-fr}[i], e portanto a restrição de $r$ a $T_{ij}$ é um morfismo quase-projetivo \sref{II.5.3.4-fr}[ii].
+    Denotemos os $T_{ij}$ por $U_k$ $(1\leq k\leq n)$.
+    Existe, para cada índice $k$, uma imersão aberta $\varphi_k:U_k\to P_k$, onde $P_k$ é projetivo sobre $S$ (\sref{II.5.3.2-fr} e \sref{II.5.5.2-fr}).
+    Seja $U=\bigcap_kU_k$; como $X$ é irredutível e os $U_k$ são não vazios, $U$ é não vazio e, portanto, denso em toda parte em $X$; as restrições a $U$ dos $\varphi_k$ definem um morfismo
+    \[
+\varphi:U\to P=P_1\times_SP_2\times\ldots\times_SP_n
+\]
+    de modo que os diagramas
+    \[
+\tag{5.6.1.1}
+\label{II.5.6.1.1-fr}
+\xymatrix{
+U\ar[r]^\varphi\ar[d]_{j_k} & P\ar[d]^{p_k}\\
+U_k\ar[r]_{\varphi_k} & P_k
+}
+\]
+    sejam comutativos, sendo $j_k$ a injeção canônica $U\to U_k$ e $p_k$ a projeção canônica $P\to P_k$.
+    Se $j$ é a injeção canônica $U\to X$, o morfismo $\psi=(j,\varphi)_S:U\to X\times_SP$ é uma \emph{imersão} \sref[I]{I.5.3.14-fr}.
+    Sob a hipótese~\textit{(a)}, $X\times_SP$ é localmente noetheriano (\sref{II.3.4.1-fr}, \sref[I]{I.6.3.7-fr} e \sref[I]{I.6.3.8-fr});
+    sob a hipótese~\textit{(b)}, $X\times_SP$ é um esquema quase-compacto (\sref[I]{I.5.5.1-fr} e \sref[I]{I.6.6.4-fr});
+    em ambos os casos, existe o \emph{fecho} $X'$ em $X\times_SP$ do subpré-esquema $Z$ associado a $\psi$ (e cujo espaço subjacente é $\psi(U)$), e $\psi$ se fatoriza como
+    \[
+\tag{5.6.1.2}
+\label{II.5.6.1.2-fr}
+\psi:U\xrightarrow{\psi'}X'\xrightarrow{h}X\times_SP
+\]
+    onde $\psi'$ é uma \emph{imersão aberta} e $h$ uma \emph{imersão fechada} \sref[I]{I.9.5.10-fr}.
+    Sejam $q_1:X\times_SP\to X$ e $q_2:X\times_SP\to P$ as projeções canônicas; poremos
+    \[
+\tag{5.6.1.3}
+\label{II.5.6.1.3-fr}
+f:X'\xrightarrow{h}X\times_SP\xrightarrow{q_1}X
+\]
+    \[
+\tag{5.6.1.4}
+\label{II.5.6.1.4-fr}
+g:X'\xrightarrow{h}X\times_SP\xrightarrow{q_2}P.
+\]
+    Veremos que $X'$ e $f$ satisfazem a conclusão do teorema.
+  \item[(C)] Mostremos primeiro que $f$ é \emph{projetivo} e \emph{sobrejetivo}, e que a restrição de $f$ a $U'=f^{-1}(U)$ é um \emph{isomorfismo} de $U'$ sobre $U$.
+    Como os $P_k$ são projetivos sobre $S$, o mesmo vale para $P$ \sref{II.5.5.5-fr}[iv], logo $X\times_SP$ é projetivo sobre $X$ \sref{II.5.5.5-fr}[iii], e o mesmo vale para $X'$, que é um subpré-esquema fechado de $X\times_SP$.
+    Por outro lado, tem-se $f\circ\psi'=q_1\circ(h\circ\psi')=q_1\circ\psi=j$, logo $f(X')$ contém o aberto denso em toda parte $U$ de $X$; mas $f$ é um morfismo \emph{fechado} \sref{II.5.5.3-fr}, portanto $f(X')=X$.
+    Observemos agora que $q_1^{-1}(U)=U\times_SP$ é induzido sobre um aberto de $X\times_SP$ e, por definição, o pré-esquema $U'=h^{-1}(U\times_SP)$ é induzido por $X'$ sobre o aberto $U'$; ele é, por conseguinte, o fecho \emph{relativo}
+\oldpage[II]{108}
+\emph{a} $U\times_SP$ do subpré-esquema $Z$ \sref[I]{I.9.5.8-fr}.
+Ora, a imersão $\psi$ se fatoriza como $U\xrightarrow{\Gamma_\varphi}U\times_SP\xrightarrow{j\times1}X\times_SP$ e, como $P$ é separado sobre $S$, o morfismo gráfico $\Gamma_\varphi$ é uma imersão fechada \sref[I]{I.5.4.3-fr}; logo $Z$ é um subpré-esquema \emph{fechado} de $U\times_SP$, de onde se conclui que $U'=Z$.
+Como, além disso, $\psi$ é uma imersão, a restrição de $f$ a $U'$ é um isomorfismo sobre $U$, inverso de $\psi'$; finalmente, por definição de $X'$, $U'$ é denso em $X'$.
+  \item[(D)] Provemos agora que $g$ é uma \emph{imersão}, o que estabelecerá que $X'$ é \emph{quase-projetivo} sobre $S$, pois $P$ é projetivo sobre $S$.
+    Ponhamos
+    \begin{align*}
+V_k&=\varphi_k(U_k) &&\text{(aberto de $P_k$)}\\
+W_k&=p_k^{-1}(V_k) &&\text{(aberto de $P$)}\\
+&\left.\begin{aligned}U'_k&=f^{-1}(U_k)\\U''_k&=g^{-1}(W_k)\end{aligned}\right\}
+&&\text{(abertos de $X'$)}
+\end{align*}
+    É claro que os $U'_k$ formam uma cobertura aberta de $X'$; veremos primeiro que o mesmo vale para os $U''_k$, provando que $U'_k\subset U''_k$.
+    Para isso, bastará mostrar que o diagrama
+    \[
+\tag{5.6.1.5}
+\label{II.5.6.1.5-fr}
+\xymatrix{
+U'_k\ar[r]^{g|U'_k}\ar[d]_{f|U'_k} & P\ar[d]^{p_k}\\
+U_k\ar[r]_{\varphi_k} & P_k
+}
+\]
+    é comutativo.
+    Ora, o pré-esquema $U'_k=h^{-1}(U_k\times_SP)$ é induzido por $X'$ sobre o aberto $U'_k$ e é, portanto, o fecho de $Z=U'\subset U'_k$ relativo a $U'_k$ \sref[I]{I.9.5.8-fr}.
+    Para mostrar a comutatividade do diagrama \sref{II.5.6.1.5-fr}, basta, portanto, como $P_k$ é um $S$-esquema, mostrar que, compondo esse diagrama com a injeção canônica $U'\to U'_k$ (ou, o que dá no mesmo em virtude do isomorfismo de $U'$ e $U$, com $\psi$), obtém-se um diagrama comutativo \sref[I]{I.9.5.6-fr}.
+    Mas, por definição, o diagrama que então se obtém não é outro senão \sref{II.5.6.1.1-fr}, donde nossa afirmação.
+
+    Os $W_k$ formam, portanto, uma cobertura aberta de $g(X')$; para provar que $g$ é uma imersão, basta ver que cada uma das restrições $g|U''_k$ é uma imersão em $W_k$ \sref[I]{I.4.2.4-fr}.
+    Para isso, consideremos o morfismo $u_k:W_k\xrightarrow{p_k}V_k\xrightarrow{\varphi_k^{-1}}U_k\to X$; como $X$ é separado sobre $S$, o morfismo gráfico $\Gamma_{u_k}:W_k\to X\times_SW_k$ é uma imersão fechada \sref[I]{I.5.4.3-fr}, logo o gráfico $T_k=\Gamma_{u_k}(W_k)$ é um subpré-esquema fechado de $X\times_SW_k$;
+    se mostrarmos que esse subpré-esquema majora $U'$, ele majorará também o
+subpré-esquema induzido por $X'$ sobre o aberto $X''_k$ de $X'$, por
+(\hyperref[I.9.5.8-fr]{\textbf{I}, 9.5.8}).
+        Como a restrição de $q_2$ a $T_k$ é um isomorfismo sobre $W_k$, a restrição de $g$ a $X''_k$ será uma imersão em $W_k$, e nossa afirmação estará demonstrada.
+    Seja $v_k$ a injeção canônica $U'\to X\times_SW_k$; devemos mostrar que existe um morfismo $w_k:U'\to W_k$ tal que $v_k=\Gamma_{u_k}\circ w_k$.
+    Por definição do produto, basta provar que $q_1\circ v_k=u_k\circ q_2\circ v_k$ \sref[I]{I.3.2.1-fr}, ou, compondo à direita
+\oldpage[II]{109}
+com o isomorfismo $\psi':U\to U'$, que $q_1\circ\psi=u_k\circ q_2\circ\psi$.
+Mas, como $q_1\circ\psi=j$ e $q_2\circ\psi=\varphi$, nossa afirmação resulta da comutatividade do diagrama \sref{II.5.6.1.1-fr}, levando em conta a definição de $u_k$.
+  \item[(E)] É claro que, como $U$ e, portanto, $U'$ são irredutíveis, o mesmo vale para $X'$ na construção precedente, e o morfismo $f$ é, pois, \emph{birracional} \sref[I]{I.2.2.9-fr}.
+    Se, além disso, $X$ é reduzido, o mesmo vale para $U'$, logo $X'$ é reduzido \sref[I]{I.9.5.9-fr}.
+    Isso conclui a demonstração.
+\end{enumerate}
+
+
+\begin{corollary}[5.6.2]
+\label{II.5.6.2-fr}
+Supõe-se verificada uma das hipóteses \emph{(a), (b)} de \sref{II.5.6.1-fr}.
+Para que $X$ seja próprio sobre $S$, é necessário e suficiente que exista um esquema $X'$ projetivo sobre $S$ e um $S$-morfismo sobrejetivo $f:X'\to X$ (que é então projetivo por \sref{II.5.5.5-fr}[v]).
+Quando isso ocorre, pode-se ainda escolher $f$ de modo que exista um aberto denso $U$ de $X$ tal que a restrição de $f$ a $f^{-1}(U)$ seja um isomorfismo $f^{-1}(U)\xrightarrow{\sim}U$ e que $f^{-1}(U)$ seja denso em $X'$.
+Se, além disso, $X$ é irredutível \textup{(resp.} reduzido), pode-se supor que o mesmo vale para $X'$; quando $X$ e $X'$ são irredutíveis, $f$ é um morfismo birracional.
+\end{corollary}
+
+
+A condição é suficiente em virtude de \sref{II.5.5.3-fr} e \sref{II.5.4.3-fr}[ii].
+Ela é necessária, pois, com a notação de \sref{II.5.6.1-fr}, se $X$ é próprio sobre $S$, então $X'$ é próprio sobre $S$, já que é projetivo sobre $X$, logo próprio sobre $X$ \sref{II.5.5.3-fr}, e nossa afirmação resulta de \sref{II.5.4.2-fr}[ii]; além disso, como $X'$ é quase-projetivo sobre $S$, ele é projetivo sobre $S$ em virtude de \sref{II.5.5.3-fr}.
+
+
+\begin{corollary}[5.6.3]
+\label{II.5.6.3-fr}
+Sejam $S$ um pré-esquema localmente noetheriano e $X$ um $S$-esquema de tipo finito sobre $S$, e seja $f_0:X\to S$ seu morfismo estrutural.
+Para que $X$ seja próprio sobre $S$, é necessário e suficiente que, para todo morfismo \emph{de tipo finito} $S'\to S$, $(f_0)_{(S')}:X_{(S')}\to S'$ seja um morfismo fechado.
+Basta mesmo que essa condição seja verificada para todo $S$-pré-esquema da forma $S'=S\otimes_{\mathbf Z}\mathbf Z[T_1,\ldots,T_n]$ (sendo $T_i$ indeterminadas).
+\end{corollary}
+
+
+Sendo a condição evidentemente necessária, mostremos que ela é suficiente.
+Como a questão é local sobre $S$ e $S'$ \sref{II.5.4.1-fr}, podem-se supor $S$ e $S'$ afins e noetherianos.
+Em virtude do lema de Chow, existe um $S$-esquema projetivo $P$, uma imersão $j:X'\to P$ e um morfismo projetivo e sobrejetivo $f:X'\to X$, tais que o diagrama
+\[
+\xymatrix{
+X\ar[d]_{f_0} & X'\ar[l]_f\ar[d]^j\\
+S & P\ar[l]^r
+}
+\]
+seja comutativo.
+Como $P$ é de tipo finito sobre $S$, a primeira hipótese implica que a projeção $q_2:X\times_SP\to P$ é um morfismo \emph{fechado}.
+Mas a imersão $j$ é composta de $q_2$ e do morfismo $f\times1$ de $X'\times_SP$ em $X\times_SP$; ora, $f$, sendo projetivo, é próprio \sref{II.5.5.3-fr}, portanto $f\times1$ é fechado.
+Conclui-se que $j$ é uma imersão fechada e, por conseguinte, é próprio \sref{II.5.4.2-fr}[i].
+Além disso, o morfismo estrutural $r:P\to S$ é projetivo, logo próprio \sref{II.5.5.3-fr}; portanto, $f_0\circ f=r\circ j$ é próprio \sref{II.5.4.2-fr}[ii]; finalmente, como $f$ é sobrejetivo, $f_0$ é próprio em virtude de \sref{II.5.4.3-fr}.
+
+Para demonstrar a proposição utilizando somente a segunda hipótese, basta mostrar que ela implica a primeira.
+Ora, se $S'$ é afim e de tipo finito sobre $S=\operatorname{Spec}(A)$,
+\oldpage[II]{110}
+então se tem $S'=\operatorname{Spec}(A[c_1,\ldots,c_n])$ \sref[I]{I.6.3.3-fr}, e $S'$ é, portanto, isomorfo a um subpré-esquema fechado de $S''=\operatorname{Spec}(A[T_1,\ldots,T_n])$ (sendo os $T_i$ indeterminados).
+No diagrama comutativo
+\[
+\xymatrix{
+X\times_SS'\ar[r]^{1_X\times j}\ar[d]_{(f_0)_{(S')}} &
+X\times_SS''\ar[d]^{(f_0)_{(S'')}}\\
+S'\ar[r]_j & S''
+}
+\]
+tanto $j$ como $1_X\times j$ são imersões fechadas \sref[I]{I.4.3.1-fr}, e $(f_0)_{(S')}$ é fechado por hipótese;
+portanto, $(f_0)_{(S'')}$ também é fechado.
+
+

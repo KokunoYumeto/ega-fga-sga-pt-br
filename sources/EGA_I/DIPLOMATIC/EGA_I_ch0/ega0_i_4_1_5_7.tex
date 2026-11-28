@@ -1,0 +1,147 @@
+\begin{env}[4.1.5]
+\label{0.4.1.5-fr}
+Dado um espaço anelado $(X,\mathcal{A})$ (não necessariamente
+comutativo), não recordaremos aqui as definições dos bifuntores
+$\mathcal{F}\otimes_{\mathcal{A}}\mathcal{G}$,
+$\mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G})$ e
+$\operatorname{Hom}_{\mathcal{A}}(\mathcal{F},\mathcal{G})$
+(G, II, 2.8 e 2.2) nas categorias dos $\mathcal{A}$-Módulos à esquerda ou
+à direita (conforme o caso), com valores na categoria dos feixes de grupos
+abelianos (ou, mais
+\oldpage[0\textsubscript{I}]{38}
+geralmente, dos $\mathcal{C}$-Módulos, se $\mathcal{C}$ é o centro de
+$\mathcal{A}$). O talo
+$(\mathcal{F}\otimes_{\mathcal{A}}\mathcal{G})_x$ em todo ponto $x\in X$
+identifica-se canonicamente com
+$\mathcal{F}_x\otimes_{\mathcal{A}_x}\mathcal{G}_x$ e define-se um
+homomorfismo canônico funtorial
+\[
+  (\mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G}))_x
+  \longrightarrow
+  \operatorname{Hom}_{\mathcal{A}_x}(\mathcal{F}_x,\mathcal{G}_x)
+\]
+que, em geral, não é injetivo nem sobrejetivo. Os bifuntores considerados
+acima são aditivos e, em particular, comutam com somas diretas finitas.
+$\mathcal{F}\otimes_{\mathcal{A}}\mathcal{G}$ é exato à direita em
+$\mathcal{F}$ e em $\mathcal{G}$, comuta com limites indutivos, e
+$\mathcal{A}\otimes_{\mathcal{A}}\mathcal{G}$
+(resp. $\mathcal{F}\otimes_{\mathcal{A}}\mathcal{A}$) identifica-se
+canonicamente com $\mathcal{G}$ (resp. $\mathcal{F}$). Os funtores
+$\mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G})$ e
+$\operatorname{Hom}_{\mathcal{A}}(\mathcal{F},\mathcal{G})$ são
+\emph{exatos à esquerda} em $\mathcal{F}$ e $\mathcal{G}$. Mais precisamente,
+se se tem uma sequência exata da forma
+$0\to\mathcal{G}'\to\mathcal{G}\to\mathcal{G}''$, a sequência
+\[
+  0\longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G}')
+  \longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G})
+  \longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G}'')
+\]
+é exata, e, se se tem uma sequência exata da forma
+$\mathcal{F}'\to\mathcal{F}\to\mathcal{F}''\to0$, a sequência
+\[
+  0\longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}(\mathcal{F}'',\mathcal{G})
+  \longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G})
+  \longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}(\mathcal{F}',\mathcal{G})
+\]
+é exata, com propriedades análogas para o funtor
+$\operatorname{Hom}$. Além disso,
+$\mathcal{H}\!om_{\mathcal{A}}(\mathcal{A},\mathcal{G})$ identifica-se
+canonicamente com $\mathcal{G}$. Por fim, para todo aberto $U\subset X$, tem-se
+\[
+  \Gamma\bigl(U,\mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G})\bigr)
+  =
+  \operatorname{Hom}_{\mathcal{A}|U}(\mathcal{F}|U,\mathcal{G}|U).
+\]
+
+Para todo $\mathcal{A}$-Módulo à esquerda $\mathcal{F}$ (resp. à direita),
+chama-se \emph{dual} de $\mathcal{F}$ e denota-se por $\check{\mathcal{F}}$
+o $\mathcal{A}$-Módulo à direita (resp. à esquerda)
+$\mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{A})$.
+
+Finalmente, se $\mathcal{A}$ é um feixe de anéis comutativos e
+$\mathcal{F}$ é um $\mathcal{A}$-Módulo,
+$U\to\bigwedge^p\Gamma(U,\mathcal{F})$ é um pré-feixe cujo feixe
+associado é um $\mathcal{A}$-Módulo que se denota por
+$\bigwedge^p\mathcal{F}$ e se chama a \emph{$p$-ésima potência exterior
+de $\mathcal{F}$}. Verifica-se facilmente que a aplicação canônica do
+pré-feixe $U\to\bigwedge^p\Gamma(U,\mathcal{F})$ no feixe
+associado $\bigwedge^p\mathcal{F}$ é \emph{injetiva} e que, para todo
+$x\in X$, se tem
+$(\bigwedge^p\mathcal{F})_x=\bigwedge^p(\mathcal{F}_x)$. É claro que
+$\bigwedge^p\mathcal{F}$ é um funtor covariante em $\mathcal{F}$.
+\end{env}
+
+\begin{env}[4.1.6]
+\label{0.4.1.6-fr}
+Suponhamos que $\mathcal{A}$ seja um feixe de anéis não necessariamente
+comutativos, $\mathcal{J}$ um feixe de ideais à esquerda de $\mathcal{A}$ e
+$\mathcal{F}$ um $\mathcal{A}$-Módulo à esquerda. Denota-se então por
+$\mathcal{J}\mathcal{F}$ o sub-$\mathcal{A}$-Módulo de $\mathcal{F}$ que é
+a imagem de $\mathcal{J}\otimes_{\mathbf Z}\mathcal{F}$ (onde $\mathbf Z$ é o
+feixe associado ao pré-feixe constante $U\to\mathbf Z$) pela aplicação
+canônica $\mathcal{J}\otimes_{\mathbf Z}\mathcal{F}\to\mathcal{F}$. É
+claro que, para todo $x\in X$, se tem
+$(\mathcal{J}\mathcal{F})_x=\mathcal{J}_x\mathcal{F}_x$. Quando
+$\mathcal{A}$ é comutativo, $\mathcal{J}\mathcal{F}$ é também a imagem
+canônica de $\mathcal{J}\otimes_{\mathcal{A}}\mathcal{F}\to\mathcal{F}$.
+É imediato que $\mathcal{J}\mathcal{F}$ é também o
+$\mathcal{A}$-Módulo associado ao pré-feixe
+$U\to\Gamma(U,\mathcal{J})\Gamma(U,\mathcal{F})$. Se
+$\mathcal{J}_1$, $\mathcal{J}_2$ são dois feixes de ideais à esquerda de
+$\mathcal{A}$, tem-se
+$\mathcal{J}_1(\mathcal{J}_2\mathcal{F})=(\mathcal{J}_1\mathcal{J}_2)\mathcal{F}$.
+\end{env}
+
+\begin{env}[4.1.7]
+\label{0.4.1.7-fr}
+Seja $(X_\lambda,\mathcal{A}_\lambda)_{\lambda\in L}$ uma família de
+espaços anelados. Para todo par $(\lambda,\mu)$, suponhamos dados uma
+parte aberta $V_{\lambda\mu}$ de $X_\lambda$ e um isomorfismo de espaços
+anelados
+\[
+  \varphi_{\lambda\mu}:
+  (V_{\mu\lambda},\mathcal{A}_\mu|V_{\mu\lambda})
+  \xrightarrow{\sim}
+  (V_{\lambda\mu},\mathcal{A}_\lambda|V_{\lambda\mu}),
+\]
+com $V_{\lambda\lambda}=X_\lambda$, sendo $\varphi_{\lambda\lambda}$ a
+identidade. Suponhamos ainda que, para toda terna $(\lambda,\mu,\nu)$,
+denotando por $\varphi'_{\mu\lambda}$ a restrição de
+$\varphi_{\mu\lambda}$ a $V_{\lambda\mu}\cap V_{\lambda\nu}$,
+$\varphi'_{\mu\lambda}$ seja um isomorfismo de
+\[
+  (V_{\lambda\mu}\cap V_{\lambda\nu},
+   \mathcal{A}_\lambda|(V_{\lambda\mu}\cap V_{\lambda\nu}))
+\]
+sobre
+\[
+  (V_{\mu\nu}\cap V_{\mu\lambda},
+   \mathcal{A}_\mu|(V_{\mu\nu}\cap V_{\mu\lambda}))
+\]
+e que se tenha
+$\varphi'_{\lambda\nu}=\varphi'_{\lambda\mu}\circ\varphi'_{\mu\nu}$
+(\emph{condição de colagem} para os $\varphi_{\lambda\mu}$). Pode-se então
+considerar primeiro o espaço topológico obtido por colagem (por meio
+dos $\varphi_{\lambda\mu}$) dos $X_\lambda$
+\oldpage[0\textsubscript{I}]{39}
+ao longo dos $V_{\lambda\mu}$. Se se identificar $X_\lambda$ com a parte
+aberta $X'_\lambda$ correspondente em $X$, as hipóteses implicam que os
+três conjuntos $V_{\lambda\mu}\cap V_{\lambda\nu}$,
+$V_{\mu\nu}\cap V_{\mu\lambda}$,
+$V_{\nu\lambda}\cap V_{\nu\mu}$ se identificam com
+$X'_\lambda\cap X'_\mu\cap X'_\nu$. Pode-se então transportar para
+$X'_\lambda$ a estrutura de espaço anelado de $X_\lambda$. Se
+$\mathcal{A}'_\lambda$ é o feixe de anéis obtido transportando-se
+$\mathcal{A}_\lambda$, os $\mathcal{A}'_\lambda$ satisfazem a condição de
+colagem (3.3.1) e, portanto, definem um feixe de anéis $\mathcal{A}$ sobre
+$X$. Diz-se que $(X,\mathcal{A})$ é o espaço anelado obtido por
+\emph{colagem dos $(X_\lambda,\mathcal{A}_\lambda)$ ao longo dos
+$V_{\lambda\mu}$}, por meio dos $\varphi_{\lambda\mu}$.
+\end{env}

@@ -1,0 +1,75 @@
+\subsection{Módulos fielmente planos}
+\label{subsection:0.6.4-fr}
+
+\begin{env}[6.4.1]
+\label{0.6.4.1-fr}
+Para um $A$-módulo $M$, as quatro propriedades seguintes são equivalentes:
+\begin{enumerate}
+  \item[$a)$] Para que uma sequência $N'\to N\to N''$ de $A$-módulos seja exata,
+    é necessário e suficiente que a sequência
+    $M\otimes N'\to M\otimes N\to M\otimes N''$ seja exata;
+  \item[$b)$] $M$ é plano e para todo $A$-módulo $N$, a relação
+    $M\otimes N=0$ implica $N=0$;
+  \item[$c)$] $M$ é plano e para todo homomorfismo $v:N\to N'$ de
+    $A$-módulos, a relação $1_M\otimes v=0$ implica $v=0$, sendo $1_M$
+    o automorfismo identidade de $M$;
+  \item[$d)$] $M$ é plano e para todo ideal maximal $\mathfrak{m}$ de
+    $A$, $\mathfrak{m}M\neq M$.
+\end{enumerate}
+
+Quando $M$ verifica essas condições, diz-se que $M$ é um $A$-módulo
+\emph{fielmente plano}; $M$ é então necessariamente um módulo
+\emph{fiel}. Além disso, se $u:N\to N'$ é um homomorfismo de $A$-módulos,
+para que $u$ seja injetivo (resp. sobrejetivo, bijetivo), é necessário e suficiente
+que $1\otimes u:M\otimes N\to M\otimes N'$ o seja.
+\end{env}
+
+\oldpage[0\textsubscript{I}]{58}
+
+\begin{env}[6.4.2]
+\label{0.6.4.2-fr}
+Um módulo livre $\neq\{0\}$ é fielmente plano; o mesmo vale para a
+soma direta de um módulo plano e de um módulo fielmente plano. Se $S$ é
+uma parte multiplicativa de $A$, $S^{-1}A$ só é um $A$-módulo fielmente
+plano se $S$ é formada de elementos invertíveis (portanto $S^{-1}A=A$).
+\end{env}
+
+\begin{env}[6.4.3]
+\label{0.6.4.3-fr}
+Seja
+\[
+  0\longrightarrow M'\longrightarrow M\longrightarrow M''\longrightarrow 0
+\]
+uma sequência exata de $A$-módulos; se $M'$ e $M''$ são planos, e se um
+deles é fielmente plano, então $M$ é fielmente plano.
+\end{env}
+
+\begin{env}[6.4.4]
+\label{0.6.4.4-fr}
+Sejam $A$ e $B$ dois anéis, $M$ um $A$-módulo, $N$ um
+$(A,B)$-bimódulo. Se $M$ é fielmente plano e se $N$ é um $B$-módulo
+fielmente plano, então $M\otimes_A N$ é um $B$-módulo fielmente plano. Em
+particular, se $M$ e $N$ são dois $A$-módulos fielmente planos, o mesmo
+vale para $M\otimes_A N$. Se $B$ é uma $A$-álgebra e se $M$ é um
+$A$-módulo fielmente plano, o $B$-módulo $M_{(B)}$ é fielmente plano.
+\end{env}
+
+\begin{env}[6.4.5]
+\label{0.6.4.5-fr}
+Se $M$ é um $A$-módulo fielmente plano e se $S$ é uma parte
+multiplicativa de $A$, $S^{-1}M$ é um $S^{-1}A$-módulo fielmente plano,
+pois $S^{-1}M=M\otimes_A(S^{-1}A)$ (6.4.4). Inversamente, se para todo
+ideal maximal $\mathfrak{m}$ de $A$, $M_\mathfrak{m}$ é um
+$A_\mathfrak{m}$-módulo fielmente plano, $M$ é um $A$-módulo fielmente
+plano, pois $M$ é $A$-plano (6.3.3), e tem-se
+\[
+  M_\mathfrak{m}/\mathfrak{m}M_\mathfrak{m}
+  =(M\otimes_A A_\mathfrak{m})
+  \otimes_{A_\mathfrak{m}}
+  (A_\mathfrak{m}/\mathfrak{m}A_\mathfrak{m})
+  =M\otimes_A(A/\mathfrak{m})
+  =M/\mathfrak{m}M
+\]
+portanto a hipótese implica que $M/\mathfrak{m}M\neq0$ para todo ideal
+maximal $\mathfrak{m}$ de $A$, o que prova nossa asserção (6.4.1).
+\end{env}

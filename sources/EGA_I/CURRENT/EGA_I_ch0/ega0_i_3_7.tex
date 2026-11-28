@@ -1,0 +1,78 @@
+\oldpage[0\textsubscript{I}]{34}
+
+\subsection{Imagens inversas de pré-feixes de grupos ou de anéis}
+
+\begin{env}[3.7.1]
+\label{0.3.7.1-fr}
+Mostraremos que, quando se toma como $\boldsymbol{K}$ a categoria dos
+conjuntos, a imagem inversa por $\psi$ de todo pré-feixe $\mathcal{G}$ com
+valores em $\boldsymbol{K}$ \emph{existe sempre} (com as notações e hipóteses
+sobre $X$, $Y$ e $\psi$ de (3.5.3)). Com efeito, para todo aberto
+$U\subset X$, definimos $\mathcal{G}'(U)$ da seguinte maneira: um elemento
+$s'$ de $\mathcal{G}'(U)$ é uma família $(s'_x)_{x\in U}$, em que
+$s'_x\in\mathcal{G}_{\psi(x)}$ para todo $x\in U$ e em que, para todo
+$x\in U$, vale a condição seguinte: existem uma vizinhança aberta $V$ de
+$\psi(x)$ em $Y$, uma vizinhança $W\subset\psi^{-1}(V)\cap U$ de $x$ e um
+elemento $s\in\mathcal{G}(V)$ tais que $s'_z=s_{\psi(z)}$ para todo $z\in W$.
+Verifica-se imediatamente que $U\to\mathcal{G}'(U)$ satisfaz os axiomas dos
+\emph{feixes}.
+
+Seja agora $\mathcal{F}$ um feixe de conjuntos sobre $X$, e sejam
+$u:\mathcal{G}\to\psi_*(\mathcal{F})$ e
+$v:\mathcal{G}'\to\mathcal{F}$ morfismos. Definem-se $u^\sharp$ e $v^\flat$
+da seguinte maneira: se $s'$ é uma seção de $\mathcal{G}'$ sobre uma
+vizinhança $U$ de $x\in X$, e se $V$ é uma vizinhança aberta de $\psi(x)$
+e $s\in\mathcal{G}(V)$ é tal que $s'_z=s_{\psi(z)}$ para $z$ em uma
+vizinhança de $x$ contida em $\psi^{-1}(V)\cap U$, põe-se
+$u_x^\sharp(s'_x)=u_{\psi(x)}(s_{\psi(x)})$. Do mesmo modo, se
+$s\in\mathcal{G}(V)$ ($V$ aberto em $Y$), $v^\flat(s)$ é a seção de
+$\mathcal{F}$ sobre $\psi^{-1}(V)$ obtida como imagem por $v$ da seção $s'$ de
+$\mathcal{G}'$ tal que $s'_x=s_{\psi(x)}$ para todo $x\in\psi^{-1}(V)$.
+Além disso, o homomorfismo canônico (3.5.3)
+$\rho:\mathcal{G}\to\psi_*(\psi^*(\mathcal{G}))$ define-se da seguinte
+maneira: para todo aberto $V\subset Y$ e toda seção
+$s\in\Gamma(V,\mathcal{G})$, $\rho(s)$ é a seção
+$(s_{\psi(x)})_{x\in\psi^{-1}(V)}$ de $\psi^*(\mathcal{G})$ sobre
+$\psi^{-1}(V)$. A verificação das relações $(u^\sharp)^\flat=u$,
+$(v^\flat)^\sharp=v$ e $v^\flat=\psi_*(v)\circ\rho$ é imediata e
+demonstra nossa afirmação.
+
+Verifica-se que, se $w:\mathcal{G}_1\to\mathcal{G}_2$ é um homomorfismo de
+pré-feixes de conjuntos sobre $Y$, $\psi^*(w)$ se explicita da seguinte
+maneira: se $s'=(s'_x)_{x\in U}$ é uma seção de $\psi^*(\mathcal{G}_1)$
+sobre um aberto $U$ de $X$, $(\psi^*(w))(s')$ é a família
+$(w_{\psi(x)}(s'_x))_{x\in U}$. Finalmente, é imediato que, para todo
+aberto $V$ de $Y$, a imagem inversa de $\mathcal{G}|V$ pela restrição de
+$\psi$ a $\psi^{-1}(V)$ é idêntica ao feixe induzido
+$\psi^*(\mathcal{G})|\psi^{-1}(V)$.
+
+Quando $\psi$ é a identidade $1_X$, recupera-se a definição de um feixe
+de conjuntos associado a um pré-feixe (G, II, 1.2). As considerações
+precedentes aplicam-se sem alteração quando $\boldsymbol{K}$ é a categoria
+dos grupos ou dos anéis (não necessariamente comutativos).
+
+Quando $X$ é uma parte qualquer de um espaço topológico $Y$ e $j$ é a
+injeção canônica $X\to Y$, para todo feixe $\mathcal{G}$ sobre $Y$ com
+valores em uma categoria $\boldsymbol{K}$, chama-se feixe \emph{induzido}
+sobre $X$ por $\mathcal{G}$ a imagem inversa $j^*(\mathcal{G})$ (quando
+existe)~; para os feixes de conjuntos (ou de grupos, ou de anéis),
+recupera-se a definição usual (G, II, 1.5).
+\end{env}
+
+\begin{env}[3.7.2]
+\label{0.3.7.2-fr}
+Mantendo as notações e hipóteses de (3.5.3), suponhamos que $\mathcal{G}$
+seja um \emph{feixe} de grupos (resp. de anéis) sobre $Y$. A definição das
+seções de $\psi^*(\mathcal{G})$ (3.7.1) mostra (levando em conta (3.4.4))
+que o homomorfismo de talos
+$\psi_x\circ\rho_{\psi(x)}:\mathcal{G}_{\psi(x)}\to
+(\psi^*(\mathcal{G}))_x$ é um \emph{isomorfismo funtorial em $\mathcal{G}$},
+que permite identificar esses dois talos~; com essa identificação,
+$u_x^\sharp$ é idêntico ao homomorfismo definido em (3.5.1) e, em
+particular, tem-se $\operatorname{Supp}(\psi^*(\mathcal{G}))=
+\psi^{-1}(\operatorname{Supp}(\mathcal{G}))$.
+
+Uma consequência imediata desse resultado é que \emph{o funtor
+$\psi^*(\mathcal{G})$ é exato em $\mathcal{G}$} na categoria abeliana
+dos feixes de grupos comutativos.
+\end{env}

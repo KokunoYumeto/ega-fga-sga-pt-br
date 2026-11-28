@@ -1,0 +1,1542 @@
+\section{Morfismos inteiros e morfismos finitos}
+\label{section:II.6-fr}
+
+\subsection{Pré-esquemas inteiros sobre outro}
+\label{subsection:II.6.1-fr}
+
+\begin{definition}[6.1.1]
+\label{II.6.1.1-fr}
+Sejam $X$ um $S$-pré-esquema e $f:X\to S$ seu morfismo estrutural.
+Diz-se que $X$ é inteiro sobre $S$, ou que $f$ é um morfismo inteiro, se existe uma cobertura $(S_\alpha)$ de $S$ por abertos afins tal que, para todo $\alpha$, o pré-esquema induzido $f^{-1}(S_\alpha)$ é um esquema afim cujo anel $B_\alpha$ é uma álgebra inteira sobre o anel $A_\alpha$ de $S_\alpha$.
+Diz-se que $X$ é finito sobre $S$, ou que $f$ é um morfismo finito, se $X$ é inteiro sobre $S$ e de tipo finito sobre $S$.
+\end{definition}
+
+Quando $S$ é afim, de anel $A$, diz-se também ``inteiro (resp. finito) sobre $A$'' em vez de ``inteiro (resp. finito) sobre $S$''.
+
+\begin{env}[6.1.2]
+\label{II.6.1.2-fr}
+É claro que, se $X$ é inteiro sobre $S$, então é \emph{afim} sobre $S$.
+Para que um pré-esquema $X$ afim sobre $S$ seja inteiro (resp. finito) sobre $S$, é necessário e suficiente que a $\mathcal{O}_S$-álgebra quase-coerente associada $\mathcal{A}(X)$ seja tal que exista uma cobertura $(S_\alpha)$ de $S$ por abertos afins com a propriedade de que, para todo $\alpha$, $\Gamma(S_\alpha,\mathcal{A}(X))$ seja uma álgebra inteira (resp. inteira e de tipo finito) sobre $\Gamma(S_\alpha,\mathcal{O}_S)$.
+Uma $\mathcal{O}_S$-álgebra quase-coerente com essa propriedade é dita \emph{inteira} (resp. \emph{finita}) sobre $\mathcal{O}_S$.
+Dar um pré-esquema inteiro (resp. finito) sobre $S$ equivale, portanto, \sref{II.1.3.1-fr} a dar uma $\mathcal{O}_S$-álgebra quase-coerente inteira (resp. finita) sobre $\mathcal{O}_S$.
+Nota-se que uma $\mathcal{O}_S$-álgebra quase-coerente $\mathcal{B}$ é finita se e somente se é um $\mathcal{O}_S$-\emph{módulo de tipo finito} \sref[I]{I.1.3.9-fr};
+equivalentemente, $\mathcal{B}$ é uma $\mathcal{O}_S$-álgebra \emph{inteira} e \emph{de tipo finito}, pois uma álgebra inteira e de tipo finito sobre um anel $A$ é um $A$-módulo de tipo finito.
+\end{env}
+
+\begin{proposition}[6.1.3]
+\label{II.6.1.3-fr}
+Seja $S$ um pré-esquema localmente noetheriano.
+Para que um pré-esquema $X$ afim sobre $S$ seja finito sobre $S$, é necessário e suficiente que a $\mathcal{O}_S$-álgebra $\mathcal{A}(X)$ seja coerente.
+\end{proposition}
+
+Levando em conta a observação precedente, isso equivale a notar que, se $S$ é localmente noetheriano, os $\mathcal{O}_S$-módulos quase-coerentes de tipo finito são precisamente os $\mathcal{O}_S$-módulos coerentes \sref[I]{I.1.5.1-fr}.
+
+
+\begin{proposition}[6.1.4]
+\label{II.6.1.4-fr}
+Seja $X$ um pré-esquema inteiro \textup{(resp. \emph{finito})} sobre $S$, e seja $f:X\to S$ o morfismo estrutural.
+Então, para todo aberto afim $U\subset S$, de anel $A$, $f^{-1}(U)$ é um esquema afim cujo anel $B$ é uma álgebra inteira \textup{(resp. \emph{finita})} sobre $A$.
+\end{proposition}
+\oldpage[II]{111}
+
+Demonstraremos primeiro o lema seguinte:
+
+  \begin{lemma}[6.1.4.1]
+  \label{II.6.1.4.1-fr}
+  Sejam $A$ um anel, $M$ um $A$-módulo e $(g_i)_{1\leq i\leq m}$ um sistema finito de elementos de $A$ tal que os $D(g_i)$ (para $1\leq i\leq m$) recubram $\operatorname{Spec}(A)$.
+  Se, para todo $i$, $M_{g_i}$ é um $A_{g_i}$-módulo de tipo finito, então $M$ é um $A$-módulo de tipo finito.
+  \end{lemma}
+
+  
+  Pode-se, com efeito, supor que $M_{g_i}$ admite um sistema finito de geradores $(m_{ij}/g_i^n)$, com $m_{ij}\in M$, sendo $n$ o mesmo para todos os índices $i$.
+  Mostremos que os $m_{ij}$ formam um sistema de geradores de $M$.
+  Seja $M'$ o sub-$A$-módulo de $M$ gerado por esses elementos, e seja $m$ um elemento de $M$.
+  Por hipótese, para cada $i$, existem $a_{ij}\in A$ e um inteiro $p$ (independente de $i$) tais que, em $M_{g_i}$, $m/1=(\sum_j a_{ij}m_{ij})/g_i^p$;
+  isso implica que existe um inteiro $r\geq p$ tal que, para todo $i$, tem-se $g_i^r m\in M'$.
+  Ora, como os $D(g_i^r)=D(g_i)$ recobrem $\operatorname{Spec}(A)$, o ideal de $A$ gerado pelos $g_i^r$ é igual a $A$; em outras palavras, existem elementos $a_i\in A$ tais que $\sum_i a_i g_i^r=1$.
+  Por conseguinte, $m=(\sum_i a_i g_i^r)m\in M'$, de onde resulta o lema.
+  
+
+Sabe-se já \sref{II.1.3.2-fr} que $f^{-1}(U)$ é afim.
+Se $\varphi$ é o homomorfismo $A\to B$ correspondente a $f$, existe uma cobertura finita de $U$ por abertos $D(g_i)$ (com $g_i\in A$) tal que, pondo $h_i=\varphi(g_i)$, $B_{h_i}$ seja uma álgebra inteira (resp. inteira finita) sobre $A_{g_i}$.
+Com efeito, existe uma cobertura de $U$ por abertos afins $V_\alpha\subset U$ tal que, se $A_\alpha=A(V_\alpha)$, $B_\alpha=A(f^{-1}(V_\alpha))$ seja uma álgebra inteira (resp. finita) sobre $A_\alpha$.
+Todo $x\in U$ pertence a algum $V_\alpha$; logo, existe $g\in A$ tal que $x\in D(g)\subset V_\alpha$.
+Se $g_\alpha$ é a imagem de $g$ em $A_\alpha$, tem-se $A(D(g))=A_g=(A_\alpha)_{g_\alpha}$;
+seja $h=\varphi(g)$, e seja $h_\alpha$ a imagem de $g_\alpha$ em $B_\alpha$;
+tem-se
+\[
+A(D(h))=B_h=(B_\alpha)_{h_\alpha}
+\]
+e, como $B_\alpha$ é inteira (resp. finita) sobre $A_\alpha$, $(B_\alpha)_{h_\alpha}$ é inteira (resp. finita) sobre $(A_\alpha)_{g_\alpha}$.
+Basta agora usar o fato de que $U$ é quase-compacto para obter a cobertura procurada.
+
+Supõe-se primeiro que os $B_{h_i}$ sejam inteiras finitas sobre os $A_{g_i}$;
+como, enquanto $A_{g_i}$-módulo, $B_{h_i}$ também se escreve $B_{g_i}$, o Lema~\sref{II.6.1.4.1-fr} mostra que, nesse caso, $B$ é um $A$-módulo de tipo finito.
+
+Suponhamos agora somente que cada $B_{h_i}$ seja inteira sobre $A_{g_i}$;
+seja $b\in B$, e seja $C$ a sub-$A$-álgebra de $B$ gerada por $b$.
+Para todo $i$, $C_{h_i}$ é a álgebra sobre $A_{g_i}$ gerada por $b/1$ em $B_{h_i}$;
+resulta da hipótese que cada $C_{h_i}$ é um $A_{g_i}$-módulo de tipo finito e, portanto, \sref{II.6.1.4.1-fr} $C$ é um $A$-módulo de tipo finito, o que prova que $B$ é inteira sobre $A$.
+
+
+\begin{proposition}[6.1.5]
+\label{II.6.1.5-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[\rm{\textup{(i)}}] Uma imersão fechada é finita (e, \emph{a fortiori}, inteira).
+  \item[\rm{\textup{(ii)}}] A composta de dois morfismos finitos \textup{(resp. \emph{inteiros})} é finita \textup{(resp. \emph{inteira})}.
+  \item[\rm{\textup{(iii)}}] Se $f:X\to Y$ é um $S$-morfismo finito \textup{(resp. \emph{inteiro})}, então $f_{(S')}:X_{(S')}\to Y_{(S')}$ é finito \textup{(resp. \emph{inteiro})} para toda extensão da base $S'\to S$.
+  \item[\rm{\textup{(iv)}}] Se $f:X\to Y$ e $g:X'\to Y'$ são dois $S$-morfismos finitos \textup{(resp. \emph{inteiros})}, o mesmo vale para $f\times_S g:X\times_S X'\to Y\times_S Y'$.
+  \item[\rm{\textup{(v)}}] Se $f:X\to Y$ e $g:Y\to Z$ são dois morfismos tais que $g\circ
+f$ seja finito \textup{(resp. \emph{inteiro})}, e se $g$ é separado, então $f$ é finito \textup{(resp. \emph{inteiro})}.
+  \item[\rm{\textup{(vi)}}] Se $f:X\to Y$ é um morfismo finito \textup{(resp. \emph{inteiro})}, o mesmo vale para $f_{\mathrm{red}}$.
+\end{enumerate}
+\end{proposition}
+\oldpage[II]{112}
+
+Em virtude de \sref[I]{I.5.5.12-fr}, basta demonstrar (i), (ii) e (iii).
+Para provar que uma imersão fechada $X\to S$ é finita, pode-se limitar ao caso em que $S=\operatorname{Spec}(A)$, e tudo se reduz então a observar que um anel quociente $A/\mathfrak{J}$ é um $A$-módulo gerado por um elemento.
+Para provar que a composta de dois morfismos finitos (resp. inteiros) $X\to Y$, $Y\to Z$ é finita (resp. inteira), pode-se ainda supor que $Z$ (e, por conseguinte, $X$ e $Y$ \sref{II.1.3.4-fr}) seja afim; a afirmação equivale então a dizer que, se $B$ é uma $A$-álgebra finita (resp. inteira) e $C$ uma $B$-álgebra finita (resp. inteira), então $C$ é uma $A$-álgebra finita (resp. inteira), o que é imediato.
+Por fim, para demonstrar (iii), pode-se limitar ao caso em que $S=Y$, pois $X_{(S')}$ se identifica com $X\times_Y Y_{(S')}$ \sref[I]{I.3.3.11-fr};
+pode-se, além disso, supor que $S=\operatorname{Spec}(A)$ e $S'=\operatorname{Spec}(A')$.
+Então $X$ é afim, de anel $B$ \sref{II.1.3.4-fr}, e $X_{(S')}$ é afim, de anel $A'\otimes_A B$;
+basta observar que, se $B$ é uma $A$-álgebra finita (resp. inteira), então $A'\otimes_A B$ é uma $A'$-álgebra finita (resp. inteira).
+
+
+Notemos também que, se $X$ e $Y$ são dois $S$-pré-esquemas finitos (resp. inteiros) sobre $S$, sua \emph{soma} $X\amalg Y$ é um pré-esquema finito (resp. inteiro) sobre $S$, pois isso se reduz a ver que, se $B$ e $C$ são duas $A$-álgebras finitas (resp. inteiras) sobre $A$, o mesmo vale para $B\times C$.
+
+\begin{corollary}[6.1.6]
+\label{II.6.1.6-fr}
+Se $X$ é um pré-esquema inteiro \textup{(resp. \emph{finito})} sobre $S$, então, para todo aberto $U\subset S$, $f^{-1}(U)$ é inteiro \textup{(resp. \emph{finito})} sobre $U$.
+\end{corollary}
+
+
+É um caso particular de \sref{II.6.1.5-fr}[(iii)].
+
+
+\begin{corollary}[6.1.7]
+\label{II.6.1.7-fr}
+Seja $f:X\to Y$ um morfismo finito.
+Então, para todo $y\in Y$, a fibra $f^{-1}(y)$ é um esquema algébrico finito sobre $\boldsymbol{k}(y)$ e, \emph{a fortiori}, seu espaço subjacente é discreto e finito.
+\end{corollary}
+
+
+Com efeito, enquanto $\boldsymbol{k}(y)$-pré-esquema, $f^{-1}(y)$ identifica-se com $X\times_Y\operatorname{Spec}(\boldsymbol{k}(y))$ \sref[I]{I.3.6.1-fr}, que é finito sobre $\operatorname{Spec}(\boldsymbol{k}(y))$ \sref{II.6.1.5-fr}[(iii)];
+é, portanto, um esquema afim cujo anel é uma álgebra de posto finito sobre $\boldsymbol{k}(y)$ \sref{II.6.1.4-fr}.
+O corolário resulta então de \sref[I]{I.6.4.4-fr}.
+
+
+\begin{corollary}[6.1.8]
+\label{II.6.1.8-fr}
+Sejam $X$ e $S$ dois pré-esquemas íntegros, e seja $f:X\to S$ um morfismo \emph{dominante}.
+Se $f$ é inteiro \textup{(resp. \emph{finito})}, então o corpo $R(X)$ das funções racionais sobre $X$ é algébrico \textup{(resp. \emph{algébrico de grau finito})} sobre o corpo $R(S)$ das funções racionais sobre $S$.
+\end{corollary}
+
+
+Seja $s$ o ponto genérico de $S$;
+o $\boldsymbol{k}(s)$-pré-esquema $f^{-1}(s)$ é inteiro (resp. finito) sobre $\operatorname{Spec}(\boldsymbol{k}(s))$ \sref{II.6.1.5-fr}[(iii)] e contém, por hipótese, o ponto genérico $x$ de $X$;
+o anel local de $x$ em $f^{-1}(s)$ é igual a $\boldsymbol{k}(x)$ \sref[I]{I.3.6.5-fr} e é, portanto, um anel local de uma álgebra inteira (resp. finita) sobre $\boldsymbol{k}(s)$ \sref{II.6.1.4-fr}, de onde resulta o corolário.
+
+
+\begin{remark}[6.1.9]
+\label{II.6.1.9-fr}
+A hipótese de que $g$ seja \emph{separado} é essencial para a validade de \sref{II.6.1.5-fr}[(v)]: com efeito, se $Y$ não é separado sobre $Z$, a identidade $1_Y$ é o morfismo composto $Y\xrightarrow{\Delta_Y}Y\times_ZY\xrightarrow{p_1}Y$, mas $\Delta_Y$ não é um morfismo inteiro, como resulta de \sref{II.6.1.10-fr}:
+\end{remark}
+
+\begin{proposition}[6.1.10]
+\label{II.6.1.10-fr}
+Todo morfismo inteiro é universalmente fechado.
+\end{proposition}
+
+
+Seja $f:X\to Y$ um morfismo inteiro;
+em virtude de \sref{II.6.1.5-fr}[(iii)], basta mostrar que $f$ é \emph{fechado}.
+Seja $Z$ uma parte fechada de $X$;
+\oldpage[II]{113}
+existe um subpré-esquema de $X$ cujo espaço subjacente é $Z$ \sref[I]{I.5.2.1-fr}, e resulta, portanto, de \sref{II.6.1.5-fr}[(i) e (ii)] que se pode limitar a provar que $f(X)$ é \emph{fechado} em $Y$.
+Em virtude de \sref{II.6.1.5-fr}[(vi)], pode-se supor que $X$ e $Y$ sejam \emph{reduzidos};
+além disso, se $T$ é o subpré-esquema fechado reduzido de $Y$ cujo espaço subjacente é $\overline{f(X)}$ \sref[I]{I.5.2.1-fr}, sabe-se que $f$ se fatora como $X\xrightarrow{g}T\xrightarrow{j}Y$, onde $j$ é o morfismo de injeção \sref[I]{I.5.2.2-fr}, e, como $j$ é separado \sref[I]{I.5.5.1-fr}[(i)], resulta de \sref{II.6.1.5-fr}[(v)] que $g$ é um morfismo inteiro.
+Pode-se, portanto, supor que $f(X)$ seja \emph{denso} em $Y$.
+Por fim, sendo a questão local sobre $Y$, pode-se limitar ao caso em que $Y=\operatorname{Spec}(A)$.
+Então $X=\operatorname{Spec}(B)$, onde $B$ é uma $A$-álgebra inteira sobre $A$ \sref{II.6.1.4-fr};
+além disso, $A$ é reduzido \sref[I]{I.5.1.4-fr}, e a hipótese de que $f(X)$ seja denso em $Y$ implica que o homomorfismo $\varphi:A\to B$ correspondente a $f$ é \emph{injetivo} \sref[I]{I.1.2.7-fr}.
+Dizer que, nessas condições, $f(X)=Y$ significa que todo ideal primo de $A$ é a interseção com $A$ de um ideal primo de $B$, o que não é senão o primeiro teorema de Cohen--Seidenberg (\cite[t.~I, p.~257, th.~3]{I-13}).
+
+
+\begin{corollary}[6.1.11]
+\label{II.6.1.11-fr}
+Todo morfismo finito $f:X\to Y$ é projetivo.
+\end{corollary}
+
+
+Com efeito, como $f$ é afim, $\mathcal{O}_X$ é um $\mathcal{O}_X$-módulo \emph{muito amplo} relativamente a $f$ \sref{II.5.1.2-fr};
+além disso, $f_*(\mathcal{O}_X)$ é um $\mathcal{O}_Y$-módulo quase-coerente \emph{de tipo finito} \sref{II.6.1.2-fr};
+por fim, $f$ é separado, de tipo finito e universalmente fechado \sref{II.6.1.10-fr}, e, portanto, satisfaz as condições do critério~\sref{II.5.5.4-fr}[(i)].
+
+
+\begin{proposition}[6.1.12]
+\label{II.6.1.12-fr}
+Seja $f:X'\to X$ um morfismo finito, e seja $\mathcal{B}=f_*(\mathcal{O}_{X'})$ (que é uma $\mathcal{O}_X$-álgebra quase-coerente e um $\mathcal{O}_X$-módulo de tipo finito).
+Seja $\mathcal{F}'$ um $\mathcal{O}_{X'}$-módulo quase-coerente;
+para que $\mathcal{F}'$ seja localmente livre de posto~$r$, é necessário e suficiente que $f_*(\mathcal{F}')$ seja um $\mathcal{B}$-módulo localmente livre de posto~$r$.
+\end{proposition}
+
+
+É claro que, se $f_*(\mathcal{F}')|U$ é isomorfo a $\mathcal{B}^r|U$ (sendo $U$ aberto de $X$), então $\mathcal{F}'|f^{-1}(U)$ é isomorfo a $\mathcal{O}_{X'}^r|f^{-1}(U)$ \sref{II.1.4.2-fr}.
+Reciprocamente, suponhamos que $\mathcal{F}'$ seja localmente livre de posto~$r$ e mostremos que $f_*(\mathcal{F}')$ é localmente isomorfo a $\mathcal{B}^r$ enquanto $\mathcal{B}$-módulo.
+Seja $x$ um ponto de $X$;
+quando $U$ percorre um sistema fundamental de vizinhanças afins de $x$, $f^{-1}(U)$ percorre um sistema fundamental de vizinhanças afins \sref{II.1.2.5-fr} do conjunto finito $f^{-1}(x)$, pois $f$ é fechado \sref{II.6.1.10-fr}.
+A proposição resulta então do lema seguinte:
+
+
+\begin{lemma}[6.1.12.1]
+\label{II.6.1.12.1-fr}
+Sejam $Y$ um pré-esquema, $\mathcal{E}$ um $\mathcal{O}_Y$-módulo localmente livre de posto~$r$, e $Z$ uma parte finita de $Y$ contida em um aberto afim $V$.
+Existe então uma vizinhança $U\subset V$ de $Z$ tal que $\mathcal{E}|U$ seja isomorfo a $\mathcal{O}_Y^r|U$.
+\end{lemma}
+
+
+Pode-se evidentemente supor que $Y$ seja afim;
+para todo $z_i\in Z$, existe no fecho $\overline{\{z_i\}}$ pelo menos um ponto fechado $z'_i$ \sref[0]{0.2.1.3-fr};
+se $Z'$ é o conjunto dos $z'_i$, toda vizinhança de $Z'$ é uma vizinhança de $Z$, e pode-se, portanto, supor que $Z$ seja fechado em $Y$ e discreto.
+Consideremos o subpré-esquema fechado reduzido de $Y$ cujo espaço subjacente é $Z$ \sref[I]{I.5.2.1-fr}, e seja $j:Z\to Y$ a injeção canônica;
+$j^*(\mathcal{E})=\mathcal{E}\otimes_Y
+\mathcal{O}_Z$ é localmente livre de posto~$r$ sobre o esquema discreto $Z$ e, por conseguinte, isomorfo a $\mathcal{O}_Z^r$;
+em outras palavras, existem $r$ seções $s_i$ (para $1\leq i\leq r$) de $\mathcal{E}\otimes_Y\mathcal{O}_Z$ sobre $Z$ tais que o homomorfismo $\mathcal{O}_Z^r\to\mathcal{E}\otimes_Y\mathcal{O}_Z$ definido por essas seções seja bijetivo.
+Mas $Y=\operatorname{Spec}(A)$ é afim, $Z$ é definido por um ideal $\mathfrak{J}$ de $A$, e tem-se $\mathcal{E}=\widetilde{M}$, onde $M$ é um $A$-módulo;
+os $s_i$ são elementos de $M\otimes_A(A/\mathfrak{J})$ e são, portanto, imagens de $r$ elementos $t_i\in M=\Gamma(Y,\mathcal{E})$.
+
+\oldpage[II]{114}
+Para todo $z_j\in Z$, existe então uma vizinhança $V_j$ de $z_j$ tal que as restrições dos $t_i$ a $V_j$ definam um isomorfismo $\mathcal{O}_Y^r|V_j\to\mathcal{E}|V_j$ \sref[0]{0.5.5.4-fr};
+a vizinhança $U$ dada pela união dos $V_j$ é a vizinhança procurada.
+
+
+\begin{proposition}[6.1.13]
+\label{II.6.1.13-fr}
+Sejam $g:X'\to X$ um morfismo inteiro de pré-esquemas, $Y$ um pré-esquema normal localmente íntegro, e $f$ uma aplicação racional de $Y$ em $X'$ tal que $g\circ f$ seja uma aplicação racional definida em toda parte \sref[I]{I.7.2.1-fr}.
+Então $f$ está definida em toda parte.
+\end{proposition}
+
+
+Se $f_1$ e $f_2$ são dois morfismos (de abertos densos de $Y$ em $X'$) da classe $f$, é claro que $g\circ f_1$ e $g\circ f_2$ são morfismos equivalentes, o que justifica a notação $g\circ f$ para sua classe de equivalência.
+Recorda-se também que, quando se supõe, além disso, que $Y$ é \emph{localmente noetheriano}, a hipótese de que $Y$ seja normal já implica que $Y$ é localmente íntegro \sref[I]{I.6.1.13-fr}.
+
+Para demonstrar \sref{II.6.1.13-fr}, notemos primeiro que a questão é local sobre $Y$ e pode-se, por conseguinte, supor que existe na classe de $g\circ f$ um \emph{morfismo} $h:Y\to X$.
+Consideremos a imagem inversa $Y'=X'_{(h)}=X'_{(Y)}$, e notemos que o morfismo $g'=g_{(Y)}:Y'\to Y$ é \emph{inteiro} \sref{II.6.1.5-fr}[(iii)].
+Em vista da correspondência entre aplicações racionais de $Y$ em $X'$ e $Y$-seções racionais de $Y'$ \sref[I]{I.7.1.2-fr}, vê-se que se fica reduzido a provar o caso particular de \sref{II.6.1.13-fr} em que $X=Y$; em outras palavras, o seguinte:
+
+
+\begin{corollary}[6.1.14]
+\label{II.6.1.14-fr}
+Sejam $X$ um pré-esquema normal localmente íntegro, $g:X'\to X$ um morfismo \emph{inteiro}, e $f$ uma $X$-seção racional de $X'$.
+Então $f$ está definida em toda parte.
+\end{corollary}
+
+
+Sendo a questão local sobre $X$, pode-se supor que $X$ seja íntegro, e $f$ identifica-se então com um morfismo de um aberto $U$ de $X$ em $X'$ \sref[I]{I.7.2.2-fr} que é uma $U$-seção de $g^{-1}(U)$.
+Como $g$ é separado, $f$ é uma imersão fechada de $U$ em $g^{-1}(U)$ \sref[I]{I.5.4.6-fr};
+seja $Z$ o subpré-esquema fechado de $g^{-1}(U)$ associado a $f$ \sref[I]{I.4.2.1-fr}, que é isomorfo a $U$ e, portanto, íntegro;
+seja $X_1$ o subpré-esquema reduzido de $X'$ cujo espaço subjacente é o fecho $\overline{Z}$ de $Z$ em $X'$ \sref[I]{I.5.2.1-fr};
+$Z$ é então um subpré-esquema induzido sobre um aberto de $X_1$ \sref[I]{I.5.2.3-fr} e, como é irredutível, o mesmo vale para $X_1$, que é, por conseguinte, íntegro.
+O morfismo $f$ pode então ser considerado como uma $X$-seção racional de $X_1$;
+como a restrição de $g$ a $X_1$ é um morfismo inteiro \sref{II.6.1.5-fr}[(i) e (ii)], fica-se reduzido finalmente a provar \sref{II.6.1.14-fr} no caso particular em que $X'=X_1$; em outras palavras, o seguinte:
+
+
+\begin{corollary}[6.1.15]
+\label{II.6.1.15-fr}
+Sejam $X$ um pré-esquema íntegro normal, $X'$ um pré-esquema íntegro, e $g:X'\to X$ um morfismo \emph{inteiro}.
+Se existe uma $X$-seção racional $f$ de $X'$, então $g$ é um isomorfismo.
+\end{corollary}
+
+
+Sendo a questão local sobre $X$, pode-se supor que $X$ seja afim, de anel íntegro $A$, e então $X'$ é afim, de anel íntegro $A'$ inteiro sobre $A$ \sref{II.6.1.4-fr};
+além disso, o raciocínio de \sref{II.6.1.14-fr} mostra que existe um aberto denso de $X$ isomorfo a um aberto denso de $X'$, de modo que $A$ e $A'$ têm o mesmo corpo de frações.
+Por outro lado, em virtude de \sref[I]{I.8.2.1.1-fr} e da hipótese de que os $\mathcal{O}_x$ sejam integralmente fechados, o anel $A$ é integralmente fechado;
+portanto, $A'=A$, o que conclui a demonstração de \sref{II.6.1.13-fr}.
+
+
+\subsection{Morfismos quase-finitos}
+\label{subsection:II.6.2-fr}
+
+\begin{proposition}[6.2.1]
+\label{II.6.2.1-fr}
+Sejam $f:X\to Y$ um morfismo localmente de tipo finito e $x$ um ponto de $X$.
+As condições seguintes são equivalentes:
+\oldpage[II]{115}
+\begin{enumerate}
+  \item[\rm{\textup{(a)}}] O ponto $x$ é isolado em sua fibra $f^{-1}(f(x))$.
+  \item[\rm{\textup{(b)}}] O anel $\mathcal{O}_x$ é um $\mathcal{O}_{f(x)}$-módulo quase-finito \sref[0]{0.7.4.1-fr}.
+\end{enumerate}
+\end{proposition}
+
+
+Sendo a questão evidentemente local em $X$ e em $Y$, pode-se supor que $X=\operatorname{Spec}(A)$ e $Y=\operatorname{Spec}(B)$ sejam afins, sendo $A$ uma $B$-álgebra de tipo finito \sref[I]{I.6.3.3-fr}.
+Além disso, pode-se substituir $X$ por $X\times_Y\operatorname{Spec}(\mathcal{O}_{f(x)})$ sem alterar nem a fibra $f^{-1}(f(x))$ nem o anel local $\mathcal{O}_x$ \sref[I]{I.3.6.5-fr};
+pode-se, portanto, supor que $B$ seja um anel local (igual a $\mathcal{O}_{f(x)}$).
+Se $\mathfrak{n}$ é o ideal maximal de $B$, então $f^{-1}(f(x))$ é um esquema afim de anel $A/\mathfrak{n}A$, de tipo finito sobre $\boldsymbol{k}(f(x))=B/\mathfrak{n}$ \sref[I]{I.6.4.11-fr}.
+Posto isso, se \textit{(a)} é verificada, pode-se ainda supor que $f^{-1}(f(x))$ se reduza ao ponto $x$;
+logo, $A/\mathfrak{n}A$ tem posto finito sobre $B/\mathfrak{n}$ \sref[I]{I.6.4.4-fr}, ou seja, $A$ é um $B$-módulo quase-finito.
+Reciprocamente, se assim for, $f^{-1}(f(x))$ é um esquema afim artiniano, portanto discreto \sref[I]{I.6.4.4-fr};
+por conseguinte, $x$ é isolado em sua fibra, e isto mostra que \textit{(b)} implica \textit{(a)}.
+
+
+\begin{corollary}[6.2.2]
+\label{II.6.2.2-fr}
+Seja $f:X\to Y$ um morfismo de tipo finito.
+As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\rm{\textup{(a)}}] Todo ponto $x\in X$ é isolado em sua fibra $f^{-1}(f(x))$ \textup{(ou seja, o subespaço $f^{-1}(f(x))$ é \emph{discreto})}.
+  \item[\rm{\textup{(b)}}] Para todo $x\in X$, o pré-esquema $f^{-1}(f(x))$ é um $\boldsymbol{k}(f(x))$-pré-esquema finito.
+  \item[\rm{\textup{(c)}}] Para todo $x\in X$, o anel $\mathcal{O}_x$ é um $\mathcal{O}_{f(x)}$-módulo quase-finito.
+\end{enumerate}
+\end{corollary}
+
+
+A equivalência entre \textit{(a)} e \textit{(c)} resulta de \sref{II.6.2.1-fr}.
+Por outro lado, como $f^{-1}(f(x))$ é um $\boldsymbol{k}(f(x))$-pré-esquema algébrico \sref[I]{I.6.4.11-fr}, a equivalência entre \textit{(a)} e \textit{(b)} resulta de \sref[I]{I.6.4.4-fr}.
+
+
+\begin{definition}[6.2.3]
+\label{II.6.2.3-fr}
+Quando $f:X\to Y$ é um morfismo de tipo finito que verifica as condições equivalentes de \sref{II.6.2.2-fr}, diz-se que $f$ é quase-finito, ou que $X$ é quase-finito sobre $Y$.
+\end{definition}
+
+É claro que todo morfismo \emph{finito} é quase-finito \sref{II.6.1.7-fr}.
+
+\begin{proposition}[6.2.4]
+\label{II.6.2.4-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[\rm{\textup{(i)}}] Uma imersão $X\to Y$ que seja fechada, ou tal que $X$ seja noetheriano, é um morfismo quase-finito.
+  \item[\rm{\textup{(ii)}}] Se $f:X\to Y$ e $g:Y\to Z$ são morfismos quase-finitos, então $g\circ f$ é quase-finito.
+  \item[\rm{\textup{(iii)}}] Se $X$ e $Y$ são $S$-pré-esquemas e $f:X\to Y$ é um $S$-morfismo quase-finito, então $f_{(S')}:X_{(S')}\to Y_{(S')}$ é quase-finito para toda extensão da base $g:S'\to S$.
+  \item[\rm{\textup{(iv)}}] Se $f:X\to Y$ e $g:X'\to Y'$ são dois $S$-morfismos quase-finitos, então
+    \[
+f\times_S g:X\times_S X'\to Y\times_S Y'
+\]
+    é quase-finito.
+  \item[\rm{\textup{(v)}}] Sejam $f:X\to Y$ e $g:Y\to Z$ dois morfismos tais que $g\circ
+f$ seja quase-finito; então, se, além disso, $g$ é separado, ou $X$ é noetheriano, ou $X\times_ZY$ é localmente noetheriano, $f$ é quase-finito.
+  \item[\rm{\textup{(vi)}}] Se $f$ é quase-finito, o mesmo vale para $f_{\mathrm{red}}$.
+\end{enumerate}
+\end{proposition}
+
+
+Se $f:X\to Y$ é uma imersão, toda fibra tem no máximo um ponto, e a afirmação~(i) resulta, portanto, de \sref[I]{I.6.3.4-fr}[(i)] e \sref[I]{I.6.3.5-fr}.
+Para provar (ii), observa-se primeiro que $h=g\circ f$ é de tipo finito \sref[I]{I.6.3.4-fr}[(ii)];
+além disso, se $z=h(x)$ e $y=f(x)$, então $y$ é isolado em $g^{-1}(z)$, logo existe uma vizinhança aberta $V$ de $y$ em $Y$ que não encontra nenhum ponto de $g^{-1}(z)$ distinto de $y$;
+$f^{-1}(V)$ é, portanto, uma vizinhança aberta de $x$ que não encontra nenhum
+
+\oldpage[II]{116}
+dos $f^{-1}(y')$, em que $y'\neq y$ pertence a $g^{-1}(z)$;
+como $x$ é isolado em $f^{-1}(y)$, ele é isolado em $h^{-1}(z)=f^{-1}(g^{-1}(z))$.
+Para provar (iii), pode-se limitar ao caso em que $Y=S$ \sref[I]{I.3.3.11-fr};
+observa-se ainda, antes de tudo, que $f'=f_{(S')}$ é de tipo finito \sref[I]{I.6.3.4-fr}[(iii)];
+por outro lado, se $x'\in X'=X_{(S')}$ e se se puser $y'=f'(x')$ e $y=g(y')$, então $f'^{-1}(y')$ identifica-se com $f^{-1}(y)\otimes_{\boldsymbol{k}(y)}\boldsymbol{k}(y')$ \sref[I]{I.3.6.5-fr};
+como $f^{-1}(y)$ tem posto finito sobre $\boldsymbol{k}(y)$ por hipótese, $f'^{-1}(y')$ tem posto finito sobre $\boldsymbol{k}(y')$, portanto é discreto.
+As afirmações (iv), (v) e (vi) deduzem-se de (i), (ii) e (iii) pelo método geral \sref[I]{I.5.5.12-fr}, salvo quando as hipóteses de (v) são distintas da hipótese ``$g$ separado'';
+para tratar esse caso, observa-se primeiro que, se $x$ é isolado em $f^{-1}(g^{-1}(g(f(x))))$, ele o é \emph{a fortiori} em $f^{-1}(f(x))$;
+o fato de $f$ ser de tipo finito resulta então de \sref[I]{I.6.3.6-fr}.
+
+
+\begin{proposition}[6.2.5]
+\label{II.6.2.5-fr}
+Sejam $A$ um anel local noetheriano \emph{completo}, $X$ um $A$-esquema localmente de tipo finito e $x$ um ponto de $X$ sobre o ponto fechado $y$ de $Y=\operatorname{Spec}(A)$.
+Suponha-se que $x$ seja isolado em sua fibra $f^{-1}(y)$ (sendo $f$ o morfismo estrutural $X\to Y$).
+Então $\mathcal{O}_x$ é um $A$-módulo de tipo finito, e $X$ é $Y$-isomorfo à soma \sref[I]{I.3.1} de $X'=\operatorname{Spec}(\mathcal{O}_x)$ (que é um $Y$-esquema finito) e de um $A$-esquema $X''$.
+\end{proposition}
+
+
+Resulta de \sref{II.6.2.1-fr} que $\mathcal{O}_x$ é um $A$-módulo quase-finito.
+Como $\mathcal{O}_x$ é noetheriano \sref[I]{I.6.3.7-fr} e o homomorfismo $A\to\mathcal{O}_x$ é local, a hipótese de que $A$ é \emph{completo} implica que $\mathcal{O}_x$ é um $A$-módulo \emph{de tipo finito} \sref[0]{0.7.4.3-fr}.
+Seja $X'=\operatorname{Spec}(\mathcal{O}_x)$ o esquema local de $X$ no ponto $x$ \sref[I]{I.2.4.1-fr}, e seja $g:X'\to X$ o morfismo canônico.
+Como o composto $X'\xrightarrow{g}X\xrightarrow{f}Y$ é finito \sref{II.6.1.1-fr} e $f$ é separado, $g$ é finito \sref{II.6.1.5-fr}[(v)], logo $g(X')$ é \emph{fechado} em $X$ \sref{II.6.1.10-fr};
+por outro lado, como $g$ é de tipo finito, $g$ é um isomorfismo local no ponto fechado $x'$ de $X'$ em virtude da definição de $g$ e de \sref[I]{I.6.5.4-fr};
+mas, como $X'$ é a única vizinhança aberta de $x'$, isso significa que $g$ é uma imersão aberta, logo $g(X')$ também é \emph{aberto} em $X$, o que termina a demonstração.
+
+
+\begin{corollary}[6.2.6]
+\label{II.6.2.6-fr}
+Sejam $A$ um anel local noetheriano \emph{completo}, $Y=\operatorname{Spec}(A)$ e $f:X\to Y$ um morfismo separado e quase-finito.
+Então $X$ é $Y$-isomorfo a uma soma $X'\amalg X''$, em que $X'$ é um $Y$-esquema finito e $X''$ um $Y$-esquema quase-finito tal que, se $y$ é o ponto fechado de $Y$, então $X''\cap f^{-1}(y)=\varnothing$.
+\end{corollary}
+
+
+Com efeito, a fibra $f^{-1}(y)$ é finita e discreta por hipótese, e o corolário resulta, portanto, por indução sobre o número de pontos dessa fibra, de \sref{II.6.2.5-fr}.
+
+
+\begin{remark}[6.2.7]
+\label{II.6.2.7-fr}
+No Capítulo~IV, veremos que, se $Y$ é \emph{localmente noetheriano}, um morfismo quase-finito separado $X\to Y$ é necessariamente \emph{quase-afim}.
+\end{remark}
+
+\subsection{Fecho integral de um pré-esquema}
+\label{subsection:II.6.3-fr}
+
+\begin{proposition}[6.3.1]
+\label{II.6.3.1-fr}
+Sejam $(X,\mathcal{A})$ um espaço anelado, $\mathcal{B}$ uma $\mathcal{A}$-álgebra (comutativa) e $f$ uma seção de $\mathcal{B}$ sobre $X$.
+As propriedades seguintes são equivalentes:
+\begin{enumerate}
+  \item[\rm{\textup{(a)}}] O sub-$\mathcal{A}$-módulo de $\mathcal{B}$ gerado pelos $f^n$, para $n\geq 0$ \sref[0]{0.5.1.1-fr}, é de tipo finito.
+  \item[\rm{\textup{(b)}}] Existe uma sub-$\mathcal{A}$-álgebra $\mathcal{C}$ de $\mathcal{B}$ que é um $\mathcal{A}$-módulo de tipo finito e tal que $f\in\Gamma(X,\mathcal{C})$.
+  \item[\rm{\textup{(c)}}] Para todo $x\in X$, $f_x$ é inteiro sobre o talo $\mathcal{A}_x$.
+\end{enumerate}
+\end{proposition}
+
+\oldpage[II]{117}
+
+Como o sub-$\mathcal{A}$-módulo de $\mathcal{B}$ gerado pelos $f^n$ é uma $\mathcal{A}$-álgebra, é claro que \textit{(a)} implica \textit{(b)}.
+Por outro lado, \textit{(b)} implica que, para todo $x\in X$, o $\mathcal{A}_x$-módulo $\mathcal{C}_x$ é de tipo finito, o que implica que todo elemento da álgebra $\mathcal{C}_x$, e em particular $f_x$, é inteiro sobre $\mathcal{A}_x$.
+Finalmente, se, para algum $x\in X$, tem-se uma relação da forma
+\[
+f_x^n+(a_1)_xf_x^{n-1}+\ldots+(a_n)_x=0
+\]
+em que os $a_i$ ($1\leq i\leq n$) são seções de $\mathcal{A}$ sobre uma vizinhança aberta $U$ de $x$, a seção $f^n|U+a_1.f^{n-1}|U+\ldots+a_n$ é nula sobre uma vizinhança $V\subset U$ de $x$;
+daí resulta imediatamente que todos os $f^k|V$ ($k\geq0$) são combinações lineares, com coeficientes em $\Gamma(V,\mathcal{A})$, dos $f^j|V$ para $0\leq j\leq n-1$;
+conclui-se que \textit{(c)} implica \textit{(a)}.
+
+
+Quando as condições equivalentes de \sref{II.6.3.1-fr} são satisfeitas, diz-se que a seção $f$ é \emph{inteira sobre $\mathcal{A}$}.
+
+\begin{corollary}[6.3.2]
+\label{II.6.3.2-fr}
+Sob as hipóteses de \sref{II.6.3.1-fr}, existe um único sub-$\mathcal{A}$-módulo $\mathcal{A}'$ de $\mathcal{B}$ tal que, para todo $x\in X$, $\mathcal{A}'_x$ seja o conjunto dos germes $f_x\in\mathcal{B}_x$ que são inteiros sobre $\mathcal{A}_x$.
+Para todo aberto $U\subset X$, as seções de $\mathcal{A}'$ sobre $U$ são as seções $f\in\Gamma(U,\mathcal{B})$ que são inteiras sobre $\mathcal{A}|U$.
+\end{corollary}
+
+
+A existência de $\mathcal{A}'$ é imediata, tomando para $\Gamma(U,\mathcal{A}')$ o conjunto dos $f\in\Gamma(U,\mathcal{B})$ tais que $f_x$ seja inteiro sobre $\mathcal{A}_x$ para todo $x\in U$.
+A segunda afirmação resulta imediatamente de \sref{II.6.3.1-fr}.
+
+
+É claro que $\mathcal{A}'$ é uma sub-$\mathcal{A}$-álgebra de $\mathcal{B}$;
+diz-se que ela é o \emph{fecho integral de $\mathcal{A}$ em $\mathcal{B}$}.
+
+\begin{env}[6.3.3]
+\label{II.6.3.3-fr}
+Sejam $(X,\mathcal{A})$ e $(Y,\mathcal{B})$ dois espaços anelados, e seja
+\[
+g=(\psi,\theta):X\to Y
+\]
+um morfismo.
+Seja $\mathcal{C}$ (resp. $\mathcal{D}$) uma $\mathcal{A}$-álgebra (resp. uma $\mathcal{B}$-álgebra), e seja
+\[
+u:\mathcal{D}\to\mathcal{C}
+\]
+um $g$-morfismo \sref[0]{0.4.4.1-fr}.
+Então, se $\mathcal{A}'$ (resp. $\mathcal{B}'$) é o fecho integral de $\mathcal{A}$ (resp. $\mathcal{B}$) em $\mathcal{C}$ (resp. $\mathcal{D}$), a \emph{restrição} de $u$ a $\mathcal{B}'$ é um $g$-morfismo
+\[
+u':\mathcal{B}'\to\mathcal{A}'.
+\]
+
+Com efeito, se $j$ é a injeção canônica $\mathcal{B}'\to\mathcal{D}$, basta mostrar que
+\[
+v=u^\sharp\circ g^*(j):g^*(\mathcal{B}')\to\mathcal{C}
+\]
+aplica $g^*(\mathcal{B}')$ em $\mathcal{A}'$.
+Ora, um elemento de $(g^*(\mathcal{B}'))_x=\mathcal{B}'_{\psi(x)}\otimes_{\mathcal{B}_{\psi(x)}}
+\mathcal{A}_x$ é inteiro sobre $\mathcal{A}_x$ pela definição de $\mathcal{B}'$, logo o mesmo vale para sua imagem por $v_x$, o que estabelece nossa afirmação.
+\end{env}
+
+\begin{proposition}[6.3.4]
+\label{II.6.3.4-fr}
+Sejam $X$ um pré-esquema e $\mathcal{A}$ uma $\mathcal{O}_X$-álgebra quase-coerente.
+Então o fecho integral $\mathcal{O}'_X$ de $\mathcal{O}_X$ em $\mathcal{A}$ é uma $\mathcal{O}_X$-álgebra quase-coerente e, para todo aberto afim $U$ de $X$, $\Gamma(U,\mathcal{O}'_X)$ é o fecho integral de $\Gamma(U,\mathcal{O}_X)$ em $\Gamma(U,\mathcal{A})$.
+\end{proposition}
+
+
+Pode-se limitar ao caso em que $X=\operatorname{Spec}(B)$ é afim e $\mathcal{A}=\widetilde{A}$, sendo $A$ uma
+\oldpage[II]{118}
+$B$-álgebra; seja $B'$ o fecho integral de $B$ em $A$.
+Tudo se reduz a ver que, para todo $x\in X$, um elemento de $A_x$ inteiro sobre $B_x$ pertence necessariamente a $B'_x$, o que resulta do fato de que, para um anel comutativo $C$, as operações de fecho integral em uma $C$-álgebra e de passagem a um anel de frações (com respeito a uma parte multiplicativa de $C$) comutam \cite[t.~I, pp.~261 e 257]{I-13}.
+
+
+O $X$-esquema $X'=\operatorname{Spec}(\mathcal{O}'_X)$ é então chamado \emph{fecho integral de $X$ relativamente a $\mathcal{A}$} (ou \emph{relativamente a $\operatorname{Spec}(\mathcal{A})$});
+é claro que $X'$ é \emph{inteiro} sobre $X$ \sref{II.6.1.2-fr}.
+
+Deduz-se imediatamente de \sref{II.6.3.4-fr} que, se $f:X'\to X$ é o morfismo estrutural, então, para todo aberto $U$ de $X$, $f^{-1}(U)$ é o \emph{fecho integral do pré-esquema induzido por $X$ sobre $U$, relativamente a $\mathcal{A}|U$}.
+
+\begin{env}[6.3.5]
+\label{II.6.3.5-fr}
+Sejam $X$ e $Y$ dois pré-esquemas, $f:X\to Y$ um morfismo, $\mathcal{A}$ (resp. $\mathcal{B}$) uma $\mathcal{O}_X$-álgebra (resp. uma $\mathcal{O}_Y$-álgebra) quase-coerente, e seja $u:\mathcal{B}\to\mathcal{A}$ um $f$-morfismo.
+Viu-se em \sref{II.6.3.3-fr} que daí se deduz um $f$-morfismo $u':\mathcal{O}'_Y\to\mathcal{O}'_X$, em que $\mathcal{O}'_X$ (resp. $\mathcal{O}'_Y$) é o fecho integral de $\mathcal{O}_X$ (resp. $\mathcal{O}_Y$) em $\mathcal{A}$ (resp. $\mathcal{B}$).
+Por conseguinte, se $X'$ (resp. $Y'$) é o fecho integral de $X$ (resp. $Y$) relativamente a $\mathcal{A}$ (resp. $\mathcal{B}$), deduz-se canonicamente de $u$ um morfismo $f'=\operatorname{Spec}(u'):X'\to Y'$ \sref{II.1.5.6-fr} que torna comutativo o diagrama
+\[
+\label{II.6.3.5.1-fr}
+\xymatrix{
+X'\ar[r]^{f'}\ar[d]&Y'\ar[d]\\
+X\ar[r]_{f}&Y
+}
+\tag{6.3.5.1}
+\]
+\end{env}
+
+\begin{env}[6.3.6]
+\label{II.6.3.6-fr}
+Suponhamos que $X$ tenha apenas um número \emph{finito} de componentes irredutíveis $X_i$ ($1\leq i\leq r$), de pontos genéricos $\xi_i$, e consideremos, em particular, o fecho integral de $X$ relativamente a uma $\mathcal{R}(X)$-\emph{álgebra} quase-coerente $\mathcal{A}$ (como $\mathcal{O}_X$-álgebra ou como $\mathcal{R}(X)$-álgebra, o que dá no mesmo).
+Sabe-se \sref[I]{I.7.3.5-fr} que $\mathcal{A}$ é soma direta de $r$ $\mathcal{O}_X$-álgebras quase-coerentes $\mathcal{A}_i$, estando o suporte de $\mathcal{A}_i$ contido em $X_i$, e sendo o feixe induzido por $\mathcal{A}_i$ sobre $X_i$ um feixe simples cujo talo $A_i$ é uma álgebra sobre $\mathcal{O}_{\xi_i}$.
+É claro então, por \sref{II.6.3.4-fr}, que o fecho integral $\mathcal{O}'_X$ de $\mathcal{O}_X$ em $\mathcal{A}$ é a \emph{soma direta} dos fechos integrais $\mathcal{O}^{(i)}_X$ de $\mathcal{O}_X$ em cada uma das $\mathcal{A}_i$ e, por conseguinte, o fecho integral $X'=\operatorname{Spec}(\mathcal{O}'_X)$ de $X$ relativamente a $\mathcal{A}$ é um $X$-esquema \emph{soma} dos $\operatorname{Spec}(\mathcal{O}^{(i)}_X)=X'_i$ ($1\leq i\leq r$).
+
+Suponhamos, além disso, que a $\mathcal{O}_X$-álgebra $\mathcal{A}$ seja \emph{reduzida}, ou, o que dá no mesmo, que cada uma das álgebras $A_i$ seja reduzida e possa, por conseguinte, ser considerada uma álgebra sobre o \emph{corpo} $\boldsymbol{k}(\xi_i)$ (igual ao corpo das funções racionais do subpré-esquema reduzido de $X$ cujo espaço subjacente é $X_i$);
+então, por \sref{II.1.3.8-fr}, cada um dos $X'_i$ é um $X$-esquema \emph{reduzido}, e $X'$ é também o fecho integral de $X_{\mathrm{red}}$.
+Suponhamos ainda que cada uma das álgebras $A_i$ seja \emph{soma direta de um número finito de corpos} $K_{ij}$ ($1\leq j\leq s_i$);
+se $\mathcal{K}_{ij}$ é a subálgebra de $\mathcal{A}_i$ correspondente a $K_{ij}$, é claro que $\mathcal{O}^{(i)}_X$ é a \emph{soma direta} dos fechos integrais $\mathcal{O}^{(ij)}_X$ de $\mathcal{O}_X$ em cada uma das $\mathcal{K}_{ij}$.
+Por conseguinte, $X'_i$ é então \emph{soma} dos $X$-esquemas $X'_{ij}=\operatorname{Spec}(\mathcal{O}^{(ij)}_X)$ ($1\leq j\leq s_i$).
+Além disso, sob essas hipóteses e com essas notações:
+\end{env}
+
+\oldpage[II]{119}
+\begin{proposition}[6.3.7]
+\label{II.6.3.7-fr}
+Cada um dos $X'_{ij}$ é um $X$-pré-esquema íntegro e normal, e seu corpo de funções racionais $R(X'_{ij})$ identifica-se canonicamente com o fecho algébrico $K'_{ij}$ de $\boldsymbol{k}(\xi_i)$ em $K_{ij}$.
+\end{proposition}
+
+
+Em virtude do que precede, pode-se supor $X$ íntegro, logo $r=1$ e $s_1=1$, de modo que a única álgebra $A_1$ seja um corpo $K$;
+seja $\xi$ o ponto genérico de $X$, e seja $f:X'\to X$ o morfismo estrutural.
+Para todo aberto afim não vazio $U$ de $X$, $f^{-1}(U)$ identifica-se com o espectro do fecho integral $B'_U$ no corpo $K$ do anel íntegro $B_U=\Gamma(U,\mathcal{O}_X)$ \sref{II.6.3.4-fr};
+como o anel $B'_U$ é íntegro e integralmente fechado, o mesmo vale para os anéis locais dos pontos de seu espectro, logo $f^{-1}(U)$ é, por definição, um esquema \emph{íntegro} e \emph{normal} (\sref[0]{0.4.1.4-fr} e \sref[I]{I.5.1.4-fr}).
+Além disso, como $(0)$ é o único ideal primo de $B'_U$ acima do ideal primo $(0)$ de $B_U$ \cite[t.~I, p.~259]{I-13}, $f^{-1}(\xi)$ reduz-se a um único ponto $\xi'$, e $\boldsymbol{k}(\xi')$ é o corpo de frações $K'$ de $B'_U$, que não é senão o fecho algébrico de $\boldsymbol{k}(\xi)$ em $K$.
+Por fim, $X'$ é irredutível, pois, quando $U$ percorre o conjunto dos abertos afins não vazios de $X$, os $f^{-1}(U)$ constituem uma cobertura aberta de $X'$ formado por abertos irredutíveis;
+além disso, a interseção $f^{-1}(U\cap V)$ de dois desses abertos contém $\xi'$, logo não é vazia, e conclui-se por \sref[0]{0.2.1.4-fr}.
+
+
+\begin{corollary}[6.3.8]
+\label{II.6.3.8-fr}
+Seja $X$ um pré-esquema reduzido que tenha apenas um número finito de componentes irredutíveis $X_i$ ($1\leq i\leq r$), e seja $\xi_i$ o ponto genérico de $X_i$.
+O fecho integral $X'$ de $X$ relativamente a $\mathcal{R}(X)$ é soma de $r$ $X$-esquemas $X'_i$ que são íntegros e normais.
+Se $f:X'\to X$ é o morfismo estrutural, $f^{-1}(\xi_i)$ reduz-se ao ponto genérico $\xi'_i$ de $X'_i$, e tem-se $\boldsymbol{k}(\xi'_i)=\boldsymbol{k}(\xi_i)$; em outras palavras, $f$ é birracional.
+\end{corollary}
+
+Diz-se, nesse caso, que $X'$ é a \emph{normalização} do pré-esquema reduzido $X$;
+observa-se que $f$, sendo birracional e inteiro, é \emph{sobrejetivo} \sref{II.6.1.10-fr}.
+Para que se tenha então $X'=X$, é necessário e suficiente que $X$ seja \emph{normal}.
+Quando $X$ é um pré-esquema íntegro, resulta de \sref{II.6.3.8-fr} que sua normalização $X'$ é íntegra.
+
+\begin{env}[6.3.9]
+\label{II.6.3.9-fr}
+Sejam $X$ e $Y$ dois pré-esquemas íntegros, $f:X\to Y$ um morfismo dominante, e sejam $L=R(X)$ e $K=R(Y)$ os corpos das funções racionais de $X$ e $Y$;
+a $f$ corresponde canonicamente uma injeção $K\to L$ e, quando se identifica $K$ (resp. $L$) com o feixe simples $\mathcal{R}(Y)$ (resp. $\mathcal{R}(X)$), essa injeção é um $f$-morfismo.
+Seja $K_1$ (resp. $L_1$) uma extensão de $K$ (resp. $L$), e suponhamos dado um monomorfismo $K_1\to L_1$ tal que o diagrama
+\[
+\xymatrix{
+K_1\ar[r]&L_1\\
+K\ar[u]\ar[r]&L\ar[u]
+}
+\]
+seja comutativo;
+se $K_1$ (resp. $L_1$) é considerado um feixe simples sobre $Y$ (resp. $X$), portanto uma $\mathcal{R}(Y)$-álgebra (resp. uma $\mathcal{R}(X)$-álgebra), isso significa que $K_1\to L_1$ é um $f$-morfismo.
+Posto isso, se $X'$ (resp. $Y'$) é o fecho integral de $X$ (resp. $Y$) relativamente a $L_1$ (resp. $K_1$), $X'$ (resp. $Y'$) é um pré-esquema íntegro e normal \sref{II.6.3.7-fr} cujo corpo de funções racionais se identifica canonicamente com o fecho algébrico
+
+\oldpage[II]{120}
+$L'$ (resp. $K'$) de $L$ (resp. $K$) em $L_1$ (resp. $K_1$), e existe um morfismo canônico (necessariamente dominante) $f':X'\to Y'$ que torna comutativo o diagrama \sref{II.6.3.5.1-fr}.
+O caso mais importante é aquele em que se toma $L_1=L$, sendo então $K_1$ uma extensão de $K$ contida em $L$, e em que se supõe $X$ íntegro e \emph{normal}, de modo que $X'=X$.
+O que precede mostra então que, quando $X$ é normal e $Y'$ é o fecho integral de $Y$ relativamente a um corpo $K_1\subset L=R(X)$, todo morfismo dominante $f:X\to Y$ se fatora como
+\[
+f:X\xrightarrow{f'}Y'\to Y
+\]
+onde $f'$ é dominante;
+além disso, uma vez dado o monomorfismo $K_1\to L$, $f'$ é necessariamente único, como se vê reduzindo-se ao caso em que $X$ e $Y$ são afins.
+Vê-se, portanto, que, para os dados de $Y$, $L$ e de um $K$-monomorfismo $K_1\to L$, o fecho integral $Y'$ de $Y$ relativamente a $K_1$ é solução de um \emph{problema universal}.
+\end{env}
+
+\begin{remark}[6.3.10]
+\label{II.6.3.10-fr}
+Retomemos as hipóteses de \sref{II.6.3.6-fr}, supondo ainda que cada uma das álgebras $A_i$ tenha \emph{posto finito} sobre $\boldsymbol{k}(\xi_i)$ (o que implica que $A_i$ é soma direta de um número finito de corpos);
+pode-se então afirmar, em certos casos, que o morfismo estrutural $X'\to X$ não é apenas inteiro, mas até \emph{finito}.
+Restrinjamo-nos ao caso em que $X$ é \emph{reduzido};
+como a questão é local sobre $X$, pode-se supor ainda que $X$ é afim, de anel $C$, e que $C$ tem apenas um número finito de ideais minimais $\mathfrak{p}_i$ ($1\leq i\leq r$), tais que os $C_i=C/\mathfrak{p}_i$ sejam íntegros;
+então $X'$ será finito sobre $X$ se o fecho integral de cada $C_i$ em toda extensão de grau finito de seu corpo de frações for um $C$-\emph{módulo de tipo finito} \sref{II.6.3.4-fr}.
+Sabe-se que essa condição é sempre satisfeita quando $C$ é uma \emph{álgebra de tipo finito sobre um corpo} \cite[t.~I, p.~267, th.~9]{I-13}, ou \emph{sobre $\mathbf{Z}$} \cite[I,p.~93, th.~3]{I-9}, ou \emph{sobre um anel local noetheriano completo} \cite[p.~298]{II-25}.
+Conclui-se que $X'\to X$ será um morfismo finito quando $X$ for um esquema \emph{de tipo finito} sobre um corpo, sobre $\mathbf{Z}$ ou sobre um anel local noetheriano completo.
+\end{remark}
+
+\subsection{Determinante de um endomorfismo de $\mathcal{O}_X$-módulos}
+\label{subsection:II.6.4-fr}
+
+\begin{env}[6.4.1]
+\label{II.6.4.1-fr}
+Sejam $A$ um anel (comutativo), $E$ um $A$-módulo livre de posto~$n$ e $u$ um endomorfismo de $E$;
+recordemos que, para definir o \emph{polinômio característico} de $u$, considera-se o endomorfismo $u\otimes1$ do $A[T]$-módulo livre de posto~$n$, $E\otimes_AA[T]$ (sendo $T$ uma indeterminada), e põe-se
+\[
+\label{II.6.4.1.1-fr}
+P(u,T)=\det(T.I-(u\otimes1))
+\tag{6.4.1.1}
+\]
+(sendo $I$ o automorfismo identidade de $E\otimes_AA[T]$).
+Tem-se
+\[
+\label{II.6.4.1.2-fr}
+P(u,T)=T^n-\sigma_1(u)T^{n-1}+\ldots+(-1)^n\sigma_n(u)
+\tag{6.4.1.2}
+\]
+onde $\sigma_i(u)$ é um elemento de $A$, igual a um polinômio homogêneo de grau~$i$ (com coeficientes inteiros) em relação aos elementos da matriz de $u$ relativa a uma base qualquer de $E$;
+diz-se que os $\sigma_i(u)$ são as \emph{funções simétricas elementares} de $u$;
+em particular, tem-se $\sigma_1(u)=\operatorname{Tr}u$ e $\sigma_n(u)=\det u$.
+Recordemos que, em virtude do teorema de Hamilton--Cayley, tem-se
+\[
+\label{II.6.4.1.3-fr}
+P(u,u)=u^n-\sigma_1(u)u^{n-1}+\ldots+(-1)^n\sigma_n(u)=0
+\tag{6.4.1.3}
+\]
+\oldpage[II]{121}
+Isso também se escreve
+\[
+\label{II.6.4.1.4-fr}
+(\det u). 1_E=uQ(u)
+\tag{6.4.1.4}
+\]
+(sendo $1_E$ o automorfismo identidade de $E$), com
+\[
+\label{II.6.4.1.5-fr}
+Q(u)=(-1)^{n+1}(u^{n-1}-\sigma_1(u)u^{n-2}+\ldots+(-1)^{n-1}\sigma_{n-1}(u)).
+\tag{6.4.1.5}
+\]
+
+Seja $\varphi:A\to B$ um homomorfismo de anéis que faz de $B$ uma $A$-álgebra;
+consideremos o $B$-módulo $E_{(B)}=E\otimes_AB$, que é livre de posto~$n$, e a extensão $u\otimes1$ de $u$ a um endomorfismo de $E_{(B)}$;
+é imediato que $\sigma_i(u\otimes1)=\varphi(\sigma_i(u))$ para todo índice $i$.
+\end{env}
+
+\begin{env}[6.4.2]
+\label{II.6.4.2-fr}
+Suponhamos agora que $A$ seja um anel \emph{íntegro}, de corpo de frações $K$, e seja $E$ um $A$-módulo de \emph{tipo finito} (mas não necessariamente livre).
+Seja $n$ o \emph{posto} de $E$, isto é, o posto do $K$-módulo livre $E\otimes_AK$;
+a todo endomorfismo $u$ de $E$ corresponde canonicamente o endomorfismo $u\otimes1$ de $E\otimes_AK$;
+por abuso de linguagem, chama-se ainda \emph{polinômio característico} de $u$, e denota-se por $P(u,T)$, o polinômio $P(u\otimes1,T)$, cujos coeficientes $\sigma_i(u\otimes1)$ (que pertencem a $K$) são ainda denotados por $\sigma_i(u)$ e chamados \emph{funções simétricas elementares de $u$};
+em particular, $\det u=\det(u\otimes1)$ por definição.
+Com essas notações, as equações~\sref{II.6.4.1.3-fr} a \sref{II.6.4.1.5-fr} têm sentido e continuam válidas, interpretando-se $u^j$ como o homomorfismo $E\to E\otimes_AK$
+composto do endomorfismo $u^j\otimes1=(u\otimes1)^j$ de $E\otimes_AK$ e
+do homomorfismo canônico $x\to x\otimes1$.
+
+
+Se $F$ é o submódulo de torção de $E$ e $E_0=E/F$, então $u(F)\subset F$ e, passando aos quocientes, $u$ induz um endomorfismo $u_0$ de $E_0$;
+além disso, $E\otimes_AK$ identifica-se com $E_0\otimes_AK$, e $u\otimes1$ com $u_0\otimes1$, de modo que $\sigma_i(u)=\sigma_i(u_0)$ para $1\leq i\leq n$.
+
+Se $E$ é \emph{sem torção}, então $E$ identifica-se canonicamente com um sub-$A$-módulo de $E\otimes_AK$, e a relação $u\otimes1=0$ equivale a $u=0$.
+Se $E$ é um $A$-módulo livre, as duas definições de $\sigma_i(u)$ dadas em \sref{II.6.4.1-fr} e \sref{II.6.4.2-fr} coincidem pelo que precede, o que justifica as notações adotadas.
+
+Observa-se também que, quando $E$ é um \emph{módulo de torção}, ou, dito de outro modo, quando $E_0=\{0\}$, a álgebra exterior de $E_0$ reduz-se a $K$, e o determinante do único endomorfismo $u_0$ de $E_0$ é \emph{igual a $1$}.
+\end{env}
+
+\begin{proposition}[6.4.3]
+\label{II.6.4.3-fr}
+Sejam $A$ um anel íntegro, $E$ um $A$-módulo de tipo finito e $u$ um endomorfismo de $E$;
+então as funções simétricas elementares $\sigma_i(u)$ de $u$ (e, em particular, $\det u$) são elementos de $K$ inteiros sobre $A$.
+\end{proposition}
+
+
+Seja $A'$ o fecho integral de $A$;
+como $A'[T]$ é um anel integralmente fechado \cite[p.~99]{II-24}, ele é o fecho integral de $A[T]$ em seu corpo de frações $K(T)$.
+Substituindo $u$ por $T.I-u\otimes1$ e $A$ por $A[T]$, vê-se que se pode reduzir à demonstração de que $\det u$ é inteiro sobre $A$.
+Se $n$ é o posto de $E$, então $\det u=\det(\bigwedge^n u)$ e $(\bigwedge^n u)\otimes1=\bigwedge^n(u\otimes1)$, de modo que se pode supor $n=1$.
+Mas então a aplicação $u\to\det u$ é um homomorfismo do $A$-módulo $\operatorname{Hom}_A(E,E)$ em $K$;
+como $E$ é de tipo finito, $\operatorname{Hom}_A(E,E)$ é isomorfo a um submódulo do $A$-módulo de tipo finito $E^n$ (se $E$ admite um sistema de $n$ geradores); portanto, os elementos $\det u$ pertencem a um sub-$A$-módulo de tipo finito de $K$ e são, por conseguinte, inteiros sobre $A$.
+
+\oldpage[II]{122}
+\begin{corollary}[6.4.4]
+\label{II.6.4.4-fr}
+Sob as hipóteses de \sref{II.6.4.3-fr}, se se supõe ainda que $A$ seja normal, então os $\sigma_i(u)$ (e, em particular, $\operatorname{Tr}u$ e $\det u$) pertencem a $A$.
+\end{corollary}
+
+\begin{proposition}[6.4.5]
+\label{II.6.4.5-fr}
+Sejam $A$ um anel íntegro, $E$ um $A$-módulo de tipo finito e de posto~$n$, e $u$ um endomorfismo de $E$ tal que os $\sigma_i(u)$ pertençam a $A$.
+Para que $u$ seja um automorfismo de $E$, é necessário que $\det u$ seja invertível em $A$;
+essa condição é suficiente se $E$ for sem torção.
+\end{proposition}
+
+
+A condição é \emph{suficiente}, pois a hipótese e as equações~\sref{II.6.4.1.4-fr} e \sref{II.6.4.1.5-fr} (válidas em $E$, e não apenas em $E\otimes_AK$, visto que $E$ é sem torção) provam que $(\det u)^{-1}Q(u)$ é o inverso de $u$.
+
+A condição é \emph{necessária}, pois, se $u$ é invertível, resulta de \sref{II.6.4.3-fr} que $\det(u^{-1})$ pertence ao fecho integral $A'$ de $A$ em seu corpo de frações $K$ e é evidentemente o inverso de $\det u$ \emph{em} $A'$.
+Nossa afirmação resulta então do seguinte lema:
+
+
+\begin{lemma}[6.4.5.1]
+\label{II.6.4.5.1-fr}
+Seja $A$ um subanel de um anel $A'$ tal que $A'$ seja \emph{inteiro} sobre $A$.
+Se um elemento $x\in A$ é invertível em $A'$, ele também é invertível em $A$.
+\end{lemma}
+
+
+Caso contrário, $x$ pertenceria a um ideal maximal $\mathfrak{m}$ de $A$, e resultaria do primeiro teorema de Cohen--Seidenberg \cite[t.~I, p.~257, th.~3]{I-13} que existiria um ideal maximal $\mathfrak{m}'$ de $A'$ tal que $\mathfrak{m}=\mathfrak{m}'\cap A$;
+ter-se-ia, portanto, $x\in\mathfrak{m}'$, o que é absurdo.
+
+
+\begin{corollary}[6.4.6]
+\label{II.6.4.6-fr}
+Sejam $A$ um anel íntegro e integralmente fechado, $E$ um $A$-módulo sem torção de tipo finito e $u$ um endomorfismo de $E$.
+Para que $u$ seja um automorfismo de $E$, é necessário e suficiente que $\det u$ seja invertível em $A$.
+\end{corollary}
+
+
+Isso resulta de \sref{II.6.4.4-fr} e \sref{II.6.4.5-fr}.
+
+
+\begin{remark}[6.4.7]
+\label{II.6.4.7-fr}
+Mais adiante, precisaremos de uma generalização dos resultados precedentes.
+Consideremos um anel noetheriano \emph{reduzido} $A$;
+sejam $\mathfrak{p}_\alpha$ ($1\leq\alpha\leq r$) seus ideais minimais, $K_\alpha$ o corpo de frações do anel íntegro $A/\mathfrak{p}_\alpha$, e $K$ o anel total de frações de $A$, que é a \emph{soma direta} dos corpos $K_\alpha$.
+Seja $E$ um $A$-módulo de tipo finito, e \emph{suponhamos} que $E\otimes_AK$ seja um $K$-módulo \emph{livre} de posto~$n$ (o que aqui já não é consequência das demais hipóteses);
+isso equivale a dizer que todos os $K_\alpha$-espaços vetoriais $E\otimes_AK_\alpha=E_\alpha$ têm \emph{a mesma dimensão~$n$};
+se $u$ é então um endomorfismo de $E$, põe-se ainda $P(u,T)=P(u\otimes1,T)$ e $\sigma_j(u)=\sigma_j(u\otimes1)$ e, em particular, $\det u=\det(u\otimes1)$;
+os $\sigma_j(u)$ são, portanto, elementos de $K$.
+É imediato que $E\otimes_AK$ é a soma direta dos $E_\alpha$, e que estes são estáveis por $u\otimes1$;
+a restrição de $u\otimes1$ a $E_\alpha$ é precisamente a extensão $u_\alpha$ de $u$ a esse $K_\alpha$-espaço vetorial;
+conclui-se que $\sigma_j(u)$ é o elemento de $K$ cujas componentes nos $K_\alpha$ são os $\sigma_j(u_\alpha)$.
+Como o fecho integral de $A$ em $K$ é a \emph{soma direta} dos fechos integrais de $A$ nos $K_\alpha$, os $\sigma_j(u)$ são \emph{inteiros} sobre $A$.
+
+\begin{lemma}[6.4.7.1]
+\label{II.6.4.7.1-fr}
+A sub-$A$-álgebra de $K$ gerada por todos os elementos $\sigma_j(u)$ ($1\leq j\leq n$), quando $u$ percorre $\operatorname{Hom}_A(E,E)$, é um $A$-módulo de tipo finito.
+\end{lemma}
+
+
+Basta demonstrar que a sub-$A[T]$-álgebra de $K[T]$ gerada pelos $P(u,T)$ é um $A[T]$-módulo de tipo finito, pois, se os $F_i(T)$ ($1\leq i\leq m$) formam um sistema de geradores desse $A[T]$-módulo, os coeficientes dos $F_i(T)$ são inteiros sobre $A$ e, portanto, geram uma $A$-álgebra que é um $A$-módulo de tipo finito \cite[t.~I, p.~255, th.~1]{I-13}.
+Pode-se, portanto,
+\oldpage[II]{123}
+substituir $A$ por $A[T]$ (que é noetheriano) e $E$ por $E\otimes_AA[T]=E'$, de modo que $E'\otimes_{A[T]}K[T]=E\otimes_AK[T]$ seja um $K[T]$-módulo livre de posto~$n$.
+Retomando as notações iniciais, vê-se, portanto, que basta provar que o $A$-módulo gerado pelos elementos $\det u$, quando $u$ percorre $\operatorname{Hom}_A(E,E)$, é de tipo finito;
+\emph{a fortiori} (pois todo submódulo de um $A$-módulo de tipo finito é de tipo finito), basta provar que, quando $v$ percorre o conjunto dos endomorfismos de $\bigwedge^nE$, o $A$-módulo gerado pelos $\det v$ é de tipo finito;
+dito de outro modo, pode-se novamente reduzir ao caso em que $n=1$.
+Mas então a proposição resulta do fato de que $\operatorname{Hom}_A(E,E)$ é um $A$-módulo de tipo finito e de que $v\to\det v$ é um homomorfismo desse $A$-módulo em $K$.
+
+
+Seja $F$ o núcleo do homomorfismo canônico $E\to E\otimes_AK$, e seja $E_0=E/F$;
+vê-se, como acima, que $E\otimes_AK$ se identifica com $E_0\otimes_AK$, que $u(F)\subset F$ e que, se $u_0$ é o endomorfismo de $E_0$ deduzido de $u$ por passagem aos quocientes, então $u\otimes1$ se identifica com $u_0\otimes1$, e $\sigma_j(u)=\sigma_j(u_0)$ para todo $j$.
+\emph{Se $F=0$}, as equações~\sref{II.6.4.1.3-fr} e \sref{II.6.4.1.5-fr} ainda têm sentido e continuam válidas quando $E$ é identificado com um submódulo de $E\otimes_AK$, e os $u^j$ com homomorfismos $E\to E\otimes_AK$;
+a Proposição~\sref{II.6.4.5-fr} estende-se, portanto, também a esse caso, com a mesma demonstração.
+\end{remark}
+
+\begin{env}[6.4.8]
+\label{II.6.4.8-fr}
+Sejam $(X,\mathcal{A})$ um espaço anelado, $\mathcal{E}$ um $\mathcal{A}$-módulo \emph{localmente livre} (de posto finito) e $u$ um endomorfismo de $\mathcal{E}$.
+Por hipótese, existe uma base $\mathfrak{B}$ da topologia de $X$ tal que, para todo $V\in\mathfrak{B}$, $\mathcal{E}|V$ seja isomorfo a algum $\mathcal{A}^n|V$ (podendo $n$ variar com $V$).
+Seja $u$ um endomorfismo de $\mathcal{E}$;
+para todo $V\in\mathfrak{B}$, $u_V$ é, portanto, um endomorfismo do $\Gamma(V,\mathcal{A})$-módulo $\Gamma(V,\mathcal{E})$, que é livre por hipótese;
+o determinante $\det u_V$ está, portanto, definido e pertence a $\Gamma(V,\mathcal{A})$.
+Além disso, se $e_1,\ldots,e_n$ formam uma base de $\Gamma(V,\mathcal{E})$, suas restrições a todo aberto $W\subset V$ formam uma base de $\Gamma(W,\mathcal{E})$ sobre $\Gamma(W,\mathcal{A})$, de modo que $\det u_W$ é a restrição de $\det u_V$ a $W$.
+Existe, portanto, uma única seção de $\mathcal{A}$ sobre $X$, denotada por $\det u$ e chamada \emph{determinante} de $u$, tal que a restrição de $\det u$ a todo $V\in\mathfrak{B}$ seja $\det u_V$.
+É claro que, para todo $x\in X$, tem-se $(\det u)_x=\det u_x$;
+para dois endomorfismos $u$ e $v$ de $\mathcal{E}$, tem-se
+\[
+\label{II.6.4.8.1-fr}
+\det(u\circ v)=(\det u)(\det v)
+\tag{6.4.8.1}
+\]
+assim como
+\[
+\label{II.6.4.8.2-fr}
+\det(1_{\mathcal{E}})=1_{\mathcal{A}}
+\tag{6.4.8.2}
+\]
+e, se o posto de $\mathcal{E}$ é constante (o que será o caso \sref[0]{0.5.4.1-fr} se $X$ for conexo) e igual a $n$,
+\[
+\label{II.6.4.8.3-fr}
+\det(s.u)=s^n\det u
+\tag{6.4.8.3}
+\]
+para todo $s\in\Gamma(X,\mathcal{A})$ (observa-se que $\det(0)=0_{\mathcal{A}}$ se $n\geq1$, mas $\det(0)=1_{\mathcal{A}}$ se $n=0$).
+Além disso, para que $u$ seja um \emph{automorfismo} de $\mathcal{E}$, é necessário e suficiente que $\det u$ seja \emph{invertível} em $\Gamma(X,\mathcal{A})$.
+
+Se o posto de $\mathcal{E}$ é constante, podem-se definir da mesma maneira as funções simétricas elementares $\sigma_i(u)$, que são elementos de $\Gamma(X,\mathcal{A})$;
+têm-se novamente as relações de \sref{II.6.4.1.3-fr} a \sref{II.6.4.1.5-fr}.
+\oldpage[II]{124}
+Definiu-se, assim, um homomorfismo $\det:\operatorname{Hom}_{\mathcal{A}}(\mathcal{E},\mathcal{E})
+\to\Gamma(X,\mathcal{A})$ de monoides multiplicativos;
+observando-se que $\operatorname{Hom}_{\mathcal{A}}(\mathcal{E},\mathcal{E})=
+\Gamma(X,\mathcal{H}om_{\mathcal{A}}(\mathcal{E},\mathcal{E}))$ por definição, vê-se que se pode, nessa definição, substituir $X$ por um aberto qualquer $U$ de $X$, o que define imediatamente um homomorfismo $\det:\mathcal{H}om_{\mathcal{A}}(\mathcal{E},\mathcal{E})\to\mathcal{A}$ de feixes de monoides multiplicativos.
+Quando $\mathcal{E}$ tem posto constante, definem-se da mesma maneira homomorfismos $\sigma_i:\mathcal{H}om_{\mathcal{A}}(\mathcal{E},\mathcal{E})
+\to\mathcal{A}$ de feixes de conjuntos;
+para $i=1$, o homomorfismo $\sigma_1=\operatorname{Tr}$ é um homomorfismo de $\mathcal{A}$-módulos.
+
+Seja $(Y,\mathcal{B})$ um segundo espaço anelado, e seja $f:(X,\mathcal{A})\to(Y,\mathcal{B})$ um morfismo de espaços anelados;
+se $\mathcal{F}$ é um $\mathcal{B}$-módulo localmente livre, então $f^*(\mathcal{F})$ é um $\mathcal{A}$-módulo localmente livre (de mesmo posto que $\mathcal{F}$ se este último tiver posto constante) \sref[0]{0.5.4.5}.
+Para todo endomorfismo $v$ de $\mathcal{F}$, $f^*(v)$ é um endomorfismo de $f^*(\mathcal{F})$, e resulta imediatamente das definições que $\det f^*(v)$ é a seção de $\mathcal{A}=f^*(\mathcal{B})$ sobre $X$ que corresponde canonicamente a $\det v\in\Gamma(Y,\mathcal{B})$.
+Pode-se ainda dizer que o homomorfismo $f^*(\det):f^*(\mathcal{H}om_{\mathcal{B}}(\mathcal{F},\mathcal{F}))
+\to f^*(\mathcal{B})=\mathcal{A}$ é o composto
+\[
+f^*(\mathcal{H}om_{\mathcal{B}}(\mathcal{F},\mathcal{F}))
+\xrightarrow{\gamma^\sharp}
+\mathcal{H}om_{\mathcal{A}}(f^*(\mathcal{F}),f^*(\mathcal{F}))
+\xrightarrow{\det}\mathcal{A}
+\]
+\sref[0]{0.4.4.6-fr}.
+Têm-se resultados análogos para os $\sigma_i$.
+\end{env}
+
+\begin{env}[6.4.9]
+\label{II.6.4.9-fr}
+Suponhamos agora que $X$ seja um \emph{pré-esquema localmente íntegro}, de modo que o feixe $\mathcal{R}(X)$ de funções racionais sobre $X$ seja um feixe de corpos localmente simples \sref[I]{I.7.3.4-fr}, e quase-coerente como $\mathcal{O}_X$-módulo.
+Se $\mathcal{E}$ é um $\mathcal{O}_X$-módulo quase-coerente \emph{de tipo finito}, então $\mathcal{E}'=\mathcal{E}\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ é um $\mathcal{R}(X)$-módulo localmente livre \sref[I]{I.7.3.6-fr};
+para todo endomorfismo $u$ de $\mathcal{E}$, $u\otimes1_{\mathcal{R}(X)}$ é então um endomorfismo de $\mathcal{E}'$, e $\det(u\otimes1)$ é uma seção de $\mathcal{R}(X)$ sobre $X$, chamada ainda \emph{determinante} de $u$ e denotada ainda por $\det u$.
+Resulta de \sref{II.6.4.3-fr} que $\det u$ é uma seção do \emph{fecho integral} de $\mathcal{O}_X$ em $\mathcal{R}(X)$ \sref{II.6.3.2-fr};
+se, além disso, $X$ é \emph{normal}, então $\det u$ é uma \emph{seção de $\mathcal{O}_X$} sobre $X$ e, se se supõe ainda que $\mathcal{E}$ seja \emph{sem torção}, para que $u$ seja um automorfismo de $\mathcal{E}$ é necessário e suficiente que $\det u$ seja \emph{invertível}, em virtude de \sref{II.6.4.6-fr}.
+As equações~\sref{II.6.4.8.1-fr} a \sref{II.6.4.8.3-fr} continuam válidas;
+do homomorfismo $u\to\det u$, aplicado aos módulos de seções de $\mathcal{H}om_{\mathcal{O}_X}(\mathcal{E},\mathcal{E})$, deduz-se um homomorfismo de feixes $\det:\mathcal{H}om_{\mathcal{O}_X}(\mathcal{E},\mathcal{E})
+\to\mathcal{R}(X)$, que toma seus valores em $\mathcal{O}_X$ quando $X$ é normal.
+Têm-se definições e resultados análogos para as demais funções simétricas elementares $\sigma_j(u)$, se $\mathcal{E}'$ tiver \emph{posto constante};
+se, além disso, $X$ é \emph{normal}, então os $\sigma_j(u)$ são \emph{seções de $\mathcal{O}_X$} sobre $X$.
+
+Por fim, sejam $X$ e $Y$ dois pré-esquemas íntegros, e seja $f:X\to Y$ um morfismo \emph{dominante}.
+Sabe-se que existe um homomorfismo canônico $f^*(\mathcal{R}(Y))\to\mathcal{R}(X)$ \sref[I]{I.7.3.8-fr}\footnote{Ver \emph{Errata et Addenda}, lista 1.}, de onde resulta, para todo $\mathcal{O}_Y$-módulo quase-coerente de tipo finito $\mathcal{F}$, um homomorfismo canônico $\theta:f^*(\mathcal{F}\otimes_{\mathcal{O}_Y}\mathcal{R}(Y))
+\to f^*(\mathcal{F})\otimes_{\mathcal{O}_X}\mathcal{R}(X)$.
+
+\oldpage[II]{125}
+Se $v$ é um endomorfismo de $\mathcal{F}$, então $f^*(v\otimes1_{\mathcal{R}(Y)})$ é um endomorfismo de $f^*(\mathcal{F}\otimes_{\mathcal{O}_Y}\mathcal{R}(Y))$, e tem-se um diagrama comutativo
+\[
+\xymatrix{
+f^*(\mathcal{F}\otimes_{\mathcal{O}_Y}\mathcal{R}(Y))
+  \ar[r]^{f^*(v\otimes1)}\ar[d]_{\theta}
+& f^*(\mathcal{F}\otimes_{\mathcal{O}_Y}\mathcal{R}(Y))\ar[d]^{\theta}\\
+f^*(\mathcal{F})\otimes_{\mathcal{O}_X}\mathcal{R}(X)
+  \ar[r]_{f^*(v)\otimes1}
+& f^*(\mathcal{F})\otimes_{\mathcal{O}_X}\mathcal{R}(X)
+}
+\]
+
+Conclui-se facilmente que $\det f^*(v)$ é a imagem canônica, pelo homomorfismo $f^*(\mathcal{R}(Y))\to\mathcal{R}(X)$, da seção $\det v$ de $\mathcal{R}(Y)$;
+com efeito, fica-se reduzido imediatamente ao caso em que $X=\operatorname{Spec}(A)$ e $Y=\operatorname{Spec}(B)$ são afins, sendo $A$ e $B$ anéis íntegros de corpos de frações respectivos $K$ e $L$, e sendo o homomorfismo $B\to A$ injetivo e, portanto, prolongável a um monomorfismo $L\to K$;
+se $\mathcal{F}=\widetilde{M}$, onde $M$ é um $B$-módulo de tipo finito, então o posto sobre $L$ de $M\otimes_B L$ é \emph{igual} ao de $(M\otimes_B A)\otimes_A K$ sobre $K$, e $\det((u\otimes1)\otimes1)$ é a imagem em $K$ de $\det(u\otimes1)$ para todo endomorfismo $u$ de $M$, donde a conclusão.
+\end{env}
+
+\begin{env}[6.4.10]
+\label{II.6.4.10-fr}
+Suponhamos, por fim, que $X$ seja um \emph{pré-esquema localmente noetheriano reduzido}, de modo que o feixe $\mathcal{R}(X)$ de funções racionais sobre $X$ seja ainda um $\mathcal{O}_X$-módulo quase-coerente \sref[I]{I.7.3.4-fr};
+seja, por outro lado, $\mathcal{E}$ um $\mathcal{O}_X$-módulo \emph{coerente} tal que $\mathcal{E}'=\mathcal{E}\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ seja \emph{localmente livre} (de posto finito).
+Em virtude de \sref{II.6.4.7-fr}, se $\mathcal{E}'$ é de posto constante, podem-se definir, para todo endomorfismo $u$ de $\mathcal{E}$, os $\sigma_j(u)$, que são seções de $\mathcal{R}(X)$ sobre $X$.
+Quando não se supõe mais que $\mathcal{E}'$ seja de posto constante, ainda se pode definir o homomorfismo $\det:\mathcal{H}om_{\mathcal{O}_X}(\mathcal{E},\mathcal{E})
+\to\mathcal{R}(X)$.
+\end{env}
+
+\subsection{Norma de um feixe invertível}
+\label{subsection:II.6.5-fr}
+
+\begin{env}[6.5.1]
+\label{II.6.5.1-fr}
+Sejam $(X,\mathcal{A})$ um espaço anelado e $\mathcal{B}$ uma $\mathcal{A}$-álgebra (comutativa).
+O $\mathcal{A}$-módulo $\mathcal{B}$ identifica-se canonicamente com um $\mathcal{A}$-submódulo de $\mathcal{H}om_{\mathcal{A}}(\mathcal{B},\mathcal{B})$, identificando-se uma seção $f$ de $\mathcal{B}$ sobre um aberto $U$ de $X$ com a multiplicação por essa seção.
+Se $(X,\mathcal{A})$ e $\mathcal{B}$ satisfazem uma das condições enumeradas em \sref{II.6.4.8-fr}, \sref{II.6.4.9-fr} ou \sref{II.6.4.10-fr}, pode-se, portanto, definir $\det(f)$ (e, em certos casos, os $\sigma_j(f)$), que são seções de $\mathcal{A}$ ou de $\mathcal{R}(X)$ sobre $U$; chamaremos a primeira de \emph{norma} de $f$ (e as demais, de \emph{funções simétricas elementares} de $f$), e a denotaremos por $N_{\mathcal{B}/\mathcal{A}}(f)$.
+Suporemos satisfeita \emph{uma} das condições seguintes:
+\begin{enumerate}
+  \item[{\rm(I)}] \emph{$\mathcal{B}$ é um $\mathcal{A}$-módulo localmente livre (de posto finito).}
+  \item[{\rm(II)}] \emph{$(X,\mathcal{A})$ é um pré-esquema localmente noetheriano reduzido, $\mathcal{B}$ é um $\mathcal{A}$-módulo coerente tal que $\mathcal{B}\otimes_{\mathcal{A}}\mathcal{R}(X)$ é um $\mathcal{R}(X)$-módulo localmente livre e, para toda seção $f\in\Gamma(U,\mathcal{B})$ sobre um aberto $U\subset X$, a norma $N_{\mathcal{B}/\mathcal{A}}(f)$ é uma seção de $\mathcal{A}$ sobre $U$.}
+\end{enumerate}
+\oldpage[II]{126}
+Observa-se que esta última condição é automaticamente satisfeita quando o pré-esquema localmente noetheriano $X$ é \emph{normal} \sref{II.6.4.9-fr}.
+
+Por outro lado, a hipótese de que $\mathcal{B}\otimes_{\mathcal{A}}\mathcal{R}(X)$ seja localmente livre pode ainda ser expressa da maneira seguinte: denotemos por $X_\alpha$ os subpré-esquemas fechados reduzidos de $X$ cujos espaços subjacentes são as componentes irredutíveis de $X$ \sref[I]{I.5.2.1-fr}, que são, portanto, pré-esquemas íntegros localmente noetherianos.
+Todo $x\in X$ pertence a um número finito dos subespaços $X_\alpha$;
+por outro lado, $\mathcal{B}\otimes_{\mathcal{A}}\mathcal{R}(X_\alpha)$ é um $\mathcal{R}(X_\alpha)$-módulo localmente livre de posto constante~$k_\alpha$ \sref[I]{I.7.3.6-fr};
+dizer que $\mathcal{B}\otimes_{\mathcal{A}}\mathcal{R}(X)$ é um $\mathcal{R}(X)$-módulo localmente livre significa que, para todo $x\in X$, \emph{são iguais os postos $k_\alpha$ correspondentes aos índices tais que $x\in X_\alpha$}.
+A questão é, com efeito, local, e fica-se reduzido ao caso $X=\operatorname{Spec}(C)$, onde $C$ é um anel noetheriano reduzido, e $\mathcal{B}=\widetilde{D}$, onde $D$ é uma $C$-álgebra que é um $C$-módulo de tipo finito;
+se $\mathfrak{p}_i$ ($1\leq i\leq m$) são os ideais primos minimais de $C$, o anel total de frações $L$ de $C$ é a soma direta dos corpos de frações $K_i$ dos anéis íntegros $C/\mathfrak{p}_i$, e $D\otimes_C L$ é a soma direta dos $D\otimes_C K_i$, donde a conclusão.
+
+É claro que, sob as hipóteses~(I) ou (II), define-se assim um \emph{homomorfismo de feixes de monoides multiplicativos} $N_{\mathcal{B}/\mathcal{A}}:\mathcal{B}\to\mathcal{A}$, também denotado por $N$ se disso não resultar confusão, e chamado homomorfismo \emph{norma}.
+Para duas seções $f$ e $g$ de $\mathcal{B}$ sobre um mesmo aberto $U$, tem-se, portanto,
+\[
+\label{II.6.5.1.1-fr}
+N_{\mathcal{B}/\mathcal{A}}(fg)
+=N_{\mathcal{B}/\mathcal{A}}(f)N_{\mathcal{B}/\mathcal{A}}(g)
+\tag{6.5.1.1}
+\]
+para as seções correspondentes de $\mathcal{A}$ sobre $U$;
+\[
+\label{II.6.5.1.2-fr}
+N_{\mathcal{B}/\mathcal{A}}(1_{\mathcal{B}})=1_{\mathcal{A}}~;
+\tag{6.5.1.2}
+\]
+por fim, para toda seção $s$ de $\mathcal{A}$ sobre $U$,
+\[
+\label{II.6.5.1.3-fr}
+N_{\mathcal{B}/\mathcal{A}}(s.1_{\mathcal{B}})=s^n
+\tag{6.5.1.3}
+\]
+se o posto de $\mathcal{B}$ é constante e igual a $n$ (para $s=0_{\mathcal{A}}$, essa fórmula dá $N(0_{\mathcal{B}})=0_{\mathcal{A}}$ se $n\geq1$, e $N(0_{\mathcal{B}})=N(1_{\mathcal{B}})=1_{\mathcal{A}}$ se $n=0$).
+
+Sob a hipótese~(I), para que $f\in\Gamma(U,\mathcal{B})$ seja invertível, é necessário e suficiente que $N(f)\in\Gamma(U,\mathcal{A})$ seja invertível.
+Sob a hipótese~(II), essa condição é necessária;
+ela é suficiente (por \sref{II.6.4.7-fr}) quando se supõe que $\mathcal{B}\to\mathcal{B}\otimes_{\mathcal{A}}\mathcal{R}(X)$ é \emph{injetivo} e que se verifica a hipótese mais restritiva seguinte:
+\begin{enumerate}
+  \item[{\rm(II~\emph{bis})}] \emph{$(X,\mathcal{A})$ é um pré-esquema localmente noetheriano reduzido, $\mathcal{B}$ é um $\mathcal{A}$-módulo coerente tal que $\mathcal{B}\otimes_{\mathcal{A}}\mathcal{R}(X)$ é um $\mathcal{R}(X)$-módulo localmente livre e, para toda seção $f\in\Gamma(U,\mathcal{B})$ sobre um aberto tal que $\mathcal{B}\otimes_{\mathcal{A}}\mathcal{R}(X)|U$ seja de posto constante~$n$ sobre $\mathcal{R}(X)|U$, os $\sigma_j(f)$ ($1\leq j\leq n$) são seções de $\mathcal{A}$ sobre $U$.}
+\end{enumerate}
+
+(Observa-se ainda que essa condição é satisfeita quando $X$ é \emph{normal}.)
+\end{env}
+
+\begin{env}[6.5.2]
+\label{II.6.5.2-fr}
+Suponhamos satisfeita uma das hipóteses~(I) ou (II) de \sref{II.6.5.1-fr}, e seja $\mathcal{L}'$ um $\mathcal{B}$-\emph{módulo invertível}.
+Associaremos canonicamente a ele (a menos de isomorfismo único) um $\mathcal{A}$-\emph{módulo invertível} $\mathcal{L}$ da maneira seguinte.
+Denotemos por $\mathcal{A}^*$ (resp. $\mathcal{B}^*$) o subfeixe de $\mathcal{A}$ (resp. de $\mathcal{B}$) tal que $\Gamma(U,\mathcal{A}^*)$ (resp. $\Gamma(U,\mathcal{B}^*)$) seja o conjunto dos
+\oldpage[II]{127}
+elementos invertíveis de $\Gamma(U,\mathcal{A})$ (resp. de $\Gamma(U,\mathcal{B})$) para todo aberto $U\subset X$;
+esses são feixes de grupos multiplicativos, e $N_{\mathcal{B}/\mathcal{A}}$, restrito a $\mathcal{B}^*$, é um \emph{homomorfismo} $\mathcal{B}^*\to\mathcal{A}^*$ de feixes de grupos \sref{II.6.5.1-fr}.
+Seja $\mathfrak{L}$ o conjunto dos pares $(U_\lambda,\eta_\lambda)$ que têm a propriedade seguinte: $U_\lambda$ é um aberto de $X$, e $\eta_\lambda$ é um isomorfismo $\mathcal{L}'|U_\lambda\xrightarrow{\sim}\mathcal{B}|U_\lambda$ de $(\mathcal{B}|U_\lambda)$-módulos.
+Por hipótese, os $U_\lambda$ formam uma cobertura de $X$;
+para dois índices quaisquer $\lambda$ e $\mu$, põe-se $\omega_{\lambda\mu}=(\eta_\lambda|U_\lambda\cap U_\mu)
+\circ(\eta_\mu|U_\lambda\cap U_\mu)^{-1}$, automorfismo de $\mathcal{B}|U_\lambda\cap U_\mu$ que se identifica canonicamente com uma seção de $\mathcal{B}^*$ sobre $U_\lambda\cap U_\mu$, e $(\omega_{\lambda\mu})$ é um $1$-cociclo da cobertura $\mathfrak{U}=(U_\lambda)$ com valores em $\mathcal{B}^*$ \sref[0]{0.5.4.7}.
+O fato de que $N_{\mathcal{B}/\mathcal{A}}:\mathcal{B}^*\to\mathcal{A}^*$ é um homomorfismo implica então que $(N_{\mathcal{B}/\mathcal{A}}\omega_{\lambda\mu})$ é um $1$-cociclo de $\mathfrak{U}$ com valores em $\mathcal{A}^*$, ao qual corresponde, portanto (a menos de isomorfismo único), um $\mathcal{A}$-módulo invertível $\mathcal{L}$ \sref[0]{0.5.4.7}, que denotaremos por $N_{\mathcal{B}/\mathcal{A}}(\mathcal{L}')$ e chamaremos \emph{norma} do $\mathcal{B}$-módulo invertível $\mathcal{L}'$.
+
+Seja $\mathfrak{M}$ um subconjunto de $\mathfrak{L}$ tal que os $U_\lambda$ correspondentes ainda formem uma cobertura de $X$, e seja $\mathfrak{B}$ essa cobertura;
+a restrição do cociclo $(\omega_{\lambda\mu})$ a $\mathfrak{B}$ define um $1$-cociclo $(N_{\mathcal{B}/\mathcal{A}}\omega_{\lambda\mu})$ de $\mathfrak{B}$ com valores em $\mathcal{A}^*$, restrição do $1$-cociclo $(N_{\mathcal{B}/\mathcal{A}}\omega_{\lambda\mu})$ de $\mathfrak{U}$;
+é claro que há um isomorfismo canônico do $\mathcal{A}$-módulo invertível definido por esse $1$-cociclo de $\mathfrak{B}$ para $N_{\mathcal{B}/\mathcal{A}}(\mathcal{L}')$, o que permite definir esse $\mathcal{A}$-módulo invertível por um subcobertura qualquer de $\mathfrak{U}$.
+Essa possibilidade mostra imediatamente que, se $\mathcal{L}'_1$ e $\mathcal{L}'_2$ são dois $\mathcal{B}$-módulos invertíveis, então, em virtude de \sref{II.6.5.1.1-fr} e \sref{II.6.5.1.2-fr},
+\[
+\label{II.6.5.2.1-fr}
+N(\mathcal{L}'_1\otimes_{\mathcal{B}}\mathcal{L}'_2)
+=N(\mathcal{L}'_1)\otimes_{\mathcal{A}}N(\mathcal{L}'_2)
+\tag{6.5.2.1}
+\]
+e
+\[
+\label{II.6.5.2.2-fr}
+N_{\mathcal{B}/\mathcal{A}}(\mathcal{B})=\mathcal{A}
+\tag{6.5.2.2}
+\]
+assim como
+\[
+\label{II.6.5.2.3-fr}
+N(\mathcal{L}'^{-1})=(N(\mathcal{L}'))^{-1}
+\tag{6.5.2.3}
+\]
+a menos de isomorfismos canônicos.
+Além disso, resulta de \sref{II.6.5.1.3-fr} que, se $\mathcal{L}$ é um $\mathcal{A}$-módulo invertível e se $\mathcal{B}$ é de posto constante~$n$ sobre $\mathcal{A}$ no caso~(I) (resp. $\mathcal{B}\otimes_{\mathcal{A}}\mathcal{R}(X)$ é de posto constante~$n$ sobre $\mathcal{R}(X)$ no caso~(II)), então se tem, a menos de isomorfismo canônico,
+\[
+\label{II.6.5.2.4-fr}
+N_{\mathcal{B}/\mathcal{A}}(\mathcal{L}\otimes_{\mathcal{A}}\mathcal{B})
+=\mathcal{L}^{\otimes n}.
+\tag{6.5.2.4}
+\]
+\end{env}
+
+\begin{env}[6.5.3]
+\label{II.6.5.3-fr}
+Mostremos agora que $N_{\mathcal{B}/\mathcal{A}}(\mathcal{L}')$ é um \emph{funtor} covariante na categoria dos $\mathcal{B}$-módulos invertíveis.
+Seja, com efeito, $h':\mathcal{L}'_1\to\mathcal{L}'_2$ um homomorfismo de $\mathcal{B}$-módulos invertíveis, e seja $\mathfrak{B}=(U_\lambda)$ uma cobertura aberta de $X$ tal que, para todo $\lambda$, se tenham $(\mathcal{B}|U_\lambda)$-isomorfismos $\eta^{(1)}_\lambda:\mathcal{L}'_1|U_\lambda\xrightarrow{\sim}\mathcal{B}|U_\lambda$ e $\eta^{(2)}_\lambda:\mathcal{L}'_2|U_\lambda\xrightarrow{\sim}\mathcal{B}|U_\lambda$;
+há, portanto, para cada $\lambda$, um endomorfismo $h'_\lambda$ de $\mathcal{B}|U_\lambda$ tal que $h'_\lambda\circ\eta^{(1)}_\lambda
+=\eta^{(2)}_\lambda\circ(h'|U_\lambda)$, e pode-se evidentemente identificar $h'_\lambda$ com uma seção de $\mathcal{B}$ sobre $U_\lambda$ \sref[0]{0.5.1.1-fr}.
+Logo, para todo par $(\lambda,\mu)$ de índices, coincidem as restrições a $U_\lambda\cap U_\mu$ de $(\eta^{(2)}_\lambda)^{-1}\circ h'_\lambda\circ\eta^{(1)}_\lambda$ e de $(\eta^{(2)}_\mu)^{-1}\circ h'_\mu\circ\eta^{(1)}_\mu$.
+Deduz-se, para os $1$-cociclos $(\omega^{(1)}_{\lambda\mu})$ e $(\omega^{(2)}_{\lambda\mu})$ com valores em $\mathcal{B}^*$ correspondentes a $\mathcal{L}'_1$ e $\mathcal{L}'_2$, a relação
+\[
+\omega^{(2)}_{\lambda\mu}h'_\mu
+=h'_\lambda\omega^{(1)}_{\lambda\mu}.
+\]
+\oldpage[II]{128}
+Se se puser $h_\lambda=N(h'_\lambda)$, ter-se-ão, portanto, as relações análogas
+\[
+N(\omega^{(2)}_{\lambda\mu})h_\mu
+=h_\lambda N(\omega^{(1)}_{\lambda\mu})
+\]
+e, por conseguinte, os $h_\lambda$ definem um homomorfismo $N(\mathcal{L}'_1)\to N(\mathcal{L}'_2)$ que denotaremos por $N_{\mathcal{B}/\mathcal{A}}(h')$ ou $N(h')$.
+Sob a hipótese~(I), para que $h'$ seja um \emph{isomorfismo}, é necessário e suficiente (pois se trata de uma questão local) que $N_{\mathcal{B}/\mathcal{A}}(h')$ o seja.
+Sob a hipótese~(II), essa condição é ainda necessária;
+ela é suficiente se a hipótese~(II~\emph{bis}) é satisfeita e se $\mathcal{B}\to\mathcal{B}\otimes_{\mathcal{A}}\mathcal{R}(X)$ é injetivo.
+
+Tomemos, em particular, $\mathcal{L}'_1=\mathcal{B}$;
+os homomorfismos $\mathcal{B}\to\mathcal{L}'$ identificam-se então \sref[0]{0.5.1.1-fr} com as seções de $\mathcal{L}'$ sobre $X$, donde uma aplicação canônica
+\[
+N_{\mathcal{B}/\mathcal{A}}:\Gamma(X,\mathcal{L}')
+\to\Gamma(X,N_{\mathcal{B}/\mathcal{A}}(\mathcal{L}')).
+\]
+
+Resulta ainda de \sref{II.6.5.1.1-fr} que, se $f'_1\in\Gamma(X,\mathcal{L}'_1)$ e $f'_2\in\Gamma(X,\mathcal{L}'_2)$, então
+\[
+\label{II.6.5.3.1-fr}
+N(f'_1\otimes f'_2)=N(f'_1)\otimes N(f'_2).
+\tag{6.5.3.1}
+\]
+
+Para todo $\mathcal{A}$-módulo invertível $\mathcal{L}$ e toda seção $f\in\Gamma(X,\mathcal{L})$, tem-se, levando em conta \sref{II.6.5.2.4-fr},
+\[
+\label{II.6.5.3.2-fr}
+N_{\mathcal{B}/\mathcal{A}}(f\otimes1_{\mathcal{B}})=f^{\otimes n}
+\tag{6.5.3.2}
+\]
+quando $\mathcal{B}$ é de posto constante~$n$ sob a hipótese~(I) (resp. quando $\mathcal{B}\otimes_{\mathcal{A}}\mathcal{R}(X)$ é de posto constante~$n$ sob a hipótese~(II)).
+Por fim, para que o homomorfismo $\mathcal{B}\to\mathcal{L}'$ correspondente a uma seção $f'$ de $\mathcal{L}'$ sobre $X$ seja um isomorfismo, é necessário e suficiente que $f'_x$ seja uma base de $\mathcal{L}'_x$ para todo $x\in X$;
+sob a hipótese~(I), essa condição equivale, portanto, a dizer que $(N(f'))_x$ é uma base de $(N(\mathcal{L}'))_x$ para todo $x$;
+sob a hipótese~(II), essa condição é ainda necessária, e é suficiente quando $\mathcal{B}$ satisfaz a hipótese~(II~\emph{bis}) e $\mathcal{B}\to\mathcal{B}\otimes_{\mathcal{A}}\mathcal{R}(X)$ é injetivo.
+\end{env}
+
+\begin{env}[6.5.4]
+\label{II.6.5.4-fr}
+Sejam $(X,\mathcal{A})$ e $(X',\mathcal{A}')$ dois espaços anelados, \[
+f:X'\to X
+\] um morfismo, $\mathcal{B}$ uma $\mathcal{A}$-álgebra e $\mathcal{B}'=f^*(\mathcal{B})$ a $\mathcal{A}'$-álgebra imagem inversa.
+Supõe-se satisfeita uma das hipóteses seguintes:
+\begin{enumerate}
+  \item[$1^\circ$] $\mathcal{B}$ satisfaz a hipótese~(I) de \sref{II.6.5.1-fr}.
+  \item[$2^\circ$] $(X,\mathcal{A})$ e $\mathcal{B}$ satisfazem a hipótese~(II) de \sref{II.6.5.1-fr}, $(X',\mathcal{A}')$ é um pré-esquema localmente noetheriano reduzido e, se se denotarem por $X_\alpha$ e $X'_\beta$ os subpré-esquemas fechados reduzidos respectivos de $X$ e $X'$ cujos espaços subjacentes são as componentes irredutíveis desses espaços, a restrição de $f$ a cada $X'_\beta$ é um morfismo \emph{dominante} de $X'_\beta$ em um $X_\alpha$.
+\end{enumerate}
+
+Nessas condições, $\mathcal{B}'$ satisfaz, respectivamente, a hipótese~(I) ou a hipótese~(II) de \sref{II.6.5.1-fr};
+a primeira afirmação é imediata.
+Para estabelecer a segunda, basta ver que, para todo $x'\in X'$, os postos dos $\mathcal{B}'\otimes_{\mathcal{O}_{X'}}\mathcal{R}(X'_\beta)$ são \emph{os mesmos} para os $\beta$ tais que $x'\in X'_\beta$.
+Ora, se a restrição de $f$ a $X'_\beta$ é um morfismo dominante em $X_\alpha$, o posto de $\mathcal{B}'\otimes_{\mathcal{O}_{X'}}\mathcal{R}(X'_\beta)$ é igual ao de $\mathcal{B}\otimes_{\mathcal{O}_X}\mathcal{R}(X_\alpha)$ (como se vê imediatamente reduzindo-se ao
+\oldpage[II]{129}
+caso afim, como em \sref{II.6.4.9-fr}), donde nossa afirmação, em virtude da hipótese~(II) e de \sref{II.6.5.1-fr}.
+
+Posto isso, resulta de \sref{II.6.4.8-fr}, \sref{II.6.4.9-fr} e \sref{II.6.4.10-fr} que, se $s$ é uma seção de $\mathcal{B}$ sobre um aberto $U\subset X$, e $s'$ a seção correspondente de $\mathcal{B}'$ sobre $f^{-1}(U)$, então $N_{\mathcal{B}'/\mathcal{A}'}(s')$ é a seção de $\mathcal{A}'$ sobre $f^{-1}(U)$ que corresponde à seção $N_{\mathcal{B}/\mathcal{A}}(s)$ de $\mathcal{A}$ sobre $U$.
+
+Se $\mathcal{M}$ é um $\mathcal{B}$-módulo invertível, deduz-se do que precede que, se $\mathcal{M}'=f^*(\mathcal{M})$ (que é um $\mathcal{B}'$-módulo invertível), então se tem, a menos de isomorfismo canônico, $N_{\mathcal{B}'/\mathcal{A}'}(\mathcal{M}')
+=f^*(N_{\mathcal{B}/\mathcal{A}}(\mathcal{M}))$.
+\end{env}
+
+\begin{env}[6.5.5]
+\label{II.6.5.5-fr}
+Suponhamos, doravante, que $(X,\mathcal{A})$ seja um \emph{pré-esquema}.
+O dado de uma $\mathcal{A}$-álgebra quase-coerente $\mathcal{B}$, que é um $\mathcal{A}$-\emph{módulo de tipo finito}, equivale então, como se sabe, ao de um morfismo \emph{finito} $g:X'\to X$ tal que $g_*(\mathcal{O}_{X'})=\mathcal{B}$, definido a menos de $X$-isomorfismo (\sref{II.6.1.2-fr} e \sref{II.1.3.1-fr}).
+Além disso, dar um $\mathcal{O}_{X'}$-módulo quase-coerente $\mathcal{F}'$ equivale a dar um $\mathcal{B}$-módulo quase-coerente $\mathcal{F}$ tal que $g_*(\mathcal{F}')=\mathcal{F}$ \sref{II.1.4.3-fr}, e, para que $\mathcal{F}'$ seja invertível, é necessário e suficiente que $\mathcal{F}$ o seja \sref{II.6.1.12-fr}.
+Para traduzir os resultados precedentes em termos do morfismo finito $g$, será preciso, portanto, supor ou que $g_*(\mathcal{O}_{X'})$ é um $\mathcal{O}_X$-módulo \emph{localmente livre} (de tipo finito), ou que $(X,\mathcal{O}_X)$ e $g_*(\mathcal{O}_{X'})$ satisfazem a hipótese~(II).
+Para todo $\mathcal{O}_{X'}$-módulo invertível $\mathcal{L}'$, põe-se então
+\[
+\label{II.6.5.5.1-fr}
+N_{X'/X}(\mathcal{L}')
+=N_{g_*(\mathcal{O}_{X'})/\mathcal{O}_X}(g_*(\mathcal{L}'))
+\tag{6.5.5.1}
+\]
+e diz-se que essa é a \emph{norma} (relativa a $g$) de $\mathcal{L}'$.
+Do mesmo modo, se $h':\mathcal{L}'_1\to\mathcal{L}'_2$ é um homomorfismo de $\mathcal{O}_{X'}$-módulos invertíveis, põe-se
+\[
+\label{II.6.5.5.2-fr}
+N_{X'/X}(h')
+=N_{g_*(\mathcal{O}_{X'})/\mathcal{O}_X}(g_*(h')):
+N_{X'/X}(\mathcal{L}'_1)\to N_{X'/X}(\mathcal{L}'_2).
+\tag{6.5.5.2}
+\]
+
+Em particular, para $\mathcal{L}'_1=\mathcal{O}_{X'}$, obtém-se assim uma aplicação canônica
+\[
+\label{II.6.5.5.3-fr}
+N_{X'/X}:\Gamma(X',\mathcal{L}')
+\to\Gamma(X,N_{X'/X}(\mathcal{L}')).
+\tag{6.5.5.3}
+\]
+
+Deixaremos ao leitor a maior parte dessas traduções e nos limitaremos a explicitar as seguintes:
+\end{env}
+
+\begin{proposition}[6.5.6]
+\label{II.6.5.6-fr}
+Seja $g:X'\to X$ um morfismo finito, e suponhamos ou que $g_*(\mathcal{O}_{X'})$ é um $\mathcal{O}_X$-módulo localmente livre, ou que $(X,\mathcal{O}_X)$ e $g_*(\mathcal{O}_{X'})$ satisfazem \textup{(II~bis)} (o que ocorrerá, em particular, quando $X$ for localmente noetheriano e normal).
+Para que um homomorfismo $h':\mathcal{L}'_1\to\mathcal{L}'_2$ de $\mathcal{O}_{X'}$-módulos invertíveis seja um isomorfismo, é necessário e suficiente, na primeira hipótese, que $N_{X'/X}(h')$ seja um isomorfismo;
+na segunda hipótese, essa condição é ainda necessária, e é suficiente quando o homomorfismo $g_*(\mathcal{O}_{X'})\to
+g_*(\mathcal{O}_{X'})\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ é injetivo.
+\end{proposition}
+
+
+Observa-se que se utiliza aqui o fato de que, para que $g_*(h')$ seja um isomorfismo, é necessário e suficiente que $h'$ o seja \sref{II.1.4.2-fr}.
+
+
+\begin{corollary}[6.5.7]
+\label{II.6.5.7-fr}
+Seja $g:X'\to X$ um morfismo finito, e suponhamos ou que $g_*(\mathcal{O}_{X'})$ é um $\mathcal{O}_X$-módulo localmente livre, ou que $(X,\mathcal{O}_X)$ e $g_*(\mathcal{O}_{X'})$ satisfazem \textup{(II~bis)} e que $g_*(\mathcal{O}_{X'})\to
+g_*(\mathcal{O}_{X'})\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ é injetivo.
+Seja $\mathcal{L}'$ um $\mathcal{O}_{X'}$-módulo invertível, $f'$ uma seção de $\mathcal{L}'$ sobre $X'$, e $f=N_{X'/X}(f')$ a seção correspondente de $\mathcal{L}=N_{X'/X}(\mathcal{L}')$ sobre $X$ que
+\oldpage[II]{130}
+lhe corresponde \sref{II.6.5.5.3-fr}.
+Então, $g(X'\setmin X'_{f'})=X\setmin X_f$, e $X_f$ é o maior aberto $U$ de $X$ tal que $g^{-1}(U)\subset X'_{f'}$.
+\end{corollary}
+
+
+Com efeito, $g(X'\setmin X'_{f'})$ é fechado em $X$ \sref{II.6.1.10-fr};
+basta, portanto, demonstrar a última afirmação.
+Ora, a relação $U\subset X_f$ equivale ao fato de que o homomorfismo $\mathcal{O}_X|U\to\mathcal{L}|U$ definido por $f|U$ é um isomorfismo.
+Em virtude de \sref{II.6.5.6-fr}, isso equivale a dizer que o homomorfismo $\mathcal{O}_{X'}|g^{-1}(U)\to\mathcal{L}'|g^{-1}(U)$ definido por $f'|g^{-1}(U)$ é um isomorfismo, isto é, à relação $g^{-1}(U)\subset X'_{f'}$.
+
+
+\begin{proposition}[6.5.8]
+\label{II.6.5.8-fr}
+Sejam $g:X'\to X$ um morfismo finito e $f:Y\to X$ um morfismo;
+sejam $Y'=X'_{(Y)}$, $g'=g_{(Y)}$ e $f'=f_{(X')}$, de modo que o diagrama
+\[
+\xymatrix{
+X'\ar[d]_g & Y'\ar[l]_{f'}\ar[d]^{g'}\\
+X & Y\ar[l]^f
+}
+\]
+seja comutativo.
+
+Supõe-se ou que $g_*(\mathcal{O}_{X'})$ é localmente livre, ou que
+$(X,\mathcal{O}_X)$ e $g_*(\mathcal{O}_{X'})$ verificam \textup{(II)}, que $Y$ é um
+pré-esquema localmente noetheriano reduzido, e que a restrição de $f$ a toda
+componente irredutível de $Y$ é um morfismo dominante em uma componente
+irredutível de $X$.
+Então, para todo $\mathcal{O}_{X'}$-módulo invertível $\mathcal{L}'$, tem-se
+\[
+N_{Y'/Y}({f'}^*(\mathcal{L}'))=f^*(N_{X'/X}(\mathcal{L}'))
+\]
+a menos de isomorfismo canônico.
+\end{proposition}
+
+
+Observemos que $f^*(g_*(\mathcal{L}'))=g'_*({f'}^*(\mathcal{L}'))$, em virtude de \sref{II.1.5.2-fr}, e, em particular, $g'_*(\mathcal{O}_{Y'})=f^*(g_*(\mathcal{O}_{X'}))$;
+se $g_*(\mathcal{O}_{X'})$ é localmente livre, o mesmo ocorre com $g'_*(\mathcal{O}_{Y'})$.
+A conclusão resulta então das definições e de \sref{II.6.5.4-fr}.
+
+
+\begin{remark}[6.5.9]
+\label{II.6.5.9-fr}
+Generalizaremos posteriormente a noção de norma desenvolvida acima e a relacionaremos com a noção de imagem direta de um divisor.
+\end{remark}
+
+
+\subsection{Aplicação: critérios de amplitude}
+\label{subsection:II.6.6-fr}
+
+\begin{proposition}[6.6.1]
+\label{II.6.6.1-fr}
+Sejam $Y$ um pré-esquema, $f:X\to Y$ um morfismo quase-compacto e $g:X'\to X$ um morfismo finito e sobrejetivo.
+Supõe-se que $g_*(\mathcal{O}_{X'})$ seja um $\mathcal{O}_X$-módulo localmente livre, ou que $(X,\mathcal{O}_X)$ e $g_*(\mathcal{O}_{X'})$ satisfaçam \textup{(II~bis)}.
+Então, para todo $\mathcal{O}_{X'}$-módulo invertível $\mathcal{L}'$ amplo relativamente a $f\circ g$, $N_{X'/X}(\mathcal{L}')=\mathcal{L}$ é amplo relativamente a $f$.
+\end{proposition}
+
+
+Pode-se supor que $Y$ seja afim \sref{II.4.6.4-fr}, e então, em virtude de \sref{II.4.6.6-fr}, o enunciado é equivalente ao seguinte:
+
+
+\begin{corollary}[6.6.2]
+\label{II.6.6.2-fr}
+Sejam $X$ um pré-esquema quase-compacto e $g:X'\to X$ um morfismo finito sobrejetivo, tal que $g_*(\mathcal{O}_{X'})$ seja um $\mathcal{O}_X$-módulo localmente livre, ou que $(X,\mathcal{O}_X)$ e $g_*(\mathcal{O}_{X'})$ satisfaçam \textup{(II~bis)}.
+Então, para todo $\mathcal{O}_{X'}$-módulo amplo $\mathcal{L}'$, $\mathcal{L}=N_{X'/X}(\mathcal{L}')$ é amplo.
+\end{corollary}
+
+
+Na segunda hipótese, pode-se supor, além disso, que o homomorfismo canônico $g_*(\mathcal{O}_{X'})\to
+g_*(\mathcal{O}_{X'})\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ seja \emph{injetivo}.
+Com efeito, caso contrário, seja $\mathcal{T}$
+\oldpage[II]{131}
+o núcleo desse homomorfismo, que é um ideal coerente de $g_*(\mathcal{O}_{X'})=\mathcal{B}$ \sref[I]{I.6.1.1-fr}, e ponhamos $X''=\operatorname{Spec}(\mathcal{B}/\mathcal{T})$;
+tem-se, portanto, um diagrama comutativo
+\[
+\xymatrix{
+X''\ar[rr]^h\ar[dr]_{g'} && X'\ar[dl]^g\\
+& X
+}
+\]
+em que $h$ é uma imersão fechada \sref{II.1.4.10-fr}.
+Além disso, sabe-se que o suporte de $\mathcal{T}$ é um conjunto fechado \sref[0]{0.5.2.2-fr} cujo interior em $X$ é vazio \sref[I]{I.7.4.6-fr}; daí se conclui que, para o ponto genérico $x$ de uma componente irredutível de $X$, existe uma vizinhança aberta afim $U$ de $x$ tal que $\mathcal{B}|U=(\mathcal{B}/\mathcal{T})|U$.
+Como $g$ é, por hipótese, sobrejetivo, conclui-se que $x\in g'(X'')$;
+logo $g'$ é dominante e, sendo um morfismo finito, é \emph{sobrejetivo} \sref{II.6.1.10-fr};
+por definição,
+$g'_*(\mathcal{O}_{X''})\otimes_{\mathcal{O}_X}\mathcal{R}(X)
+=(\mathcal{B}/\mathcal{T})\otimes_{\mathcal{O}_X}\mathcal{R}(X)
+=g_*(\mathcal{O}_{X'})\otimes_{\mathcal{O}_X}\mathcal{R}(X)$,
+assim, $(X,\mathcal{O}_X)$ e $g'_*(\mathcal{O}_{X''})$ satisfazem (II~\emph{bis}) e, além disso, $g'_*(\mathcal{O}_{X''})\to
+g'_*(\mathcal{O}_{X''})\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ é injetivo.
+Finalmente, $h^*(\mathcal{L}')=\mathcal{L}''$ é um $\mathcal{O}_{X''}$-módulo amplo \sref{II.4.6.13-fr}[(i~\emph{bis})], e tem-se $N_{X''/X}(\mathcal{L}'')=N_{X'/X}(\mathcal{L}')$.
+Com efeito, para definir esses dois $\mathcal{O}_X$-módulos invertíveis, pode-se utilizar a mesma cobertura aberta afim $(U_\lambda)$ de $X$, de modo que as restrições de $g_*(\mathcal{L}')$ e $g'_*(\mathcal{L}'')$ a $U_\lambda$ sejam isomorfas, respectivamente, a $\mathcal{B}|U_\lambda$ e $(\mathcal{B}/\mathcal{T})|U_\lambda$.
+Vê-se imediatamente que a todo isomorfismo $\eta_\lambda:g_*(\mathcal{L}')|U_\lambda\to\mathcal{B}|U_\lambda$ corresponde canonicamente um isomorfismo
+\[
+\eta'_\lambda:g'_*(\mathcal{L}'')|U_\lambda\longrightarrow
+(\mathcal{B}/\mathcal{T})|U_\lambda
+\]
+de modo que, se $(\omega_{\lambda\mu})$ e $(\omega'_{\lambda\mu})$ são os $1$-cociclos correspondentes aos sistemas de isomorfismos $(\eta_\lambda)$ e $(\eta'_\lambda)$ \sref{II.6.5.2-fr}, $\omega'_{\lambda\mu}$ é a imagem canônica, em $\Gamma(U_\lambda\cap U_\mu,\mathcal{B}/\mathcal{T})$, de $\omega_{\lambda\mu}\in\Gamma(U_\lambda\cap U_\mu,\mathcal{B})$.
+Em virtude da definição de $\mathcal{T}$, conclui-se, portanto, que
+\[
+N_{\mathcal{B}/\mathcal{A}}\omega_{\lambda\mu}
+=N_{(\mathcal{B}/\mathcal{T})/\mathcal{A}}\omega'_{\lambda\mu}
+\]
+(onde $\mathcal{A}=\mathcal{O}_X$), donde a igualdade anunciada.
+
+Suponhamos, pois, que o homomorfismo $g_*(\mathcal{O}_{X'})\to
+g_*(\mathcal{O}_{X'})\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ seja injetivo quando se está na hipótese~(II~\emph{bis}).
+Basta demonstrar que, quando $f$ percorre as seções de $\mathcal{L}^{\otimes n}$ (para $n>0$) sobre $X$, os $X_f$ formam uma base da topologia de $X$ \sref{II.4.5.2-fr}.
+Ora, sejam $x\in X$ e $U$ uma vizinhança qualquer de $x$;
+como $g^{-1}(x)$ é finito \sref{II.6.1.7-fr} e $\mathcal{L}'$ é amplo, existem um inteiro $n>0$ e uma seção $f'$ de ${\mathcal{L}'}^{\otimes n}$ sobre $X'$ tais que $X'_{f'}$ seja uma vizinhança de $g^{-1}(x)$ contida em $g^{-1}(U)$ \sref{II.4.5.4-fr}.
+Como
+\[
+\mathcal{L}^{\otimes n}=N_{X'/X}({\mathcal{L}'}^{\otimes n})
+\]
+basta tomar $f=N_{X'/X}(f')$;
+com efeito, então $X\setmin X_f=g(X'\setmin X'_{f'})$ \sref{II.6.5.7-fr}, e, portanto, $x\in X_f\subset U$.
+
+
+\begin{corollary}[6.6.3]
+\label{II.6.6.3-fr}
+Sob as hipóteses de \sref{II.6.6.1-fr}, para que um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ seja amplo relativamente a $f$, é necessário e suficiente que $\mathcal{L}'=g^*(\mathcal{L})$ seja amplo relativamente a $f\circ g$.
+\end{corollary}
+
+
+A condição é necessária, pois $g$ é afim \sref{II.5.1.12-fr}.
+Para demonstrar que a condição é suficiente, pode-se supor que $Y$ seja afim \sref{II.4.6.4-fr}, de modo que $X$ e $X'$ sejam quase-compactos e $\mathcal{L}'$ seja amplo \sref{II.4.6.6-fr}; resta demonstrar que $\mathcal{L}$ é amplo. Ora, o conjunto dos pontos
+\oldpage[II]{132}
+$x\in X$ que admitem uma vizinhança na qual $g_*(\mathcal{O}_{X'})$ (resp. $g_*(\mathcal{O}_{X'})\otimes_{\mathcal{O}_X}\mathcal{R}(X)$) tem posto dado~$n$, na primeira (resp. segunda) hipótese, é simultaneamente aberto e fechado em $X$; logo $X$ é o pré-esquema soma de um número finito desses abertos, e pode-se, portanto, supor que seja igual a um deles \sref{II.4.6.17-fr}.
+Mas então $N_{X'/X}(\mathcal{L}')=\mathcal{L}^{\otimes n}$; assim, $\mathcal{L}^{\otimes n}$ é amplo em virtude de \sref{II.6.6.2-fr}, e, portanto, o mesmo ocorre com $\mathcal{L}$ \sref{II.4.5.6-fr}.
+
+
+\begin{corollary}[6.6.4]
+\label{II.6.6.4-fr}
+Suponhamos satisfeitas as hipóteses de \sref{II.6.6.1-fr} e suponhamos, além disso, que $f:X\to Y$ seja de tipo finito.
+Então, para que $f$ seja quase-projetivo, é necessário e suficiente que $f\circ g$ seja quase-projetivo.
+Se se supuser, além disso, que $Y$ seja um esquema quase-compacto ou um pré-esquema cujo espaço subjacente seja noetheriano, então, para que $f$ seja projetivo, é necessário e suficiente que $f\circ g$ seja projetivo.
+\end{corollary}
+
+
+A hipótese implica que $f\circ g$ é de tipo finito.
+Tendo em conta a definição dos morfismos quase-projetivos \sref{II.5.3.1-fr}, a primeira afirmação resulta de \sref{II.6.6.1-fr} e \sref{II.6.6.3-fr}.
+Tendo em conta esse resultado e \sref{II.5.5.3-fr}[(ii)], resta demonstrar que, quando $f$ é suposto quase-projetivo, para que $f$ seja próprio, é necessário e suficiente que $f\circ g$ seja próprio.
+Ora, $f$ é então separado \sref{II.5.3.1-fr} e de tipo finito;
+como $g$ é sobrejetivo, nossa afirmação resulta de \sref{II.5.4.2-fr}[(ii)] e \sref{II.5.4.3-fr}[(ii)].
+
+
+Em particular:
+
+\begin{corollary}[6.6.5]
+\label{II.6.6.5-fr}
+Sejam $X$ um pré-esquema de tipo finito sobre um corpo $K$ e $K'$ uma extensão de grau finito de $K$.
+Para que $X$ seja projetivo \textup{(resp.} quase-projetivo) sobre $K$, é necessário e suficiente que $X'=X\otimes_K K'$ seja projetivo \textup{(resp.} quase-projetivo) sobre $K'$.
+\end{corollary}
+
+
+A condição é, com efeito, necessária (\sref{II.5.3.4-fr}[(iii)] e \sref{II.5.5.5-fr}[(iii)]).
+Reciprocamente, suponhamos que ela seja satisfeita, e seja $g:X'\to X$ a projeção canônica.
+É claro que $g$ é um morfismo finito \sref{II.6.1.5-fr}[(iii)] e sobrejetivo \sref[I]{I.3.5.2-fr}[(ii)].
+Além disso, $g_*(\mathcal{O}_{X'})$ é um $\mathcal{O}_X$-módulo localmente livre, por ser isomorfo a $\mathcal{O}_X\otimes_K K'$ \sref{II.1.5.2-fr}.
+Resulta então da hipótese e de \sref{II.6.1.11-fr} e \sref{II.5.5.5-fr}[(ii)] que $X'$ é projetivo (resp. quase-projetivo) \emph{sobre $K$};
+deduz-se então de \sref{II.6.6.4-fr} que $X$ é projetivo (resp. quase-projetivo) sobre $K$.
+
+
+No Capítulo~IV, demonstraremos que o enunciado de \sref{II.6.6.5-fr} continua válido quando $K'$ é uma extensão \emph{arbitrária} de $K$.
+
+O restante deste número é dedicado à demonstração do critério de \sref{II.6.6.11-fr}, que é um refinamento bastante técnico de \sref{II.6.6.1-fr};
+pode ser omitido em uma primeira leitura.
+
+\begin{lemma}[6.6.6]
+\label{II.6.6.6-fr}
+Sejam $X$ um pré-esquema noetheriano reduzido e $\mathcal{E}$ um $\mathcal{O}_X$-módulo coerente tal que $\mathcal{E}\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ seja um $\mathcal{R}(X)$-módulo localmente livre de posto constante~$n$.
+Existe então um pré-esquema noetheriano reduzido $Z$ e um morfismo finito birracional $h:Z\to X$ que possui a seguinte propriedade: os morfismos de feixes de conjuntos $\sigma_i:\mathcal{H}om_{\mathcal{O}_X}(\mathcal{E},\mathcal{E})
+\to\mathcal{R}(X)$ \textup{(para $1\leq i\leq n$)} (cf. \sref{II.6.4.10-fr}) levam $\mathcal{H}om_{\mathcal{O}_X}(\mathcal{E},\mathcal{E})$ à $\mathcal{O}_X$-álgebra coerente $h_*(\mathcal{O}_Z)$.
+\end{lemma}
+
+
+Consideremos um aberto afim $U$ de $X$, de anel $A(U)=A$;
+sejam $E=\Gamma(U,\mathcal{E})$ e $C_U$ a subálgebra de $R(U)$ gerada pelos $\sigma_i(u)$ quando $u$ percorre $\operatorname{Hom}_A(E,E)$;
+viu-se em \sref{II.6.4.7.1-fr} que essa $A$-álgebra é de \emph{posto finito}.
+Além disso, é claro que a formação das álgebras $C_U$ comuta com as operações de restrição de um aberto afim $U$ a um aberto afim $U'\subset U$.
+Definiu-se, assim, uma sub-$\mathcal{O}_X$-álgebra \emph{finita} $\mathcal{C}$ de $\mathcal{R}(X)$ tal que $\Gamma(U,\mathcal{C})=C_U$ para todo aberto afim $U$ de $X$. \oldpage[II]{133}
+Toma-se $Z=\operatorname{Spec}(\mathcal{C})$ e, para $h$, o morfismo estrutural, que é, portanto, finito \sref{II.6.1.2-fr};
+como $\mathcal{C}$ é reduzida, $Z$ é um pré-esquema noetheriano reduzido \sref{II.1.3.8-fr}.
+Finalmente, o anel total de frações de $C_U$ é $R(U)$, por definição, e, como $C_U$ está contido no fecho integral de $A(U)$ em $R(U)$, há uma correspondência biunívoca entre os ideais primos minimais de $A(U)$ e os ideais primos minimais de $C_U$ \cite[t.~I, p.~259]{I-13}, o que demonstra que $h$ é birracional e termina a demonstração.
+
+
+\begin{corollary}[6.6.7]
+\label{II.6.6.7-fr}
+Sob as hipóteses de \sref{II.6.6.6-fr}, seja $W$ um aberto de $X$ tal que, para todo $x\in W$, ou $X$ seja normal no ponto $x$, ou $\mathcal{E}_x$ seja um $\mathcal{O}_x$-módulo livre.
+Pode-se então supor $h$ definido de modo que a restrição de $h$ a $h^{-1}(W)$ seja um isomorfismo de $h^{-1}(W)$ sobre $W$.
+\end{corollary}
+
+
+Uma ou outra hipótese implica que, se $U\subset W$ é um aberto afim, então, com as notações de \sref{II.6.6.6-fr}, $(\sigma_i(u))_x\in A_x$ para todo $x\in U$ \sref{II.6.4.3-fr}, logo $\sigma_i(u)\in A$, e a conclusão resulta da definição de $h$ dada em \sref{II.6.6.6-fr}.
+
+
+\begin{env}[6.6.8]
+\label{II.6.6.8-fr}
+Sejam $X$ um pré-esquema noetheriano reduzido e $g:X'\to X$ um morfismo finito sobrejetivo, de modo que $\mathcal{B}=g_*(\mathcal{O}_{X'})$ seja uma $\mathcal{O}_X$-álgebra \emph{coerente};
+suponhamos, além disso, que $\mathcal{B}\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ seja um $\mathcal{R}(X)$-módulo \emph{localmente livre de posto constante~$n$}.
+Pode-se então aplicar o Lema~\sref{II.6.6.6-fr}, tomando $\mathcal{E}=\mathcal{B}$, donde, com as notações de \sref{II.6.6.6-fr}, obtém-se um homomorfismo de feixes de monoides multiplicativos $\sigma_n:\mathcal{H}om_{\mathcal{O}_X}(\mathcal{B},\mathcal{B})
+\to h_*(\mathcal{O}_Z)$; compondo esse homomorfismo com o homomorfismo canônico $\mathcal{B}\to
+\mathcal{H}om_{\mathcal{O}_X}(\mathcal{B},\mathcal{B})$ \sref{II.6.5.1-fr}, obtém-se, portanto, um homomorfismo de feixes de monoides multiplicativos:
+\[
+\label{II.6.6.8.1-fr}
+N':\mathcal{B}=g_*(\mathcal{O}_{X'})\longrightarrow
+h_*(\mathcal{O}_Z)=\mathcal{C}
+\tag{6.6.8.1}
+\]
+
+Posto isso, para todo $\mathcal{O}_{X'}$-módulo invertível $\mathcal{L}'$, $g_*(\mathcal{L}')$ é um $\mathcal{B}$-módulo invertível \sref{II.6.1.12-fr}, e o método de \sref{II.6.5.2-fr} permite associar funtorialmente a $\mathcal{L}'$ um $\mathcal{C}$-módulo invertível, que denotaremos por $N'(g_*(\mathcal{L}'))$.
+\end{env}
+
+\begin{lemma}[6.6.9]
+\label{II.6.6.9-fr}
+Sejam $X$ um pré-esquema noetheriano reduzido e $g:X'\to X$ um morfismo finito sobrejetivo tal que $g_*(\mathcal{O}_{X'})\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ seja um $\mathcal{R}(X)$-módulo localmente livre de posto constante.
+Existe então um pré-esquema noetheriano reduzido $Z$ e um morfismo finito birracional $h:Z\to X$ que possui a seguinte propriedade: para todo $\mathcal{O}_{X'}$-módulo amplo $\mathcal{L}'$, o $\mathcal{O}_Z$-módulo invertível $\mathcal{M}$ tal que $h_*(\mathcal{M})=N'(g_*(\mathcal{L}'))$ \textup{(com as notações de \sref{II.6.6.8-fr})} é amplo.
+\end{lemma}
+
+
+Suponhamos, primeiramente, que o homomorfismo $\mathcal{B}\to
+\mathcal{B}\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ seja \emph{injetivo}.
+Definamos $Z$ e $h$ como em \sref{II.6.6.6-fr} (com $\mathcal{E}=g_*(\mathcal{O}_{X'})$).
+Seja $z\in Z$;
+deve-se demonstrar que existem um inteiro $m>0$ e uma seção $t$ de $\mathcal{M}^{\otimes m}$ sobre $Z$ tais que $Z_t$ seja um aberto afim que contenha $z$ \sref{II.4.5.2-fr}.
+Sejam $x=h(z)$ e $U$ um aberto afim de $X$ que contenha $x$;
+então $h^{-1}(U)$ é uma vizinhança aberta afim de $z$, e basta encontrar $t$ tal que $z\in Z_t\subset h^{-1}(U)$, pois $Z_t$ será então necessariamente afim \sref{II.5.5.8-fr}.
+Existem, por hipótese, um inteiro $n>0$ e uma seção $s'$ de ${\mathcal{L}'}^{\otimes n}$ sobre $X'$ tais que
+\[
+\label{II.6.6.9.1-fr}
+g^{-1}(x)\subset X'_{s'}\subset g^{-1}(U)
+\tag{6.6.9.1}
+\]
+em virtude de \sref{II.4.5.4-fr}.
+Por definição, $s'$ é também uma seção de $g_*({\mathcal{L}'}^{\otimes n})$ sobre $X$, e a ela corresponde, como em \sref{II.6.5.2-fr}, uma seção
+$s=N'(s')$ de $N'(g_*({\mathcal{L}'}^{\otimes n}))$ sobre
+\oldpage[II]{134}
+$X$.
+Veremos que, se $t$ é a seção $s$ considerada como seção de $\mathcal{M}^{\otimes n}$ sobre $Z$, então $t$ satisfaz o que se pede.
+Ponhamos
+\[
+\label{II.6.6.9.2-fr}
+V=X\setmin g(X'\setmin X'_{s'})
+\tag{6.6.9.2}
+\]
+que é um aberto de $X$ que contém $x$ e está contido em $U$, em virtude de \sref{II.6.6.9.1-fr} e \sref{II.6.1.10-fr}.
+Vamos demonstrar que
+\[
+\label{II.6.6.9.3-fr}
+h^{-1}(V)\subset Z_t\subset h^{-1}(U),
+\tag{6.6.9.3}
+\]
+o que terminará a demonstração.
+Isso equivale a dizer que o conjunto $T$ dos $y\in X$ tais que $s_y$ seja invertível contém $V$ e está contido em $U$.
+Para isso, consideremos, primeiramente, um aberto afim $W$ contido em $V$;
+então $g^{-1}(W)$ é um aberto afim em $X'$ e, em virtude de \sref{II.6.6.9.2-fr}, $s'_{y'}$ é invertível para todo $y'\in g^{-1}(W)$;
+pelas hipóteses sobre $X$ e $\mathcal{B}$, podem-se aplicar os resultados de \sref{II.6.4.7-fr}, e vê-se que, se $y=g(y')$, então $s_y$ é invertível;
+em outras palavras, $V\subset T$.
+Por outro lado, resulta também de \sref{II.6.4.7-fr} que, reciprocamente, se $s_y$ é invertível, o mesmo ocorre com $s'_{y'}$, o que implica $y'\in g^{-1}(U)$ por \sref{II.6.6.9.1-fr} e, portanto, $y\in U$, donde $T\subset U$ neste caso.
+
+Passa-se daí ao caso geral pelo mesmo raciocínio que em \sref{II.6.6.2-fr}, substituindo $X'$ por $X''$ de modo que $g'_*(\mathcal{O}_{X''})\to
+g'_*(\mathcal{O}_{X''})\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ seja injetivo, e $\mathcal{L}'$ por um $\mathcal{O}_{X''}$-módulo amplo $\mathcal{L}''$ tal que $N'(g_*(\mathcal{L}'))=N'(g'_*(\mathcal{L}''))$.
+O Lema~\sref{II.6.6.9-fr} fica assim demonstrado em todos os casos (com uma escolha conveniente de $h$).
+
+
+\begin{corollary}[6.6.10]
+\label{II.6.6.10-fr}
+Suponhamos satisfeitas as hipóteses de \sref{II.6.6.9-fr};
+para todo $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ tal que $g^*(\mathcal{L})$ seja amplo, $h^*(\mathcal{L})$ é amplo.
+\end{corollary}
+
+
+Se se puser $\mathcal{L}'=g^*(\mathcal{L})$, ter-se-á $g_*(\mathcal{L}')=\mathcal{L}\otimes_{\mathcal{O}_X}\mathcal{B}$ \sref[0]{0.5.4.10-fr}, logo
+\[
+N'(g_*(\mathcal{L}'))=
+(\mathcal{L}\otimes_{\mathcal{O}_X}\mathcal{C})^{\otimes n}
+\]
+(pelo mesmo raciocínio que para \sref{II.6.5.2.4-fr}).
+Conclui-se, portanto, que $\mathcal{M}=(h^*(\mathcal{L}))^{\otimes n}$ e, como $\mathcal{M}$ é amplo, o mesmo ocorre com $h^*(\mathcal{L})$ \sref{II.4.5.6-fr}.
+
+
+\begin{proposition}[6.6.11]
+\label{II.6.6.11-fr}
+Sejam $Y$ um esquema afim, $X$ um pré-esquema noetheriano reduzido, $f:X\to Y$ um morfismo quase-compacto e $g:X'\to X$ um morfismo finito sobrejetivo.
+Seja $W$ um subconjunto aberto de $X$ tal que, para todo $x\in W$, ou $X$ seja normal no ponto $x$, ou exista uma vizinhança aberta $T\subset W$ de $x$ tal que $(g_*(\mathcal{O}_{X'}))|T$ seja um $(\mathcal{O}_X|T)$-módulo localmente livre.
+Existe então um $Y$-pré-esquema reduzido $Z$ e um $Y$-morfismo \emph{finito e birracional} $h:Z\to X$ tal que a restrição de $h$ a $h^{-1}(W)$ seja um isomorfismo $h^{-1}(W)\xrightarrow{\sim}W$ e que possua a seguinte propriedade: para todo $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ tal que $g^*(\mathcal{L})$ seja amplo relativamente a $f\circ g$, $h^*(\mathcal{L})$ é amplo relativamente a $f\circ h$.
+\end{proposition}
+
+
+Como $Y$ é afim, $g^*(\mathcal{L})$ é amplo, e trata-se, portanto, de demonstrar que, para uma escolha conveniente de $h$, $h^*(\mathcal{L})$ é amplo \sref{II.4.6.6-fr}.
+Vamos demonstrar que se pode substituir $g$ por um morfismo finito sobrejetivo $g':X''\to X$ tal que ${g'}^*(\mathcal{L})$ seja amplo e $g'_*(\mathcal{O}_{X''})\otimes_{\mathcal{O}_X}\mathcal{R}(X)$ seja um $\mathcal{R}(X)$-módulo \emph{localmente livre de posto constante};
+ficar-se-á então reduzido às condições de \sref{II.6.6.10-fr}, e a proposição estará demonstrada.
+
+Para isso, seja $\mathcal{B}=g_*(\mathcal{O}_{X'})$;
+designemos por $X_i$ (para $1\leq i\leq n$) os subpré-esquemas fechados reduzidos de $X$ cujos espaços subjacentes são as componentes irredutíveis de $X$ \sref[I]{I.5.2.1-fr};
+eles são íntegros por hipótese.
+Seja $X'_i$ o subpré-esquema fechado
+\oldpage[II]{135}
+$g^{-1}(X_i)$ de $X'$, e seja $g_i:X'_i\to X_i$ a restrição de $g$ a $X'_i$, que é finita \sref{II.6.1.5-fr}[(iii)] e sobrejetiva;
+seja $k_i$ o \emph{posto} da $\mathcal{O}_{X_i}$-álgebra $\mathcal{B}_i=(g_i)_*(\mathcal{O}_{X'_i})$.
+Como $\mathcal{B}_i\otimes_{\mathcal{O}_{X_i}}\mathcal{R}(X_i)$ é um pré-feixe constante \sref[I]{I.7.3.5-fr}, o posto $k_i$ é também o posto da $(\mathcal{O}_X|U)$-álgebra $\mathcal{B}|U$ para todo aberto $U$ de $X$ que intersecte \emph{somente} a componente irredutível $X_i$.
+Se $T$ é um subconjunto aberto de $X$ tal que $\mathcal{B}|T$ seja isomorfo a $\mathcal{O}_X^m|T$, resulta da observação precedente que os números $k_i$ são iguais a $m$ para todos os índices $i$ tais que $T\cap X_i\neq\varnothing$.
+Seja então $U$ o aberto de $X$ formado pelos pontos que admitem uma vizinhança na qual $\mathcal{B}$ é um $\mathcal{O}_X$-módulo localmente livre, e sejam $U_j$ ($1\leq j\leq s$) suas componentes conexas, que são abertas em $X$ e em número finito (pois $U$ é noetheriano);
+designemos por $V_j$ o subpré-esquema fechado de $X'$ que é o \emph{fecho} do subpré-esquema induzido sobre o aberto $g^{-1}(U_j)$ \sref[I]{I.9.5.11-fr}.
+De acordo com o que precede, para todos os índices $i$ tais que $X_i\cap U_j\neq\varnothing$, os postos $k_i$ são todos iguais a um mesmo inteiro $m_j$;
+observa-se, além disso, que um mesmo $X_i$ não pode intersectar dois $U_j$ de índices distintos.
+Sejam $i_\lambda$ os índices $i$ tais que $X_i\cap U=\varnothing$.
+Consideremos o produto $k$ de todos os $k_i$, ponhamos $n_i=k/k_i$, e seja $X''$ o pré-esquema definido da seguinte maneira.
+Para cada $j$ ($1\leq j\leq s$), consideram-se $k/m_j$ pré-esquemas isomorfos a $V_j$, e, para cada $\lambda$, $k/k_{i_\lambda}=n_{i_\lambda}$ pré-esquemas isomorfos a $X'_{i_\lambda}$;
+$X''$ é a \emph{soma} de todos esses pré-esquemas.
+Define-se um morfismo $g'':X''\to X'$ cuja restrição a cada um dos somandos de $X''$ é a injeção canônica;
+é claro que $g''$ é um morfismo finito dominante, portanto sobrejetivo (pois um morfismo finito é fechado \sref{II.6.1.10-fr});
+ponhamos $g'=g\circ g''$, que é um morfismo finito sobrejetivo $X''\to X$.
+Tem-se
+${g'}^*(\mathcal{L})={g''}^*(g^*(\mathcal{L}))$,
+logo ${g'}^*(\mathcal{L})$ é um $\mathcal{O}_{X''}$-módulo amplo \sref{II.5.1.12-fr}.
+É então claro que, para esse novo pré-esquema $X''$, os postos definidos como os $k_i$ para $X'$ são todos \emph{iguais a $k$};
+levando em conta \sref[I]{I.7.3.3-fr}, conclui-se imediatamente que, para todo aberto afim $T$ de $X$,
+$\bigl(g'_*(\mathcal{O}_{X''})\otimes_{\mathcal{O}_X}\mathcal{R}(X)\bigr)|T$
+é um $(\mathcal{R}(X)|T)$-módulo isomorfo a $(\mathcal{R}(X)|T)^k$.
+
+
+\begin{corollary}[6.6.12]
+\label{II.6.6.12-fr}
+Se, no enunciado de \sref{II.6.6.11-fr}, tem-se $W=X$, então, para que um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ seja amplo relativamente a $f$, é necessário e suficiente que $g^*(\mathcal{L})$ seja amplo relativamente a $f\circ g$.
+\end{corollary}
+
+\begin{remark}[6.6.13]
+\label{II.6.6.13-fr}
+No Capítulo~III, veremos que, se $Y$ é noetheriano, $f$ é de tipo finito e a restrição de $f$ ao subpré-esquema fechado reduzido de $X$ cujo espaço subjacente é $X\setmin W$ é \emph{própria}, então a conclusão de \sref{II.6.6.12-fr} ainda é válida.
+Mas daremos, no Capítulo~V, exemplos de esquemas algébricos $X$ sobre um corpo $K$ (não sendo próprio o morfismo estrutural $X\to\operatorname{Spec}(K)$) cuja normalização $X'$ é quase-afim, mas que não são quase-afins (de modo que $\mathcal{O}_X$ não é amplo, embora $\mathcal{O}_{X'}$ o seja \sref{II.5.1.2-fr} e o morfismo $X'\to X$ seja finito sobrejetivo \sref{II.6.3.10-fr}).
+Veremos no número seguinte que essa circunstância não pode ocorrer quando se substitui «quase-afim» por «afim».
+\end{remark}
+
+\subsection{O teorema de Chevalley}
+\label{subsection:II.6.7-fr}
+
+Vamos estabelecer (com o auxílio do critério de Serre \sref{II.5.2.1-fr}) o teorema seguinte, demonstrado por C.~Chevalley por outros métodos no caso dos esquemas \emph{algébricos}.
+\oldpage[II]{136}
+\begin{theorem}[6.7.1]
+\label{II.6.7.1-fr}
+Sejam $X$ um esquema afim, $Y$ um pré-esquema noetheriano e $f:X\to Y$ um morfismo finito sobrejetivo.
+Então $Y$ é um esquema afim.
+\end{theorem}
+
+
+É claro que
+$f_{\mathrm{red}}:X_{\mathrm{red}}\to Y_{\mathrm{red}}$
+é finito \sref{II.6.1.5-fr}[(vi)];
+como $X_{\mathrm{red}}$ é um esquema afim, e dizer que $Y$ é afim equivale a dizer que $Y_{\mathrm{red}}$ é afim, pois $Y$ é noetheriano \sref[I]{I.6.1.7-fr}, vê-se que se pode supor $Y$ \emph{reduzido}.
+Para toda parte fechada $Y'$ de $Y$, existe então um único subpré-esquema reduzido de $Y$ que tem $Y'$ como espaço subjacente \sref[I]{I.5.1.2-fr};
+sua imagem inversa $f^{-1}(Y')$, canonicamente isomorfa a $X\times_Y Y'$ \sref[I]{I.4.4.1-fr}, é afim como subpré-esquema fechado de $X$, e a restrição de $f$ a $f^{-1}(Y')$, que se identifica com $f\times_Y 1_{Y'}$, é um morfismo finito sobrejetivo \sref{II.6.1.5-fr}[(iii)].
+Em virtude do princípio de indução noetheriana \sref[0]{0.2.2.2-fr}, pode-se, portanto (levando em conta \sref[I]{I.6.1.7-fr}), reduzir à demonstração do teorema sob a hipótese de que, para \emph{toda} parte fechada $Y'\neq Y$, todo subpré-esquema fechado de $Y$ que tenha $Y'$ como espaço subjacente seja afim.
+Conclui-se daí que, \emph{para todo $\mathcal{O}_Y$-módulo coerente $\mathcal{F}$ cujo suporte (fechado) $Z$ seja distinto de $Y$, tem-se $\mathrm{H}^1(Y,\mathcal{F})=0$}.
+Com efeito, existe um subpré-esquema fechado $Y'$ de $Y$ que tem $Z$ como espaço subjacente e tal que, se $j:Y'\to Y$ é a injeção canônica, tenha-se
+$\mathcal{F}=j_*(j^*(\mathcal{F}))$
+\sref[I]{I.9.3.5-fr};
+por conseguinte,
+$\mathrm{H}^1(Y,\mathcal{F})
+=\mathrm{H}^1(Y',j^*(\mathcal{F}))=0$
+por \sref{II.5.2.3-fr} e \sref[I]{I.5.1.9.2-fr}.
+
+Suponhamos primeiro que $Y$ não seja irredutível, e sejam $Y'$ uma componente irredutível de $Y$ e $Y''=Y\setmin Y'$;
+designa-se também por $Y'$ o subpré-esquema fechado reduzido de $Y$ que tem $Y'$ como espaço subjacente, e por $j$ a injeção canônica $Y'\to Y$.
+Seja $\mathcal{F}$ um $\mathcal{O}_Y$-módulo coerente, e consideremos o homomorfismo canônico
+\[
+\rho:\mathcal{F}\longrightarrow
+\mathcal{F}'=j_*(j^*(\mathcal{F}))
+\]
+\sref[0]{0.4.4.3-fr};
+$\mathcal{F}'$ é um $\mathcal{O}_Y$-módulo coerente em virtude de \sref[0]{0.5.3.10-fr} e \sref[0]{0.5.3.12-fr}, pois
+$j_*(\mathcal{O}_{Y'})=\mathcal{O}_Y/\mathcal{J}$,
+onde $\mathcal{J}$ designa o feixe de ideais de $\mathcal{O}_Y$ que define o subpré-esquema $Y'$.
+Por conseguinte, $\mathcal{G}=\operatorname{Ker}\rho$ e $\mathcal{K}=\operatorname{Im}\rho$ são também $\mathcal{O}_Y$-módulos coerentes \sref[0]{0.5.3.4-fr};
+ora, por definição, o talo $\mathcal{F}'_y$ de $\mathcal{F}'$ no ponto genérico $y$ de $Y'$ é igual a $\mathcal{F}_y$, pois $y$ é interior a $Y'$ e, portanto, $\mathcal{J}_y=0$, já que $Y$ é reduzido.
+Conclui-se que $y$ não pertence ao suporte (fechado) de $\mathcal{G}$;
+por outro lado, o suporte de $\mathcal{F}'$ (e, \emph{a fortiori}, o de $\mathcal{K}$) está contido em $Y'$;
+em outras palavras, os suportes de $\mathcal{G}$ e de $\mathcal{K}$ são \emph{distintos de $Y$}.
+Deduz-se que
+$\mathrm{H}^1(Y,\mathcal{G})=\mathrm{H}^1(Y,\mathcal{K})=0$,
+e a sequência exata de cohomologia aplicada à sequência exata
+$0\to\mathcal{G}\to\mathcal{F}\to\mathcal{K}\to0$
+mostra que $\mathrm{H}^1(Y,\mathcal{F})=0$.
+Conclui-se então pelo critério de Serre \sref{II.5.2.1-fr}.
+
+Suponhamos, portanto, $Y$ irredutível e, por conseguinte, \emph{íntegro}.
+Pode-se também supor que $X$ seja \emph{íntegro}:
+com efeito, se se designa por $X_i$ os subpré-esquemas fechados reduzidos de $X$ que têm como espaços subjacentes as componentes irredutíveis de $X$ \sref[I]{I.5.2.1-fr}, e por $f_i$ a restrição de $f$ a $X_i$, ao menos um dos $f_i$ é dominante e, como é um morfismo finito \sref{II.6.1.5-fr}, é sobrejetivo \sref{II.6.1.10-fr};
+como, por outro lado, $X_i$ é um esquema afim, vê-se que se pode substituir $X$ por $X_i$ no enunciado.
+
+\begin{lemma}[6.7.1.1]
+\label{II.6.7.1.1-fr}
+Sejam $X$ e $Y$ dois pré-esquemas íntegros noetherianos, $x$ \textup{(resp. $y$)} o ponto genérico de $X$ \textup{(resp. de $Y$)}, e $f:X\to Y$ um morfismo finito sobrejetivo.
+Seja $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível tal que existam uma vizinhança aberta afim $U$ de $y$ e uma seção $g\in\Gamma(X,\mathcal{L})$ para as quais
+\oldpage[II]{137}
+$x\in X_g\subset f^{-1}(U)$. Então existem dois inteiros $m>0$, $n>0$, um
+homomorfismo $u:\mathcal{O}_Y^m\to f_*(\mathcal{L}^{\otimes n})$ e uma vizinhança aberta $V$ de $y$ tais que a restrição $u|V$ seja um isomorfismo de $\mathcal{O}_Y^m|V$ sobre $f_*(\mathcal{L}^{\otimes n})|V$.
+\end{lemma}
+
+
+Seja $C$ o anel (íntegro) de $U$, e seja $k=\mathcal{O}_y$ seu corpo de frações:
+como $f$ é finito, $U'=f^{-1}(U)$ é afim \sref{II.1.3.2-fr};
+seja $D$ seu anel (íntegro), de corpo de frações $K=\mathcal{O}_x$;
+por hipótese, $D$ é um $C$-módulo de tipo finito \sref{II.6.1.4-fr}, logo $K$ é uma extensão de posto finito de $k$.
+A fibra
+$f^{-1}(y)=X\times_Y\operatorname{Spec}(\boldsymbol{k}(y))=X\times_Y\operatorname{Spec}(\mathcal{O}_y)$
+identifica-se com $\operatorname{Spec}(K)$ \sref[I]{I.3.6.6};
+sejam $s_i$ ($1\leq i\leq m$) elementos de $D$ que formam uma base de $K$ sobre $k$.
+Existe $n>0$ tal que as seções
+$(s_i|X_g)g^{\otimes n}$
+de $\mathcal{L}^{\otimes n}$ sobre $X_g$ prolonguem-se a seções $b_i$ ($1\leq i\leq m$) de $\mathcal{L}^{\otimes n}$ sobre $X$ \sref[I]{I.9.3.1-fr}.
+Os $b_i$ são também, por definição, seções de $f_*(\mathcal{L}^{\otimes n})$ sobre $Y$ e definem, portanto, um homomorfismo
+$u:\mathcal{O}_Y^m\to f_*(\mathcal{L}^{\otimes n})$
+\sref[0]{0.5.1.1-fr};
+veremos que $u$ responde à questão.
+Tem-se
+$\mathcal{L}^{\otimes n}|U'=\widetilde{M}$,
+onde $M$ é um $D$-módulo de tipo finito;
+se $\varphi$ é a injeção $C\to D$ correspondente ao morfismo $f^{-1}(U)\to U$ dado pela restrição de $f$, então $M_{[\varphi]}$ é um $C$-módulo de tipo finito.
+Por conseguinte,
+\[
+f_*(\mathcal{L}^{\otimes n})|U=(M_{[\varphi]})^\sim
+\]
+é coerente \sref[I]{I.1.6.3-fr} e, como $U$ é um aberto afim arbitrário de $Y$, $f_*(\mathcal{L}^{\otimes n})$ é coerente.
+Além disso, $u|U=\widetilde{\theta}$, onde $\theta$ é um $C$-homomorfismo
+$C^m\to M_{[\varphi]}$,
+e $u_y=\theta_y$ é o homomorfismo
+$\theta\otimes1:K^m=C^m\otimes K\longrightarrow M_{[\varphi]}\otimes K$;
+este último é, por definição, um \emph{isomorfismo}, pois os $(b_i)_x$ formam uma base de $M_{[\varphi]}\otimes K$ sobre $k$, sendo $g_x$, por hipótese, um gerador de $(\mathcal{L}^{\otimes n})_x$.
+Conclui-se que os suportes dos $\mathcal{O}_Y$-módulos $\operatorname{Ker}u$ e $\operatorname{Coker}u$ não contêm $y$;
+como esses $\mathcal{O}_Y$-módulos são coerentes \sref[0]{0.5.3.3-fr}, seus suportes são fechados \sref[0]{0.5.2.2-fr}, donde resulta o lema.
+
+
+Posto isso, as hipóteses do lema \sref{II.6.7.1.1-fr} são satisfeitas no caso considerado tomando-se $\mathcal{L}=\mathcal{O}_X$, pois $X$ é afim \sref[I]{I.1.1.10-fr};
+ponhamos $\mathcal{A}=\mathcal{O}_Y$ e $\mathcal{B}=f_*(\mathcal{O}_X)$.
+Em virtude do critério de Serre \sref{II.5.2.1.1-fr}, basta provar que, para todo $\mathcal{O}_Y$-módulo coerente $\mathcal{F}$, tem-se $\mathrm{H}^1(Y,\mathcal{F})=0$;
+basta mesmo prová-lo quando $\mathcal{F}\subset\mathcal{O}_Y$, o que implica que $\mathcal{F}$ é sem torção, pois $Y$ é íntegro;
+na verdade, mostraremos que $\mathrm{H}^1(Y,\mathcal{F})=0$ para \emph{todo} $\mathcal{O}_Y$-módulo coerente \emph{sem torção} $\mathcal{F}$.
+Ora, o homomorfismo $u:\mathcal{A}^m\to\mathcal{B}$ define um homomorfismo
+\[
+v:\mathcal{G}
+=\mathcal{H}om_{\mathcal{A}}(\mathcal{B},\mathcal{F})
+\longrightarrow
+\mathcal{H}om_{\mathcal{A}}(\mathcal{A}^m,\mathcal{F})
+=\mathcal{F}^m.
+\]
+
+Mostremos primeiro que $v$ é \emph{injetivo}:
+por hipótese, $\mathcal{T}=\operatorname{Coker}u$ tem um suporte que não intersecta $V$, sendo, portanto, um $\mathcal{O}_Y$-módulo \emph{de torção} \sref[I]{I.7.4.6-fr};
+a sequência exata
+\[
+\mathcal{A}^m\longrightarrow\mathcal{B}\longrightarrow\mathcal{T}
+\longrightarrow0
+\]
+dá, pela exatidão à esquerda do funtor $\mathcal{H}om_{\mathcal{A}}$, a sequência exata
+\[
+0\longrightarrow
+\mathcal{H}om_{\mathcal{A}}(\mathcal{T},\mathcal{F})
+\longrightarrow\mathcal{G}\xrightarrow{v}\mathcal{F}^m.
+\]
+Mas, como $\mathcal{F}$ é sem torção, tem-se
+$\mathcal{H}om_{\mathcal{A}}(\mathcal{T},\mathcal{F})=0$
+\sref[0]{0.5.2.6-fr}, donde resulta nossa afirmação.
+Tem-se, portanto, a sequência exata
+\[
+0\longrightarrow\mathcal{G}\longrightarrow\mathcal{F}^m
+\longrightarrow\operatorname{Coker}v\longrightarrow0
+\]
+\oldpage[II]{138}
+onde $\mathcal{G}$ e $\operatorname{Coker}v$ são $\mathcal{O}_Y$-módulos coerentes (\sref[0]{0.5.3.4-fr} e \sref[0]{0.5.3.5-fr});
+em virtude da sequência exata de cohomologia, bastará mostrar que
+$\mathrm{H}^1(Y,\mathcal{G})
+=\mathrm{H}^1(Y,\operatorname{Coker}v)=0$
+para daí deduzir que
+$\mathrm{H}^1(Y,\mathcal{F}^m)
+=(\mathrm{H}^1(Y,\mathcal{F}))^m=0$,
+e, por conseguinte, que $\mathrm{H}^1(Y,\mathcal{F})=0$.
+Ora, a restrição $v|V$ é um isomorfismo, portanto o suporte de $\operatorname{Coker}v$ é distinto de $Y$, donde
+$\mathrm{H}^1(Y,\operatorname{Coker}v)=0$
+pela hipótese inicial.
+Por outro lado, $\mathcal{G}$ é um \emph{$\mathcal{B}$-módulo} coerente \sref[I]{I.9.6.4-fr};
+como $X$ é afim sobre $Y$, existe um $\mathcal{O}_X$-módulo quase-coerente $\mathcal{K}$ tal que $\mathcal{G}$ seja isomorfo a $f_*(\mathcal{K})$ \sref{II.1.4.3-fr};
+como $X$ é afim, tem-se $\mathrm{H}^1(X,\mathcal{K})=0$ \sref[I]{I.5.1.9.2-fr}, logo também $\mathrm{H}^1(Y,\mathcal{G})=0$ por \sref{II.5.2.3-fr}, o que conclui a demonstração do teorema \sref{II.6.7.1-fr}.
+
+
+\begin{corollary}[6.7.2]
+\label{II.6.7.2-fr}
+Sejam $X$ um pré-esquema noetheriano e $(X_i)_{1\leq i\leq n}$ uma cobertura finita do espaço $X$ formado por conjuntos fechados.
+Para que $X$ seja afim, é necessário e suficiente que, para cada $i$, exista um subpré-esquema fechado de $X$ que tenha $X_i$ como espaço subjacente e seja afim.
+\end{corollary}
+
+
+Com efeito, se assim for, seja $X'$ o esquema \emph{soma} dos $X_i$;
+é claro que $X'$ é afim, e define-se um morfismo sobrejetivo $f:X'\to X$ tomando como restrição de $f$ a $X_i$ a injeção canônica.
+Em virtude de \sref{II.6.7.1-fr}, tudo se reduz a verificar que $f$ é \emph{finito}, e isso foi visto em \sref{II.6.1.5-fr}.
+
+
+\begin{corollary}[6.7.3]
+\label{II.6.7.3-fr}
+Para que um pré-esquema noetheriano $X$ seja afim, é necessário e suficiente que sejam afins os subpré-esquemas fechados reduzidos cujos espaços subjacentes são as componentes irredutíveis de $X$.
+\end{corollary}
+

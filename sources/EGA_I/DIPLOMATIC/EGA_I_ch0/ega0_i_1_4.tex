@@ -1,0 +1,106 @@
+\subsection{Mudança de subconjunto multiplicativo}
+\label{subsection:0.1.4-fr}
+
+\begin{env}[1.4.1]
+\label{0.1.4.1-fr}
+Sejam $S$, $T$ dois subconjuntos multiplicativos de um anel $A$ tais que $S\subset T$; existe um homomorfismo canônico $\rho_A^{T,S}$ (ou simplesmente $\rho^{T,S}$) de $S^{-1}A$ em $T^{-1}A$, que faz corresponder ao elemento denotado por $a/s$ de $S^{-1}A$ o elemento denotado por $a/s$ em $T^{-1}A$; tem-se
+$i_A^T=\rho_A^{T,S}\circ i_A^S$
+Para todo $A$-módulo $M$, existe também uma aplicação $S^{-1}A$-linear de $S^{-1}M$ em $T^{-1}M$ (considerando este último como $S^{-1}A$-módulo por meio do homomorfismo $\rho_A^{T,S}$), que faz corresponder ao elemento $m/s$ de $S^{-1}M$ o elemento $m/s$ de $T^{-1}M$; denota-se essa aplicação por $\rho_M^{T,S}$, ou simplesmente por $\rho^{T,S}$, e tem-se ainda
+$i_M^T=\rho_M^{T,S}\circ i_M^S$
+na identificação canônica (1.2.5), $\rho_M^{T,S}$ se identifica com $\rho_A^{T,S}\otimes 1$.
+O homomorfismo $\rho_M^{T,S}$ é um \emph{morfismo funtorial} (ou transformação natural) do funtor $S^{-1}M$ no funtor $T^{-1}M$; em outras palavras, o diagrama
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+S^{-1}M \arrow[r,"S^{-1}u"] \arrow[d,"\rho_M^{T,S}"'] & S^{-1}N \arrow[d,"\rho_N^{T,S}"] \\
+T^{-1}M \arrow[r,"T^{-1}u"] & T^{-1}N
+\end{tikzcd}
+\]
+
+\oldpage[0\textsubscript{I}]{16}
+é comutativo para todo homomorfismo $u:M\to N$; note-se ainda que $T^{-1}u$ é inteiramente determinado por $S^{-1}u$, pois, para $m\in M$ e $t\in T$, tem-se
+\[
+  (T^{-1}u)(m/t)=(t/1)^{-1}\rho^{T,S}\bigl((S^{-1}u)(m/1)\bigr).
+\]
+\end{env}
+
+\begin{env}[1.4.2]
+\label{0.1.4.2-fr}
+Com as mesmas notações, para dois $A$-módulos $M$, $N$, os diagramas (cf. (1.3.4) e (1.3.5))
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+(S^{-1}M)\otimes_{S^{-1}A}(S^{-1}N) \arrow[r,"\sim"] \arrow[d]
+  & S^{-1}(M\otimes_A N) \arrow[d]
+  \\
+(T^{-1}M)\otimes_{T^{-1}A}(T^{-1}N) \arrow[r,"\sim"]
+  & T^{-1}(M\otimes_A N)
+\end{tikzcd}
+\]
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+S^{-1}\operatorname{Hom}_A(M,N) \arrow[r] \arrow[d]
+  & \operatorname{Hom}_{S^{-1}A}(S^{-1}M,S^{-1}N) \arrow[d] \\
+T^{-1}\operatorname{Hom}_A(M,N) \arrow[r]
+  & \operatorname{Hom}_{T^{-1}A}(T^{-1}M,T^{-1}N)
+\end{tikzcd}
+\]
+são comutativos.
+\end{env}
+
+\begin{env}[1.4.3]
+\label{0.1.4.3-fr}
+Há um caso importante em que o homomorfismo $\rho^{T,S}$ é \emph{bijetivo}, a saber, quando todo elemento de $T$ é divisor de um elemento de $S$; identificam-se então por $\rho^{T,S}$ os módulos $S^{-1}M$ e $T^{-1}M$.
+Diz-se que $S$ é \emph{saturado} se todo divisor em $A$ de um elemento de $S$ pertence a $S$; substituindo $S$ pelo conjunto $T$ de todos os divisores dos elementos de $S$ (conjunto que é multiplicativo e saturado), vê-se que sempre se pode, se desejado, limitar a consideração a módulos de frações $S^{-1}M$ em que $S$ seja saturado.
+\end{env}
+
+\begin{env}[1.4.4]
+\label{0.1.4.4-fr}
+Se $S$, $T$, $U$ são três subconjuntos multiplicativos de $A$ tais que $S\subset T\subset U$, tem-se
+\[
+  \rho^{U,S}=\rho^{U,T}\circ\rho^{T,S}.
+\]
+\end{env}
+
+\begin{env}[1.4.5]
+\label{0.1.4.5-fr}
+Consideremos uma \emph{família filtrante crescente} $(S_\alpha)$ de subconjuntos multiplicativos de $A$ (escreve-se $\alpha\leq\beta$ para $S_\alpha\subset S_\beta$), e seja $S$ o subconjunto multiplicativo $\bigcup_\alpha S_\alpha$; ponhamos
+$\rho_{\beta\alpha}=\rho_A^{S_\beta,S_\alpha}$ para $\alpha\leq\beta$;
+em virtude de (1.4.4), os homomorfismos $\rho_{\beta\alpha}$ definem um anel $A'$ que é o \emph{limite indutivo} do sistema indutivo de anéis $(S_\alpha^{-1}A,\rho_{\beta\alpha})$.
+Seja $\rho_\alpha$ a aplicação canônica $S_\alpha^{-1}A\to A'$, e ponhamos $\varphi_\alpha=\rho_A^{S,S_\alpha}$; como $\varphi_\alpha=\varphi_\beta\circ\rho_{\beta\alpha}$ para $\alpha\leq\beta$ por (1.4.4), pode-se definir de modo único um homomorfismo $\varphi:A'\to S^{-1}A$ tal que o diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+  & S_\alpha^{-1}A
+      \arrow[ddl,"\rho_\alpha"']
+      \arrow[d,"\rho_{\beta\alpha}"]
+      \arrow[ddr,"\varphi_\alpha"] & \\
+  & S_\beta^{-1}A
+      \arrow[dl,"\rho_\beta"]
+      \arrow[dr,"\varphi_\beta"'] & \\
+A' \arrow[rr,"\varphi"'] & & S^{-1}A
+\end{tikzcd}
+\qquad(\alpha\leq\beta)
+\]
+seja comutativo.
+De fato, $\varphi$ é um \emph{isomorfismo}: com efeito, é imediato por construção que $\varphi$ é sobrejetivo.
+Por outro lado, se $\rho_\alpha(a/s_\alpha)\in A'$ é tal que $\varphi(\rho_\alpha(a/s_\alpha))=0$, isso significa que $a/s_\alpha=0$ em $S^{-1}A$, isto é, existe $s\in S$ tal que $sa=0$; mas há um $\beta\geq\alpha$ tal que $s\in S_\beta$ e, por conseguinte, como $\rho_\alpha(a/s_\alpha)=\rho_\beta(sa/ss_\alpha)=0$, vê-se que $\varphi$ é injetivo.
+Trata-se do mesmo modo o caso de um $A$-módulo $M$, e assim foram definidos isomorfismos canônicos
+\[
+  \varinjlim S_\alpha^{-1}A\xrightarrow{\sim}
+  (\varinjlim S_\alpha)^{-1}A,
+  \qquad
+  \varinjlim S_\alpha^{-1}M\xrightarrow{\sim}
+  (\varinjlim S_\alpha)^{-1}M,
+\]
+sendo o segundo \emph{funtorial} em $M$.
+\end{env}
+
+\oldpage[0\textsubscript{I}]{17}
+\begin{env}[1.4.6]
+\label{0.1.4.6-fr}
+Sejam $S_1$, $S_2$ dois subconjuntos multiplicativos de $A$; então $S_1S_2$ também é um subconjunto multiplicativo de $A$.
+Denotemos por $S_2'$ a imagem canônica de $S_2$ no anel $S_1^{-1}A$, que é um subconjunto multiplicativo desse anel.
+Para todo $A$-módulo $M$, existe então um isomorfismo funtorial
+\[
+  S_2'^{-1}(S_1^{-1}M)\xrightarrow{\sim}(S_1S_2)^{-1}M
+\]
+que faz corresponder a $(m/s_1)/(s_2/1)$ o elemento $m/(s_1s_2)$.
+\end{env}

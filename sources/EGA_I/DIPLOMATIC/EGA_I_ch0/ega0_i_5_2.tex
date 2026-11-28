@@ -1,0 +1,131 @@
+\subsection{Feixes de tipo finito}
+\label{subsection:0.5.2-fr}
+
+\begin{env}[5.2.1]
+\label{0.5.2.1-fr}
+Diz-se que um $\mathcal{O}_X$-Módulo $\mathcal{F}$ é \emph{de tipo finito} se,
+para todo $x\in X$, existe uma vizinhança aberta $U$ de $x$ tal que
+$\mathcal{F}|U$ seja gerado por uma família \emph{finita} de seções
+sobre $U$, ou ainda seja isomorfo a um feixe quociente de um
+feixe da forma $(\mathcal{O}_X|U)^p$, onde $p$ é finito. Todo feixe
+quociente de um feixe de tipo finito é de tipo finito, assim como toda soma
+direta finita e todo produto tensorial finito de feixes de tipo finito. Um
+$\mathcal{O}_X$-Módulo de tipo finito não é necessariamente quase-coerente,
+como se pode ver para o $\mathcal{O}_X$-Módulo
+$\mathcal{O}_X/\mathcal{F}$, onde $\mathcal{F}$ é o exemplo de (5.1.1). Se
+$\mathcal{F}$ é de tipo finito, $\mathcal{F}_x$ é um
+$\mathcal{O}_x$-módulo de tipo finito para todo $x\in X$, mas o exemplo
+(5.1.1) mostra que essa condição necessária não é em geral
+suficiente.
+\end{env}
+
+\begin{env}[5.2.2]
+\label{0.5.2.2-fr}
+Seja $\mathcal{F}$ um $\mathcal{O}_X$-Módulo \emph{de tipo finito}. Se $s_i$
+$(1\leq i\leq n)$ são seções de $\mathcal{F}$ sobre uma vizinhança
+aberta $U$ de um ponto $x\in X$ e se os $(s_i)_x$ geram
+$\mathcal{F}_x$, existe uma vizinhança aberta $V\subset U$ de $x$ tal que
+os $(s_i)_y$ geram $\mathcal{F}_y$ para todo $y\in V$ (FAC, I, 2, 12,
+prop.~1). Conclui-se daí, em particular, que o suporte de $\mathcal{F}$ é
+\emph{fechado}.
+
+\oldpage[0\textsubscript{I}]{46}
+
+Do mesmo modo, se $u:\mathcal{F}\to\mathcal{G}$ é um homomorfismo tal que
+$u_x=0$, então existe uma vizinhança $U$ de $x$ tal que $u_y=0$ para todo
+$y\in U$.
+\end{env}
+
+\begin{env}[5.2.3]
+\label{0.5.2.3-fr}
+Suponhamos $X$ \emph{quase-compacto}, e sejam $\mathcal{F}$, $\mathcal{G}$ dois
+$\mathcal{O}_X$-Módulos tais que $\mathcal{G}$ seja de \emph{tipo finito},
+$u:\mathcal{F}\to\mathcal{G}$ um homomorfismo \emph{sobrejetivo}. Suponhamos,
+além disso, que $\mathcal{F}$ seja limite indutivo de um sistema indutivo
+$(\mathcal{F}_\lambda)$ de $\mathcal{O}_X$-Módulos. Então existe um índice
+$\mu$ tal que o homomorfismo $\mathcal{F}_\mu\to\mathcal{G}$ seja
+\emph{sobrejetivo}. Com efeito, para todo $x\in X$, existe um sistema finito de
+seções $s_i$ de $\mathcal{G}$ sobre uma vizinhança aberta $U(x)$ de $x$
+tal que os $(s_i)_y$ geram $\mathcal{G}_y$ para todo $y\in U(x)$; há,
+portanto, uma vizinhança aberta $V(x)\subset U(x)$ de $x$ e $n$ seções $t_i$ de
+$\mathcal{F}$ sobre $V(x)$ tais que
+$s_i|V(x)=u(t_i)$ para todo $i$; pode-se, além disso, supor que os $t_i$ sejam
+as imagens canônicas de seções de um mesmo feixe
+$\mathcal{F}_{\lambda(x)}$ sobre $V(x)$. Cubramos então $X$ com um
+número finito de vizinhanças $V(x_k)$, e seja $\mu$ um índice superior a todos
+os $\lambda(x_k)$; é claro que esse índice satisfaz o que se pede.
+
+Supondo ainda $X$ quase-compacto, seja $\mathcal{F}$ um
+$\mathcal{O}_X$-Módulo de tipo finito gerado por suas seções sobre $X$
+(5.1.1); então $\mathcal{F}$ é gerado por uma subfamília \emph{finita}
+dessas seções: com efeito, basta cobrir $X$ por um número finito de
+vizinhanças abertas $U_k$ tais que, para cada $k$, haja um número finito de
+seções $s_{ik}$ de $\mathcal{F}$ sobre $X$ cujas restrições a
+$U_k$ gerem $\mathcal{F}|U_k$; é claro que os $s_{ik}$ geram
+então $\mathcal{F}$.
+\end{env}
+
+\begin{env}[5.2.4]
+\label{0.5.2.4-fr}
+Seja $f:X\to Y$ um morfismo de espaços anelados. Se $\mathcal{G}$ é um
+$\mathcal{O}_Y$-Módulo de tipo finito, então $f^*(\mathcal{G})$ é um
+$\mathcal{O}_X$-módulo de tipo finito. Com efeito, para todo $x\in X$, há uma
+vizinhança aberta $V$ de $f(x)$ em $Y$ e um homomorfismo sobrejetivo
+$v:\mathcal{O}_Y^p|V\to\mathcal{G}|V$. Se $U=f^{-1}(V)$ e se $f_U$ é a
+restrição de $f$ a $U$, tem-se
+$f^*(\mathcal{G})|U=f_U^*(\mathcal{G}|V)$; como $f_U$ é exato à direita
+(4.3.1) e comuta com as somas diretas (4.3.2), $f_U^*(v)$ é um
+homomorfismo sobrejetivo
+$\mathcal{O}_X^p|U\to f^*(\mathcal{G})|U$.
+\end{env}
+
+\begin{env}[5.2.5]
+\label{0.5.2.5-fr}
+Diz-se que um $\mathcal{O}_X$-Módulo $\mathcal{F}$ \emph{admite uma apresentação
+finita} se, para todo $x\in X$, existe uma vizinhança aberta $U$ de $x$ tal
+que $\mathcal{F}|U$ seja isomorfo a um \emph{conúcleo de um
+$(\mathcal{O}_X|U)$-homomorfismo}
+$\mathcal{O}_X^p|U\to\mathcal{O}_X^q|U$, sendo $p$ e $q$ dois inteiros $>0$.
+Tal $\mathcal{O}_X$-Módulo é, portanto, de tipo finito e quase-coerente. Se
+$f:X\to Y$ é um morfismo de espaços anelados, e se $\mathcal{G}$ é um
+$\mathcal{O}_Y$-Módulo que admite uma apresentação finita,
+$f^*(\mathcal{G})$ admite uma apresentação finita, como mostra o
+raciocínio de (5.1.4).
+\end{env}
+
+\begin{env}[5.2.6]
+\label{0.5.2.6-fr}
+Seja $\mathcal{F}$ um $\mathcal{O}_X$-Módulo que admite uma apresentação finita
+(5.2.5); então, para todo $\mathcal{O}_X$-Módulo $\mathcal{H}$,
+o homomorfismo canônico funtorial
+\[
+  \bigl(\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{F},\mathcal{H})\bigr)_x
+  \longrightarrow
+  \operatorname{Hom}_{\mathcal{O}_x}(\mathcal{F}_x,\mathcal{H}_x)
+\]
+é \emph{bijetivo} (T, 4.1.1).
+\end{env}
+
+\begin{env}[5.2.7]
+\label{0.5.2.7-fr}
+Sejam $\mathcal{F}$, $\mathcal{G}$ dois $\mathcal{O}_X$-Módulos que têm uma
+apresentação finita. Se, para um $x\in X$, $\mathcal{F}_x$ e $\mathcal{G}_x$
+são dois $\mathcal{O}_x$-módulos \emph{isomorfos}, então existe uma
+vizinhança aberta $U$ de $x$ tal que $\mathcal{F}|U$ e $\mathcal{G}|U$ sejam
+\emph{isomorfos}. Com efeito, se
+$\varphi:\mathcal{F}_x\to\mathcal{G}_x$ e
+$\psi:\mathcal{G}_x\to\mathcal{F}_x$ são dois isomorfismos inversos, existe,
+por (5.2.6), uma vizinhança aberta $V$ de $x$ e uma seção $u$
+(resp. $v$) de
+$\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{F},\mathcal{G})$ (resp.
+$\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{G},\mathcal{F})$) sobre $V$
+tal
+
+\oldpage[0\textsubscript{I}]{47}
+
+que $u_x=\varphi$ (resp. $v_x=\psi$). Como $(u\circ v)_x$ e
+$(v\circ u)_x$ são os automorfismos identidade, existe uma vizinhança
+aberta $U\subset V$ de $x$ tal que $(u\circ v)|U$ e $(v\circ u)|U$ sejam os
+automorfismos identidade, de onde a proposição.
+\end{env}
+

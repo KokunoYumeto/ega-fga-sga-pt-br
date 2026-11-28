@@ -1,0 +1,73 @@
+% R597: whole EGA I Chapter0 3.5.2–3.
+% OpenAI Codex, GPT-6.1 Sol, Ultra; no human review claimed.
+\begin{env}[3.5.2]
+\label{0.3.5.2-fr}
+Sob as hipóteses de (3.4.3), sejam $\mathcal{F}$, $\mathcal{G}$,
+$\mathcal{H}$ pré-feixes com valores em $\boldsymbol{K}$ sobre $X$, $Y$, $Z$
+respectivamente, e sejam
+$u:\mathcal{G}\to\psi_*(\mathcal{F})$,
+$v:\mathcal{H}\to\psi'_*(\mathcal{G})$ um $\psi$-morfismo e um
+$\psi'$-morfismo respectivamente. Deles se deduz um $\psi''$-morfismo
+\[
+  w:\mathcal{H}\xrightarrow{v}\psi'_*(\mathcal{G})
+  \xrightarrow{\psi'_*(u)}
+  \psi'_*(\psi_*(\mathcal{F}))=\psi''_*(\mathcal{F}),
+\]
+que se chama, por definição, o \emph{composto} de $u$ e de $v$. Podem-se,
+portanto, considerar os pares $(X,\mathcal{F})$ formados por um espaço topológico
+$X$ e um pré-feixe $\mathcal{F}$ sobre $X$ (com valores em $\boldsymbol{K}$)
+como uma \emph{categoria}, cujos morfismos são os pares
+$(\psi,\theta):(X,\mathcal{F})\to(Y,\mathcal{G})$ formados por uma aplicação
+contínua $\psi:X\to Y$ e um $\psi$-morfismo
+$\theta:\mathcal{G}\to\mathcal{F}$.
+\end{env}
+
+\begin{env}[3.5.3]
+\label{0.3.5.3-fr}
+Sejam $\psi:X\to Y$ uma aplicação contínua e $\mathcal{G}$ um
+\emph{pré-feixe} sobre $Y$ com valores em $\boldsymbol{K}$. Chamaremos de
+\emph{imagem inversa de $\mathcal{G}$ por $\psi$} um par
+$(\mathcal{G}',\rho)$, em que $\mathcal{G}'$ é um \emph{feixe} sobre $X$ com
+valores em $\boldsymbol{K}$, e
+$\rho:\mathcal{G}\to\mathcal{G}'$ é um $\psi$-morfismo (isto é, um
+homomorfismo $\mathcal{G}\to\psi_*(\mathcal{G}'))$ tais que, para todo
+\emph{feixe} $\mathcal{F}$ sobre $X$ com valores em $\boldsymbol{K}$,
+a aplicação
+\begin{equation*}
+  \operatorname{Hom}_X(\mathcal{G}',\mathcal{F})
+  \longrightarrow \operatorname{Hom}_\psi(\mathcal{G},\mathcal{F})
+  =\operatorname{Hom}_Y(\mathcal{G},\psi_*(\mathcal{F}))
+\tag{3.5.3.1}\label{0.3.5.3.1-fr}
+\end{equation*}
+que transforma $v$ em $\psi_*(v)\circ\rho$ seja uma \emph{bijeção}~; essa
+aplicação, por ser funtorial em $\mathcal{F}$, define então um
+isomorfismo de funtores em $\mathcal{F}$. Sendo o par
+$(\mathcal{G}',\rho)$ solução de um problema universal, sabe-se que é
+\emph{determinado a menos de um isomorfismo único} quando existe. Escrevem-se
+então $\mathcal{G}'=\psi^*(\mathcal{G})$, $\rho=\rho_{\mathcal{G}}$, e, por
+abuso de linguagem, diz-se que $\psi^*(\mathcal{G})$ é \emph{o feixe imagem
+inversa} de $\mathcal{G}$ por $\psi$, entendendo-se que
+$\psi^*(\mathcal{G})$ é considerado munido do $\psi$-\emph{morfismo
+canônico}
+$\rho_{\mathcal{G}}:\mathcal{G}\to\psi^*(\mathcal{G})$, isto é, do
+\emph{homomorfismo canônico} de pré-feixes sobre $Y$~:
+\begin{equation*}
+  \rho_{\mathcal{G}}:\mathcal{G}\to\psi_*(\psi^*(\mathcal{G})).
+\tag{3.5.3.2}\label{0.3.5.3.2-fr}
+\end{equation*}
+Para todo homomorfismo
+$v:\psi^*(\mathcal{G})\to\mathcal{F}$ (em que $\mathcal{F}$ é um feixe sobre
+$X$ com valores em $\boldsymbol{K}$), põe-se
+$v^\flat=\psi_*(v)\circ\rho_{\mathcal{G}}:
+\mathcal{G}\to\psi_*(\mathcal{F})$. Por definição, \emph{todo} morfismo de
+pré-feixes $u:\mathcal{G}\to\psi_*(\mathcal{F})$ é da forma $v^\flat$ para
+um único $v$, que se denota por $u^\sharp$. Em outras palavras, todo
+morfismo $u:\mathcal{G}\to\psi_*(\mathcal{F})$ de pré-feixes se fatora
+de modo único como
+\begin{equation*}
+  u:\mathcal{G}\xrightarrow{\rho_{\mathcal{G}}}
+  \psi_*(\psi^*(\mathcal{G}))
+  \xrightarrow{\psi_*(u^\sharp)}\psi_*(\mathcal{F}).
+\tag{3.5.3.3}\label{0.3.5.3.3-fr}
+\end{equation*}
+\end{env}

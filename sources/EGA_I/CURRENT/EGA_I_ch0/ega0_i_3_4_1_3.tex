@@ -1,0 +1,76 @@
+% R593: whole EGA I Chapter0 3.4 heading and3.4.1–3.
+% OpenAI Codex, GPT-6.1 Sol, Ultra; no human review claimed.
+\subsection{Imagens diretas de pré-feixes}
+\label{subsection:0.3.4-fr}
+
+\begin{env}[3.4.1]
+\label{0.3.4.1-fr}
+Sejam $X$, $Y$ dois espaços topológicos e $\psi:X\to Y$ uma aplicação
+contínua. Seja $\mathcal{F}$ um pré-feixe sobre $X$ com valores numa
+categoria $\boldsymbol{K}$~; para todo aberto $U\subset Y$, seja
+\[
+  \mathcal{G}(U)=\mathcal{F}(\psi^{-1}(U)),
+\]
+e, se $U$, $V$ são duas partes abertas de $Y$ tais que $U\subset V$, seja
+$\rho_U^V$ o morfismo
+\[
+  \mathcal{F}(\psi^{-1}(V))\to\mathcal{F}(\psi^{-1}(U));
+\]
+é imediato que os $\mathcal{G}(U)$ e os $\rho_U^V$ definem um
+\emph{pré-feixe} sobre $Y$ com valores em $\boldsymbol{K}$, a que se chama
+a \emph{imagem direta de $\mathcal{F}$ por $\psi$} e que se denota por
+$\psi_*(\mathcal{F})$. Se $\mathcal{F}$ é um feixe, verifica-se imediatamente
+o axioma (F) para o pré-feixe $\mathcal{G}(U)$, logo
+$\psi_*(\mathcal{F})$ é um feixe.
+\end{env}
+
+\begin{env}[3.4.2]
+\label{0.3.4.2-fr}
+Sejam $\mathcal{F}_1$, $\mathcal{F}_2$ dois pré-feixes sobre $X$ com valores
+em $\boldsymbol{K}$, e seja $u:\mathcal{F}_1\to\mathcal{F}_2$ um morfismo.
+Quando $U$ percorre o conjunto das partes abertas de $Y$, a família de
+morfismos
+\[
+  u_{\psi^{-1}(U)}:
+  \mathcal{F}_1(\psi^{-1}(U))\to\mathcal{F}_2(\psi^{-1}(U))
+\]
+satisfaz as condições de compatibilidade com os morfismos de restrição
+e define, portanto, um morfismo
+\[
+  \psi_*(u):\psi_*(\mathcal{F}_1)\to\psi_*(\mathcal{F}_2).
+\]
+Se $v:\mathcal{F}_2\to\mathcal{F}_3$ é um morfismo de $\mathcal{F}_2$ num
+terceiro pré-feixe sobre $X$ com valores em $\boldsymbol{K}$, tem-se
+\[
+  \psi_*(v\circ u)=\psi_*(v)\circ\psi_*(u);
+\]
+em outras palavras, $\psi_*(\mathcal{F})$ é um \emph{funtor covariante} em
+$\mathcal{F}$, da categoria dos pré-feixes (resp. feixes) sobre $X$ com
+valores em $\boldsymbol{K}$ para a dos pré-feixes (resp. feixes) sobre
+$Y$ com valores em $\boldsymbol{K}$.
+\end{env}
+
+\begin{env}[3.4.3]
+\label{0.3.4.3-fr}
+Sejam $Z$ um terceiro espaço topológico e $\psi':Y\to Z$ uma aplicação
+contínua, e seja $\psi''=\psi'\circ\psi$. É claro que se tem
+\[
+  \psi_*''(\mathcal{F})=\psi_*'(\psi_*(\mathcal{F}))
+\]
+para todo pré-feixe $\mathcal{F}$ sobre $X$ com valores em $\boldsymbol{K}$~; além disso,
+para todo morfismo $u:\mathcal{F}\to\mathcal{G}$ entre tais pré-feixes,
+tem-se
+\[
+  \psi_*''(u)=\psi_*'(\psi_*(u)).
+\]
+Em outras palavras, $\psi_*''$ é o \emph{composto} dos funtores $\psi_*'$
+e $\psi_*$, o que se pode escrever
+\[
+  (\psi'\circ\psi)_*=\psi_*'\circ\psi_*.
+\]
+
+Além disso, para todo aberto $U$ de $Y$, a imagem pela restrição
+$\psi|\psi^{-1}(U)$ do pré-feixe induzido
+$\mathcal{F}|\psi^{-1}(U)$ não é outra senão o pré-feixe induzido
+$\psi_*(\mathcal{F})|U$.
+\end{env}

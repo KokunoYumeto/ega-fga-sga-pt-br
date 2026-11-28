@@ -1,0 +1,62 @@
+% R596: whole EGA I Chapter0 3.5 heading and3.5.1.
+% OpenAI Codex, GPT-6.1 Sol, Ultra; no human review claimed.
+\subsection{Imagens inversas de pré-feixes}
+
+\begin{env}[3.5.1]
+\label{0.3.5.1-fr}
+Sob as hipóteses de (3.4.1), se $\mathcal{F}$ (resp. $\mathcal{G}$) é um
+pré-feixe sobre $X$ (resp. $Y$) com valores em $\boldsymbol{K}$, todo morfismo
+$u:\mathcal{G}\to\psi_*(\mathcal{F})$ de pré-feixes sobre $Y$ também se chama
+um $\psi$-\emph{morfismo} de $\mathcal{G}$ em $\mathcal{F}$, e também se denota
+por $\mathcal{G}\to\mathcal{F}$. Denota-se também por
+$\operatorname{Hom}_\psi(\mathcal{G},\mathcal{F})$ o conjunto
+$\operatorname{Hom}_Y(\mathcal{G},\psi_*(\mathcal{F}))$ dos
+$\psi$-morfismos de $\mathcal{G}$ em $\mathcal{F}$.
+
+Para todo par $(U,V)$, onde $U$ é um aberto de $X$ e $V$ um aberto de $Y$
+tal que $\psi(U)\subset V$, tem-se um morfismo
+$u_{U,V}:\mathcal{G}(V)\to\mathcal{F}(U)$ compondo o morfismo de
+restrição
+$\mathcal{F}(\psi^{-1}(V))\to\mathcal{F}(U)$ e o morfismo
+$u_V:\mathcal{G}(V)\to\psi_*(\mathcal{F})(V)=\mathcal{F}(\psi^{-1}(V))$~; é
+imediato que esses morfismos tornam comutativos os diagramas
+\begin{equation*}
+\begin{tikzcd}[column sep=huge,row sep=large]
+\mathcal{G}(V) \arrow[r,"u_{U,V}"] \arrow[d]
+  & \mathcal{F}(U) \arrow[d] \\
+\mathcal{G}(V') \arrow[r,"u_{U',V'}"']
+  & \mathcal{F}(U')
+\end{tikzcd}
+\tag{3.5.1.1}\label{0.3.5.1.1-fr}
+\end{equation*}
+para $U'\subset U$, $V'\subset V$, $\psi(U')\subset V'$. Reciprocamente, o
+dado de uma família $(u_{U,V})$ de morfismos que tornam comutativos os
+diagramas (3.5.1.1) define um $\psi$-morfismo $u$, pois basta tomar
+\[
+  u_V=u_{\psi^{-1}(V),V}.
+\]
+
+\oldpage[0\textsubscript{I}]{31}
+
+Se a categoria $\boldsymbol{K}$ admite limites projetivos (generalizados), e
+se $\mathfrak{B}$, $\mathfrak{B}'$ são bases das topologias de $X$ e
+$Y$ respectivamente, para definir um $\psi$-morfismo $u$ de \emph{feixes},
+pode-se limitar a dar os $u_{U,V}$ para
+$U\in\mathfrak{B}$, $V\in\mathfrak{B}'$ e $\psi(U)\subset V$, que verificam as
+condições de compatibilidade (3.5.1.1) para $U$, $U'$ em $\mathfrak{B}$ e
+$V$, $V'$ em $\mathfrak{B}'$~; basta, com efeito, definir $u_W$, para
+todo aberto $W\subset Y$, como limite projetivo dos $u_{U,V}$ para
+$V\in\mathfrak{B}'$ e $V\subset W$, $U\in\mathfrak{B}$ e
+$\psi(U)\subset V$.
+
+Quando a categoria $\boldsymbol{K}$ admite limites indutivos, tem-se, para
+todo $x\in X$, um morfismo
+\[
+  \mathcal{G}(V)\to\mathcal{F}(\psi^{-1}(V))\to\mathcal{F}_x
+\]
+para toda vizinhança aberta $V$ de $\psi(x)$ em $Y$, e esses morfismos
+formam um sistema indutivo que dá, por passagem ao limite, um morfismo
+\[
+  \mathcal{G}_{\psi(x)}\to\mathcal{F}_x.
+\]
+\end{env}

@@ -1,0 +1,76 @@
+% R588: EGA I, 0, 3.2.2; source-faithful draft, editorial review pending.
+% Tradução: OpenAI Codex, GPT-6.1 Sol, esforço Ultra.
+\begin{env}[3.2.2]
+\label{0.3.2.2-fr}
+Para que o pré-feixe $\mathcal{F}'$ assim definido seja um \emph{feixe},
+é necessário e suficiente que o pré-feixe $\mathcal{F}$ sobre $\mathfrak{B}$
+satisfaça a condição~:
+
+\smallskip
+\noindent
+\textup{(F\textsubscript{0})} \emph{Para toda cobertura $(U_\alpha)$ de
+$U\in\mathfrak{B}$ por conjuntos $U_\alpha\in\mathfrak{B}$ contidos em
+$U$, e para todo objeto $T\in\boldsymbol{K}$, a aplicação que a cada
+$f\in\operatorname{Hom}(T,\mathcal{F}(U))$ faz corresponder a família
+\[
+  (\rho_{U_\alpha}^{U}\circ f)
+  \in\prod_\alpha\operatorname{Hom}(T,\mathcal{F}(U_\alpha))
+\]
+é uma bijeção de $\operatorname{Hom}(T,\mathcal{F}(U))$ sobre o conjunto das
+famílias $(f_\alpha)$ tais que
+$\rho_V^{U_\alpha}\circ f_\alpha=\rho_V^{U_\beta}\circ f_\beta$ para todo
+par de índices $(\alpha,\beta)$ e todo $V\in\mathfrak{B}$ tal que
+$V\subset U_\alpha\cap U_\beta$}%
+\footnote{Isso significa também que o par formado por $\mathcal{F}(U)$ e os
+$\rho_\alpha=\rho_{U_\alpha}^{U}$ é \emph{solução do problema universal}
+definido em (3.1.1) pelos dados
+$A_\alpha=\mathcal{F}(U_\alpha)$,
+$A_{\alpha\beta}=\prod\mathcal{F}(V)$ (para os $V\in\mathfrak{B}$ tais que
+$V\subset U_\alpha\cap U_\beta$) e
+$\rho_{\alpha\beta}=(\rho_V''):\mathcal{F}(U_\alpha)\to
+\prod\mathcal{F}(V)$ cujas componentes são $\rho_V''=\rho_V^{U_\alpha}$ e satisfazem, para
+$V\in\mathfrak{B}$, $V'\in\mathfrak{B}$, $W\in\mathfrak{B}$,
+$V\cup V'\subset U_\alpha\cap U_\beta$, $W\subset V\cap V'$,
+$\rho_W^V\circ\rho_V''=\rho_W^{V'}\circ\rho_{V'}''$.}.
+
+A condição é evidentemente necessária. Para mostrar que ela é suficiente,
+consideremos primeiro uma segunda base $\mathfrak{B}'$ da topologia de $X$,
+\emph{contida em $\mathfrak{B}$}, e mostremos que, se $\mathcal{F}''$
+denota o pré-feixe deduzido da subfamília
+$(\mathcal{F}(V))_{V\in\mathfrak{B}'}$, $\mathcal{F}''$ é
+\emph{canonicamente isomorfo} a $\mathcal{F}'$. De fato, em primeiro lugar o
+limite projetivo (para $V\in\mathfrak{B}'$, $V\subset U$) dos morfismos
+canônicos $\mathcal{F}'(U)\to\mathcal{F}(V)$ é um morfismo
+$\mathcal{F}'(U)\to\mathcal{F}''(U)$ para todo aberto $U$. Se
+$U\in\mathfrak{B}$, esse morfismo é um isomorfismo, pois por hipótese os
+morfismos canônicos $\mathcal{F}''(U)\to\mathcal{F}(V)$ para
+$V\in\mathfrak{B}'$, $V\subset U$, se fatoram em
+\[
+  \mathcal{F}''(U)\to\mathcal{F}(U)\to\mathcal{F}(V),
+\]
+e é imediato verificar que as composições dos morfismos
+$\mathcal{F}(U)\to\mathcal{F}''(U)$ e
+$\mathcal{F}''(U)\to\mathcal{F}(U)$ assim definidos são as identidades. Assim,
+para todo aberto $U$, os morfismos
+$\mathcal{F}''(U)\to\mathcal{F}''(W)=\mathcal{F}(W)$ para
+$W\in\mathfrak{B}$ e $W\subset U$ satisfazem as condições que caracterizam o
+limite projetivo dos $\mathcal{F}(W)$ ($W\in\mathfrak{B}$, $W\subset U$), o
+que demonstra nossa afirmação, levando em conta a unicidade de um limite projetivo
+a menos de isomorfismo.
+
+Isso posto, sejam $U$ um aberto qualquer de $X$, $(U_\alpha)$ uma cobertura
+de $U$ por abertos contidos em $U$, e seja $\mathfrak{B}'$ a
+subfamília de $\mathfrak{B}$ constituída pelos conjuntos
+
+\oldpage[0\textsubscript{I}]{27}
+
+de $\mathfrak{B}$ contidos em algum $U_\alpha$; é claro que
+$\mathfrak{B}'$ ainda é uma base da topologia de $U$, portanto
+$\mathcal{F}'(U)$ (resp. $\mathcal{F}'(U_\alpha)$) é o limite projetivo dos
+$\mathcal{F}(V)$ para $V\in\mathfrak{B}'$ e $V\subset U$ (resp.
+$V\subset U_\alpha$); o axioma (F) se verifica então imediatamente pela
+definição do limite projetivo.
+
+Quando (F\textsubscript{0}) é satisfeita, diremos por abuso de linguagem que
+o pré-feixe $\mathcal{F}$ sobre a base $\mathfrak{B}$ é \emph{um feixe}.
+\end{env}

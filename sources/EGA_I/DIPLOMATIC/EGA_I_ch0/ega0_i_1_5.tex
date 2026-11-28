@@ -1,0 +1,175 @@
+\subsection{Mudança de anel}
+\label{subsection:0.1.5-fr}
+
+\begin{env}[1.5.1]
+\label{0.1.5.1-fr}
+Sejam $A$, $A'$ dois anéis, $\varphi$ um homomorfismo $A'\to A$, e $S$ (respectivamente $S'$) um subconjunto multiplicativo de $A$ (respectivamente $A'$), tal que $\varphi(S')\subset S$; o homomorfismo composto
+$A'\xrightarrow{\varphi}A\longrightarrow S^{-1}A$
+se fatora em
+$A'\longrightarrow S'^{-1}A'\xrightarrow{\varphi^{S'}}S^{-1}A$
+em virtude de (1.2.4); tem-se $\varphi^{S'}(a'/s')=\varphi(a')/\varphi(s')$.
+Se $A=\varphi(A')$ e $S=\varphi(S')$, $\varphi^{S'}$ é \emph{sobrejetivo}.
+Se $A'=A$ e $\varphi$ é a identidade, $\varphi^{S'}$ não é outro senão o homomorfismo $\rho_A^{S,S'}$ definido em (1.4.1).
+\end{env}
+
+\begin{env}[1.5.2]
+\label{0.1.5.2-fr}
+Sob as hipóteses de (1.5.1), seja $M$ um $A$-módulo.
+Existe um homomorfismo canônico funtorial
+\[
+  \sigma:S'^{-1}(M_{[\varphi]})\longrightarrow
+  (S^{-1}M)_{[\varphi^{S'}]}
+\]
+de $S'^{-1}A'$-módulos, que faz corresponder a todo elemento $m/s'$ de $S'^{-1}(M_{[\varphi]})$ o elemento $m/\varphi(s')$ de $(S^{-1}M)_{[\varphi^{S'}]}$; verifica-se imediatamente que essa definição não depende da expressão $m/s'$ do elemento considerado.
+\emph{Quando} $S=\varphi(S')$, o homomorfismo $\sigma$ é \emph{bijetivo}.
+Quando $A'=A$ e $\varphi$ é a identidade, $\sigma$ não é outro senão o homomorfismo $\rho_M^{S,S'}$ definido em (1.4.1).
+
+Tomando em particular $M=A$, o homomorfismo $\varphi$ define em $A$ uma estrutura de $A'$-álgebra; $S'^{-1}(A_{[\varphi]})$ é então munido de uma estrutura de anel, pela qual se identifica com $(\varphi(S'))^{-1}A$, e o homomorfismo
+$\sigma:S'^{-1}(A_{[\varphi]})\longrightarrow S^{-1}A$
+é um homomorfismo de $S'^{-1}A'$-álgebras.
+\end{env}
+
+\begin{env}[1.5.3]
+\label{0.1.5.3-fr}
+Sejam $M$ e $N$ dois $A$-módulos; compondo os homomorfismos definidos em (1.3.4) e (1.5.2), obtém-se um homomorfismo
+\[
+  (S^{-1}M\otimes_{S^{-1}A}S^{-1}N)_{[\varphi^{S'}]}
+  \longleftarrow
+  S'^{-1}((M\otimes_A N)_{[\varphi]})
+\]
+que é um isomorfismo quando $\varphi(S')=S$.
+Do mesmo modo, compondo os homomorfismos (1.3.5) e (1.5.2), obtém-se um homomorfismo
+\[
+  S'^{-1}((\operatorname{Hom}_A(M,N))_{[\varphi]})
+  \longrightarrow
+  (\operatorname{Hom}_{S^{-1}A}(S^{-1}M,S^{-1}N))_{[\varphi^{S'}]}
+\]
+que é um isomorfismo quando $\varphi(S')=S$ e $M$ admite uma apresentação finita.
+\end{env}
+
+\begin{env}[1.5.4]
+\label{0.1.5.4-fr}
+Consideremos agora um $A'$-módulo $N'$ e formemos o produto tensorial $N'\otimes_{A'}A_{[\varphi]}$, que pode ser considerado como um $A$-módulo pondo
+$a.(n'\otimes b)=n'\otimes(ab)$
+Existe um isomorfismo funtorial de $S^{-1}A$-módulos
+\[
+  \tau:(S'^{-1}N')\otimes_{S'^{-1}A'}(S^{-1}A)_{[\varphi^{S'}]}
+  \xrightarrow{\sim}
+  S^{-1}(N'\otimes_{A'}A_{[\varphi]})
+\]
+\oldpage[0\textsubscript{I}]{18}
+que faz corresponder ao elemento $(n'/s')\otimes(a/s)$ o elemento
+$(n'\otimes a)/(\varphi(s')s)$; verifica-se separadamente que, quando se
+substitui $n'/s'$ (respectivamente $a/s$) por outra expressão do mesmo elemento,
+$(n'\otimes a)/(\varphi(s')s)$ não muda; por outro lado, pode-se definir um
+homomorfismo inverso de $\tau$ fazendo corresponder a $(n'\otimes a)/s$
+o elemento $(n'/1)\otimes(a/s)$: usa-se o fato de que
+$S^{-1}(N'\otimes_{A'}A_{[\varphi]})$ é canonicamente isomorfo a
+$(N'\otimes_{A'}A_{[\varphi]})\otimes_A S^{-1}A$ (1.2.5), portanto também a
+$N'\otimes_{A'}(S^{-1}A)_{[\psi]}$, denotando por $\psi$ o homomorfismo
+composto $a'\to\varphi(a')/1$ de $A'$ em $S^{-1}A$.
+\end{env}
+
+\begin{env}[1.5.5]
+\label{0.1.5.5-fr}
+Se $M'$ e $N'$ são dois $A'$-módulos, compondo os isomorfismos (1.3.4)
+e (1.5.4), obtém-se um isomorfismo
+\[
+  S'^{-1}M'\otimes_{S'^{-1}A'}S'^{-1}N'
+  \otimes_{S'^{-1}A'}S^{-1}A
+  \xrightarrow{\sim}
+  S^{-1}(M'\otimes_{A'}N'\otimes_{A'}A).
+\]
+Do mesmo modo, se $M'$ admite uma apresentação finita, tem-se, em virtude de (1.3.5) e
+(1.5.4), um isomorfismo
+\[
+  \operatorname{Hom}_{S'^{-1}A'}(S'^{-1}M',S'^{-1}N')
+  \otimes_{S'^{-1}A'}S^{-1}A
+  \xrightarrow{\sim}
+  S^{-1}(\operatorname{Hom}_{A'}(M',N')\otimes_{A'}A).
+\]
+\end{env}
+
+\begin{env}[1.5.6]
+\label{0.1.5.6-fr}
+Sob as hipóteses de (1.5.1), seja $T$ (respectivamente $T'$) um segundo subconjunto
+multiplicativo de $A$ (respectivamente $A'$) tal que $S\subset T$ (respectivamente $S'\subset T'$)
+e $\varphi(T')\subset T$. Então o diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+S'^{-1}A' \arrow[r,"\varphi^{S'}"] \arrow[d,"\rho^{T',S'}"']
+  & S^{-1}A \arrow[d,"\rho^{T,S}"] \\
+T'^{-1}A' \arrow[r,"\varphi^{T'}"']
+  & T^{-1}A
+\end{tikzcd}
+\]
+é comutativo. Se $M$ é um $A$-módulo, o diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+S'^{-1}(M_{[\varphi]}) \arrow[r,"\sigma"] \arrow[d,"\rho^{T',S'}"']
+  & (S^{-1}M)_{[\varphi^{S'}]} \arrow[d,"\rho^{T,S}"] \\
+T'^{-1}(M_{[\varphi]}) \arrow[r,"\sigma"']
+  & (T^{-1}M)_{[\varphi^{T'}]}
+\end{tikzcd}
+\]
+é comutativo. Finalmente, se $N'$ é um $A'$-módulo, o diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+(S'^{-1}N')\otimes_{S'^{-1}A'}(S^{-1}A)_{[\varphi^{S'}]}
+  \arrow[r,"\tau","{\sim}"'] \arrow[d]
+  & S^{-1}(N'\otimes_{A'}A_{[\varphi]}) \arrow[d,"\rho^{T,S}"] \\
+(T'^{-1}N')\otimes_{T'^{-1}A'}(T^{-1}A)_{[\varphi^{T'}]}
+  \arrow[r,"\tau"',"{\sim}"]
+  & T^{-1}(N'\otimes_{A'}A_{[\varphi]})
+\end{tikzcd}
+\]
+é comutativo, sendo a seta vertical à esquerda obtida pela aplicação de
+$\rho_{N'}^{T',S'}$ a $S'^{-1}N'$ e de $\rho_A^{T,S}$ a $S^{-1}A$.
+\end{env}
+
+\oldpage[0\textsubscript{I}]{19}
+
+\begin{env}[1.5.7]
+\label{0.1.5.7-fr}
+Sejam $A''$ um terceiro anel, $\varphi':A''\to A'$ um homomorfismo
+de anéis, e $S''$ um subconjunto multiplicativo de $A''$ tal que
+$\varphi'(S'')\subset S'$. Ponhamos $\varphi''=\varphi\circ\varphi'$; então se tem
+\[
+  \varphi''^{S''}=\varphi^{S'}\circ\varphi'^{S''}.
+\]
+Seja $M$ um $A$-módulo; tem-se evidentemente
+$M_{[\varphi'']}=(M_{[\varphi]})_{[\varphi']}$; se $\sigma'$ e $\sigma''$ são
+os homomorfismos definidos a partir de $\varphi'$ e $\varphi''$ como $\sigma$
+é definido em (1.5.2) a partir de $\varphi$, tem-se a fórmula de transitividade
+\[
+  \sigma''=\sigma\circ\sigma'.
+\]
+Finalmente, seja $N''$ um $A''$-módulo; o $A$-módulo
+$N''\otimes_{A''}A_{[\varphi'']}$ se identifica canonicamente com
+$(N''\otimes_{A''}A'_{[\varphi']})\otimes_{A'}A_{[\varphi]}$
+e, do mesmo modo, o $S^{-1}A$-módulo
+$(S''^{-1}N'')\otimes_{S''^{-1}A''}(S^{-1}A)_{[\varphi''^{S''}]}$
+se identifica canonicamente com
+$((S''^{-1}N'')\otimes_{S''^{-1}A''}(S'^{-1}A')_{[\varphi'^{S''}]})\otimes_{S'^{-1}A'}(S^{-1}A)_{[\varphi^{S'}]}$.
+Com essas identificações, se $\tau'$ e $\tau''$ são os isomorfismos definidos
+a partir de $\varphi'$ e $\varphi''$ como $\tau$ é definido em (1.5.4) a
+partir de $\varphi$, tem-se a fórmula de transitividade
+\[
+  \tau''=\tau\circ(\tau'\otimes 1).
+\]
+\end{env}
+
+\begin{env}[1.5.8]
+\label{0.1.5.8-fr}
+Seja $A$ um subanel de um anel $B$; para todo ideal primo
+\emph{minimal} $\mathfrak p$ de $A$, existe um ideal primo minimal
+$\mathfrak q$ de $B$ tal que $\mathfrak p=A\cap\mathfrak q$. Com efeito,
+$A_{\mathfrak p}$ é um subanel de $B_{\mathfrak p}$ (1.3.2) e possui
+\emph{um único} ideal primo $\mathfrak p'$ (1.2.6); como $B_{\mathfrak p}$ não se
+reduz a $0$, possui pelo menos um ideal primo $\mathfrak q'$ e tem-se
+necessariamente $\mathfrak q'\cap A_{\mathfrak p}=\mathfrak p'$; o ideal primo
+$\mathfrak q_1$ de $B$, imagem inversa de $\mathfrak q'$, é portanto tal que
+$\mathfrak q_1\cap A=\mathfrak p$, e \emph{com mais razão} tem-se
+$\mathfrak q\cap A=\mathfrak p$ para todo ideal primo minimal $\mathfrak q$
+de $B$ contido em $\mathfrak q_1$.
+\end{env}

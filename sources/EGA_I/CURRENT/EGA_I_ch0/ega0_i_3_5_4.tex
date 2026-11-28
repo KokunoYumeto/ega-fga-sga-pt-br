@@ -1,0 +1,91 @@
+% R598: whole EGA I Chapter0 3.5.4.
+% OpenAI Codex, GPT-6.1 Sol, Ultra; no human review claimed.
+\oldpage[0\textsubscript{I}]{32}
+
+\begin{env}[3.5.4]
+\label{0.3.5.4-fr}
+Suponhamos agora que a categoria $\boldsymbol{K}$ seja tal\footnote{No
+livro citado na Introdução, daremos condições muito
+gerais sobre a categoria $\boldsymbol{K}$ que assegurem a existência das imagens
+inversas de pré-feixes com valores em $\boldsymbol{K}$.} que \emph{todo}
+pré-feixe $\mathcal{G}$ sobre $Y$ com valores em $\boldsymbol{K}$ admita uma
+imagem inversa por $\psi$, que denotaremos por $\psi^*(\mathcal{G})$.
+
+Veremos que se pode definir $\psi^*(\mathcal{G})$ como \emph{funtor
+covariante} em $\mathcal{G}$, da categoria dos pré-feixes sobre $Y$ com
+valores em $\boldsymbol{K}$ à dos feixes sobre $X$ com valores em
+$\boldsymbol{K}$, de tal modo que o isomorfismo $v\to v^\flat$ seja um
+\emph{isomorfismo de bifuntores}
+\begin{equation*}
+  \operatorname{Hom}_X(\psi^*(\mathcal{G}),\mathcal{F})
+  \xrightarrow{\sim}
+  \operatorname{Hom}_Y(\mathcal{G},\psi_*(\mathcal{F}))
+\tag{3.5.4.1}\label{0.3.5.4.1-fr}
+\end{equation*}
+em $\mathcal{G}$ e $\mathcal{F}$.
+
+Com efeito, para todo morfismo
+$w:\mathcal{G}_1\to\mathcal{G}_2$ de pré-feixes sobre $Y$ com valores em
+$\boldsymbol{K}$, consideremos o morfismo composto
+\[
+  \mathcal{G}_1\xrightarrow{w}\mathcal{G}_2
+  \xrightarrow{\rho_{\mathcal{G}_2}}
+  \psi_*(\psi^*(\mathcal{G}_2))~;
+\]
+a ele corresponde um morfismo
+$(\rho_{\mathcal{G}_2}\circ w)^\sharp:
+\psi^*(\mathcal{G}_1)\to\psi^*(\mathcal{G}_2)$, que denotaremos por
+$\psi^*(w)$. Tem-se, portanto, em virtude de (3.5.3.3)
+\begin{equation*}
+  \psi_*(\psi^*(w))\circ\rho_{\mathcal{G}_1}
+  =\rho_{\mathcal{G}_2}\circ w.
+\tag{3.5.4.2}\label{0.3.5.4.2-fr}
+\end{equation*}
+Para todo morfismo $u:\mathcal{G}_2\to\psi_*(\mathcal{F})$, em que
+$\mathcal{F}$ é um feixe sobre $X$ com valores em $\boldsymbol{K}$, tem-se,
+segundo (3.5.3.3), (3.5.4.2) e a definição de $v^\flat$
+\[
+  (u^\sharp\circ\psi^*(w))^\flat
+  =\psi_*(u^\sharp)\circ\psi_*(\psi^*(w))\circ\rho_{\mathcal{G}_1}
+  =\psi_*(u^\sharp)\circ\rho_{\mathcal{G}_2}\circ w
+  =u\circ w
+\]
+ou, equivalentemente,
+\begin{equation*}
+  (u\circ w)^\sharp=u^\sharp\circ\psi^*(w).
+\tag{3.5.4.3}\label{0.3.5.4.3-fr}
+\end{equation*}
+Se se tomar, em particular, como $u$ um morfismo
+\[
+  \mathcal{G}_2\xrightarrow{w'}\mathcal{G}_3
+  \xrightarrow{\rho_{\mathcal{G}_3}}
+  \psi_*(\psi^*(\mathcal{G}_3)),
+\]
+obtém-se
+\[
+  \psi^*(w'\circ w)
+  =(\rho_{\mathcal{G}_3}\circ w'\circ w)^\sharp
+  =(\rho_{\mathcal{G}_3}\circ w')^\sharp\circ\psi^*(w)
+  =\psi^*(w')\circ\psi^*(w),
+\]
+de onde segue nossa afirmação.
+
+Finalmente, para todo feixe $\mathcal{F}$ sobre $X$ com valores em
+$\boldsymbol{K}$, seja $i_{\mathcal{F}}$ o morfismo identidade de
+$\psi_*(\mathcal{F})$ e denotemos por
+\[
+  \sigma_{\mathcal{F}}:
+  \psi^*(\psi_*(\mathcal{F}))\to\mathcal{F}
+\]
+o morfismo $(i_{\mathcal{F}})^\sharp$~; a fórmula (3.5.4.3) dá, em
+particular, a fatoração
+\begin{equation*}
+  u^\sharp:\psi^*(\mathcal{G})
+  \xrightarrow{\psi^*(u)}
+  \psi^*(\psi_*(\mathcal{F}))
+  \xrightarrow{\sigma_{\mathcal{F}}}\mathcal{F}
+\tag{3.5.4.4}\label{0.3.5.4.4-fr}
+\end{equation*}
+para todo morfismo $u:\mathcal{G}\to\psi_*(\mathcal{F})$. Diremos que o
+morfismo $\sigma_{\mathcal{F}}$ é \emph{canônico}.
+\end{env}

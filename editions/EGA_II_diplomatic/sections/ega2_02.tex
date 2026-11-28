@@ -1,0 +1,1765 @@
+\section{Espectros primos homogêneos}
+\label{section:II.2-fr}
+
+\subsection{Generalidades sobre anéis e módulos graduados}
+\label{subsection:II.2.1-fr}
+
+\begin{notation}[2.1.1]
+\label{II.2.1.1-fr}
+Dado um anel $S$ \emph{graduado} em graus positivos, denotaremos por $S_n$ a parte de $S$ formada pelos elementos homogêneos de grau $n$ ($n\geq0$), e por $S_+$ a soma (direta) dos $S_n$ tais que $n>0$; tem-se $1\in S_0$, $S_0$ é um subanel de $S$, $S_+$ é um ideal graduado de $S$, e $S$ é soma direta de $S_0$ e de $S_+$.
+Se $M$ é um módulo \emph{graduado} sobre $S$ (com graus positivos ou negativos), denota-se, do mesmo modo, por $M_n$ o $S_0$-módulo formado pelos elementos homogêneos de grau $n$ de $M$ (com $n\in\mathbf{Z}$).
+
+Para todo inteiro $d>0$, denota-se por $S^{(d)}$ a soma direta dos $S_{nd}$; considerando os elementos de $S_{nd}$ como homogêneos de grau $n$, os $S_{nd}$ definem sobre $S^{(d)}$ uma estrutura de anel graduado.
+
+Para todo inteiro $k$ tal que $0\leq k\leq d-1$, denota-se por $M^{(d,k)}$ a soma direta
+\oldpage[II]{20}
+dos $M_{nd+k}$ ($n\in\mathbf{Z}$); trata-se de um $S^{(d)}$-módulo graduado quando se consideram os elementos de $M_{nd+k}$ como homogêneos de grau $n$.
+Escreve-se $M^{(d)}$ em lugar de $M^{(d,0)}$.
+
+Com as notações precedentes, para todo inteiro $n$ (positivo ou negativo), denotaremos por $M(n)$ o $S$-módulo graduado definido por $(M(n))_k=M_{n+k}$ para todo $k\in\mathbf{Z}$.
+Em particular, $S(n)$ será um $S$-módulo graduado tal que $(S(n))_k=S_{n+k}$, convencionando-se que $S_n=0$ para $n<0$.
+Diz-se que um $S$-módulo graduado $M$ é \emph{livre} se é isomorfo, como módulo \emph{graduado}, a uma soma direta de módulos da forma $S(n)$; como $S(n)$ é um $S$-módulo cíclico, gerado pelo elemento $1$ de $S$ considerado como elemento de grau $-n$, isso equivale a dizer que $M$ admite uma \emph{base} sobre $S$ formada por elementos \emph{homogêneos}.
+
+Diz-se que um $S$-módulo graduado $M$ \emph{admite uma apresentação finita} se existe uma sequência exata $P\to Q\to M\to0$, na qual $P$ e $Q$ são somas diretas finitas de módulos da forma $S(n)$ e os homomorfismos são de grau $0$ (cf. \sref{II.2.1.2-fr}).
+\end{notation}
+
+\begin{env}[2.1.2]
+\label{II.2.1.2-fr}
+Sejam $M$ e $N$ dois $S$-módulos graduados; define-se sobre $M\otimes_S N$ uma estrutura de $S$-módulo \emph{graduado} da seguinte maneira.
+Sobre o produto tensorial $M\otimes_{\mathbf{Z}}N$, pode-se definir uma estrutura de $\mathbf{Z}$-módulo graduado (onde $\mathbf{Z}$ é graduado por $\mathbf{Z}_0=\mathbf{Z}$, $\mathbf{Z}_n=0$ para $n\ne0$), pondo
+$(M\otimes_{\mathbf{Z}}N)_q=\bigoplus_{m+n=q}M_m\otimes_{\mathbf{Z}}N_n$
+Como $M$ e $N$ são, respectivamente, somas diretas dos $M_m$ e dos $N_n$, sabe-se que $M\otimes_{\mathbf{Z}}N$ se identifica canonicamente com a soma direta de todos os $M_m\otimes_{\mathbf{Z}}N_n$.
+Posto isso, tem-se $M\otimes_S N=(M\otimes_{\mathbf{Z}}N)/P$, onde $P$ é o $\mathbf{Z}$-submódulo de $M\otimes_{\mathbf{Z}}N$ gerado pelos elementos $(xs)\otimes y-x\otimes(sy)$ para $x\in M$, $y\in N$ e $s\in S$; é claro que $P$ é um $\mathbf{Z}$-submódulo \emph{graduado} de $M\otimes_{\mathbf{Z}}N$, e vê-se imediatamente que, passando ao quociente, obtém-se de fato uma estrutura de $S$-módulo graduado sobre $M\otimes_S N$.
+
+Para dois $S$-módulos graduados $M$ e $N$, lembremos que um homomorfismo $u:M\to N$ de $S$-módulos se diz \emph{de grau $k$} se $u(M_j)\subset N_{j+k}$ para todo $j\in\mathbf{Z}$.
+Se $H_n$ denota o conjunto de todos os homomorfismos de grau $n$ de $M$ em $N$, denota-se por $\operatorname{Hom}_S(M,N)$ a \emph{soma} (direta) dos $H_n$ ($n\in\mathbf{Z}$) no $S$-módulo $H$ de todos os homomorfismos (de $S$-módulos) de $M$ em $N$; em geral, $\operatorname{Hom}_S(M,N)$ não é igual a este último.
+Todavia, tem-se $H=\operatorname{Hom}_S(M,N)$ quando $M$ é \emph{de tipo finito}; com efeito, pode-se então supor que $M$ seja gerado por um número finito de elementos homogêneos $x_i$ ($1\leq i\leq n$), e todo homomorfismo $u\in H$ se escreve de maneira única como $\sum_{k\in\mathbf{Z}}u_k$, onde, para cada $k$, $u_k(x_i)$ é igual à componente homogênea de grau $k+\deg(x_i)$ de $u(x_i)$ ($1\leq i\leq n$), o que implica $u_k=0$ salvo para um número finito de índices; por definição, $u_k\in H_k$, de onde resulta a conclusão.
+
+Os elementos de grau $0$ de $\operatorname{Hom}_S(M,N)$ são chamados \emph{homomorfismos de $S$-módulos graduados}.
+É claro que $S_mH_n\subset H_{m+n}$, logo os $H_n$ definem sobre $\operatorname{Hom}_S(M,N)$ uma estrutura de $S$-módulo graduado.
+
+Resulta imediatamente dessas definições que
+\[
+  \label{II.2.1.2.1-fr}
+  M(m)\otimes_S N(n)=(M\otimes_S N)(m+n),
+  \tag{2.1.2.1}
+\]
+\[
+  \label{II.2.1.2.2-fr}
+  \operatorname{Hom}_S(M(m),N(n))
+  =(\operatorname{Hom}_S(M,N))(n-m)
+  \tag{2.1.2.2}
+\]
+para dois $S$-módulos graduados $M$ e $N$.
+\oldpage[II]{21}
+Sejam $S$ e $S'$ dois anéis graduados; um homomorfismo de \emph{anéis graduados} $\varphi:S\to S'$ é um homomorfismo de anéis tal que $\varphi(S_n)\subset S'_n$ para todo $n\in\mathbf{Z}$ (em outros termos, $\varphi$ deve ser um homomorfismo \emph{de grau $0$} de $\mathbf{Z}$-módulos graduados).
+O dado de tal homomorfismo define sobre $S'$ uma estrutura de $S$-módulo \emph{graduado}; munido dessa estrutura e de sua estrutura de anel graduado, diz-se que $S'$ é uma \emph{$S$-álgebra graduada}.
+
+Se $M$ é um $S$-módulo graduado, o produto tensorial $M\otimes_S S'$ de $S$-módulos \emph{graduados} fica munido naturalmente de uma estrutura de $S'$-módulo \emph{graduado}, sendo a graduação a definida acima.
+\end{env}
+
+\begin{lemma}[2.1.3]
+\label{II.2.1.3-fr}
+Seja $S$ um anel graduado em graus positivos.
+Para que um subconjunto $E$ de $S_+$ formado por elementos homogêneos gere $S_+$ como $S$-módulo, é necessário e suficiente que $E$ gere $S$ como $S_0$-álgebra.
+\end{lemma}
+
+\begin{proof}
+A condição é evidentemente suficiente; mostremos que é necessária.
+Seja $E_n$ (resp. $E^n$) o conjunto dos elementos de $E$ de grau igual a $n$ (resp. de grau $\leq n$); bastará mostrar, por indução sobre $n>0$, que $S_n$ é o $S_0$-módulo gerado pelos elementos de grau $n$ que são produtos de elementos de $E^n$.
+Ora, isso é evidente para $n=1$ em virtude da hipótese; esta mostra, além disso, que
+$S_n=\sum_{p=0}^{n-1}S_pE_{n-p}$,
+e o raciocínio por indução é então imediato.
+\end{proof}
+
+\begin{corollary}[2.1.4]
+\label{II.2.1.4-fr}
+Para que $S_+$ seja um ideal de tipo finito, é necessário e suficiente que $S$ seja uma $S_0$-álgebra de tipo finito.
+\end{corollary}
+
+\begin{proof}
+Pode-se sempre supor que um sistema finito de geradores da $S_0$-álgebra $S$ (resp. do $S$-ideal $S_+$) seja formado por elementos homogêneos, substituindo cada um dos geradores considerados por suas componentes homogêneas.
+\end{proof}
+
+\begin{corollary}[2.1.5]
+\label{II.2.1.5-fr}
+Para que $S$ seja noetheriano, é necessário e suficiente que $S_0$ seja noetheriano e que $S$ seja uma $S_0$-álgebra de tipo finito.
+\end{corollary}
+
+\begin{proof}
+A condição é evidentemente suficiente; ela é necessária, pois $S_0$ é isomorfo a $S/S_+$ e $S_+$ deve ser um ideal de tipo finito \sref{II.2.1.4-fr}.
+\end{proof}
+
+\begin{lemma}[2.1.6]
+\label{II.2.1.6-fr}
+Seja $S$ um anel graduado em graus positivos que é uma $S_0$-álgebra de tipo finito.
+Seja $M$ um $S$-módulo graduado de tipo finito.
+Então:
+\begin{enumerate}
+  \item[{\rm(i)}] Os $M_n$ são $S_0$-módulos de tipo finito, e existe um inteiro $n_0$ tal que $M_n=0$ para $n\leq n_0$.
+  \item[{\rm(ii)}] Existem um inteiro $n_1$ e um inteiro $h>0$ tais que, para todo inteiro $n\geq n_1$, tem-se $M_{n+h}=S_hM_n$.
+  \item[{\rm(iii)}] Para todo par de inteiros $(d,k)$ tais que $d>0$ e $0\leq k\leq d-1$, $M^{(d,k)}$ é um $S^{(d)}$-módulo de tipo finito.
+  \item[{\rm(iv)}] Para todo inteiro $d>0$, $S^{(d)}$ é uma $S_0$-álgebra de tipo finito.
+  \item[{\rm(v)}] Existe um inteiro $h>0$ tal que $S_{mh}=(S_h)^m$ para todo $m>0$.
+  \item[{\rm(vi)}] Para todo inteiro $n>0$, existe um inteiro $m_0$ tal que $S_m\subset S_+^n$ para todo $m\geq m_0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Pode-se supor que $S$ seja gerado (como $S_0$-álgebra) por elementos homogêneos $f_i$, de graus $h_i$ ($1\leq i\leq r$), e que $M$ seja gerado (como $S$-módulo) por elementos homogêneos $x_j$ de graus $k_j$ ($1\leq j\leq s$).
+É claro que $M_n$ é formado por combinações
+\oldpage[II]{22}
+lineares, com coeficientes em $S_0$, de elementos $f_1^{\alpha_1}\ldots f_r^{\alpha_r}x_j$ tais que os $\alpha_i$ sejam inteiros $\geq 0$ que satisfaçam
+$k_j+\sum_i\alpha_i h_i=n$;
+para cada $j$, há apenas um número finito de sistemas $(\alpha_i)$ que satisfazem essa equação, pois os $h_i$ são $>0$, de onde resulta a primeira afirmação de~(i); a segunda é evidente.
+
+Por outro lado, seja $h$ o mínimo múltiplo comum dos $h_i$ e ponhamos $g_i=f_i^{h/h_i}$ ($1\leq i\leq r$), de modo que todos os $g_i$ sejam de grau $h$; sejam $z_\mu$ os elementos de $M$ da forma $f_1^{\alpha_1}\ldots f_r^{\alpha_r}x_j$, com $0\leq\alpha_i<h/h_i$ para $1\leq i\leq r$.
+Esses elementos são em número finito; seja $n_1$ o maior de seus graus.
+É claro que, para $n\geq n_1$, todo elemento de $M_{n+h}$ é combinação linear dos $z_\mu$ cujos coeficientes são monômios de grau $>0$ nos $g_i$; portanto, tem-se $M_{n+h}=S_hM_n$, o que estabelece~(ii).
+Da mesma maneira, vê-se (para todo $d>0$) que um elemento de $M^{(d,k)}$ é combinação linear, com coeficientes em $S_0$, de elementos da forma $g^df_1^{\alpha_1}\ldots f_r^{\alpha_r}x_j$, com $0\leq\alpha_i<d$, sendo $g$ um elemento homogêneo de $S$; daí resulta~(iii).
+(iv) resulta então de~(iii) e do Lema~\sref{II.2.1.3-fr}, tomando $M=S_+$, pois $(S_+)^{(d)}=(S^{(d)})_+$.
+A afirmação~(v) deduz-se de~(ii), tomando $M=S$.
+Por fim, para um $n$ dado, há apenas um número finito de sistemas $(\alpha_i)$ tais que $\alpha_i\geq 0$ e $\sum_i\alpha_i<n$; se $m_0$ é escolhido estritamente maior que o maior valor de $\sum_i\alpha_i h_i$ para esses sistemas, tem-se $S_m\subset S_+^n$ para $m>m_0$, o que prova~(vi).
+\end{proof}
+
+\begin{corollary}[2.1.7]
+\label{II.2.1.7-fr}
+Se $S$ é noetheriano, o mesmo vale para $S^{(d)}$ para todo inteiro $d>0$.
+\end{corollary}
+
+\begin{proof}
+Isso resulta de \sref{II.2.1.5-fr} e de \sref{II.2.1.6-fr}[iv].
+\end{proof}
+
+\begin{env}[2.1.8]
+\label{II.2.1.8-fr}
+Seja $\mathfrak{p}$ um ideal primo \emph{graduado} do anel graduado $S$; $\mathfrak{p}$ é, portanto, soma direta dos subgrupos $\mathfrak{p}_n=\mathfrak{p}\cap S_n$.
+Suponhamos que $\mathfrak{p}$ \emph{não contenha} $S_+$.
+Então, se $f\in S_+$ não pertence a $\mathfrak{p}$, a relação $f^nx\in\mathfrak{p}$ equivale a $x\in\mathfrak{p}$; em particular, se $f\in S_d$ ($d>0$), para todo $x\in S_{m-nd}$, a relação $f^nx\in\mathfrak{p}_m$ equivale a $x\in\mathfrak{p}_{m-nd}$.
+\end{env}
+
+\begin{proposition}[2.1.9]
+\label{II.2.1.9-fr}
+Seja $n_0$ um inteiro $>0$; para todo $n\geq n_0$, seja $\mathfrak{p}_n$ um subgrupo de $S_n$.
+Para que exista um ideal primo graduado $\mathfrak{p}$ de $S$ que não contenha $S_+$ e tal que $\mathfrak{p}\cap S_n=\mathfrak{p}_n$ para todo $n\geq n_0$, é necessário e suficiente que sejam verificadas as seguintes condições:
+\begin{enumerate}
+  \item[{\rm($1^\circ$)}] $S_m\mathfrak{p}_n\subset\mathfrak{p}_{m+n}$ para todo $m\geq 0$ e todo $n\geq n_0$.
+  \item[{\rm($2^\circ$)}] Para $m\geq n_0$, $n\geq n_0$, $f\in S_m$ e $g\in S_n$, a relação $fg\in\mathfrak{p}_{m+n}$ implica $f\in\mathfrak{p}_m$ ou $g\in\mathfrak{p}_n$.
+  \item[{\rm($3^\circ$)}] $\mathfrak{p}_n\neq S_n$ para pelo menos um $n\geq n_0$.
+\end{enumerate}
+Além disso, o ideal primo graduado $\mathfrak{p}$ é então único.
+\end{proposition}
+
+\begin{proof}
+É evidente que as condições $1^\circ$ e $2^\circ$ são necessárias.
+Além disso, se $\mathfrak{p}\not\supset S_+$, existe pelo menos um $k>0$ tal que $\mathfrak{p}\cap S_k\neq S_k$; se $f\in S_k$ não pertence a $\mathfrak{p}$, a relação $\mathfrak{p}\cap S_n=S_n$ implica $\mathfrak{p}\cap S_{n-mk}=S_{n-mk}$ segundo \sref{II.2.1.8-fr}.
+Portanto, se $\mathfrak{p}\cap S_n=S_n$ a partir de certo valor de $n$, ter-se-ia $\mathfrak{p}\supset S_+$, contrariamente à hipótese, o que prova que $3^\circ$ é necessária.
+Reciprocamente, suponhamos satisfeitas as condições $1^\circ$, $2^\circ$ e $3^\circ$.
+Observemos que, se, para um inteiro $d\geq n_0$, $f\in S_d$ não pertence a $\mathfrak{p}_d$, então, caso $\mathfrak{p}$ exista, $\mathfrak{p}_m$, para $m<n_0$, é necessariamente igual ao conjunto dos $x\in S_m$ tais que $f^rx\in\mathfrak{p}_{m+rd}$ salvo para um número finito de valores de $r$.
+Isso já prova que, se $\mathfrak{p}$ existe, é único.
+Resta mostrar que, se se definem os $\mathfrak{p}_m$ para $m<n_0$ pela condição precedente, $\mathfrak{p}=\sum_{n=0}^{\infty}\mathfrak{p}_n$ é um ideal primo.
+Observemos primeiro que, em virtude de $2^\circ$, para $m\geq n_0$, $\mathfrak{p}_m$ também é definido como o conjunto dos $x\in S_m$ tais que $f^rx\in\mathfrak{p}_{m+rd}$ salvo para um número finito de valores de $r$.
+Dito
+\oldpage[II]{23}
+isso, se $g\in S_m$ e $x\in\mathfrak{p}_n$, tem-se $f^rgx\in\mathfrak{p}_{m+n+rd}$ salvo para um número finito de valores de $r$, logo $gx\in\mathfrak{p}_{m+n}$, o que prova que $\mathfrak{p}$ é um ideal de $S$.
+Para estabelecer que esse ideal é primo, em outros termos, que o anel $S/\mathfrak{p}$, graduado pelos subgrupos $S_n/\mathfrak{p}_n$, é um anel íntegro, basta (considerando as componentes de maior grau de dois elementos de $S/\mathfrak{p}$) provar que, se $x\in S_m$ e $y\in S_n$ são tais que $x\notin\mathfrak{p}_m$ e $y\notin\mathfrak{p}_n$, então $xy\notin\mathfrak{p}_{m+n}$.
+Caso contrário, para $r$ suficientemente grande, ter-se-ia $f^{2r}xy\in\mathfrak{p}_{m+n+2rd}$; mas $f^ry\notin\mathfrak{p}_{n+rd}$ para todo $r>0$.
+Resulta então de $2^\circ$ que, salvo para um número finito de valores de $r$, tem-se $f^rx\in\mathfrak{p}_{m+rd}$, e concluir-se-ia que $x\in\mathfrak{p}_m$, contrariamente à hipótese.
+\end{proof}
+
+\begin{env}[2.1.10]
+\label{II.2.1.10-fr}
+Diz-se que uma parte $\mathfrak{J}$ de $S_+$ é um \emph{ideal de $S_+$} se é um ideal de $S$, e que $\mathfrak{J}$ é um \emph{ideal primo graduado de $S_+$} se é a interseção de $S_+$ com um ideal primo graduado de $S$ \emph{que não contém $S_+$} (esse ideal primo é, aliás, único segundo \sref{II.2.1.9-fr}).
+Se $\mathfrak{J}$ é um ideal de $S_+$, o \emph{radical de $\mathfrak{J}$ em $S_+$} é o conjunto dos elementos de $S_+$ que têm alguma potência pertencente a $\mathfrak{J}$, isto é, o conjunto
+$\mathfrak{r}_+(\mathfrak{J})=\mathfrak{r}(\mathfrak{J})\cap S_+$;
+em particular, o radical de $0$ em $S_+$ é também chamado \emph{nilradical} de $S_+$ e denotado por $\mathfrak{N}_+$: é, portanto, o conjunto dos elementos nilpotentes de $S_+$.
+Se $\mathfrak{J}$ é um ideal \emph{graduado} de $S_+$, seu radical $\mathfrak{r}_+(\mathfrak{J})$ é um ideal \emph{graduado}: passando ao anel quociente $S/\mathfrak{J}$, pode-se reduzir ao caso $\mathfrak{J}=0$, e tudo se reduz a ver que, se $x=x_h+x_{h+1}+\ldots+x_k$ é nilpotente, o mesmo vale para os $x_i\in S_i$ ($1\leq h\leq i\leq k$).
+Pode-se supor $x_k\neq 0$, e a componente de maior grau de $x^n$ é então $x_k^n$; logo $x_k$ é nilpotente, e raciocina-se em seguida por indução sobre $k$.
+Diz-se que o anel graduado $S$ é \emph{essencialmente reduzido} se $\mathfrak{N}_+=0$, em outros termos, se $S_+$ não contém elementos nilpotentes $\neq 0$.
+\end{env}
+
+\begin{env}[2.1.11]
+\label{II.2.1.11-fr}
+Observa-se que, se, no anel graduado $S$, um elemento $x$ é divisor de $0$, o mesmo vale para sua componente de maior grau.
+Diz-se que um anel $S$ é \emph{essencialmente íntegro} se o anel $S_+$ (\emph{sem elemento unidade}) não contém divisor de $0$ e é $\neq 0$; basta, para isso, que um elemento homogêneo $\neq 0$ em $S_+$ não seja divisor de $0$ nesse anel.
+É claro que, se $\mathfrak{p}$ é um ideal primo graduado de $S_+$, $S/\mathfrak{p}$ é essencialmente íntegro.
+
+Seja $S$ um anel graduado essencialmente íntegro, e seja $x_0\in S_0$; se existe então \emph{um} elemento homogêneo $f\neq 0$ de $S_+$ tal que $x_0f=0$, tem-se $x_0S_+=0$, pois $(x_0g)f=(x_0f)g=0$ para todo $g\in S_+$, e a hipótese implica, portanto, $x_0g=0$.
+Para que $S$ seja íntegro, é necessário e suficiente que $S_0$ seja íntegro e que o anulador de $S_+$ em $S_0$ se reduza a $0$.
+\end{env}
+
+\subsection{Anéis de frações de um anel graduado}
+\label{subsection:II.2.2-fr}
+
+\begin{env}[2.2.1]
+\label{II.2.2.1-fr}
+Seja $S$ um anel graduado em graus positivos, e seja $f$ um elemento \emph{homogêneo} de $S$, de grau $d>0$; então o anel de frações $S'=S_f$ é graduado, tomando como $S'_n$ o conjunto dos $x/f^k$, onde $x\in S_{n+kd}$ e $k\geq 0$ (observa-se aqui que $n$ pode assumir valores negativos arbitrários); denotaremos o subanel $S'_0=(S_f)_0$ de $S'$ formado pelos elementos \emph{de grau $0$} pela notação $S_{(f)}$.
+
+Se $f\in S_d$, os monômios $(f/1)^h$ em $S_f$ ($h$ inteiro positivo ou negativo) formam uma \emph{família linearmente independente} sobre o anel $S_{(f)}$, e o conjunto de suas combinações lineares não é outro senão
+\oldpage[II]{24}
+o anel $(S^{(d)})_f$, que é, portanto, \emph{isomorfo a $S_{(f)}[T,T^{-1}]=S_{(f)}\otimes_{\mathbf{Z}}\mathbf{Z}[T,T^{-1}]$} (onde $T$ é uma indeterminada).
+Com efeito, se se tem uma relação
+$\sum_{h=-a}^{b}z_h(f/1)^h=0$
+com $z_h=x_h/f^m$, onde todos os $x_h$ pertencem a $S_{md}$, essa relação equivale, por definição, à existência de um $k>-a$ tal que
+$\sum_{h=-a}^{b}f^{h+k}x_h=0$,
+e como os graus dos termos dessa soma são distintos, tem-se $f^{h+k}x_h=0$ para todo $h$, de onde $z_h=0$ para todo $h$.
+
+Se $M$ é um $S$-módulo graduado, $M'=M_f$ é um $S_f$-módulo graduado, sendo $M'_n$ o conjunto dos $z/f^k$ com $z\in M_{n+kd}$ ($k\geq 0$); denota-se por $M_{(f)}$ o conjunto dos elementos homogêneos de grau $0$ de $M'$.
+É imediato que $M_{(f)}$ é um $S_{(f)}$-módulo e que se tem
+$(M^{(d)})_f=M_{(f)}\otimes_{S_{(f)}}(S^{(d)})_f$.
+\end{env}
+
+\begin{lemma}[2.2.2]
+\label{II.2.2.2-fr}
+Sejam $d$ e $e$ dois inteiros $>0$, $f\in S_d$ e $g\in S_e$.
+Existe um isomorfismo canônico de anéis
+\[
+  S_{(fg)}\xrightarrow{\sim}(S_{(f)})_{g^d/f^e}~;
+\]
+se se identificam canonicamente esses dois anéis, existe um isomorfismo canônico de módulos
+\[
+  M_{(fg)}\xrightarrow{\sim}(M_{(f)})_{g^d/f^e}.
+\]
+\end{lemma}
+
+\begin{proof}
+Com efeito, $fg$ divide $f^e g^d$, e este último elemento divide $(fg)^{de}$; logo os anéis graduados $S_{fg}$ e $S_{f^e g^d}$ se identificam canonicamente.
+Por outro lado, $S_{f^e g^d}$ também se identifica com $(S_{f^e})_{g^d/1}$ \sref[0]{0.1.4.6-fr}; e, como $f^e/1$ é invertível em $S_{f^e}$, $S_{f^e g^d}$ também se identifica com $(S_{f^e})_{g^d/f^e}$.
+Ora, o elemento $g^d/f^e$ é de grau $0$ em $S_{f^e}$; conclui-se imediatamente que o subanel de $(S_{f^e})_{g^d/f^e}$ formado pelos elementos de grau $0$ é $(S_{(f^e)})_{g^d/f^e}$ e, como se tem evidentemente $S_{(f^e)}=S_{(f)}$, isso demonstra a primeira parte do lema; a segunda estabelece-se da mesma maneira.
+\end{proof}
+
+\begin{env}[2.2.3]
+\label{II.2.2.3-fr}
+Sob as hipóteses de \sref{II.2.2.2-fr}, é claro que o homomorfismo canônico $S_f\to S_{fg}$ \sref[0]{0.1.4.1-fr}, que transforma $x/f^k$ em $g^k x/(fg)^k$, é de grau $0$ e, portanto, fornece por restrição um \emph{homomorfismo canônico $S_{(f)}\to S_{(fg)}$}, tal que o diagrama
+\[
+  \xymatrix{
+    & S_{(f)}\ar[dl]\ar[dr]\\
+    S_{(fg)}\ar[rr]^-{\sim} && (S_{(f)})_{g^d/f^e}
+  }
+\]
+é comutativo.
+Define-se da mesma maneira um homomorfismo canônico $M_{(f)}\to M_{(fg)}$.
+\end{env}
+
+\begin{lemma}[2.2.4]
+\label{II.2.2.4-fr}
+Se $f$ e $g$ são dois elementos homogêneos de $S_+$, o anel $S_{(fg)}$ é gerado pela reunião das imagens canônicas de $S_{(f)}$ e $S_{(g)}$.
+\end{lemma}
+
+\begin{proof}
+Em virtude de \sref{II.2.2.2-fr}, basta ver que
+$1/(g^d/f^e)=f^{d+e}/(fg)^d$
+pertence à imagem canônica de $S_{(g)}$ em $S_{(fg)}$, o que é evidente por definição.
+\end{proof}
+
+\begin{proposition}[2.2.5]
+\label{II.2.2.5-fr}
+Seja $d$ um inteiro $>0$ e seja $f\in S_d$.
+Então existe um isomorfismo canônico de anéis
+$S_{(f)}\xrightarrow{\sim}S^{(d)}/(f-1)S^{(d)}$;
+se se identificam esses dois anéis por esse isomorfismo, existe um isomorfismo canônico de módulos
+$M_{(f)}\xrightarrow{\sim}M^{(d)}/(f-1)M^{(d)}$.
+\end{proposition}
+
+\begin{proof}
+O primeiro desses isomorfismos define-se fazendo corresponder a $x/f^n$, onde $x\in S_{nd}$, o elemento $\overline{x}$, classe de $x$ módulo $(f-1)S^{(d)}$; essa aplicação está bem definida, pois se tem a congruência
+$f^h x\equiv x$ (mod.~$(f-1)S^{(d)}$) para todo $x\in S^{(d)}$; portanto, se $f^h x=0$ para algum $h>0$,
+\oldpage[II]{25}
+tem-se $\overline{x}=0$.
+Por outro lado, se $x\in S_{nd}$ é tal que $x=(f-1)y$, com
+$y=y_{hd}+y_{(h+1)d}+\ldots+y_{kd}$, onde $y_{jd}\in S_{jd}$ e $y_{hd}\neq 0$, tem-se necessariamente $h=n$ e $x=-y_{hd}$, assim como as relações $y_{(j+1)d}=fy_{jd}$ para $h\leq j\leq k-1$ e $fy_{kd}=0$, o que dá finalmente $f^{k-n}x=0$.
+A toda classe $\overline{x}$ mod. $(f-1)S^{(d)}$ de um elemento $x\in S_{nd}$ pode-se, portanto, fazer corresponder o elemento $x/f^n$ de $S_{(f)}$, pois a observação precedente mostra que essa aplicação está bem definida.
+É imediato que as duas aplicações assim definidas são homomorfismos de anéis, inversos um do outro.
+Procede-se exatamente da mesma maneira para $M$.
+\end{proof}
+
+\begin{corollary}[2.2.6]
+\label{II.2.2.6-fr}
+Se $S$ é noetheriano, o mesmo vale para $S_{(f)}$ para todo $f$ homogêneo de grau $>0$.
+\end{corollary}
+
+\begin{proof}
+Isso decorre imediatamente de \sref{II.2.1.7-fr} e \sref{II.2.2.5-fr}.
+\end{proof}
+
+\begin{env}[2.2.7]
+\label{II.2.2.7-fr}
+Seja $T$ um subconjunto multiplicativo de $S_+$ formado por elementos \emph{homogêneos}; então $T_0=T\cup\{1\}$ é um subconjunto multiplicativo de $S$.
+Como os elementos de $T_0$ são homogêneos, o anel $T_0^{-1}S$ continua graduado de maneira evidente; denota-se por $S_{(T)}$ o subanel de $T_0^{-1}S$ formado pelos elementos de grau $0$, isto é, pelos elementos da forma $x/h$, onde $h\in T$ e $x$ é homogêneo de grau igual ao de $h$.
+Sabe-se por \sref[0]{0.1.4.5-fr} que $T_0^{-1}S$ se identifica canonicamente com o limite indutivo dos anéis $S_f$, onde $f$ percorre $T$ (relativamente aos homomorfismos canônicos $S_f\to S_{fg}$); como essa identificação respeita os graus, ela identifica $S_{(T)}$ com o \emph{limite indutivo} dos $S_{(f)}$ para $f\in T$.
+Para todo $S$-módulo graduado $M$, define-se do mesmo modo o módulo $M_{(T)}$ (sobre o anel $S_{(T)}$), formado pelos elementos de grau $0$ de $T_0^{-1}M$, e vê-se que esse módulo é o limite indutivo dos $M_{(f)}$ para $f\in T$.
+
+Se $\mathfrak{p}$ é um ideal primo graduado de $S_+$, denotam-se respectivamente por $S_{(\mathfrak{p})}$ e $M_{(\mathfrak{p})}$ o anel $S_{(T)}$ e o módulo $M_{(T)}$, onde $T$ é o conjunto dos elementos \emph{homogêneos} de $S_+$ que não pertencem a $\mathfrak{p}$.
+\end{env}
+
+\subsection{Espectro primo homogêneo de um anel graduado}
+\label{subsection:II.2.3-fr}
+
+\begin{env}[2.3.1]
+\label{II.2.3.1-fr}
+Dado um anel $S$ graduado em graus positivos, chama-se \emph{espectro primo homogêneo} de $S$, e denota-se por $\operatorname{Proj}(S)$, o conjunto dos ideais primos graduados de $S_+$ \sref{II.2.1.10-fr}, ou, o que é equivalente, o conjunto dos ideais primos graduados de $S$ \emph{que não contêm} $S_+$; definiremos uma estrutura de \emph{esquema} cujo conjunto subjacente é $\operatorname{Proj}(S)$.
+\end{env}
+
+\begin{env}[2.3.2]
+\label{II.2.3.2-fr}
+Para todo subconjunto $E$ de $S$, seja $V_+(E)$ o conjunto dos ideais primos graduados de $S$ que contêm $E$ e não contêm $S_+$; trata-se, portanto, do subconjunto $V(E)\cap\operatorname{Proj}(S)$ de $\operatorname{Spec}(S)$.
+De \sref[I]{I.1.1.2-fr} deduz-se:
+\[
+  \label{II.2.3.2.1-fr}
+  V_+(0)=\operatorname{Proj}(S),\quad
+  V_+(S)=V_+(S_+)=\varnothing
+  \tag{2.3.2.1}
+\]
+\[
+  \label{II.2.3.2.2-fr}
+  V_+\left(\bigcup_\lambda E_\lambda\right)
+  =\bigcap_\lambda V_+(E_\lambda)
+  \tag{2.3.2.2}
+\]
+\[
+  \label{II.2.3.2.3-fr}
+  V_+(EE')=V_+(E)\cup V_+(E').
+  \tag{2.3.2.3}
+\]
+
+Não se altera $V_+(E)$ substituindo $E$ pelo ideal graduado gerado por $E$; além disso, se $\mathfrak{J}$ é um ideal graduado de $S$, tem-se
+\[
+  \label{II.2.3.2.4-fr}
+  V_+(\mathfrak{J})
+  =V_+\left(\bigcup_{q\geq n}(\mathfrak{J}\cap S_q)\right)
+  \tag{2.3.2.4}
+\]
+\oldpage[II]{26}
+para todo $n>0$.
+Com efeito, se $\mathfrak{p}\in\operatorname{Proj}(S)$ contém os elementos homogêneos de $\mathfrak{J}$ de grau $\geq n$, como, por hipótese, existe um elemento homogêneo $f\in S_d$ não contido em $\mathfrak{p}$, então, para todo $m\geq 0$ e todo $x\in S_m\cap\mathfrak{J}$, tem-se $f^r x\in\mathfrak{J}\cap S_{m+rd}$ salvo para um número finito de valores de $r$, portanto, $f^r x\in\mathfrak{p}\cap S_{m+rd}$, o que implica $x\in\mathfrak{p}\cap S_m$ \sref{II.2.1.9-fr}.
+
+Por fim, para todo ideal graduado $\mathfrak{J}$ de $S$, tem-se
+\[
+  \label{II.2.3.2.5-fr}
+  V_+(\mathfrak{J})=V_+(\mathfrak{r}_+(\mathfrak{J})).
+  \tag{2.3.2.5}
+\]
+\end{env}
+
+\begin{env}[2.3.3]
+\label{II.2.3.3-fr}
+Por definição, os $V_+(E)$ são os subconjuntos fechados de $X=\operatorname{Proj}(S)$ para a topologia induzida pela topologia espectral de $\operatorname{Spec}(S)$, que também se chama de \emph{topologia espectral} em $X$.
+Para todo $f\in S$, põe-se
+\[
+  \label{II.2.3.3.1-fr}
+  D_+(f)=D(f)\cap\operatorname{Proj}(S)
+  =\operatorname{Proj}(S)\setmin V_+(f)
+  \tag{2.3.3.1}
+\]
+e, por conseguinte, para quaisquer dois elementos $f$, $g$ de $S$ \sref[I]{I.1.1.9.1-fr},
+\[
+  \label{II.2.3.3.2-fr}
+  D_+(fg)=D_+(f)\cap D_+(g).
+  \tag{2.3.3.2}
+\]
+\end{env}
+
+\begin{proposition}[2.3.4]
+\label{II.2.3.4-fr}
+Quando $f$ percorre o conjunto dos elementos homogêneos de $S_+$, os $D_+(f)$ formam uma base da topologia de $X=\operatorname{Proj}(S)$.
+\end{proposition}
+
+\begin{proof}
+Com efeito, decorre de \sref{II.2.3.2.2-fr} e \sref{II.2.3.2.4-fr} que todo subconjunto fechado de $X$ é interseção de conjuntos da forma $V_+(f)$, onde $f$ é homogêneo de grau $>0$.
+\end{proof}
+
+\begin{env}[2.3.5]
+\label{II.2.3.5-fr}
+Seja $f$ um elemento \emph{homogêneo} de $S_+$, de grau $d>0$.
+Para todo ideal primo graduado $\mathfrak{p}$ de $S$ que não contém $f$, sabe-se que o conjunto dos $x/f^n$, onde $x\in\mathfrak{p}$ e $n\geq 0$, é um ideal primo do anel de frações $S_f$ \sref[0]{0.1.2.6-fr}; sua interseção com $S_{(f)}$ é, portanto, um ideal primo desse anel, que denotaremos por $\psi_f(\mathfrak{p})$: é o conjunto dos $x/f^n$ para $n\geq 0$ e $x\in\mathfrak{p}\cap S_{nd}$.
+Define-se assim uma aplicação
+\[
+  \psi_f:D_+(f)\longrightarrow\operatorname{Spec}(S_{(f)})~;
+\]
+Além disso, se $g\in S_e$ é um segundo elemento homogêneo de $S_+$, tem-se um diagrama comutativo
+\[
+  \label{II.2.3.5.1-fr}
+  \xymatrix{
+    D_+(f)\ar[r]^{\psi_f}
+    & \operatorname{Spec}(S_{(f)})\\
+    D_+(fg)\ar[u]\ar[r]_{\psi_{fg}}
+    & \operatorname{Spec}(S_{(fg)})\ar[u]
+  }
+  \tag{2.3.5.1}
+\]
+onde a seta vertical da esquerda é a inclusão, e a da direita é a aplicação ${}^a\omega_{fg,f}$ deduzida do homomorfismo canônico $\omega=\omega_{fg,f}:S_{(f)}\to S_{(fg)}$ \sref[I]{I.1.2.1-fr}.
+Com efeito, se $x/f^n\in\omega^{-1}(\psi_{fg}(\mathfrak{p}))$, com $fg\notin\mathfrak{p}$, então, por definição, $g^n x/(fg)^n\in\psi_{fg}(\mathfrak{p})$, logo $g^n x\in\mathfrak{p}$ e, portanto, $x\in\mathfrak{p}$; a recíproca é evidente.
+\end{env}
+
+\begin{proposition}[2.3.6]
+\label{II.2.3.6-fr}
+A aplicação $\psi_f$ é um homeomorfismo de $D_+(f)$ sobre $\operatorname{Spec}(S_{(f)})$.
+\end{proposition}
+
+\begin{proof}
+Em primeiro lugar, $\psi_f$ é contínua; com efeito, se $h\in S_{nd}$, então $h/f^n\in\psi_f(\mathfrak{p})$ se e somente se $h\in\mathfrak{p}$, e, portanto, $\psi_f^{-1}(D(h/f^n))=D_+(hf)$; nossa afirmação decorre então de \sref{II.2.3.3.2-fr}.
+Além disso, os $D_+(hf)$, onde $h$ percorre os conjuntos $S_{nd}$, formam uma base da topologia de $D_+(f)$, em virtude de \sref{II.2.3.4-fr} e \sref{II.2.3.3.2-fr}.
+O
+\oldpage[II]{27}
+precedente demonstra, portanto, levando em conta o axioma $(T_0)$, válido em $D_+(f)$ e em $\operatorname{Spec}(S_{(f)})$, que $\psi_f$ é injetiva e que a aplicação inversa $\psi_f(D_+(f))\longrightarrow D_+(f)$ é contínua.
+Por fim, para ver que $\psi_f$ é sobrejetiva, observa-se que, se $\mathfrak{q}_0$ é um ideal primo de $S_{(f)}$ e, para todo $n>0$, denota-se por $\mathfrak{p}_n$ o conjunto dos $x\in S_n$ tais que $x^d/f^n\in\mathfrak{q}_0$, então os $\mathfrak{p}_n$ verificam as condições de \sref{II.2.1.9-fr}.
+Com efeito, se $x\in S_n$, $y\in S_n$ são tais que $x^d/f^n\in\mathfrak{q}_0$ e $y^d/f^n\in\mathfrak{q}_0$, tem-se $(x+y)^{2d}/f^{2n}\in\mathfrak{q}_0$, de onde $(x+y)^d/f^n\in\mathfrak{q}_0$, pois $\mathfrak{q}_0$ é primo.
+Isso demonstra que os $\mathfrak{p}_n$ são subgrupos dos $S_n$, e a verificação das demais condições de \sref{II.2.1.9-fr} é imediata, levando em conta que $\mathfrak{q}_0$ é primo.
+Se $\mathfrak{p}$ é o ideal primo graduado de $S$ assim definido, tem-se de fato $\psi_f(\mathfrak{p})=\mathfrak{q}_0$, pois, para $x\in S_{nd}$, as relações $x/f^n\in\mathfrak{q}_0$ e $x^d/f^{nd}\in\mathfrak{q}_0$ são equivalentes, visto que $\mathfrak{q}_0$ é primo.
+\end{proof}
+
+\begin{corollary}[2.3.7]
+\label{II.2.3.7-fr}
+Para que $D_+(f)=\varnothing$, é necessário e suficiente que $f$ seja nilpotente.
+\end{corollary}
+
+\begin{proof}
+Com efeito, para que $\operatorname{Spec}(S_{(f)})=\varnothing$, é necessário e suficiente que $S_{(f)}=0$, ou ainda que $1=0$ em $S_f$, o que significa, por definição, que $f$ é nilpotente.
+\end{proof}
+
+\begin{corollary}[2.3.8]
+\label{II.2.3.8-fr}
+Seja $E$ um subconjunto de $S_+$.
+As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\rm(a)] $V_+(E)=X=\operatorname{Proj}(S)$.
+  \item[\rm(b)] Todo elemento de $E$ é nilpotente.
+  \item[\rm(c)] As componentes homogêneas de todo elemento de $E$ são nilpotentes.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+É claro que \textit{(c)} implica \textit{(b)}, e que \textit{(b)} implica \textit{(a)}.
+Se $\mathfrak{J}$ é o ideal graduado de $S$ gerado por $E$, a condição \textit{(a)} equivale a $V_+(\mathfrak{J})=X$; \emph{a fortiori}, \textit{(a)} implica que todo elemento homogêneo $f\in\mathfrak{J}$ é tal que $V_+(f)=X$, logo $f$ é nilpotente em virtude de \sref{II.2.3.7-fr}.
+\end{proof}
+
+\begin{corollary}[2.3.9]
+\label{II.2.3.9-fr}
+Se $\mathfrak{J}$ é um ideal graduado de $S_+$, então $\mathfrak{r}_+(\mathfrak{J})$ é a interseção dos ideais primos graduados de $S_+$ que contêm $\mathfrak{J}$.
+\end{corollary}
+
+\begin{proof}
+Considerando o anel graduado $S/\mathfrak{J}$, pode-se reduzir ao caso em que $\mathfrak{J}=0$.
+É preciso provar que, se $f\in S_+$ não é nilpotente, existe um ideal primo graduado de $S$ que não contém $f$; ora, pelo menos uma das componentes homogêneas de $f$ não é nilpotente e, portanto, pode-se supor $f$ homogêneo.
+A afirmação decorre então de \sref{II.2.3.7-fr}.
+\end{proof}
+
+\begin{env}[2.3.10]
+\label{II.2.3.10-fr}
+Para todo subconjunto $Y$ de $X=\operatorname{Proj}(S)$, seja $\mathfrak{j}_+(Y)$ o conjunto dos $f\in S_+$ tais que $Y\subset V_+(f)$; isso equivale a dizer que $\mathfrak{j}_+(Y)=\mathfrak{j}(Y)\cap S_+$.
+Assim, $\mathfrak{j}_+(Y)$ é um ideal de $S_+$ igual ao seu radical em $S_+$.
+\end{env}
+
+\begin{proposition}[2.3.11]
+\label{II.2.3.11-fr}
+\begin{enumerate}
+  \item[\rm(i)] Para todo subconjunto $E$ de $S_+$, $\mathfrak{j}_+(V_+(E))$ é o radical em $S_+$ do ideal graduado de $S_+$ gerado por $E$.
+  \item[\rm(ii)] Para todo subconjunto $Y$ de $X$, $V_+(\mathfrak{j}_+(Y))=\overline{Y}$, fecho de $Y$ em $X$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\medskip\noindent
+\begin{enumerate}
+  \item[\rm(i)] Se $\mathfrak{J}$ é o ideal graduado de $S_+$ gerado por $E$, tem-se $V_+(E)=V_+(\mathfrak{J})$, e a afirmação decorre então de \sref{II.2.3.9-fr}.
+  \item[\rm(ii)] Como $V_+(\mathfrak{J})=\bigcap_{f\in\mathfrak{J}}V_+(f)$, a relação $Y\subset V_+(\mathfrak{J})$ implica $Y\subset V_+(f)$ para todo $f\in\mathfrak{J}$ e, por conseguinte, $\mathfrak{j}_+(Y)\supset\mathfrak{J}$, de onde $V_+(\mathfrak{j}_+(Y))\subset V_+(\mathfrak{J})$; isso demonstra (ii) pela definição dos subconjuntos fechados.
+\end{enumerate}
+\end{proof}
+
+\begin{corollary}[2.3.12]
+\label{II.2.3.12-fr}
+Os subconjuntos fechados $Y$ de $X=\operatorname{Proj}(S)$ e os ideais graduados de $S_+$ iguais ao seu radical em $S_+$ correspondem-se bijetivamente pelas aplicações que invertem inclusões $Y\to\mathfrak{j}_+(Y)$ e $\mathfrak{J}\to
+V_+(\mathfrak{J})$; à união $Y_1\cup Y_2$ de dois subconjuntos fechados de $X$ corresponde
+\oldpage[II]{28}
+$\mathfrak{j}_+(Y_1)\cap\mathfrak{j}_+(Y_2)$, e à interseção de uma família arbitrária $(Y_\lambda)$ de subconjuntos fechados corresponde o radical em $S_+$ da soma dos $\mathfrak{j}_+(Y_\lambda)$.
+\end{corollary}
+
+\begin{corollary}[2.3.13]
+\label{II.2.3.13-fr}
+Seja $\mathfrak{J}$ um ideal graduado de $S_+$.
+Para que $V_+(\mathfrak{J})=\varnothing$, é necessário e suficiente que todo elemento de $S_+$ tenha uma potência em $\mathfrak{J}$.
+\end{corollary}
+
+Este último corolário também se exprime por uma das formas equivalentes seguintes:
+
+\begin{corollary}[2.3.14]
+\label{II.2.3.14-fr}
+Seja $(f_\alpha)$ uma família de elementos homogêneos de $S_+$.
+Para que os $D_+(f_\alpha)$ formem uma cobertura de $X=\operatorname{Proj}(S)$, é necessário e suficiente que todo elemento de $S_+$ tenha uma potência no ideal gerado pelos $f_\alpha$.
+\end{corollary}
+
+\begin{corollary}[2.3.15]
+\label{II.2.3.15-fr}
+Sejam $(f_\alpha)$ uma família de elementos homogêneos de $S_+$ e $f$ um elemento de $S_+$.
+As relações seguintes são equivalentes:
+\begin{enumerate}
+  \item[\rm(a)] $D_+(f)\subset\bigcup_\alpha D_+(f_\alpha)$;
+  \item[\rm(b)] $V_+(f)\supset\bigcap_\alpha V_+(f_\alpha)$;
+  \item[\rm(c)] uma potência de $f$ pertence ao ideal gerado pelos $f_\alpha$.
+\end{enumerate}
+\end{corollary}
+
+\begin{corollary}[2.3.16]
+\label{II.2.3.16-fr}
+Para que $X=\operatorname{Proj}(S)$ seja vazio, é necessário e suficiente que todo elemento de $S_+$ seja nilpotente.
+\end{corollary}
+
+\begin{corollary}[2.3.17]
+\label{II.2.3.17-fr}
+Na correspondência bijetiva descrita em \sref{II.2.3.12-fr}, aos subconjuntos fechados irredutíveis de $X$ correspondem os ideais graduados \emph{primos} de $S_+$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, se $Y=Y_1\cup Y_2$, onde $Y_1$ e $Y_2$ são fechados e distintos de $Y$, tem-se
+\[
+  \mathfrak{j}_+(Y)
+  =\mathfrak{j}_+(Y_1)\cap\mathfrak{j}_+(Y_2)
+\]
+os ideais $\mathfrak{j}_+(Y_1)$ e $\mathfrak{j}_+(Y_2)$ sendo distintos de $\mathfrak{j}_+(Y)$; portanto, $\mathfrak{j}_+(Y)$ não é primo.
+Reciprocamente, se $\mathfrak{J}$ é um ideal graduado não primo de $S_+$, existem dois elementos $f$, $g$ de $S_+$ tais que $f\notin\mathfrak{J}$, $g\notin\mathfrak{J}$ e $fg\in\mathfrak{J}$.
+Então $V_+(f)\not\supset V_+(\mathfrak{J})$ e $V_+(g)\not\supset V_+(\mathfrak{J})$, mas $V_+(\mathfrak{J})\subset V_+(f)\cup V_+(g)$ por \sref{II.2.3.2.3-fr}; conclui-se que $V_+(\mathfrak{J})$ é a união dos subconjuntos fechados $V_+(f)\cap V_+(\mathfrak{J})$ e $V_+(g)\cap V_+(\mathfrak{J})$, que são distintos de $V_+(\mathfrak{J})$.
+\end{proof}
+
+\subsection{A estrutura de esquema em $\operatorname{Proj}(S)$}
+\label{subsection:II.2.4-fr}
+
+\begin{env}[2.4.1]
+\label{II.2.4.1-fr}
+Sejam $f$, $g$ dois elementos homogêneos de $S_+$; consideremos os esquemas afins $Y_f=\operatorname{Spec}(S_{(f)})$, $Y_g=\operatorname{Spec}(S_{(g)})$ e $Y_{fg}=\operatorname{Spec}(S_{(fg)})$.
+Em virtude de \sref{II.2.2.2-fr}, o morfismo $w_{fg,f}=({}^a\omega_{fg,f},\widetilde{\omega}_{fg,f})$ de $Y_{fg}$ em $Y_f$, correspondente ao homomorfismo canônico $\omega_{fg,f}:S_{(f)}\to S_{(fg)}$, é uma \emph{imersão aberta} \sref[I]{I.1.3.6-fr}.
+Por meio do homeomorfismo inverso de $\psi_f:D_+(f)\to Y_f$ \sref{II.2.3.6-fr}, pode-se transportar para $D_+(f)$ a estrutura de esquema afim de $Y_f$; em virtude da comutatividade do diagrama \sref{II.2.3.5.1-fr}, o esquema afim $D_+(fg)$ identifica-se assim com o esquema induzido no subconjunto aberto $D_+(fg)$ do espaço subjacente ao esquema afim $D_+(f)$.
+Fica claro então, levando em conta \sref{II.2.3.4-fr}, que $X=\operatorname{Proj}(S)$ é munido de uma única estrutura de \emph{pré-esquema}, cuja restrição a cada $D_+(f)$ é o esquema afim que acaba de ser definido.
+Além disso:
+\end{env}
+
+\begin{proposition}[2.4.2]
+\label{II.2.4.2-fr}
+O pré-esquema $\operatorname{Proj}(S)$ é um esquema.
+\end{proposition}
+
+\begin{proof}
+Basta \sref[I]{I.5.5.6-fr} demonstrar que, quaisquer que sejam $f$, $g$ homogêneos em $S_+$, $D_+(f)\cap D_+(g)=D_+(fg)$ é afim e seu anel é gerado pelas imagens canônicas dos anéis de $D_+(f)$ e $D_+(g)$; o primeiro ponto é evidente por definição, e o segundo decorre de \sref{II.2.2.4-fr}.
+\end{proof}
+\oldpage[II]{29}
+Quando se falar do espectro primo homogêneo $\operatorname{Proj}(S)$ como um \emph{esquema}, tratar-se-á sempre da estrutura que acaba de ser definida.
+
+\begin{example}[2.4.3]
+\label{II.2.4.3-fr}
+Tomemos $S=K[T_1,T_2]$, sendo $K$ um corpo, $T_1$, $T_2$ duas indeterminadas, e sendo $S$ graduado pelo grau total.
+Decorre de \sref{II.2.3.14-fr} que $\operatorname{Proj}(S)$ é a união de $D_+(T_1)$ e $D_+(T_2)$; vê-se imediatamente que esses esquemas afins são canonicamente isomorfos a $K[T]$, e que $\operatorname{Proj}(S)$ se obtém pela colagem desses dois esquemas afins descrita em \sref[I]{I.2.3.2-fr} (cf. \sref{II.7.4.14-fr}).
+\end{example}
+
+\begin{proposition}[2.4.4]
+\label{II.2.4.4-fr}
+Seja $S$ um anel graduado em graus positivos, e seja $X$ o esquema $\operatorname{Proj}(S)$.
+\begin{enumerate}
+  \item[\rm(i)] Se $\mathfrak{N}_+$ é o nilradical de $S_+$ \sref{II.2.1.10-fr}, então o esquema $X_{\mathrm{red}}$ é canonicamente isomorfo a $\operatorname{Proj}(S/\mathfrak{N}_+)$; em particular, se $S$ é essencialmente reduzido, $\operatorname{Proj}(S)$ é reduzido.
+  \item[\rm(ii)] Suponhamos $S$ essencialmente reduzido. Então, para que $X$ seja íntegro, é necessário e suficiente que $S$ seja essencialmente íntegro.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\medskip\noindent
+\begin{enumerate}
+  \item[\rm(i)] Seja $\overline{S}$ o anel graduado $S/\mathfrak{N}_+$, e denotemos por $x\to\overline{x}$ o homomorfismo canônico $S\to\overline{S}$, de grau $0$.
+  Para todo $f\in S_d$ ($d>0$), o homomorfismo canônico $S_f\to\overline{S}'$ \sref[0]{0.1.5.1-fr} é sobrejetivo e de grau $0$ e, portanto, por restrição, dá um homomorfismo sobrejetivo $S_{(f)}\to\overline{S}_{(\overline{f})}$.
+  Se se supõe $f\notin\mathfrak{N}_+$, verifica-se imediatamente que $\overline{S}_{(\overline{f})}$ é reduzido e que o núcleo do homomorfismo precedente é o nilradical de $S_{(f)}$, isto é,
+  $\overline{S}_{(\overline{f})}=(S_{(f)})_{\mathrm{red}}$.
+  A esse homomorfismo corresponde, portanto, uma imersão fechada $D_+(\overline{f})\to D_+(f)$ que identifica $D_+(\overline{f})$ com $(D_+(f))_{\mathrm{red}}$ \sref[I]{I.5.1.2-fr} e que é, em particular, um homeomorfismo dos espaços subjacentes a esses dois esquemas afins.
+  Além disso, se $g\notin\mathfrak{N}_+$ é um segundo elemento homogêneo de $S_+$, o diagrama
+  \[
+      \xymatrix{
+        S_{(f)}\ar[r]\ar[d]
+        & \overline{S}_{(\overline{f})}\ar[d]\\
+        S_{(fg)}\ar[r]
+        & \overline{S}_{(\overline{f}\overline{g})}
+      }
+    \]
+  é comutativo.
+  Como, além disso, os $D_+(f)$, para $f$ homogêneo de grau $>0$ e $f\notin\mathfrak{N}_+$, formam uma cobertura de $X=\operatorname{Proj}(S)$ \sref{II.2.3.7-fr}, vê-se que os morfismos $D_+(\overline{f})\to D_+(f)$ são as restrições de uma imersão fechada $\operatorname{Proj}(\overline{S})\to\operatorname{Proj}(S)$ que é um homeomorfismo dos espaços subjacentes; daí a conclusão \sref[I]{I.5.1.2-fr}.
+  \item[\rm(ii)] Suponhamos que $S$ seja essencialmente íntegro, isto é, que $(0)$ seja um ideal primo graduado de $S_+$ distinto de $S_+$; então $X$ é reduzido em virtude de (i) e irredutível em virtude de \sref{II.2.3.17-fr}.
+  Reciprocamente, suponhamos que $S$ seja essencialmente reduzido e $X$ íntegro; então, para $f\neq0$ homogêneo em $S_+$, tem-se $D_+(f)\neq\varnothing$ \sref{II.2.3.7-fr}.
+  A hipótese de que $X$ é irredutível implica que $D_+(f)\cap D_+(g)\neq\varnothing$ para $f$, $g$ homogêneos e $\neq0$ em $S_+$; portanto, $fg\neq0$ em virtude de \sref{II.2.3.3.2-fr}, e conclui-se que $S_+$ não tem divisores de zero, de onde resulta a primeira afirmação.
+\end{enumerate}
+\end{proof}
+
+\begin{env}[2.4.5]
+\label{II.2.4.5-fr}
+Dado um anel comutativo $A$, recordemos que se diz que um anel graduado $S$ é uma \emph{$A$-álgebra graduada} se é munido de uma estrutura de $A$-álgebra tal que cada um de seus subgrupos $S_n$ seja um $A$-módulo; para isso, basta, aliás, que $S_0$ seja
+\oldpage[II]{30}
+uma $A$-álgebra; dito de outro modo, define-se em $S$ uma estrutura de $A$-álgebra graduada definindo uma estrutura de $A$-álgebra em $S_0$ e pondo, para $\alpha\in A$, $x\in S_n$, $\alpha.x=(\alpha.1)x$.
+\end{env}
+
+\begin{proposition}[2.4.6]
+\label{II.2.4.6-fr}
+Suponhamos que $S$ seja uma $A$-álgebra graduada.
+Então, em $X=\operatorname{Proj}(S)$, o feixe estrutural $\mathcal{O}_X$ é um feixe de $A$-álgebras (considerando-se $A$ como feixe constante em $X$); dito de outro modo, $X$ é um esquema sobre $\operatorname{Spec}(A)$.
+\end{proposition}
+
+\begin{proof}
+Basta observar que, para todo $f$ homogêneo em $S_+$, $S_{(f)}$ é uma álgebra sobre $A$, e que o diagrama
+\[
+  \xymatrix{
+    S_{(f)}\ar[rr] && S_{(fg)}\\
+    & A\ar[ul]\ar[ur] &
+  }
+\]
+é comutativo para $f$, $g$ homogêneos em $S_+$.
+\end{proof}
+
+\begin{proposition}[2.4.7]
+\label{II.2.4.7-fr}
+Seja $S$ um anel graduado em graus positivos.
+\begin{enumerate}
+  \item[\rm(i)] Para todo inteiro $d>0$, existe um isomorfismo canônico do esquema $\operatorname{Proj}(S)$ sobre o esquema $\operatorname{Proj}(S^{(d)})$.
+  \item[\rm(ii)] Seja $S'$ o anel graduado tal que $S'_0=\mathbf{Z}$ e $S'_n=S_n$ (considerado como $\mathbf{Z}$-módulo) para $n>0$. Existe um isomorfismo canônico do esquema $\operatorname{Proj}(S)$ sobre o esquema $\operatorname{Proj}(S')$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\medskip\noindent
+\begin{enumerate}
+  \item[\rm(i)] Mostremos primeiro que a aplicação $\mathfrak{p}\to\mathfrak{p}\cap S^{(d)}$ é uma bijeção do conjunto $\operatorname{Proj}(S)$ sobre o conjunto $\operatorname{Proj}(S^{(d)})$.
+  Com efeito, suponhamos dado um ideal primo graduado $\mathfrak{p}'\in\operatorname{Proj}(S^{(d)})$ e ponhamos $\mathfrak{p}_{nd}=\mathfrak{p}'\cap S_{nd}$ ($n\geq0$).
+  Para todo $n>0$ que não seja múltiplo de $d$, definamos $\mathfrak{p}_n$ como o conjunto dos $x\in S_n$ tais que $x^d\in\mathfrak{p}_{nd}$.
+  Se $x\in\mathfrak{p}_n$, $y\in\mathfrak{p}_n$, tem-se $(x+y)^{2d}\in\mathfrak{p}_{2nd}$ e, portanto, $(x+y)^d\in\mathfrak{p}_{nd}$, pois $\mathfrak{p}'$ é primo.
+  É imediato que os $\mathfrak{p}_n$ assim definidos para todo $n\geq0$ satisfazem as condições de \sref{II.2.1.9-fr}; existe, portanto, um único ideal primo $\mathfrak{p}\in\operatorname{Proj}(S)$ tal que $\mathfrak{p}\cap S^{(d)}=\mathfrak{p}'$.
+  Como, para todo $f$ homogêneo em $S_+$, se tem $V_+(f)=V_+(f^d)$ \sref{II.2.3.2.3-fr}, vê-se que a bijeção precedente é um \emph{homeomorfismo} de espaços topológicos.
+  Finalmente, com as mesmas notações, $S_{(f)}$ e $S_{(f^d)}$ identificam-se canonicamente \sref{II.2.2.2-fr}; logo, $\operatorname{Proj}(S)$ e $\operatorname{Proj}(S^{(d)})$ identificam-se canonicamente como \emph{esquemas}.
+  \item[\rm(ii)] Se, a cada $\mathfrak{p}\in\operatorname{Proj}(S)$, se associar o único ideal primo $\mathfrak{p}'\in\operatorname{Proj}(S')$ tal que $\mathfrak{p}'\cap S_n=\mathfrak{p}\cap S_n$ para todo $n>0$ \sref{II.2.1.9-fr}, é claro que se define um homeomorfismo canônico $\operatorname{Proj}(S)\xrightarrow{\sim}\operatorname{Proj}(S')$ dos espaços subjacentes, pois $V_+(f)$ é o mesmo conjunto para $S$ e $S'$ quando $f$ é um elemento homogêneo de $S_+$.
+  Como, além disso, $S_{(f)}=S'_{(f)}$, $\operatorname{Proj}(S)$ e $\operatorname{Proj}(S')$ identificam-se como \emph{esquemas}.
+\end{enumerate}
+\end{proof}
+
+\begin{corollary}[2.4.8]
+\label{II.2.4.8-fr}
+Se $S$ é uma $A$-álgebra graduada e $S'_A$ é a $A$-álgebra graduada tal que $(S'_A)_0=A$ e $(S'_A)_n=S_n$ para $n>0$, existe um isomorfismo canônico de $\operatorname{Proj}(S)$ sobre $\operatorname{Proj}(S'_A)$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, esses dois esquemas são canonicamente isomorfos a $\operatorname{Proj}(S')$, com as notações de \sref{II.2.4.7-fr}[(ii)].
+\end{proof}
+
+\subsection{O feixe associado a um módulo graduado}
+\label{subsection:II.2.5-fr}
+
+\begin{env}[2.5.1]
+\label{II.2.5.1-fr}
+Seja $M$ um $S$-módulo \emph{graduado}.
+Para todo $f$ homogêneo em $S_+$, $M_{(f)}$ é um $S_{(f)}$-módulo e, portanto, corresponde-lhe um feixe quase-coerente associado $(M_{(f)})\supertilde$ no esquema afim $\operatorname{Spec}(S_{(f)})$, identificado com $D_+(f)$ \sref[I]{I.1.3.4-fr}.
+\end{env}
+\oldpage[II]{31}
+\begin{proposition}[2.5.2]
+\label{II.2.5.2-fr}
+Existe em $X=\operatorname{Proj}(S)$ um único $\mathcal{O}_X$-módulo quase-coerente $\widetilde{M}$ tal que, para todo $f$ homogêneo em $S_+$, se tenha $\Gamma(D_+(f),\widetilde{M})=M_{(f)}$, sendo o homomorfismo de restrição $\Gamma(D_+(f),\widetilde{M})\to
+\Gamma(D_+(fg),\widetilde{M})$, para $f$, $g$ homogêneos em $S_+$, o homomorfismo canônico $M_{(f)}\to M_{(fg)}$ \sref{II.2.2.3-fr}.
+\end{proposition}
+
+\begin{proof}
+Suponhamos $f\in S_d$ e $g\in S_e$.
+Como $D_+(fg)$ se identifica com o espectro primo de $(S_{(f)})_{g^d/f^e}$ em virtude de \sref{II.2.2.2-fr}, a restrição a $D_+(fg)$ do feixe $(M_{(f)})\supertilde$ em $D_+(f)$ identifica-se canonicamente com o feixe associado ao módulo $(M_{(f)})_{g^d/f^e}$ \sref[I]{I.1.3.6-fr} e, portanto, também com $(M_{(fg)})\supertilde$ \sref{II.2.2.2-fr}.
+Conclui-se daí que existe um isomorfismo canônico
+\[
+  \theta_{g,f}:(M_{(f)})\supertilde|D_+(fg)
+  \xrightarrow{\sim}(M_{(g)})\supertilde|D_+(fg)
+\]
+tal que, se $h$ é um terceiro elemento homogêneo de $S_+$, tem-se $\theta_{f,h}=\theta_{f,g}\circ\theta_{g,h}$ em $D_+(fgh)$.
+Por conseguinte \sref[0]{0.3.3.1-fr}, existe em $X$ um $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$ e, para cada $f$ homogêneo em $S_+$, um isomorfismo $\eta_f$ de $\mathcal{F}|D_+(f)$ sobre $(M_{(f)})\supertilde$ tal que $\theta_{g,f}=\eta_g\circ\eta_f^{-1}$.
+Se se considerar então o feixe $\mathcal{G}$ associado ao pré-feixe (na base da topologia de $X$ formada pelos $D_+(f)$) definido por $D_+(f)\to M_{(f)}$, tomando como homomorfismos de restrição os homomorfismos canônicos $M_{(f)}\to M_{(fg)}$, o que precede prova que $\mathcal{F}$ e $\mathcal{G}$ são isomorfos (levando em conta \sref[I]{I.1.3.7-fr}); o feixe $\mathcal{G}$ será denotado por $\widetilde{M}$ e satisfaz de fato as condições do enunciado.
+Tem-se, em particular, $\widetilde{S}=\mathcal{O}_X$.
+\end{proof}
+
+\begin{definition}[2.5.3]
+\label{II.2.5.3-fr}
+Diz-se que o $\mathcal{O}_X$-módulo quase-coerente $\widetilde{M}$ definido em \sref{II.2.5.2-fr} é associado ao $S$-módulo graduado $M$.
+\end{definition}
+
+Recordemos que os $S$-módulos graduados formam uma categoria quando se restringem os homomorfismos de módulos graduados aos homomorfismos \emph{de grau $0$}.
+Com essa convenção:
+
+\begin{proposition}[2.5.4]
+\label{II.2.5.4-fr}
+O funtor $\widetilde{M}$ em $M$ é um funtor covariante aditivo exato da categoria dos $S$-módulos graduados para a dos $\mathcal{O}_X$-módulos quase-coerentes, e comuta com os limites indutivos e as somas diretas.
+\end{proposition}
+
+\begin{proof}
+Com efeito, como essas propriedades são locais, basta verificá-las nos feixes da forma $\widetilde{M}|D_+(f)=(M_{(f)})\supertilde$.
+Ora, o funtor $M_f$ em $M$, o funtor $N_0$ em $N$ (na categoria dos $S_f$-módulos graduados) e o funtor $\widetilde{P}$ em $P$ (na categoria dos $S_{(f)}$-módulos) têm, todos os três, as propriedades de exatidão e de comutação com os limites indutivos e as somas diretas \sref[I]{I.1.3.5-fr} e \sref[I]{I.1.3.9-fr}; daí a proposição.
+\end{proof}
+
+Denota-se por $\widetilde{u}$ o homomorfismo $\widetilde{M}\to\widetilde{N}$ correspondente a um homomorfismo de grau $0$, $u:M\to N$.
+Deduz-se imediatamente de \sref{II.2.5.4-fr} que os resultados de \sref[I]{I.1.3.9-fr} e \sref[I]{I.1.3.10-fr} continuam válidos para os $S$-módulos graduados e os homomorfismos de grau $0$ (com o sentido dado aqui a $\widetilde{M}$), pois as demonstrações são puramente formais.
+
+\begin{proposition}[2.5.5]
+\label{II.2.5.5-fr}
+Para todo $\mathfrak{p}\in X=\operatorname{Proj}(S)$, tem-se $\widetilde{M}_{\mathfrak{p}}=M_{(\mathfrak{p})}$.
+\end{proposition}
+
+\begin{proof}
+Por definição, $\widetilde{M}_{\mathfrak{p}}=
+\varinjlim\Gamma(D_+(f),\widetilde{M})$, onde $f$ percorre o conjunto dos elementos homogêneos de $S_+$ tais que $f\notin\mathfrak{p}$.
+Como $\Gamma(D_+(f),\widetilde{M})=M_{(f)}$, a proposição decorre da definição de $M_{(\mathfrak{p})}$ \sref{II.2.2.7-fr}.
+\end{proof}
+\oldpage[II]{32}
+Em particular, o \emph{anel local} $(\mathcal{O}_X)_\mathfrak{p}$ não é outro senão o anel $S_{(\mathfrak{p})}$, conjunto das frações $x/f$, em que $f$ é homogêneo em $S_+$ e não pertence a $\mathfrak{p}$, e $x$ é homogêneo do mesmo grau que $f$.
+
+Mais particularmente, se $S$ é \emph{essencialmente íntegro}, de modo que $\operatorname{Proj}(S)=X$ é \emph{íntegro} \sref{II.2.4.4-fr}, e se $\xi=(0)$ é o ponto genérico de $X$, o \emph{corpo das funções racionais} $R(X)=\mathcal{O}_\xi$ é o corpo formado pelos elementos $fg^{-1}$, em que $f$ e $g$ são homogêneos do mesmo grau em $S_+$ e $g\neq0$.
+
+\begin{proposition}[2.5.6]
+\label{II.2.5.6-fr}
+Se, para todo $z\in M$ e todo $f$ homogêneo em $S_+$, existe uma potência de $f$ que anula $z$, então $\widetilde{M}=0$.
+Essa condição suficiente é também necessária quando a $S_0$-álgebra $S$ é gerada pelo conjunto $S_1$ dos elementos homogêneos de grau $1$.
+\end{proposition}
+
+\begin{proof}
+A condição $\widetilde{M}=0$ equivale a $M_{(f)}=0$ para todo $f$ homogêneo em $S_+$.
+Por outro lado, se $f\in S_d$, dizer que $M_{(f)}=0$ significa que, para todo $z\in M$ homogêneo e de grau múltiplo de $d$, há uma potência $f^n$ tal que $f^nz=0$.
+Se $M_{(f)}=0$ para todo $f\in S_1$, a condição do enunciado é, portanto, satisfeita para todo $f\in S_1$; ela é \emph{a fortiori} satisfeita para todo $f$ homogêneo em $S_+$ quando $S_1$ gera $S$, pois todo elemento homogêneo de $S_+$ é então combinação linear de produtos de elementos de $S_1$.
+\end{proof}
+
+\begin{proposition}[2.5.7]
+\label{II.2.5.7-fr}
+Sejam $d$ um inteiro $>0$ e $f\in S_d$.
+Então, para todo $n\in\mathbf{Z}$, o $(\mathcal{O}_X|D_+(f))$-módulo $(S(nd))\supertilde|D_+(f)$ é canonicamente isomorfo a $\mathcal{O}_X|D_+(f)$.
+\end{proposition}
+
+\begin{proof}
+Com efeito, a multiplicação pelo elemento invertível $(f/1)^n$ de $S_f$ é uma bijeção de $S_{(f)}=(S_f)_0$ sobre
+$(S_f)_{nd}=(S_f(nd))_0=(S(nd)_f)_0=S(nd)_{(f)}$;
+dito de outro modo, os $S_{(f)}$-módulos $S_{(f)}$ e $S(nd)_{(f)}$ são canonicamente isomorfos; daí a proposição.
+\end{proof}
+
+\begin{corollary}[2.5.8]
+\label{II.2.5.8-fr}
+No subconjunto aberto $U=\bigcup_{f\in S_d}D_+(f)$, a restrição do $\mathcal{O}_X$-módulo $(S(nd))\supertilde$ é um $(\mathcal{O}_X|U)$-módulo invertível \sref[0]{0.5.4.1-fr}.
+\end{corollary}
+
+\begin{corollary}[2.5.9]
+\label{II.2.5.9-fr}
+Se o ideal $S_+$ de $S$ é gerado pelo conjunto $S_1$ dos elementos homogêneos de grau $1$, os $\mathcal{O}_X$-módulos $(S(n))\supertilde$ são invertíveis para todo $n\in\mathbf{Z}$.
+\end{corollary}
+
+\begin{proof}
+Basta observar que $X=\bigcup_{f\in S_1}D_+(f)$ em virtude da hipótese \sref{II.2.3.14-fr}, e aplicar \sref{II.2.5.8-fr} com $U=X$.
+\end{proof}
+
+\begin{env}[2.5.10]
+\label{II.2.5.10-fr}
+Poremos, em todo o restante deste parágrafo,
+\[
+\label{II.2.5.10.1-fr}
+  \mathcal{O}_X(n)=(S(n))\supertilde
+\tag{2.5.10.1}
+\]
+para todo $n\in\mathbf{Z}$ e, para todo subconjunto aberto $U$ de $X$ e todo $(\mathcal{O}_X|U)$-módulo $\mathcal{F}$,
+\[
+\label{II.2.5.10.2-fr}
+  \mathcal{F}(n)=
+  \mathcal{F}\otimes_{\mathcal{O}_X|U}(\mathcal{O}_X(n)|U)
+\tag{2.5.10.2}
+\]
+para todo $n\in\mathbf{Z}$.
+Se o ideal $S_+$ é gerado por $S_1$, o funtor $\mathcal{F}(n)$ é \emph{exato} em $\mathcal{F}$ para todo $n\in\mathbf{Z}$, pois $\mathcal{O}_X(n)$ é então um $\mathcal{O}_X$-módulo \emph{invertível}.
+\end{env}
+
+\begin{env}[2.5.11]
+\label{II.2.5.11-fr}
+Sejam $M$ e $N$ dois $S$-módulos graduados.
+Para todo $f\in S_d$ ($d>0$), define-se um homomorfismo canônico funtorial de $S_{(f)}$-módulos
+\[
+\label{II.2.5.11.1-fr}
+  \lambda_f:M_{(f)}\otimes_{S_{(f)}}N_{(f)}
+  \longrightarrow(M\otimes_S N)_{(f)}
+\tag{2.5.11.1}
+\]
+\oldpage[II]{33}
+compondo o homomorfismo $M_{(f)}\otimes_{S_{(f)}}N_{(f)}\to M_f\otimes_{S_f}N_f$ (proveniente das injeções $M_{(f)}\to M_f$, $N_{(f)}\to N_f$ e $S_{(f)}\to S_f$) com o isomorfismo canônico $M_f\otimes_{S_f}N_f\xrightarrow{\sim}(M\otimes_S N)_f$ \sref[0]{0.1.3.4-fr}, e observando que, pela definição do produto tensorial de dois módulos graduados, este último isomorfismo conserva os graus.
+Para $x\in M_{md}$ e $y\in N_{nd}$ ($m\geq0$, $n\geq0$), tem-se, portanto,
+\[
+  \lambda_f((x/f^m)\otimes(y/f^n))=(x\otimes y)/f^{m+n}.
+\]
+
+Decorre imediatamente dessa definição que, se $g\in S_e$ ($e>0$), o diagrama
+\[
+  \xymatrix{
+    M_{(f)}\otimes_{S_{(f)}}N_{(f)}\ar[r]^{\lambda_f}\ar[d]
+    & (M\otimes_S N)_{(f)}\ar[d]\\
+    M_{(fg)}\otimes_{S_{(fg)}}N_{(fg)}\ar[r]_{\lambda_{fg}}
+    & (M\otimes_S N)_{(fg)}
+  }
+\]
+(em que a seta vertical da direita é o homomorfismo canônico e a da esquerda provém dos homomorfismos canônicos) é comutativo.
+Os homomorfismos $\lambda$ induzem, portanto, um homomorfismo canônico funtorial de $\mathcal{O}_X$-módulos
+\[
+\label{II.2.5.11.2-fr}
+  \lambda:\widetilde{M}\otimes_{\mathcal{O}_X}\widetilde{N}
+  \longrightarrow(M\otimes_S N)\supertilde.
+\tag{2.5.11.2}
+\]
+
+Consideremos, em particular, dois ideais graduados $\mathfrak{J}$, $\mathfrak{K}$ de $S$.
+Como $\widetilde{\mathfrak{J}}$ e $\widetilde{\mathfrak{K}}$ são feixes de ideais de $\mathcal{O}_X$, tem-se um homomorfismo canônico $\widetilde{\mathfrak{J}}\otimes_{\mathcal{O}_X}
+\widetilde{\mathfrak{K}}\to\mathcal{O}_X$; o diagrama
+\[
+\label{II.2.5.11.3-fr}
+  \xymatrix{
+    \widetilde{\mathfrak{J}}\otimes_{\mathcal{O}_X}
+    \widetilde{\mathfrak{K}}\ar[rr]^\lambda\ar[dr]
+    && (\mathfrak{J}\otimes_S\mathfrak{K})\supertilde\ar[dl]\\
+    & \mathcal{O}_X &
+  }
+\tag{2.5.11.3}
+\]
+é então comutativo.
+Com efeito, fica-se reduzido a verificá-lo em cada subconjunto aberto $D_+(f)$ (para $f$ homogêneo em $S_+$), e isso decorre imediatamente da definição \sref{II.2.5.11.1-fr} de $\lambda_f$ e de \sref[I]{I.1.3.13-fr}.
+
+Observemos, por fim, que, se $M$, $N$, $P$ são três $S$-módulos graduados, o diagrama
+\[
+\label{II.2.5.11.4-fr}
+  \xymatrix{
+    \widetilde{M}\otimes_{\mathcal{O}_X}\widetilde{N}
+    \otimes_{\mathcal{O}_X}\widetilde{P}
+    \ar[r]^{\lambda\otimes1}\ar[d]_{1\otimes\lambda}
+    & (M\otimes_S N)\supertilde\otimes_{\mathcal{O}_X}\widetilde{P}
+    \ar[d]^\lambda\\
+    \widetilde{M}\otimes_{\mathcal{O}_X}(N\otimes_S P)\supertilde
+    \ar[r]_\lambda
+    & (M\otimes_S N\otimes_S P)\supertilde
+  }
+\tag{2.5.11.4}
+\]
+\oldpage[II]{34}
+é comutativo.
+Basta novamente verificá-lo em cada $D_+(f)$, e isso decorre imediatamente das definições e de \sref[I]{I.1.3.13-fr}.
+\end{env}
+
+\begin{env}[2.5.12]
+\label{II.2.5.12-fr}
+Sob as hipóteses de \sref{II.2.5.11-fr}, define-se um homomorfismo canônico funtorial de $S_{(f)}$-módulos
+\[
+\label{II.2.5.12.1-fr}
+  \mu_f:\bigl(\operatorname{Hom}_S(M,N)\bigr)_{(f)}
+  \longrightarrow
+  \operatorname{Hom}_{S_{(f)}}(M_{(f)},N_{(f)})
+\tag{2.5.12.1}
+\]
+fazendo corresponder a $u/f^n$, em que $u$ é um homomorfismo de grau $nd$, o homomorfismo $M_{(f)}\to N_{(f)}$ que transforma $x/f^m$ ($x\in M_{md}$) em $u(x)/f^{m+n}$.
+Para $g\in S_e$ ($e>0$), tem-se ainda um diagrama comutativo:
+\[
+  \xymatrix{
+    \bigl(\operatorname{Hom}_S(M,N)\bigr)_{(f)}
+    \ar[r]^{\mu_f}\ar[d]
+    & \operatorname{Hom}_{S_{(f)}}(M_{(f)},N_{(f)})\ar[d]\\
+    \bigl(\operatorname{Hom}_S(M,N)\bigr)_{(fg)}
+    \ar[r]_{\mu_{fg}}
+    & \operatorname{Hom}_{S_{(fg)}}(M_{(fg)},N_{(fg)})
+  }
+\]
+(em que a seta da esquerda é o homomorfismo canônico e a da direita provém dos homomorfismos canônicos).
+Conclui-se ainda (levando em conta \sref[I]{I.1.3.8-fr}) que os $\mu_f$ definem um homomorfismo canônico funtorial de $\mathcal{O}_X$-módulos
+\[
+\label{II.2.5.12.2-fr}
+  \mu:(\operatorname{Hom}_S(M,N))\supertilde
+  \longrightarrow
+  \mathcal{H}om_{\mathcal{O}_X}(\widetilde{M},\widetilde{N}).
+\tag{2.5.12.2}
+\]
+\end{env}
+
+\begin{proposition}[2.5.13]
+\label{II.2.5.13-fr}
+Suponhamos que o ideal $S_+$ seja gerado por $S_1$.
+Então, o homomorfismo $\lambda$ \sref{II.2.5.11.2-fr} é um isomorfismo; o mesmo vale para o homomorfismo $\mu$ \sref{II.2.5.12.2-fr} quando o $S$-módulo graduado $M$ admite uma apresentação finita \sref{II.2.1.1-fr}.
+\end{proposition}
+
+\begin{proof}
+Como $X$ é reunião dos $D_+(f)$ para $f\in S_1$ \sref{II.2.3.14-fr}, fica-se reduzido a provar que $\lambda_f$ e $\mu_f$ são isomorfismos, sob as hipóteses consideradas, quando $f$ é homogêneo e \emph{de grau $1$}.
+Ora, define-se então uma aplicação $\mathbf{Z}$-bilinear $M_m\times N_n\longrightarrow M_{(f)}\otimes_{S_{(f)}}N_{(f)}$ fazendo corresponder a $(x,y)$ o elemento $(x/f^m)\otimes(y/f^n)$ (quando $m<0$, escrevemos $x/f^m$ para $f^{-m}x/1$).
+Essas aplicações definem uma aplicação $\mathbf{Z}$-linear $M\otimes_{\mathbf{Z}}N\longrightarrow M_{(f)}\otimes_{S_{(f)}}N_{(f)}$ e, se $s\in S_q$, essa aplicação transforma $(sx)\otimes y$ em
+$(s/f^q)\bigl((x/f^m)\otimes(y/f^n)\bigr)$
+para $x\in M_m$ e $y\in N_n$.
+Obtém-se, portanto, um di-homomorfismo de módulos
+$\gamma_f:M\otimes_S N\longrightarrow M_{(f)}\otimes_{S_{(f)}}N_{(f)}$,
+relativo ao homomorfismo canônico $S\to S_{(f)}$ que transforma $s\in S_q$ em $s/f^q$.
+Suponhamos, além disso, que, para um elemento $\sum_i(x_i\otimes y_i)$ de $M\otimes_S N$, em que $x_i$, $y_i$ são homogêneos de graus respectivos $m_i$, $n_i$, se tenha
+$f^r\sum_i(x_i\otimes y_i)=0$, dito de outro modo, $\sum_i(f^rx_i\otimes y_i)=0$.
+Deduz-se então de \sref[0]{0.1.3.4-fr} que
+$\sum_i(f^rx_i/f^{m_i+r})\otimes(y_i/f^{n_i})=0$,
+isto é, $\gamma_f(\sum_i(x_i\otimes y_i))=0$.
+Por conseguinte, $\gamma_f$ fatora-se em
+$M\otimes_S N\longrightarrow(M\otimes_S N)_f\xrightarrow{\gamma'_f}M_{(f)}\otimes_{S_{(f)}}N_{(f)}$;
+se $\lambda'_f$ é a restrição de $\gamma'$
+\oldpage[II]{35}
+a $(M\otimes_S N)_{(f)}$, verifica-se imediatamente que $\lambda_f$ e $\lambda'_f$ são $S_{(f)}$-homomorfismos recíprocos, de onde resulta a primeira parte da proposição.
+
+Para demonstrar a segunda parte, suponhamos que $M$ seja o conúcleo de um homomorfismo $P\to Q$ de $S$-módulos graduados, sendo $P$ e $Q$ somas diretas de um número finito de módulos da forma $S(n)$.
+Usando a exatidão à esquerda de $\operatorname{Hom}_S(L,N)$ em $L$ e a exatidão de $M_{(f)}$ em $M$, fica-se reduzido imediatamente a provar que $\mu_f$ é um isomorfismo quando $M=S(n)$.
+Ora, para todo $z$ homogêneo em $N$, seja $u_z$ o homomorfismo de $S(n)$ em $N$ tal que $u_z(1)=z$; vê-se imediatamente que $\eta:z\to u_z$ é um isomorfismo de grau $0$ de $N(-n)$ sobre $\operatorname{Hom}_S(S(n),N)$.
+Corresponde-lhe um isomorfismo
+\[
+  \eta_f:\bigl(N(-n)\bigr)_{(f)}
+  \longrightarrow
+  \bigl(\operatorname{Hom}_S(S(n),N)\bigr)_{(f)}.
+\]
+
+Por outro lado, seja $\eta'_f$ o isomorfismo $N_{(f)}\to\operatorname{Hom}_{S_{(f)}}(S(n)_{(f)},N_{(f)})$ que, a todo $z'\in N_{(f)}$, faz corresponder o homomorfismo $v_{z'}$ tal que
+$v_{z'}(s/f^k)=sz'/f^{n+k}$
+para $s\in S_{n+k}=(S(n))_k$.
+Constata-se facilmente que a aplicação composta
+\[
+  \bigl(N(-n)\bigr)_{(f)}
+  \xrightarrow{\eta_f}
+  \bigl(\operatorname{Hom}_S(S(n),N)\bigr)_{(f)}
+  \xrightarrow{\mu_f}
+  \operatorname{Hom}_{S_{(f)}}\bigl(S(n)_{(f)},N_{(f)}\bigr)
+  \xrightarrow{{\eta'_f}^{-1}}N_{(f)}
+\]
+é o isomorfismo $z/f^h\to z/f^{h-n}$ de $\bigl(N(-n)\bigr)_{(f)}$ sobre $N_{(f)}$; portanto, $\mu_f$ é um isomorfismo.
+\end{proof}
+
+Se o ideal $S_+$ é gerado por $S_1$, deduz-se de \sref{II.2.5.13-fr} que, para todo ideal graduado $\mathfrak{J}$ de $S$ e todo $S$-módulo graduado $M$, tem-se
+\[
+\label{II.2.5.13.1-fr}
+  \widetilde{\mathfrak{J}}.\widetilde{M}
+  =(\mathfrak{J}.M)\supertilde
+\tag{2.5.13.1}
+\]
+a menos de isomorfismo canônico; com efeito, isso resulta da comutatividade do diagrama
+\[
+  \xymatrix{
+    \widetilde{\mathfrak{J}}\otimes_{\mathcal{O}_X}\widetilde{M}
+    \ar[rr]^\lambda\ar[dr]
+    && (\mathfrak{J}\otimes_S M)\supertilde\ar[dl]\\
+    & \widetilde{M} &
+  }
+\]
+que se verifica como o de \sref{II.2.5.11.3-fr}.
+
+\begin{corollary}[2.5.14]
+\label{II.2.5.14-fr}
+Suponhamos que $S$ seja gerado por $S_1$.
+Quaisquer que sejam $m$, $n$ em $\mathbf{Z}$, tem-se então:
+\[
+\label{II.2.5.14.1-fr}
+  \mathcal{O}_X(m)\otimes_{\mathcal{O}_X}\mathcal{O}_X(n)
+  =\mathcal{O}_X(m+n)
+\tag{2.5.14.1}
+\]
+\[
+\label{II.2.5.14.2-fr}
+  \mathcal{O}_X(n)=\bigl(\mathcal{O}_X(1)\bigr)^{\otimes n}
+\tag{2.5.14.2}
+\]
+a menos de isomorfismos canônicos.
+\end{corollary}
+
+\begin{proof}
+A primeira fórmula resulta de \sref{II.2.5.13-fr} e da existência do isomorfismo canônico de grau $0$,
+$S(m)\otimes_S S(n)\xrightarrow{\sim}S(m+n)$,
+que faz corresponder ao elemento $1\otimes 1$ (onde o primeiro fator $1$ está em $(S(m))_{-m}$ e o segundo em $(S(n))_{-n}$) o elemento $1\in(S(m+n))_{-(m+n)}$.
+Basta então demonstrar a segunda fórmula para $n=-1$ e, em virtude de \sref{II.2.5.13-fr}, isso se reduz a ver que $\operatorname{Hom}_S(S(1),S)$ é canonicamente isomorfo a $S(-1)$, o que se verifica imediatamente remontando às definições \sref{II.2.1.2-fr} e lembrando que $S(1)$ é um $S$-módulo cíclico.
+\end{proof}
+\oldpage[II]{36}
+\begin{corollary}[2.5.15]
+\label{II.2.5.15-fr}
+Suponhamos que $S$ seja gerado por $S_1$.
+Então, para todo $S$-módulo graduado $M$ e todo $n\in\mathbf{Z}$, tem-se
+\[
+\label{II.2.5.15.1-fr}
+  (M(n))\supertilde=\widetilde{M}(n)
+\tag{2.5.15.1}
+\]
+a menos de isomorfismo canônico.
+\end{corollary}
+
+\begin{proof}
+Isso resulta das definições \sref{II.2.5.10.2-fr} e \sref{II.2.5.10.1-fr}, da Proposição~\sref{II.2.5.13-fr} e da existência de um isomorfismo canônico $M(n)\xrightarrow{\sim}M\otimes_S S(n)$ de grau $0$ que, a todo $z\in(M(n))_h=M_{n+h}$, faz corresponder
+$z\otimes1\in M_{n+h}\otimes(S(n))_{-n}\subset(M\otimes_S S(n))_h$.
+\end{proof}
+
+\begin{env}[2.5.16]
+\label{II.2.5.16-fr}
+Designemos por $S'$ o anel graduado tal que $S'_0=\mathbf{Z}$ e $S'_n=S_n$ para $n>0$.
+Então, se $f\in S_d$ ($d>0$), tem-se $(S(n))_{(f)}=(S'(n))_{(f)}$ para todo $n\in\mathbf{Z}$, pois um elemento de $(S'(n))_{(f)}$ é da forma $x/f^k$, com $x\in S'_{n+kd}$ ($k>0$), e sempre se pode tomar $k$ tal que $n+kd\neq0$.
+Como $X=\operatorname{Proj}(S)$ e $X'=\operatorname{Proj}(S')$ se identificam canonicamente \sref{II.2.4.7-fr}[(ii)], vê-se que, para todo $n\in\mathbf{Z}$, $\mathcal{O}_X(n)$ e $\mathcal{O}_{X'}(n)$ são imagens um do outro por essa identificação.
+
+Notemos, por outro lado, que, para todo $d>0$ e todo $n\in\mathbf{Z}$, tem-se
+\[
+  (S^{(d)}(n))_h=S_{(n+h)d}=(S(nd))_{hd}
+\]
+para $f\in S_d$; tem-se, portanto, $(S^{(d)}(n))_{(f)}=(S(nd))_{(f)}$.
+Sabe-se que os esquemas $X=\operatorname{Proj}(S)$ e $X^{(d)}=\operatorname{Proj}(S^{(d)})$ se identificam canonicamente \sref{II.2.4.7-fr}[(i)].
+O que precede mostra que, se a $S_0$-álgebra $S^{(d)}$ é gerada por $S_d$, então $\mathcal{O}_X(nd)$ e $\mathcal{O}_{X^{(d)}}(n)$ são imagens um do outro por essa identificação, para todo $n\in\mathbf{Z}$.
+\end{env}
+
+\begin{proposition}[2.5.17]
+\label{II.2.5.17-fr}
+Seja $d$ um inteiro $>0$, e seja $U=\bigcup_{f\in S_d}D_+(f)$.
+A restrição a $U$ do homomorfismo canônico
+$\mathcal{O}_X(nd)\otimes_{\mathcal{O}_X}\mathcal{O}_X(-nd)
+\to\mathcal{O}_X$
+é um isomorfismo para todo inteiro $n$.
+\end{proposition}
+
+\begin{proof}
+Em virtude de \sref{II.2.5.16-fr}, pode-se limitar ao caso em que $d=1$, e a conclusão resulta então da demonstração de \sref{II.2.5.13-fr}.
+\end{proof}
+
+\subsection{O $S$-módulo graduado associado a um feixe sobre $\operatorname{Proj}(S)$}
+\label{subsection:II.2.6-fr}
+
+\emph{Em toda esta seção, supõe-se que o ideal $S_+$ de $S$ é gerado pelo conjunto $S_1$ dos elementos homogêneos de grau $1$.}
+
+\begin{env}[2.6.1]
+\label{II.2.6.1-fr}
+O $\mathcal{O}_X$-módulo $\mathcal{O}_X(1)$ é então \emph{invertível} \sref{II.2.5.9-fr}; põe-se, para todo $\mathcal{O}_X$-módulo $\mathcal{F}$ \sref[0]{0.5.4.6-fr},
+\[
+\label{II.2.6.1.1-fr}
+  \Gamma_*(\mathcal{F})
+  =\Gamma_*(\mathcal{O}_X(1),\mathcal{F})
+  =\bigoplus_{n\in\mathbf{Z}}\Gamma(X,\mathcal{F}(n))
+\tag{2.6.1.1}
+\]
+tendo em conta \sref{II.2.5.14.2-fr}.
+Recordemos \sref[0]{0.5.4.6-fr} que $\Gamma_*(\mathcal{O}_X)$ é munido de uma estrutura de \emph{anel graduado}, e $\Gamma_*(\mathcal{F})$ de uma estrutura de $\Gamma_*(\mathcal{O}_X)$-\emph{módulo graduado}.
+
+Como $\mathcal{O}_X(n)$ é localmente livre, $\Gamma_*(\mathcal{F})$ é um funtor covariante aditivo \emph{exato à esquerda} em $\mathcal{F}$; em particular, se $\mathcal{J}$ é um feixe de ideais de $\mathcal{O}_X$, $\Gamma_*(\mathcal{J})$ identifica-se canonicamente com um \emph{ideal graduado} de $\Gamma_*(\mathcal{O}_X)$.
+\end{env}
+
+\begin{env}[2.6.2]
+\label{II.2.6.2-fr}
+Seja $M$ um $S$-módulo graduado.
+Para todo $f\in S_d$ ($d>0$), $\boldsymbol{x}\to\boldsymbol{x}/1$ é um homomorfismo de grupos abelianos $M_0\to M_{(f)}$ e, como $M_{(f)}$ se identifica canonicamente
+\oldpage[II]{37}
+com $\Gamma(D_+(f),\widetilde{M})$, obtém-se assim um homomorfismo de grupos abelianos
+$\alpha_0^f:M_0\to\Gamma(D_+(f),\widetilde{M})$.
+É claro que, para todo $g\in S_e$ ($e>0$), o diagrama
+\[
+  \xymatrix{
+    & \Gamma(D_+(f),\widetilde{M})\ar[dd]\\
+    M_0\ar[ur]^{\alpha_0^f}\ar[dr]_{\alpha_0^{fg}}\\
+    & \Gamma(D_+(fg),\widetilde{M})
+  }
+\]
+é comutativo; isso significa que, para todo $x\in M_0$, as seções $\alpha_0^f(x)$ e $\alpha_0^g(x)$ de $M$ coincidem em $D_+(f)\cap D_+(g)$ e, por conseguinte, existe uma única seção $\alpha_0(x)\in\Gamma(X,\widetilde{M})$ cuja restrição a cada $D_+(f)$ é $\alpha_0^f(x)$.
+Definiu-se assim, sem utilizar a hipótese de que $S$ é gerado por $S_1$, um homomorfismo de grupos abelianos
+\[
+\label{II.2.6.2.1-fr}
+  \alpha_0:M_0\longrightarrow\Gamma(X,\widetilde{M}).
+\tag{2.6.2.1}
+\]
+
+Aplicando esse resultado ao $S$-módulo graduado $M(n)$, para todo $n\in\mathbf{Z}$, obtém-se, para cada $n\in\mathbf{Z}$, um homomorfismo de grupos abelianos
+\[
+\label{II.2.6.2.2-fr}
+  \alpha_n:M_n=(M(n))_0\longrightarrow\Gamma(X,\widetilde{M}(n))
+\tag{2.6.2.2}
+\]
+tendo em conta \sref{II.2.5.15-fr}; daí se obtém um homomorfismo funtorial (de grau $0$) de grupos abelianos graduados
+\[
+\label{II.2.6.2.3-fr}
+  \alpha:M\longrightarrow\Gamma_*(\widetilde{M})
+\tag{2.6.2.3}
+\]
+(também denotado por $\alpha_M$) que, em cada $M_n$, coincide com $\alpha_n$.
+
+Se se tomar, em particular, $M=S$, verifica-se imediatamente, tendo em conta a definição da multiplicação em $\Gamma_*(\mathcal{O}_X)$ \sref[0]{0.5.4.6-fr}, que $\alpha:S\to\Gamma_*(\mathcal{O}_X)$ é um homomorfismo de anéis graduados e que, para todo $S$-módulo graduado $M$, \sref{II.2.6.2.3-fr} é um di-homomorfismo de módulos graduados.
+\end{env}
+
+\begin{proposition}[2.6.3]
+\label{II.2.6.3-fr}
+Para todo $f\in S_d$ ($d>0$), $D_+(f)$ é idêntico ao conjunto dos $\mathfrak{p}\in X$ nos quais a seção $\alpha_d(f)$ de $\mathcal{O}_X(d)$ não se anula \sref[0]{0.5.5.2-fr}.
+\end{proposition}
+
+\begin{proof}
+Como $X=\bigcup_{g\in S_1}D_+(g)$ por hipótese, basta verificar que, para todo $g\in S_1$, o conjunto dos $\mathfrak{p}\in D_+(g)$ nos quais $\alpha_d(f)$ não se anula é idêntico a $D_+(fg)$.
+Ora, a restrição de $\alpha_d(f)$ a $D_+(g)$ é, por definição, a seção correspondente ao elemento $f/1$ de $(S(d))_{(g)}$.
+Pelo isomorfismo canônico $(S(d))_{(g)}\xrightarrow{\sim}S_{(g)}$ \sref{II.2.5.7-fr}, essa seção de $\mathcal{O}_X(d)$ sobre $D_+(g)$ identifica-se com a seção de $\mathcal{O}_X$ sobre $D_+(g)$ que corresponde ao elemento $f/g^d$ de $S_{(g)}$.
+Dizer que essa seção se anula em $\mathfrak{p}\in D_+(g)$ significa que $f/g^d\in\mathfrak{q}$, onde $\mathfrak{q}$ é o ideal primo de $S_{(g)}$ correspondente a $\mathfrak{p}$ \sref{II.2.3.6-fr}; por definição, isso quer dizer que $f\in\mathfrak{p}$, de onde resulta a proposição.
+\end{proof}
+
+\begin{env}[2.6.4]
+\label{II.2.6.4-fr}
+Seja agora $\mathcal{F}$ um $\mathcal{O}_X$ módulo, e ponhamos $M=\Gamma_*(\mathcal{F})$.
+Em virtude da existência do homomorfismo de anéis graduados $\alpha:S\to\Gamma_*(\mathcal{O}_X)$, $M$ pode ser considerado um $S$-módulo graduado.
+Para todo $f\in S_d$ ($d>0$), resulta de \sref{II.2.6.3-fr} que a restrição a $D_+(f)$ da seção $\alpha_d(f)$ de $\mathcal{O}_X(d)$ é invertível; o mesmo vale, portanto, para a restrição a $D_+(f)$ da seção $\alpha_d(f^n)$ de $\mathcal{O}_X(nd)$, para todo $n>0$.
+Seja então $z\in M_{nd}=\Gamma(X,\mathcal{F}(nd))$ ($n>0$); se existe um inteiro $k\geq0$ tal que a restrição a $D_+(f)$ de $f^kz$, isto é, a
+\oldpage[II]{38}
+seção $(z|D_+(f))(\alpha_d(f^k)|D_+(f))$ de $\mathcal{F}((n+k)d)$ é nula, então, em razão da observação precedente, tem-se também $z|D_+(f)=0$.
+Isso mostra que se define um $S_{(f)}$-homomorfismo $\beta_f:M_{(f)}\to\Gamma(D_+(f),\mathcal{F})$ fazendo corresponder ao elemento $z/f^n$ a seção
+$(z|D_+(f))(\alpha_d(f^n)|D_+(f))^{-1}$
+de $\mathcal{F}$ sobre $D_+(f)$.
+Verifica-se ainda imediatamente que o diagrama
+\[
+\label{II.2.6.4.1-fr}
+  \xymatrix{
+    M_{(f)}\ar[r]^{\beta_f}\ar[d]
+    & \Gamma(D_+(f),\mathcal{F})\ar[d]\\
+    M_{(fg)}\ar[r]_{\beta_{fg}}
+    & \Gamma(D_+(fg),\mathcal{F})
+  }
+\tag{2.6.4.1}
+\]
+é comutativo para $g\in S_e$ ($e>0$).
+Se se lembrar que $M_{(f)}$ se identifica canonicamente com $\Gamma(D_+(f),\widetilde{M})$ e que os $D_+(f)$ formam uma base da topologia de $X$ \sref{II.2.3.4-fr}, vê-se que os $\beta_f$ provêm de um único homomorfismo canônico de $\mathcal{O}_X$-módulos
+\[
+\label{II.2.6.4.2-fr}
+  \beta:(\Gamma_*(\mathcal{F}))\supertilde
+  \longrightarrow\mathcal{F}
+\tag{2.6.4.2}
+\]
+(também denotado por $\beta_{\mathcal{F}}$), que é evidentemente funtorial.
+\end{env}
+
+\begin{proposition}[2.6.5]
+\label{II.2.6.5-fr}
+Sejam $M$ um $S$-módulo graduado e $\mathcal{F}$ um $\mathcal{O}_X$-módulo; então os homomorfismos compostos
+\[
+\label{II.2.6.5.1-fr}
+  \widetilde{M}\xrightarrow{\widetilde{\alpha}}
+  (\Gamma_*(\widetilde{M}))\supertilde
+  \xrightarrow{\beta}\widetilde{M}
+\tag{2.6.5.1}
+\]
+\[
+\label{II.2.6.5.2-fr}
+  \Gamma_*(\mathcal{F})\xrightarrow{\alpha}
+  \Gamma_*((\Gamma_*(\mathcal{F}))\supertilde)
+  \xrightarrow{\Gamma_*(\beta)}\Gamma_*(\mathcal{F})
+\tag{2.6.5.2}
+\]
+são os isomorfismos identidade.
+\end{proposition}
+
+\begin{proof}
+A verificação de \sref{II.2.6.5.1-fr} é local: em um aberto $D_+(f)$, ela resulta imediatamente das definições e do fato de que $\beta$, aplicado a feixes quase-coerentes, é determinado por sua ação nas seções sobre $D_+(f)$ \sref[I]{I.1.3.8-fr}.
+A verificação de \sref{II.2.6.5.2-fr} faz-se separadamente em cada grau: se se puser $M=\Gamma_*(\mathcal{F})$, ter-se-á $M_n=\Gamma(X,\mathcal{F}(n))$ e
+$(\Gamma_*(\widetilde{M}))_n=\Gamma(X,\widetilde{M}(n))
+=\Gamma(X,(M(n))\supertilde)$.
+Ora, se $f\in S_1$ e $z\in M_n$, $\alpha_n^f(z)$ é o elemento $z/1$ de $(M(n))_{(f)}$, igual a $(f/1)^n(z/f^n)$; corresponde-lhe, por $\beta_f$, a seção
+\[
+  ((\alpha_1(f))^n|D_+(f))
+  ((z|D_+(f))((\alpha_1(f))^n|D_+(f))^{-1})
+\]
+sobre $D_+(f)$, isto é, a restrição de $z$ a $D_+(f)$, o que verifica \sref{II.2.6.5.2-fr}.
+\end{proof}
+
+\subsection{Condições de finitude}
+\label{subsection:II.2.7-fr}
+
+\begin{proposition}[2.7.1]
+\label{II.2.7.1-fr}
+\begin{enumerate}
+  \item[{\rm(i)}] Se $S$ é um anel graduado noetheriano, então $X=\operatorname{Proj}(S)$ é um esquema noetheriano.
+  \item[{\rm(ii)}] Se $S$ é uma $A$-álgebra graduada de tipo finito, então $X=\operatorname{Proj}(S)$ é um esquema de tipo finito sobre $Y=\operatorname{Spec}(A)$.
+\end{enumerate}
+\end{proposition}
+\oldpage[II]{39}
+\begin{proof}
+\medskip\noindent
+\begin{enumerate}
+  \item[{\rm(i)}] Se $S$ é noetheriano, o ideal $S_+$ admite um sistema finito de geradores homogêneos $f_i$ ($1\leq i\leq p$); portanto, por \sref{II.2.3.14-fr}, o espaço subjacente $X$ é a união dos $D_+(f_i)=\operatorname{Spec}(S_{(f_i)})$, e tudo se reduz a ver que cada um dos $S_{(f_i)}$ é noetheriano, o que resulta de \sref{II.2.2.6-fr}.
+  \item[{\rm(ii)}] A hipótese implica que $S_0$ é uma $A$-álgebra de tipo finito e que $S$ é uma $S_0$-álgebra de tipo finito; portanto, $S_+$ é um ideal de tipo finito \sref{II.2.1.4-fr}.
+    Fica-se reduzido então, como em (i), a provar que, para todo $f\in S_d$, $S_{(f)}$ é uma $A$-álgebra de tipo finito.
+    Em virtude de \sref{II.2.2.5-fr}, basta mostrar que $S^{(d)}$ é uma $A$-álgebra de tipo finito, o que resulta de \sref{II.2.1.6-fr}.
+\end{enumerate}
+\end{proof}
+
+\begin{env}[2.7.2]
+\label{II.2.7.2-fr}
+Consideraremos, no que segue, as seguintes condições de finitude para um $S$-módulo graduado $M$:
+\begin{enumerate}
+  \item[{\rm(TF)}] \emph{Existe um inteiro $n$ tal que o submódulo $\bigoplus_{k\geq n}M_k$ seja um $S$-módulo de tipo finito.}
+  \item[{\rm(TN)}] \emph{Existe um inteiro $n$ tal que $M_k=0$ para $k\geq n$.}
+\end{enumerate}
+
+Se $M$ satisfaz (TN), tem-se $M_{(f)}=0$ para todo $f$ homogêneo em $S_+$; portanto, $\widetilde{M}=0$.
+
+Sejam $M$ e $N$ dois $S$-módulos graduados; diz-se que um homomorfismo $u:M\to N$ de grau $0$ é (TN)-\emph{injetivo} (resp. (TN)-\emph{sobrejetivo}, (TN)-\emph{bijetivo}) se existe um inteiro $n$ tal que $u_k:M_k\to N_k$ seja injetivo (resp. sobrejetivo, bijetivo) para $k\geq n$.
+Dizer que $u$ é (TN)-injetivo (resp. (TN)-sobrejetivo) equivale, portanto, a dizer que $\operatorname{Ker}u$ (resp. $\operatorname{Coker}u$) satisfaz (TN).
+Em virtude de \sref{II.2.5.4-fr}, se $u$ é (TN)-injetivo (resp. (TN)-sobrejetivo, (TN)-bijetivo), então $\widetilde{u}$ é injetivo (resp. sobrejetivo, bijetivo); quando $u$ é (TN)-bijetivo, diz-se ainda que $u$ é um (TN)-\emph{isomorfismo}.
+\end{env}
+
+\begin{proposition}[2.7.3]
+\label{II.2.7.3-fr}
+Sejam $S$ um anel graduado tal que o ideal $S_+$ seja de tipo finito, e $M$ um $S$-módulo graduado.
+\begin{enumerate}
+  \item[{\rm(i)}] Se $M$ satisfaz a condição (TF), o $\mathcal{O}_X$-módulo $\widetilde{M}$ é de tipo finito.
+  \item[{\rm(ii)}] Suponhamos que $M$ satisfaça (TF); para que $\widetilde{M}=0$, é necessário e suficiente que $M$ satisfaça (TN).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Acaba-se de ver que a condição (TN) implica $\widetilde{M}=0$.
+Se $M$ satisfaz (TF), o submódulo graduado $M'=\bigoplus_{k\geq n}M_k$, que é, por hipótese, de tipo finito, é tal que $M/M'$ satisfaz (TN); tem-se, por conseguinte, $(M/M')\supertilde=0$, e a exatidão do funtor $\widetilde{M}$ \sref{II.2.5.4-fr} implica $\widetilde{M}=\widetilde{M}'$; para provar que $\widetilde{M}$ é de tipo finito, fica-se reduzido, portanto, ao caso em que $M$ é \emph{de tipo finito}.
+Sendo a questão local, basta provar que $M_{(f)}$ é um $S_{(f)}$-módulo de tipo finito \sref[I]{I.1.3.9-fr}; mas $M^{(d)}$ é um $S^{(d)}$-módulo de tipo finito \sref{II.2.1.6-fr}[iii], e nossa afirmação resulta então de \sref{II.2.2.5-fr}.
+
+Suponhamos agora que $M$ satisfaça (TF) e que $\widetilde{M}=0$; então, com as mesmas notações acima, tem-se $\widetilde{M}'=0$, e a condição (TN) para $M'$ equivale à condição (TN) para $M$; portanto, para provar que $\widetilde{M}=0$ implica que $M$ satisfaz (TN), pode-se ainda limitar ao caso em que $M$ é gerado por um número finito de elementos homogêneos $x_i$ ($1\leq i\leq p$); seja, por outro lado, $(f_j)_{1\leq j\leq q}$ um sistema de geradores homogêneos do ideal $S_+$.
+Por hipótese, tem-se $M_{(f_j)}=0$ para todo $j$; logo, existe um inteiro $n$ tal que $f_j^nx_i=0$, quaisquer que sejam $i$ e $j$.
+Seja $n_j$ o grau de $f_j$, e seja $m$ o maior valor de $\sum_jr_jn_j$ sobre o conjunto finito dos sistemas de inteiros não negativos $(r_j)$ tais que $\sum_jr_j\leq nq$; é claro então
+\oldpage[II]{40}
+que, se $k>m$, então $S_kx_i=0$ para todo $i$;
+se $h$ é o maior dos graus dos $x_i$, conclui-se que $M_k=0$ para $k>h+m$, o que termina a demonstração.
+\end{proof}
+
+\begin{corollary}[2.7.4]
+\label{II.2.7.4-fr}
+Seja $S$ um anel graduado tal que o ideal $S_+$ seja de tipo finito;
+para que $X=\operatorname{Proj}(S)=\varnothing$, é necessário e suficiente que exista $n$ tal que $S_k=0$ para $k\geq n$.
+\end{corollary}
+
+\begin{proof}
+A condição $X=\varnothing$ é, com efeito, equivalente a $\mathcal{O}_X=\widetilde{S}=0$, e $S$ é um $S$-módulo cíclico.
+\end{proof}
+
+\begin{theorem}[2.7.5]
+\label{II.2.7.5-fr}
+Suponha-se que o ideal $S_+$ seja gerado por um número finito de elementos homogêneos de grau~$1$;
+seja $X=\operatorname{Proj}(S)$.
+Então, para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$, o homomorfismo canônico $\beta:(\Gamma_*(\mathcal{F}))\supertilde
+\to\mathcal{F}$ \sref{II.2.6.4-fr} é um isomorfismo.
+\end{theorem}
+
+\begin{proof}
+Se $S_+$ é gerado por um número finito de elementos $f_i\in S_1$, então $X$ é a união dos subespaços $\operatorname{Spec}(S_{(f_i)})$ \sref{II.2.3.6-fr}, que são quase-compactos, e portanto $X$ é quase-compacto;
+além disso, é um esquema \sref{II.2.4.2-fr};
+por \sref[I]{I.9.3.2-fr}, \sref{II.2.5.14.2-fr} e \sref{II.2.6.3-fr}, tem-se, para todo $f\in S_d$ ($d>0$) um isomorfismo canônico $(\Gamma_*(\mathcal{F}))_{(\alpha_d(f))}\xrightarrow{\sim}
+\Gamma(D_+(f),\mathcal{F})$;
+por outro lado, por definição, $(\Gamma_*(\mathcal{F}))_{(\alpha_d(f))}$ (onde $\Gamma_*(\mathcal{F})$ é considerado como $\Gamma_*(\mathcal{O}_X)$-módulo) não é senão $(\Gamma_*(\mathcal{F}))_{(f)}$ (onde $\Gamma_*(\mathcal{F})$ é considerado como $S$-módulo);
+reportando-se à definição \sref[I]{I.9.3.1-fr} do isomorfismo canônico precedente, vê-se que ele coincide com o homomorfismo $\beta_f$, donde o teorema.
+\end{proof}
+
+\begin{remark}[2.7.6]
+\label{II.2.7.6-fr}
+Se se supõe que o anel graduado $S$ é \emph{noetheriano}, a condição de \sref{II.2.7.5-fr} verifica-se \emph{ipso facto} desde que se suponha que o ideal $S_+$ seja gerado pelo conjunto $S_1$ dos elementos homogêneos de grau~$1$.
+\end{remark}
+
+\begin{corollary}[2.7.7]
+\label{II.2.7.7-fr}
+Sob as hipóteses de \sref{II.2.7.5-fr}, todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$ é isomorfo a um $\mathcal{O}_X$-módulo da forma $\widetilde{M}$, onde $M$ é um $S$-módulo graduado.
+\end{corollary}
+
+\begin{corollary}[2.7.8]
+\label{II.2.7.8-fr}
+Sob as hipóteses de \sref{II.2.7.5-fr}, todo $\mathcal{O}_X$-módulo quase-coerente de tipo finito $\mathcal{F}$ é isomorfo a um $\mathcal{O}_X$-módulo da forma $\widetilde{N}$, onde $N$ é um $S$-módulo graduado de tipo finito.
+\end{corollary}
+
+\begin{proof}
+Pode-se supor que $\mathcal{F}=\widetilde{M}$, onde $M$ é um $S$-módulo graduado \sref{II.2.7.7-fr}.
+Seja $(f_\lambda)_{\lambda\in L}$ um sistema de geradores homogêneos de $M$;
+para todo subconjunto finito $H$ de $L$, seja $M_H$ o submódulo graduado de $M$ gerado pelos $f_\lambda$ tais que $\lambda\in H$;
+é claro que $M$ é o limite indutivo de seus submódulos $M_H$, e portanto $\mathcal{F}$ é o limite indutivo de seus sub-$\mathcal{O}_X$-módulos $\widetilde{M}_H$ \sref{II.2.5.4-fr}.
+Mas, como $\mathcal{F}$ é de tipo finito e o espaço subjacente $X$ é quase-compacto, resulta de \sref[0]{0.5.2.3-fr} que $\mathcal{F}=\widetilde{M}_H$ para algum subconjunto finito $H$ de $L$.
+\end{proof}
+
+\begin{corollary}[2.7.9]
+\label{II.2.7.9-fr}
+Sob as hipóteses de \sref{II.2.7.5-fr}, seja $\mathcal{F}$ um $\mathcal{O}_X$-módulo quase-coerente de tipo finito.
+Existe então um inteiro $n_0$ tal que, para todo $n\geq n_0$, $\mathcal{F}(n)$ seja isomorfo a um quociente de um $\mathcal{O}_X$-módulo da forma $\mathcal{O}_X^k$ ($k>0$ dependendo de $n$) e, por conseguinte, seja gerado por um número finito de suas seções sobre $X$ \sref[0]{0.5.1.1-fr}.
+\end{corollary}
+
+\begin{proof}
+Em virtude de \sref{II.2.7.8-fr}, pode-se supor que $\mathcal{F}=\widetilde{M}$, onde $M$ é quociente de uma soma direta finita de $S$-módulos da forma $S(m_i)$;
+em virtude de \sref{II.2.5.4-fr}, pode-se portanto reduzir ao caso em que $M=S(m)$, e assim $\mathcal{F}(n)=(S(m+n))\supertilde
+=\mathcal{O}_X(m+n)$ \sref{II.2.5.15-fr}.
+Basta, portanto, demonstrar o
+\oldpage[II]{41}
+  \begin{lemma}[2.7.9.1]
+  \label{II.2.7.9.1-fr}
+  Sob as hipóteses de \sref{II.2.7.5-fr}, para todo $n\geq0$, existe um inteiro $k$ (dependendo de $n$) e um homomorfismo sobrejetivo $\mathcal{O}_X^k\to\mathcal{O}_X(n)$.
+  \end{lemma}
+
+Com efeito, basta \sref{II.2.7.2-fr} mostrar que, para um $k$ conveniente, existe um homomorfismo (TN)-sobrejetivo $u$, \emph{de grau~$0$}, do $S$-módulo graduado produto $S^k$ para $S(n)$.
+Ora, $(S(n))_0=S_n$ e, por hipótese, $S_h=S_1^h$ para todo $h>0$, logo $SS_n=S_n+S_{n+1}+\ldots$.
+Como $S_n$ é um $S_0$-módulo de tipo finito (\sref{II.2.1.5-fr} e \sref{II.2.1.6-fr}[i]), considere-se um sistema de geradores $(a_i)_{1\leq i\leq k}$ desse módulo;
+o homomorfismo $u$ fará corresponder $a_i$ ao $i$-ésimo elemento da base canônica de $S^k$ ($1\leq i\leq k$);
+como $\operatorname{Coker}u$ se identifica então com $(S(n))_{-n}+\ldots+(S(n))_{-1}$, $u$ responde efetivamente à questão.
+\end{proof}
+
+\begin{corollary}[2.7.10]
+\label{II.2.7.10-fr}
+Sob as hipóteses de \sref{II.2.7.5-fr}, seja $\mathcal{F}$ um $\mathcal{O}_X$-módulo quase-coerente de tipo finito.
+Existe um inteiro $n_0$ tal que, para todo $n\geq n_0$, $\mathcal{F}$ seja isomorfo a um quociente de um $\mathcal{O}_X$-módulo da forma $(\mathcal{O}_X(-n))^k$ ($k$ dependendo de $n$).
+\end{corollary}
+
+\begin{proposition}[2.7.11]
+\label{II.2.7.11-fr}
+Suponham-se verificadas as hipóteses de \sref{II.2.7.5-fr}, e seja $M$ um $S$-módulo graduado.
+Então:
+\begin{enumerate}
+  \item[\rm{(i)}] O homomorfismo canônico $\widetilde{\alpha}:\widetilde{M}\to
+    (\Gamma_*(\widetilde{M}))\supertilde$ é um isomorfismo.
+  \item[\rm{(ii)}] Seja $\mathcal{G}$ um sub-$\mathcal{O}_X$-módulo quase-coerente de $\widetilde{M}$, e seja $N$ o sub-$S$-módulo graduado de $M$, imagem inversa de $\Gamma_*(\mathcal{G})$ por $\alpha$.
+    Então $\widetilde{N}=\mathcal{G}$ (sendo $\widetilde{N}$ identificado, em virtude de \sref{II.2.5.4-fr}, com um sub-$\mathcal{O}_X$-módulo de $\widetilde{M}$).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Como $\beta:(\Gamma_*(\widetilde{M}))\supertilde
+\to\widetilde{M}$ é um isomorfismo em virtude de \sref{II.2.7.5-fr}, $\widetilde{\alpha}$ é o isomorfismo inverso em virtude de \sref{II.2.6.5.1-fr}, donde (i).
+Seja $P$ o submódulo graduado $\alpha(M)$ de $\Gamma_*(\widetilde{M})$;
+como o funtor $\widetilde{M}$ é exato \sref{II.2.5.4-fr}, a imagem de $\widetilde{M}$ por $\widetilde{\alpha}$ é igual a $\widetilde{P}$ e, portanto, em virtude de (i), $\widetilde{P}=(\Gamma_*(\widetilde{M}))\supertilde$.
+Ponha-se $Q=\Gamma_*(\mathcal{G})\cap P$;
+em virtude do que precede e de \sref{II.2.5.4-fr}, tem-se $\widetilde{Q}=(\Gamma_*(\mathcal{G}))\supertilde$; portanto, a restrição de $\beta$ a $\widetilde{Q}$ é um \emph{isomorfismo} desse $\mathcal{O}_X$-módulo sobre $\mathcal{G}$, por \sref{II.2.7.5-fr}.
+Mas, por definição de $N$ e por \sref{II.2.5.4-fr}, a restrição do isomorfismo $\widetilde{\alpha}$ a $\widetilde{N}$ é um isomorfismo de $\widetilde{N}$ sobre $\widetilde{Q}$, donde a conclusão por \sref{II.2.6.5.1-fr}.
+\end{proof}
+
+\subsection{Comportamentos funtoriais}
+\label{subsection:II.2.8-fr}
+
+\begin{env}[2.8.1]
+\label{II.2.8.1-fr}
+Sejam $S$ e $S'$ dois anéis graduados em graus positivos, e seja $\varphi:S'\to S$ um homomorfismo de anéis graduados.
+Designaremos por $G(\varphi)$ a parte aberta de $X=\operatorname{Proj}(S)$ complementar de $V_+(\varphi(S'_+))$ ou, o que dá no mesmo, a reunião dos $D_+(\varphi(f'))$, onde $f'$ percorre o conjunto dos elementos homogêneos de $S'_+$.
+A restrição a $G(\varphi)$ da aplicação contínua ${}^a\varphi$ de $\operatorname{Spec}(S)$ em $\operatorname{Spec}(S')$ \sref[I]{I.1.2.1-fr} é, portanto, uma aplicação contínua de $G(\varphi)$ em $\operatorname{Proj}(S')$, que ainda denotaremos por ${}^a\varphi$, por abuso de linguagem.
+Se $f'\in S'_+$ é homogêneo, tem-se
+\[
+\label{II.2.8.1.1-fr}
+  {}^a\varphi^{-1}(D_+(f'))=D_+(\varphi(f'))
+\tag{2.8.1.1}
+\]
+levando-se em conta que ${}^a\varphi$ aplica $G(\varphi)$ em $\operatorname{Proj}(S')$ e \sref[I]{I.1.2.2.2-fr}.
+Por outro lado, o homomorfismo $\varphi$ define canonicamente (com as mesmas notações) um homomorfismo de anéis graduados $S'_{f'}\to S_f$, donde, por restrição aos elementos de grau~$0$,
+\oldpage[II]{42}
+um homomorfismo $S'_{(f')}\to S_{(f)}$, que designaremos por $\varphi_{(f)}$;
+a ele corresponde \sref[I]{I.1.6.1-fr} um morfismo de esquemas afins $({}^a\varphi_{(f)},\widetilde{\varphi}_{(f)}):
+\operatorname{Spec}(S_{(f)})\to\operatorname{Spec}(S'_{(f')})$.
+Se se identifica canonicamente $\operatorname{Spec}(S_{(f)})$ com o esquema induzido por $\operatorname{Proj}(S)$ sobre $D_+(f)$ \sref{II.2.3.6-fr}, fica definido um morfismo $\Phi_f:D_+(f)\to D_+(f')$, e ${}^a\varphi_{(f)}$ identifica-se com a restrição de ${}^a\varphi$ a $D_+(f)$.
+Por outro lado, é imediato que, se $g'$ é um segundo elemento homogêneo de $S'_+$ e $g=\varphi(g')$, o diagrama
+\[
+  \xymatrix{
+    D_+(f)\ar[r]^{\Phi_f} & D_+(f')\\
+    D_+(fg)\ar[u]\ar[r]_{\Phi_{fg}} & D_+(f'g')\ar[u]
+  }
+\]
+é comutativo, em razão da comutatividade do diagrama
+\[
+  \xymatrix{
+    S'_{(f')}\ar[r]^{\varphi_{(f)}}\ar[d]_{\omega_{f'g',f'}}
+    & S_{(f)}\ar[d]^{\omega_{fg,f}}\\
+    S'_{(f'g')}\ar[r]_{\varphi_{(fg)}} & S_{(fg)}
+  }
+\]
+Levando-se em conta a definição de $G(\varphi)$ e \sref{II.2.3.3.2-fr}, vê-se, portanto, que:
+\end{env}
+
+\begin{proposition}[2.8.2]
+\label{II.2.8.2-fr}
+Dado um homomorfismo de anéis graduados $\varphi:S'\to S$, existe um único morfismo $({}^a\varphi,\widetilde{\varphi})$ do pré-esquema induzido $G(\varphi)$ em $\operatorname{Proj}(S')$ \textup{(dito} associado a $\varphi$ e denotado por $\operatorname{Proj}(\varphi)$), tal que, para todo elemento homogêneo $f'\in S'_+$, a restrição desse morfismo a $D_+(\varphi(f'))$ coincida com o morfismo associado ao homomorfismo $S'_{(f')}\to S_{(\varphi(f'))}$ correspondente a $\varphi$.
+\end{proposition}
+
+\begin{proof}
+Observe-se que, com as notações precedentes, se $f'\in S'_d$, o diagrama
+\[
+\label{II.2.8.2.1-fr}
+  \xymatrix{
+    S'_{(f')}\ar[r]^{\varphi_{(f)}}\ar[d]_{\wr}
+    & S_{(f)}\ar[d]_{\wr}\\
+    {S'}^{(d)}/(f'-1){S'}^{(d)}\ar[r]
+    & S^{(d)}/(f-1)S^{(d)}
+  }
+\tag{2.8.2.1}
+\]
+é comutativo (sendo as setas verticais os isomorfismos de \sref{II.2.2.5-fr}).
+\end{proof}
+
+\begin{corollary}[2.8.3]
+\label{II.2.8.3-fr}
+\begin{enumerate}
+  \item[\rm{(i)}] O morfismo $\operatorname{Proj}(\varphi)$ é afim.
+  \item[\rm{(ii)}] Se $\operatorname{Ker}(\varphi)$ é nilpotente (e, em particular, se $\varphi$ é injetivo), o morfismo $\operatorname{Proj}(\varphi)$ é dominante.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+A afirmação~(i) é consequência imediata de \sref{II.2.8.2-fr} e de \sref{II.2.8.1.1-fr}.
+Por outro lado, se $\operatorname{Ker}(\varphi)$ é nilpotente, para todo $f'$ homogêneo em $S'_+$ verifica-se imediatamente que $\operatorname{Ker}(\varphi_f)$ (com $f=\varphi(f')$) é nilpotente, e portanto também $\operatorname{Ker}(\varphi_{(f)})$;
+a conclusão resulta, pois, de \sref{II.2.8.2-fr} e de \sref[I]{I.1.2.7-fr}.
+\end{proof}
+\oldpage[II]{43}
+Observe-se que há, em geral, morfismos de $\operatorname{Proj}(S)$ em $\operatorname{Proj}(S')$ que não são afins e que, portanto, não provêm de homomorfismos de anéis graduados $S'\to S$;
+um exemplo é o morfismo estrutural $\operatorname{Proj}(S)\to\operatorname{Spec}(A)$ quando $A$ é um corpo (sendo $\operatorname{Spec}(A)$ identificado com $\operatorname{Proj}(A[T])$, cf.~\sref{II.3.1.7-fr});
+isso resulta, com efeito, de \sref[I]{I.2.3.2-fr}.
+
+\begin{env}[2.8.4]
+\label{II.2.8.4-fr}
+Seja $S''$ um terceiro anel graduado em graus positivos, seja $\varphi':S''\to S'$ um homomorfismo de anéis graduados, e ponha-se $\varphi''=\varphi\circ\varphi'$.
+Em razão de \sref{II.2.8.1.1-fr} e da fórmula ${}^a\varphi''=({}^a\varphi')\circ({}^a\varphi)$, verifica-se imediatamente que $G(\varphi'')\subset G(\varphi)$ e que, se $\Phi$, $\Phi'$ e $\Phi''$ são os morfismos associados respectivamente a $\varphi$, $\varphi'$ e $\varphi''$, tem-se $\Phi''=\Phi'\circ(\Phi|G(\varphi''))$.
+\end{env}
+
+\begin{env}[2.8.5]
+\label{II.2.8.5-fr}
+Suponha-se que $S$ (resp. $S'$) seja uma $A$-álgebra graduada (resp. uma $A'$-álgebra graduada), e seja $\psi:A'\to A$ um homomorfismo de anéis tal que o diagrama
+\[
+\label{II.2.8.5.1-fr}
+  \xymatrix{
+    A'\ar[r]^{\psi}\ar[d] & A\ar[d]\\
+    S'\ar[r]_{\varphi} & S
+  }
+\tag{2.8.5.1}
+\]
+seja comutativo.
+Pode-se então considerar $G(\varphi)$ e $\operatorname{Proj}(S')$ como esquemas sobre $\operatorname{Spec}(A)$ e $\operatorname{Spec}(A')$, respectivamente;
+se $\Phi$ e $\Psi$ são os morfismos associados respectivamente a $\varphi$ e $\psi$, o diagrama
+\[
+  \xymatrix{
+    G(\varphi)\ar[r]^{\Phi}\ar[d] & \operatorname{Proj}(S')\ar[d]\\
+    \operatorname{Spec}(A)\ar[r]_{\Psi} & \operatorname{Spec}(A')
+  }
+\]
+é então comutativo:
+com efeito, basta demonstrá-lo para a restrição de $\Phi$ a $D_+(f)$, onde $f=\varphi(f')$, sendo $f'$ homogêneo em $S'_+$;
+e isso resulta então da comutatividade do diagrama
+\[
+  \xymatrix{
+    A'\ar[r]^{\psi}\ar[d] & A\ar[d]\\
+    S'_{(f')}\ar[r]_{\varphi_{(f)}} & S_{(f)}
+  }
+\]
+\end{env}
+
+\begin{env}[2.8.6]
+\label{II.2.8.6-fr}
+Seja agora $M$ um $S$-módulo graduado, e considere-se o $S'$-módulo $M_{[\varphi]}$, que é evidentemente graduado.
+Seja $f'$ homogêneo em $S'_+$, e seja $f=\varphi(f')$;
+sabe-se \sref[0]{0.1.5.2-fr} que há um isomorfismo canônico $(M_{[\varphi]})_{f'}\xrightarrow{\sim}(M_f)_{[\varphi_f]}$, e é imediato que esse isomorfismo conserva os graus, logo há um isomorfismo canônico $(M_{[\varphi]})_{(f')}\xrightarrow{\sim}
+(M_{(f)})_{[\varphi_{(f)}]}$.
+A esse isomorfismo corresponde canonicamente um isomorfismo de feixes $(M_{[\varphi]})\supertilde|D_+(f')
+\xrightarrow{\sim}(\Phi_f)_*(\widetilde{M}|D_+(f))$ (\sref{II.2.5.2-fr} e \sref[I]{I.1.6.3-fr}).
+Além disso,
+\oldpage[II]{44}
+se $g'$ é um segundo elemento homogêneo de $S'_+$ e $g=\varphi(g')$, o diagrama
+\[
+  \xymatrix{
+    (M_{[\varphi]})_{(f')}\ar[r]^{\sim}\ar[d]
+    & (M_{(f)})_{[\varphi_{(f)}]}\ar[d]\\
+    (M_{[\varphi]})_{(f'g')}\ar[r]^{\sim}
+    & (M_{(fg)})_{[\varphi_{(fg)}]}
+  }
+\]
+é comutativo, donde se conclui imediatamente que o isomorfismo
+\[
+  (M_{[\varphi]})\supertilde|D_+(f'g')
+  \xrightarrow{\sim}(\Phi_{fg})_*(\widetilde{M}|D_+(fg))
+\]
+é a restrição a $D_+(f'g')$ do isomorfismo $(M_{[\varphi]})\supertilde|D_+(f')
+\xrightarrow{\sim}(\Phi_f)_*(\widetilde{M}|D_+(f))$.
+Como $\Phi_f$ é a restrição a $D_+(f)$ do morfismo $\Phi$, vê-se, portanto, levando-se em conta \sref{II.2.8.1.1-fr} e pondo $X'=\operatorname{Proj}(S')$, que:
+\end{env}
+
+\begin{proposition}[2.8.7]
+\label{II.2.8.7-fr}
+Existe um isomorfismo canônico funtorial do $\mathcal{O}_{X'}$-módulo $(M_{[\varphi]})\supertilde$ sobre o $\mathcal{O}_{X'}$-módulo $\Phi_*(\widetilde{M}|G(\varphi))$.
+\end{proposition}
+
+Deduz-se imediatamente uma aplicação canônica funtorial do conjunto dos $\varphi$-morfismos $M'\to M$ de um $S'$-módulo graduado no $S$-módulo graduado $M$ no conjunto dos $\Phi$-morfismos $\widetilde{M}'\to\widetilde{M}|G(\varphi)$.
+Com as notações de \sref{II.2.8.4-fr}, se $M''$ é um $S''$-módulo graduado, ao composto de um $\varphi$-morfismo $M'\to M$ e de um $\varphi'$-morfismo $M''\to M'$ corresponde canonicamente o composto de $\widetilde{M}'|G(\varphi')\to\widetilde{M}|G(\varphi'')$ e de $\widetilde{M}''\to\widetilde{M}'|G(\varphi')$.
+
+\begin{proposition}[2.8.8]
+\label{II.2.8.8-fr}
+Sob as hipóteses de \sref{II.2.8.1-fr}, seja $M'$ um $S'$-módulo graduado.
+Existe um homomorfismo canônico funtorial $\nu$ do $(\mathcal{O}_X|G(\varphi))$-módulo $\Phi^*(\widetilde{M}')$ no $(\mathcal{O}_X|G(\varphi))$-módulo $(M'\otimes_{S'}S)\supertilde|G(\varphi)$.
+Se o ideal $S'_+$ é gerado por $S'_1$, $\nu$ é um isomorfismo.
+\end{proposition}
+
+\begin{proof}
+Com efeito, para $f'\in S'_d$ ($d>0$), define-se um homomorfismo canônico funtorial de $S_{(f)}$-módulos (onde $f=\varphi(f')$)
+\[
+\label{II.2.8.8.1-fr}
+  \nu_f:M'_{(f')}\otimes_{S'_{(f')}}S_{(f)}
+  \longrightarrow(M'\otimes_{S'}S)_{(f)}
+\tag{2.8.8.1}
+\]
+compondo o homomorfismo $M'_{(f')}\otimes_{S'_{(f')}}S_{(f)}\to
+M'_{f'}\otimes_{S'_{f'}}S_f$ com o isomorfismo canônico $M'_{f'}\otimes_{S'_{f'}}S_f\xrightarrow{\sim}(M'\otimes_{S'}S)_f$ \sref[0]{0.1.5.4-fr}, e observando que este último conserva os graus.
+Verifica-se imediatamente a compatibilidade dos $\nu_f$ com os operadores de restrição de $D_+(f)$ a $D_+(fg)$ (para um segundo $g'\in S'_+$ e $g=\varphi(g')$), donde a definição do homomorfismo
+\[
+  \nu:\Phi^*(\widetilde{M}')
+  \longrightarrow(M'\otimes_{S'}S)\supertilde|G(\varphi)
+\]
+levando-se em conta \sref[I]{I.1.6.5-fr}.
+Para provar a segunda afirmação, basta mostrar que $\nu_f$ é um isomorfismo para todo $f'\in S_1$, pois $G(\varphi)$ é então reunião dos $D_+(\varphi(f'))$.
+Define-se primeiro uma aplicação $\mathbf{Z}$-bilinear $M'_m\times S_n\to M'_{(f')}\otimes_{S'_{(f')}}S_{(f)}$, fazendo corresponder a $(x',s)$ o elemento $(x'/{f'}^m)\otimes(s/f^n)$ (com a convenção de que $x'/{f'}^m$ é ${f'}^{-m}x'/1$
+\oldpage[II]{45}
+quando $m<0$).
+Constata-se, como na demonstração de \sref{II.2.5.13-fr}, que essa aplicação dá origem a um di-homomorfismo de módulos
+\[
+  \eta_f:M'\otimes_{S'}S
+  \longrightarrow M'_{(f')}\otimes_{S_{(f')}}S_{(f)}.
+\]
+Além disso, se, para $r>0$, tem-se $f^r\sum_i(x'_i\otimes s_i)=0$, isso também se escreve $\sum_i({f'}^rx'_i\otimes s_i)=0$, donde, por \sref[0]{0.1.5.4-fr}, $\sum_i({f'}^rx_i/{f'}^{m_i+r})\otimes(s_i/f^{n_i})=0$, isto é, $\eta_f(\sum_i x_i\otimes y_i)=0$, o que prova que $\eta_f$ se fatora em \[
+  M'\otimes_{S'}S\longrightarrow(M'\otimes_{S'}S)_f
+  \xrightarrow{\eta'_f}M'_{(f')}\otimes_{S'_{(f')}}S_{(f)}~;
+\]
+verifica-se, enfim, que $\eta'_f$ e $\nu_f$ são isomorfismos inversos um do outro.
+
+Em particular, resulta de \sref{II.2.1.2.1-fr} que se tem um homomorfismo canônico
+\[
+\label{II.2.8.8.2-fr}
+  \Phi^*(\mathcal{O}_{X'}(n))\xrightarrow{\sim}
+  \mathcal{O}_X(n)|G(\varphi)
+\tag{2.8.8.2}
+\]
+para todo $n\in\mathbf{Z}$.
+\end{proof}
+
+\begin{env}[2.8.9]
+\label{II.2.8.9-fr}
+Sejam $A$ e $A'$ dois anéis, e seja $\psi:A'\to A$ um homomorfismo de anéis que define um morfismo $\Psi:\operatorname{Spec}(A)\to\operatorname{Spec}(A')$.
+Seja $S'$ uma $A'$-álgebra graduada em graus positivos, e ponhamos $S=S'\otimes_{A'}A$, que é evidentemente uma $A$-álgebra graduada pelos $S'_n\otimes_{A'}A$;
+a aplicação $\varphi:s'\to s'\otimes1$ é então um homomorfismo de anéis graduados que torna comutativo o diagrama \sref{II.2.8.5.1-fr}.
+Como, aqui, $S_+$ é o $A$-módulo gerado por $\varphi(S'_+)$, tem-se $G(\varphi)=\operatorname{Proj}(S)=X$;
+daí, pondo $X'=\operatorname{Proj}(S')$, obtém-se o diagrama comutativo
+\[
+\label{II.2.8.9.1-fr}
+  \xymatrix{
+    X\ar[r]^{\Phi}\ar[d]_p & X'\ar[d]\\
+    Y\ar[r]_{\Psi} & Y'
+  }
+\tag{2.8.9.1}
+\]
+
+Seja agora $M'$ um $S'$-módulo graduado, e ponhamos $M=M'\otimes_{A'}A=M'\otimes_{S'}S$.
+Nessas condições:
+\end{env}
+
+\begin{proposition}[2.8.10]
+\label{II.2.8.10-fr}
+O diagrama \sref{II.2.8.9.1-fr} identifica o esquema $X$ com o produto $X'\times_{Y'}Y$;
+além disso, o homomorfismo canônico $\nu:\Phi^*(\widetilde{M}')\to\widetilde{M}$ \sref{II.2.8.8-fr} é um isomorfismo.
+\end{proposition}
+
+\begin{proof}
+A primeira afirmação estará demonstrada se se provar que, para todo $f'$ homogêneo em $S'_+$, pondo $f=\varphi(f')$, as restrições de $\Phi$ e de $p$ a $D_+(f)$ identificam esse esquema com o produto $D_+(f')\times_{Y'}Y$ \sref[I]{I.3.2.6.2-fr};
+em outras palavras, basta \sref[I]{I.3.2.2-fr} provar que $S_{(f)}$ se identifica canonicamente com $S'_{(f')}\otimes_{A'}A$, o que é imediato em virtude da existência do isomorfismo canônico $S_f\xrightarrow{\sim}S'_{f'}\otimes_{A'}A$ que preserva os graus \sref[0]{0.1.5.4-fr}.
+A segunda afirmação resulta de que $M'_{(f')}\otimes_{S'_{(f')}}S_{(f)}$ se identifica, pelo que precede, com $M'_{(f')}\otimes_{A'}A$, e este último com $M_{(f)}$, pois $M_f$ se identifica canonicamente com $M'_{f'}\otimes_{A'}A$ por um isomorfismo que preserva os graus.
+\end{proof}
+
+\begin{corollary}[2.8.11]
+\label{II.2.8.11-fr}
+Para todo inteiro $n\in\mathbf{Z}$, $\widetilde{M}(n)$ se identifica com $\Phi^*(\widetilde{M}'(n))=\widetilde{M}'(n)\otimes_{Y'}\mathcal{O}_Y$;
+em particular, $\mathcal{O}_X(n)=\Phi^*(\mathcal{O}_{X'}(n))
+=\mathcal{O}_{X'}(n)\otimes_{Y'}\mathcal{O}_Y$.
+\end{corollary}
+
+\begin{proof}
+Isso resulta de \sref{II.2.8.10-fr} e de \sref{II.2.5.15-fr}.
+\end{proof}
+\oldpage[II]{46}
+
+\begin{env}[2.8.12]
+\label{II.2.8.12-fr}
+Sob as hipóteses de \sref{II.2.8.9-fr}, para $f'\in S'_d$ ($d>0$) e $f=\varphi(f')$, o diagrama
+\[
+\label{II.2.8.12.1-fr}
+  \xymatrix{
+    M'_{(f')}\ar[r]^{\sim}\ar[d]
+    & M'^{(d)}/(f'-1)M'^{(d)}\ar[d]\\
+    M_{(f)}\ar[r]^{\sim}
+    & M^{(d)}/(f-1)M^{(d)}
+  }
+\tag{2.8.12.1}
+\]
+(cf. \sref{II.2.2.5-fr}) é comutativo.
+\end{env}
+
+\begin{env}[2.8.13]
+\label{II.2.8.13-fr}
+Conservemos as notações e as hipóteses de \sref{II.2.8.9-fr}, e seja $\mathcal{F}'$ um $\mathcal{O}_{X'}$-módulo;
+se se puser $\mathcal{F}=\Phi^*(\mathcal{F}')$, ter-se-á, para todo $n\in\mathbf{Z}$, $\mathcal{F}(n)=\Phi^*(\mathcal{F}'(n))$, em virtude de \sref{II.2.8.11-fr} e de \sref[0]{0.4.3.3}.
+Por conseguinte, segundo \sref[0]{0.3.7.1-fr}, tem-se um homomorfismo canônico
+\[
+  \Gamma(\rho):\Gamma(X',\mathcal{F}'(n))
+  \longrightarrow\Gamma(X,\mathcal{F}(n))
+\]
+que fornece um di-homomorfismo canônico de módulos graduados
+\[
+  \Gamma_*(\mathcal{F}')\longrightarrow
+  \Gamma_*(\mathcal{F}).
+\]
+
+Suponhamos que o ideal $S_+$ seja gerado por $S_1$ e que $\mathcal{F}'=\widetilde{M}'$, de modo que $\mathcal{F}=\widetilde{M}$, com $M=M'\otimes_{A'}A$.
+Se $f'$ é homogêneo em $S'_+$ e $f=\varphi(f')$, viu-se que $M_{(f)}=M'_{(f')}\otimes_{A'}A$, e o diagrama
+\[
+  \xymatrix{
+    M'_0\ar[r]\ar[d]
+    & M'_{(f')}\ar[d]
+    & =\Gamma(D_+(f'),\widetilde{M}')\\
+    M_0\ar[r]
+    & M_{(f)}
+    & =\Gamma(D_+(f),\widetilde{M})
+  }
+\]
+é, portanto, comutativo;
+conclui-se imediatamente dessa observação e da definição do homomorfismo $\alpha$ \sref{II.2.6.2-fr} que o diagrama
+\[
+\label{II.2.8.13.1-fr}
+  \xymatrix{
+    M'\ar[r]^{\alpha_{M'}}\ar[d]
+    & \Gamma_*(\widetilde{M}')\ar[d]\\
+    M\ar[r]_{\alpha_M}
+    & \Gamma_*(\widetilde{M})
+  }
+\tag{2.8.13.1}
+\]
+é comutativo.
+Do mesmo modo, o diagrama
+\[
+\label{II.2.8.13.2-fr}
+  \xymatrix{
+    (\Gamma_*(\mathcal{F}'))\supertilde\ar[r]^{\beta_{\mathcal{F}'}}
+      \ar[d]
+    & \mathcal{F}'\ar[d]\\
+    (\Gamma_*(\mathcal{F}))\supertilde\ar[r]_{\beta_{\mathcal{F}}}
+    & \mathcal{F}
+  }
+\tag{2.8.13.2}
+\]
+é comutativo (sendo a seta vertical da direita o $\Phi$-morfismo canônico $\mathcal{F}'\to\Phi^*(\mathcal{F}')=\mathcal{F}$).
+\end{env}
+\oldpage[II]{47}
+
+\begin{env}[2.8.14]
+\label{II.2.8.14-fr}
+Conservando ainda as notações e as hipóteses de \sref{II.2.8.9-fr}, seja $N'$ outro $S'$-módulo graduado, e seja $N=N'\otimes_{A'}A$.
+É imediato que os di-homomorfismos canônicos $M'\to M$ e $N'\to N$ fornecem um di-homomorfismo $M'\otimes_{S'}N'\to M\otimes_S N$ (relativo ao homomorfismo canônico de anéis $S'\to S$) e, por conseguinte, também um $S$-homomorfismo de grau~$0$, \[
+  (M'\otimes_{S'}N')\otimes_{A'}A\longrightarrow M\otimes_S N,
+\] ao qual corresponde (levando em conta \sref{II.2.8.10-fr}) um homomorfismo de $\mathcal{O}_X$-módulos
+\[
+\label{II.2.8.14.1-fr}
+  \Phi^*((M'\otimes_{S'}N')\supertilde)
+  \longrightarrow(M\otimes_S N)\supertilde.
+\tag{2.8.14.1}
+\]
+
+Além disso, verifica-se imediatamente que o diagrama
+\[
+\label{II.2.8.14.2-fr}
+  \xymatrix{
+    \Phi^*(\widetilde{M}'\otimes_{\mathcal{O}_{X'}}\widetilde{N}')
+      \ar[r]^{\sim}\ar[d]_{\Phi^*(\lambda)}
+    & \widetilde{M}\otimes_{\mathcal{O}_X}\widetilde{N}
+      \ar[d]^{\lambda}
+    & =\Phi^*(\widetilde{M}')\otimes_{\mathcal{O}_X}
+      \Phi^*(\widetilde{N}')\\
+    \Phi^*((M'\otimes_{S'}N')\supertilde)\ar[r]
+    & (M\otimes_S N)\supertilde
+  }
+\tag{2.8.14.2}
+\]
+é comutativo, sendo a primeira linha o isomorfismo canônico \sref[0]{0.4.3.3}.
+Se o ideal $S'_+$ é gerado por $S'_1$, é claro que $S_+$ é gerado por $S_1$, e as duas setas verticais de \sref{II.2.8.14.2-fr} são então isomorfismos \sref{II.2.5.13-fr};
+o mesmo ocorre, portanto, com \sref{II.2.8.14.1-fr}.
+
+Tem-se igualmente um di-homomorfismo canônico $\operatorname{Hom}_{S'}(M',N')\to\operatorname{Hom}_S(M,N)$ fazendo corresponder a um homomorfismo $u'$ de grau~$k$ o homomorfismo $u'\otimes1$, que também é de grau~$k$;
+deduz-se daí, ainda, um $S$-homomorfismo de grau~$0$
+\[
+  (\operatorname{Hom}_{S'}(M',N'))\otimes_{A'}A
+  \longrightarrow\operatorname{Hom}_S(M,N)
+\]
+e, portanto, um homomorfismo de $\mathcal{O}_X$-módulos
+\[
+\label{II.2.8.14.3-fr}
+  \Phi^*((\operatorname{Hom}_{S'}(M',N'))\supertilde)
+  \longrightarrow(\operatorname{Hom}_S(M,N))\supertilde.
+\tag{2.8.14.3}
+\]
+
+Além disso, o diagrama
+\[
+  \xymatrix{
+    \Phi^*((\operatorname{Hom}_{S'}(M',N'))\supertilde)\ar[r]
+      \ar[d]_{\Phi^*(\mu)}
+    & (\operatorname{Hom}_S(M,N))\supertilde\ar[d]^{\mu}\\
+    \Phi^*(\mathcal{H}om_{\mathcal{O}_{X'}}
+      (\widetilde{M}',\widetilde{N}'))\ar[r]
+    & \mathcal{H}om_{\mathcal{O}_X}(\widetilde{M},\widetilde{N})
+  }
+\]
+é comutativo (sendo a segunda linha horizontal o homomorfismo canônico \sref[0]{0.4.4.6-fr}).
+\end{env}
+\oldpage[II]{48}
+
+\begin{env}[2.8.15]
+\label{II.2.8.15-fr}
+Com as notações e as hipóteses de \sref{II.2.8.1-fr}, resulta de \sref{II.2.4.7-fr} que não se altera o morfismo $\Phi$, a menos de isomorfismos, substituindo $S_0$ e $S'_0$ por $\mathbf{Z}$ e $\varphi_0$ pela aplicação identidade e, em seguida, substituindo $S$ e $S'$ por $S^{(d)}$ e ${S'}^{(d)}$, respectivamente ($d>0$), e $\varphi$ por sua restrição $\varphi^{(d)}$ a $S^{(d)}$.
+\end{env}
+
+\subsection{Subpré-esquemas fechados de um esquema $\operatorname{Proj}(S)$}
+\label{subsection:II.2.9-fr}
+
+\begin{env}[2.9.1]
+\label{II.2.9.1-fr}
+Se $\varphi:S\to S'$ é um homomorfismo de anéis graduados, diz-se que $\varphi$ é (TN)-\emph{sobrejetivo} (resp. (TN)-\emph{injetivo}, (TN)-\emph{bijetivo}) se existe um inteiro $n$ tal que, para $k\geq n$, $\varphi_k:S_k\to S'_k$ seja sobrejetivo (resp. injetivo, bijetivo).
+Resulta então de \sref{II.2.8.15-fr} que o estudo de $\Phi$ pode ser reduzido ao caso em que $\varphi$ é \emph{sobrejetivo} (resp. \emph{injetivo}, \emph{bijetivo}).
+Em vez de dizer que $\varphi$ é (TN)-bijetivo, diz-se também que se trata de um (TN)-\emph{isomorfismo}.
+\end{env}
+
+\begin{proposition}[2.9.2]
+\label{II.2.9.2-fr}
+Seja $S$ um anel graduado em graus positivos, e seja $X=\operatorname{Proj}(S)$.
+\begin{enumerate}
+  \item[{\rm(i)}] Se $\varphi:S\to S'$ é um homomorfismo (TN)-sobrejetivo de anéis graduados, o morfismo correspondente $\Phi$ \sref{II.2.8.1-fr} está definido em todo $\operatorname{Proj}(S')$ e é uma imersão fechada de $\operatorname{Proj}(S')$ em $X$.
+    Se $\mathfrak{J}$ é o núcleo de $\varphi$, o subpré-esquema fechado de $X$ associado a $\Phi$ é definido pelo feixe quase-coerente de ideais $\widetilde{\mathfrak{J}}$ de $\mathcal{O}_X$.
+  \item[{\rm(ii)}] Suponhamos, além disso, que o ideal $S_+$ seja gerado por um número finito de elementos homogêneos de grau~$1$.
+    Seja $X'$ um subpré-esquema fechado de $X$, definido por um feixe quase-coerente de ideais $\mathcal{J}$ de $\mathcal{O}_X$.
+    Seja $\mathfrak{J}$ o ideal graduado de $S$ que é a imagem inversa de $\Gamma_*(\mathcal{J})$ pelo homomorfismo canônico $\alpha:S\to\Gamma_*(\mathcal{O}_X)$ \sref{II.2.6.2-fr}, e ponhamos $S'=S/\mathfrak{J}$.
+    Então $X'$ é o subpré-esquema associado à imersão fechada $\operatorname{Proj}(S')\to X$ correspondente ao homomorfismo canônico de anéis graduados $S\to S'$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\medskip\noindent
+\begin{enumerate}
+  \item[{\rm(i)}] Pode-se supor que $\varphi$ seja sobrejetivo \sref{II.2.9.1-fr}.
+    Como, por hipótese, $\varphi(S_+)$ gera $S'_+$, tem-se $G(\varphi)=\operatorname{Proj}(S')$.
+    Por outro lado, a segunda afirmação verifica-se localmente em $X$;
+    seja, portanto, $f$ um elemento homogêneo de $S_+$, e ponhamos $f'=\varphi(f)$.
+    Como $\varphi$ é um homomorfismo sobrejetivo de anéis graduados, verifica-se imediatamente que $\varphi_{(f')}:S_{(f)}\to S'_{(f')}$ é sobrejetivo e que seu núcleo é $\mathfrak{J}_{(f)}$, o que conclui a prova de (i) \sref[I]{I.4.2.3-fr}.
+  \item[{\rm(ii)}] Em virtude de (i), fica-se reduzido a verificar que o homomorfismo $\widetilde{j}:\widetilde{\mathfrak{J}}\to\mathcal{O}_X$ deduzido da injeção canônica $j:\mathfrak{J}\to S$ é um isomorfismo de $\widetilde{\mathfrak{J}}$ sobre $\mathcal{J}$, o que resulta de \sref{II.2.7.11-fr}.
+\end{enumerate}
+\end{proof}
+
+Note-se que $\mathfrak{J}$ é o \emph{maior} dos ideais graduados $\mathfrak{J}'$ de $S$ tais que $\widetilde{j}(\widetilde{\mathfrak{J}}')=\mathcal{J}$, pois se verifica imediatamente, remontando às definições \sref{II.2.6.2-fr}, que essa relação implica $\alpha(\mathfrak{J}')\subset\Gamma_*(\mathcal{J})$.
+
+\begin{corollary}[2.9.3]
+\label{II.2.9.3-fr}
+Supõem-se satisfeitas as hipóteses de \sref{II.2.9.2-fr}[(i)] e, além disso, que o ideal $S_+$ seja gerado por $S_1$;
+então $\Phi^*((S(n))\supertilde)$ é canonicamente isomorfo a $(S'(n))\supertilde$ para todo $n\in\mathbf{Z}$ e, por conseguinte, $\Phi^*(\mathcal{F}(n))$ é canonicamente isomorfo a $\Phi^*(\mathcal{F})(n)$ para todo $\mathcal{O}_X$-módulo $\mathcal{F}$.
+\end{corollary}
+
+\begin{proof}
+Esse é um caso particular de \sref{II.2.8.8-fr}, levando em conta \sref{II.2.5.10.2-fr}.
+\end{proof}
+
+\begin{corollary}[2.9.4]
+\label{II.2.9.4-fr}
+Supõem-se satisfeitas as hipóteses de \sref{II.2.9.2-fr}[(ii)].
+Para que o subpré-esquema fechado $X'$ de $X$ seja íntegro, é necessário e suficiente que o ideal graduado $\mathfrak{J}$ seja primo em $S$.
+\end{corollary}
+\oldpage[II]{49}
+
+\begin{proof}
+Como $X'$ é isomorfo a $\operatorname{Proj}(S/\mathfrak{J})$, a condição é suficiente em virtude de \sref{II.2.4.4-fr}.
+Para ver que ela é necessária, consideremos a sequência exata $0\to\mathcal{J}\to\mathcal{O}_X\to\mathcal{O}_X/\mathcal{J}$, que fornece a sequência exata
+\[
+  0\longrightarrow\Gamma_*(\mathcal{J})
+  \longrightarrow\Gamma_*(\mathcal{O}_X)
+  \longrightarrow\Gamma_*(\mathcal{O}_X/\mathcal{J}).
+\]
+
+Basta provar que, se $f\in S_m$ e $g\in S_n$ são tais que a imagem em $\Gamma_*(\mathcal{O}_X/\mathcal{J})$ de $\alpha_{n+m}(fg)$ é nula, então uma das imagens de $\alpha_m(f)$ e $\alpha_n(g)$ é nula.
+Ora, por definição, essas imagens são seções dos $(\mathcal{O}_X/\mathcal{J})$-módulos invertíveis $\mathcal{L}=(\mathcal{O}_X/\mathcal{J})(m)$ e $\mathcal{L}'=(\mathcal{O}_X/\mathcal{J})(n)$ sobre o esquema íntegro $X'$;
+a hipótese implica que o produto dessas duas seções é nulo em $\mathcal{L}\otimes\mathcal{L}'$ (\sref{II.2.9.3-fr} e \sref{II.2.5.14.1-fr}) e, portanto, uma delas é nula em virtude de \sref[I]{I.7.4.4-fr}.
+\end{proof}
+
+\begin{corollary}[2.9.5]
+\label{II.2.9.5-fr}
+Sejam $A$ um anel, $M$ um $A$-módulo, $S$ uma $A$-álgebra graduada gerada pelo conjunto $S_1$ dos elementos homogêneos de grau~$1$, $u:M\to S_1$ um homomorfismo sobrejetivo de $A$-módulos, e $\overline{u}:\mathbf{S}(M)\to S$ o homomorfismo (de $A$-álgebras) da álgebra simétrica $\mathbf{S}(M)$ de $M$ em $S$ que prolonga $u$.
+O morfismo correspondente a $\overline{u}$ é então uma imersão fechada de $\operatorname{Proj}(S)$ em $\operatorname{Proj}(\mathbf{S}(M))$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, $\overline{u}$ é sobrejetivo por hipótese, e basta aplicar \sref{II.2.9.2-fr}.
+\end{proof}
+

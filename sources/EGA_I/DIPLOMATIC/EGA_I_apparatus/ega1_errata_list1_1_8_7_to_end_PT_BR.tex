@@ -1,0 +1,203 @@
+\begin{corollary}[1.8.7]
+\label{ega2:addendum:I.1.8.7-fr}
+Sob as hipóteses de \textup{\hyperref[ega2:addendum:I.1.8.6-fr]{(1.8.6)}},
+para todo $A$-módulo $M$ e todo $\sh{O}_X$-módulo $\sh{F}$, há um
+isomorfismo canônico funtorial em $M$ e $\sh{F}$
+\begin{equation}
+\label{ega2:addendum:I.1.8.7.1-fr}
+  \Hom_{\sh{O}_S}(\widetilde M,u_*(\sh{F}))
+  \xrightarrow{\sim}\Hom_A(M,\Gamma(X,\sh{F})).
+\tag{1.8.7.1}
+\end{equation}
+\end{corollary}
+
+Com efeito, em virtude de (\textbf{0}, 4.4.3) e do lema
+\hyperref[ega2:addendum:I.1.8.5-fr]{(1.8.5)}, há um isomorfismo canônico
+de bifuntores
+\[
+  \Hom_{\sh{O}_S}(\widetilde M,u_*(\sh{F}))
+  \xrightarrow{\sim}\Hom_{A'}(M',i_*(u_*(\sh{F})))
+\]
+e é claro que o segundo membro é precisamente $\Hom_A(M,\Gamma(X,\sh{F}))$.
+Note-se que o homomorfismo canônico
+\hyperref[ega2:addendum:I.1.8.7.1-fr]{(1.8.7.1)} faz corresponder a todo
+$\sh{O}_S$-homomorfismo $h:\widetilde M\to u_*(\sh{F})$ (em outras palavras,
+a todo $u$-morfismo $\widetilde M\to\sh{F}$) o $A$-homomorfismo
+$\Gamma(h):M\to\Gamma(S,u_*(\sh{F}))=\Gamma(X,\sh{F})$.
+
+\begin{env}[1.8.8]
+\label{ega2:addendum:I.1.8.8-fr}
+Com a notação de \hyperref[ega2:addendum:I.1.8.4-fr]{(1.8.4)}, é claro
+(\textbf{0}, 4.1.1) que todo morfismo de espaços anelados
+$(\psi,\theta):X\to S'$ equivale ao dado de um homomorfismo de anéis
+$A\to\Gamma(X,\sh{O}_X)$. Pode-se, portanto, também interpretar
+\hyperref[ega2:addendum:I.1.8.1-fr]{(1.8.1)} como definindo uma bijeção
+canônica $\Hom(X,S)\xrightarrow{\sim}\Hom(X,S')$
+(onde, naturalmente, se trata no segundo membro de morfismos de espaços
+anelados, pois, em geral, $A$ não é um anel local). Mais geralmente,
+se $X,Y$ são dois espaços localmente anelados e se $(Y',A')$ é o espaço
+anelado cujo espaço subjacente se reduz a um ponto e cujo feixe de
+anéis $A'$ é o feixe simples definido pelo anel
+$\Gamma(Y,O_Y)$, pode-se interpretar
+\hyperref[ega2:addendum:I.1.8.2.1-fr]{(1.8.2.1)} como uma aplicação
+\begin{equation}
+\label{ega2:addendum:I.1.8.8.1-fr}
+  \rho:\Hom_{\mathit{an}}(X,Y)\to\Hom(X,Y')
+\tag{1.8.8.1}
+\end{equation}
+O resultado de \hyperref[ega2:addendum:I.1.8.3-fr]{(1.8.3)} interpreta-se,
+portanto, dizendo que os esquemas afins se caracterizam, entre os
+espaços localmente anelados, como aqueles para os quais a restrição
+de $\rho$ a $\Hom(X,Y)$:
+\begin{equation}
+\label{ega2:addendum:I.1.8.8.2-fr}
+  \rho':\Hom(X,Y)\to\Hom(X,Y')
+\tag{1.8.8.2}
+\end{equation}
+é \emph{bijetiva} para \emph{todo} espaço localmente anelado $X$. Em um
+capítulo posterior, generalizaremos essa definição, o que permitirá
+associar a um espaço anelado \emph{qualquer} $Z$ (e não mais apenas a um
+espaço anelado cujo espaço subjacente se reduz a um ponto) um espaço
+localmente anelado que voltaremos a chamar $\Spec(Z)$; esse será o
+ponto de partida de uma teoria «relativa» dos pré-esquemas sobre espaços
+anelados quaisquer, estendendo os resultados do cap.~I.
+\end{env}
+
+\begin{env}[1.8.9]
+\label{ega2:addendum:I.1.8.9-fr}
+Podem-se considerar os pares $(X,\sh{F})$ formados por um espaço
+localmente anelado $X$ e um $\sh{O}_X$-módulo $\sh{F}$ como formando
+uma categoria, sendo um \emph{morfismo} $(X,\sh{F})\to(Y,\sh{G})$
+dessa categoria um par $(u,h)$ formado por um morfismo de espaços
+\oldpage[II]{221}
+localmente anelados $u:X\to Y$ e por um $u$-morfismo
+$h:\sh{G}\to\sh{F}$ de módulos; esses
+morfismos (para $(X,\sh{F})$ e $(Y,\sh{G})$ fixados) formam um conjunto
+que denotaremos por $\Hom((X,\sh{F}),(Y,\sh{G}))$; a aplicação
+$(u,h)\to(\rho'(u),\Gamma(h))$ é uma aplicação canônica
+\begin{equation}
+\label{ega2:addendum:I.1.8.9.1-fr}
+\begin{split}
+  \Hom((X,\sh{F}),(Y,\sh{G}))\to
+  \Hom\bigl(
+    &(\Gamma(Y,\sh{O}_Y),\Gamma(Y,\sh{G})),\\
+    &(\Gamma(X,\sh{O}_X),\Gamma(X,\sh{F}))
+  \bigr)
+\end{split}
+\tag{1.8.9.1}
+\end{equation}
+\emph{funtorial} em $(X,\sh{F})$ e $(Y,\sh{G})$, sendo o segundo membro
+o conjunto dos di-homomorfismos correspondentes aos anéis e aos
+módulos considerados (\textbf{0}, 1.0.2).
+\end{env}
+
+\begin{corollary}[1.8.10]
+\label{ega2:addendum:I.1.8.10-fr}
+Sejam $Y$ um espaço localmente anelado e $\sh{G}$ um $\sh{O}_Y$-módulo.
+Para que $Y$ seja um esquema afim e $\sh{G}$ um $\sh{O}_Y$-módulo
+quase-coerente, é necessário e suficiente que, para todo par
+$(X,\sh{F})$ formado por um espaço localmente anelado $X$ e um
+$\sh{O}_X$-módulo $\sh{F}$, a aplicação canônica
+\textup{\hyperref[ega2:addendum:I.1.8.8.1-fr]{(1.8.8.1)}} seja bijetiva.
+\end{corollary}
+
+Deixamos ao leitor a tarefa de desenvolver o raciocínio, calcado no de
+\hyperref[ega2:addendum:I.1.8.3-fr]{(1.8.3)}, no qual se utilizam
+\hyperref[ega2:addendum:I.1.8.1-fr]{(1.8.1)} e
+\hyperref[ega2:addendum:I.1.8.7-fr]{(1.8.7)}.
+
+\begin{remark}[1.8.11]
+\label{ega2:addendum:I.1.8.11-fr}
+Os enunciados (1.7.3), (1.7.4) e (2.2.4) são casos particulares de
+\hyperref[ega2:addendum:I.1.8.1-fr]{(1.8.1)}, assim como a definição
+(1.6.1); do mesmo modo, (2.2.5) decorre de
+\hyperref[ega2:addendum:I.1.8.7-fr]{(1.8.7)}. A proposição
+\hyperref[ega2:addendum:I.1.8.7-fr]{(1.8.7)} também fornece (1.6.3)
+(e, portanto, (1.6.4)) como caso particular, pois, se $X$ é afim e
+$\Gamma(X,\sh{F})=N$, os funtores
+$M\to\Hom_{\sh{O}_S}(\widetilde M,u_*(\widetilde N))$ e
+$M\to\Hom_{\sh{O}_S}(\widetilde M,(N_{[\vphi]})\supertilde)$
+(onde $\vphi:A\to\Gamma(X,\sh{O}_X)$ corresponde a $u$) são isomorfos
+por \hyperref[ega2:addendum:I.1.8.7-fr]{(1.8.7)} e (1.3.8). Finalmente,
+(1.6.5) (e, portanto, (1.6.6)) decorre de
+\hyperref[ega2:addendum:I.1.8.6-fr]{(1.8.6)} e do fato de que, para
+todo $f\in A$, os $A_f$-módulos
+$N'\otimes_{A'}A_f$ e $(N'\otimes_{A'}A)_f$
+(com a notação de (1.6.5)) são canonicamente isomorfos.
+\end{remark}
+
+Inserir após (\textbf{I}, \textbf{3.2.8}):
+
+\begin{env}[3.2.9]
+\label{ega2:addendum:I.3.2.9-fr}
+Decorre de \hyperref[ega2:addendum:I.1.8.1-fr]{(1.8.1)} que se pode
+precisar (3.2.2) da seguinte forma: $Z=\Spec(B\otimes_A C)$ não é
+apenas um produto de $X=\Spec(B)$ e de $Y=\Spec(C)$ na categoria
+dos $S$-\emph{pré-esquemas}, mas também na categoria dos
+\emph{espaços localmente anelados}, \emph{sobre} $S$ (com uma
+definição dos $S$-morfismos calcada na de (2.5.2)). A demonstração
+de (3.2.6) prova então, de fato, que, para dois $S$-pré-esquemas
+quaisquer $X,Y$, o pré-esquema $X\times_S Y$ não é apenas o produto
+de $X$ e $Y$ na categoria dos $S$-pré-esquemas, mas também na categoria
+dos espaços localmente anelados sobre o pré-esquema $S$.
+\end{env}
+
+\paragraph{(I, 4.4.5)}
+Na 14ª linha a contar de baixo da p.~126, substitua $B$ por $A$;
+na 13ª linha a contar de baixo, substitua $A$-álgebra por $B$-álgebra.
+
+\paragraph{(I, 5.3.5)}
+Na 2ª linha a contar de baixo da p.~132, substitua $Y\to S$ por $g:Y\to S$.
+
+\paragraph{(I, 6.3.2.1)}
+Na 6ª linha a contar de baixo da p.~144, leia-se: $D(g_i)\subset W$.
+
+\paragraph{(I, 7.3.8)}
+Substitua o texto atual, que está errado, pelo seguinte:
+
+Sejam $X,Y$ dois pré-esquemas \emph{íntegros}, o que implica que
+$\sh{R}(X)$ (resp. $\sh{R}(Y)$) é um $\sh{O}_X$-módulo (resp. um
+$\sh{O}_Y$-módulo) quase-coerente (7.3.3). Seja $f:X\to Y$ um morfismo
+\emph{dominante}; então existe um homomorfismo canônico de
+$\sh{O}_X$-módulos
+\oldpage[II]{222}
+\begin{equation}
+\label{ega2:addendum:I.7.3.8.1-fr}
+  \tau:f^*(\sh{R}(Y))\to\sh{R}(X).
+\tag{7.3.8.1}
+\end{equation}
+
+Suponhamos primeiro $X=\Spec(A)$ e $Y=\Spec(B)$ afins, de anéis
+íntegros $A$ e $B$, de modo que $f$ corresponde a um homomorfismo
+injetivo $B\to A$, que se prolonga em um monomorfismo $L\to K$
+do corpo de frações $L$ de $B$ no corpo de frações $K$ de $A$.
+O homomorfismo \hyperref[ega2:addendum:I.7.3.8.1-fr]{(7.3.8.1)}
+corresponde então ao homomorfismo canônico $L\otimes_B A\to K$
+(1.6.5). No caso geral, para todo par de abertos afins não vazios
+$U\subset X$, $V\subset Y$ tais que $f(U)\subset V$, define-se da maneira
+anterior um homomorfismo $\tau_{U,V}$ e constata-se imediatamente que, se
+$U'\subset U$, $V'\subset V$, $f(U')\subset V'$, então $\tau_{U,V}$
+prolonga $\tau_{U',V'}$, donde nossa afirmação. Se $x,y$ são os pontos
+genéricos de $X$ e $Y$, respectivamente, tem-se $f(x)=y$,
+\[
+  \bigl(f^*(\sh{R}(Y))\bigr)_x
+  =\sh{O}_y\otimes_{\sh{O}_y}\sh{O}_x
+  =\sh{O}_x
+\]
+(\textbf{0}, 4.3.1) e $\tau_x$ é, portanto, um \emph{isomorfismo}.
+
+\paragraph{(I, 9.5.2)}
+Nas 3 últimas linhas da p.~176 e nas 5 primeiras da p.~177,
+substitua em toda parte $X'$ por $Y'$ e $X''$ por $Y''$.
+
+\paragraph{(I, 10.5.4)}
+Na 11ª linha a contar de baixo da p.~187, substitua (10.3.4) por (10.3.5).
+
+\paragraph{(I, 10.6.3)}
+Na 3ª linha a contar de baixo da p.~189, substitua $X$ por $\mathfrak X$.
+
+\paragraph{(I, 10.14.2)}
+Na linha 5 da p.~210, substitua «$\sh{O}_{\mathfrak X}$-\emph{módulo
+coerente}» por «\emph{ideal coerente de} $\sh{O}_{\mathfrak X}$»; na linha 7,
+substitua «$\sh{O}_{\mathfrak X}$-módulos coerentes» por «ideais coerentes
+de $\sh{O}_{\mathfrak X}$».

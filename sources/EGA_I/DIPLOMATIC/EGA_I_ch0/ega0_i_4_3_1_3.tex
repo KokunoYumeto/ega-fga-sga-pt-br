@@ -1,0 +1,106 @@
+\subsection{Imagem inversa de um $\mathcal{B}$-Módulo}
+\label{subsection:0.4.3-fr}
+
+\begin{env}[4.3.1]
+\label{0.4.3.1-fr}
+Com as hipóteses e notações de (4.2.1), seja $\mathcal{G}$ um
+$\mathcal{B}$-Módulo e seja $\psi^*(\mathcal{G})$ sua imagem inversa
+(3.7.1), que é, portanto, um feixe de grupos abelianos sobre $X$. A
+definição das seções de $\psi^*(\mathcal{G})$ e de $\psi^*(\mathcal{B})$
+(3.7.1) mostra que $\psi^*(\mathcal{G})$ é canonicamente munido de uma
+estrutura de $\psi^*(\mathcal{B})$-Módulo. Por outro lado, o
+homomorfismo $\theta^\sharp:\psi^*(\mathcal{B})\to\mathcal{A}$ mune
+$\mathcal{A}$ de uma estrutura de $\psi^*(\mathcal{B})$-Módulo, que
+denotaremos por $\mathcal{A}_{[\theta]}$ quando for preciso evitar
+confusão. O produto tensorial
+$\psi^*(\mathcal{G})\otimes_{\psi^*(\mathcal{B})}\mathcal{A}_{[\theta]}$
+é então munido de uma estrutura de $\mathcal{A}$-Módulo. Diremos que
+esse $\mathcal{A}$-Módulo é a \emph{imagem
+\oldpage[0\textsubscript{I}]{41}
+inversa de $\mathcal{G}$ pelo morfismo}
+$\Psi$ e o denotaremos por $\Psi^*(\mathcal{G})$. Se $\mathcal{G}_1$,
+$\mathcal{G}_2$ são dois $\mathcal{B}$-Módulos sobre $Y$ e $v$ é um
+$\mathcal{B}$-homomorfismo $\mathcal{G}_1\to\mathcal{G}_2$,
+$\psi^*(v)$ é, como se verifica imediatamente, um
+$\psi^*(\mathcal{B})$-homomorfismo de $\psi^*(\mathcal{G}_1)$ em
+$\psi^*(\mathcal{G}_2)$. Portanto, $\psi^*(v)\otimes1$ é um
+$\mathcal{A}$-homomorfismo $\Psi^*(\mathcal{G}_1)\to\Psi^*(\mathcal{G}_2)$,
+que denotaremos por $\Psi^*(v)$. Assim, definiu-se $\Psi^*$ como um
+\emph{funtor covariante} da categoria dos $\mathcal{B}$-Módulos para a
+dos $\mathcal{A}$-Módulos. Aqui, esse funtor (ao contrário de $\psi^*$)
+em geral deixa de ser exato e é apenas \emph{exato à direita}, pois
+o produto tensorial com $\mathcal{A}$ é um funtor exato à direita na
+categoria dos $\psi^*(\mathcal{B})$-Módulos.
+
+Para todo $x\in X$, tem-se
+\[
+  (\Psi^*(\mathcal{G}))_x
+  =\mathcal{G}_{\psi(x)}\otimes_{\mathcal{B}_{\psi(x)}}\mathcal{A}_x,
+\]
+em virtude de (3.7.2). Portanto, o suporte de $\Psi^*(\mathcal{G})$ está
+contido em $\psi^{-1}(\operatorname{Supp}\mathcal{G})$.
+\end{env}
+
+\begin{env}[4.3.2]
+\label{0.4.3.2-fr}
+Seja $(\mathcal{G}_\lambda)$ um sistema indutivo de $\mathcal{B}$-Módulos
+e seja $\mathcal{G}=\varinjlim\mathcal{G}_\lambda$ seu limite indutivo.
+Os homomorfismos canônicos $\mathcal{G}_\lambda\to\mathcal{G}$ definem
+$\psi^*(\mathcal{B})$-homomorfismos
+$\psi^*(\mathcal{G}_\lambda)\to\psi^*(\mathcal{G})$, que dão um
+homomorfismo canônico
+\[
+  \varinjlim\psi^*(\mathcal{G}_\lambda)
+  \longrightarrow
+  \psi^*(\mathcal{G}).
+\]
+Como o talo em um ponto de um limite indutivo de feixes é o limite
+indutivo dos talos no mesmo ponto (G, II, 1.11), o homomorfismo
+canônico precedente é \emph{bijetivo} (3.7.2). Além disso, o produto
+tensorial comuta com os limites indutivos de feixes, e tem-se, portanto,
+um \emph{isomorfismo canônico funtorial}
+\[
+  \varinjlim\Psi^*(\mathcal{G}_\lambda)
+  \xrightarrow{\sim}
+  \Psi^*\bigl(\varinjlim\mathcal{G}_\lambda\bigr)
+\]
+de $\mathcal{A}$-Módulos.
+
+Por outro lado, para uma soma direta finita $\bigoplus_i\mathcal{G}_i$
+de $\mathcal{B}$-Módulos, é claro que
+\[
+  \psi^*\bigl(\bigoplus_i\mathcal{G}_i\bigr)
+  =\bigoplus_i\psi^*(\mathcal{G}_i),
+\]
+e, portanto, tomando o produto tensorial com $\mathcal{A}_{[\theta]}$,
+\[
+  \Psi^*\bigl(\bigoplus_i\mathcal{G}_i\bigr)
+  =\bigoplus_i\Psi^*(\mathcal{G}_i).
+  \tag{4.3.2.1}\label{0.4.3.2.1-fr}
+\]
+Passando ao limite indutivo, deduz-se do que precede que a igualdade
+anterior ainda vale para uma soma direta \emph{qualquer}.
+\end{env}
+
+\begin{env}[4.3.3]
+\EGAReaderTarget{canon-ref.0.4.3.3-fr}{0.4.3.3-fr}
+Sejam $\mathcal{G}_1$, $\mathcal{G}_2$ dois $\mathcal{B}$-Módulos. Da
+definição das imagens inversas de feixes de grupos abelianos (3.7.1),
+deduz-se imediatamente um homomorfismo canônico
+\[
+  \psi^*(\mathcal{G}_1)\otimes_{\psi^*(\mathcal{B})}\psi^*(\mathcal{G}_2)
+  \longrightarrow
+  \psi^*(\mathcal{G}_1\otimes_{\mathcal{B}}\mathcal{G}_2)
+\]
+de $\psi^*(\mathcal{B})$-Módulos. Como o talo do produto tensorial de
+feixes em um ponto é o produto tensorial dos talos nesse ponto
+(G, II, 2.8), deduz-se de (3.7.2) que o homomorfismo precedente é de
+fato um \emph{isomorfismo}. Tomando o produto tensorial com
+$\mathcal{A}$, deduz-se um \emph{isomorfismo canônico} funtorial
+\[
+  \Psi^*(\mathcal{G}_1)\otimes_{\mathcal{A}}\Psi^*(\mathcal{G}_2)
+  \xrightarrow{\sim}
+  \Psi^*(\mathcal{G}_1\otimes_{\mathcal{B}}\mathcal{G}_2).
+  \tag{4.3.3.1}\label{0.4.3.3.1-fr}
+\]
+\end{env}

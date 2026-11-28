@@ -1,0 +1,61 @@
+\subsection{Mudança de anéis}
+\label{subsection:0.6.2-fr}
+
+Quando um grupo aditivo $M$ é munido de várias estruturas de módulo em
+relação a anéis $A$, $B$, \ldots, em vez de dizer que $M$ é plano
+como $A$-módulo, $B$-módulo, \ldots, diremos às vezes também que $M$
+é $A$-\emph{plano}, $B$-\emph{plano}, \ldots
+
+\begin{env}[6.2.1]
+\label{0.6.2.1-fr}
+Sejam $A$ e $B$ dois anéis, $M$ um $A$-módulo, $N$ um
+$(A,B)$-bimódulo. Se $M$ é plano e se $N$ é $B$-plano, então
+$M\otimes_A N$ é $B$-plano. Em particular, se $M$ e $N$ são dois
+$A$-módulos planos, $M\otimes_A N$ é um $A$-módulo plano. Se $B$ é uma
+$A$-álgebra e se $M$ é
+\oldpage[0\textsubscript{I}]{56}
+um $A$-módulo plano, o $B$-módulo $M_{(B)}=M\otimes_A B$ é plano. Finalmente, se
+$B$ é uma $A$-álgebra que é plana como $A$-módulo, e se $N$ é
+um $B$-módulo plano, então $N$ é também $A$-plano.
+\end{env}
+
+\begin{env}[6.2.2]
+\label{0.6.2.2-fr}
+Sejam $A$ um anel, $B$ uma $A$-álgebra plana como $A$-módulo.
+Sejam $M$, $N$ dois $A$-módulos, tais que $M$ admita uma apresentação
+finita; então o homomorfismo canônico
+\[
+  \operatorname{Hom}_A(M,N)\otimes_A B
+  \longrightarrow
+  \operatorname{Hom}_B(M\otimes_A B,N\otimes_A B)
+  \tag{6.2.2.1}
+\]
+(que transforma $u\otimes b$ no homomorfismo
+$m\otimes b'\to u(m)\otimes b'b$) é um isomorfismo.
+\end{env}
+
+\begin{env}[6.2.3]
+\label{0.6.2.3-fr}
+Seja $(A_\lambda,\varphi_{\mu\lambda})$ um sistema indutivo filtrante
+de anéis; seja $A=\varinjlim A_\lambda$. Seja, por outro lado, para cada
+$\lambda$, $M_\lambda$ um $A_\lambda$-módulo e para $\lambda\leq\mu$ seja
+$\theta_{\mu\lambda}:M_\lambda\to M_\mu$ um
+$\varphi_{\mu\lambda}$-homomorfismo, tal que
+$(M_\lambda,\theta_{\mu\lambda})$ seja um sistema indutivo;
+$M=\varinjlim M_\lambda$ é então um $A$-módulo. Assim, se para todo
+$\lambda$, $M_\lambda$ é um $A_\lambda$-módulo \emph{plano}, então $M$ é
+um $A$-módulo \emph{plano}. De fato, seja $\mathfrak{J}$ um ideal \emph{de
+tipo finito} de $A$; pela definição de limite indutivo, existem um
+índice $\lambda$ e um ideal $\mathfrak{J}_\lambda$ de $A_\lambda$ tais que
+$\mathfrak{J}=\mathfrak{J}_\lambda A$. Se se põe
+$\mathfrak{J}'_\mu=\mathfrak{J}_\lambda A_\mu$ para $\mu\geq\lambda$, tem-se
+também $\mathfrak{J}=\varinjlim\mathfrak{J}'_\mu$ (onde $\mu$ percorre os
+índices $\geq\lambda$), de onde (sendo o funtor $\varinjlim$ exato e
+comutando com o produto tensorial)
+\[
+  M\otimes_A\mathfrak{J}
+  =\varinjlim(M_\mu\otimes_{A_\mu}\mathfrak{J}'_\mu)
+  =\varinjlim\mathfrak{J}'_\mu M_\mu
+  =\mathfrak{J}M.
+\]
+\end{env}

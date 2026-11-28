@@ -1,0 +1,95 @@
+% R585: EGA I, 0, 3.1.1--3.1.3, com ambas as notas.
+% Tradução: OpenAI Codex, GPT-6.1 Sol, esforço Ultra.
+\section{Complementos sobre os feixes}
+\label{section:0.3-fr}
+
+\subsection{Feixes com valores em uma categoria}
+\label{subsection:0.3.1-fr}
+
+\begin{env}[3.1.1]
+\label{0.3.1.1-fr}
+Sejam $\boldsymbol{K}$ uma categoria, $(A_\alpha)_{\alpha\in I}$,
+$(A_{\alpha\beta})_{(\alpha,\beta)\in I\times I}$ duas famílias de objetos de
+$\boldsymbol{K}$ tais que $A_{\beta\alpha}=A_{\alpha\beta}$, e
+$(\rho_{\alpha\beta})_{(\alpha,\beta)\in I\times I}$ uma família de morfismos
+$\rho_{\alpha\beta}:A_\alpha\to A_{\alpha\beta}$. Diremos que um par
+formado por um objeto $A$ de $\boldsymbol{K}$ e uma família de morfismos
+$\rho_\alpha:A\to A_\alpha$ é \emph{solução do problema universal} definido
+pelos dados das famílias $(A_\alpha)$, $(A_{\alpha\beta})$ e
+$(\rho_{\alpha\beta})$ se, para todo objeto $B$ de $\boldsymbol{K}$, a aplicação
+que a todo $f\in\operatorname{Hom}(B,A)$ faz corresponder a família
+$(\rho_\alpha\circ f)\in\prod_\alpha\operatorname{Hom}(B,A_\alpha)$ é uma
+\emph{bijeção} de $\operatorname{Hom}(B,A)$ sobre o conjunto das $(f_\alpha)$
+tais que
+$\rho_{\alpha\beta}\circ f_\alpha=\rho_{\beta\alpha}\circ f_\beta$ para todo
+par de índices $(\alpha,\beta)$. Vê-se imediatamente que, se existe tal
+solução, ela é única a menos de isomorfismo.
+\end{env}
+
+\begin{env}[3.1.2]
+\label{0.3.1.2-fr}
+Não recordaremos a definição de um \emph{pré-feixe}
+$U\to\mathcal{F}(U)$ sobre um espaço topológico $X$, com valores em uma
+categoria $\boldsymbol{K}$ (G, I, 1.9); diremos que tal pré-feixe é um
+\emph{feixe com valores em $\boldsymbol{K}$} se satisfaz o axioma
+seguinte:
+
+\smallskip
+\noindent
+\textup{(F)} \emph{Para toda cobertura $(U_\alpha)$ de um aberto $U$ de $X$
+por abertos $U_\alpha$ contidos em $U$, se se denotar por $\rho_\alpha$
+\textup{(resp. $\rho_{\alpha\beta}$)} o morfismo de restrição}
+\[
+  \mathcal{F}(U)\to\mathcal{F}(U_\alpha)
+  \qquad
+  \bigl(\text{resp. }\mathcal{F}(U_\alpha)
+  \to\mathcal{F}(U_\alpha\cap U_\beta)\bigr),
+\]
+
+\oldpage[0\textsubscript{I}]{24}
+
+\emph{o par formado por $\mathcal{F}(U)$ e a família $(\rho_\alpha)$ é
+solução do problema universal para $(\mathcal{F}(U_\alpha))$,
+$(\mathcal{F}(U_\alpha\cap U_\beta))$ e $(\rho_{\alpha\beta})$ \textup{(3.1.1)}}%
+\footnote{É um caso particular da noção geral de \emph{limite
+projetivo} (não filtrante) (\emph{ver} (T, I, 1.8) e o livro em preparação
+anunciado na Introdução).}.
+
+Isso equivale a dizer que, para todo objeto $T$ de $\boldsymbol{K}$, a
+família $U\to\operatorname{Hom}(T,\mathcal{F}(U))$ é um \emph{feixe
+de conjuntos}.
+\end{env}
+
+\begin{env}[3.1.3]
+\label{0.3.1.3-fr}
+Suponhamos que $\boldsymbol{K}$ seja a categoria definida por uma «espécie de
+estrutura com morfismos» $\Sigma$, sendo os objetos de $\boldsymbol{K}$, portanto,
+os conjuntos munidos de estruturas de espécie $\Sigma$ e os morfismos os de
+$\Sigma$. Suponhamos que a categoria $\boldsymbol{K}$ satisfaça ainda a
+condição seguinte:
+
+\smallskip
+\noindent
+\textup{(E)} Se $(A,(\rho_\alpha))$ é solução de um problema de aplicação
+universal \emph{na categoria $\boldsymbol{K}$} para famílias
+$(A_\alpha)$, $(A_{\alpha\beta})$, $(\rho_{\alpha\beta})$, então é também
+solução do problema de aplicação universal para as mesmas famílias
+\emph{na categoria dos conjuntos} (isto é, quando se consideram $A$,
+os $A_\alpha$ e $A_{\alpha\beta}$ como conjuntos, os $\rho_\alpha$ e
+$\rho_{\alpha\beta}$ como aplicações)%
+\footnote{Pode-se provar que isso também significa que o funtor canônico
+$\boldsymbol{K}\to(\mathrm{Ens})$ \emph{comuta com os limites projetivos} (não
+necessariamente filtrantes).}.
+
+Nessas condições, a condição (F) implica que, considerado como
+pré-feixe de \emph{conjuntos}, $U\to\mathcal{F}(U)$ é um \emph{feixe}.
+Além disso, para que uma aplicação $u:T\to\mathcal{F}(U)$ seja um morfismo de
+$\boldsymbol{K}$, é necessário e suficiente, em virtude de (F), que cada aplicação
+$\rho_\alpha\circ u$ seja um morfismo $T\to\mathcal{F}(U_\alpha)$, o que
+significa que a estrutura de espécie $\Sigma$ em $\mathcal{F}(U)$ é
+\emph{estrutura inicial} para os morfismos $\rho_\alpha$. Reciprocamente,
+suponhamos que um pré-feixe $U\to\mathcal{F}(U)$ sobre $X$, com valores em
+$\boldsymbol{K}$, seja um \emph{feixe de conjuntos} e satisfaça a condição
+anterior; fica claro então que satisfaz (F), logo é um
+\emph{feixe com valores em $\boldsymbol{K}$}.
+\end{env}

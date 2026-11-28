@@ -1,0 +1,258 @@
+\section{Os esquemas de Chevalley}
+\label{section:I.8-fr}
+
+\subsection{Anéis locais aparentados}
+\label{subsection:I.8.1-fr}
+
+Para todo anel local $A$, denotaremos por $\mathfrak m(A)$ o ideal maximal de $A$.
+\begin{lemma}[8.1.1]
+\label{I.8.1.1-fr}
+Sejam $A$ e $B$ dois anéis locais tais que $A\subset B$.
+As condições seguintes são equivalentes.
+\begin{enumerate}
+  \item[{\rm(i)}] $\mathfrak m(B)\cap A=\mathfrak m(A)$.
+  \item[{\rm(ii)}] $\mathfrak m(A)\subset\mathfrak m(B)$.
+  \item[{\rm(iii)}] $1$ não pertence ao ideal de $B$ gerado por $\mathfrak m(A)$.
+\end{enumerate}
+\end{lemma}
+
+
+É evidente que (i) implica (ii), e que (ii) implica (iii);
+por fim, se (iii) é satisfeita, então $\mathfrak m(B)\cap A$ contém $\mathfrak m(A)$ e não contém $1$, sendo, portanto, igual a $\mathfrak m(A)$.
+
+Quando são satisfeitas as condições equivalentes de \sref{I.8.1.1-fr}, diz-se que $B$ \emph{domina} $A$;
+isso equivale a dizer que a injeção $A\to B$ é um homomorfismo \emph{local}.
+É claro que, no conjunto dos subanéis locais de um anel $R$, a relação de dominação é uma relação de ordem.
+
+
+\begin{env}[8.1.2]
+\label{I.8.1.2-fr}
+Consideremos agora um \emph{corpo} $R$.
+Para todo subanel $A$ de $R$, denotaremos por $L(A)$ o conjunto dos anéis locais $A_\mathfrak p$, onde $\mathfrak p$ percorre o espectro primo de $A$;
+tais anéis locais são identificados com os subanéis de $R$ que contêm $A$.
+Como $\mathfrak p=(\mathfrak p A_\mathfrak p)\cap A$, a aplicação $\mathfrak p\to A_\mathfrak p$ de $\operatorname{Spec}(A)$ em $L(A)$ é bijetiva.
+\end{env}
+
+\begin{lemma}[8.1.3]
+\label{I.8.1.3-fr}
+Sejam $R$ um corpo e $A$ um subanel de $R$.
+Para que um subanel local $M$ de $R$ domine um anel $A_\mathfrak p\in L(A)$, é necessário e suficiente que $A\subset M$;
+o anel local $A_\mathfrak p$ dominado por $M$ é então único e corresponde a $\mathfrak p=\mathfrak m(M)\cap A$.
+\end{lemma}
+
+
+Com efeito, se $M$ domina $A_\mathfrak p$, então $\mathfrak m(M)\cap A_\mathfrak p=\mathfrak p A_\mathfrak p$ por \sref{I.8.1.1-fr}, daí a unicidade de $\mathfrak p$;
+por outro lado, se $A\subset M$, então $\mathfrak m(M)\cap A=\mathfrak p$ é primo em $A$, e, como $A\setmin\mathfrak p\subset M$, tem-se $A_\mathfrak p\subset M$ e $\mathfrak p A_\mathfrak p\subset\mathfrak m(M)$, logo $M$ domina $A_\mathfrak p$.
+
+
+\oldpage[I]{165}
+\begin{lemma}[8.1.4]
+\label{I.8.1.4-fr}
+Sejam $R$ um corpo, $M$ e $N$ dois subanéis locais de $R$, e $P$ o subanel de $R$ gerado por $M\cup N$.
+As condições seguintes são equivalentes.
+\begin{enumerate}
+  \item[{\rm(i)}] Existe um ideal primo $\mathfrak p$ de $P$ tal que $\mathfrak m(M)=\mathfrak p\cap M$ e $\mathfrak m(N)=\mathfrak p\cap N$.
+  \item[{\rm(ii)}] O ideal $\mathfrak a$ gerado em $P$ por $\mathfrak m(M)\cup\mathfrak m(N)$ é distinto de $P$.
+  \item[{\rm(iii)}] Existe um subanel local $Q$ de $R$ que domina simultaneamente $M$ e $N$.
+\end{enumerate}
+\end{lemma}
+
+
+É claro que (i) implica (ii);
+reciprocamente, se $\mathfrak a\ne P$, então $\mathfrak a$ está contido em um ideal maximal $\mathfrak n$ de $P$ e, como $1\notin\mathfrak n$, $\mathfrak n\cap M$ contém $\mathfrak m(M)$ e é distinto de $M$, logo $\mathfrak n\cap M=\mathfrak m(M)$, e, do mesmo modo, $\mathfrak n\cap N=\mathfrak m(N)$.
+É claro que, se $Q$ domina $M$ e $N$, então $P\subset Q$ e $\mathfrak m(M)=\mathfrak m(Q)\cap M=(\mathfrak m(Q)\cap P)\cap M$, e $\mathfrak m(N)=(\mathfrak m(Q)\cap P)\cap N$, logo (iii) implica (i);
+a recíproca é evidente tomando $Q=P_\mathfrak p$.
+
+
+Quando são satisfeitas as condições de \sref{I.8.1.4-fr}, diz-se, com C.~Chevalley, que os anéis locais $M$ e $N$ são \emph{aparentados}.
+
+\begin{proposition}[8.1.5]
+\label{I.8.1.5-fr}
+Sejam $A$ e $B$ dois subanéis de um corpo $R$, e $C$ o subanel de $R$ gerado por $A\cup B$.
+As condições seguintes são equivalentes.
+\begin{enumerate}
+  \item[{\rm(i)}] Para todo anel local $Q$ que contenha $A$ e $B$, tem-se $A_\mathfrak p=B_\mathfrak q$, pondo $\mathfrak p=\mathfrak m(Q)\cap A$ e $\mathfrak q=\mathfrak m(Q)\cap B$.
+  \item[{\rm(ii)}] Para todo ideal primo $\mathfrak r$ de $C$, tem-se $A_\mathfrak p=B_\mathfrak q$, pondo $\mathfrak p=\mathfrak r\cap A$ e $\mathfrak q=\mathfrak r\cap B$.
+  \item[{\rm(iii)}] Se $M\in L(A)$ e $N\in L(B)$ são aparentados, então são idênticos.
+  \item[{\rm(iv)}] $L(A)\cap L(B)=L(C)$.
+\end{enumerate}
+\end{proposition}
+
+
+Os lemas~\sref{I.8.1.3-fr} e \sref{I.8.1.4-fr} provam que (i) e (iii) são equivalentes;
+é claro que (i) implica (ii), tomando $Q=C_\mathfrak r$;
+reciprocamente, (ii) implica (i), pois, se $Q$ contém $A\cup B$, então contém $C$, e, se $\mathfrak r=\mathfrak m(Q)\cap C$, tem-se $\mathfrak p=\mathfrak r\cap A$ e $\mathfrak q=\mathfrak r\cap B$, por \sref{I.8.1.3-fr}.
+É imediato que (iv) implica (i), pois, se $Q$ contém $A\cup B$, então domina um anel local $C_\mathfrak r\in L(C)$ por \sref{I.8.1.3-fr};
+por hipótese, tem-se $C_\mathfrak r\in L(A)\cap L(B)$, e \sref{I.8.1.1-fr} e \sref{I.8.1.3-fr} provam que $C_\mathfrak r=A_\mathfrak p=B_\mathfrak q$.
+Provemos, por fim, que (iii) implica (iv).
+Seja $Q\in L(C)$;
+$Q$ domina algum $M\in L(A)$ e algum $N\in L(B)$ por \sref{I.8.1.3-fr}; portanto, $M$ e $N$, sendo aparentados, são idênticos por hipótese.
+Como então $C\subset M$, $M$ domina algum $Q'\in L(C)$ por \sref{I.8.1.3-fr}; portanto, $Q$ domina $Q'$, de onde necessariamente, por \sref{I.8.1.3-fr}, $Q=Q'=M$, e assim $Q\in L(A)\cap L(B)$.
+Reciprocamente, se $Q\in L(A)\cap L(B)$, então $C\subset Q$; logo, por \sref{I.8.1.3-fr}, $Q$ domina algum $Q''\in L(C)\subset L(A)\cap L(B)$;
+$Q$ e $Q''$, sendo aparentados, são idênticos; portanto, $Q''=Q\in L(C)$, o que conclui a demonstração.
+
+
+\subsection{Anéis locais de um pré-esquema íntegro}
+\label{subsection:I.8.2-fr}
+
+\begin{env}[8.2.1]
+\label{I.8.2.1-fr}
+Seja $X$ um pré-esquema \emph{íntegro}, e seja $R$ seu corpo de funções racionais, idêntico ao anel local do ponto genérico $a$ de $X$;
+para todo $x\in X$, sabe-se que $\mathscr{O}_x$ se identifica canonicamente com um subanel de $R$ \sref{I.7.1.5-fr}, e, para toda função racional $f\in R$, o domínio de definição $\delta(f)$ de $f$ é o aberto formado pelos $x\in X$ tais que
+$f\in\mathscr{O}_x$.
+Resulta então de \sref{I.7.2.6-fr} que, para todo aberto $U\subset X$, tem-se
+\begin{equation}
+  \Gamma(U,\mathscr{O}_X)=\bigcap_{x\in U}\mathscr{O}_x
+  \tag{8.2.1.1}\label{I.8.2.1.1-fr}
+\end{equation}
+\end{env}
+\oldpage[I]{166}
+\begin{proposition}[8.2.2]
+\label{I.8.2.2-fr}
+Seja $X$ um pré-esquema íntegro, e seja $R$ seu corpo de funções racionais. Para que $X$ seja um esquema, é necessário e suficiente que a relação «$\mathscr{O}_x$ e $\mathscr{O}_y$ são aparentados» \sref{I.8.1.4-fr}, entre pontos $x$ e $y$ de $X$, implique que $x=y$.
+\end{proposition}
+
+
+Suponhamos satisfeita esta condição e mostremos que $X$ é separado.
+Sejam $U$ e $V$ dois abertos afins distintos de $X$, de anéis $A$ e $B$, respectivamente, identificados com subanéis de $R$;
+$U$ (resp. $V$) identifica-se então \sref{I.8.1.2-fr} com $L(A)$ (resp. $L(B)$), e a hipótese implica \sref{I.8.1.5-fr} que, se $C$ é o subanel de $R$ gerado por $A\cup B$, então $W=U\cap V$ se identifica com $L(A)\cap L(B)=L(C)$.
+Além disso, sabe-se (\cite{I-1}, p.~5-03, prop.~4~\emph{bis}) que todo subanel $E$ de $R$ é igual à interseção dos anéis locais pertencentes a $L(E)$;
+assim, $C$ se identifica com a interseção dos anéis $\mathscr{O}_z$ para $z\in W$, ou seja \sref{I.8.2.1.1-fr}, com $\Gamma(W,\mathscr{O}_X)$.
+Consideremos então o subpré-esquema induzido por $X$ sobre $W$;
+ao homomorfismo identidade $\varphi:C\to\Gamma(W,\mathscr{O}_X)$ corresponde \sref{I.2.2.4-fr} um morfismo $\Phi=(\psi,\theta):W\to\operatorname{Spec}(C)$;
+veremos que $\Phi$ é um \emph{isomorfismo} de pré-esquemas, de onde resultará que $W$ é um aberto \emph{afim}.
+A identificação de $W$ com $L(C)=\operatorname{Spec}(C)$ mostra que $\psi$ é \emph{bijetiva}.
+Por outro lado, para todo $x\in W$, $\theta_x^\sharp$ é a injeção $C_\mathfrak r\to\mathscr{O}_x$, onde $\mathfrak r=\mathfrak m_x\cap C$, e, por definição, $C_\mathfrak r$ se identifica com $\mathscr{O}_x$, de modo que $\theta_x^\sharp$ é bijetiva.
+Resta, pois, mostrar que $\psi$ é um \emph{homeomorfismo}, ou seja, que, para todo subconjunto fechado $F\subset W$, $\psi(F)$ é fechado em
+$\operatorname{Spec}(C)$.
+Ora, $F$ é o traço sobre $W$ de um subconjunto fechado de $U$ da forma $V(\mathfrak a)$, onde $\mathfrak a$ é um ideal de $A$;
+mostraremos que $\psi(F)=V(\mathfrak a C)$, o que provará nossa afirmação.
+Com efeito, os ideais primos de $C$ que contêm $\mathfrak a C$ são os ideais primos de $C$ que contêm $\mathfrak a$ e são, portanto, os ideais da forma $\psi(x)=\mathfrak m_x\cap C$, onde $\mathfrak a\subset\mathfrak m_x$ e $x\in W$;
+como, para $x\in W$, $\mathfrak a\subset\mathfrak m_x$ equivale a $x\in V(\mathfrak{a})$ e, portanto, a $x\in F=W\cap V(\mathfrak{a})$, tem-se de fato $\psi(F)=V(\mathfrak a C)$\footnote{\emph{[Trad.] O texto francês imprime $x\in V(\mathfrak a)=W\cap F$ para $x\in U$. Como $F$ foi definido imediatamente antes como o traço de $V(\mathfrak a)$ sobre $W$, a igualdade exigida é $F=W\cap V(\mathfrak a)$ e esta passagem diz respeito a $x\in W$.}}.
+
+Segue-se que $X$ é separado, pois $U\cap V$ é afim e seu anel $C$ é gerado pela união $A\cup B$ dos anéis de $U$ e $V$ \sref{I.5.5.6-fr}.
+
+Reciprocamente, suponhamos que $X$ seja separado, e sejam $x$ e $y$ pontos de $X$ tais que $\mathscr{O}_x$ e $\mathscr{O}_y$ sejam aparentados.
+Seja $U$ (resp. $V$) um aberto afim que contenha $x$ (resp. $y$), de anel $A$ (resp. $B$);
+sabe-se então que $U\cap V$ é afim e que seu anel $C$ é gerado por $A\cup B$ \sref{I.5.5.6-fr}.
+Se $\mathfrak p=\mathfrak m_x\cap A$ e $\mathfrak q=\mathfrak m_y\cap B$, então $A_\mathfrak p=\mathscr{O}_x$ e $B_\mathfrak q=\mathscr{O}_y$, e, como $A_\mathfrak p$ e $B_\mathfrak q$ são aparentados, existe um ideal primo $\mathfrak r$ de $C$ tal que $\mathfrak p=\mathfrak r\cap A$ e $\mathfrak q=\mathfrak r\cap B$ \sref{I.8.1.4-fr}.
+Mas existe então um ponto $z\in U\cap V$ tal que $\mathfrak r=\mathfrak m_z\cap C$, pois $U\cap V$ é afim, e tem-se evidentemente $x=z$ e $y=z$, de onde $x=y$.
+
+
+\begin{corollary}[8.2.3]
+\label{I.8.2.3-fr}
+Seja $X$ um esquema íntegro, e sejam $x$ e $y$ dois pontos de $X$.
+Para que $x\in\overline{\{y\}}$, é necessário e suficiente que
+$\mathscr{O}_x\subset\mathscr{O}_y$, ou, em outras palavras, que toda função racional
+definida em $x$ também esteja definida em $y$.
+\end{corollary}
+
+
+A condição é evidentemente necessária, pois o domínio de definição
+$\delta(f)$ de uma função racional $f\in R$ é aberto; mostremos agora
+que ela é suficiente.
+Se $\mathscr{O}_x\subset\mathscr{O}_y$, existe um ideal primo $\mathfrak p$
+de $\mathscr{O}_x$ tal que $\mathscr{O}_y$ domina
+$(\mathscr{O}_x)_\mathfrak p$ \sref{I.8.1.3-fr}; mas, por \sref{I.2.4.2-fr}, existe
+um ponto $z\in X$ tal que $x\in\overline{\{z\}}$ e
+$\mathscr{O}_z=(\mathscr{O}_x)_\mathfrak p$; como $\mathscr{O}_z$ e $\mathscr{O}_y$ são
+aparentados, tem-se $z=y$ por \sref{I.8.2.2-fr}, de onde segue o corolário.
+
+
+\begin{corollary}[8.2.4]
+\label{I.8.2.4-fr}
+Seja $X$ um esquema íntegro; então a aplicação $x\to\mathscr{O}_x$ é injetiva; em outras palavras, se $x$ e $y$ são dois pontos distintos de $X$, existe uma função racional definida em um desses pontos e não no outro.
+\end{corollary}
+\oldpage[I]{167}
+
+Isso se segue de \sref{I.8.2.3-fr} e do axioma $(T_0)$ \sref{I.2.1.4-fr}.
+
+
+\begin{corollary}[8.2.5]
+\label{I.8.2.5-fr}
+Seja $X$ um esquema íntegro cujo espaço subjacente é noetheriano;
+quando $f$ percorre o corpo $R$ das funções racionais sobre $X$, os conjuntos $\delta(f)$ geram a topologia de $X$.
+\end{corollary}
+
+Com efeito, todo subconjunto fechado de $X$ é então uma união finita de subconjuntos fechados irredutíveis, isto é, de subconjuntos da forma $\overline{\{y\}}$ \sref{I.2.1.5-fr}.
+Ora, se $x\notin\overline{\{y\}}$, existe uma função racional $f$ definida em $x$ e não em $y$ \sref{I.8.2.3-fr}; em outras palavras, tem-se $x\in\delta(f)$ e $\delta(f)$ não intersecta $\overline{\{y\}}$.
+O complemento de $\overline{\{y\}}$ é, portanto, uma união de conjuntos da forma $\delta(f)$ e, em virtude da primeira observação, todo aberto de $X$ é uma união de interseções finitas de abertos da forma $\delta(f)$.
+
+\begin{env}[8.2.6]
+\label{I.8.2.6-fr}
+O Corolário~\sref{I.8.2.5-fr} mostra que a topologia de $X$ é inteiramente caracterizada pela família de anéis locais $(\mathscr{O}_x)_{x\in X}$ que têm $R$ como corpo de frações.
+Equivale também a dizer que os subconjuntos fechados de $X$ são definidos do seguinte modo: dado um subconjunto finito $\{x_1,\ldots,x_n\}$ de $X$, considera-se o conjunto dos $y\in X$ tais que $\mathscr{O}_y\subset\mathscr{O}_{x_i}$ para pelo menos um índice $i$; esses conjuntos (para todas as escolhas de $\{x_1,\ldots,x_n\}$) são os subconjuntos fechados de $X$.
+Além disso, uma vez conhecida a topologia de $X$, o feixe estrutural $\mathscr{O}_X$ é igualmente determinado pela família dos $\mathscr{O}_x$, pois $\Gamma(U,\mathscr{O}_X)=\bigcap_{x\in U}\mathscr{O}_x$, por \sref{I.8.2.1.1-fr}.
+A família $(\mathscr{O}_x)_{x\in X}$ determina, portanto, completamente o pré-esquema $X$ quando $X$ é um esquema íntegro cujo espaço subjacente é noetheriano.
+\end{env}
+
+\begin{proposition}[8.2.7]
+\label{I.8.2.7-fr}
+Sejam $X$ e $Y$ dois esquemas íntegros, $f:X\to Y$ um morfismo dominante \sref{I.2.2.6-fr}, e $K$ \textup{(resp. $L$)} o corpo das funções racionais sobre $X$ \textup{(resp. $Y$)}.
+Então $L$ se identifica com um subcorpo de $K$ e, para todo $x\in X$, $\mathscr{O}_{f(x)}$ é o único anel local de $Y$ dominado por $\mathscr{O}_x$.
+\end{proposition}
+
+
+Com efeito, se $f=(\psi,\theta)$ e $a$ é o ponto genérico de $X$, $\psi(a)$ é o ponto genérico de $Y$ \sref[0]{0.2.1.5-fr};
+$\theta_a^\sharp$ é, por conseguinte, um monomorfismo do corpo $L=\mathscr{O}_{\psi(a)}$ no corpo $K=\mathscr{O}_a$.
+Como todo aberto afim não vazio $U$ de $Y$ contém $\psi(a)$, resulta de \sref{I.2.2.4-fr} que o homomorfismo $\Gamma(U,\mathscr{O}_Y)\to\Gamma(\psi^{-1}(U),\mathscr{O}_X)$ correspondente a $f$ é a restrição de $\theta_a^\sharp$ a $\Gamma(U,\mathscr{O}_Y)$.
+Portanto, para todo $x\in X$, $\theta_x^\sharp$ é a restrição a $\mathscr{O}_{\psi(x)}$ de $\theta_a^\sharp$ e é, por conseguinte, um monomorfismo.
+Sabe-se, além disso, que $\theta_x^\sharp$ é um homomorfismo local; assim, se se identificar $L$ com um subcorpo de $K$ por meio de $\theta_a^\sharp$, $\mathscr{O}_{\psi(x)}$ é dominado por $\mathscr{O}_x$ \sref{I.8.1.1-fr};
+é, aliás, o único anel local de $Y$ dominado por $\mathscr{O}_x$, pois dois anéis locais de $Y$ que são aparentados são idênticos \sref{I.8.2.2-fr}.
+
+
+\begin{proposition}[8.2.8]
+\label{I.8.2.8-fr}
+Seja $X$ um pré-esquema \emph{irredutível}, seja $f:X\to Y$ uma imersão local (resp. um isomorfismo local), e supõe-se, além disso, que $f$ seja separado. Então $f$ é uma imersão (resp. uma imersão aberta).
+\end{proposition}
+
+
+Seja $f=(\psi,\theta)$;
+basta, nos dois casos, provar que $\psi$ é um \emph{homeomorfismo} de $X$ sobre $\psi(X)$ \sref{I.4.5.3-fr}.
+Substituindo $f$ por $f_{\mathrm{red}}$ (\sref{I.5.1.6-fr} e \sref{I.5.5.1-fr}[vi]), pode-se supor que $X$ e $Y$ são \emph{reduzidos}.
+Se $Y'$ é o subpré-esquema fechado reduzido de $Y$ cujo espaço subjacente é $\overline{\psi(X)}$, então $f$ se fatora como $X\xrightarrow{f'}Y'\xrightarrow{j}Y$, onde $j$ é a injeção canônica \sref{I.5.2.2-fr}.
+Resulta de \sref{I.5.5.1-fr}[v] que $f'$ continua sendo um morfismo separado; além disso, $f'$ continua sendo
+\oldpage[I]{168}
+uma imersão local (resp. um isomorfismo local), pois, sendo a questão local em $X$ e $Y$, para demonstrá-lo pode-se limitar ao caso em que $f$ é uma imersão fechada (resp. uma imersão aberta), e nossa afirmação decorre então imediatamente de \sref{I.4.2.2-fr}.
+
+Pode-se, portanto, supor que $f$ é um morfismo \emph{dominante}, o que implica que $Y$ também é irredutível \sref[0]{0.2.1.5-fr}, logo $X$ e $Y$ são ambos \emph{íntegros}.
+Além disso, sendo a questão local em $Y$, pode-se supor que $Y$ é um esquema afim;
+como $f$ é separado, $X$ é um esquema \sref{I.5.5.1-fr}[ii], e finalmente está-se nas hipóteses da Proposição~\sref{I.8.2.7-fr}.
+Então, para todo $x\in X$, $\theta_x^\sharp$ é injetivo;
+mas a hipótese de que $f$ é uma imersão local implica que $\theta_x^\sharp$ é sobrejetivo \sref{I.4.2.2-fr}, logo $\theta_x^\sharp$ é bijetivo, ou seja, com a identificação da Proposição~\sref{I.8.2.7-fr}, tem-se $\mathscr{O}_{\psi(x)}=\mathscr{O}_x$.
+Isso implica, pelo Corolário~\sref{I.8.2.4-fr}, que $\psi$ é uma aplicação \emph{injetiva}, o que já demonstra a proposição quando $f$ é um isomorfismo local \sref{I.4.5.3-fr}.
+Se se supõe apenas que $f$ é uma imersão local, para todo $x\in X$ existe uma vizinhança aberta $U$ de $x$ em $X$ e uma vizinhança aberta $V$ de $\psi(x)$ em $Y$ tais que a restrição de $\psi$ a $U$ é um homeomorfismo de $U$ sobre um subconjunto \emph{fechado} de $V$.
+Ora, $U$ é denso em $X$, logo $\psi(U)$ é denso em $Y$ e \emph{a fortiori} em $V$, o que prova que $\psi(U)=V$;
+como $\psi$ é injetiva, $\psi^{-1}(V)=U$, e isso termina de mostrar que $\psi$ é um homeomorfismo de $X$ sobre $\psi(X)$.
+
+
+\subsection{Esquemas de Chevalley}
+\label{subsection:I.8.3-fr}
+
+\begin{env}[8.3.1]
+\label{I.8.3.1-fr}
+Seja $X$ um esquema íntegro \emph{noetheriano}, e seja $R$ seu corpo de funções racionais;
+denotemos por $X'$ o conjunto dos subanéis locais $\mathscr{O}_x\subset R$, onde $x$ percorre todos os pontos de $X$.
+O conjunto $X'$ satisfaz as três condições seguintes.
+\begin{enumerate}
+  \item[(Sch.~1)] \emph{Para todo $M\in X'$, $R$ é o corpo de frações de $M$.}
+  \item[(Sch.~2)] \emph{Existe um conjunto finito de subanéis noetherianos $A_i$ de $R$ tais que $X'=\bigcup_i L(A_i)$ e, para todo par de índices $i$, $j$, o subanel $A_{ij}$ de $R$ gerado por $A_i\cup A_j$ é uma álgebra de tipo finito sobre $A_i$.}
+  \item[(Sch.~3)] \emph{Quaisquer dois elementos $M$ e $N$ de $X'$ que são aparentados são idênticos.}
+\end{enumerate}
+\end{env}
+
+Viu-se em \sref{I.8.2.1-fr} que (Sch.~1) é satisfeita, e (Sch.~3) decorre de \sref{I.8.2.2-fr}.
+Para demonstrar (Sch.~2), basta cobrir $X$ por um número finito de abertos afins $U_i$ cujos anéis sejam noetherianos, e tomar $A_i=\Gamma(U_i,\mathscr{O}_X)$;
+a hipótese de que $X$ é um esquema implica que $U_i\cap U_j$ é afim, e também que $\Gamma(U_i\cap U_j,\mathscr{O}_X)=A_{ij}$ \sref{I.5.5.6-fr};
+além disso, como o espaço $U_i$ é noetheriano, a imersão $U_i\cap U_j\to U_i$ é de tipo finito \sref{I.6.3.5-fr}, logo $A_{ij}$ é uma álgebra de tipo finito sobre $A_i$ \sref{I.6.3.3-fr}.
+
+\begin{env}[8.3.2]
+\label{I.8.3.2-fr}
+As estruturas cujos axiomas são (Sch.~1), (Sch.~2) e (Sch.~3) generalizam os ``esquemas'' no sentido de C.~Chevalley, que supõe, além disso, que $R$ seja uma extensão de tipo finito de um corpo $K$, e que os $A_i$ sejam álgebras de tipo finito sobre $K$ (o que torna supérflua uma parte de (Sch.~2)) \cite{I-1}.
+Reciprocamente, se se tem tal estrutura em um conjunto $X'$, pode-se associar-lhe um esquema íntegro $X$ usando as observações de \sref{I.8.2.6-fr}: o espaço subjacente de $X$ é igual a $X'$ munido da topologia definida em \sref{I.8.2.6-fr}, e do feixe $\mathscr{O}_X$
+\oldpage[I]{169}
+tal que $\Gamma(U,\mathscr{O}_X)=\bigcap_{x\in U}\mathscr{O}_x$ para todo aberto $U\subset X$, com a definição evidente dos homomorfismos de restrição.
+Deixamos ao leitor a tarefa de verificar que assim se obtém um esquema íntegro cujos anéis locais são os elementos de $X'$;
+não utilizaremos esse resultado no que segue.
+\end{env}
+

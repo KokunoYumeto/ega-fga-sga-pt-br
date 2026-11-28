@@ -1,0 +1,102 @@
+\subsection{Módulos quase-finitos sobre os anéis locais}
+\label{subsection:0.7.4-fr}
+
+\begin{definition}[7.4.1]
+\label{0.7.4.1-fr}
+Dado um anel local $A$, de ideal maximal $\mathfrak m$, diz-se que um
+$A$-módulo $M$ é quase-finito (sobre $A$) se $M/\mathfrak mM$ é de posto finito
+sobre o corpo residual $k=A/\mathfrak m$.
+\end{definition}
+
+Quando $A$ é \emph{noetheriano}, o completamento separado $\widehat M$ de $M$ para a
+topologia $\mathfrak m$-pré-ádica é então um
+$\widehat A$-\emph{módulo de tipo finito}; de fato, como
+$\mathfrak m/\mathfrak m^2$ é então um $A$-módulo de tipo finito, isso resulta
+de (7.2.12) e da hipótese sobre $M/\mathfrak mM$.
+
+Em particular, se se supõe, além disso, que $A$ é \emph{completo} e $M$
+\emph{separado} para a topologia $\mathfrak m$-pré-ádica (em outras palavras,
+$\bigcap_n\mathfrak m^nM=0$), o próprio $M$ é um
+$A$-\emph{módulo de tipo finito}: de fato, $\widehat M$ é então um
+$A$-módulo de tipo finito, e como $M$ se identifica a um submódulo de
+$\widehat M$, $M$ também é de tipo finito (e, aliás, idêntico ao seu
+completamento em virtude de (7.3.6)).
+
+\begin{proposition}[7.4.2]
+\label{0.7.4.2-fr}
+Sejam $A$, $B$ dois anéis locais, $\mathfrak m$, $\mathfrak n$ seus ideais
+maximais, e suponhamos $B$ noetheriano. Sejam $\varphi:A\to B$ um
+homomorfismo local, $M$ um $B$-módulo de tipo finito. Se $M$ é um $A$-módulo
+quase-finito, as topologias $\mathfrak m$-pré-ádica e $\mathfrak n$-pré-ádica
+sobre $M$ são idênticas, portanto separadas.
+\end{proposition}
+
+Observemos que, por hipótese, $M/\mathfrak mM$ é de \emph{comprimento finito} como
+$A$-módulo, portanto também \emph{a fortiori} como $B$-módulo. Conclui-se
+que $\mathfrak n$ é o \emph{único ideal primo} de $B$ que contém
+o anulador de $M/\mathfrak mM$: de fato, fica-se imediatamente reduzido, em virtude
+de (1.7.4) e (1.7.2), ao caso em que $M/\mathfrak mM$ é \emph{simples}, portanto
+necessariamente isomorfo a $B/\mathfrak n$, e nossa asserção é evidente
+nesse último caso. Por outro lado, como $M$ é um $B$-módulo de tipo finito,
+os ideais primos que contêm o anulador de $M/\mathfrak mM$ são os
+que contêm $\mathfrak mB+\mathfrak b$, denotando por $\mathfrak b$
+o anulador do $B$-módulo $M$ (1.7.5). Como $B$ é noetheriano, conclui-se
+([11], p.~127, cor.~4) que $\mathfrak mB+\mathfrak b$ é um ideal
+\oldpage[0\textsubscript{I}]{69}
+de definição de $B$, em outras palavras, que existe $k>0$ tal que
+$\mathfrak n^k\subset\mathfrak mB+\mathfrak b\subset\mathfrak n$; por conseguinte,
+para todo $h>0$
+\[
+  \mathfrak n^{hk}M
+  \subset(\mathfrak mB+\mathfrak b)^hM
+  =\mathfrak m^hM
+  \subset\mathfrak n^hM
+\]
+o que prova que as topologias $\mathfrak m$-pré-ádica e
+$\mathfrak n$-pré-ádica sobre $M$ são as mesmas; a segunda é, aliás,
+separada em virtude de (7.3.5).
+
+\begin{corollary}[7.4.3]
+\label{0.7.4.3-fr}
+Sob as hipóteses de \textup{(7.4.2)}, se, além disso, $A$ é noetheriano e completo para
+a topologia $\mathfrak m$-pré-ádica, $M$ é um $A$-módulo de tipo finito.
+\end{corollary}
+
+De fato, $M$ é então separado para a topologia $\mathfrak m$-pré-ádica, e
+nossa asserção resulta da observação feita em (7.4.1).
+
+\begin{env}[7.4.4]
+\label{0.7.4.4-fr}
+O caso de aplicação de (7.4.2) que é o mais importante é aquele em que o próprio
+$B$ é um $A$-\emph{módulo quase-finito}, o que equivale a dizer que
+$B/\mathfrak mB$ é uma \emph{álgebra de posto finito sobre}
+$k=A/\mathfrak m$; essa condição pode, aliás, decompor-se na
+conjunção das duas seguintes, em virtude do que precede:
+\begin{enumerate}
+  \item[(i)] $\mathfrak mB$ \emph{é um ideal de definição de} $B$;
+  \item[(ii)] $B/\mathfrak n$ \emph{é uma extensão de posto finito do corpo}
+  $A/\mathfrak m$.
+\end{enumerate}
+
+Quando isso ocorre, todo $B$-módulo de tipo finito é evidentemente um
+$A$-módulo quase-finito.
+\end{env}
+
+\begin{corollary}[7.4.5]
+\label{0.7.4.5-fr}
+Sob as hipóteses de \textup{(7.4.2)}, se $\mathfrak b$ é o anulador do
+$B$-módulo $M$, $B/\mathfrak b$ é um $A$-módulo quase-finito.
+\end{corollary}
+
+Suponhamos $M\neq0$ (caso contrário, o corolário é evidente). Pode-se considerar $M$
+como um módulo sobre o anel local noetheriano $B/\mathfrak b$; sendo seu anulador
+então reduzido a $0$, a demonstração de (7.4.2) mostra que
+$\mathfrak m(B/\mathfrak b)$ é um ideal de definição de
+$B/\mathfrak b$. Por outro lado, $M/\mathfrak nM$ é um espaço vetorial de
+posto finito sobre $A/\mathfrak m$, sendo um quociente de $M/\mathfrak mM$, que é
+por hipótese de posto finito sobre $A/\mathfrak m$; como $M\neq0$, tem-se
+$M\neq\mathfrak nM$ em virtude do lema de Nakayama; como
+$M/\mathfrak nM$ é um espaço vetorial $\neq0$ sobre $B/\mathfrak n$, o fato
+de que é de posto finito sobre $A/\mathfrak m$ implica que $B/\mathfrak n$ é
+também de posto finito sobre $A/\mathfrak m$; a conclusão resulta, portanto, de (7.4.4)
+aplicado ao anel $B/\mathfrak b$.

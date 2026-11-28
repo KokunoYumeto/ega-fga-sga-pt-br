@@ -1,0 +1,48 @@
+% R594: whole EGA I Chapter0 3.4.4–5.
+% OpenAI Codex, GPT-6.1 Sol, Ultra; no human review claimed.
+\begin{env}[3.4.4]
+\label{0.3.4.4-fr}
+Suponhamos que a categoria $\boldsymbol{K}$ admite limites indutivos, e seja
+$\mathcal{F}$ um pré-feixe sobre $X$ com valores em $\boldsymbol{K}$~; para todo
+$x\in X$, os morfismos
+\[
+  \Gamma(\psi^{-1}(U),\mathcal{F})\to\mathcal{F}_x
+\]
+($U$ vizinhança aberta de $\psi(x)$ em $Y$) formam um sistema indutivo, que
+dá, por passagem
+
+\oldpage[0\textsubscript{I}]{30}
+
+ao limite, um morfismo
+\[
+  \psi_x:(\psi_*(\mathcal{F}))_{\psi(x)}\to\mathcal{F}_x
+\]
+dos talos~; em geral, esse morfismo não é \emph{nem injetivo nem sobrejetivo}.
+Ele é funtorial~; com efeito, se
+$u:\mathcal{F}_1\to\mathcal{F}_2$ é um morfismo de pré-feixes sobre $X$ com
+valores em $\boldsymbol{K}$, o diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+(\psi_*(\mathcal{F}_1))_{\psi(x)}
+  \arrow[r,"\psi_x"] \arrow[d,"{(\psi_*(u))_{\psi(x)}}"']
+  & (\mathcal{F}_1)_x \arrow[d,"u_x"] \\
+(\psi_*(\mathcal{F}_2))_{\psi(x)}
+  \arrow[r,"\psi_x"']
+  & (\mathcal{F}_2)_x
+\end{tikzcd}
+\]
+é comutativo. Se $Z$ é um terceiro espaço topológico,
+$\psi':Y\to Z$ uma aplicação contínua e $\psi''=\psi'\circ\psi$, tem-se
+\[
+  \psi_x''=\psi_x\circ\psi'_{\psi(x)}
+\]
+para $x\in X$.
+\end{env}
+
+\begin{env}[3.4.5]
+\label{0.3.4.5-fr}
+Sob as hipóteses de (3.4.4), suponhamos ainda que $\psi$ é um
+\emph{homeomorfismo} de $X$ sobre o subespaço $\psi(X)$ de $Y$. Então, para
+todo $x\in X$, $\psi_x$ é um \emph{isomorfismo}. Isso se aplica em
+particular à injeção canônica $j$ de uma parte $X$ de $Y$ em $Y$.
+\end{env}

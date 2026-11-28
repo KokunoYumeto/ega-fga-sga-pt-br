@@ -1,0 +1,150 @@
+\subsection{Produtos tensoriais completados}
+\label{subsection:0.7.7-fr}
+
+\begin{env}[7.7.1]
+\label{0.7.7.1-fr}
+Sejam $A$ um anel linearmente topologizado, $M$, $N$, dois $A$-módulos
+linearmente topologizados. Sejam $\mathfrak J$, $V$, $W$ vizinhanças
+abertas de $0$ em $A$, $M$, $N$ respectivamente, que sejam
+$A$-módulos, e tais que $\mathfrak J.M\subset V$, $\mathfrak J.N\subset W$,
+de modo que $M/V$ e $N/W$ podem ser considerados como
+$(A/\mathfrak J)$-módulos. Quando $\mathfrak J$, $V$, $W$ percorrem os
+sistemas de vizinhanças abertas que verificam as condições precedentes, é
+imediato que os módulos
+$(M/V)\otimes_{A/\mathfrak J}(N/W)$ formam um sistema projetivo de módulos
+\oldpage[0\textsubscript{I}]{76}
+sobre o sistema projetivo de anéis $A/\mathfrak J$; por passagem ao limite
+projetivo, deduz-se daí, portanto, um módulo sobre o completamento separado $\widehat A$
+de $A$, que se chama o \emph{produto tensorial completado} de $M$ e de
+$N$ e que se denota por $(M\otimes_A N)^\wedge$. Se se observa que $M/V$
+é canonicamente isomorfo a $\widehat M/\overline V$, onde $\widehat M$ é
+o completamento separado de $M$ e $\overline V$ o fecho em $\widehat M$ da
+imagem de $V$, vê-se que o produto tensorial completado
+$(M\otimes_A N)^\wedge$ se identifica canonicamente com
+$(\widehat M\otimes_{\widehat A}\widehat N)^\wedge$, que se denota também por
+$\widehat M\widehat\otimes_{\widehat A}\widehat N$.
+\end{env}
+
+\begin{env}[7.7.2]
+\label{0.7.7.2-fr}
+\begin{sloppypar}
+Com as notações precedentes, os produtos tensoriais
+$(M/V)\otimes_A(N/W)$ e
+$(M/V)\otimes_{A/\mathfrak J}(N/W)$ se identificam canonicamente;
+identificam-se, portanto, também com
+$(M\otimes_A N)/(\Im(V\otimes_A N)+\Im(M\otimes_A W))$.
+Conclui-se daí que $(M\otimes_A N)^\wedge$ é o \emph{completamento separado do
+$A$-módulo $M\otimes_A N$, munido da topologia para a qual os
+submódulos}
+\[
+  \Im(V\otimes_A N)+\Im(M\otimes_A W)
+\]
+\emph{formam um sistema fundamental de vizinhanças de $0$} ($V$ e $W$
+percorrendo o conjunto dos submódulos abertos de $M$ e $N$
+respectivamente); diremos, para abreviar, que essa topologia é o
+\emph{produto tensorial} das topologias dadas em $M$ e $N$.
+\end{sloppypar}
+\end{env}
+
+\begin{env}[7.7.3]
+\label{0.7.7.3-fr}
+Sejam $M'$, $N'$ dois $A$-módulos linearmente topologizados,
+$u:M\to M'$, $v:N\to N'$ dois homomorfismos contínuos; é imediato
+que $u\otimes v$ é contínuo para as topologias produtos tensoriais em
+$M\otimes N$ e $M'\otimes N'$ respectivamente; por passagem ao completamento
+separado, deduz-se daí um homomorfismo contínuo
+$(M\otimes N)^\wedge\to(M'\otimes N')^\wedge$, que denotaremos
+por $u\widehat\otimes v$; $(M\otimes_A N)^\wedge$ é, portanto, um
+\emph{bifuntor} em $M$ e $N$ na categoria dos $A$-módulos
+linearmente topologizados.
+\end{env}
+
+\begin{env}[7.7.4]
+\label{0.7.7.4-fr}
+Define-se da mesma maneira o produto tensorial completado de um número finito qualquer
+de $A$-módulos linearmente topologizados; é imediato que esse produto
+possui as propriedades usuais de associatividade e de comutatividade.
+\end{env}
+
+\begin{env}[7.7.5]
+\label{0.7.7.5-fr}
+Se $B$, $C$ são duas $A$-álgebras topológicas linearmente topologizadas,
+a topologia produto tensorial em $B\otimes_A C$ tem como sistema fundamental
+de vizinhanças de $0$ os \emph{ideais}
+$\Im(\mathfrak K\otimes_A C)+\Im(B\otimes_A\mathfrak L)$ da álgebra
+$B\otimes_A C$, com $\mathfrak K$ (resp. $\mathfrak L$) percorrendo o conjunto
+dos ideais abertos de $B$ (resp. $C$). Por conseguinte, $(B\otimes_A C)^\wedge$
+é munido de uma estrutura de \emph{$\widehat A$-álgebra topológica}, limite
+projetivo do sistema projetivo de $(A/\mathfrak J)$-álgebras
+$(B/\mathfrak K)\otimes_{A/\mathfrak J}(C/\mathfrak L)$ ($\mathfrak J$
+ideal aberto de $A$ tal que $\mathfrak J.B\subset\mathfrak K$,
+$\mathfrak J.C\subset\mathfrak L$; sempre existe um tal ideal). Diz-se que
+essa álgebra é o \emph{produto tensorial completado} das álgebras $B$ e
+$C$.
+\end{env}
+
+\begin{env}[7.7.6]
+\label{0.7.7.6-fr}
+Os homomorfismos de $A$-álgebras $b\to b\otimes 1$,
+$c\to 1\otimes c$ de $B$ e $C$ em $B\otimes_A C$ são contínuos
+quando se mune essa última álgebra da topologia produto tensorial;
+por composição com o homomorfismo canônico de $B\otimes_A C$ em seu
+completamento separado, dão, portanto, \emph{homomorfismos canônicos}
+$\rho:B\to(B\otimes_A C)^\wedge$, $\sigma:C\to(B\otimes_A C)^\wedge$.
+A álgebra $(B\otimes_A C)^\wedge$ e os homomorfismos $\rho$ e $\sigma$
+possuem, além disso, a \emph{propriedade universal} seguinte; para toda
+$A$-álgebra linearmente topologizada, separada e completa $D$, e todo
+par de $A$-homomorfismos contínuos $u:B\to D$, $v:C\to D$, existe um
+$A$-homomorfismo contínuo e um só
+$w:(B\otimes_A C)^\wedge\to D$ tal que $u=w\circ\rho$ e
+$v=w\circ\sigma$. Com efeito, já existe um $A$-homomorfismo único
+$w_0:B\otimes_A C\to D$ tal que $u(b)=w_0(b\otimes 1)$ e
+$v(c)=w_0(1\otimes c)$, e tudo se reduz a provar que $w_0$ é \emph{contínuo},
+pois ele dará então um
+
+\oldpage[0\textsubscript{I}]{77}
+
+homomorfismo contínuo $w$ por passagem ao completamento separado. Ora, se
+$\mathfrak M$ é um ideal aberto de $D$, existem por hipótese ideais
+abertos $\mathfrak K\subset B$, $\mathfrak L\subset C$ tais que
+$u(\mathfrak K)\subset\mathfrak M$, $v(\mathfrak L)\subset\mathfrak M$;
+a imagem por $w_0$ de
+$\Im(\mathfrak K\otimes C)+\Im(B\otimes\mathfrak L)$ ainda está
+contida em $\mathfrak M$, de onde nossa afirmação.
+\end{env}
+
+\begin{proposition}[7.7.7]
+\label{0.7.7.7-fr}
+Se $B$ e $C$ são duas $A$-álgebras pré-admissíveis,
+$(B\otimes_A C)^\wedge$ é admissível e, se $\mathfrak K$ \textup{(resp.
+$\mathfrak L$)} é um ideal de definição de $B$ \textup{(resp. $C$)}, o fecho
+em $(B\otimes_A C)^\wedge$ da imagem canônica de
+$\mathfrak H=\Im(\mathfrak K\otimes C)+\Im(B\otimes\mathfrak L)$ é
+um ideal de definição.
+\end{proposition}
+
+Basta mostrar que $\mathfrak H^n$ tende a $0$ para a topologia
+produto tensorial, o que resulta imediatamente da inclusão
+\[
+  \mathfrak H^{2n}\subset
+  \Im(\mathfrak K^n\otimes C)+\Im(B\otimes\mathfrak L^n)
+\]
+
+\begin{proposition}[7.7.8]
+\label{0.7.7.8-fr}
+Sejam $A$ um anel pré-ádico, $\mathfrak J$ um ideal de definição de
+$A$, $M$ um $A$-módulo \emph{de tipo finito}, munido da topologia
+$\mathfrak J$-pré-ádica. Para toda $A$-álgebra topológica ádica e
+noetheriana $B$, $B\otimes_A M$ se identifica com o produto tensorial completado
+$(B\otimes_A M)^\wedge$.
+\end{proposition}
+
+Se $\mathfrak K$ é um ideal de definição de $B$, existe por hipótese
+um inteiro $m$ tal que $\mathfrak J^mB\subset\mathfrak K$, logo
+$\Im(B\otimes_A\mathfrak J^{nm}M)=
+\Im(\mathfrak J^{nm}B\otimes_A M)\subset
+\Im(\mathfrak K^nB\otimes_A M)=\mathfrak K^n(B\otimes_A M)$; conclui-se
+daí que, em $B\otimes_A M$, o produto tensorial das topologias de $B$
+e de $M$ é a topologia $\mathfrak K$-pré-ádica. Como $B\otimes_A M$
+é um $B$-módulo de tipo finito, a proposição resulta imediatamente de (7.3.6).
+

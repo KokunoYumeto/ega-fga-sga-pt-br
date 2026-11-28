@@ -1,0 +1,56 @@
+% R587: EGA I, 0, 3.2.1.
+% Tradução: OpenAI Codex, GPT-6.1 Sol, esforço Ultra.
+\subsection{Pré-feixes sobre uma base de abertos}
+\label{subsection:0.3.2-fr}
+
+\begin{env}[3.2.1]
+\label{0.3.2.1-fr}
+No que segue, nós nos restringiremos a categorias $\boldsymbol{K}$
+que admitem \emph{limites projetivos} (generalizados, isto é,
+correspondentes a conjuntos pré-ordenados não necessariamente filtrantes,
+cf. (T, 1.8)). Sejam $X$ um espaço topológico e $\mathfrak{B}$ uma base
+de abertos para a topologia de $X$. Chamaremos \emph{pré-feixe sobre
+$\mathfrak{B}$, com valores em $\boldsymbol{K}$}, uma família de objetos
+$\mathcal{F}(U)\in\boldsymbol{K}$, associados a cada $U\in\mathfrak{B}$, e uma
+família de morfismos
+$\rho_U^V:\mathcal{F}(V)\to\mathcal{F}(U)$ definidos para todo par $(U,V)$
+de elementos de $\mathfrak{B}$ tais que $U\subset V$,
+
+\oldpage[0\textsubscript{I}]{26}
+
+com as condições $\rho_U^U=\text{identidade}$ e
+$\rho_U^W=\rho_U^V\circ\rho_V^W$ se $U$, $V$, $W$ em $\mathfrak{B}$ são
+tais que $U\subset V\subset W$. Pode-se associar a ele um \emph{pré-feixe com
+valores em $\boldsymbol{K}$}~: $U\to\mathcal{F}'(U)$ no sentido usual, tomando
+para todo aberto $U$,
+\[
+  \mathcal{F}'(U)=\varprojlim\mathcal{F}(V),
+\]
+onde $V$ percorre o conjunto ordenado (para $\subset$, \emph{não filtrante} em
+geral) dos conjuntos $V\in\mathfrak{B}$ tais que $V\subset U$, pois os
+$\mathcal{F}(V)$ formam um sistema projetivo para os $\rho_V^W$
+($V\subset W\subset U$, $V\in\mathfrak{B}$, $W\in\mathfrak{B}$). De fato,
+se $U$, $U'$ são dois abertos de $X$ tais que $U\subset U'$, define-se
+$\rho'_U{}^{U'}$ como o limite projetivo (para $V\subset U$) dos morfismos
+canônicos $\mathcal{F}'(U')\to\mathcal{F}(V)$, ou seja, como o único
+morfismo $\mathcal{F}'(U')\to\mathcal{F}'(U)$ que, composto com os
+morfismos canônicos $\mathcal{F}'(U)\to\mathcal{F}(V)$, dá os morfismos
+canônicos $\mathcal{F}'(U')\to\mathcal{F}(V)$; a verificação da
+transitividade dos $\rho'_U{}^{U'}$ é então imediata. Além disso, se
+$U\in\mathfrak{B}$, o morfismo canônico
+$\mathcal{F}'(U)\to\mathcal{F}(U)$ é um isomorfismo que permite identificar
+esses dois objetos%
+\footnote{Se $X$ é um espaço \emph{noetheriano}, ainda se pode definir
+$\mathcal{F}'(U)$ e mostrar que é um pré-feixe (no sentido usual)
+supondo apenas que $\boldsymbol{K}$ admite limites projetivos
+para os sistemas projetivos \emph{finitos}. De fato, se $U$ é um aberto
+qualquer de $X$, há uma cobertura \emph{finita} $(V_i)$ de $U$ formada
+por conjuntos de $\mathfrak{B}$; para todo par $(i,j)$ de índices, seja
+$(V_{ijk})$ uma cobertura finita de $V_i\cap V_j$ formada por conjuntos de
+$\mathfrak{B}$. Seja $I$ o conjunto formado pelos $i$ e pelas triplas $(i,j,k)$,
+ordenado pelas únicas relações $i>(i,j,k)$, $j>(i,j,k)$; toma-se então
+como $\mathcal{F}'(U)$ o limite projetivo do sistema dos $\mathcal{F}(V_i)$
+e $\mathcal{F}(V_{ijk})$; verifica-se facilmente que isso não depende das
+coberturas $(V_i)$ e $(V_{ijk})$ e que $U\to\mathcal{F}'(U)$ é um
+pré-feixe.}.
+\end{env}

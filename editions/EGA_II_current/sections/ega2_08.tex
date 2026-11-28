@@ -1,0 +1,3050 @@
+\section{Esquemas de explosão; cones projetantes; fecho projetivo}
+\label{section:II.8-fr}
+
+\subsection{Pré-esquemas de explosão}
+\label{subsection:II.8.1-fr}
+\label{II.8.1}
+
+\begin{env}[8.1.1]
+\label{II.8.1.1-fr}
+Seja $Y$ um pré-esquema e, para cada inteiro $n\geq0$, seja $\mathcal{I}_n$ um feixe quase-coerente de ideais de $\mathcal{O}_Y$; supõem-se verificadas as condições seguintes:
+\begin{equation}
+\label{II.8.1.1.1-fr}
+  \mathcal{I}_0=\mathcal{O}_Y,\qquad
+  \mathcal{I}_n\subset\mathcal{I}_m\quad\text{para }m\leq n
+\tag{8.1.1.1}
+\end{equation}
+\begin{equation}
+\label{II.8.1.1.2-fr}
+  \mathcal{I}_m\mathcal{I}_n\subset\mathcal{I}_{m+n}
+  \quad\text{quaisquer que sejam }m,n.
+\tag{8.1.1.2}
+\end{equation}
+
+\oldpage[II]{153}
+Observa-se que essas hipóteses implicam
+\begin{equation}
+\label{II.8.1.1.3-fr}
+  \mathcal{I}_1^n\subset\mathcal{I}_n.
+\tag{8.1.1.3}
+\end{equation}
+
+Ponhamos
+\begin{equation}
+\label{II.8.1.1.4-fr}
+  \mathcal{S}=\bigoplus_{n\geq0}\mathcal{I}_n.
+\tag{8.1.1.4}
+\end{equation}
+
+Resulta de \sref{II.8.1.1.1-fr} e \sref{II.8.1.1.2-fr} que $\mathcal{S}$ é uma $\mathcal{O}_Y$-álgebra graduada quase-coerente e define, portanto, um $Y$-esquema $X=\operatorname{Proj}(\mathcal{S})$.
+Se $\mathcal{J}$ é um feixe \emph{invertível} de ideais de $\mathcal{O}_Y$, então $\mathcal{I}_n\otimes_{\mathcal{O}_Y}\mathcal{J}^{\otimes n}$ identifica-se canonicamente com $\mathcal{I}_n\mathcal{J}^n$.
+Se se substituem então os $\mathcal{I}_n$ pelos $\mathcal{I}_n\mathcal{J}^n$ e, com isso, $\mathcal{S}$ pela $\mathcal{O}_Y$-álgebra quase-coerente $\mathcal{S}_{(\mathcal{J})}$, então $X_{(\mathcal{J})}=\operatorname{Proj}(\mathcal{S}_{(\mathcal{J})})$ é canonicamente isomorfo a $X$ \sref{II.3.1.8-fr}.
+\end{env}
+
+\begin{env}[8.1.2]
+\label{II.8.1.2-fr}
+Suponhamos que $Y$ seja \emph{localmente íntegro}, de modo que o feixe $\mathcal{R}(Y)$ das funções racionais é uma $\mathcal{O}_Y$-álgebra quase-coerente \sref[I]{I.7.3.7-fr}.
+Dizemos que um $\mathcal{O}_Y$-submódulo $\mathcal{I}$ de $\mathcal{R}(Y)$ é um \emph{ideal fracionário} de $\mathcal{R}(Y)$ se for \emph{de tipo finito} \sref[0]{0.5.2.1-fr}.
+Suponhamos dado, para todo $n\geq0$, um ideal fracionário quase-coerente $\mathcal{I}_n$ de $\mathcal{R}(Y)$, tal que $\mathcal{I}_0=\mathcal{O}_Y$ e que se verifique a condição \sref{II.8.1.1.2-fr} (mas não necessariamente a segunda condição de \sref{II.8.1.1.1-fr});
+podem-se então definir novamente, pela fórmula \sref{II.8.1.1.4-fr}, uma $\mathcal{O}_Y$-álgebra graduada quase-coerente e o $Y$-esquema correspondente $X=\operatorname{Proj}(\mathcal{S})$;
+ter-se-á novamente um isomorfismo canônico de $X$ sobre $X_{(\mathcal{J})}$ para todo ideal fracionário \emph{invertível} $\mathcal{J}$ de $\mathcal{R}(Y)$.
+\end{env}
+
+\begin{definition}[8.1.3]
+\label{II.8.1.3-fr}
+Seja $Y$ um pré-esquema \textup{(resp.} um pré-esquema localmente íntegro), e seja $\mathcal{I}$ um ideal quase-coerente de $\mathcal{O}_Y$ \textup{(resp.} um ideal fracionário quase-coerente de $\mathcal{R}(Y)$).
+Diz-se que o $Y$-esquema
+$X=\operatorname{Proj}(\bigoplus_{n\geq0}\mathcal{I}^n)$
+é obtido pela explosão do ideal $\mathcal{I}$, ou que é o pré-esquema de explosão de $Y$ relativamente a $\mathcal{I}$.
+Quando $\mathcal{I}$ é um ideal quase-coerente de $\mathcal{O}_Y$ e $Y'$ é o subpré-esquema fechado de $Y$ definido por $\mathcal{I}$, diz-se também que $X$ é o $Y$-esquema obtido pela explosão de $Y'$.
+\end{definition}
+
+Por definição, $\mathcal{S}=\bigoplus_{n\geq0}\mathcal{I}^n$ é então gerada por $\mathcal{S}_1=\mathcal{I}$;
+se $\mathcal{I}$ é um $\mathcal{O}_Y$-módulo \emph{finitamente gerado}, então $X$ é, portanto, \emph{projetivo} sobre $Y$ \sref{II.5.5.2-fr}.
+Sem hipótese alguma sobre $\mathcal{I}$, o $\mathcal{O}_X$-módulo $\mathcal{O}_X(1)$ é \emph{invertível} \sref{II.3.2.5-fr} e \emph{muito amplo}, em virtude de \sref{II.4.4.3-fr} aplicado ao morfismo estrutural $X\to Y$.
+
+Observa-se que, se $f:X\to Y$ é o morfismo estrutural, a restrição de $f$ a $f^{-1}(Y\setmin Y')$ é um \emph{isomorfismo} sobre $Y\setmin Y'$ quando $\mathcal{I}$ é um \emph{ideal de} $\mathcal{O}_Y$ e $Y'$ é o subpré-esquema fechado que ele define:
+com efeito, como a questão é local em $Y$, basta supor que $\mathcal{I}=\mathcal{O}_Y$, e nossa afirmação resulta de \sref{II.3.1.7-fr}.
+
+Quando se substitui $\mathcal{I}$ por $\mathcal{I}^d$ ($d>0$), o $Y$-esquema de explosão $X$ é substituído por um $Y$-esquema $X'$ canonicamente \emph{isomorfo} \sref{II.8.1.1-fr};
+do mesmo modo, para todo ideal (resp. ideal fracionário) \emph{invertível} $\mathcal{J}$, o pré-esquema de explosão $X_{(\mathcal{J})}$ relativamente ao ideal $\mathcal{I}\mathcal{J}$ é canonicamente isomorfo a $X$ \sref{II.8.1.1-fr}.
+
+Em particular, quando $\mathcal{I}$ é um ideal (resp. um ideal fracionário) \emph{invertível}, o $Y$-esquema obtido pela explosão de $\mathcal{I}$ é \emph{isomorfo a} $Y$ \sref{II.3.1.7-fr}.
+
+\begin{proposition}[8.1.4]
+\label{II.8.1.4-fr}
+Seja $Y$ um pré-esquema íntegro.
+\begin{enumerate}
+    \item[\rm{(i)}] Para toda sequência $(\mathcal{I}_n)$ de ideais fracionários quase-coerentes de $\mathcal{R}(Y)$ que satisfaça \sref{II.8.1.1.2-fr}
+\oldpage[II]{154}
+        e tal que $\mathcal{I}_0=\mathcal{O}_Y$, o $Y$-esquema $X=\operatorname{Proj}(\bigoplus_{n\geq0}\mathcal{I}_n)$ é íntegro, e o morfismo estrutural $f:X\to Y$ é dominante.
+    \item[\rm{(ii)}] Seja $\mathcal{I}$ um ideal fracionário quase-coerente de $\mathcal{R}(Y)$, e seja $X$ o $Y$-esquema obtido pela explosão de $Y$ relativamente a $\mathcal{I}$.
+        Se $\mathcal{I}\neq0$, então o morfismo estrutural $f:X\to Y$ é birracional e sobrejetivo.
+\end{enumerate}
+\end{proposition}
+
+
+\medskip\noindent
+\begin{enumerate}
+    \item[\rm{(i)}] Isto resulta do fato de que $\mathcal{S}=\bigoplus_{n\geq0}\mathcal{I}_n$ é uma $\mathcal{O}_Y$-álgebra \emph{íntegra} (\sref{II.3.1.12-fr} e \sref{II.3.1.14-fr}), pois, para todo $y\in Y$, $\mathcal{O}_y$ é um anel íntegro \sref[I]{I.5.1.4-fr}.
+    \item[\rm{(ii)}] Por (i), $X$ é íntegro; se, além disso, $x$ e $y$ são os pontos genéricos de $X$ e $Y$, respectivamente, tem-se $f(x)=y$, e resta demonstrar que $\boldsymbol{k}(x)$ é de posto $1$ sobre $\boldsymbol{k}(y)$.
+        Mas $x$ também é o ponto genérico da fibra $f^{-1}(y)$; se $\psi$ é o morfismo canônico $Z\to Y$, onde $Z=\operatorname{Spec}(\boldsymbol{k}(y))$, então o pré-esquema $f^{-1}(y)$ pode ser identificado com $\operatorname{Proj}(\mathcal{S}')$, onde $\mathcal{S}'=\psi^*(\mathcal{S})$ \sref{II.3.5.3-fr}.
+        Mas é claro que $\mathcal{S}'=\bigoplus_{n\geq0}(\mathcal{I}_y)^n$, e, como $\mathcal{I}$ é um ideal fracionário quase-coerente de $\mathcal{R}(Y)$ que não é nulo, $\mathcal{I}_y\neq0$ \sref[I]{I.7.3.6-fr}, de onde $\mathcal{I}_y=\boldsymbol{k}(y)$;
+        então $\operatorname{Proj}(\mathcal{S}')$ pode ser identificado com $\operatorname{Spec}(\boldsymbol{k}(y))$ \sref{II.3.1.7-fr}, de onde segue a conclusão.
+\end{enumerate}
+
+
+Demonstraremos uma \emph{recíproca} de \sref{II.8.1.4-fr} em \sref[III]{III.2.3.7-fr}.
+
+\begin{env}[8.1.5]
+\label{II.8.1.5-fr}
+Voltemos à situação e às notações de \sref{II.8.1.1-fr}.
+Por definição, os homomorfismos de inclusão $\mathcal{I}_{n+1}\to\mathcal{I}_n$ \sref{II.8.1.1.1-fr} definem, para cada $k\in\mathbf{Z}$, um homomorfismo injetivo de grau $0$ de $\mathcal{S}$-módulos graduados
+\begin{equation}
+\label{II.8.1.5.1-fr}
+  u_k:\mathcal{S}_+(k+1)\to\mathcal{S}(k)~;
+\tag{8.1.5.1}
+\end{equation}
+como $\mathcal{S}_+(k+1)$ e $\mathcal{S}(k+1)$ são canonicamente \textbf{(TN)}-isomorfos, a $u_k$ corresponde canonicamente um homomorfismo injetivo de $\mathcal{O}_X$-módulos \sref{II.3.4.2-fr}:
+\begin{equation}
+\label{II.8.1.5.2-fr}
+  \widetilde{u}_k:\mathcal{O}_X(k+1)\to\mathcal{O}_X(k).
+\tag{8.1.5.2}
+\end{equation}
+
+Recordemos, por outro lado, \sref{II.3.2.6-fr} que foram definidos homomorfismos canônicos
+\begin{equation}
+\label{II.8.1.5.3-fr}
+  \lambda:\mathcal{O}_X(h)\otimes_{\mathcal{O}_X}\mathcal{O}_X(k)
+  \to\mathcal{O}_X(h+k)
+\tag{8.1.5.3}
+\end{equation}
+e, como o diagrama
+\[
+\xymatrix{
+  \mathcal{S}(h)\otimes_{\mathcal{S}}\mathcal{S}(k)
+    \otimes_{\mathcal{S}}\mathcal{S}(l)\ar[r]\ar[d]
+  & \mathcal{S}(h+k)\otimes_{\mathcal{S}}\mathcal{S}(l)\ar[d]\\
+  \mathcal{S}(h)\otimes_{\mathcal{S}}\mathcal{S}(k+l)\ar[r]
+  & \mathcal{S}(h+k+l)
+}
+\]
+é comutativo, resulta da funtorialidade dos $\lambda$ \sref{II.3.2.6-fr} que os homomorfismos \sref{II.8.1.5.3-fr} definem sobre
+\begin{equation}
+\label{II.8.1.5.4-fr}
+  \mathcal{S}_X=\bigoplus_{n\in\mathbf{Z}}\mathcal{O}_X(n)
+\tag{8.1.5.4}
+\end{equation}
+\oldpage[II]{155}
+uma estrutura de \emph{$\mathcal{O}_X$-álgebra graduada quase-coerente}.
+
+Além disso, o diagrama
+\[
+\xymatrix{
+  \mathcal{S}(h)\otimes_{\mathcal{S}}\mathcal{S}_+(k+1)\ar[r]\ar[d]_{1\otimes u_k}
+  & \mathcal{S}_+(h+k+1)\ar[d]^{u_{k+h}}\\
+  \mathcal{S}(h)\otimes_{\mathcal{S}}\mathcal{S}(k)\ar[r]
+  & \mathcal{S}(h+k)
+}
+\]
+é comutativo; a funtorialidade dos $\lambda$ mostra então que se tem um diagrama comutativo
+\begin{equation}
+\label{II.8.1.5.5-fr}
+\xymatrix{
+  \mathcal{O}_X(h)\otimes_{\mathcal{O}_X}\mathcal{O}_X(k+1)
+    \ar[r]^{\lambda}\ar[d]_{1\otimes\widetilde{u}_k}
+  & \mathcal{O}_X(h+k+1)\ar[d]^{\widetilde{u}_{k+h}}\\
+  \mathcal{O}_X(h)\otimes_{\mathcal{O}_X}\mathcal{O}_X(k)
+    \ar[r]^{\lambda}
+  & \mathcal{O}_X(h+k)
+}
+\tag{8.1.5.5}
+\end{equation}
+sendo as setas horizontais os homomorfismos canônicos.
+Pode-se, portanto, dizer que os $\widetilde{u}_k$ definem um \emph{homomorfismo injetivo} (de grau $0$) \emph{de $\mathcal{S}_X$-módulos graduados}
+\begin{equation}
+\label{II.8.1.5.6-fr}
+  \widetilde{u}:\mathcal{S}_X(1)\to\mathcal{S}_X.
+\tag{8.1.5.6}
+\end{equation}
+\end{env}
+
+\begin{env}[8.1.6]
+\label{II.8.1.6-fr}
+Mantendo as notações de \sref{II.8.1.5-fr}, observemos agora que, para $n\geq0$, o homomorfismo composto $\widetilde{v}_n=\widetilde{u}_{n-1}\circ\widetilde{u}_{n-2}\circ\ldots\circ\widetilde{u}_0$ é um homomorfismo \emph{injetivo} $\mathcal{O}_X(n)\to\mathcal{O}_X$;
+denotaremos por $\mathcal{I}_{n,X}$ sua imagem, que é, portanto, um ideal quase-coerente de $\mathcal{O}_X$, \emph{isomorfo} a $\mathcal{O}_X(n)$.
+Além disso, o diagrama
+\[
+\xymatrix{
+  \mathcal{O}_X(m)\otimes_{\mathcal{O}_X}\mathcal{O}_X(n)
+    \ar[r]^{\lambda}\ar[d]_{\widetilde{v}_m\otimes\widetilde{v}_n}
+  & \mathcal{O}_X(m+n)\ar[d]^{\widetilde{v}_{m+n}}\\
+  \mathcal{O}_X\ar[r]_{\mathrm{id}}
+  & \mathcal{O}_X
+}
+\]
+é comutativo para $m\geq0$, $n\geq0$.
+Deduzem-se assim as inclusões seguintes:
+\begin{equation}
+\label{II.8.1.6.1-fr}
+  \mathcal{I}_{0,X}=\mathcal{O}_X,\qquad
+  \mathcal{I}_{n,X}\subset\mathcal{I}_{m,X}
+  \quad\text{para }0\leq m\leq n
+\tag{8.1.6.1}
+\end{equation}
+\begin{equation}
+\label{II.8.1.6.2-fr}
+  \mathcal{I}_{m,X}\mathcal{I}_{n,X}\subset\mathcal{I}_{m+n,X}
+  \quad\text{para }m\geq0,\ n\geq0.
+\tag{8.1.6.2}
+\end{equation}
+\end{env}
+
+\oldpage[II]{156}
+
+\begin{proposition}[8.1.7]
+\label{II.8.1.7-fr}
+Seja $Y$ um pré-esquema, $\mathcal{I}$ um ideal quase-coerente de $\mathcal{O}_Y$, e $X=\operatorname{Proj}(\bigoplus_{n\geq0}\mathcal{I}^n)$ o $Y$-esquema obtido pela explosão de $\mathcal{I}$.
+Tem-se então, para todo $n>0$, um isomorfismo canônico
+\begin{equation}
+\label{II.8.1.7.1-fr}
+  \mathcal{O}_X(n)\xrightarrow{\sim}\mathcal{I}^n\mathcal{O}_X
+  =\mathcal{I}_{n,X}
+\tag{8.1.7.1}
+\end{equation}
+(cf. \sref[0]{0.4.3.5-fr}) e, portanto, $\mathcal{I}^n\mathcal{O}_X$ é um $\mathcal{O}_X$-módulo invertível muito amplo se $n>0$.
+\end{proposition}
+
+
+A última afirmação é imediata, pois $\mathcal{O}_X(1)$ é invertível \sref{II.3.2.5-fr} e muito amplo para $Y$ por definição (\sref{II.4.4.3-fr} e \sref{II.4.4.9-fr}).
+Por outro lado, por definição, a imagem de $v_n$ é precisamente $\mathcal{I}^n\mathcal{S}$, e \sref{II.8.1.7.1-fr} resulta então da exatidão do funtor $\widetilde{\mathcal{M}}$ \sref{II.3.2.4-fr} e da fórmula~\sref{II.3.2.4.1-fr}.
+
+
+\begin{corollary}[8.1.8]
+\label{II.8.1.8-fr}
+Sob as hipóteses de \sref{II.8.1.7-fr}, se $f:X\to Y$ é o morfismo estrutural e $Y'$ o subpré-esquema fechado de $Y$ definido por $\mathcal{I}$, então o subpré-esquema fechado $X'=f^{-1}(Y')$ de $X$ é definido por $\mathcal{I}\mathcal{O}_X$ (canonicamente isomorfo a $\mathcal{O}_X(1)$), de onde se obtém uma sequência exata curta canônica
+\begin{equation}
+\label{II.8.1.8.1-fr}
+  0\to\mathcal{O}_X(1)\to\mathcal{O}_X\to\mathcal{O}_{X'}\to0
+\tag{8.1.8.1}
+\end{equation}
+\end{corollary}
+
+
+Isto resulta de \sref{II.8.1.7.1-fr} e de \sref[I]{I.4.4.5-fr}.
+
+
+\begin{env}[8.1.9]
+\label{II.8.1.9-fr}
+Sob as hipóteses de \sref{II.8.1.7-fr}, pode-se precisar a estrutura dos $\mathcal{I}_{n,X}$.
+Observemos, com efeito, que o homomorfismo
+\[
+  \widetilde{u}_{-1}:\mathcal{O}_X\to\mathcal{O}_X(-1)
+\]
+corresponde canonicamente a uma seção $s$ de $\mathcal{O}_X(-1)$ sobre $X$, que chamaremos de \emph{seção canônica} (relativa a $\mathcal{I}$) \sref[0]{0.5.1.1-fr}.
+Por outro lado, no diagrama~\sref{II.8.1.5.5-fr}, as setas horizontais são isomorfismos \sref{II.3.2.7-fr}; substituindo nesse diagrama $h$ por $k$ e $k$ por $-1$, obtém-se $\widetilde{u}_{k-1}=1_k\otimes\widetilde{u}_{-1}$ (onde $1_h$ denota a identidade de $\mathcal{O}_X(h)$), isto é, o homomorfismo $\widetilde{u}_k$ nada mais é que a \emph{multiplicação tensorial pela seção canônica $s$} (para todo $k\in\mathbf{Z}$).
+O homomorfismo $\widetilde{u}$ \sref{II.8.1.5.6-fr} também se interpreta da mesma maneira.
+
+Portanto, para todo $n\geq0$, o homomorfismo $\widetilde{v}_n:\mathcal{O}_X(n)\to\mathcal{O}_X$ nada mais é que a multiplicação tensorial por $s^{\otimes n}$; deduz-se então:
+\end{env}
+
+\begin{corollary}[8.1.10]
+\label{II.8.1.10-fr}
+Com as notações de \sref{II.8.1.8-fr}, o espaço subjacente a $X'$ é o conjunto dos pontos $x\in X$ tais que $s(x)=0$, onde $s$ denota a seção canônica de $\mathcal{O}_X(-1)$.
+\end{corollary}
+
+
+Com efeito, se $c_x$ é um gerador do talo $(\mathcal{O}_X(1))_x$ em um ponto $x$, então $s_x\otimes c_x$ identifica-se canonicamente com um gerador do talo de $\mathcal{I}_{1,X}$ no ponto $x$ e, portanto, é invertível se, e somente se, $s_x\notin\mathfrak{m}_x(\mathcal{O}_X(-1))_x$, ou, equivalentemente, se, e somente se, $s(x)\neq0$.
+
+
+\begin{proposition}[8.1.11]
+\label{II.8.1.11-fr}
+Seja $Y$ um pré-esquema íntegro, $\mathcal{I}$ um ideal fracionário quase-coerente de $\mathcal{R}(Y)$, e $X$ o $Y$-esquema obtido pela explosão de $\mathcal{I}$.
+Então $\mathcal{I}\mathcal{O}_X$ é um $\mathcal{O}_X$-módulo invertível muito amplo para $Y$.
+\end{proposition}
+
+
+Como a questão é local em $Y$ \sref{II.4.4.5-fr}, pode-se reduzir ao caso em que $Y=\operatorname{Spec}(A)$, onde $A$ é um anel íntegro com corpo de frações $K$, e $\mathcal{I}=\widetilde{\mathfrak{J}}$, sendo $\mathfrak{J}$ um ideal fracionário de $K$;
+existe então um elemento $a\neq0$ de $A$ tal que $a\mathfrak{J}\subset A$.
+Seja $S=\bigoplus_{n\geq0}\mathfrak{J}^n$;
+a aplicação $x\to ax$ é um $A$-isomorfismo de $\mathfrak{J}^{n+1}=(S(1))_n$ sobre $a\mathfrak{J}^{n+1}=a\mathfrak{J}S_n\subset\mathfrak{J}^n=S_n$,
+\oldpage[II]{157}
+e, portanto, define um \textbf{(TN)}-isomorfismo de grau $0$ de $S$-módulos graduados $S_+(1)\to a\mathfrak{J}S$.
+Por outro lado, $x\to a^{-1}x$ é um isomorfismo de grau $0$ de $S$-módulos graduados $a\mathfrak{J}S\xrightarrow{\sim}\mathfrak{J}S$.
+Obtém-se assim, por composição \sref{II.3.2.4-fr}, um isomorfismo de $\mathcal{O}_X$-módulos $\mathcal{O}_X(1)\xrightarrow{\sim}\mathcal{I}\mathcal{O}_X$ e, como $S$ é gerada por $S_1=\mathfrak{J}$, $\mathcal{O}_X(1)$ é invertível \sref{II.3.2.5-fr} e muito amplo (\sref{II.4.4.3-fr} e \sref{II.4.4.9-fr}), o que prova a afirmação.
+
+
+\subsection{Resultados preliminares sobre a localização de anéis graduados}
+\label{subsection:II.8.2-fr}
+
+\begin{env}[8.2.1]
+\label{II.8.2.1-fr}
+Seja $S$ um anel graduado, que, por enquanto, não supomos concentrado em graus não negativos.
+Põe-se
+\begin{equation}
+\label{II.8.2.1.1-fr}
+  S^{\geq}=\bigoplus_{n\geq0}S_n,
+  \qquad
+  S^{\leq}=\bigoplus_{n\leq0}S_n
+\tag{8.2.1.1}
+\end{equation}
+que são subanéis graduados de $S$, concentrados, respectivamente, em graus não negativos e não positivos.
+Se $f$ é um elemento homogêneo de grau $d$ (positivo ou negativo) de $S$, o anel de frações $S_f=S'$ fica novamente munido de uma estrutura de anel graduado, tomando-se como $S'_n$ ($n\in\mathbf{Z}$) o conjunto dos $x/f^k$, onde $x\in S_{n+kd}$ ($k\geq0$);
+põe-se, além disso, $S_{(f)}=S'_0$, e escrevem-se $S_f^{\geq}$ e $S_f^{\leq}$ em lugar de $S'^{\geq}$ e $S'^{\leq}$, respectivamente.
+Se $d>0$, tem-se
+\begin{equation}
+\label{II.8.2.1.2-fr}
+  (S^{\geq})_f=S_f
+\tag{8.2.1.2}
+\end{equation}
+pois, se $x\in S_{n+kd}$ e $n+kd<0$, pode-se escrever $x/f^k=xf^h/f^{h+k}$, e tem-se $n+(h+k)d>0$ para $h$ suficientemente grande e $>0$.
+Conclui-se, por definição, que
+\begin{equation}
+\label{II.8.2.1.3-fr}
+  (S^{\geq})_{(f)}=(S_f^{\geq})_0=S_{(f)}.
+\tag{8.2.1.3}
+\end{equation}
+
+Se $M$ é um $S$-módulo graduado, põe-se analogamente
+\begin{equation}
+\label{II.8.2.1.4-fr}
+  M^{\geq}=\bigoplus_{n\geq0}M_n,
+  \qquad
+  M^{\leq}=\bigoplus_{n\leq0}M_n
+\tag{8.2.1.4}
+\end{equation}
+que são, respectivamente, um $S^{\geq}$-módulo graduado e um $S^{\leq}$-módulo graduado, e têm por interseção o $S_0$-módulo $M_0$.
+Se $f\in S_d$, define-se igualmente $M_f$ como o $S_f$-módulo graduado cujos elementos de grau $n$ são os $z/f^k$, onde $z\in M_{n+kd}$ ($k\geq0$);
+denota-se por $M_{(f)}$ o conjunto dos elementos de grau $0$ de $M_f$, que é um $S_{(f)}$-módulo, e escrevem-se $M_f^{\geq}$ e $M_f^{\leq}$ em lugar de $(M_f)^{\geq}$ e $(M_f)^{\leq}$, respectivamente.
+Se $d>0$, vê-se, como anteriormente, que
+\begin{equation}
+\label{II.8.2.1.5-fr}
+  (M^{\geq})_f=M_f
+\tag{8.2.1.5}
+\end{equation}
+e
+\begin{equation}
+\label{II.8.2.1.6-fr}
+  (M^{\geq})_{(f)}=(M_f^{\geq})_0=M_{(f)}.
+\tag{8.2.1.6}
+\end{equation}
+\end{env}
+
+\begin{env}[8.2.2]
+\label{II.8.2.2-fr}
+Seja $\mathbf{z}$ uma indeterminada, que chamaremos de \emph{variável de homogeneização}.
+Se $S$ é um anel graduado (com graus inteiros arbitrários), então a álgebra de polinômios\footnote{Não se deve confundir aqui com o uso da notação $\widehat{S}$ para designar o completamento separado de um anel.}
+\begin{equation}
+\label{II.8.2.2.1-fr}
+  \widehat{S}=S[\mathbf{z}]
+\tag{8.2.2.1}
+\end{equation}
+\oldpage[II]{158}
+é uma $S$-álgebra graduada, quando se toma como grau de $f\mathbf{z}^n$ ($n\geq0$), com $f$ homogêneo,
+\begin{equation}
+\label{II.8.2.2.2-fr}
+  \deg(f\mathbf{z}^n)=n+\deg f.
+\tag{8.2.2.2}
+\end{equation}
+\end{env}
+
+\begin{lemma}[8.2.3]
+\label{II.8.2.3-fr}
+\begin{enumerate}
+  \item[\rm{(i)}] Existem isomorfismos canônicos de anéis (não graduados)
+    \begin{equation}
+\label{II.8.2.3.1-fr}
+  \widehat{S}_{(\mathbf{z})}\xrightarrow{\sim}
+  \widehat{S}/(\mathbf{z}-1)\widehat{S}\xrightarrow{\sim}S
+\tag{8.2.3.1}
+\end{equation}
+  \item[\rm{(ii)}] Existe um isomorfismo canônico de anéis (não graduados)
+    \begin{equation}
+\label{II.8.2.3.2-fr}
+  \widehat{S}_{(f)}\xrightarrow{\sim}S_f^{\leq}
+\tag{8.2.3.2}
+\end{equation}
+    para todo $f\in S_d$ com $d>0$.
+\end{enumerate}
+\end{lemma}
+
+
+O primeiro dos isomorfismos de \sref{II.8.2.3.1-fr} foi definido em \sref{II.2.2.5-fr}, e o segundo é trivial;
+o isomorfismo $\widehat{S}_{(\mathbf{z})}\xrightarrow{\sim}S$ assim definido faz, portanto, corresponder à fração $x\mathbf{z}^n/\mathbf{z}^{n+k}$, onde $\deg(x)=k$ ($k\geq-n$), o elemento $x$.
+O homomorfismo \sref{II.8.2.3.2-fr} faz corresponder à fração $x\mathbf{z}^n/f^k$, onde $\deg(x)=kd-n$, o elemento $x/f^k$, de grau $-n$ em $S_f^{\leq}$, e é novamente evidente que se obtém de fato um isomorfismo.
+
+
+\begin{env}[8.2.4]
+\label{II.8.2.4-fr}
+Seja $M$ um $S$-módulo graduado.
+É claro que o $S$-módulo
+\begin{equation}
+\label{II.8.2.4.1-fr}
+  \widehat{M}=M\otimes_S\widehat{S}=M\otimes_S S[\mathbf{z}]
+\tag{8.2.4.1}
+\end{equation}
+é a soma direta dos $S$-módulos $M\otimes S\mathbf{z}^n$, e portanto dos grupos abelianos $M_k\otimes S\mathbf{z}^n$ ($k\in\mathbf{Z}$, $n\geq0$);
+mune-se $\widehat{M}$ de uma estrutura de $\widehat{S}$-módulo graduado tomando
+\begin{equation}
+\label{II.8.2.4.2-fr}
+  \deg(x\otimes\mathbf{z}^n)=n+\deg x
+\tag{8.2.4.2}
+\end{equation}
+para todo $x$ homogêneo em $M$.
+Deixamos ao leitor a tarefa de demonstrar o análogo de \sref{II.8.2.3-fr}:
+\end{env}
+
+\begin{lemma}[8.2.5]
+\label{II.8.2.5-fr}
+\begin{enumerate}
+  \item[\rm{(i)}] Existe um di-isomorfismo canônico de módulos (não graduados)
+    \begin{equation}
+\label{II.8.2.5.1-fr}
+  \widehat{M}_{(\mathbf{z})}\xrightarrow{\sim}M.
+\tag{8.2.5.1}
+\end{equation}
+  \item[\rm{(ii)}] Para todo $f\in S_d$ ($d>0$), existe um di-isomorfismo de módulos (não graduados)
+    \begin{equation}
+\label{II.8.2.5.2-fr}
+  \widehat{M}_{(f)}\xrightarrow{\sim}M_f^{\leq}.
+\tag{8.2.5.2}
+\end{equation}
+\end{enumerate}
+\end{lemma}
+
+\begin{env}[8.2.6]
+\label{II.8.2.6-fr}
+Seja $S$ um anel graduado em graus \emph{positivos}, e consideremos em $S$ a sequência decrescente de ideais graduados
+\begin{equation}
+\label{II.8.2.6.1-fr}
+  S_{[n]}=\bigoplus_{m\geq n}S_m\qquad(n\geq0)
+\tag{8.2.6.1}
+\end{equation}
+(em particular, tem-se $S_{[0]}=S$ e $S_{[1]}=S_+$).
+Como é claro que $S_{[m]}S_{[n]}\subset S_{[m+n]}$, pode-se definir um \emph{anel graduado} $S^\natural$ tomando
+\begin{equation}
+\label{II.8.2.6.2-fr}
+  S^\natural=\bigoplus_{n\geq0}S_n^\natural
+  \quad\text{com}\quad S_n^\natural=S_{[n]}.
+\tag{8.2.6.2}
+\end{equation}
+$S_0^\natural$ é então o anel $S$ considerado como anel \emph{não graduado}, e $S^\natural$ é, portanto, uma $S_0^\natural$-álgebra.
+Para todo elemento homogêneo $f\in S_d$ ($d>0$), denotaremos por $f^\natural$ o elemento $f$ considerado como pertencente a $S_{[d]}=S_d^\natural$.
+Com estas notações:
+\end{env}
+
+\oldpage[II]{159}
+\begin{lemma}[8.2.7]
+\label{II.8.2.7-fr}
+Seja $S$ um anel graduado em graus positivos, e seja $f$ um elemento homogêneo de $S_d$ ($d>0$).
+Há isomorfismos canônicos de anéis
+\begin{equation}
+\label{II.8.2.7.1-fr}
+  S_f\xrightarrow{\sim}\bigoplus_{n\in\mathbf{Z}}S(n)_{(f)}
+\tag{8.2.7.1}
+\end{equation}
+\begin{equation}
+\label{II.8.2.7.2-fr}
+  (S_f^{\geq})_{f/1}\xrightarrow{\sim}S_f
+\tag{8.2.7.2}
+\end{equation}
+\begin{equation}
+\label{II.8.2.7.3-fr}
+  S^\natural_{(f^\natural)}\xrightarrow{\sim}S_f^{\geq}
+\tag{8.2.7.3}
+\end{equation}
+dos quais os dois primeiros são isomorfismos de anéis graduados.
+\end{lemma}
+
+
+É imediato, por definição, que $(S_f)_n=(S(n)_f)_0$, de onde decorre o isomorfismo de \sref{II.8.2.7.1-fr}, que não é senão a identidade.
+Por outro lado, como $f/1$ é invertível em $S_f$, existe um isomorfismo canônico $S_f\xrightarrow{\sim}(S_f^{\geq})_{f/1}=(S_f)_{f/1}$, em virtude de \sref{II.8.2.1.2-fr} aplicado a $S_f$;
+o isomorfismo inverso é, por definição, o isomorfismo de \sref{II.8.2.7.2-fr}.
+Finalmente, se $x=\sum_{m\geq n}y_m$ é um elemento de $S_{[n]}$, com $n=kd$, ao elemento $x/(f^\natural)^k$ corresponde o elemento $\sum_m y_m/f^k$ de $S_f^{\geq}$, e verifica-se imediatamente que isso define um isomorfismo \sref{II.8.2.7.3-fr}.
+
+
+\begin{env}[8.2.8]
+\label{II.8.2.8-fr}
+Se $M$ é um $S$-módulo graduado, põe-se analogamente, para todo $n\in\mathbf{Z}$,
+\begin{equation}
+\label{II.8.2.8.1-fr}
+  M_{[n]}=\bigoplus_{m\geq n}M_m
+\tag{8.2.8.1}
+\end{equation}
+e, como $S_{[m]}M_{[n]}\subset M_{[m+n]}$ ($m\geq0$), pode-se definir um $S^\natural$-módulo graduado $M^\natural$ tomando
+\begin{equation}
+\label{II.8.2.8.2-fr}
+  M^\natural=\bigoplus_{n\in\mathbf{Z}}M_n^\natural,
+  \quad\text{com}\quad M_n^\natural=M_{[n]}.
+\tag{8.2.8.2}
+\end{equation}
+\end{env}
+
+Deixamos novamente ao leitor a tarefa de demonstrar o seguinte lema:
+\begin{lemma}[8.2.9]
+\label{II.8.2.9-fr}
+Com as notações de \sref{II.8.2.7-fr} e \sref{II.8.2.8-fr}, há di-isomorfismos canônicos de módulos
+\begin{equation}
+\label{II.8.2.9.1-fr}
+  M_f\xrightarrow{\sim}\bigoplus_{n\in\mathbf{Z}}M(n)_{(f)}
+\tag{8.2.9.1}
+\end{equation}
+\begin{equation}
+\label{II.8.2.9.2-fr}
+  (M_f^{\geq})_{f/1}\xrightarrow{\sim}M_f
+\tag{8.2.9.2}
+\end{equation}
+\begin{equation}
+\label{II.8.2.9.3-fr}
+  M^\natural_{(f^\natural)}\xrightarrow{\sim}M_f^{\geq}
+\tag{8.2.9.3}
+\end{equation}
+dos quais os dois primeiros são di-isomorfismos de módulos graduados.
+\end{lemma}
+
+\begin{lemma}[8.2.10]
+\label{II.8.2.10-fr}
+Seja $S$ um anel graduado em graus positivos.
+\begin{enumerate}
+  \item[\rm{(i)}] Para que $S^\natural$ seja uma $S_0^\natural$-álgebra de tipo finito \textup{(resp. um anel \emph{noetheriano})}, é necessário e suficiente que $S$ seja uma $S_0$-álgebra de tipo finito \textup{(resp. um anel \emph{noetheriano})}.
+  \item[\rm{(ii)}] Para que $S_{n+1}^\natural=S_1^\natural S_n^\natural$ ($n\geq n_0$), é necessário e suficiente que $S_{n+1}=S_1S_n$ ($n\geq n_0$).
+  \item[\rm{(iii)}] Para que $S_n^\natural=S_1^{\natural n}$ ($n\geq n_0$), é necessário e suficiente que $S_n=S_1^n$ ($n\geq n_0$).
+  \item[\rm{(iv)}] Se $(f_\alpha)$ é um conjunto de elementos homogêneos de $S_+$ tal que $S_+$ está contido no radical em $S$ do ideal de $S$ gerado pelos $f_\alpha$, então $S_+^\natural$ está contido no radical em $S^\natural$ do ideal de $S^\natural$ gerado pelos $f_\alpha^\natural$.
+\end{enumerate}
+\end{lemma}
+
+
+\medskip\noindent
+\begin{enumerate}
+  \item[\rm{(i)}] Se $S^\natural$ é uma $S_0^\natural$-álgebra de tipo finito, então $S_+=S_1^\natural$ é um módulo finitamente gerado sobre $S=S_0^\natural$, por \sref{II.2.1.6-fr}[i], e, portanto, $S$ é uma $S_0$-álgebra de tipo finito \sref{II.2.1.4-fr};
+    se $S^\natural$ é um anel noetheriano, então $S_0^\natural=S$ também o é \sref{II.2.1.5-fr}.
+    Reciprocamente, se $S$ é uma $S_0$-álgebra
+\oldpage[II]{160}
+    de tipo finito, sabe-se por \sref{II.2.1.6-fr}[ii] que existem $h>0$ e $m_0>0$ tais que $S_{n+h}=S_hS_n$ para $n\geq m_0$;
+    pode-se evidentemente supor que $m_0\geq h$.
+    Além disso, os $S_m$ são $S_0$-módulos finitamente gerados \sref{II.2.1.6-fr}[i].
+    Logo, se $n\geq m_0+h$, então $S_n^\natural=S_hS_{n-h}^\natural
+=S_h^\natural S_{n-h}^\natural$;
+    e, se $m<m_0+h$, pondo $E=S_{m_0}+\ldots+S_{m_0+h-1}$, tem-se
+    $S_m^\natural=S_m+\ldots+S_{m_0+h-1}+S_hE+S_h^2E+\ldots$
+    Para $1\leq m\leq m_0$, seja $G_m$ a união dos sistemas finitos de geradores dos $S_0$-módulos $S_i$ para $m\leq i\leq m_0+h-1$, considerada como um subconjunto de $S_{[m]}$.
+    Para $m_0+1\leq m\leq m_0+h-1$, seja $G_m$ a união dos sistemas finitos de geradores dos $S_0$-módulos $S_i$ para $m\leq i\leq m_0+h-1$ e de $S_hE$, considerada como um subconjunto de $S_{[m]}$.
+    É claro que $S_m^\natural=S_0^\natural G_m$ para $1\leq m\leq m_0+h-1$ e, portanto, a união $G$ dos $G_m$ para $1\leq m\leq m_0+h-1$ é um sistema de geradores da $S_0^\natural$-álgebra $S^\natural$.
+    Conclui-se, assim, que, se $S=S_0^\natural$ é um anel noetheriano, então $S^\natural$ também o é.
+  \item[\rm{(ii)}] É claro que, se $S_{n+1}=S_1S_n$ para $n\geq n_0$, então $S_{n+1}^\natural=S_1S_n^\natural$, e, \emph{a fortiori}, $S_{n+1}^\natural=S_1^\natural S_n^\natural$ para $n\geq n_0$.
+    Reciprocamente, esta última igualdade pode ser escrita como
+    \[
+  S_{n+1}+S_{n+2}+\ldots=(S_1+S_2+\ldots)(S_n+S_{n+1}+\ldots)
+\]
+    e a comparação dos termos de grau $n+1$ (em $S$) nos dois membros dá $S_{n+1}=S_1S_n$.
+  \item[\rm{(iii)}] Se $S_n=S_1^n$ para $n\geq n_0$, então $S_n^\natural=S_1^n+S_1^{n+1}+\ldots$;
+    como $S_1^\natural$ contém $S_1+S_1^2+\ldots$, tem-se $S_n^\natural\subset S_1^{\natural n}$ e, portanto, $S_n^\natural=S_1^{\natural n}$ para $n\geq n_0$.
+    Reciprocamente, os únicos termos de $S_1^{\natural n}=(S_1+S_2+\ldots)^n$ que são de grau $n$ em $S$ são os de $S_1^n$;
+    a igualdade $S_n^\natural=S_1^{\natural n}$ implica, portanto, que $S_n=S_1^n$.
+  \item[\rm{(iv)}] Basta mostrar que, se um elemento $g\in S_{k+h}$ é considerado como um elemento de $S_k^\natural$ ($k>0$, $h\geq0$), então existe um inteiro $n>0$ tal que, em $S_{kn}^\natural$, $g^n$ seja uma combinação linear dos $f_\alpha^\natural$ com coeficientes em $S^\natural$.
+    Por hipótese, existe um inteiro $m_0$ tal que, para $m\geq m_0$, tem-se, \emph{em $S$}, $g^m=\sum_\alpha c_{\alpha m}f_\alpha$, onde os índices $\alpha$ que aparecem aqui são \emph{independentes de $m$};
+    além disso, pode-se evidentemente supor que os $c_{\alpha m}$ sejam homogêneos, com
+    \[
+  \deg(c_{\alpha m})=m(k+h)-\deg f_\alpha
+\]
+    em $S$.
+    Tomemos então $m_0$ suficientemente grande para assegurar que $km_0>\deg f_\alpha$ para todos os $f_\alpha$ que aparecem em $g^{m_0}$;
+    para todo $\alpha$, seja $c'_{\alpha m}$ o elemento $c_{\alpha m}$ considerado como tendo grau $km-\deg(f_\alpha)$ \emph{em} $S^\natural$;
+    tem-se então, em $S^\natural$, $g^m=\sum_\alpha c'_{\alpha m}f_\alpha^\natural$, o que conclui a demonstração.
+\end{enumerate}
+
+
+\begin{env}[8.2.11]
+\label{II.8.2.11-fr}
+Consideremos a $S_0$-álgebra graduada
+\begin{equation}
+\label{II.8.2.11.1-fr}
+  S^\natural\otimes_S S_0=S^\natural/S_+S^\natural
+  =\bigoplus_{n\geq0}S_{[n]}/S_+S_{[n]}.
+\tag{8.2.11.1}
+\end{equation}
+
+Como $S_n$ é um $S_0$-módulo quociente de $S_{[n]}/S_+S_{[n]}$, há um homomorfismo canônico de $S_0$-álgebras graduadas
+\begin{equation}
+\label{II.8.2.11.2-fr}
+  S^\natural\otimes_S S_0\to S
+\tag{8.2.11.2}
+\end{equation}
+que é evidentemente \emph{sobrejetivo} e, portanto, corresponde \sref{II.2.9.2-fr} a uma \emph{imersão fechada} canônica
+\begin{equation}
+\label{II.8.2.11.3-fr}
+  \operatorname{Proj}(S)\to
+  \operatorname{Proj}(S^\natural\otimes_S S_0)
+\tag{8.2.11.3}
+\end{equation}
+\end{env}
+
+\oldpage[II]{161}
+\begin{proposition}[8.2.12]
+\label{II.8.2.12-fr}
+O morfismo canônico \sref{II.8.2.11.3-fr} é bijetivo.
+Para que o homomorfismo \sref{II.8.2.11.2-fr} seja (TN)-bijetivo, é necessário e suficiente que exista um $n_0$ tal que $S_{n+1}=S_1S_n$ para $n\geq n_0$.
+Se esta última condição for satisfeita, então \sref{II.8.2.11.3-fr} é um isomorfismo;
+a recíproca é verdadeira quando $S$ é noetheriano.
+\end{proposition}
+
+
+Para provar a primeira afirmação, basta \sref{II.2.8.3-fr} mostrar que o núcleo $\mathfrak{J}$ do homomorfismo \sref{II.8.2.11.2-fr} é constituído por elementos \emph{nilpotentes}.
+Mas, se $f\in S_{[n]}$ é um elemento cuja classe módulo $S_+S_{[n]}$ pertence a esse núcleo, isso implica que $f\in S_{[n+1]}$;
+então $f^{n+1}$, considerado como um elemento de $S_{[n(n+1)]}$, pertence também a $S_+S_{[n(n+1)]}$, pois pode ser escrito como $f.f^n$;
+portanto, a classe de $f^{n+1}$ módulo $S_+S_{[n(n+1)]}$ é nula, o que prova nossa afirmação.
+Como a hipótese de que $S_{n+1}=S_1S_n$ para $n\geq n_0$ é equivalente a $S_{n+1}^{\natural}=S_1^{\natural}S_n^{\natural}$ para $n\geq n_0$ \sref{II.8.2.10-fr}[ii], essa hipótese equivale, por definição, ao fato de \sref{II.8.2.11.2-fr} ser (TN)-injetivo e, portanto, (TN)-bijetivo, de modo que \sref{II.8.2.11.3-fr} é um isomorfismo, por \sref{II.2.9.1-fr}.
+Reciprocamente, se \sref{II.8.2.11.3-fr} for um isomorfismo, então o feixe $\widetilde{\mathfrak{J}}$ sobre $\operatorname{Proj}(S^{\natural}\otimes_S S_0)$ é nulo \sref{II.2.9.2-fr}[i];
+como $S^{\natural}\otimes_S S_0$ é noetheriano, por ser um quociente de $S^{\natural}$ \sref{II.8.2.10-fr}[i], conclui-se de \sref{II.2.7.3-fr} que $\mathfrak{J}$ satisfaz a condição (TN) e, portanto, $S_{n+1}^{\natural}=S_1^{\natural}S_n^{\natural}$ para $n\geq n_0$, e isso conclui a demonstração, por \sref{II.8.2.10-fr}[ii].
+
+
+\begin{env}[8.2.13]
+\label{II.8.2.13-fr}
+Consideremos agora as injeções canônicas $(S_+)^n\to S_{[n]}$, que definem um homomorfismo injetivo de grau $0$ de anéis graduados
+\begin{equation}
+\label{II.8.2.13.1-fr}
+  \bigoplus_{n\geq0}(S_+)^n\to S^{\natural}.
+\tag{8.2.13.1}
+\end{equation}
+\end{env}
+
+\begin{proposition}[8.2.14]
+\label{II.8.2.14-fr}
+Para que o homomorfismo \sref{II.8.2.13.1-fr} seja um (TN)-isomorfismo, é necessário e suficiente que exista um $n_0$ tal que $S_n=S_1^n$ para todo $n\geq n_0$.
+Quando isso ocorre, o morfismo correspondente a \sref{II.8.2.13.1-fr} está definido em toda parte e é um isomorfismo
+\[
+  \operatorname{Proj}(S^{\natural})\to
+  \operatorname{Proj}\left(\bigoplus_{n\geq0}(S_+)^n\right)~;
+\]
+a recíproca é verdadeira quando $S$ é noetheriano.
+\end{proposition}
+
+
+As duas primeiras afirmações são evidentes, em virtude de \sref{II.8.2.10-fr}[iii] e \sref{II.2.9.1-fr}.
+A terceira decorrerá de \sref{II.8.2.10-fr}[i e iii] e do lema seguinte:
+\begin{lemma}[8.2.14.1]
+\label{II.8.2.14.1-fr}
+Seja $T$ um anel graduado em graus positivos que seja também uma $T_0$-álgebra de tipo finito.
+Se o morfismo correspondente ao homomorfismo injetivo $\bigoplus_{n\geq0}T_1^n\to T$ estiver definido em toda parte e for também um isomorfismo $\operatorname{Proj}(T)\to\operatorname{Proj}\left(\bigoplus_{n\geq0}T_1^n\right)$, então existe um $n_0$ tal que $T_n=T_1^n$ para $n\geq n_0$.
+\end{lemma}
+
+Sejam $g_i$ ($1\leq i\leq r$) geradores do $T_0$-módulo $T_1$.
+A hipótese implica, antes de tudo, que os $D_+(g_i)$ recobrem $\operatorname{Proj}(T)$ \sref{II.2.8.1-fr}.
+Seja $(h_j)_{1\leq j\leq s}$ um sistema de elementos homogêneos de $T_+$, com $\deg(h_j)=n_j$, que forme, juntamente com os $g_i$, um sistema de geradores do ideal $T_+$, ou, equivalentemente \sref{II.2.1.3-fr}, um sistema de geradores de $T$ como $T_0$-álgebra;
+se se puser $T'=\bigoplus_{n\geq0}T_1^n$, então o elemento $h_j/g_i^{n_j}$ do anel $T_{(g_i)}$ deve, por hipótese, pertencer ao subanel $T'_{(g_i)}$, e, portanto, existe um inteiro $k$ tal que $T_1^k h_j\subset T_1^{k+n_j}$ para todo $j$.
+Conclui-se, assim, por indução sobre o expoente $r$, que $T_1^k h_j^r\subset T'$ para todo $r\geq1$, e, pela definição dos $h_j$, tem-se, portanto, $T_1^kT\subset T'$.
+Por outro lado, para todo $j$, existe um inteiro $m_j$ tal que $h_j^{m_j}$ pertence ao ideal de $T$ gerado pelos $g_i$ \sref{II.2.3.14-fr}, de modo que $h_j^{m_j}\in T_1T$, e
+\oldpage[II]{162}
+$h_j^{m_jk}\in T_1^kT\subset T'$.
+Há, portanto, um inteiro $m_0\geq k$ tal que $h_j^m\in T_1^{mn_j}$ para $m\geq m_0$.
+Assim, se $q$ é o maior dos inteiros $n_j$, então $n_0=qsm_0+k$ é o número procurado.
+Com efeito, um elemento de $T_n$, para $n\geq n_0$, é uma soma de monômios pertencentes a $T_1^\alpha u$, onde $u$ é um produto de potências dos $h_j$;
+se $\alpha\geq k$, decorre do que precede que $T_1^\alpha u\subset T_1^n$;
+no caso contrário, um dos expoentes dos $h_j$ é $\geq m_0$, de modo que $u\in T_1^\beta v$, onde $\beta\geq k$ e $v$ é novamente um produto de potências dos $h_j$;
+pode-se então reduzir ao caso anterior e, assim, conclui-se que $T_1^\alpha u\subset T_1^n$ em todos os casos.
+
+
+\begin{remark}[8.2.15]
+\label{II.8.2.15-fr}
+A condição $S_n=S_1^n$ para $n\geq n_0$ implica evidentemente que $S_{n+1}=S_1S_n$ para $n\geq n_0$, mas a recíproca não é necessariamente verdadeira, mesmo supondo que o anel $S$ seja noetheriano.
+Por exemplo, seja $K$ um corpo, $A=K[\mathbf{x}]$ e $B=K[\mathbf{y}]/\mathbf{y}^2K[\mathbf{y}]$, onde $\mathbf{x}$ e $\mathbf{y}$ são indeterminadas, tomando-se $\mathbf{x}$ de grau $1$ e $\mathbf{y}$ de grau $2$, e seja $S=A\otimes_KB$, de modo que $S$ é uma álgebra graduada sobre $K$ que tem uma base constituída pelos elementos $1$, $\mathbf{x}^n$ ($n\geq1$) e $\mathbf{x}^n\mathbf{y}$ ($n\geq0$).
+É imediato que $S_{n+1}=S_1S_n$ para $n\geq2$, mas $S_1^n=K\mathbf{x}^n$, ao passo que $S_n=K\mathbf{x}^n+K\mathbf{x}^{n-2}\mathbf{y}$ para $n\geq2$.
+\end{remark}
+
+\subsection{Cones projetantes}
+\label{subsection:II.8.3-fr}
+
+\begin{env}[8.3.1]
+\label{II.8.3.1-fr}
+Seja $Y$ um pré-esquema;
+em todo este número, tratar-se-á apenas de \emph{$Y$-pré-esquemas} e \emph{$Y$-morfismos}.
+Seja $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente em \emph{graus positivos};
+\emph{suporemos, além disso, que $\mathcal{S}_0=\mathcal{O}_Y$}.
+De acordo com as notações introduzidas em \sref{II.8.2.2-fr}, poremos
+\begin{equation}
+\label{II.8.3.1.1-fr}
+  \widehat{\mathcal{S}}=\mathcal{S}[\mathbf{z}]
+  =\mathcal{S}\otimes_{\mathcal{O}_Y}\mathcal{O}_Y[\mathbf{z}]
+\tag{8.3.1.1}
+\end{equation}
+que se considera como uma $\mathcal{O}_Y$-álgebra graduada em graus positivos, definindo os graus pela fórmula \sref{II.8.2.2.2-fr}, de modo que, para todo aberto afim $U$ de $Y$, tem-se
+\[
+  \Gamma(U,\widehat{\mathcal{S}})=(\Gamma(U,\mathcal{S}))[\mathbf{z}].
+\]
+No que segue, poremos
+\begin{equation}
+\label{II.8.3.1.2-fr}
+  X=\operatorname{Proj}(\mathcal{S}),\qquad
+  C=\operatorname{Spec}(\mathcal{S}),\qquad
+  \widehat{C}=\operatorname{Proj}(\widehat{\mathcal{S}})
+\tag{8.3.1.2}
+\end{equation}
+(onde, na definição de $C$, $\mathcal{S}$ é considerada como uma $\mathcal{O}_Y$-álgebra não graduada), e diremos que $C$ (resp. $\widehat{C}$) é o \emph{cone afim} (resp. o \emph{cone projetivo}) definido por $\mathcal{S}$;
+diz-se também ``cone'' em vez de ``cone afim''.
+Por abuso de linguagem, diremos ainda que $C$ (resp. $\widehat{C}$) é o \emph{cone projetante afim de $X$} (resp. o \emph{cone projetante projetivo de $X$}), ficando subentendido que o pré-esquema $X$ é dado sob a forma $\operatorname{Proj}(\mathcal{S})$;
+por fim, diremos que $\widehat{C}$ é o \emph{fecho projetivo} de $C$ (entendendo-se que o dado de $\mathcal{S}$ figura na estrutura de $C$).
+\end{env}
+\begin{proposition}[8.3.2]
+\label{II.8.3.2-fr}
+Existem $Y$-morfismos canônicos
+\begin{equation}
+\label{II.8.3.2.1-fr}
+  Y\xrightarrow{\varepsilon}C\xrightarrow{i}\widehat{C}
+\tag{8.3.2.1}
+\end{equation}
+\begin{equation}
+\label{II.8.3.2.2-fr}
+  X\xrightarrow[j]{}\widehat{C}
+\tag{8.3.2.2}
+\end{equation}
+
+\oldpage[II]{163}
+tais que $\varepsilon$ e $j$ são imersões fechadas, e $i$ é um morfismo afim que é uma imersão aberta dominante, para a qual
+\begin{equation}
+\label{II.8.3.2.3-fr}
+  i(C)=\widehat{C}\setmin j(X)~;
+\tag{8.3.2.3}
+\end{equation}
+além disso, $\widehat{C}$ é o menor subpré-esquema fechado de $\widehat{C}$ que contém $i(C)$.
+\end{proposition}
+
+
+Para definir $i$, considera-se o aberto de $\widehat{C}$ dado por
+\begin{equation}
+\label{II.8.3.2.4-fr}
+  \widehat{C}_{\mathbf{z}}=
+  \operatorname{Spec}(\widehat{\mathcal{S}}/(\mathbf{z}-1)\widehat{\mathcal{S}})
+\tag{8.3.2.4}
+\end{equation}
+\sref{II.3.1.4-fr}, identificando-se canonicamente $\mathbf{z}$ com uma seção de $\widehat{\mathcal{S}}$ sobre $Y$.
+O isomorfismo $i:C\xrightarrow{\sim}\widehat{C}_{\mathbf{z}}$ corresponde então ao isomorfismo canônico \sref{II.8.2.3.1-fr}
+\[
+  \widehat{\mathcal{S}}/(\mathbf{z}-1)\widehat{\mathcal{S}}
+  \xrightarrow{\sim}\mathcal{S}.
+\]
+
+O morfismo $\varepsilon$ corresponde ao homomorfismo de aumentação $\mathcal{S}\to\mathcal{S}_0=\mathcal{O}_Y$, cujo núcleo é $\mathcal{S}_+$ \sref{II.1.2.7-fr}; como esse homomorfismo é sobrejetivo, $\varepsilon$ é uma imersão fechada \sref{II.1.4.10-fr}.
+Por fim, $j$ corresponde \sref{II.3.5.1-fr} ao homomorfismo sobrejetivo de grau $0$ $\widehat{\mathcal{S}}\to\mathcal{S}$, cuja restrição a $\mathcal{S}$ é a identidade e que é nulo sobre $\mathbf{z}\widehat{\mathcal{S}}$, que é seu núcleo;
+$j$ está definido em toda parte e é uma imersão fechada, por \sref{II.3.6.2-fr}.
+
+Para demonstrar as outras afirmações de \sref{II.8.3.2-fr}, pode-se evidentemente restringir ao caso em que $Y=\operatorname{Spec}(A)$ é afim e $\mathcal{S}=\widetilde{S}$, sendo $S$ uma $A$-álgebra graduada, donde $\widehat{\mathcal{S}}=(\widehat{S})^{\sim}$;
+os elementos homogêneos $f$ de $S_+$ podem então ser identificados com seções de $\widehat{\mathcal{S}}$ sobre $Y$, e o aberto de $\widehat{C}$, denotado por $D_+(f)$ em \sref{II.2.3.3-fr}, pode também ser escrito $\widehat{C}_f$ \sref{II.3.1.4-fr};
+do mesmo modo, o aberto de $C$ denotado por $D(f)$ em \sref[I]{I.1.1.1-fr} pode ser escrito $C_f$ \sref[0]{0.5.5.2-fr}.
+Posto isso, resulta de \sref{II.2.3.14-fr} e da definição de $\widehat{S}$ que, neste caso, os abertos $\widehat{C}_{\mathbf{z}}=i(C)$ e $\widehat{C}_f$ (com $f$ homogêneo em $S_+$) formam uma \emph{cobertura} de $\widehat{C}$.
+Além disso, com essas notações,
+\begin{equation}
+\label{II.8.3.2.5-fr}
+  i^{-1}(\widehat{C}_f)=C_f~;
+\tag{8.3.2.5}
+\end{equation}
+com efeito, $\widehat{C}_f\cap i(C)=\widehat{C}_f\cap\widehat{C}_{\mathbf{z}}
+=\widehat{C}_{f\mathbf{z}}=\operatorname{Spec}(\widehat{S}_{(f\mathbf{z})})$.
+Mas, se $d=\deg(f)$, então $\widehat{S}_{(f\mathbf{z})}$ é canonicamente isomorfo a $(\widehat{S}_{(\mathbf{z})})_{f/\mathbf{z}^d}$ \sref{II.2.2.2-fr}, e resulta da definição do isomorfismo em \sref{II.8.2.3.1-fr} que a imagem de $(\widehat{S}_{(\mathbf{z})})_{f/\mathbf{z}^d}$ pelo isomorfismo correspondente dos anéis de frações é exatamente $S_f$.
+Como $C_f=\operatorname{Spec}(S_f)$, isso demonstra \sref{II.8.3.2.5-fr} e mostra, ao mesmo tempo, que o morfismo $i$ é afim;
+além disso, a restrição de $i$ a $C_f$, considerada como um morfismo para $\widehat{C}_f$, corresponde \sref[I]{I.1.7.3-fr} ao homomorfismo canônico $\widehat{S}_{(f)}\to\widehat{S}_{(f\mathbf{z})}$, e, pelo que precede e por \sref{II.8.2.3.2-fr}, pode-se enunciar o resultado seguinte:
+\begin{env}[8.3.2.6]
+\label{II.8.3.2.6-fr}
+\emph{Se $Y=\operatorname{Spec}(A)$ é afim e $\mathcal{S}=\widetilde{S}$, então, para todo $f$ homogêneo em $S_+$, $\widehat{C}_f$ identifica-se canonicamente com $\operatorname{Spec}(S_f^{\leq})$, e o morfismo $C_f\to\widehat{C}_f$ obtido por restrição de $i$ corresponde então à injeção canônica $S_f^{\leq}\to S_f$}.
+\end{env}
+
+Observemos agora que (para $Y$ afim) o complementar de $\widehat{C}_{\mathbf{z}}$ em $\widehat{C}=\operatorname{Proj}(\widehat{S})$
+\oldpage[II]{164}
+é, por definição, o conjunto dos ideais primos homogêneos de $\widehat{S}$ que contêm $\mathbf{z}$, isto é, exatamente $j(X)$, pela definição de $j$, o que demonstra \sref{II.8.3.2.3-fr}.
+
+Por fim, para demonstrar a última afirmação de \sref{II.8.3.2-fr}, pode-se supor que $Y$ seja afim.
+Com as notações precedentes, observemos que, no anel $\widehat{S}$, $\mathbf{z}$ não é divisor de $0$;
+como $i(C)=\widehat{C}_{\mathbf{z}}$, basta demonstrar o lema seguinte:
+\begin{lemma}[8.3.2.7]
+\label{II.8.3.2.7-fr}
+Sejam $T$ um anel graduado em graus positivos, $Z=\operatorname{Proj}(T)$ e $g$ um elemento homogêneo de $T$ de grau $d>0$.
+Se $g$ não é divisor de $0$ em $T$, então $Z$ é o menor subpré-esquema fechado de $Z$ que contém $Z_g=D_+(g)$.
+\end{lemma}
+
+Por \sref[I]{I.4.1.9-fr}, a questão é local em $Z$;
+para todo elemento homogêneo $h\in T_e$ ($e>0$), basta, portanto, demonstrar que $Z_h$ é o menor subpré-esquema fechado de $Z_h$ que contém $Z_{gh}$;
+resulta das definições e de \sref[I]{I.4.3.2-fr} que essa condição equivale a exigir que o homomorfismo canônico $T_{(h)}\to T_{(gh)}$ seja \emph{injetivo}.
+Mas esse homomorfismo pode ser identificado com o homomorfismo canônico $T_{(h)}\to(T_{(h)})_{g^e/h^d}$ \sref{II.2.2.3-fr}.
+Ora, como $g^e$ não é divisor de $0$ em $T$, $g^e/h^d$ não é divisor de zero em $T_h$ (nem, \emph{a fortiori}, em $T_{(h)}$), pois a relação $(g^e/h^d)(t/h^m)=0$ (para $t\in T$ e $m>0$) implica a existência de um $n>0$ tal que $h^ng^et=0$, donde $h^nt=0$ e, portanto, $t/h^m=0$ em $T_h$.
+Isso conclui a demonstração \sref[0]{0.1.2.2-fr}.
+
+\begin{env}[8.3.3]
+\label{II.8.3.3-fr}
+Identifica-se frequentemente o cone afim $C$ com o subpré-esquema induzido pelo cone projetivo $\widehat{C}$ sobre o aberto $i(C)$ por meio da imersão aberta $i$.
+O subpré-esquema fechado de $C$ associado à imersão fechada $\varepsilon$ é chamado de \emph{pré-esquema dos vértices} de $C$;
+diz-se também que $\varepsilon$, que é uma $Y$-seção de $C$, é a \emph{seção vértice}, ou a \emph{seção nula}, de $C$;
+pode-se identificar $Y$ com o pré-esquema dos vértices de $C$ por meio de $\varepsilon$.
+Além disso, $i\circ\varepsilon$ é uma $Y$-seção de $\widehat{C}$, e portanto também uma imersão fechada \sref[I]{I.5.4.6-fr}, correspondente ao homomorfismo canônico sobrejetivo de grau $0$ $\widehat{\mathcal{S}}=\mathcal{S}[\mathbf{z}]\to\mathcal{O}_Y[\mathbf{z}]$ \sref{II.3.1.7-fr}, cujo núcleo é $\mathcal{S}_+[\mathbf{z}]=\mathcal{S}_+\widehat{\mathcal{S}}$;
+o subpré-esquema de $\widehat{C}$ associado a essa imersão fechada também é chamado de \emph{pré-esquema dos vértices} de $\widehat{C}$, e $i\circ\varepsilon$ de \emph{seção vértice} de $\widehat{C}$;
+ele pode ser identificado por $i\circ\varepsilon$ com $Y$.
+Finalmente, o subpré-esquema fechado de $\widehat{C}$ associado a $j$ é chamado de \emph{lugar no infinito} de $\widehat{C}$, e pode ser identificado com $X$ por meio de $j$.
+\end{env}
+
+\begin{env}[8.3.4]
+\label{II.8.3.4-fr}
+Os subpré-esquemas de $C$ (resp. $\widehat{C}$) induzidos sobre os \emph{abertos}
+\begin{equation}
+\label{II.8.3.4.1-fr}
+  E=C\setmin\varepsilon(Y),\qquad
+  \widehat{E}=\widehat{C}\setmin i(\varepsilon(Y))
+\tag{8.3.4.1}
+\end{equation}
+são chamados, respectivamente (por abuso de linguagem), de \emph{cone afim sem vértice} e \emph{cone projetivo sem vértice} definidos por $\mathcal{S}$;
+observa-se que, apesar dessa terminologia, $E$ \emph{não é necessariamente afim} sobre $Y$, nem $\widehat{E}$ projetivo sobre $Y$ \sref{II.8.4.3-fr}.
+Quando se identifica $C$ com $i(C)$, tem-se, portanto, para os espaços subjacentes
+\begin{equation}
+\label{II.8.3.4.2-fr}
+  C\cup\widehat{E}=\widehat{C},\qquad C\cap\widehat{E}=E
+\tag{8.3.4.2}
+\end{equation}
+de modo que $\widehat{C}$ pode ser considerado como obtido por \emph{colagem} dos subpré-esquemas abertos $C$ e $\widehat{E}$;
+além disso, por \sref{II.8.3.2.3-fr},
+\begin{equation}
+\label{II.8.3.4.3-fr}
+  E=\widehat{E}\setmin j(X).
+\tag{8.3.4.3}
+\end{equation}
+
+\oldpage[II]{165}
+Se $Y=\operatorname{Spec}(A)$ é afim, então, com as notações de \sref{II.8.3.2-fr},
+\begin{equation}
+\label{II.8.3.4.4-fr}
+  E=\bigcup C_f,\qquad
+  \widehat{E}=\bigcup\widehat{C}_f,\qquad
+  C_f=C\cap\widehat{C}_f
+\tag{8.3.4.4}
+\end{equation}
+onde $f$ percorre o conjunto dos elementos homogêneos de $S_+$ (ou apenas um subconjunto $M$ desse conjunto que gere um ideal de $S_+$ cujo radical em $S_+$ seja o próprio $S_+$, ou, equivalentemente, tal que os $X_f$, para $f\in M$, recubram $X$ \sref{II.2.3.14-fr}).
+A colagem de $C$ e $\widehat{C}_f$ ao longo de $C_f$ fica então determinada pelos morfismos de injeção $C_f\to C$ e $C_f\to\widehat{C}_f$, que, como se viu \sref{II.8.3.2.6-fr}, correspondem respectivamente aos homomorfismos canônicos $S\to S_f$ e $S_f^{\leq}\to S_f$.
+\end{env}
+\begin{proposition}[8.3.5]
+\label{II.8.3.5-fr}
+Com as notações de \sref{II.8.3.1-fr} e \sref{II.8.3.4-fr}, o morfismo associado \sref{II.3.5.1-fr} à injeção canônica $\varphi:\mathcal{S}\to\widehat{\mathcal{S}}=\mathcal{S}[\mathbf{z}]$ é um morfismo afim sobrejetivo \textup{(chamado de} retração canônica)
+\begin{equation}
+\label{II.8.3.5.1-fr}
+  p:\widehat{E}\to X
+\tag{8.3.5.1}
+\end{equation}
+tal que
+\begin{equation}
+\label{II.8.3.5.2-fr}
+  p\circ j=1_X.
+\tag{8.3.5.2}
+\end{equation}
+\end{proposition}
+
+
+Para demonstrar a proposição, pode-se restringir ao caso em que $Y$ é afim.
+Levando em conta a expressão \sref{II.8.3.4.4-fr} de $\widehat{E}$, o fato de que o domínio de definição $G(\varphi)$ de $p$ é igual a $\widehat{E}$ decorrerá da primeira das seguintes afirmações:
+\begin{env}[8.3.5.3]
+\label{II.8.3.5.3-fr}
+Se $Y=\operatorname{Spec}(A)$ é afim e $\mathcal{S}=\widetilde{S}$, então, para todo $f\in S_+$ homogêneo,
+\begin{equation}
+\label{II.8.3.5.4-fr}
+  p^{-1}(X_f)=\widehat{C}_f
+\tag{8.3.5.4}
+\end{equation}
+e a restrição de $p$ a $\widehat{C}_f=\operatorname{Spec}(S_f^{\leq})$, considerada como morfismo de $\widehat{C}_f$ para $X_f$, corresponde à injeção canônica $S_{(f)}\to S_f^{\leq}$.
+Se, além disso, $f\in S_1$, então $\widehat{C}_f$ é isomorfo a $X_f\otimes_{\mathbf{Z}}\mathbf{Z}[T]$ (onde $T$ é uma indeterminada).
+\end{env}
+
+De fato, a fórmula~\sref{II.8.3.5.4-fr} é precisamente um caso particular de \sref{II.2.8.1.1-fr}, e a segunda afirmação é exatamente a definição de $\operatorname{Proj}(\varphi)$ quando $Y$ é afim \sref{II.2.8.1-fr}.
+A fórmula~\sref{II.8.3.5.2-fr} e a sobrejetividade de $p$ decorrem então do fato de que a composição $\mathcal{S}\to\widehat{\mathcal{S}}\to\mathcal{S}$ dos homomorfismos canônicos é a identidade em $\mathcal{S}$.
+Finalmente, a última afirmação de \sref{II.8.3.5.3-fr} decorre do fato de que $S_f^{\leq}$ é isomorfo a $S_{(f)}[T]$ quando $f\in S_1$ \sref{II.2.2.1-fr}.
+
+\begin{corollary}[8.3.6]
+\label{II.8.3.6-fr}
+A restrição
+\begin{equation}
+\label{II.8.3.6.1-fr}
+  \pi:E\to X
+\tag{8.3.6.1}
+\end{equation}
+de $p$ a $E$ é um morfismo afim sobrejetivo.
+Se $Y$ é afim e $f$ homogêneo em $S_+$, então
+\begin{equation}
+\label{II.8.3.6.2-fr}
+  \pi^{-1}(X_f)=C_f
+\tag{8.3.6.2}
+\end{equation}
+e a restrição de $\pi$ a $C_f$ corresponde à injeção canônica $S_{(f)}\to S_f$.
+Se, além disso, $f\in S_1$, então $C_f$ é isomorfo a $X_f\otimes_{\mathbf{Z}}\mathbf{Z}[T,T^{-1}]$ (onde $T$ é uma indeterminada).
+\end{corollary}
+
+
+A fórmula~\sref{II.8.3.6.2-fr} decorre imediatamente de \sref{II.8.3.5.3-fr} e \sref{II.8.3.2.5-fr}, e mostra a sobrejetividade de $\pi$;
+já se viu que a imersão $i$, restrita a $C_f$, corresponde
+\oldpage[II]{166}
+à injeção $S_f^{\leq}\to S_f$ \sref{II.8.3.2-fr}.
+Finalmente, a última afirmação é consequência do fato de que, para $f\in S_1$, $S_f$ é isomorfo a $S_{(f)}[T,T^{-1}]$ \sref{II.2.2.1-fr}.
+
+\begin{remark}[8.3.7]
+\label{II.8.3.7-fr}
+Quando $Y$ é afim, os elementos do espaço subjacente a $E$ são os ideais primos $\mathfrak{p}$ de $S$ (não necessariamente homogêneos) que não contêm $S_+$, pela definição da imersão $\varepsilon$ \sref{II.8.3.2-fr}.
+Para tal ideal $\mathfrak{p}$, os $\mathfrak{p}\cap S_n$ satisfazem evidentemente as condições de \sref{II.2.1.9-fr}, de modo que existe um único ideal primo \emph{homogêneo} $\mathfrak{q}$ de $S$ tal que $\mathfrak{q}\cap S_n=\mathfrak{p}\cap S_n$ para todo $n$;
+a aplicação $\pi:E\to X$ dos espaços subjacentes é então interpretada pela relação
+\begin{equation}
+\label{II.8.3.7.1-fr}
+  \pi(\mathfrak{p})=\mathfrak{q}.
+\tag{8.3.7.1}
+\end{equation}
+
+De fato, para demonstrar essa relação, basta considerar um elemento $f$ homogêneo em $S_+$ tal que $\mathfrak{p}\in D(f)$, e observar que $\mathfrak{q}_{(f)}$ é a imagem inversa de $\mathfrak{p}_f$ pela injeção $S_{(f)}\to S_f$.
+\end{remark}
+
+\begin{corollary}[8.3.8]
+\label{II.8.3.8-fr}
+Se $\mathcal{S}$ é gerada por $\mathcal{S}_1$, os morfismos $p$ e $\pi$ são de tipo finito;
+para todo $x\in X$, a fibra $p^{-1}(x)$ é isomorfa a $\operatorname{Spec}(\boldsymbol{k}(x)[T])$, e a fibra $\pi^{-1}(x)$ é isomorfa a $\operatorname{Spec}(\boldsymbol{k}(x)[T,T^{-1}])$.
+\end{corollary}
+
+
+Isso decorre imediatamente de \sref{II.8.3.5-fr} e \sref{II.8.3.6-fr}, observando que, quando $Y$ é afim e $S$ é gerado por $S_1$, os $X_f$, para $f\in S_1$, formam uma cobertura de $X$ \sref{II.2.3.14-fr}.
+
+\begin{remark}[8.3.9]
+\label{II.8.3.9-fr}
+O cone afim sem vértice correspondente à $\mathcal{O}_Y$-álgebra graduada $\mathcal{O}_Y[T]$ (onde $T$ é uma indeterminada) identifica-se com $G_m=\operatorname{Spec}(\mathcal{O}_Y[T,T^{-1}])$, pois é precisamente $C_T$, como se viu em \sref{II.8.3.2-fr} (veja \sref{II.8.4.4-fr} para um resultado mais geral).
+Esse pré-esquema é canonicamente munido de uma estrutura de \textquotedblleft\emph{$Y$-esquema em grupos comutativos}\textquotedblright.
+Essa noção será desenvolvida em detalhe mais adiante, mas pode ser resumida brevemente aqui como segue.
+Um $Y$-esquema em grupos é um $Y$-esquema $G$ munido de dois $Y$-morfismos, $p:G\times_YG\to G$ e $s:G\to G$, que satisfazem condições formalmente análogas aos axiomas da lei de composição e da aplicação de inversão de um grupo: o diagrama
+\[
+  \xymatrix{
+    G\times G\times G \ar[r]^{p\times1}\ar[d]_{1\times p}
+      & G\times G \ar[d]^{p} \\
+    G\times G \ar[r]_{p} & G
+  }
+\]
+deve ser comutativo (\textquotedblleft associatividade\textquotedblright), e deve valer uma condição correspondente ao fato de que, nos grupos, as aplicações
+\[
+  (x,y)\to(x,x^{-1},y)\to(x,x^{-1}y)\to x(x^{-1}y)
+\]
+e
+\[
+  (x,y)\to(x,x^{-1},y)\to(x,yx^{-1})\to(yx^{-1})x
+\]
+devem ambas se reduzir a $(x,y)\to y$;
+a sequência de morfismos correspondente, por exemplo, à primeira aplicação composta é
+\[
+  G\times G\xrightarrow{(1,s)\times1}G\times G\times G
+  \xrightarrow{1\times p}G\times G\xrightarrow{p}G
+\]
+e o leitor escreverá de modo análogo a segunda sequência.
+
+\oldpage[II]{167}
+É imediato \sref[I]{I.3.4.3-fr} que dar uma estrutura de $Y$-esquema em grupos sobre um $Y$-esquema $G$ equivale a dar, para \emph{todo} $Y$-pré-esquema $Z$, uma estrutura de \emph{grupo} no conjunto $\operatorname{Hom}_Y(Z,G)$, de modo que, para todo $Y$-morfismo $Z\to Z'$, a aplicação correspondente $\operatorname{Hom}_Y(Z',G)\to\operatorname{Hom}_Y(Z,G)$ seja um homomorfismo de grupos.
+No caso particular de $G_m$ considerado aqui, $\operatorname{Hom}_Y(Z,G)$ identifica-se com o conjunto das $Z$-seções de $Z\times_YG_m$ \sref[I]{I.3.3.14-fr}, portanto com o conjunto das $Z$-seções de $\operatorname{Spec}(\mathcal{O}_Z[T,T^{-1}])$;
+por fim, o mesmo raciocínio de \sref[I]{I.3.3.15-fr} mostra que esse conjunto se identifica canonicamente com o conjunto dos elementos \emph{invertíveis} do anel $\Gamma(Z,\mathcal{O}_Z)$, e a estrutura de grupo nesse conjunto provém da multiplicação no anel $\Gamma(Z,\mathcal{O}_Z)$.
+O leitor verificará que os morfismos $p$ e $s$ acima são obtidos da seguinte maneira: correspondem, por \sref{II.1.2.7-fr} e \sref{II.1.4.6-fr}, aos homomorfismos de $\mathcal{O}_Y$-álgebras
+\begin{align*}
+  \pi &: \mathcal{O}_Y[T,T^{-1}]
+  \to\mathcal{O}_Y[T,T^{-1},T',T'^{-1}]\\
+  \sigma &: \mathcal{O}_Y[T,T^{-1}]\to\mathcal{O}_Y[T,T^{-1}]
+\end{align*}
+e são inteiramente definidos pelos dados $\pi(T)=TT'$ e $\sigma(T)=T^{-1}$.
+
+Dito isso, $G_m$ pode ser considerado como um \textquotedblleft\emph{domínio universal de operadores}\textquotedblright\ para todo \emph{cone afim} $C=\operatorname{Spec}(\mathcal{S})$, onde $\mathcal{S}$ é uma $\mathcal{O}_Y$-álgebra quase-coerente graduada em graus positivos.
+Isso significa que se pode definir canonicamente um $Y$-morfismo $G_m\times_YC\to C$ com as propriedades formais de uma lei externa de um conjunto munido de um grupo de operadores;
+ou, como acima para esquemas em grupos, que se pode dar, para todo $Y$-pré-esquema $Z$, uma lei externa em $\operatorname{Hom}_Y(Z,C)$ cujo conjunto de operadores seja o grupo $\operatorname{Hom}_Y(Z,G_m)$, com os axiomas usuais dos conjuntos munidos de um grupo de operadores e uma condição de compatibilidade em relação aos $Y$-morfismos $Z\to Z'$.
+No caso presente, o morfismo $G_m\times_YC\to C$ é definido por um homomorfismo de $\mathcal{O}_Y$-álgebras $\mathcal{S}\to\mathcal{S}\otimes_{\mathcal{O}_Y}\mathcal{O}_Y[T,T^{-1}]=\mathcal{S}[T,T^{-1}]$, que associa a cada seção $s_n\in\Gamma(U,\mathcal{S}_n)$ (onde $U$ é um aberto de $Y$) a seção $s_nT^n\in\Gamma(U,\mathcal{S}\otimes_{\mathcal{O}_Y}
+\mathcal{O}_Y[T,T^{-1}])$.
+
+Reciprocamente, suponhamos dada uma $\mathcal{O}_Y$-álgebra quase-coerente $\mathcal{S}$, \emph{a priori não graduada}, e, sobre $C=\operatorname{Spec}(\mathcal{S})$, uma estrutura de \textquotedblleft$Y$-\emph{esquema em conjuntos munidos de um grupo de operadores}\textquotedblright\ cujo domínio de operadores seja o $Y$-esquema em grupos $G_m$;
+obtém-se então canonicamente uma \emph{graduação} de $\mathcal{O}_Y$-álgebra em $\mathcal{S}$.
+De fato, dar um $Y$-morfismo $G_m\times_YC\to C$ equivale a dar um homomorfismo de $\mathcal{O}_Y$-álgebras $\psi:\mathcal{S}\to\mathcal{S}[T,T^{-1}]$, que se escreve $\psi=\sum_{n\in\mathbf{Z}}\psi_nT^n$, onde os $\psi_n:\mathcal{S}\to\mathcal{S}$ são homomorfismos de $\mathcal{O}_Y$-módulos (para toda seção $s\in\Gamma(U,\mathcal{S})$, com $U$ aberto em $Y$, e todo ponto $x$ de $U$, existe uma vizinhança aberta $V$ de $x$ em $U$ tal que $\psi_n(s)|_V=0$ salvo para um número finito de índices $n$).
+Verifica-se então que os axiomas dos conjuntos munidos de um grupo de operadores implicam que os $\psi_n(\mathcal{S})=\mathcal{S}_n$ definem uma graduação (em graus inteiros arbitrários) de $\mathcal{O}_Y$-álgebra em $\mathcal{S}$, sendo os $\psi_n$ os projetores correspondentes.
+Obtém-se assim uma noção de estrutura de \textquotedblleft\emph{cone afim}\textquotedblright\ em todo $Y$-esquema afim, definida de maneira \textquotedblleft geométrica\textquotedblright\ sem recorrer a uma graduação prévia.
+\oldpage[II]{168}
+Não desenvolveremos mais esse ponto de vista aqui, e deixamos ao leitor a tarefa de formular precisamente as definições e os resultados correspondentes às indicações anteriores.
+\end{remark}
+\subsection{Fecho projetivo de um fibrado vetorial}
+\label{subsection:II.8.4-fr}
+
+\begin{env}[8.4.1]
+\label{II.8.4.1-fr}
+Sejam $Y$ um pré-esquema e $\mathcal{E}$ um $\mathcal{O}_Y$-módulo quase-coerente.
+Tomando como $\mathcal{S}$ a $\mathcal{O}_Y$-álgebra graduada $\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E})$, a definição~\sref{II.8.3.1.1-fr} mostra que $\widehat{\mathcal{S}}$ se identifica com $\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E}\oplus\mathcal{O}_Y)$.
+Como o cone afim $\operatorname{Spec}(\mathcal{S})$ definido por $\mathcal{S}$ é, por definição, $\mathbf{V}(\mathcal{E})$, e $\operatorname{Proj}(\mathcal{S})$ é, por definição, $\mathbf{P}(\mathcal{E})$, vê-se:
+\end{env}
+\begin{proposition}[8.4.2]
+\label{II.8.4.2-fr}
+O fecho projetivo de um fibrado vetorial $\mathbf{V}(\mathcal{E})$ sobre $Y$ é canonicamente isomorfo a $\mathbf{P}(\mathcal{E}\oplus\mathcal{O}_Y)$, e o lugar no infinito deste último é canonicamente isomorfo a $\mathbf{P}(\mathcal{E})$.
+\end{proposition}
+\begin{remark}[8.4.3]
+\label{II.8.4.3-fr}
+Tomemos, por exemplo, $\mathcal{E}=\mathcal{O}_Y^r$ com $r\geq2$;
+os cones sem vértice $E$ e $\widehat{E}$ definidos por $\mathcal{S}$ não são então nem afins nem projetivos sobre $Y$ se $Y\neq\varnothing$.
+A segunda afirmação é imediata, pois $\widehat{C}=\mathbf{P}(\mathcal{O}_Y^{r+1})$ é projetivo sobre $Y$, e os espaços subjacentes a $E$ e $\widehat{E}$ são abertos não fechados de $\widehat{C}$; portanto, as imersões canônicas $E\to\widehat{C}$ e $\widehat{E}\to\widehat{C}$ não são projetivas \sref{II.5.5.3-fr}, e conclui-se por \sref{II.5.5.5-fr}[v].
+Por outro lado, supondo $Y=\operatorname{Spec}(A)$ afim e, por exemplo, $r=2$, tem-se $C=\operatorname{Spec}(A[T_1,T_2])$, e $E$ é o pré-esquema induzido por $C$ no aberto $D(T_1)\cup D(T_2)$;
+mas já vimos que este último não é afim \sref[I]{I.5.5.11-fr};
+\emph{a fortiori}, $\widehat{E}$ não pode ser afim, pois $E$ é o aberto onde a seção $\mathbf{z}$ sobre $\widehat{E}$ não se anula \sref{II.8.3.2-fr}.
+
+No entanto:
+\end{remark}
+\begin{proposition}[8.4.4]
+\label{II.8.4.4-fr}
+Se $\mathcal{L}$ é um $\mathcal{O}_Y$-módulo invertível, existem isomorfismos canônicos para os cones sem vértice $E$ e $\widehat{E}$ correspondentes a $C=\mathbf{V}(\mathcal{L})$:
+\begin{equation}
+\label{II.8.4.4.1-fr}
+  \operatorname{Spec}\left(
+    \bigoplus_{n\in\mathbf{Z}}\mathcal{L}^{\otimes n}
+  \right)\xrightarrow{\sim}E
+\tag{8.4.4.1}
+\end{equation}
+\begin{equation}
+\label{II.8.4.4.2-fr}
+  \mathbf{V}(\mathcal{L}^{-1})\xrightarrow{\sim}\widehat{E}.
+\tag{8.4.4.2}
+\end{equation}
+
+Além disso, existe um isomorfismo canônico do fecho projetivo de $\mathbf{V}(\mathcal{L})$ sobre o de $\mathbf{V}(\mathcal{L}^{-1})$ que transforma a seção nula \textup{(resp.} o lugar no infinito) do primeiro no lugar no infinito \textup{(resp.} na seção nula) do segundo.
+\end{proposition}
+
+\begin{proof}
+Aqui se tem $\mathcal{S}=\bigoplus_{n\geq0}\mathcal{L}^{\otimes n}$;
+a injeção canônica
+\[
+  \mathcal{S}\to\bigoplus_{n\in\mathbf{Z}}\mathcal{L}^{\otimes n}
+\]
+define um morfismo dominante canônico
+\begin{equation}
+\label{II.8.4.4.3-fr}
+  \operatorname{Spec}\left(
+    \bigoplus_{n\in\mathbf{Z}}\mathcal{L}^{\otimes n}
+  \right)
+  \to\mathbf{V}(\mathcal{L})
+  =\operatorname{Spec}\left(
+    \bigoplus_{n\geq0}\mathcal{L}^{\otimes n}
+  \right)
+\tag{8.4.4.3}
+\end{equation}
+e basta provar que esse morfismo é um isomorfismo do esquema $\operatorname{Spec}(\bigoplus_{n\in\mathbf{Z}}\mathcal{L}^{\otimes n})$ sobre $E$.
+Como a questão é local em $Y$, pode-se supor que $Y=\operatorname{Spec}(A)$ é afim
+\oldpage[II]{169}
+e que $\mathcal{L}=\mathcal{O}_Y$, de modo que $\mathcal{S}=(A[T])^{\sim}$ e $\bigoplus_{n\in\mathbf{Z}}\mathcal{L}^{\otimes n}
+=(A[T,T^{-1}])^{\sim}$.
+Mas $A[T,T^{-1}]$ é o anel de frações $A[T]_T$ de $A[T]$, e portanto \eref{eq:2.8.4.4.3} identifica o primeiro membro com o pré-esquema induzido por $C=\mathbf{V}(\mathcal{L})$ no aberto $D(T)$;
+o complementar $V(T)$ desse aberto em $C$ é o espaço subjacente ao subpré-esquema fechado de $C$ definido pelo ideal $TA[T]$, que é precisamente a seção nula de $C$, de onde $E=D(T)$.
+
+Por outro lado, o isomorfismo \eref{eq:2.8.4.4.2} será consequência da última afirmação, pois $\mathbf{V}(\mathcal{L}^{-1})$ é o complementar do lugar no infinito de seu fecho projetivo, e $\widehat{E}$ é o complementar da seção nula do fecho projetivo de $C=\mathbf{V}(\mathcal{L})$.
+Esses fechos projetivos são, respectivamente, $\mathbf{P}(\mathcal{L}^{-1}\oplus\mathcal{O}_Y)$ e $\mathbf{P}(\mathcal{L}\oplus\mathcal{O}_Y)$;
+mas pode-se escrever $\mathcal{L}\oplus\mathcal{O}_Y
+=\mathcal{L}\otimes(\mathcal{L}^{-1}\oplus\mathcal{O}_Y)$.
+A existência do isomorfismo canônico procurado decorre então de \sref{II.4.1.4-fr}, e tudo se reduz a verificar que esse isomorfismo troca as seções nulas e os lugares no infinito.
+Para isso, pode-se reduzir ao caso em que $Y=\operatorname{Spec}(A)$ é afim, $L=Ac$ e $L^{-1}=Ac'$, com o isomorfismo canônico $L\otimes L^{-1}\to A$ levando $c\otimes c'$ ao elemento $1$ de $A$.
+Então $\mathbf{S}(L\oplus A)$ é o produto tensorial de $A[\mathbf{z}]$ com $\bigoplus_{n\geq0}Ac^{\otimes n}$, e $\mathbf{S}(L^{-1}\oplus A)$ é o produto tensorial de $A[\mathbf{z}]$ com $\bigoplus_{n\geq0}Ac'^{\otimes n}$, e o isomorfismo definido em \sref{II.4.1.4-fr} leva $\mathbf{z}^h\otimes c'^{\otimes(n-h)}$ ao elemento $\mathbf{z}^{n-h}\otimes c^{\otimes h}$.
+Ora, em $\mathbf{P}(\mathcal{L}^{-1}\oplus\mathcal{O}_Y)$, o lugar no infinito é o conjunto dos pontos onde a seção $\mathbf{z}$ se anula, e a seção nula é o conjunto dos pontos onde a seção $c'$ se anula;
+como se têm definições análogas para $\mathbf{P}(\mathcal{L}\oplus\mathcal{O}_Y)$, a conclusão decorre imediatamente da descrição anterior.
+\end{proof}
+\subsection{Comportamento funtorial}
+\label{subsection:II.8.5-fr}
+
+\begin{env}[8.5.1]
+\label{II.8.5.1-fr}
+Sejam $Y$ e $Y'$ pré-esquemas, $q:Y'\to Y$ um morfismo, e $\mathcal{S}$ (resp. $\mathcal{S}'$) uma $\mathcal{O}_Y$-álgebra quase-coerente graduada em graus \emph{positivos} (resp. uma $\mathcal{O}_{Y'}$-álgebra quase-coerente graduada em graus \emph{positivos}).
+Consideremos um $q$-morfismo de álgebras graduadas
+\begin{equation}
+\label{II.8.5.1.1-fr}
+  \varphi:\mathcal{S}\to\mathcal{S}'.
+\tag{8.5.1.1}
+\end{equation}
+
+Sabe-se \sref{II.1.5.6-fr} que a ele corresponde canonicamente um morfismo
+\[
+  \Phi=\operatorname{Spec}(\varphi):
+  \operatorname{Spec}(\mathcal{S}')\to\operatorname{Spec}(\mathcal{S})
+\]
+tal que o diagrama
+\begin{equation}
+\label{II.8.5.1.2-fr}
+  \xymatrix{
+    C'\ar[r]^{\Phi}\ar[d] & C\ar[d]\\
+    Y'\ar[r]_{q} & Y
+  }
+\tag{8.5.1.2}
+\end{equation}
+é comutativo, onde se pôs $C=\operatorname{Spec}(\mathcal{S})$ e $C'=\operatorname{Spec}(\mathcal{S}')$.
+\emph{Suponhamos, além disso, que $\mathcal{S}_0=\mathcal{O}_Y$ e $\mathcal{S}'_0=\mathcal{O}_{Y'}$};
+sejam $\varepsilon:Y\to C$ e $\varepsilon':Y'\to C'$ as imersões canônicas \sref{II.8.3.2-fr};
+tem-se então o diagrama comutativo
+\begin{equation}
+\label{II.8.5.1.3-fr}
+  \xymatrix{
+    Y'\ar[r]^{q}\ar[d]_{\varepsilon'} & Y\ar[d]^{\varepsilon}\\
+    C'\ar[r]_{\Phi} & C
+  }
+\tag{8.5.1.3}
+\end{equation}
+\oldpage[II]{170}
+que corresponde ao diagrama
+\[
+  \xymatrix{
+    \mathcal{S}\ar[r]^{\varphi}\ar[d] & \mathcal{S}'\ar[d]\\
+    \mathcal{O}_Y\ar[r] & \mathcal{O}_{Y'}
+  }
+\]
+onde as setas verticais são os homomorfismos de aumentação; a comutatividade decorre, portanto, da hipótese de que $\varphi$ é um homomorfismo de álgebras \emph{graduadas}.
+\end{env}
+\begin{proposition}[8.5.2]
+\label{II.8.5.2-fr}
+Se $E$ \textup{(resp. $E'$)} é o cone afim sem vértice definido por $\mathcal{S}$ \textup{(resp. $\mathcal{S}'$)}, então $\Phi^{-1}(E)\subset E'$;
+se, além disso, $\operatorname{Proj}(\varphi):G(\varphi)\to\operatorname{Proj}(\mathcal{S})$ está definido em toda parte (ou, equivalentemente, se $G(\varphi)=\operatorname{Proj}(\mathcal{S}')$), então $\Phi^{-1}(E)=E'$, e reciprocamente.
+\end{proposition}
+
+\begin{proof}
+A primeira afirmação decorre da comutatividade de \eref{eq:2.8.5.1.3}.
+Para provar a segunda, pode-se reduzir ao caso em que $Y=\operatorname{Spec}(A)$ e $Y'=\operatorname{Spec}(A')$ são afins, $\mathcal{S}=\widetilde{S}$ e $\mathcal{S}'=\widetilde{S}'$.
+Para todo $f$ homogêneo de $S_+$, escrevendo $f'=\varphi(f)$, tem-se $\Phi^{-1}(C_f)=C'_{f'}$ \sref[I]{I.2.2.4.1-fr};
+dizer que $G(\varphi)=\operatorname{Proj}(S')$ significa que o radical (em $S'_+$) do ideal gerado pelos $f'=\varphi(f)$ é o próprio $S'_+$ (\sref{II.2.8.1-fr} e \sref{II.2.3.14-fr}), o que equivale a dizer que os $C'_{f'}$ recobrem $E'$ \sref{II.8.3.4.4-fr}.
+\end{proof}
+\begin{env}[8.5.3]
+\label{II.8.5.3-fr}
+O $q$-morfismo $\varphi$ prolonga-se canonicamente a um $q$-morfismo de álgebras graduadas
+\begin{equation}
+\label{II.8.5.3.1-fr}
+  \widehat{\varphi}:\widehat{\mathcal{S}}
+  \to\widehat{\mathcal{S}}'
+\tag{8.5.3.1}
+\end{equation}
+pondo $\widehat{\varphi}(\mathbf{z})=\mathbf{z}$.
+Daí se deduz um morfismo
+\[
+  \widehat{\Phi}=\operatorname{Proj}(\widehat{\varphi}):
+  G(\widehat{\varphi})\to\widehat{C}
+  =\operatorname{Proj}(\widehat{\mathcal{S}})
+\]
+tal que o diagrama
+\[
+  \xymatrix{
+    G(\widehat{\varphi})\ar[r]^{\widehat{\Phi}}\ar[d] &
+    \widehat{C}\ar[d]\\
+    Y'\ar[r]_{q} & Y
+  }
+\]
+é comutativo \sref{II.3.5.6-fr}.
+Resulta imediatamente das definições que, se se denotarem por $i:C\to\widehat{C}$ e $i':C'\to\widehat{C}'$ as imersões abertas canônicas \sref{II.8.3.2-fr}, então $i'(C')\subset G(\widehat{\varphi})$, e o diagrama
+\begin{equation}
+\label{II.8.5.3.2-fr}
+  \xymatrix{
+    C'\ar[r]^{\Phi}\ar[d]_{i'} & C\ar[d]^{i}\\
+    G(\widehat{\varphi})\ar[r]_{\widehat{\Phi}} & \widehat{C}
+  }
+\tag{8.5.3.2}
+\end{equation}
+é comutativo.
+Finalmente, se se puser $X=\operatorname{Proj}(\mathcal{S})$ e $X'=\operatorname{Proj}(\mathcal{S}')$, e se $j:X\to\widehat{C}$ e $j':X'\to\widehat{C}'$ forem as imersões fechadas canônicas \sref{II.8.3.2-fr}, resulta ainda da definição dessas imersões que $j'(G(\varphi))\subset G(\widehat{\varphi})$, e que o diagrama
+\oldpage[II]{171}
+\begin{equation}
+\label{II.8.5.3.3-fr}
+  \xymatrix{
+    G(\varphi)\ar[r]^{\operatorname{Proj}(\varphi)}\ar[d]_{j'} &
+    X\ar[d]^{j}\\
+    G(\widehat{\varphi})\ar[r]_{\widehat{\Phi}} & \widehat{C}
+  }
+\tag{8.5.3.3}
+\end{equation}
+é comutativo.
+\end{env}
+\begin{proposition}[8.5.4]
+\label{II.8.5.4-fr}
+Se $\widehat{E}$ \textup{(resp. $\widehat{E}'$)} é o cone projetivo sem vértice definido por $\mathcal{S}$ \textup{(resp. por $\mathcal{S}'$)}, então $\widehat{\Phi}^{-1}(\widehat{E})\subset\widehat{E}'$;
+além disso, se $p:\widehat{E}\to X$ e $p':\widehat{E}'\to X'$ são as retrações canônicas, então $p'(\widehat{\Phi}^{-1}(\widehat{E}))\subset G(\varphi)$, e o diagrama
+\begin{equation}
+\label{II.8.5.4.1-fr}
+  \xymatrix{
+    \widehat{\Phi}^{-1}(\widehat{E})
+      \ar[r]^{\widehat{\Phi}}\ar[d]_{p'} &
+    \widehat{E}\ar[d]^{p}\\
+    G(\varphi)\ar[r]_{\operatorname{Proj}(\varphi)} & X
+  }
+\tag{8.5.4.1}
+\end{equation}
+é comutativo.
+Se $\operatorname{Proj}(\varphi)$ está definido em toda parte, o mesmo vale para $\widehat{\Phi}$, e tem-se $\widehat{\Phi}^{-1}(\widehat{E})=\widehat{E}'$.
+\end{proposition}
+
+\begin{proof}
+A primeira afirmação decorre da comutatividade dos diagramas \eref{eq:2.8.5.1.3} e \eref{eq:2.8.5.3.2}, e as duas afirmações seguintes, da definição das retrações canônicas \sref{II.8.3.5-fr} e da definição de $\widehat{\varphi}$.
+Para ver que $\widehat{\Phi}$ está definido em toda parte sempre que $\operatorname{Proj}(\varphi)$ o está, pode-se limitar ao caso em que $Y=\operatorname{Spec}(A)$ e $Y'=\operatorname{Spec}(A')$ são afins, e em que $\mathcal{S}=\widetilde{S}$ e $\mathcal{S}'=\widetilde{S}'$;
+a hipótese é que, quando $f$ percorre o conjunto dos elementos homogêneos de $S_+$, o ideal gerado em $S'_+$ pelos $\varphi(f)$ tem como radical em $S'_+$ o próprio ideal $S'_+$;
+conclui-se imediatamente que o radical em $(S'[\mathbf{z}])_+$ do ideal gerado por $\mathbf{z}$ e pelos $\varphi(f)$ é o próprio $(S'[\mathbf{z}])_+$, donde resulta nossa afirmação;
+isso mostra ao mesmo tempo que $\widehat{E}'$ é a união dos $\widehat{C}'_{\varphi(f)}$, e, portanto, é igual a $\widehat{\Phi}^{-1}(\widehat{E})$.
+\end{proof}
+\begin{corollary}[8.5.5]
+\label{II.8.5.5-fr}
+Sempre que $\operatorname{Proj}(\varphi)$ está definido em toda parte, a imagem inversa por $\widehat{\Phi}$ do espaço subjacente ao lugar no infinito \textup{(resp.} ao pré-esquema dos vértices) de $\widehat{C}$ é o espaço subjacente ao lugar no infinito \textup{(resp.} ao pré-esquema dos vértices) de $\widehat{C'}$.
+\end{corollary}
+
+\begin{proof}
+Isto decorre imediatamente de \sref{II.8.5.4-fr} e \sref{II.8.5.2-fr}, levando em conta as relações \sref{II.8.3.4.1-fr} e \sref{II.8.3.4.2-fr}.
+\end{proof}
+\subsection{Um isomorfismo canônico para os cones sem vértice}
+\label{subsection:II.8.6-fr}
+
+\begin{env}[8.6.1]
+\label{II.8.6.1-fr}
+Sejam $Y$ um pré-esquema e $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra quase-coerente graduada em graus positivos \emph{tal que $\mathcal{S}_0=\mathcal{O}_Y$}, e seja $X$ o $Y$-esquema $\operatorname{Proj}(\mathcal{S})$.
+Vamos aplicar os resultados de \sref{subsection:II.8.5-fr} ao caso em que $Y'=X$ e $q:X\to Y$ é o morfismo estrutural;
+seja
+\begin{equation}
+\label{II.8.6.1.1-fr}
+  \mathcal{S}_X=\bigoplus_{n\in\mathbf{Z}}\mathcal{O}_X(n)
+\tag{8.6.1.1}
+\end{equation}
+\oldpage[II]{172}
+que é uma $\mathcal{O}_X$-álgebra graduada quase-coerente, cuja multiplicação é definida por meio dos homomorfismos canônicos \sref{II.3.2.6.1-fr}
+\[
+  \mathcal{O}_X(m)\otimes_{\mathcal{O}_X}\mathcal{O}_X(n)
+  \to\mathcal{O}_X(m+n)
+\]
+cuja associatividade é assegurada pelo diagrama comutativo de \sref{II.2.5.11.4-fr}.
+Seja $\mathcal{S}'$ a $\mathcal{O}_X$-subálgebra quase-coerente graduada em graus positivos $\mathcal{S}_X^{\geq}=\bigoplus_{n\geq0}\mathcal{O}_X(n)$ de $\mathcal{S}_X$.
+
+Finalmente, consideremos o $q$-morfismo canônico
+\begin{equation}
+\label{II.8.6.1.2-fr}
+  \alpha:\mathcal{S}\to\mathcal{S}_X^{\geq}
+\tag{8.6.1.2}
+\end{equation}
+definido em \sref{II.3.3.2.3-fr} como um homomorfismo $\mathcal{S}\to q_*(\mathcal{S}_X)$, mas que evidentemente envia $\mathcal{S}$ a $q_*(\mathcal{S}_X^{\geq})$.
+Ponhamos
+\begin{equation}
+\label{II.8.6.1.3-fr}
+  C_X=\operatorname{Spec}(\mathcal{S}_X^{\geq}),\qquad
+  \widehat{C}_X=\operatorname{Proj}(\mathcal{S}_X^{\geq}[\mathbf{z}]),\qquad
+  X'=\operatorname{Proj}(\mathcal{S}_X^{\geq})
+\tag{8.6.1.3}
+\end{equation}
+e denotemos por $E_X$ e $\widehat{E}_X$ o cone afim sem vértice e o cone projetivo sem vértice correspondentes (respectivamente);
+denotam-se por $\varepsilon_X:X\to C_X$, $i_X:C_X\to\widehat{C}_X$, $j_X:X'\to\widehat{C}_X$, $p_X:\widehat{E}_X\to X'$ e $\pi_X:E_X\to X'$ os morfismos canônicos definidos em \sref{subsection:II.8.3-fr}.
+\end{env}
+\begin{proposition}[8.6.2]
+\label{II.8.6.2-fr}
+O morfismo estrutural $u:X'\to X$ é um \emph{isomorfismo}, e o morfismo $\operatorname{Proj}(\alpha)$ está definido em toda parte e é idêntico a $u$.
+O morfismo $\operatorname{Proj}(\widehat{\alpha}):\widehat{C}_X\to\widehat{C}$ está definido em toda parte, e suas restrições a $\widehat{E}_X$ e $E_X$ são \emph{isomorfismos} sobre $\widehat{E}$ e $E$, respectivamente.
+Finalmente, se se identificar $X'$ com $X$ por meio de $u$, os morfismos $p_X$ e $\pi_X$ identificam-se com os morfismos estruturais dos $X$-pré-esquemas $\widehat{E}_X$ e $E_X$.
+\end{proposition}
+
+\begin{proof}
+Pode-se evidentemente limitar ao caso em que $Y=\operatorname{Spec}(A)$ é afim e $\mathcal{S}=\widetilde{S}$;
+então $X$ é a união dos abertos afins $X_f$, onde $f$ percorre o conjunto dos elementos homogêneos de $S_+$, e o anel de cada $X_f$ é $S_{(f)}$.
+Resulta de \sref{II.8.2.7.1-fr} que
+\begin{equation}
+\label{II.8.6.2.1-fr}
+  \Gamma(X_f,\mathcal{S}_X^{\geq})=S_f^{\geq}.
+\tag{8.6.2.1}
+\end{equation}
+
+Portanto, $u^{-1}(X_f)=\operatorname{Proj}(S_f^{\geq})$.
+Mas, se $f\in S_d$ ($d>0$), então $\operatorname{Proj}(S_f^{\geq})$ é canonicamente isomorfo a $\operatorname{Proj}((S_f^{\geq})^{(d)})$ \sref{II.2.4.7-fr}, e por outro lado, $(S_f^{\geq})^{(d)}=(S^{(d)})_f^{\geq}$ pode ser identificado com $S_{(f)}[T]$ \sref{II.2.2.1-fr} pela aplicação $T\to f/1$;
+conclui-se então \sref{II.3.1.7-fr} que o morfismo estrutural $u^{-1}(X_f)\to X_f$ é um isomorfismo, donde resulta a primeira afirmação.
+Para demonstrar a segunda, observemos que a restrição $u^{-1}(X_f)\cap G(\alpha)\to X=\operatorname{Proj}(S)$ de $\operatorname{Proj}(\alpha)$ corresponde à aplicação canônica $x\to x/1$ de $S$ em $S_f^{\geq}$ \sref{II.2.6.2-fr};
+deduz-se, antes de tudo, que $G(\alpha)=X'$, e depois, levando em conta que $u^{-1}(X_f)=(u^{-1}(X_f))_{f/1}$, resulta de \sref{II.2.8.1.1-fr} que a imagem de $u^{-1}(X_f)$ por $\operatorname{Proj}(\alpha)$ está contida em $X_f$, e que a restrição de $\operatorname{Proj}(\alpha)$ a $u^{-1}(X_f)$, considerada como morfismo para $X_f=\operatorname{Spec}(S_{(f)})$, é de fato idêntica à de $u$.
+Finalmente, a fórmula \sref{II.8.3.5.4-fr}, aplicada a $p_X$ em vez de a $p$, mostra que $p_X^{-1}(u^{-1}(X_f))=
+\operatorname{Spec}((S_f^{\geq})_{f/1}^{\leq})$, e esse aberto é, por \sref{II.8.5.4.1-fr}, a imagem inversa por $\operatorname{Proj}(\widehat{\alpha})$ de $p^{-1}(X_f)=\operatorname{Spec}(S_f^{\leq})$ \sref{II.8.3.5.3-fr}.
+Levando em conta \sref{II.8.2.3.2-fr}, a restrição de $\operatorname{Proj}(\widehat{\alpha})$ a $p_X^{-1}(u^{-1}(X_f))$ corresponde ao isomorfismo inverso de \sref{II.8.2.7.2-fr}, restrito a $S_f^{\leq}$, donde resulta a terceira afirmação;
+a última afirmação é evidente por definição.
+
+\oldpage[II]{173}
+Observa-se também que resulta do diagrama comutativo \eref{eq:2.8.5.3.2} que \emph{a restrição a $C_X$ de $\operatorname{Proj}(\widehat{\alpha})$ não é outra senão o morfismo $\operatorname{Spec}(\alpha)$}.
+\end{proof}
+\begin{corollary}[8.6.3]
+\label{II.8.6.3-fr}
+Considerados como $X$-esquemas, $\widehat{E}_X$ é canonicamente isomorfo a $\operatorname{Spec}(\mathcal{S}_X^{\leq})$, e $E_X$ a $\operatorname{Spec}(\mathcal{S}_X)$.
+\end{corollary}
+
+\begin{proof}
+Como se sabe que os morfismos $p_X$ e $\pi_X$ são afins (\sref{II.8.3.5-fr} e \sref{II.8.3.6-fr}), basta (em virtude de \sref{II.1.3.1-fr}) demonstrar o corolário no caso em que $Y=\operatorname{Spec}(A)$ é afim e $\mathcal{S}=\widetilde{S}$.
+A primeira afirmação resulta da existência dos isomorfismos canônicos \sref{II.8.2.7.2-fr} $(S_f^{\geq})_{f/1}^{\leq}\xrightarrow{\sim}S_f^{\leq}$ e do fato de que esses isomorfismos são compatíveis com a passagem de $f$ a $fg$ (onde $f$ e $g$ são homogêneos em $S_+$).
+Do mesmo modo, a fórmula \sref{II.8.3.6.2-fr}, aplicada a $\pi_X$ em vez de a $\pi$, mostra que $\pi_X^{-1}(u^{-1}(X_f))=
+\operatorname{Spec}((S_f^{\geq})_{f/1})$ para $f$ homogêneo em $S_+$, e a segunda afirmação resulta então da existência dos isomorfismos canônicos \sref{II.8.2.7.2-fr} $(S_f^{\geq})_{f/1}\xrightarrow{\sim}S_f$.
+
+Pode-se então dizer que $\widehat{C}_X$, considerado como um $X$-esquema, é obtido por \emph{colagem} dos dois $X$-esquemas afins sobre $X$, $C_X=\operatorname{Spec}(\mathcal{S}_X^{\geq})$ e $\widehat{E}_X=\operatorname{Spec}(\mathcal{S}_X^{\leq})$, cuja interseção é o aberto $E_X=\operatorname{Spec}(\mathcal{S}_X)$.
+\end{proof}
+\begin{corollary}[8.6.4]
+\label{II.8.6.4-fr}
+Suponhamos que $\mathcal{O}_X(1)$ seja um $\mathcal{O}_X$-módulo invertível e que $\mathcal{S}_X$ seja isomorfa a $\bigoplus_{n\in\mathbf{Z}}(\mathcal{O}_X(1))^{\otimes n}$ (o que ocorrerá, em particular, sempre que $\mathcal{S}$ for gerada por $\mathcal{S}_1$ (\sref{II.3.2.5-fr} e \sref{II.3.2.7-fr})).
+Então o cone projetivo sem vértice $\widehat{E}$ identifica-se com o fibrado vetorial de posto 1 $\mathbf{V}(\mathcal{O}_X(-1))$ sobre $X$, e o cone afim sem vértice $E$ com o subpré-esquema desse fibrado vetorial induzido sobre o complementar da seção nula.
+Com essa identificação, a retração canônica $\widehat{E}\to X$ identifica-se com o morfismo estrutural do $X$-esquema $\mathbf{V}(\mathcal{O}_X(-1))$.
+Finalmente, existe um $Y$-morfismo canônico $\mathbf{V}(\mathcal{O}_X(1))\to C$, cuja restrição ao complementar da seção nula de $\mathbf{V}(\mathcal{O}_X(1))$ é um isomorfismo desse complementar sobre o cone afim sem vértice $E$.
+\end{corollary}
+
+\begin{proof}
+Se se puser $\mathcal{L}=\mathcal{O}_X(1)$, então $\mathcal{S}_X^{\geq}$ é idêntica a $\mathbf{S}_{\mathcal{O}_X}(\mathcal{L})$, de modo que $\widehat{E}_X$ se identifica canonicamente com $\mathbf{V}(\mathcal{L}^{-1})$, em virtude de \sref{II.8.6.3-fr}, e $C_X$ com $\mathbf{V}(\mathcal{L})$.
+O morfismo $\mathbf{V}(\mathcal{L})\to C$ é a restrição de $\operatorname{Proj}(\widehat{\alpha})$, e as afirmações do corolário são então casos particulares de \sref{II.8.6.2-fr}.
+\end{proof}
+
+Observa-se que a imagem inversa pelo morfismo $\mathbf{V}(\mathcal{O}_X(1))\to C$ do espaço subjacente ao pré-esquema dos vértices de $C$ é o espaço subjacente à seção nula de $\mathbf{V}(\mathcal{O}_X(1))$ \sref{II.8.5.5-fr};
+mas, em geral, os subpré-esquemas correspondentes de $C$ e de $\mathbf{V}(\mathcal{O}_X(1))$ não são isomorfos.
+Essa questão será estudada abaixo.
+\subsection{Explosão de cones projetantes}
+\label{subsection:II.8.7-fr}
+
+\begin{env}[8.7.1]
+\label{II.8.7.1-fr}
+Nas condições de \sref{II.8.6.1-fr}, tem-se, pondo $r=\operatorname{Proj}(\widehat{\alpha})$, um diagrama comutativo
+\begin{equation}
+\label{II.8.7.1.1-fr}
+  \xymatrix{
+    X\ar[r]^{i_X\circ\varepsilon_X}\ar[d]_{q} &
+    \widehat{C}_X\ar[d]^{r}\\
+    Y\ar[r]_{i\circ\varepsilon} & \widehat{C}
+  }
+\tag{8.7.1.1}
+\end{equation}
+\oldpage[II]{174}
+em virtude de \eref{eq:2.8.5.1.3} e \eref{eq:2.8.5.3.2};
+além disso, a restrição de $r$ ao complementar $\widehat{C}_X\setmin i_X(\varepsilon_X(X))$ da seção nula é um \emph{isomorfismo} sobre o complementar $\widehat{C}\setmin i(\varepsilon(Y))$ da seção nula, em virtude de \sref{II.8.6.2-fr}.
+Se se supuser, para simplificar, que $Y$ é afim e que $\mathcal{S}$ é de tipo finito e gerada por $\mathcal{S}_1$, então $X$ é projetivo sobre $Y$ e $\widehat{C}_X$ é projetivo sobre $X$ \sref{II.5.5.1-fr}; logo, $\widehat{C}_X$ é projetivo sobre $Y$ \sref{II.5.5.5-fr}[ii], e \emph{a fortiori} sobre $\widehat{C}$ \sref{II.5.5.5-fr}[v].
+Tem-se assim um $Y$-morfismo projetivo $r:\widehat{C}_X\to\widehat{C}$ (cuja restrição a $C_X$ é um $Y$-morfismo projetivo $C_X\to C$) que \emph{contrai $X$ sobre $Y$} e induz um \emph{isomorfismo} quando restringido aos \emph{complementares de $X$ e de $Y$}.
+Tem-se, portanto, uma relação entre $C_X$ e $C$, análoga à que existe entre um pré-esquema obtido por explosão e seu pré-esquema de partida \sref{II.8.1.3-fr}.
+Mostraremos, com efeito, que $C_X$ pode ser identificado com o espectro homogêneo de uma $\mathcal{O}_C$-álgebra graduada.
+\end{env}
+\begin{env}[8.7.2]
+\label{II.8.7.2-fr}
+Com as notações de \sref{II.8.6.1-fr}, consideremos, para todo $n\geqslant 0$, o ideal quase-coerente
+\begin{equation}
+\label{II.8.7.2.1-fr}
+  \mathcal{S}_{[n]}=\bigoplus_{m\geqslant n}\mathcal{S}_m
+\tag{8.7.2.1}
+\end{equation}
+da $\mathcal{O}_Y$-álgebra graduada $\mathcal{S}$.
+É claro que
+\begin{equation}
+\label{II.8.7.2.2-fr}
+  \mathcal{S}_{[0]}=\mathcal{S},\qquad
+  \mathcal{S}_{[n]}\subset\mathcal{S}_{[m]}
+  \qquad\text{para }m\leqslant n
+\tag{8.7.2.2}
+\end{equation}
+\begin{equation}
+\label{II.8.7.2.3-fr}
+  \mathcal{S}_{[n]}\mathcal{S}_{[m]}\subset\mathcal{S}_{[m+n]}.
+\tag{8.7.2.3}
+\end{equation}
+
+Consideremos o $\mathcal{O}_C$-módulo associado a $\mathcal{S}_{[n]}$, que é um ideal quase-coerente de $\mathcal{O}_C=\widetilde{\mathcal{S}}$ \sref{II.1.4.4-fr}
+\begin{equation}
+\label{II.8.7.2.4-fr}
+  \mathcal{I}_n=(\mathcal{S}_{[n]})^{\sim}
+\tag{8.7.2.4}
+\end{equation}
+
+Deduzem-se, portanto, de \sref{II.8.7.2.2-fr} e \sref{II.8.7.2.3-fr}, utilizando \sref{II.1.4.4-fr} e \sref{II.1.4.8.1-fr}, as fórmulas análogas
+\begin{equation}
+\label{II.8.7.2.5-fr}
+  \mathcal{I}_0=\mathcal{O}_C,\qquad
+  \mathcal{I}_n\subset\mathcal{I}_m
+  \qquad\text{para }m\leqslant n
+\tag{8.7.2.5}
+\end{equation}
+\begin{equation}
+\label{II.8.7.2.6-fr}
+  \mathcal{I}_n\mathcal{I}_m\subset\mathcal{I}_{n+m}.
+\tag{8.7.2.6}
+\end{equation}
+
+Está-se, assim, nas condições de \sref{II.8.1.1-fr}, o que leva a introduzir a $\mathcal{O}_C$-álgebra graduada quase-coerente
+\begin{equation}
+\label{II.8.7.2.7-fr}
+  \mathcal{S}^{\natural}
+  =\bigoplus_{n\geqslant 0}\mathcal{I}_n
+  =\left(\bigoplus_{n\geqslant 0}\mathcal{S}_{[n]}\right)^{\sim}.
+\tag{8.7.2.7}
+\end{equation}
+\end{env}
+\begin{proposition}[8.7.3]
+\label{II.8.7.3-fr}
+Existe um $C$-isomorfismo canônico
+\begin{equation}
+\label{II.8.7.3.1-fr}
+  h:C_X\xrightarrow{\sim}\operatorname{Proj}(\mathcal{S}^{\natural}).
+\tag{8.7.3.1}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Suponhamos, antes de tudo, que $Y=\operatorname{Spec}(A)$ seja afim, de modo que $\mathcal{S}=\widetilde{S}$, com $S$ uma $A$-álgebra graduada em graus positivos, e $C=\operatorname{Spec}(S)$.
+A definição~\sref{II.8.2.6.2-fr} mostra então, com as notações de \sref{II.8.2.6-fr}, que $\mathcal{S}^{\natural}=(S^{\natural})^{\sim}$.
+Para definir \sref{II.8.7.3.1-fr}, consideremos um elemento homogêneo $f\in S_d$ ($d>0$) e o elemento correspondente $f^{\natural}\in S^{\natural}$ \sref{II.8.2.6-fr};
+o $S$-isomorfismo de \sref{II.8.2.7.3-fr} define então um $C$-isomorfismo
+\begin{equation}
+\label{II.8.7.3.2-fr}
+  \operatorname{Spec}(S_f^{\geqslant})
+  \xrightarrow{\sim}
+  \operatorname{Spec}(S_{(f^{\natural})}^{\natural}).
+\tag{8.7.3.2}
+\end{equation}
+
+\oldpage[II]{175}
+Mas, com as notações de \sref{II.8.6.2-fr}, se $v:C_X\to X$ é o morfismo estrutural, resulta de \sref{II.8.6.2.1-fr} que $v^{-1}(X_f)=\operatorname{Spec}(S_f^{\geqslant})$.
+Tem-se também $\operatorname{Spec}(S_{(f^{\natural})}^{\natural})=D_+(f^{\natural})$, o que significa que \sref{II.8.7.3.2-fr} define um isomorfismo $v^{-1}(X_f)\to D_+(f^{\natural})$.
+Além disso, se $g\in S_e$ ($e>0$), então o diagrama
+\[
+  \xymatrix{
+    v^{-1}(X_{fg})\ar[r]^{\sim}\ar[d] &
+    D_+(f^{\natural}g^{\natural})\ar[d]\\
+    v^{-1}(X_f)\ar[r]^{\sim} & D_+(f^{\natural})
+  }
+\]
+é comutativo, pela definição do isomorfismo de \sref{II.8.2.7.3-fr}.
+Finalmente, por definição, $S_+$ é gerado pelos elementos homogêneos $f$, e decorre então de \sref{II.8.2.10-fr}[iv] e de \sref{II.2.3.14-fr} que os $D_+(f^{\natural})$ formam uma cobertura de $\operatorname{Proj}(S^{\natural})$, e que os $v^{-1}(X_f)$ formam uma cobertura de $C_X$, pois os $X_f$ formam uma cobertura de $X$;
+neste caso, fica assim definido o isomorfismo \sref{II.8.7.3.1-fr}.
+
+Para demonstrar \sref{II.8.7.3-fr} no caso geral, basta mostrar que, se $U$ e $U'$ são dois abertos afins de $Y$ tais que $U'\subset U$, de anéis $A$ e $A'$, e se se põem $\mathcal{S}|U=\widetilde{S}$ e $\mathcal{S}|U'=\widetilde{S}'$, o diagrama
+\begin{equation}
+\label{II.8.7.3.3-fr}
+  \xymatrix{
+    C_{U'}\ar[r]\ar[d] & \operatorname{Proj}(S'^{\natural})\ar[d]\\
+    C_U\ar[r] & \operatorname{Proj}(S^{\natural})
+  }
+\tag{8.7.3.3}
+\end{equation}
+é comutativo.
+Mas $S'$ identifica-se canonicamente com $S\otimes_A A'$, e, portanto, $S'^{\natural}$ identifica-se canonicamente com
+\[
+  S^{\natural}\otimes_S S'=S^{\natural}\otimes_A A'~;
+\]
+assim, $\operatorname{Proj}(S'^{\natural})=\operatorname{Proj}(S^{\natural})
+\times_U U'$ \sref{II.2.8.10-fr};
+do mesmo modo, se $X=\operatorname{Proj}(S)$ e $X'=\operatorname{Proj}(S')$, então $X'=X\times_U U'$ e $\mathcal{S}_{X'}=\mathcal{S}_X\otimes_{\mathcal{O}_U}\mathcal{O}_{U'}$ \sref{II.3.5.4-fr}, ou, o que equivale, $\mathcal{S}_{X'}=j^*(\mathcal{S}_X)$, onde $j$ é a projeção $X'\to X$.
+Tem-se então, por \sref{II.1.5.2-fr}, que $C_{U'}=C_U\times_X X'=C_U\times_U U'$, e a comutatividade de \sref{II.8.7.3.3-fr} é imediata.
+\end{proof}
+\begin{remarks}[8.7.4]
+\label{II.8.7.4-fr}
+\begin{enumerate}
+  \item[\rm{(i)}] O final da demonstração de \sref{II.8.7.3-fr} generaliza-se imediatamente da maneira seguinte.
+    Seja $g:Y'\to Y$ um morfismo, $\mathcal{S}'=g^*(\mathcal{S})$, e $X'=\operatorname{Proj}(\mathcal{S}')$;
+    tem-se então um diagrama comutativo
+    \begin{equation}
+  \label{II.8.7.4.1-fr}
+    \xymatrix{
+      C_{X'}\ar[r]\ar[d] &
+      \operatorname{Proj}(\mathcal{S}'^{\natural})\ar[d]\\
+      C_X\ar[r] & \operatorname{Proj}(\mathcal{S}^{\natural})
+    }
+  \tag{8.7.4.1}
+  \end{equation}
+
+    Seja agora $\varphi:\mathcal{S}''\to\mathcal{S}$ um homomorfismo de $\mathcal{O}_Y$-álgebras graduadas tal que, pondo $X''=\operatorname{Proj}(\mathcal{S}'')$, o morfismo $u=\operatorname{Proj}(\varphi):X\to X''$ esteja definido em toda parte;
+    tem-se também
+\oldpage[II]{176}
+    um $Y$-morfismo $v:C\to C''$ (com $C''=\operatorname{Spec}(\mathcal{S}'')$) tal que $\mathcal{A}(v)=\varphi$, e, como $\varphi$ é um homomorfismo de álgebras graduadas, $\varphi$ induz um $v$-morfismo de álgebras graduadas $\psi:\mathcal{S}''^{\natural}\to\mathcal{S}^{\natural}$ \sref{II.1.4.1-fr}.
+    Além disso, resulta de \sref{II.8.2.10-fr}[iv] e da hipótese sobre $\varphi$ que $\operatorname{Proj}(\psi)$ está definido em toda parte.
+    Finalmente, levando em conta \sref{II.3.5.6.1-fr}, existe um $u$-morfismo canônico $\mathcal{S}_{X''}\to\mathcal{S}_X$, donde se obtém, por \sref{II.1.5.6-fr}, um morfismo $w:C_X\to C_{X''}$.
+    Nessas condições, o diagrama
+    \begin{equation}
+  \label{II.8.7.4.2-fr}
+    \xymatrix{
+      C_X\ar[r]^{\sim}\ar[d]_{w} &
+      \operatorname{Proj}(\mathcal{S}^{\natural})
+        \ar[d]^{\operatorname{Proj}(\psi)}\\
+      C_{X''}\ar[r]^{\sim} & \operatorname{Proj}(\mathcal{S}''^{\natural})
+    }
+  \tag{8.7.4.2}
+  \end{equation}
+    é comutativo, como se verifica imediatamente reduzindo ao caso em que $Y$ é afim.
+  \item[\rm{(ii)}] Observemos que, por \sref{II.8.7.2.5-fr} e \sref{II.8.7.2.6-fr}, tem-se $\mathcal{I}_1^m\subset\mathcal{I}_m\subset\mathcal{I}_1$ para todo $m>0$.
+    Mas, por definição, $\mathcal{I}_1=(\mathcal{S}_+)^{\sim}$, e, portanto, $\mathcal{I}_1$ define em $C$ o subpré-esquema fechado $\varepsilon(Y)$ (\sref{II.1.4.10-fr} e \sref{II.8.3.2-fr});
+    conclui-se assim que, para todo $m>0$, \emph{o suporte de $\mathcal{O}_C/\mathcal{I}_m$ está contido no espaço subjacente ao pré-esquema dos vértices $\varepsilon(Y)$};
+    sobre a imagem inversa do cone afim sem vértice $E$, o morfismo estrutural $\operatorname{Proj}(\mathcal{S}^{\natural})\to C$ restringe-se, portanto, a um \emph{isomorfismo} (por \sref{II.8.7.3-fr} e \sref{II.8.7.1-fr}).
+    Além disso, identificando canonicamente $C$ com um aberto de $\widehat{C}$ \sref{II.8.3.3-fr}, podem-se evidentemente prolongar os ideais $\mathcal{I}_m$ de $\mathcal{O}_C$ a ideais $\mathcal{J}_m$ de $\mathcal{O}_{\widehat{C}}$, exigindo que coincidam com $\mathcal{O}_{\widehat{C}}$ no aberto $\widehat{E}$ de $\widehat{C}$.
+    Se se definir $\mathcal{T}=\bigoplus_{n\geqslant 0}\mathcal{J}_n$, que é uma $\mathcal{O}_{\widehat{C}}$-álgebra graduada quase-coerente, pode-se prolongar o isomorfismo \sref{II.8.7.3.1-fr} a um $\widehat{C}$-isomorfismo
+    \begin{equation}
+  \label{II.8.7.4.3-fr}
+    \widehat{C}_X\xrightarrow{\sim}\operatorname{Proj}(\mathcal{T}).
+  \tag{8.7.4.3}
+  \end{equation}
+
+    Com efeito, sobre $\widehat{E}$, resulta do que precede que $\operatorname{Proj}(\mathcal{T})$ se identifica canonicamente com $\widehat{E}$, e define-se então o isomorfismo \sref{II.8.7.4.3-fr} sobre $\widehat{E}$ exigindo que coincida com o isomorfismo canônico $\widehat{E}_X\to\widehat{E}$ \sref{II.8.6.2-fr};
+    é claro que esse isomorfismo e \sref{II.8.7.3.1-fr} coincidem então sobre $E$.
+\end{enumerate}
+\end{remarks}
+\begin{corollary}[8.7.5]
+\label{II.8.7.5-fr}
+Suponhamos que exista $n_0>0$ tal que
+\begin{equation}
+\label{II.8.7.5.1-fr}
+  \mathcal{S}_{n+1}=\mathcal{S}_1\mathcal{S}_n
+  \qquad\text{para }n\geqslant n_0.
+\tag{8.7.5.1}
+\end{equation}
+
+Então, o pré-esquema dos vértices de $C_X$ (isomorfo a $X$) é a imagem inversa, pelo morfismo canônico $r:C_X\to C$, do pré-esquema dos vértices de $C$ (isomorfo a $Y$).
+Reciprocamente, se essa propriedade se verifica e se, além disso, se supõe que $Y$ é noetheriano e que $\mathcal{S}$ é de tipo finito, então existe $n_0>0$ tal que \sref{II.8.7.5.1-fr} se verifica.
+\end{corollary}
+
+\begin{proof}
+Como a primeira afirmação é local sobre $Y$, pode-se supor que $Y=\operatorname{Spec}(A)$ seja afim, de modo que $\mathcal{S}=\widetilde{S}$, com $S$ uma $A$-álgebra graduada em graus positivos.
+A afirmação decorre então de \sref{II.8.2.12-fr}, pois $\operatorname{Proj}(S^{\natural}\otimes_S S_0)=
+C_X\times_C\varepsilon(Y)$ (pela identificação de \sref{II.8.7.3.1-fr}), ou, em outros termos, porque esse pré-esquema é a imagem inversa de $\varepsilon(Y)$ em $C_X$ \sref[I]{I.4.4.1-fr}.
+A recíproca também decorre de \sref{II.8.2.12-fr} quando $Y$ é noetheriano e afim e $S$ é de tipo finito.
+\oldpage[II]{177}
+Se $Y$ é noetheriano (mas não necessariamente afim) e $\mathcal{S}$ é de tipo finito, então existe uma cobertura finita de $Y$ por abertos afins noetherianos $U_i$, e deduz-se então do que precede que, para todo $i$, existe um inteiro $n_i$ tal que $\mathcal{S}_{n+1}|U_i=(\mathcal{S}_1|U_i)(\mathcal{S}_n|U_i)$ para $n\geqslant n_i$;
+o maior dos $n_i$ garante então que \sref{II.8.7.5.1-fr} se verifica.
+\end{proof}
+\begin{env}[8.7.6]
+\label{II.8.7.6-fr}
+Consideremos agora o $C$-pré-esquema $Z$ obtido fazendo \emph{explodir}, no cone afim $C$, o \emph{subpré-esquema dos vértices} $\varepsilon(Y)$;
+pela Definição~\sref{II.8.1.3-fr}, ele é precisamente o pré-esquema $\operatorname{Proj}(\bigoplus_{n\geqslant 0}\mathcal{S}_+^n)$;
+a injeção canônica
+\begin{equation}
+\label{II.8.7.6.1-fr}
+  \iota:\bigoplus_{n\geqslant 0}\mathcal{S}_+^n
+  \longrightarrow\mathcal{S}^{\natural}
+\tag{8.7.6.1}
+\end{equation}
+define (pela identificação de \sref{II.8.7.3-fr}) um $C$-morfismo dominante canônico
+\begin{equation}
+\label{II.8.7.6.2-fr}
+  G(\iota)\longrightarrow Z
+\tag{8.7.6.2}
+\end{equation}
+onde $G(\iota)$ é um aberto de $C_X$ \sref{II.3.5.1-fr};
+nota-se que se pode ter $G(\iota)\ne C_X$, como mostra o exemplo em que $Y=\operatorname{Spec}(K)$, sendo $K$ um corpo, e $\mathcal{S}=\widetilde{S}$, com $S=K[\mathbf{y}]$, onde $\mathbf{y}$ é uma indeterminada \emph{de grau} 2;
+se $R_n$ denota o conjunto $(S_+)^n$, considerado como um subconjunto de $S_{[n]}=S_n^{\natural}$, então $S_+^{\natural}$ não é o radical em $S_+^{\natural}$ do ideal gerado pela união dos $R_n$ (cf. \sref{II.2.3.14-fr}).
+\end{env}
+\begin{corollary}[8.7.7]
+\label{II.8.7.7-fr}
+Suponhamos que exista $n_0>0$ tal que
+\begin{equation}
+\label{II.8.7.7.1-fr}
+  \mathcal{S}_n=\mathcal{S}_1^n
+  \qquad\text{para }n\geqslant n_0.
+\tag{8.7.7.1}
+\end{equation}
+
+Então, o morfismo canônico \sref{II.8.7.6.2-fr} está definido em toda parte e é um isomorfismo $C_X\xrightarrow{\sim}Z$.
+Reciprocamente, se essa propriedade se verifica e se, além disso, se supõe que $Y$ é noetheriano e que $\mathcal{S}$ é de tipo finito, então existe $n_0$ tal que \sref{II.8.7.7.1-fr} se verifica.
+\end{corollary}
+
+\begin{proof}
+A primeira afirmação é local sobre $Y$ e decorre, portanto, de \sref{II.8.2.14-fr};
+o mesmo vale para a recíproca, raciocinando como em \sref{II.8.7.5-fr}.
+\end{proof}
+\begin{remark}[8.7.8]
+\label{II.8.7.8-fr}
+Como a condição \sref{II.8.7.7.1-fr} implica \sref{II.8.7.5.1-fr}, vê-se que, quando ela se verifica, não só $C_X$ se identifica com o pré-esquema obtido pela explosão do vértice (identificado com $Y$) do cone afim $C$, mas também o vértice (identificado com $X$) de $C_X$ se identifica com o subpré-esquema fechado que é a imagem inversa do vértice $Y$ de $C$.
+Além disso, a hipótese~\sref{II.8.7.7.1-fr} implica que, sobre $X=\operatorname{Proj}(\mathcal{S})$, os $\mathcal{O}_X$-módulos $\mathcal{O}_X(n)$ são invertíveis (\sref{II.3.2.5-fr} e \sref{II.3.2.9-fr}), e que $\mathcal{O}_X(n)=\mathcal{L}^{\otimes n}$, com $\mathcal{L}=\mathcal{O}_X(1)$ (\sref{II.3.2.7-fr} e \sref{II.3.2.9-fr});
+pela Definição~\sref{II.8.6.1.1-fr}, $C_X$ é, portanto, o \emph{fibrado vetorial} $\mathbf{V}(\mathcal{L})$ sobre $X$, e seu vértice é a \emph{seção nula} desse fibrado vetorial.
+\end{remark}
+\subsection{Feixes amplos e contrações}
+\label{subsection:II.8.8-fr}
+
+\begin{env}[8.8.1]
+\label{II.8.8.1-fr}
+Sejam $Y$ um pré-esquema, $f:X\to Y$ um morfismo \emph{separado} e \emph{quase-compacto}, e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível \emph{amplo relativamente a $f$}.
+Consideremos a $\mathcal{O}_Y$-álgebra graduada em graus positivos
+\begin{equation}
+\label{II.8.8.1.1-fr}
+  \mathcal{S}=\mathcal{O}_Y\oplus
+  \bigoplus_{n\geqslant 1}f_*(\mathcal{L}^{\otimes n})
+\tag{8.8.1.1}
+\end{equation}
+\oldpage[II]{178}
+que é quase-coerente \sref[I]{I.9.2.2-fr}[\textit{a}].
+Há um homomorfismo canônico de $\mathcal{O}_X$-álgebras graduadas
+\begin{equation}
+\label{II.8.8.1.2-fr}
+  \tau:f^*(\mathcal{S})\longrightarrow
+  \bigoplus_{n\geqslant 0}\mathcal{L}^{\otimes n}
+\tag{8.8.1.2}
+\end{equation}
+que, nos graus $\geqslant 1$, coincide com o homomorfismo canônico $\sigma:f^*(f_*(\mathcal{L}^{\otimes n}))\to\mathcal{L}^{\otimes n}$ \sref[0]{0.4.4.3-fr}, e para o grau $0$, é a identidade.
+A hipótese de que $\mathcal{L}$ é $f$-amplo implica então (\sref{II.4.6.3-fr} e \sref{II.3.6.1-fr}) que o $Y$-morfismo correspondente
+\begin{equation}
+\label{II.8.8.1.3-fr}
+  r=r_{\mathcal{L},\tau}:X\longrightarrow
+  P=\operatorname{Proj}(\mathcal{S})
+\tag{8.8.1.3}
+\end{equation}
+está definido em toda parte e é uma \emph{imersão aberta dominante}, e que
+\begin{equation}
+\label{II.8.8.1.4-fr}
+  r^*(\mathcal{O}_P(n))=\mathcal{L}^{\otimes n}
+  \qquad\text{para todo }n\in\mathbf{Z}.
+\tag{8.8.1.4}
+\end{equation}
+\end{env}
+\begin{proposition}[8.8.2]
+\label{II.8.8.2-fr}
+Seja $C=\operatorname{Spec}(\mathcal{S})$ o cone afim definido por $\mathcal{S}$;
+se $\mathcal{L}$ é $f$-amplo, existe um $Y$-morfismo canônico
+\begin{equation}
+\label{II.8.8.2.1-fr}
+  g:V=\mathbf{V}(\mathcal{L})\longrightarrow C
+\tag{8.8.2.1}
+\end{equation}
+tal que o diagrama
+\begin{equation}
+\label{II.8.8.2.2-fr}
+  \xymatrix{
+    X\ar[r]^{j}\ar[d]_{f} &
+    \mathbf{V}(\mathcal{L})\ar[r]^{\pi}\ar[d]^{g} & X\ar[d]^{f}\\
+    Y\ar[r]_{\varepsilon} & C\ar[r]_{\psi} & Y
+  }
+\tag{8.8.2.2}
+\end{equation}
+é comutativo, onde $\psi$ e $\pi$ são os morfismos estruturais, e $j$ e $\varepsilon$ as imersões canônicas que enviam, respectivamente, $X$ e $Y$ à seção nula de $\mathbf{V}(\mathcal{L})$ e ao pré-esquema dos vértices de $C$.
+Além disso, a restrição de $g$ a $\mathbf{V}(\mathcal{L})\setmin j(X)$ é uma imersão aberta
+\begin{equation}
+\label{II.8.8.2.3-fr}
+  \mathbf{V}(\mathcal{L})\setmin j(X)\longrightarrow
+  E=C\setmin\varepsilon(Y)
+\tag{8.8.2.3}
+\end{equation}
+no cone afim sem vértice $E$ correspondente a $\mathcal{S}$.
+\end{proposition}
+
+\begin{proof}
+Com as notações de \sref{II.8.8.1-fr}, sejam $\mathcal{S}_P^{\geqslant}=\bigoplus_{n\geqslant 0}\mathcal{O}_P(n)$ e $C_P=\operatorname{Spec}(\mathcal{S}_P^{\geqslant})$.
+Sabe-se por \sref{II.8.6.2-fr} que existe um morfismo canônico $h=\operatorname{Spec}(\alpha):C_P\to C$ tal que o diagrama
+\begin{equation}
+\label{II.8.8.2.4-fr}
+  \xymatrix{
+    C_P\ar[r]\ar[d]_{h} & P\ar[d]^{p}\\
+    C\ar[r]_{\psi} & Y
+  }
+\tag{8.8.2.4}
+\end{equation}
+é comutativo; além disso, se $\varepsilon_P:P\to C_P$ é a imersão canônica, então o diagrama
+\begin{equation}
+\label{II.8.8.2.5-fr}
+  \xymatrix{
+    P\ar[r]^{\varepsilon_P}\ar[d]_{p} & C_P\ar[d]^{h}\\
+    Y\ar[r]_{\varepsilon} & C
+  }
+\tag{8.8.2.5}
+\end{equation}
+é comutativo \sref{II.8.7.1.1-fr} e, finalmente, a restrição de $h$ ao cone afim sem vértice $E_P$ é um \emph{isomorfismo} $E_P\xrightarrow{\sim}E$ \sref{II.8.6.2-fr}.
+Resulta de \sref{II.8.8.1.4-fr} que
+\[
+  r^*(\mathcal{S}_P^{\geqslant})=
+  \mathbf{S}_{\mathcal{O}_X}(\mathcal{L})
+\]
+\oldpage[II]{179}
+e, portanto, existe um $P$-morfismo canônico $q:\mathbf{V}(\mathcal{L})\to C_P$, com o diagrama comutativo
+\begin{equation}
+\label{II.8.8.2.6-fr}
+  \xymatrix{
+    \mathbf{V}(\mathcal{L})\ar[r]^{\pi}\ar[d]_{q} & X\ar[d]^{r}\\
+    C_P\ar[r] & P
+  }
+\tag{8.8.2.6}
+\end{equation}
+que identifica $\mathbf{V}(\mathcal{L})$ com o produto $C_P\times_P X$ \sref{II.1.5.2-fr};
+como $r$ é uma imersão aberta, $q$ também o é \sref[I]{I.4.3.2-fr}.
+Além disso, a restrição de $q$ a $\mathbf{V}(\mathcal{L})\setmin j(X)$ envia este pré-esquema a $E_P$, por \sref{II.8.5.2-fr}, e o diagrama
+\begin{equation}
+\label{II.8.8.2.7-fr}
+  \xymatrix{
+    X\ar[r]^{j}\ar[d]_{r} & \mathbf{V}(\mathcal{L})\ar[d]^{q}\\
+    P\ar[r]_{\varepsilon_P} & C_P
+  }
+\tag{8.8.2.7}
+\end{equation}
+é comutativo (pois é um caso particular de \eref{eq:2.8.5.1.3}).
+As afirmações de \sref{II.8.8.2-fr} decorrem imediatamente desses fatos, tomando para $g$ o morfismo composto $h\circ q$.
+\end{proof}
+\begin{remark}[8.8.3]
+\label{II.8.8.3-fr}
+Suponhamos ainda que $Y$ seja um pré-esquema \emph{noetheriano} e que $f$ seja um morfismo \emph{próprio}.
+Como $r$ é então \emph{próprio} \sref{II.5.4.4-fr}, portanto fechado, e é também uma imersão aberta dominante, $r$ é necessariamente um \emph{isomorfismo} $X\xrightarrow{\sim}P$.
+Ver-se-á ainda, no Capítulo~III \sref[III]{III.2.3.5.1-fr}, que $\mathcal{S}$ é então necessariamente uma $\mathcal{O}_Y$-álgebra \emph{de tipo finito}.
+Segue-se que $\mathcal{S}^{\natural}$ é uma $\mathcal{S}_0^{\natural}$-álgebra \emph{de tipo finito} (\sref{II.8.2.10-fr}[i] e \sref{II.8.7.2.7-fr});
+como $C_P$ é $C$-isomorfo a $\operatorname{Proj}(\mathcal{S}^{\natural})$ \sref{II.8.7.3-fr}, vê-se que o morfismo $h:C_P\to C$ é \emph{projetivo};
+como o morfismo $r$ é um isomorfismo, $q:\mathbf{V}(\mathcal{L})\to C_P$ também o é, e conclui-se que o morfismo $g:\mathbf{V}(\mathcal{L})\to C$ é \emph{projetivo}.
+Além disso, como a restrição de $h$ a $E_P$ é um isomorfismo sobre $E$ e $q$ é um isomorfismo, a restrição \sref{II.8.8.2.3-fr} de $g$ é um \emph{isomorfismo} $\mathbf{V}(\mathcal{L})\setmin j(X)\xrightarrow{\sim}E$.
+
+Se se supuser ainda que $\mathcal{L}$ é \emph{muito amplo} para $f$, ver-se-á também no Capítulo~III \sref[III]{III.2.3.5.1-fr} que existe um inteiro $n_0>0$ tal que $\mathcal{S}_n=\mathcal{S}_1^n$ para $n\geqslant n_0$.
+Concluir-se-á então, por \sref{II.8.7.7-fr}, que $\mathbf{V}(\mathcal{L})$ se identifica com o pré-esquema $Z$ obtido fazendo \emph{explodir, no cone afim $C$, o subpré-esquema dos vértices} (identificado com $Y$),
+e que a \emph{seção nula} de $\mathbf{V}(\mathcal{L})$ (identificada com $X$) é a \emph{imagem inversa} do subpré-esquema dos vértices $Y$ de $C$.
+
+Uma parte dos resultados precedentes pode, de fato, ser estabelecida sem a hipótese noetheriana:
+\end{remark}
+\begin{corollary}[8.8.4]
+\label{II.8.8.4-fr}
+Sejam $Y$ um pré-esquema \textup{(resp.} um esquema quase-compacto), $f:X\to Y$ um morfismo próprio e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível amplo relativamente a $f$.
+Então o morfismo de \sref{II.8.8.2.1-fr} é próprio \textup{(resp.} projetivo), e sua restrição \sref{II.8.8.2.3-fr} é um isomorfismo.
+\end{corollary}
+
+\begin{proof}
+Para provar que $g$ é próprio, pode-se reduzir ao caso em que $Y$ é afim, e basta então considerar o caso em que $Y$ é um esquema quase-compacto.
+O mesmo raciocínio que em \sref{II.8.8.3-fr} mostra primeiro que $r$ é um \emph{isomorfismo} $X\xrightarrow{\sim}P$;
+portanto, $q$ também é um isomorfismo e, como a restrição de $h$ a $E_P$ é um isomorfismo $E_P\xrightarrow{\sim}E$, já se vê que \sref{II.8.8.2.3-fr} é um isomorfismo.
+Resta apenas provar que $g$ é \emph{projetivo}.
+
+Como $f$ é de tipo finito por hipótese, pode-se aplicar \sref{II.3.8.5-fr} ao homomorfismo
+\oldpage[II]{180}
+$\tau$ de \sref{II.8.8.1.2-fr}:
+existem um inteiro $d>0$ e um $\mathcal{O}_Y$-submódulo quase-coerente de tipo finito $\mathcal{E}$ de $\mathcal{S}_d$ tais que, se $\mathcal{S}'$ é a $\mathcal{O}_Y$-subálgebra de $\mathcal{S}$ gerada por $\mathcal{E}$ e $\tau'=\tau\circ f^*(\varphi)$ (onde $\varphi$ é a injeção canônica $\mathcal{S}'\to\mathcal{S}$), então $r'=r_{\mathcal{L},\tau'}$ é uma imersão
+\[
+  X\longrightarrow P'=\operatorname{Proj}(\mathcal{S}').
+\]
+Além disso, como $\varphi$ é injetiva, $r'$ é também uma \emph{imersão dominante} \sref{II.3.7.6-fr};
+o mesmo raciocínio que para $r$ mostra, portanto, que $r'$ é uma \emph{imersão fechada sobrejetiva};
+como $r'$ se fatora como $X\xrightarrow{r}\operatorname{Proj}(\mathcal{S})
+\xrightarrow{\Phi}\operatorname{Proj}(\mathcal{S}')$, onde $\Phi=\operatorname{Proj}(\varphi)$, conclui-se que $\Phi$ também é uma \emph{imersão fechada sobrejetiva}.
+Mas isso implica que $\Phi$ é um \emph{isomorfismo};
+com efeito, pode-se reduzir ao caso em que $Y=\operatorname{Spec}(A)$ é afim e $\mathcal{S}=\widetilde{S}$, $\mathcal{S}'=\widetilde{S}'$, onde $S$ é uma $A$-álgebra graduada e $S'$ uma subálgebra graduada de $S$.
+Para todo elemento homogêneo $t\in S'$, $S'_{(t)}$ é então um subanel de $S_{(t)}$;
+voltando à definição de $\operatorname{Proj}(\varphi)$ \sref{II.2.8.1-fr}, vê-se que basta provar que, se $B'$ é um subanel de um anel $B$ e o morfismo $\operatorname{Spec}(B)\to\operatorname{Spec}(B')$ correspondente à injeção canônica $B'\to B$ é uma imersão fechada, esse morfismo é necessariamente um \emph{isomorfismo};
+mas isso decorre de \sref[I]{I.4.2.3-fr}.
+Além disso, $\Phi^*(\mathcal{O}_{P'}(n))=\mathcal{O}_P(n)$ (\sref{II.3.5.2-fr}[ii] e \sref{II.3.5.4-fr}), e portanto $r'^*(\mathcal{O}_{P'}(n))$ é isomorfo a $\mathcal{L}^{\otimes n}$ \sref{II.4.6.3-fr}.
+Seja $\mathcal{S}''=\mathcal{S}'^{(d)}$, de modo que \sref{II.3.1.8-fr}[i] $X$ se identifica canonicamente com $P''=\operatorname{Proj}(\mathcal{S}'')$, e $\mathcal{L}''=\mathcal{L}^{\otimes d}$ com $\mathcal{O}_{P''}(1)$ \sref{II.3.2.9-fr}[ii].
+
+Agora, se $C''=\operatorname{Spec}(\mathcal{S}'')$, então $\mathcal{S}_{P''}^{\geqslant}=
+\bigoplus_{n\geqslant 0}\mathcal{O}_{P''}(n)$ se identifica com $\bigoplus_{n\geqslant 0}\mathcal{L}''^{\otimes n}$, e portanto $C_{P''}=\operatorname{Spec}(\mathcal{S}_{P''}^{\geqslant})$ com $\mathbf{V}(\mathcal{L}'')$;
+sabe-se ainda por \sref{II.8.7.3-fr} que $C_{P''}$ é $C''$-isomorfo a $\operatorname{Proj}(\mathcal{S}''^{\natural})$;
+por definição de $\mathcal{S}''$, $\mathcal{S}''^{\natural}$ é gerada por $\mathcal{S}_1''^{\natural}$, e $\mathcal{S}_1''^{\natural}$ é de tipo finito sobre $\mathcal{S}_0''^{\natural}=\mathcal{S}''$ (\sref{II.8.2.10-fr}[i e iii]), de modo que $\operatorname{Proj}(\mathcal{S}''^{\natural})$ é \emph{projetivo} sobre $C''$ \sref{II.5.5.1-fr}.
+Consideremos o diagrama
+\begin{equation}
+\label{II.8.8.4.1-fr}
+  \xymatrix{
+    \mathbf{V}(\mathcal{L})\ar[r]^{g}\ar[d]_{u} &
+    \operatorname{Spec}(\mathcal{S})=C\ar[d]^{v}\\
+    \mathbf{V}(\mathcal{L}'')\ar[r]_{g''} &
+    \operatorname{Spec}(\mathcal{S}'')=C''
+  }
+\tag{8.8.4.1}
+\end{equation}
+onde $g$ e $g''$ correspondem, por \sref{II.1.5.6-fr}, aos $f$-morfismos canônicos
+\[
+  \mathcal{S}\longrightarrow
+  \bigoplus_{n\geqslant 0}\mathcal{L}^{\otimes n}
+  \quad\text{e}\quad
+  \mathcal{S}''\longrightarrow
+  \bigoplus_{n\geqslant 0}\mathcal{L}''^{\otimes n}
+\]
+de \sref{II.3.3.2.3-fr} (veja-se \sref{II.8.8.5-fr} abaixo), e $v$ ao morfismo de inclusão $\mathcal{S}''\to\mathcal{S}$, e $u$ ao morfismo de inclusão $\bigoplus_{n\geqslant 0}\mathcal{L}^{\otimes nd}\to
+\bigoplus_{n\geqslant 0}\mathcal{L}^{\otimes n}$;
+é imediato por \sref{II.3.3.2-fr} que esse diagrama é comutativo.
+Acabamos de ver que $g''$ é um morfismo projetivo;
+por outro lado, $u$ é um morfismo \emph{finito}.
+Com efeito, como a questão é local sobre $X$, pode-se supor que $X$ é afim de anel $A$ e que $\mathcal{L}=\mathcal{O}_X$;
+tudo se reduz então a observar que o anel $A[T]$ é um módulo de tipo finito sobre seu subanel $A[T^d]$ (onde $T$ é uma indeterminada).
+Como $Y$ é um esquema quase-compacto e $C''$ é afim sobre $Y$, $C''$ também é um esquema quase-compacto,
+\oldpage[II]{181}
+e portanto $g''\circ u$ é um morfismo projetivo \sref{II.5.5.5-fr}[ii];
+pela comutatividade de \sref{II.8.8.4.1-fr}, $v\circ g$ também é projetivo e, como $v$ é afim, portanto separado, conclui-se finalmente que $g$ é projetivo \sref{II.5.5.5-fr}[v].
+\end{proof}
+\begin{env}[8.8.5]
+\label{II.8.8.5-fr}
+Retomemos a situação de \sref{II.8.8.1-fr}.
+Veremos que o morfismo $g:\mathbf{V}(\mathcal{L})\to C$ também pode ser definido de uma maneira válida para todo $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ (não necessariamente amplo).
+Para isso, consideremos o $f$-morfismo
+\begin{equation}
+\label{II.8.8.5.1-fr}
+  \tau^\flat:\mathcal{S}\longrightarrow
+  \bigoplus_{n\geqslant 0}\mathcal{L}^{\otimes n}
+\tag{8.8.5.1}
+\end{equation}
+correspondente ao morfismo $\tau$ de \sref{II.8.8.1.2-fr}.
+Isso induz, por \sref{II.1.5.6-fr}, um morfismo $g':V\to C$ tal que, se $\pi:V\to X$ e $\psi:C\to Y$ são os morfismos estruturais, os diagramas
+\begin{equation}
+\label{II.8.8.5.2-fr}
+  \xymatrix{
+    X\ar[d]_{f} & V\ar[l]_{\pi}\ar[d]^{g'}\\
+    Y & C\ar[l]^{\psi}
+  }
+  \qquad
+  \xymatrix{
+    X\ar[r]^{j}\ar[d]_{f} & V\ar[d]^{g'}\\
+    Y\ar[r]_{\varepsilon} & C
+  }
+\tag{8.8.5.2}
+\end{equation}
+são comutativos (\eref{eq:2.8.5.1.2} e \eref{eq:2.8.5.1.3}).
+Mostraremos que (se se supuser que $\mathcal{L}$ é $f$-amplo) \emph{os morfismos $g$ e $g'$ são idênticos}.
+
+Como a questão é local sobre $Y$, pode-se supor que $Y=\operatorname{Spec}(A)$ é afim e, por \sref{II.8.8.1.3-fr}, identificar $X$ com um aberto de $P=\operatorname{Proj}(S)$, onde $S=A\oplus\bigoplus_{n\geqslant 1}\Gamma(X,\mathcal{L}^{\otimes n})$;
+deduz-se então, por \sref{II.8.8.1.4-fr}, que $\Gamma(X,\mathcal{O}_P(n))=\Gamma(X,\mathcal{L}^{\otimes n})$ para todo $n\in\mathbf{Z}$.
+Levando em conta a definição de $h=\operatorname{Spec}(\alpha)$, onde $\alpha$ é o $p$-morfismo canônico $\widetilde{S}\to\mathcal{S}_P^{\geqslant}$ \sref{II.8.6.1.2-fr}, é preciso mostrar que a restrição a $X$ de $\alpha^\sharp:p^*(\widetilde{S})\to\mathcal{S}_P^{\geqslant}$ é idêntica a $\tau$.
+Levando em conta \sref[0]{0.4.4.3-fr}, basta mostrar que, se se compuser o homomorfismo canônico $\alpha_n:S_n\to\Gamma(P,\mathcal{O}_P(n))$ com o homomorfismo de restrição $\Gamma(P,\mathcal{O}_P(n))\longrightarrow\Gamma(X,\mathcal{O}_P(n))=\Gamma(X,\mathcal{L}^{\otimes n})$, obtém-se a identidade para todo $n>0$;
+mas isso resulta imediatamente da definição da álgebra $S$ e da de $\alpha_n$ \sref{II.2.6.2-fr}.
+\end{env}
+\begin{proposition}[8.8.6]
+\label{II.8.8.6-fr}
+Suponhamos (com as notações de \sref{II.8.8.5-fr}) que, se se escrever $f=(f_0,\lambda)$, o homomorfismo $\lambda:\mathcal{O}_Y\to f_*(\mathcal{O}_X)$ seja bijetivo;
+então:
+\begin{enumerate}
+  \item[\rm{(i)}] se se escrever $g=(g_0,\mu)$, então $\mu:\mathcal{O}_C\to g_*(\mathcal{O}_V)$ é um isomorfismo; e
+  \item[\rm{(ii)}] se $X$ é íntegro \textup{(resp. \emph{localmente íntegro e normal})}, então $C$ é íntegro \textup{(resp. \emph{normal})}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Com efeito, o $f$-morfismo $\tau^\flat$ é então um \emph{isomorfismo}
+\[
+  \tau^\flat:\mathcal{S}=\psi_*(\mathcal{O}_C)
+  \longrightarrow f_*(\pi_*(\mathcal{O}_V))
+  =\psi_*(g_*(\mathcal{O}_V))
+\]
+e o $Y$-morfismo $g$ pode ser considerado como aquele para o qual o homomorfismo $\mathcal{A}(g)$ \sref{II.1.1.2-fr} é igual a $\tau^\flat$.
+Para ver que $\mu$ é um isomorfismo de $\mathcal{O}_C$-módulos, basta, por \sref{II.1.4.2-fr}, ver que $\mathcal{A}(\mu):\psi_*(\mathcal{O}_C)\longrightarrow\psi_*(g_*(\mathcal{O}_V))$ é um isomorfismo.
+Mas, pela Definição~\sref{II.1.1.2-fr}, tem-se $\mathcal{A}(\mu)=\mathcal{A}(g)$, de onde segue a conclusão de (i).
+
+Para provar (ii), pode-se reduzir ao caso em que $Y$ é afim, e então $\mathcal{S}=\widetilde{S}$, com
+\oldpage[II]{182}
+$S=\bigoplus_{n\geqslant 0}\Gamma(X,\mathcal{L}^{\otimes n})$;
+a hipótese de que $X$ é íntegro implica que o anel $S$ é íntegro \sref[I]{I.7.4.4-fr}, e portanto $C$ também é íntegro \sref[I]{I.5.1.4-fr}.
+Para mostrar que $C$ é normal, utilizaremos o lema seguinte:
+
+\begin{lemma}[8.8.6.1]
+\label{II.8.8.6.1-fr}
+Seja $Z$ um pré-esquema íntegro normal.
+Então o anel $\Gamma(Z,\mathcal{O}_Z)$ é íntegro e integralmente fechado.
+\end{lemma}
+
+\begin{proof}
+Segue de \sref[I]{I.8.2.1.1-fr} que $\Gamma(Z,\mathcal{O}_Z)$ é a interseção, no corpo de funções racionais $R(Z)$, dos anéis integralmente fechados $\mathcal{O}_z$ para todos os $z\in Z$.
+\end{proof}
+
+Posto isso, mostremos primeiro que $V$ é \emph{localmente íntegro} e \emph{normal};
+para isso, pode-se reduzir ao caso em que $X=\operatorname{Spec}(A)$ é afim, de anel $A$ íntegro e integralmente fechado \sref{II.6.3.8-fr}, e em que $\mathcal{L}=\mathcal{O}_X$.
+Como então $V=\operatorname{Spec}(A[T])$, e $A[T]$ é íntegro e integralmente fechado \cite[p.~99]{II-24}, isso demonstra nossa afirmação.
+Para todo aberto afim $U$ de $C$, $g^{-1}(U)$ é quase-compacto, pois o morfismo $g$ é quase-compacto;
+como $V$ é localmente íntegro, as componentes conexas de $g^{-1}(U)$ são pré-esquemas íntegros abertos em $g^{-1}(U)$ e, portanto, são em número finito; além disso, como $V$ é normal, esses pré-esquemas também são normais \sref{II.6.3.8-fr}.
+Então $\Gamma(U,\mathcal{O}_C)$, que é igual a $\Gamma(g^{-1}(U),\mathcal{O}_V)$ por (i), é o produto direto finito de anéis íntegros e integralmente fechados \sref{II.8.8.6.1-fr}, o que mostra que $C$ é normal \sref{II.6.3.4-fr}.
+\end{proof}
+\subsection{O critério de amplitude de Grauert: enunciado}
+\label{subsection:II.8.9-fr}
+
+Propomo-nos mostrar que as propriedades demonstradas em \sref{II.8.8.2-fr} \emph{caracterizam} os $\mathcal{O}_X$-módulos amplos para $f$ e, mais precisamente, demonstrar o seguinte critério:
+\begin{theorem}[8.9.1]
+\label{II.8.9.1-fr}
+\emph{(Critério de Grauert).}
+Sejam $Y$ um pré-esquema, $p:X\to Y$ um morfismo separado e quase-compacto, e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível.
+Para que $\mathcal{L}$ seja amplo relativamente a $p$, é necessário e suficiente que existam um $Y$-pré-esquema $C$, uma $Y$-seção $\varepsilon:Y\to C$ de $C$ e um $Y$-morfismo $q:\mathbf{V}(\mathcal{L})\to C$ que satisfaçam as seguintes propriedades:
+\begin{enumerate}
+  \item[\rm{(i)}] o diagrama
+    \begin{equation}
+  \label{II.8.9.1.1-fr}
+    \xymatrix{
+      X\ar[r]^{j}\ar[d]_{p} & \mathbf{V}(\mathcal{L})\ar[d]^{q}\\
+      Y\ar[r]_{\varepsilon} & C
+    }
+  \tag{8.9.1.1}
+  \end{equation}
+    é comutativo, onde $j$ é a seção nula do fibrado vetorial $\mathbf{V}(\mathcal{L})$; e
+  \item[\rm{(ii)}] a restrição de $q$ a $\mathbf{V}(\mathcal{L})\setmin j(X)$ é uma imersão aberta quase-compacta
+    \[
+    \mathbf{V}(\mathcal{L})\setmin j(X)\longrightarrow C
+  \]
+    cuja imagem não intersecta $\varepsilon(Y)$.
+\end{enumerate}
+\end{theorem}
+
+Observa-se que, se $C$ é \emph{separado} sobre $Y$, pode-se, na condição~(ii), suprimir a hipótese de que a imersão aberta seja quase-compacta;
+para ver que essa propriedade (a quase-compacidade) é, de fato, consequência das outras condições, pode-se reduzir ao caso em que $Y$ é afim, e a afirmação decorre então de \sref[I]{I.5.5.1-fr}[i] e \sref[I]{I.5.5.10-fr}.
+Pode-se também suprimir
+\oldpage[II]{183}
+a mesma hipótese se se supuser que $X$ é noetheriano, pois então $V$ também é noetheriano, e a afirmação decorre de \sref[I]{I.6.3.5-fr}.
+
+\begin{corollary}[8.9.2]
+\label{II.8.9.2-fr}
+Se o morfismo $p:X\to Y$ é próprio, pode-se, no enunciado do Teorema~\sref{II.8.9.1-fr}, supor que $q$ é próprio e substituir “imersão aberta” por “isomorfismo”.
+\end{corollary}
+
+De maneira mais sugestiva, pode-se dizer (sempre que $p:X\to Y$ seja \emph{próprio}) que $\mathcal{L}$ \emph{é amplo relativamente a $p$ se, e somente se, se pode} “contrair” \emph{a seção nula do fibrado vetorial $\mathbf{V}(\mathcal{L})$ ao pré-esquema de base} $Y$.
+Um caso particular importante é aquele em que $Y$ é o espectro de um corpo e em que a operação de “contração” consiste em contrair a seção nula de $\mathbf{V}(\mathcal{L})$ \emph{a um único ponto}.
+
+\begin{env}[8.9.3]
+\label{II.8.9.3-fr}
+Tanto a necessidade das condições do Teorema \sref{II.8.9.1-fr} como o Corolário \sref{II.8.9.2-fr} decorrem imediatamente de \sref{II.8.8.2-fr} e \sref{II.8.8.4-fr}.
+
+Para mostrar que as condições de \sref{II.8.9.1-fr} são suficientes, consideremos uma situação ligeiramente mais geral.
+Para isso, ponhamos (com as notações de \sref{II.8.8.2-fr})
+\[
+  \mathcal{S}'=\bigoplus_{n\geqslant 0}\mathcal{L}^{\otimes n}
+\]
+e
+\[
+  V=\mathbf{V}(\mathcal{L})=\operatorname{Spec}(\mathcal{S}').
+\]
+
+O subpré-esquema fechado $j(X)$, seção nula de $\mathbf{V}(\mathcal{L})$, é definido pelo feixe quase-coerente de ideais $\mathcal{J}=(\mathcal{S}'_+)^{\sim}$ de $\mathcal{O}_V$ \sref{II.1.4.10-fr}.
+Esse $\mathcal{O}_V$-módulo é \emph{invertível}, pois essa propriedade é local sobre $X$, e isso se reduz a observar que o ideal $TA[T]$ de um anel de polinômios $A[T]$ é um $A[T]$-módulo livre cíclico.
+Além disso, é imediato (novamente porque a questão é local sobre $X$) que
+\[
+  \mathcal{L}=j^*(\mathcal{J})
+\]
+e
+\[
+  j_*(\mathcal{L})=\mathcal{J}/\mathcal{J}^2.
+\]
+
+Por outro lado, se
+\[
+  \pi:\mathbf{V}(\mathcal{L})\longrightarrow X
+\]
+é o morfismo estrutural, então $\pi_*(\mathcal{J})=\mathcal{S}'_+$ e $\pi_*(\mathcal{J}/\mathcal{J}^2)=\mathcal{L}$;
+há, portanto, homomorfismos canônicos $\mathcal{L}\to\pi_*(\mathcal{J})\to\mathcal{L}$, sendo o primeiro a injeção canônica $\mathcal{L}\to\mathcal{S}'_+$ e o segundo a projeção canônica de $\mathcal{S}'_+$ sobre $\mathcal{S}'_1=\mathcal{L}$, e sua composição é a identidade.
+Pode-se também incluir canonicamente $\pi_*(\mathcal{J})=\mathcal{S}'_+=\bigoplus_{n\geqslant 1}\mathcal{L}^{\otimes n}$ no \emph{produto} $\prod_{n\geqslant 1}\mathcal{L}^{\otimes n}=\varprojlim_n\pi_*(\mathcal{J}/\mathcal{J}^{n+1})$ (pois $\pi_*(\mathcal{J}/\mathcal{J}^{n+1})=
+\mathcal{L}\oplus\mathcal{L}^{\otimes2}\oplus\ldots\oplus
+\mathcal{L}^{\otimes n}$), e têm-se assim homomorfismos canônicos
+\begin{equation}
+\label{II.8.9.3.1-fr}
+  \mathcal{L}\longrightarrow
+  \varprojlim\pi_*(\mathcal{J}/\mathcal{J}^{n+1})
+  \longrightarrow\mathcal{L}
+\tag{8.9.3.1}
+\end{equation}
+cuja composição é a identidade.
+
+Com isso, a generalização de \sref{II.8.9.1-fr} que vamos demonstrar é a seguinte:
+\end{env}
+\begin{proposition}[8.9.4]
+\label{II.8.9.4-fr}
+Sejam $Y$ um pré-esquema, $V$ um $Y$-pré-esquema e $X$ um subpré-esquema fechado de $V$ definido por um ideal $\mathcal{J}$ de $\mathcal{O}_V$, que é um $\mathcal{O}_V$-módulo \emph{invertível};
+se $j:X\to V$ é
+\oldpage[II]{184}
+a injeção canônica, põe-se então $\mathcal{L}=j^*(\mathcal{J})=
+\mathcal{J}\otimes_{\mathcal{O}_V}\mathcal{O}_X$, de modo que $j_*(\mathcal{L})=\mathcal{J}/\mathcal{J}^2$.
+Supõe-se que o morfismo estrutural $p:X\to Y$ seja separado e quase-compacto, e que as condições seguintes sejam satisfeitas:
+\begin{enumerate}
+  \item[\rm{(i)}] existe um $Y$-morfismo $\pi:V\to X$ de tipo finito tal que $\pi\circ j=1_X$, e, portanto, $\pi_*(\mathcal{J}/\mathcal{J}^2)=\mathcal{L}$;
+  \item[\rm{(ii)}] existe um homomorfismo de $\mathcal{O}_X$-módulos $\varphi:\mathcal{L}\longrightarrow\varprojlim\pi_*(\mathcal{J}/\mathcal{J}^{n+1})$ tal que a composição
+    \[
+    \mathcal{L}\xrightarrow{\varphi}
+    \varprojlim\pi_*(\mathcal{J}/\mathcal{J}^{n+1})
+    \xrightarrow{\alpha}\pi_*(\mathcal{J}/\mathcal{J}^2)=\mathcal{L}
+  \]
+    (onde $\alpha$ é o homomorfismo canônico) é a identidade;
+  \item[\rm{(iii)}] existem um $Y$-pré-esquema $C$, uma $Y$-seção $\varepsilon$ de $C$ e um $Y$-morfismo $q:V\to C$ tais que o diagrama
+    \begin{equation}
+  \label{II.8.9.4.1-fr}
+    \xymatrix{
+      X\ar[r]^{j}\ar[d]_{p} & V\ar[d]^{q}\\
+      Y\ar[r]_{\varepsilon} & C
+    }
+  \tag{8.9.4.1}
+  \end{equation}
+    é comutativo; e
+  \item[\rm{(iv)}] a restrição de $q$ a $W=V\setmin j(X)$ é uma imersão aberta quase-compacta em $C$, cuja imagem não intersecta $\varepsilon(Y)$.
+\end{enumerate}
+Então $\mathcal{L}$ é amplo relativamente a $p$.
+\end{proposition}
+
+
+\subsection{O critério de amplitude de Grauert: demonstração}
+\label{subsection:II.8.10-fr}
+
+\begin{lemma}[8.10.1]
+\label{II.8.10.1-fr}
+Sejam $\pi:V\to X$ um morfismo, $j:X\to V$ uma $X$-seção de $V$ que é também uma imersão fechada, e $\mathcal{J}$ um ideal quase-coerente de $\mathcal{O}_V$ que define o subpré-esquema fechado de $V$ associado a $j$.
+Então valem todas as afirmações seguintes.
+\begin{enumerate}
+  \item[\rm{(i)}] Para todo $n\geqslant 0$, $\pi_*(\mathcal{O}_V/\mathcal{J}^{n+1})$ e $\pi_*(\mathcal{J}/\mathcal{J}^{n+1})$ são $\mathcal{O}_X$-módulos quase-coerentes, e $\pi_*(\mathcal{O}_V/\mathcal{J})=\mathcal{O}_X$ e $\pi_*(\mathcal{J}/\mathcal{J}^2)=j^*(\mathcal{J})$.
+  \item[\rm{(ii)}] Se $X=\{\xi\}=\operatorname{Spec}(k)$, onde $k$ é um corpo, então $\varprojlim\pi_*(\mathcal{O}_V/\mathcal{J}^{n+1})$ é isomorfo ao completamento separado do anel local $\mathcal{O}_{j(\xi)}$ para a topologia $\mathfrak{m}_{j(\xi)}$-pré-ádica.
+  \item[\rm{(iii)}] Suponhamos que $\mathcal{J}$ seja um $\mathcal{O}_V$-módulo invertível (o que implica que
+    \[
+    \mathcal{L}=j^*(\mathcal{J})=
+    \pi_*(\mathcal{J}/\mathcal{J}^2)
+  \]
+    é um $\mathcal{O}_X$-módulo invertível), e que exista um homomorfismo $\varphi:\mathcal{L}\longrightarrow\varprojlim\pi_*(\mathcal{J}/\mathcal{J}^{n+1})$ tal que a composição $\mathcal{L}\xrightarrow{\varphi}\varprojlim\pi_*(\mathcal{J}/\mathcal{J}^{n+1})\xrightarrow{\alpha}\pi_*(\mathcal{J}/\mathcal{J}^2)$ (onde $\alpha$ é o homomorfismo canônico) seja a identidade.
+    Se se puser $\mathcal{S}=\bigoplus_{n\geqslant0}\mathcal{L}^{\otimes n}$, então $\varphi$ induz canonicamente um isomorfismo de $\mathcal{O}_X$-álgebras entre o completamento $\widehat{\mathcal{S}}$ de $\mathcal{S}$ relativamente à sua filtração canônica (sendo esse completamento isomorfo ao produto $\prod_{n\geqslant0}\mathcal{L}^{\otimes n}$) e $\varprojlim\pi_*(\mathcal{O}_V/\mathcal{J}^{n+1})$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Observemos, antes de tudo, que o suporte do $\mathcal{O}_V$-módulo $\mathcal{O}_V/\mathcal{J}^{n+1}$ é $j(X)$, e que o suporte de $\mathcal{J}/\mathcal{J}^{n+1}$ está contido em $j(X)$.
+No caso de (ii), $j(X)$ é um ponto fechado $j(\xi)$ de $V$,
+\oldpage[II]{185}
+e, por definição, $\pi_*(\mathcal{O}_V/\mathcal{J}^{n+1})$ é o talo de $\mathcal{O}_V/\mathcal{J}^{n+1}$ no ponto $j(\xi)$, isto é, pondo $C=\mathcal{O}_{j(\xi)}$ e denotando por $\mathfrak{m}$ o ideal maximal de $C$, o $C$-módulo $C/\mathfrak{m}^{n+1}$;
+a afirmação (ii) é então evidente.
+
+Para demonstrar (i), observemos que a questão é local em $X$;
+pode-se, portanto, restringir ao caso em que $X$ é afim.
+Seja $U$ um aberto afim de $V$;
+então $j(X)\cap U$ é um aberto afim de $j(X)$, de modo que $U_0=\pi(j(X)\cap U)$, que lhe é isomorfo, é um aberto afim de $X$;
+para todo aberto afim $W_0\subset U_0$ de $X$, $W=\pi^{-1}(W_0)\cap U$ é um aberto afim de $V$, pois $X$ é um esquema \sref[I]{I.5.5.10-fr};
+em particular, $U'=U\cap\pi^{-1}(U_0)$ é um aberto afim de $V$, e é claro que $\pi(U')=U_0$ e $j(U_0)=j(X)\cap U$.
+Ora, por definição,
+\[
+  \Gamma(W_0,\pi_*(\mathcal{O}_V/\mathcal{J}^{n+1}))
+  =\Gamma(\pi^{-1}(W_0),\mathcal{O}_V/\mathcal{J}^{n+1})~;
+\]
+mas, como todo ponto de $\pi^{-1}(W_0)$ que não pertence a $j(W_0)$ possui uma vizinhança aberta em $\pi^{-1}(W_0)$ que não intersecta $j(X)$ e na qual $\mathcal{O}_V/\mathcal{J}^{n+1}$ é, portanto, nulo, é claro que as seções de $\mathcal{O}_V/\mathcal{J}^{n+1}$ sobre $\pi^{-1}(W_0)$ e sobre $W$ se correspondem biunivocamente.
+Em outros termos, se $\pi'$ é a restrição de $\pi$ a $U'$, os $(\mathcal{O}_X|U_0)$-módulos
+\[
+  \pi_*(\mathcal{O}_V/\mathcal{J}^{n+1})|U_0
+  \quad\hbox{e}\quad
+  \pi'_*\bigl((\mathcal{O}_V/\mathcal{J}^{n+1})|U'\bigr)
+\]
+são idênticos.
+Como $U'$ e $U_0$ são afins e os $U_0$ recobrem $X$, conclui-se então \sref[I]{I.1.6.3-fr} que $\pi_*(\mathcal{O}_V/\mathcal{J}^{n+1})$ é quase-coerente, e a demonstração é idêntica para $\pi_*(\mathcal{J}/\mathcal{J}^{n+1})$.
+
+Para demonstrar finalmente (iii), observemos que $\mathcal{S}$ é precisamente $\mathbf{S}_{\mathcal{O}_X}(\mathcal{L})$;
+por conseguinte, $\varphi$ induz canonicamente um homomorfismo de $\mathcal{O}_X$-álgebras
+\[
+  \psi:\mathcal{S}\longrightarrow
+  \varprojlim\pi_*(\mathcal{O}_V/\mathcal{J}^{n+1})
+\]
+\sref{II.1.7.4-fr};
+além disso, esse homomorfismo envia $\mathcal{L}^{\otimes n}$ a $\varprojlim_m\pi_*(\mathcal{J}^n/\mathcal{J}^{m+1})$, de modo que é contínuo para as topologias consideradas e, por conseguinte, se prolonga em um homomorfismo
+\[
+  \widehat{\psi}:\widehat{\mathcal{S}}\longrightarrow
+  \varprojlim\pi_*(\mathcal{O}_V/\mathcal{J}^{n+1}).
+\]
+Para ver que se trata efetivamente de um isomorfismo, pode-se, como na demonstração de (i), reduzir ao caso em que $X=\operatorname{Spec}(A)$ e $V=\operatorname{Spec}(B)$ são afins, com $\mathcal{J}=\widetilde{\mathfrak{J}}$, onde $\mathfrak{J}$ é um ideal de $B$;
+a $\pi$ corresponde uma injeção $A\to B$ que identifica $A$ com um subanel de $B$ \emph{complementar} a $\mathfrak{J}$, e $\mathcal{L}$ (resp. $\pi_*(\mathcal{O}_V/\mathcal{J}^{n+1})$) é o $\mathcal{O}_X$-módulo quase-coerente associado ao $A$-módulo $L=\mathfrak{J}/\mathfrak{J}^2$ (resp. $B/\mathfrak{J}^{n+1}$).
+Como $\mathcal{J}$ é um $\mathcal{O}_V$-módulo \emph{invertível}, pode-se ainda supor que $\mathfrak{J}=Bt$, onde $t$ não é divisor de zero em $B$.
+Da relação $B=A\oplus Bt$ deduz-se então que, para todo $n>0$,
+\[
+  B=A\oplus At\oplus At^2\oplus\ldots\oplus At^n\oplus Bt^{n+1}
+\]
+e, portanto, existe um $A$-isomorfismo canônico entre o anel de séries formais $A[[T]]$ e $C=\varprojlim B/\mathfrak{J}^{n+1}$ que envia $T$ a $t$.
+Tem-se também $L=A\bar t$, onde $\bar t$ é a classe de $t$ módulo $Bt^2$, e, por hipótese, o homomorfismo $\varphi$ envia $\bar t$ a um elemento $t'\in C$ congruente a $t$ módulo $Ct^2$.
+Deduz-se então, por indução em $n$, que
+\[
+  A\oplus At'\oplus\ldots\oplus At'{}^n\oplus Ct^{n+1}
+  =A\oplus At\oplus\ldots\oplus At^n\oplus Ct^{n+1}
+\]
+o que prova que o homomorfismo $\widehat{\psi}$ corresponde efetivamente a um isomorfismo entre $\prod_{n\geqslant0}L^{\otimes n}$ e $C$.
+\end{proof}
+
+\begin{lemma}[8.10.2]
+\label{II.8.10.2-fr}
+Sob as hipóteses do Lema~\sref{II.8.10.1-fr}, seja $g:X'\to X$ um morfismo,
+\oldpage[II]{186}
+seja $V'=V\times_X X'$, e sejam $\pi':V'\to X'$ e $g':V'\to V$ as projeções canônicas, de modo que se tem o diagrama comutativo
+\[
+  \xymatrix{
+    V\ar[d]_{\pi} & V'\ar[l]_{g'}\ar[d]^{\pi'}\\
+    X & X'\ar[l]^{g}
+  }
+\]
+
+Então $j'=j\times1_{X'}$ é uma $X'$-seção de $V'$ que é, além disso, uma imersão fechada, e $\mathcal{J}'=g'^*(\mathcal{J})\mathcal{O}_{V'}$ é o ideal quase-coerente de $\mathcal{O}_{V'}$ que define o subpré-esquema fechado de $V'$ associado a $j'$.
+Além disso,
+\[
+  \pi'_*(\mathcal{O}_{V'}/\mathcal{J}'^{n+1})
+  =g^*(\pi_*(\mathcal{O}_V/\mathcal{J}^{n+1})).
+\]
+Por fim, $\mathcal{J}'$ é um $\mathcal{O}_{V'}$-módulo canonicamente isomorfo a $g'^*(\mathcal{J})$ e, em particular, é invertível se $\mathcal{J}$ é um $\mathcal{O}_V$-módulo invertível.
+\end{lemma}
+
+\begin{proof}
+O fato de $j'$ ser uma imersão fechada decorre de \sref[I]{I.4.3.1-fr}, e é uma $X'$-seção de $V'$ pela funtorialidade da mudança de base de pré-esquemas.
+Além disso, se $Z$ (resp. $Z'$) é o subpré-esquema fechado de $V$ (resp. $V'$) associado a $j$ (resp. $j'$), então $Z'=g'{}^{-1}(Z)$ \sref[I]{I.4.3.1-fr}, e a segunda afirmação decorre de \sref[I]{I.4.4.5-fr}.
+Para demonstrar as demais afirmações, vê-se, como em \sref{II.8.10.1-fr}, que se pode reduzir ao caso em que $X$, $V$ e $X'$ (e, portanto, também $V'$) sejam afins;
+conservamos as notações da demonstração de \sref{II.8.10.1-fr} e pomos $X'=\operatorname{Spec}(A')$.
+Então $V'=\operatorname{Spec}(B')$, onde $B'=B\otimes_A A'$, e $\mathcal{J}'=\widetilde{\mathfrak{J}}'$, onde $\mathfrak{J}'=\operatorname{Im}(\mathfrak{J}\otimes_A A')$.
+Portanto,
+\[
+  B'/\mathfrak{J}'^{n+1}=(B/\mathfrak{J}^{n+1})\otimes_A A'~;
+\]
+além disso, como $\mathfrak{J}$ é fator direto (como $A$-módulo) de $B$, $\mathfrak{J}\otimes_A A'$ é fator direto (como $A'$-módulo) de $B'$ e, por conseguinte, se identifica canonicamente com $\mathfrak{J}'$.
+\end{proof}
+
+\begin{corollary}[8.10.3]
+\label{II.8.10.3-fr}
+Suponhamos satisfeitas as hipóteses do Lema~\sref{II.8.10.1-fr}, e suponhamos, além disso, que $\pi$ seja de tipo finito e que $\mathcal{J}$ seja um $\mathcal{O}_V$-módulo invertível.
+Então, para todo $x\in X$, o anel local no ponto $j(x)$ da fibra $\pi^{-1}(x)$ é um anel regular (portanto, íntegro) de dimensão 1, cujo completamento é isomorfo ao anel de séries formais $\boldsymbol{k}(x)[[T]]$ (onde $T$ é uma indeterminada);
+além disso, existe exatamente uma componente irredutível de $\pi^{-1}(x)$ que contém $j(x)$.
+\end{corollary}
+
+\begin{proof}
+Como $\pi^{-1}(x)=V\times_X\operatorname{Spec}(\boldsymbol{k}(x))$, \sref{II.8.10.2-fr} reduz a questão ao caso em que $X$ é o espectro de um corpo $K$.
+Como $\pi$ é de tipo finito \sref[I]{I.6.3.4-fr}[iv], $\mathcal{O}_{j(x)}$ é então um anel local noetheriano e, portanto, separado para a topologia $\mathfrak{m}_{j(x)}$-pré-ádica \sref[0]{0.7.3.5-fr};
+de \sref{II.8.10.1-fr}[ii e iii] segue-se que o completamento desse anel é isomorfo a $K[[T]]$ e, por conseguinte, $\mathcal{O}_{j(x)}$ é regular e de dimensão 1 (\cite[p.~17-01, th.~1]{I-1});
+por fim, como $\mathcal{O}_{j(x)}$ é íntegro, $j(x)$ pertence exatamente a uma das componentes irredutíveis (em número finito) de $V$ \sref[I]{I.5.1.4-fr}.
+\end{proof}
+
+\begin{corollary}[8.10.4]
+\label{II.8.10.4-fr}
+Suponhamos satisfeitas as hipóteses do Lema~\sref{II.8.10.1-fr}, e suponhamos, além disso, que $\mathcal{J}$ seja um $\mathcal{O}_V$-módulo invertível.
+Seja $W=V\setmin j(X)$;
+para todo ideal quase-coerente $\mathcal{K}$ de $\mathcal{O}_X$, ponhamos $\mathcal{K}_V=\pi^*(\mathcal{K})\mathcal{O}_V$ e $\mathcal{K}_W=\mathcal{K}_V|W$.
+Então $\mathcal{K}_V$ é o maior ideal quase-coerente de $\mathcal{O}_V$ cuja restrição a $W$ é $\mathcal{K}_W$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, vê-se, como em \sref{II.8.10.1-fr}, que a questão é local sobre $X$ e sobre $V$;
+podem-se, portanto, conservar as notações da demonstração de \sref{II.8.10.1-fr}, com $\mathfrak{J}=Bt$, onde $t$ não é divisor de zero em $B$.
+Além disso, $W=\operatorname{Spec}(B_t)$ e $\mathcal{K}=\widetilde{\mathfrak{K}}$, onde $\mathfrak{K}$ é um ideal de $A$;
+daí $\pi^*(\mathcal{K})\mathcal{O}_V=(\mathfrak{K}.B)^{\sim}$ \sref[I]{I.1.6.9-fr}, $\mathcal{K}_W=(\mathfrak{K}.B_t)^{\sim}$, e o maior ideal
+\oldpage[II]{187}
+de $B$ cuja imagem canônica em $B_t$ seja $\mathfrak{K}.B_t$ é a imagem inversa de $\mathfrak{K}.B_t$, isto é, o conjunto dos $s\in B$ tais que, para algum inteiro $n>0$, se tenha $t^ns\in\mathfrak{K}.B$.
+É preciso demonstrar que esta última relação implica que $s\in\mathfrak{K}.B$, ou ainda que a imagem canônica de $t$ não é divisor de zero em $B/\mathfrak{K}B=(A/\mathfrak{K})\otimes_A B$, o que decorre de \sref{II.8.10.2-fr} aplicado a $X'=\operatorname{Spec}(A/\mathfrak{K})$.
+\end{proof}
+
+\begin{corollary}[8.10.5]
+\label{II.8.10.5-fr}
+Suponhamos satisfeitas as hipóteses de \sref{II.8.10.3-fr};
+sejam $W=V\setmin j(X)$, $x$ um ponto de $X$, $\mathcal{K}$ um ideal quase-coerente de $\mathcal{O}_X$, e $z$ o ponto genérico da componente irredutível de $\pi^{-1}(x)$ que contém $j(x)$ \sref{II.8.10.3-fr}.
+\begin{enumerate}
+    \item[\rm{(i)}] Seja $g$ uma seção de $\mathcal{O}_V$ sobre $V$ tal que $g|W$ seja uma seção de $\mathcal{K}_W$ sobre $W$ (com as notações de \sref{II.8.10.4-fr}).
+        Então $g$ é uma seção de $\mathcal{K}_V$;
+        se, além disso, $g(z)\neq0$, e se, para todo inteiro $m>0$, se denotar por $g_m^x$ o germe no ponto $x$ da imagem canônica $g_m$ de $g$ em $\Gamma(X,\pi_*(\mathcal{O}_V/\mathcal{J}^{m+1}))$, então existe um inteiro $m>0$ tal que a imagem de $g_m^x$ em
+        \[
+    (\pi_*(\mathcal{O}_V/\mathcal{J}^{m+1}))_x
+    \otimes_{\mathcal{O}_x}\boldsymbol{k}(x)
+  \]
+        seja $\neq0$.
+    \item[\rm{(ii)}] Suponhamos, além disso, satisfeitas as condições de \sref{II.8.10.1-fr}[iii].
+        Então, se existe uma seção $g$ de $\mathcal{K}_V$ sobre $V$ tal que $g(z)\neq0$, existe um inteiro $n\geqslant0$ e uma seção $f$ de $\mathcal{K}.\mathcal{L}^{\otimes n}=
+  \mathcal{K}\otimes\mathcal{L}^{\otimes n}\subset\mathcal{L}^{\otimes n}$ tal que $f(x)\neq0$.
+        Se $g$ é uma seção de $\mathcal{J}$, pode-se tomar $n>0$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\begin{enumerate}
+    \item[\rm{(i)}] Como o ideal de $\mathcal{O}_W$ gerado por $g|W$ está contido em $\mathcal{K}_W$ por hipótese, o ideal de $\mathcal{O}_V$ gerado por $g$ está contido em $\mathcal{K}_V$ por \sref{II.8.10.4-fr}; em outras palavras, $g$ é uma seção de $\mathcal{K}_V$.
+        Para demonstrar a segunda afirmação de (i), pode-se supor novamente que $X$ e $V$ sejam afins e conservar as notações de \sref{II.8.10.1-fr};
+        a fibra $\pi^{-1}(x)$ é então afim, de anel $B'=B\otimes_A \boldsymbol{k}(x)$, e existe em $B'$ um elemento $t'$ que não é divisor de zero e tal que $B'=\boldsymbol{k}(x)\oplus B't'$.
+        Como $j(x)$ é uma especialização de $z$ e $g(z)\neq0$, tem-se necessariamente $g_{j(x)}\neq0$.
+        Mas $\mathcal{O}_{j(x)}$ é um anel local separado \sref{II.8.10.3-fr} e, portanto, se injeta em seu completamento; por conseguinte, a imagem de $g$ nesse completamento não é nula.
+        Ora, esse completamento é isomorfo a $\varprojlim_n(B'/B't'^{n+1})$ \sref{II.8.10.3-fr};
+        se $g'=g\otimes1\in B'$, existe então um inteiro $m$ tal que $g'\notin B't'^{m+1}$, ou ainda, a imagem $g'_m$ de $g'$ em $B'/B't'^{m+1}$ é diferente de zero.
+        Mas, como $g'_m$ é precisamente a imagem de $g_m^x$, nossa afirmação está demonstrada.
+    \item[\rm{(ii)}] Em virtude de \sref{II.8.10.1-fr}[iii], $\pi_*(\mathcal{O}_V/\mathcal{J}^{m+1})$ é isomorfo à soma direta dos $\mathcal{L}^{\otimes k}$ para $0\leqslant k\leqslant m$;
+        denotemos por $f_k$ a seção de $\mathcal{L}^{\otimes k}$ sobre $X$ que é a componente do elemento de $\bigoplus_{k=0}^m\Gamma(X,\mathcal{L}^{\otimes k})$ correspondente a $g_m$ por esse isomorfismo.
+        Escolhendo $m$ como em (i), há, portanto, um índice $k$ tal que $f_k(x)\neq0$, por (i).
+        Para ver que $f_k$ é uma seção de $\mathcal{K}\mathcal{L}^{\otimes k}$, basta considerar, como acima, o caso em que $X$ e $V$ sejam afins, e isso decorre imediatamente do fato de que $g\in\mathfrak{K}.B$ (com as notações de \sref{II.8.10.4-fr}).
+        A última afirmação decorre do fato de que a hipótese $g\in\Gamma(V,\mathcal{J})$ implica que $f_0=0$.
+\end{enumerate}
+\end{proof}
+
+\begin{env}[8.10.6]
+\label{II.8.10.6-fr}
+\emph{Demonstração de} \sref{II.8.9.4-fr}. ---
+A questão é local sobre $Y$ \sref{II.4.6.4-fr};
+como $\varepsilon$ é uma $Y$-seção, pode-se, portanto, substituir $C$ por uma vizinhança aberta afim $U$ de um ponto de $\varepsilon(Y)$ tal que $\varepsilon(Y)\cap U$ seja fechado em $U$.
+Em outras palavras, pode-se supor que $C$ seja afim e que $Y$ seja um subpré-esquema fechado de $C$ (e, portanto, também afim) definido por um feixe quase-coerente
+\oldpage[II]{188}
+$\mathcal{I}$ de ideais de $\mathcal{O}_C$.
+Como $p$ é separado e quase-compacto, $X$ é então um esquema quase-compacto, e fica-se reduzido a demonstrar que $\mathcal{L}$ é \emph{amplo} \sref{II.4.6.4-fr}.
+Em virtude do critério~\sref{II.4.5.2-fr}[\textit{a}], deve-se, portanto, demonstrar o seguinte:
+para todo ideal quase-coerente $\mathcal{K}$ de $\mathcal{O}_X$ e todo ponto $x\in X$ que não pertença ao suporte de $\mathcal{O}_X/\mathcal{K}$, existe um inteiro $n>0$ e uma seção $f$ de $\mathcal{K}\otimes\mathcal{L}^{\otimes n}$ sobre $X$ tal que $f(x)\neq0$.
+
+Para isso, ponhamos
+\[
+  \mathcal{K}_V=\pi^*(\mathcal{K})\mathcal{O}_V
+\]
+e
+\[
+  \mathcal{K}_W=\mathcal{K}_V|W,\qquad\hbox{onde}\qquad W=V\setmin j(X)~;
+\]
+como a restrição de $q$ a $W$ é uma imersão quase-compacta em $C$, segue de \sref[I]{I.9.4.2-fr} que $\mathcal{K}_W$ é a restrição a $W$ de um ideal quase-coerente $\mathcal{K}'_V$ de $\mathcal{O}_V$ da forma
+\[
+  \mathcal{K}'_V=q^*(\mathcal{K}_C)\mathcal{O}_V
+\]
+onde $\mathcal{K}_C$ é um ideal quase-coerente de $\mathcal{O}_C$.
+Além disso, como, por hipótese, $q^{-1}(Y)\subset j(X)$, e como $Y$ é definido pelo ideal $\mathcal{I}$, a restrição a $W$ de $q^*(\mathcal{I})\mathcal{O}_V$ é igual à de $\mathcal{O}_V$; portanto, $\mathcal{K}_W$ é também a restrição a $W$ de $q^*(\mathcal{I}\mathcal{K}_C)\mathcal{O}_V$, e pode-se supor que $\mathcal{K}_C\subset\mathcal{I}$, de onde
+\begin{equation}
+\label{II.8.10.6.1-fr}
+  \mathcal{K}'_V\subset q^*(\mathcal{I})\mathcal{O}_V\subset\mathcal{J}
+\tag{8.10.6.1}
+\end{equation}
+levando em conta \sref[I]{I.4.4.6-fr} e a comutatividade de \sref{II.8.9.4.1-fr}.
+Além disso, deduz-se de \sref{II.8.10.4-fr} que
+\begin{equation}
+\label{II.8.10.6.2-fr}
+  \mathcal{K}'_V\subset\mathcal{K}_V.
+\tag{8.10.6.2}
+\end{equation}
+Assim sendo, segue de \sref{II.8.10.3-fr} que $j(x)$ pertence a uma única componente irredutível de $\pi^{-1}(x)$;
+seja $z$ o ponto genérico dessa componente, e ponhamos $z'=q(z)$.
+Em virtude de \sref{II.8.10.5-fr}, a demonstração estará concluída (levando em conta \sref{II.8.10.6.1-fr} e \sref{II.8.10.6.2-fr}) se demonstrarmos a existência de uma seção $g$ de $\mathcal{K}'_V$ sobre $V$ tal que $g(z)\neq0$.
+Mas, por hipótese, $\mathcal{K}$ tem uma restrição igual à de $\mathcal{O}_X$ em uma vizinhança aberta de $x$;
+por outro lado, segue de \sref{II.8.10.3-fr} que $z\neq j(x)$, e, portanto, $z\in W$, de modo que $(\mathcal{K}_W)_z=\mathcal{O}_{V,z}$ e, por definição, $(\mathcal{K}_C)_{z'}=\mathcal{O}_{C,z'}$.
+Como $C$ é afim, existe, pois, uma seção $g'$ de $\mathcal{K}_C$ sobre $C$ tal que $g'(z')\neq0$; tomando para $g$ a seção de $\mathcal{K}'_V$ que corresponde canonicamente a $g'$, tem-se efetivamente $g(z)\neq0$, o que conclui a demonstração.
+\end{env}
+
+\begin{remark}[8.10.7]
+\label{II.8.10.7-fr}
+Não sabemos se, no enunciado de \sref{II.8.9.4-fr}, a condição~(ii) é ou não supérflua.
+Em todo caso, a conclusão deixa de ser válida se não se supuser a existência de um $Y$-morfismo $\pi:V\to X$ tal que $\pi\circ j=1_X$;
+indiquemos brevemente como se pode, de fato, construir um contraexemplo, cujos detalhes só serão desenvolvidos mais adiante.
+Toma-se $Y=\operatorname{Spec}(k)$, onde $k$ é um corpo, e $C=\operatorname{Spec}(A)$, onde $A=k[T_1,T_2]$, com a $Y$-seção $\varepsilon$ correspondente ao homomorfismo de aumentação $A\to k$.
+Denota-se por $C'$ o esquema obtido de $C$ pela explosão do ponto fechado $a=\varepsilon(Y)$ de $C$;
+se $D$ é a imagem inversa de $a$ em $C'$, considera-se em $D$ um ponto fechado $b$,
+\oldpage[II]{189}
+e denota-se por $V$ o esquema obtido de $C'$ pela explosão de $b$;
+$X$ é o subpré-esquema fechado de $V$ dado pela imagem inversa de $a$ pelo morfismo estrutural $q:V\to C$.
+Mostra-se agora que $X$ é a união de duas componentes irredutíveis, $X_1$ e $X_2$, onde $X_1$ é a imagem inversa de $b$ em $V$.
+É imediato que o ideal $\mathcal{J}$ de $\mathcal{O}_V$ que define $X$ continua sendo invertível, mas pode-se provar que $j^*(\mathcal{J})=\mathcal{L}$ (onde $j$ é a injeção canônica $X\to V$) não é amplo, considerando o «grau» da imagem inversa de $\mathcal{L}$ sobre $X_1$, que seria $>0$ se $\mathcal{L}$ fosse amplo, mas que se pode demonstrar (por um cálculo elementar de interseções) ser igual a 0.
+\end{remark}
+
+\subsection{Unicidade das contrações}
+\label{subsection:II.8.11-fr}
+
+\begin{lemma}[8.11.1]
+\label{II.8.11.1-fr}
+Sejam $U$ e $V$ dois pré-esquemas, e seja $h=(h_0,\lambda):U\to V$ um morfismo sobrejetivo.
+Supõe-se que:
+\begin{enumerate}
+  \item[$1^\circ$] $\lambda:\mathcal{O}_V\to h_*(\mathcal{O}_U)
+  =(h_0)_*(\mathcal{O}_U)$ é um isomorfismo.
+  \item[$2^\circ$] O espaço subjacente a $V$ se identifica com o espaço quociente do espaço subjacente a $U$ pela relação
+  $R:h_0(x)=h_0(y)$
+  \textup{(condição que é sempre satisfeita quando o morfismo $h$ é \emph{aberto} ou \emph{fechado}, ou, \emph{a fortiori}, quando $h$ é \emph{próprio})}.
+\end{enumerate}
+Então, para todo pré-esquema $W$, a aplicação
+\begin{equation}
+\label{II.8.11.1.1-fr}
+  \operatorname{Hom}(V,W)\longrightarrow\operatorname{Hom}(U,W)
+\tag{8.11.1.1}
+\end{equation}
+que a cada morfismo $v=(v_0,\nu)$ de $V$ em $W$ associa o morfismo $u=v\circ h=(u_0,\mu)$, é uma bijeção de $\operatorname{Hom}(V,W)$ sobre o conjunto dos $u$ tais que $u_0$ seja constante em cada fibra $h_0^{-1}(x)$.
+\end{lemma}
+
+\begin{proof}
+É claro que, se $u=v\circ h$, de modo que $u_0=v_0\circ h_0$, então $u_0$ é constante em cada conjunto $h_0^{-1}(x)$.
+Reciprocamente, se $u$ tem essa propriedade, mostraremos que existe um único $v\in\operatorname{Hom}(V,W)$ tal que $u=v\circ h$.
+A existência e a unicidade da aplicação contínua $v_0:V\to W$ tal que $u_0=v_0\circ h_0$ decorrem das hipóteses, pois $h_0$ se identifica com a aplicação canônica de $U$ sobre $U/R$.
+Pode-se também, substituindo $V$ por um pré-esquema isomorfo se necessário, supor que $\lambda$ é a identidade;
+por hipótese, $\mu$ é então um homomorfismo
+\[
+  \mu:\mathcal{O}_W\longrightarrow(u_0)_*(\mathcal{O}_U)
+  =(v_0)_*((h_0)_*(\mathcal{O}_U))
+\]
+tal que o homomorfismo correspondente $\mu^\sharp:u_0^*(\mathcal{O}_W)\to\mathcal{O}_U$ é \emph{local} em cada talo.
+Como $(v_0)_*((h_0)_*(\mathcal{O}_U))=(v_0)_*(\mathcal{O}_V)$, tem-se necessariamente $\nu=\mu$, e tudo se reduz a demonstrar que o homomorfismo correspondente $\nu^\sharp:v_0^*(\mathcal{O}_W)\to\mathcal{O}_V$ é local em cada talo.
+Ora, todo $y\in V$ é da forma $h_0(x)$ para algum $x\in U$;
+ponhamos $z=v_0(y)=u_0(x)$.
+Então, por \sref[0]{0.3.5.5-fr}, o homomorfismo $\mu_x^\sharp$ se fatora como
+\[
+  \mu_x^\sharp:\mathcal{O}_z
+  \xrightarrow{\nu_y^\sharp}\mathcal{O}_y
+  \xrightarrow{\lambda_x^\sharp}\mathcal{O}_x.
+\]
+Por hipótese, $\lambda_x^\sharp$ e $\mu_x^\sharp$ são homomorfismos locais;
+portanto, $\lambda_x^\sharp$ transforma todo elemento invertível de $\mathcal{O}_y$ em um elemento invertível de $\mathcal{O}_x$;
+se $\nu_y^\sharp$ transformasse um elemento não invertível de $\mathcal{O}_z$ em um elemento invertível de $\mathcal{O}_y$, então $\mu_x^\sharp$ transformaria esse elemento de $\mathcal{O}_z$ em um elemento invertível de $\mathcal{O}_x$, contradizendo a hipótese, de onde resulta o lema.
+\end{proof}
+
+\begin{corollary}[8.11.2]
+\label{II.8.11.2-fr}
+Sejam $U$ um pré-esquema íntegro e $V$ um pré-esquema normal;
+então todo morfismo $h:U\to V$ que seja universalmente fechado, birracional e radicial é um isomorfismo.
+\end{corollary}
+
+\begin{proof}
+Se $h=(h_0,\lambda)$, segue das hipóteses que $h_0$ é injetiva e fechada, e que $h_0(U)$
+\oldpage[II]{190}
+é densa em $V$, de modo que $h_0$ é um \emph{homeomorfismo} de $U$ sobre $V$.
+Para demonstrar o corolário, bastará provar que $\lambda:\mathcal{O}_V\to(h_0)_*(\mathcal{O}_U)$ é um isomorfismo: poder-se-á então aplicar \sref{II.8.11.1-fr}, que provará que a aplicação \sref{II.8.11.1.1-fr} é bijetiva (pois cada uma das fibras $h_0^{-1}(x)$ se reduz a um único ponto);
+portanto, $h$ será um isomorfismo.
+Como a questão é evidentemente local sobre $V$, pode-se supor que $V=\operatorname{Spec}(A)$ é afim, de anel íntegro e integralmente fechado \sref{II.8.8.6.1-fr};
+$h$ corresponde então \sref[I]{I.2.2.4-fr} a um homomorfismo $\varphi:A\to\Gamma(U,\mathcal{O}_U)$, e tudo se reduz a provar que $\varphi$ é um isomorfismo.
+Ora, se $K$ é o corpo de frações de $A$, então $\Gamma(U,\mathcal{O}_U)$ tem, por hipótese, $K$ como corpo de frações, e $A$ é um subanel de $\Gamma(U,\mathcal{O}_U)$, sendo $\varphi$ a injeção canônica \sref[I]{I.8.2.7-fr}.
+Como o morfismo $h$ satisfaz as hipóteses de \sref{II.7.3.11-fr}, $\Gamma(U,\mathcal{O}_U)$ é um subanel do fecho integral de $A$ em $K$ e, portanto, é idêntico a $A$ por hipótese.
+\end{proof}
+
+\begin{remark}[8.11.3]
+\label{II.8.11.3-fr}
+Ver-se-á no Capítulo~III \sref[III]{III.4.4.11-fr} que, quando $V$ é um pré-esquema \emph{localmente noetheriano}, todo morfismo $h:U\to V$ que seja próprio e quase-finito (em particular, todo morfismo que satisfaça as hipóteses de \sref{II.8.11.2-fr}) é necessariamente \emph{finito}.
+A conclusão de \sref{II.8.11.2-fr} decorre então, nesse caso, de \sref{II.6.1.15-fr}.
+\end{remark}
+
+\begin{env}[8.11.4]
+\label{II.8.11.4-fr}
+Veremos agora que, no critério de Grauert \sref{II.8.9.1-fr}, pode-se frequentemente afirmar que o pré-esquema $C$ e a «contração» $q$ estão determinados de maneira \emph{essencialmente única}.
+\end{env}
+
+\begin{lemma}[8.11.5]
+\label{II.8.11.5-fr}
+Sejam $Y$ um pré-esquema, $p:X\to Y$ um morfismo próprio, $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível amplo relativamente a $p$, $C$ um $Y$-pré-esquema, $\varepsilon:Y\to C$ uma $Y$-seção e $q:V=\mathbf{V}(\mathcal{L})\to C$ um $Y$-morfismo, tais que o diagrama de \sref{II.8.9.1.1-fr} seja comutativo.
+Supõe-se, além disso, que, se $p=(p_0,\theta)$, então $\theta:\mathcal{O}_Y\to p_*(\mathcal{O}_X)$ seja um isomorfismo.
+Sejam $\mathcal{S}'=\bigoplus_{n\geqslant0}p_*(\mathcal{L}^{\otimes n})$ e $C'=\operatorname{Spec}(\mathcal{S}')$, e seja $q':\mathbf{V}(\mathcal{L})\to C'$ o $Y$-morfismo canônico \sref{II.8.8.5-fr}.
+Então existe um único $Y$-morfismo $u:C'\to C$ tal que $q=u\circ q'$.
+\end{lemma}
+
+\begin{proof}
+A hipótese sobre $\theta$ implica, em particular, que $p$ é sobrejetivo;
+como, em virtude de \sref{II.8.8.4-fr}, a restrição de $q'$ a $\mathbf{V}(\mathcal{L})\setmin j(X)$ é um \emph{isomorfismo} sobre $C'\setmin\varepsilon'(Y)$ (onde $\varepsilon'$ é a seção vértice de $C'$), segue de \sref{II.8.8.4-fr} que $q'$ é \emph{próprio} e \emph{sobrejetivo};
+além disso, em virtude de \sref{II.8.8.6-fr}, se se puser $q'=(q'_0,\tau)$, então $\tau:\mathcal{O}_{C'}\to q'_*(\mathcal{O}_V)$ é um isomorfismo.
+Está-se, portanto, nas condições de aplicação de \sref{II.8.11.1-fr}, e o lema estará demonstrado se se provar que $q$ é constante em toda fibra $q'{}^{-1}(z')$, onde $z'\in C'$.
+Ora, essa condição é trivialmente satisfeita para $z'\notin\varepsilon'(Y)$.
+Se $z'\in\varepsilon'(Y)$, existe um único $y\in Y$ tal que $z'=\varepsilon'(y)$ e, em virtude da comutatividade de \sref{II.8.8.5.2-fr} e do fato de que $q'$ envia $\mathbf{V}(\mathcal{L})\setmin j(X)$ em $C'\setmin\varepsilon'(Y)$, tem-se $q'{}^{-1}(z')=j(p^{-1}(y))$;
+a comutatividade do diagrama de \sref{II.8.9.1.1-fr} demonstra então nossa afirmação.
+\end{proof}
+
+\begin{corollary}[8.11.6]
+\label{II.8.11.6-fr}
+Sob as hipóteses de \sref{II.8.11.5-fr}, suponhamos, além disso, que $q$ seja próprio e que a restrição de $q$ a $\mathbf{V}(\mathcal{L})\setmin j(X)$ seja um isomorfismo sobre $C\setmin\varepsilon(Y)$.
+Então o morfismo $u$ é universalmente fechado, sobrejetivo e radicial, e sua restrição a $C'\setmin\varepsilon'(Y)$ é um isomorfismo sobre $C\setmin\varepsilon(Y)$.
+\end{corollary}
+
+\begin{proof}
+Como $q'$ é um isomorfismo de $\mathbf{V}(\mathcal{L})\setmin j(X)$ sobre $C'\setmin\varepsilon'(Y)$ \sref{II.8.8.4-fr}, a última afirmação decorre imediatamente de $q=u\circ q'$.
+Além disso, a comutatividade dos diagramas
+\oldpage[II]{191}
+\sref{II.8.8.5.2-fr} e \sref{II.8.9.1.1-fr} mostra que a restrição de $u$ ao subpré-esquema fechado $\varepsilon'(Y)$ de $C'$ é um isomorfismo sobre o subpré-esquema fechado $\varepsilon(Y)$ de $C$, de onde resulta imediatamente que, para todo $z'\in\varepsilon'(Y)$, se $z=u(z')$, então $u$ define um isomorfismo de $\boldsymbol{k}(z)$ sobre $\boldsymbol{k}(z')$.
+Estas observações provam que $u$ é bijetivo e radicial;
+além disso, se $\psi$ e $\psi'$ são os morfismos estruturais $C\to Y$, $C'\to Y$, então $\psi'=\psi\circ u$ e, como $\psi'$ é separado \sref{II.1.2.4-fr}, o mesmo vale para $u$ \sref[I]{I.5.5.1-fr}[v].
+Viu-se, por outro lado, na demonstração do lema \sref{II.8.11.5-fr}, que $q'$ é sobrejetivo;
+como $q=u\circ q'$ é próprio, conclui-se finalmente de \sref{II.5.4.3-fr} e \sref{II.5.4.9-fr} que $u$ é universalmente fechado.
+\end{proof}
+
+\begin{proposition}[8.11.7]
+\label{II.8.11.7-fr}
+Sejam $Y$ um pré-esquema, $X$ um pré-esquema \textup{íntegro}, $p:X\to Y$ um morfismo próprio, $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível amplo relativamente a $p$, $C$ um $Y$-pré-esquema \textup{normal}, $\varepsilon:Y\to C$ uma $Y$-seção e $q:V=\mathbf{V}(\mathcal{L})\to C$ um $Y$-morfismo, tais que o diagrama de \sref{II.8.9.1.1-fr} seja comutativo.
+Supõe-se também que $q$ seja próprio e que a restrição de $q$ a $V-j(X)$ seja um isomorfismo sobre $C-\varepsilon(Y)$.
+Supõe-se, além disso, que, se $p=(p_0,\theta)$, então $\theta:\mathcal{O}_Y\to p_*(\mathcal{O}_X)$ seja um isomorfismo.
+Sejam $\mathcal{S}'=\bigoplus_{n\geqslant0}p_*(\mathcal{L}^{\otimes n})$ e $C'=\operatorname{Spec}(\mathcal{S}')$, e seja $q':\mathbf{V}(\mathcal{L})\to C'$ o $Y$-morfismo canônico \sref{II.8.8.5-fr}.
+Então o único $Y$-morfismo $u:C'\to C$ tal que $q=u\circ q'$ é um \textup{isomorfismo}.
+\end{proposition}
+
+\begin{proof}
+Decorre de \sref{II.8.8.6-fr} que $C'$ é íntegro;
+como $u$ é um homeomorfismo dos espaços subjacentes $C'\to C$ (pois $u$ é bijetivo e fechado por \sref{II.8.11.6-fr}), $C$ é irredutível, portanto íntegro, e, visto que a restrição de $u$ a um aberto não vazio de $C'$ é um isomorfismo sobre um aberto de $C$, $u$ é birracional.
+Como $C$ é, por hipótese, normal, basta aplicar \sref{II.8.11.2-fr} para obter a conclusão.
+\end{proof}
+
+\begin{remark}[8.11.8]
+\label{II.8.11.8-fr}
+\begin{enumerate}
+  \item[\rm{(i)}] Observemos que a hipótese de que $C$ é normal implica que o mesmo vale para $X$.
+  Com efeito, $C'=\operatorname{Spec}(\mathcal{S}')$ é então normal, por ser isomorfo a $C$, e íntegro em virtude de \sref{II.8.8.6-fr};
+  conclui-se daí que $\operatorname{Proj}(\mathcal{S}')$ é \emph{normal}.
+  Com efeito, a questão é local sobre $Y$;
+  se $Y$ é afim, $\mathcal{S}'=\widetilde{S}'$, o anel $S'=\Gamma(C',\mathcal{O}_{C'})$ é íntegro e integralmente fechado \sref{II.8.8.6.1-fr}; portanto, para todo elemento homogêneo $f\in S'_+$, o anel graduado $S'_f$ é íntegro e integralmente fechado \cite[t.~I, p.~257 e 261]{I-13}, e, por conseguinte, o mesmo vale para o anel $S'_{(f)}$ de seus termos de grau zero, pois a interseção de $S'_f$ com o corpo de frações de $S'_{(f)}$ é igual a $S'_{(f)}$;
+  isto prova nossa afirmação \sref{II.6.3.4-fr}.
+  Por fim, como $X$ é isomorfo a um subpré-esquema aberto de $\operatorname{Proj}(\mathcal{S}')$ \sref{II.8.8.1-fr}, $X$ é de fato normal.
+  Pode-se, portanto, exprimir a proposição \sref{II.8.11.7-fr} da seguinte forma:
+  \emph{Se $X$ é íntegro e normal, $p=(p_0,\theta):X\to Y$ é um morfismo próprio tal que $\theta:\mathcal{O}_Y\to p_*(\mathcal{O}_X)$ seja um isomorfismo, então, para todo $\mathcal{O}_X$-módulo $p$-amplo $\mathcal{L}$, existe uma única maneira de contrair a seção nula de $V=\mathbf{V}(\mathcal{L})$ de modo a obter um $Y$-esquema normal $C$ e um $Y$-morfismo próprio $q:V\to C$.}
+  \item[\rm{(ii)}] Quando $p$ é próprio, a hipótese $p_*(\mathcal{O}_X)=\mathcal{O}_Y$ pode ser considerada uma hipótese auxiliar, que não constitui uma verdadeira restrição à generalidade do resultado.
+  Com efeito, se ela não for verificada, basta substituir $Y$ pelo $Y$-esquema $Y'=\operatorname{Spec}(p_*(\mathcal{O}_X))$ e considerar $X$ como um $Y'$-esquema.
+  Voltaremos a este método geral no Capítulo~III, \S~4.
+\end{enumerate}
+\end{remark}
+
+\subsection{Feixes quase-coerentes sobre os cones projetantes}
+\label{subsection:II.8.12-fr}
+
+\begin{env}[8.12.1]
+\label{II.8.12.1-fr}
+Retomemos as hipóteses e notações de \sref{II.8.3.1-fr}.
+Seja $\mathcal{M}$ um \emph{$\mathcal{S}$-módulo graduado quase-coerente}; para evitar qualquer confusão, designaremos por $\widetilde{\mathcal{M}}$ o $\mathcal{O}_C$-módulo
+\oldpage[II]{192}
+quase-coerente associado a $\mathcal{M}$ \sref{II.1.4.3-fr}, quando $\mathcal{M}$ é considerado como um $\mathcal{S}$-módulo \emph{não graduado}, e por $\mathcal{P}\mathit{roj}_0(\mathcal{M})$ o $\mathcal{O}_X$-módulo quase-coerente associado a $\mathcal{M}$, sendo $\mathcal{M}$ desta vez considerado como um $\mathcal{S}$-módulo graduado (em outras palavras, o $\mathcal{O}_X$-módulo denotado por $\widetilde{\mathcal{M}}$ em \sref{II.3.2.2-fr}).
+Poremos, além disso,
+\begin{equation}
+\label{II.8.12.1.1-fr}
+  \mathcal{M}_X=\mathcal{P}\mathit{roj}(\mathcal{M})
+  =\bigoplus_{n\in\mathbf{Z}}\mathcal{P}\mathit{roj}_0(\mathcal{M}(n))~;
+\tag{8.12.1.1}
+\end{equation}
+estando a $\mathcal{O}_X$-álgebra graduada quase-coerente $\mathcal{S}_X$ definida por \sref{II.8.6.1.1-fr}, $\mathcal{P}\mathit{roj}(\mathcal{M})$ é munido de uma estrutura de \emph{$\mathcal{S}_X$-módulo graduado (quase-coerente)}, por meio dos homomorfismos canônicos \sref{II.3.2.6.1-fr}
+\begin{equation}
+\label{II.8.12.1.2-fr}
+  \mathcal{O}_X(m)\otimes_{\mathcal{O}_X}
+  \mathcal{P}\mathit{roj}_0(\mathcal{M}(n))
+  \to \mathcal{P}\mathit{roj}_0(\mathcal{S}(m)\otimes_{\mathcal{S}}\mathcal{M}(n))
+  \to \mathcal{P}\mathit{roj}_0(\mathcal{M}(m+n))
+\tag{8.12.1.2}
+\end{equation}
+sendo a verificação dos axiomas de módulo feita com o auxílio do diagrama comutativo de \sref{II.2.5.11.4-fr}.
+
+Se $Y=\operatorname{Spec}(A)$ é afim, $\mathcal{S}=\widetilde{S}$ e $\mathcal{M}=\widetilde{M}$, onde $S$ é uma $A$-álgebra graduada e $M$ um $S$-módulo graduado, então, para todo elemento homogêneo $f\in S_+$, tem-se
+\begin{equation}
+\label{II.8.12.1.3-fr}
+  \Gamma(X_f,\mathcal{P}\mathit{roj}(\widetilde{M}))=M_f
+\tag{8.12.1.3}
+\end{equation}
+em virtude das definições e de \sref{II.8.2.9.1-fr}.
+
+Consideremos agora o $\widehat{\mathcal{S}}$-módulo graduado quase-coerente
+\begin{equation}
+\label{II.8.12.1.4-fr}
+  \widehat{\mathcal{M}}
+  =\mathcal{M}\otimes_{\mathcal{S}}\widehat{\mathcal{S}}
+\tag{8.12.1.4}
+\end{equation}
+($\widehat{\mathcal{S}}$ sendo definido por \sref{II.8.3.1.1-fr}); dele se deduz um $\mathcal{O}_{\widehat{C}}$-módulo graduado quase-coerente $\mathcal{P}\mathit{roj}_0(\widehat{\mathcal{M}})$, que denotaremos também por
+\begin{equation}
+\label{II.8.12.1.5-fr}
+  \mathcal{M}^{\square}=\mathcal{P}\mathit{roj}_0(\widehat{\mathcal{M}}).
+\tag{8.12.1.5}
+\end{equation}
+É claro \sref{II.3.2.4-fr} que $\mathcal{M}^{\square}$ é um funtor aditivo \emph{exato} em $\mathcal{M}$, que comuta com as somas diretas e com os limites indutivos.
+\end{env}
+
+\begin{proposition}[8.12.2]
+\label{II.8.12.2-fr}
+Com as notações de \sref{II.8.3.2-fr}, têm-se isomorfismos canônicos funtoriais
+\begin{equation}
+\label{II.8.12.2.1-fr}
+  i^*(\mathcal{M}^{\square})\xrightarrow{\sim}\widetilde{\mathcal{M}},
+  \qquad
+  j^*(\mathcal{M}^{\square})\xrightarrow{\sim}
+  \mathcal{P}\mathit{roj}_0(\mathcal{M}).
+\tag{8.12.2.1}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Com efeito, $i^*(\mathcal{M}^{\square})$ se identifica canonicamente com $\left(\widehat{\mathcal{M}}/(\mathbf{z}-1)\widehat{\mathcal{M}}\right)^{\sim}$ sobre $\operatorname{Spec}(\widehat{\mathcal{S}}/(\mathbf{z}-1)\widehat{\mathcal{S}})$ em virtude de \sref{II.3.2.3-fr};
+o primeiro dos isomorfismos canônicos de \sref{II.8.12.2.1-fr} deduz-se então imediatamente \sref{II.1.4.1-fr} do isomorfismo canônico $\widehat{\mathcal{M}}/(\mathbf{z}-1)\widehat{\mathcal{M}}
+\xrightarrow{\sim}\mathcal{M}$.
+Por outro lado, a imersão canônica $j:X\to\widehat{C}$ corresponde ao homomorfismo canônico $\widehat{\mathcal{S}}\to\mathcal{S}$ de núcleo $\mathbf{z}\widehat{\mathcal{S}}$ \sref{II.8.3.2-fr};
+o segundo homomorfismo de \sref{II.8.12.2.1-fr} é o caso particular do homomorfismo canônico de \sref{II.3.5.2-fr}[ii], pelo fato de que se tem aqui $\widehat{\mathcal{M}}\otimes_{\widehat{\mathcal{S}}}\mathcal{S}
+=\mathcal{M}$;
+para verificar que se trata de um isomorfismo, pode-se limitar ao caso em que $Y=\operatorname{Spec}(A)$ é afim, $\mathcal{S}=\widetilde{S}$ e $\mathcal{M}=\widetilde{M}$;
+reportando-se a \sref{II.2.8.8-fr}, a verificação de que, para todo $f$ homogêneo em $S_+$, o homomorfismo precedente, restrito a $X_f$, se reduz a um isomorfismo é então imediata.
+\end{proof}
+\oldpage[II]{193}
+
+Por abuso de linguagem, diz-se ainda, em razão da existência do primeiro isomorfismo de \sref{II.8.12.2.1-fr}, que $\mathcal{M}^{\square}$ é o \emph{fecho projetivo} do $\mathcal{O}_C$-módulo $\widetilde{\mathcal{M}}$ (ficando subentendido que, no dado do $\mathcal{O}_C$-módulo $\widetilde{\mathcal{M}}$, figura a graduação do $\mathcal{S}$-módulo $\mathcal{M}$).
+
+\begin{env}[8.12.3]
+\label{II.8.12.3-fr}
+Com as notações de \sref{II.8.3.5-fr}, tem-se um homomorfismo canônico funtorial
+\begin{equation}
+\label{II.8.12.3.1-fr}
+  p^*(\mathcal{P}\mathit{roj}_0(\mathcal{M}))
+  \to\mathcal{M}^{\square}|\widehat{E}.
+\tag{8.12.3.1}
+\end{equation}
+Com efeito, trata-se de um caso particular do homomorfismo $\upsilon^{\sharp}$ definido de maneira geral em \sref{II.3.5.6-fr}.
+Se $Y=\operatorname{Spec}(A)$ é afim, $\mathcal{S}=\widetilde{S}$ e $\mathcal{M}=\widetilde{M}$, vê-se, reportando-se a \sref{II.2.8.8-fr}, que a restrição de \sref{II.8.12.3.1-fr} a $p^{-1}(X_f)=\widehat{C}_f$ (para um $f$ homogêneo em $S_+$) corresponde ao homomorfismo canônico
+\begin{equation}
+\label{II.8.12.3.2-fr}
+  M_{(f)}\otimes_{S_{(f)}}S_f^{\leq}\to M_f^{\leq}
+\tag{8.12.3.2}
+\end{equation}
+levando em conta \sref{II.8.2.3.2-fr} e \sref{II.8.2.5.2-fr}.
+\end{env}
+
+\begin{env}[8.12.4]
+\label{II.8.12.4-fr}
+Coloquemo-nos nas condições de \sref{II.8.5.1-fr}, cujas hipóteses e notações conservamos.
+Decorre de \sref{II.1.5.6-fr} que, para todo $\mathcal{S}$-módulo graduado quase-coerente $\mathcal{M}$, tem-se, por um lado, um isomorfismo canônico
+\begin{equation}
+\label{II.8.12.4.1-fr}
+  \Phi^*(\widetilde{\mathcal{M}})
+  \xrightarrow{\sim}
+  \left(q^*(\mathcal{M})\otimes_{q^*(\mathcal{S})}\mathcal{S}'\right)^{\sim}
+\tag{8.12.4.1}
+\end{equation}
+de $\mathcal{O}_{C'}$-módulos;
+e, por outro lado, \sref{II.3.5.6-fr} acarreta a existência de um $\operatorname{Proj}(\varphi)$-morfismo canônico
+\begin{equation}
+\label{II.8.12.4.2-fr}
+  \mathcal{P}\mathit{roj}_0\mathcal{M}\to
+  \left(\mathcal{P}\mathit{roj}_0
+  (q^*(\mathcal{M})\otimes_{q^*(\mathcal{S})}\mathcal{S}')\right)
+  |G(\varphi)
+\tag{8.12.4.2}
+\end{equation}
+e também de um $\widehat{\Phi}$-morfismo canônico
+\begin{equation}
+\label{II.8.12.4.3-fr}
+  \mathcal{P}\mathit{roj}_0\widehat{\mathcal{M}}\to
+  \left(\mathcal{P}\mathit{roj}_0
+  (q^*(\widehat{\mathcal{M}})
+  \otimes_{q^*(\widehat{\mathcal{S}})}\widehat{\mathcal{S}}')\right)
+  |G(\widehat{\varphi}).
+\tag{8.12.4.3}
+\end{equation}
+\end{env}
+
+\begin{env}[8.12.5]
+\label{II.8.12.5-fr}
+Consideremos agora a situação de \sref{II.8.6.1-fr}, com as mesmas notações;
+toma-se, portanto, no que precede, $Y'=X$, sendo o morfismo $q:X\to Y$ o morfismo estrutural, e $\varphi$ o $q$-morfismo canônico \sref{II.8.6.1.2-fr}.
+Tem-se então um isomorfismo canônico
+\begin{equation}
+\label{II.8.12.5.1-fr}
+  q^*(\mathcal{M})\otimes_{q^*(\mathcal{S})}\mathcal{S}_X^{\geq}
+  \xrightarrow{\sim}\mathcal{M}_X^{\geq}
+\tag{8.12.5.1}
+\end{equation}
+pondo $\mathcal{M}_X^{\geq}=\bigoplus_{n\geq0}\mathcal{P}\mathit{roj}_0(\mathcal{M}(n))$.
+Pode-se, com efeito, limitar ao caso em que $Y=\operatorname{Spec}(A)$ é afim, $\mathcal{S}=\widetilde{S}$ e $\mathcal{M}=\widetilde{M}$, e definir o isomorfismo de \sref{II.8.12.5.1-fr} em cada um dos abertos afins $X_f$ ($f$ homogêneo em $S_+$), verificando a compatibilidade com a passagem a um múltiplo homogêneo de $f$.
+Ora, a restrição a $X_f$ do primeiro membro de \sref{II.8.12.5.1-fr} é $\widetilde{M}'=
+\left((M\otimes_A S_{(f)})
+\otimes_{S\otimes_A S_{(f)}}S_f^{\geq}\right)^{\sim}$ por \sref{II.8.6.2.1-fr};
+como se tem um isomorfismo canônico de $M\otimes_A S_{(f)}$ sobre $M\otimes_S(S\otimes_A S_{(f)})$, deduz-se um isomorfismo de $\widetilde{M}'$ sobre $\left(M\otimes_S S_f^{\geq}\right)^{\sim}$, e este último é canonicamente isomorfo, por \sref{II.8.2.9.1-fr}, à restrição a $X_f$ do segundo membro de \sref{II.8.12.5.1-fr}, e satisfaz às condições de compatibilidade requeridas.
+\oldpage[II]{194}
+
+Substituindo $\mathcal{M}$ por $\widehat{\mathcal{M}}$, $\mathcal{S}$ por $\widehat{\mathcal{S}}$ e $\mathcal{S}_X$ por $(\mathcal{S}_X^{\geq})^{\widehat{\,}}$ no raciocínio precedente, tem-se igualmente um isomorfismo canônico
+\begin{equation}
+\label{II.8.12.5.2-fr}
+  q^*(\widehat{\mathcal{M}})
+  \otimes_{q^*(\widehat{\mathcal{S}})}(\mathcal{S}_X^{\geq})^{\widehat{\,}}
+  \xrightarrow{\sim}(\mathcal{M}_X^{\geq})^{\widehat{\,}}.
+\tag{8.12.5.2}
+\end{equation}
+Se se lembrar \sref{II.8.6.2-fr} que o morfismo estrutural $u:\operatorname{Proj}(\mathcal{S}_X^{\geq})\to X$ é um isomorfismo, deduz-se primeiramente do que precede que se tem um $u$-isomorfismo canônico
+\begin{equation}
+\label{II.8.12.5.3-fr}
+  \mathcal{P}\mathit{roj}_0\mathcal{M}
+  \xrightarrow{\sim}\mathcal{P}\mathit{roj}_0(\mathcal{M}_X^{\geq})
+\tag{8.12.5.3}
+\end{equation}
+como caso particular de \sref{II.8.12.4.2-fr}.
+Constata-se, com efeito, com as notações da demonstração de \sref{II.8.6.2-fr}, que isso equivale a ver que o homomorfismo canônico $M_{(f)}\otimes_{S_{(f)}}(S_f^{\geq})^{(d)}\to(M_f^{\geq})^{(d)}$ é um isomorfismo quando $f\in S_d$, o que é imediato.
+
+Em segundo lugar, o isomorfismo de \sref{II.8.12.5.2-fr} permite, aplicando desta vez \sref{II.8.12.4.3-fr} ao morfismo canônico $r=\operatorname{Proj}(\widehat{\alpha}):\widehat{C}_X\to
+\widehat{C}$, obter um $r$-morfismo canônico
+\begin{equation}
+\label{II.8.12.5.4-fr}
+  \mathcal{M}^{\square}\to(\mathcal{M}_X^{\geq})^{\square}.
+\tag{8.12.5.4}
+\end{equation}
+Lembremos agora \sref{II.8.6.2-fr} que as restrições de $r$ aos cones sem vértice $\widehat{E}_X$ e $E_X$ são \emph{isomorfismos} sobre $\widehat{E}$ e $E$, respectivamente.
+Além disso:
+\end{env}
+
+\begin{proposition}[8.12.6]
+\label{II.8.12.6-fr}
+As restrições a $\widehat{E}_X$ e a $E_X$ do $r$-morfismo canônico de \sref{II.8.12.5.4-fr} são isomorfismos
+\begin{equation}
+\label{II.8.12.6.1-fr}
+  \mathcal{M}^{\square}|\widehat{E}
+  \xrightarrow{\sim}(\mathcal{M}_X^{\geq})^{\square}|\widehat{E}_X
+\tag{8.12.6.1}
+\end{equation}
+\begin{equation}
+\label{II.8.12.6.2-fr}
+  \mathcal{M}^{\sim}|E
+  \xrightarrow{\sim}(\mathcal{M}_X^{\geq})^{\sim}|E_X.
+\tag{8.12.6.2}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Fica-se reduzido ao caso em que $Y$ é afim, como na demonstração de \sref{II.8.6.2-fr}, com as notações dessa demonstração;
+reportando-se às definições \sref{II.2.8.8-fr}, deve-se mostrar que o homomorfismo canônico
+\[
+  \widehat{M}_{(f)}\otimes_{\widehat{S}_{(f)}}
+  (S_f^{\geq})_{(f/1)}^{\widehat{\,}}
+  \to(M\otimes_S S_f^{\geq})_{(f/1)}^{\widehat{\,}}
+\]
+é um isomorfismo;
+mas, em virtude de \sref{II.8.2.3.2-fr} e \sref{II.8.2.5.2-fr}, o primeiro membro se identifica canonicamente com $M_f^{\leq}\otimes_{S_f^{\leq}}(S_f^{\geq})_{f/1}^{\leq}$, portanto com $M_f^{\leq}$ em virtude de \sref{II.8.2.7.2-fr}, e o segundo com $(M_f^{\geq})_{f/1}^{\leq}$, portanto também com $M_f^{\leq}$ em virtude de \sref{II.8.2.9.2-fr}, de onde a conclusão no que diz respeito a \sref{II.8.12.6.1-fr};
+a fórmula \sref{II.8.12.6.2-fr} decorre então de \sref{II.8.12.6.1-fr} e de \sref{II.8.12.2.1-fr}.
+\end{proof}
+
+\begin{corollary}[8.12.7]
+\label{II.8.12.7-fr}
+Com as identificações de \sref{II.8.6.3-fr}, a restrição de $(\mathcal{M}_X^{\geq})^{\square}$ a $\widehat{E}_X$ se identifica com $(\mathcal{M}_X^{\leq})^{\sim}$, e a restrição de $(\mathcal{M}_X^{\geq})^{\square}$ a $E_X$ se identifica com $\widetilde{\mathcal{M}}_X$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, fica-se reduzido ao caso afim, e isso decorre da identificação de $(M_f^{\geq})_{f/1}^{\leq}$ com $M_f^{\leq}$ e de $(M_f^{\geq})_{f/1}$ com $M_f$ \sref{II.8.2.9.2-fr}.
+\end{proof}
+
+\begin{proposition}[8.12.8]
+\label{II.8.12.8-fr}
+Sob as hipóteses de \sref{II.8.6.4-fr}, o homomorfismo canônico de \sref{II.8.12.3.1-fr} é um isomorfismo.
+\end{proposition}
+
+\begin{proof}
+Levando em conta o fato de que $\operatorname{Proj}(\mathcal{S}_X^{\geq})\to X$ é um isomorfismo \sref{II.8.6.2-fr}, e os
+\oldpage[II]{195}
+isomorfismos de \sref{II.8.12.5.3-fr} e \sref{II.8.12.6.1-fr}, fica-se reduzido a demonstrar a proposição correspondente para o homomorfismo canônico $p_X^*(\mathcal{P}\mathit{roj}_0(\mathcal{M}_X^{\geq}))
+\to(\mathcal{M}_X^{\geq})^{\square}|\widehat{E}_X$; em outras palavras, fica-se reduzido ao caso em que $\mathcal{S}_1$ é um $\mathcal{O}_Y$-módulo invertível e em que $\mathcal{S}$ é gerada por $\mathcal{S}_1$.
+Com as notações de \sref{II.8.12.3-fr}, tem-se então, para um $f\in S_1$, $S_f^{\leq}=S_{(f)}[1/f]$, e o homomorfismo canônico $M_{(f)}\otimes_{S_{(f)}}S_f^{\leq}\to M_f^{\leq}$ é um isomorfismo pela definição de $M_f^{\leq}$.
+\end{proof}
+
+\begin{env}[8.12.9]
+\label{II.8.12.9-fr}
+Consideremos agora os $\mathcal{S}$-módulos quase-coerentes
+\[
+  \mathcal{M}_{[n]}=\bigoplus_{m\geqslant n}\mathcal{M}_m
+\]
+e (com as notações de \sref{II.8.7.2-fr}) o $\mathcal{S}^{\natural}$-módulo graduado quase-coerente
+\begin{equation}
+\label{II.8.12.9.1-fr}
+  \mathcal{M}^{\natural}
+  =\left(\bigoplus_{n\geqslant0}\mathcal{M}_{[n]}\right)^{\sim}.
+\tag{8.12.9.1}
+\end{equation}
+Viu-se em \sref{II.8.7.3-fr} que existe um $C$-isomorfismo canônico $h:C_X\xrightarrow{\sim}\operatorname{Proj}(\mathcal{S}^{\natural})$.
+Além disso:
+\end{env}
+
+\begin{proposition}[8.12.10]
+\label{II.8.12.10-fr}
+Existe um $h$-isomorfismo canônico
+\begin{equation}
+\label{II.8.12.10.1-fr}
+  \mathcal{P}\mathit{roj}_0(\mathcal{M}^{\natural})
+  \xrightarrow{\sim}\widetilde{\mathcal{M}}_X.
+\tag{8.12.10.1}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Raciocina-se como em \sref{II.8.7.3-fr}, utilizando desta vez a existência do di-isomorfismo de \sref{II.8.2.9.3-fr} em vez do de \sref{II.8.2.7.3-fr}.
+Deixamos os detalhes ao leitor.
+\end{proof}
+
+\subsection{Fecho projetivo de subfeixes e subesquemas fechados}
+\label{subsection:II.8.13-fr}
+
+\begin{env}[8.13.1]
+\label{II.8.13.1-fr}
+Sendo as hipóteses e notações as de \sref{II.8.12.1-fr}, consideremos um sub-$\mathcal{S}$-módulo quase-coerente $\mathcal{N}$ de $\mathcal{M}$, \emph{não necessariamente graduado}.
+Pode-se, portanto, considerar o $\mathcal{O}_C$-módulo quase-coerente $\widetilde{\mathcal{N}}$ associado a $\mathcal{N}$, que é um sub-$\mathcal{O}_C$-módulo de $\widetilde{\mathcal{M}}$.
+Viu-se, por outro lado, em \sref{II.8.12.2.1-fr}, que $\widetilde{\mathcal{M}}$ se identifica com a restrição de $\mathcal{M}^{\square}$ a $C$.
+Como a injeção canônica $i:C\to\widehat{C}$ é um morfismo afim \sref{II.8.3.2-fr} e, \emph{a fortiori}, quase-compacto, o \emph{prolongamento canônico} $(\widetilde{\mathcal{N}})^{-}$, maior sub-$\mathcal{O}_{\widehat{C}}$-módulo contido em $\mathcal{M}^{\square}$ e que induz $\widetilde{\mathcal{N}}$ sobre $C$, é um $\mathcal{O}_{\widehat{C}}$-módulo \emph{quase-coerente} \sref[I]{I.9.4.2-fr}.
+Daremos uma descrição explícita dele com o auxílio de um $\widehat{\mathcal{S}}$-módulo graduado.
+\end{env}
+
+\begin{env}[8.13.2]
+\label{II.8.13.2-fr}
+Para isso, consideremos, para todo inteiro $n\geqslant0$, o homomorfismo $\bigoplus_{i\leqslant n}\mathcal{M}_i\to\mathcal{M}$ que, para todo aberto $U$ de $Y$, associa à família
+\[
+  (s_i)\in\bigoplus_{i\leqslant n}\Gamma(U,\mathcal{M}_i)
+\]
+a seção $\sum_i s_i\in\Gamma(U,\mathcal{M})$.
+Designemos por $\mathcal{N}'_n$ a imagem inversa de $\mathcal{N}$ por esse homomorfismo, que é um sub-$\mathcal{O}_Y$-módulo quase-coerente de $\bigoplus_{i\leqslant n}\mathcal{M}_i$.
+Consideremos agora o homomorfismo $\bigoplus_{i\leqslant n}\mathcal{M}_i\to
+\widehat{\mathcal{M}}=\mathcal{M}[\mathbf{z}]$ que associa a $(s_i)$ a seção $\sum_{i\leqslant n}s_i \mathbf{z}^{n-i}\in\Gamma(U,\widehat{\mathcal{M}}_n)$, e seja $\mathcal{N}_n$ a imagem de $\mathcal{N}'_n$ por esse homomorfismo;
+verifica-se imediatamente que $\overline{\mathcal{N}}=\bigoplus_{n\geqslant0}\mathcal{N}_n$ é um sub-$\widehat{\mathcal{S}}$-módulo graduado (quase-coerente) de $\widehat{\mathcal{M}}$;
+diz-se que $\overline{\mathcal{N}}$ é deduzido de $\mathcal{N}$ por \emph{homogeneização}, mediante a «variável homogeneizante» $\mathbf{z}$.
+Observa-se
+\oldpage[II]{196}
+que, se $\mathcal{N}$ já é um sub-$\mathcal{S}$-módulo \emph{graduado} de $\mathcal{M}$, então $\overline{\mathcal{N}}$ se identifica com a soma direta das componentes $\widehat{\mathcal{N}}_n$ de grau $n\geqslant0$ em $\widehat{\mathcal{N}}=\mathcal{N}[\mathbf{z}]$.
+\end{env}
+
+\begin{proposition}[8.13.3]
+\label{II.8.13.3-fr}
+O $\mathcal{O}_{\widehat{C}}$-módulo $\mathcal{P}\mathit{roj}_0(\overline{\mathcal{N}})$ é o prolongamento canônico $(\widetilde{\mathcal{N}})^{-}$ de $\widetilde{\mathcal{N}}$ a $\widehat{C}$.
+\end{proposition}
+
+\begin{proof}
+A questão é local em $Y$ e $\widehat{C}$, em virtude da definição do prolongamento canônico \sref[I]{I.9.4.1-fr}.
+Pode-se, portanto, supor desde já que $Y=\operatorname{Spec}(A)$ seja afim, com $\mathcal{S}=\widetilde{S}$, $\mathcal{M}=\widetilde{M}$ e $\mathcal{N}=\widetilde{N}$, onde $N$ é um sub-$S$-módulo de $M$ não necessariamente graduado.
+Além disso, por \sref{II.8.3.2.6-fr}, $\widehat{C}$ é a união dos abertos afins $\widehat{C}_{\mathbf{z}}=C$ e $\widehat{C}_f=\operatorname{Spec}(S_f^{\leq})$ (com $f$ homogêneo em $S_+$).
+Basta, pois, mostrar que: $1^\circ$ a restrição de $\mathcal{P}\mathit{roj}_0(\overline{\mathcal{N}})$ a $C$ é $\widetilde{\mathcal{N}}$; $2^\circ$ a restrição de $\mathcal{P}\mathit{roj}_0(\overline{\mathcal{N}})$ a cada $\widehat{C}_f$ é o prolongamento canônico da restrição de $\widetilde{\mathcal{N}}$ a $C\cap\widehat{C}_f=\operatorname{Spec}(S_f)$ \sref{II.8.3.2.6-fr}.
+Para o primeiro ponto, observemos que $\mathcal{P}\mathit{roj}_0(\overline{\mathcal{N}})|C$ se identifica com $(\overline{N}_{(\mathbf{z})})^{\sim}$ \sref{II.8.3.2.4-fr};
+mas $\overline{N}_{(\mathbf{z})}$ se identifica canonicamente \sref{II.2.2.5-fr} com a imagem de $\overline{N}$ em $\widehat{M}/(\mathbf{z}-1)\widehat{M}$ e, pelo isomorfismo canônico deste último com $M$ \sref{II.8.2.5-fr}, essa imagem se identifica com $N$, pela definição de $\overline{N}$ dada em \sref{II.8.13.2-fr}.
+
+Para provar o segundo ponto, observemos que a injeção $i:C\cap\widehat{C}_f\to\widehat{C}_f$ corresponde à injeção canônica $S_f^{\leq}\to S_f$ \sref{II.8.3.2.6-fr};
+tem-se também $\Gamma(\widehat{C}_f,\mathcal{M}^{\square})=M_f^{\leq}$, $\Gamma(\widehat{C}_f,i_*(\widetilde{\mathcal{N}}))=N_f$ e, por \sref{II.8.12.2.1-fr}, $\Gamma(\widehat{C}_f,i_*(i^*(\mathcal{M}^{\square})))=M_f$.
+Tendo em conta \sref[I]{I.9.4.2-fr}, fica-se, portanto, reduzido a mostrar que $\overline{N}_{(f)}\subset\widehat{M}_{(f)}=M_f^{\leq}$ se identifica canonicamente com a imagem inversa de $N_f$ pela injeção canônica $M_f^{\leq}\to M_f$.
+Com efeito, seja $d=\deg(f)>0$, e suponhamos que um elemento $(\sum_{k\leqslant md}x_k)/f^m$ de $M_f$ (com $x_k\in M_k$) seja da forma $y/f^m$, com $y\in N$.
+Multiplicando $y$ e os $x_k$ por uma mesma potência adequada $f^h$, pode-se desde já supor que $\sum_{k\leqslant md}x_k=y$.
+Mas, na identificação de \sref{II.8.2.5.2-fr}, $(\sum_{k\leqslant md}x_k)/f^m$ corresponde a $\sum_{k\leqslant md}x_k\mathbf{z}^{md-k}/f^m$, e este é de fato um elemento de $\overline{N}_{(f)}$, pois $\sum_{k\leqslant md}x_k\in N$;
+a recíproca é evidente.
+\end{proof}
+
+\begin{remark}[8.13.4]
+\label{II.8.13.4-fr}
+\begin{enumerate}
+    \item[\rm{(i)}] O caso de aplicação mais importante de \sref{II.8.13.3-fr} é aquele em que $\mathcal{M}=\mathcal{S}$, sendo então $\widetilde{\mathcal{N}}$ um feixe \emph{arbitrário} quase-coerente de ideais $\mathcal{J}$ de $\mathcal{O}_C$ \sref{II.1.4.3-fr}, correspondente bijetivamente a um \emph{subpré-esquema fechado} $Z$ de $C$.
+        Então o prolongamento canônico $\overline{\mathcal{J}}$ de $\mathcal{J}$ é o feixe quase-coerente de ideais de $\mathcal{O}_{\widehat{C}}$ que define o \emph{fecho} $\overline{Z}$ de $Z$ em $\widehat{C}$ \sref[I]{I.9.5.10-fr};
+        a Proposição~\sref{II.8.13.3-fr} fornece uma maneira canônica de definir $\overline{Z}$ mediante um ideal graduado em $\widehat{\mathcal{S}}=\mathcal{S}[\mathbf{z}]$.
+    \item[\rm{(ii)}] Suponhamos, para simplificar, que $Y$ seja afim e adotemos a notação da demonstração de \sref{II.8.13.3-fr}.
+        Para cada $x\in N$ não nulo, seja $d(x)$ o maior grau das componentes homogêneas $x_i$ de $x$ em $M$;
+        por definição, $\overline{N}$ é o submódulo de $\widehat{M}$ formado por $0$ e pelos elementos da forma $h(x,k)=\mathbf{z}^k\sum_{i\leqslant d(x)}x_i \mathbf{z}^{d(x)-i}$ ($k$ inteiro $\geqslant0$);
+        portanto, é gerado, como módulo sobre $\widehat{S}=S[\mathbf{z}]$, pelos elementos da forma
+        \[
+    h(x,0)=\sum_{i\leqslant d(x)}x_i \mathbf{z}^{d(x)-i}.
+  \]
+\oldpage[II]{197}
+        Diz-se que $h(x,0)$ é deduzido de $x$ por \emph{homogeneização}, mediante a «variável homogeneizante» $\mathbf{z}$.
+        Mas, como $h(x,0)$ não depende aditivamente de $x$ (nem, \emph{a fortiori}, $S$-linearmente), \emph{evitar-se-á supor} (mesmo quando $M=S$) que os $h(x,0)$ formam um \emph{sistema de geradores} do $\widehat{S}$-módulo graduado $\overline{N}$ quando $x$ percorre um \emph{sistema de geradores} do $S$-módulo $N$.
+        Isso ocorre, contudo, quando $N$ é um $S$-módulo \emph{cíclico livre} (o único caso considerado na geometria algébrica elementar), pois, se $t$ é uma base de $N$, então $h(t,0)$ gera o $\widehat{S}$-módulo $\overline{N}$.
+\end{enumerate}
+\end{remark}
+
+
+\subsection{Complementos sobre os feixes associados a $\mathcal{S}$-módulos graduados}
+\label{subsection:II.8.14-fr}
+
+\begin{env}[8.14.1]
+\label{II.8.14.1-fr}
+Sejam $Y$ um pré-esquema, $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra quase-coerente graduada \emph{em graus positivos}, $X=\operatorname{Proj}(\mathcal{S})$ e $q:X\to Y$ o morfismo estrutural (que é separado, por \sref{II.3.1.3-fr}).
+Com a notação de \sref{II.8.12.1-fr}, definimos um funtor $\mathcal{M}_X=\mathcal{P}\mathit{roj}(\mathcal{M})$ em $\mathcal{M}$, da categoria dos $\mathcal{S}$-módulos graduados quase-coerentes para a categoria dos $\mathcal{S}_X$-módulos graduados quase-coerentes;
+é também claro \sref{II.3.2.4-fr} que esse funtor é \emph{aditivo} e \emph{exato}, e que comuta com limites indutivos.
+
+Observemos, além disso, que decorre imediatamente da definição \sref{II.8.12.1.1-fr} que
+\begin{equation}
+\label{II.8.14.1.1-fr}
+  \mathcal{P}\mathit{roj}(\mathcal{M}(n))
+  =(\mathcal{P}\mathit{roj}(\mathcal{M}))(n)
+  \qquad\text{para todo }n\in\mathbf{Z}.
+\tag{8.14.1.1}
+\end{equation}
+\end{env}
+
+\begin{env}[8.14.2]
+\label{II.8.14.2-fr}
+Vamos primeiro estender aos $\mathcal{S}_X$-módulos da forma $\mathcal{P}\mathit{roj}(\mathcal{M})$ os homomorfismos canônicos $\lambda$ e $\mu$ definidos em \sref{II.3.2.6-fr}.
+Para isso, observemos que, para quaisquer $m\in\mathbf{Z}$ e $n\in\mathbf{Z}$, tem-se, por \sref{II.2.1.2.1-fr}, um homomorfismo canônico de $\mathcal{O}_X$-módulos
+\begin{equation}
+\label{II.8.14.2.1-fr}
+  \lambda_{mn}:\mathcal{P}\mathit{roj}_0(\mathcal{M}(m))
+  \otimes_{\mathcal{O}_X}\mathcal{P}\mathit{roj}_0(\mathcal{N}(n))
+  \to\mathcal{P}\mathit{roj}_0
+  ((\mathcal{M}\otimes_{\mathcal{S}}\mathcal{N})(m+n))
+\tag{8.14.2.1}
+\end{equation}
+e, igualmente, por \sref{II.2.1.2.2-fr}, um homomorfismo canônico de $\mathcal{O}_X$-módulos
+\begin{equation}
+\label{II.8.14.2.2-fr}
+  \mu_{mn}:\mathcal{P}\mathit{roj}_0
+  ((\mathcal{H}om_{\mathcal{S}}(\mathcal{M},\mathcal{N}))(n-m))
+  \to\mathcal{H}om_{\mathcal{O}_X}
+  (\mathcal{P}\mathit{roj}_0(\mathcal{M}(m)),
+   \mathcal{P}\mathit{roj}_0(\mathcal{N}(n)))
+\tag{8.14.2.2}
+\end{equation}
+para quaisquer $\mathcal{S}$-módulos graduados quase-coerentes $\mathcal{M}$ e $\mathcal{N}$.
+Isso induz um homomorfismo
+\[
+  \mu_k:\mathcal{P}\mathit{roj}_0
+  ((\mathcal{H}om_{\mathcal{S}}(\mathcal{M},\mathcal{N}))(k))
+  \to
+  (\mathcal{H}om_{\mathcal{S}_X}
+  (\mathcal{P}\mathit{roj}(\mathcal{M}),\mathcal{P}\mathit{roj}(\mathcal{N})))_k
+\]
+que envia cada $u\in\Gamma(U,\mathcal{P}\mathit{roj}_0
+((\mathcal{H}om_{\mathcal{S}}(\mathcal{M},\mathcal{N}))(k)))$ ao homomorfismo $\mu_k(u)$, de grau $k$, de $\mathbf{Z}$-módulos graduados $\Gamma(U,\mathcal{P}\mathit{roj}(\mathcal{M}))\to
+\Gamma(U,\mathcal{P}\mathit{roj}(\mathcal{N}))$ (onde $U$ é aberto em $X$), cuja restrição a cada $\Gamma(U,\mathcal{P}\mathit{roj}_0(\mathcal{M}(m)))$ coincide com $\mu_{m,m+k}(u)$;
+além disso, voltando à definição dos $\mu_{mn}$ \sref{II.2.5.12.1-fr}, vê-se imediatamente que $\mu_k(u)$ é de fato um homomorfismo de grau $k$ de $\Gamma(U,\mathcal{S}_X)$-módulos graduados e que, ademais, os $\mu_k$ definem um homomorfismo de $\mathcal{S}_X$-\emph{módulos graduados}
+\begin{equation}
+\label{II.8.14.2.3-fr}
+  \mathcal{P}\mathit{roj}
+  (\mathcal{H}om_{\mathcal{S}}(\mathcal{M},\mathcal{N}))
+  \to\mathcal{H}om_{\mathcal{S}_X}
+  (\mathcal{P}\mathit{roj}(\mathcal{M}),\mathcal{P}\mathit{roj}(\mathcal{N})).
+\tag{8.14.2.3}
+\end{equation}
+
+Do mesmo modo, levando em conta o diagrama de associatividade \sref{II.2.5.11.4-fr}, os homomorfismos \sref{II.8.14.2.1-fr} fornecem um homomorfismo de $\mathcal{S}_X$-\emph{módulos graduados}
+\begin{equation}
+\label{II.8.14.2.4-fr}
+  \lambda:\mathcal{P}\mathit{roj}(\mathcal{M})
+  \otimes_{\mathcal{S}_X}\mathcal{P}\mathit{roj}(\mathcal{N})
+  \to\mathcal{P}\mathit{roj}(\mathcal{M}\otimes_{\mathcal{S}}\mathcal{N}).
+\tag{8.14.2.4}
+\end{equation}
+\end{env}
+\oldpage[II]{198}
+
+\begin{proposition}[8.14.3]
+\label{II.8.14.3-fr}
+O homomorfismo \sref{II.8.14.2.4-fr} é bijetivo;
+o mesmo vale para \sref{II.8.14.2.3-fr} sempre que o $\mathcal{S}$-módulo graduado $\mathcal{M}$ admita uma apresentação finita \sref{II.3.1.1-fr}.
+\end{proposition}
+
+\begin{proof}
+A questão é claramente local em $X$ e $Y$;
+pode-se, portanto, supor que $Y=\operatorname{Spec}(A)$ seja afim, com $\mathcal{S}=\widetilde{S}$, $\mathcal{M}=\widetilde{M}$ e $\mathcal{N}=\widetilde{N}$, onde $S$ é uma $A$-álgebra graduada em graus positivos e $M$ e $N$ são $S$-módulos graduados.
+Se $f$ é um elemento homogêneo de $S_+$, os homomorfismos \sref{II.8.14.2.1-fr} e \sref{II.8.14.2.2-fr}, restritos ao aberto afim $D_+(f)$, correspondem aos homomorfismos canônicos \sref{II.2.5.11.1-fr} e \sref{II.2.5.12.1-fr}:
+\begin{align*}
+  M(m)_{(f)}\otimes_{S_{(f)}}N(n)_{(f)}
+  &\to(M\otimes_S N)(m+n)_{(f)}\\
+  (\operatorname{Hom}_S(M,N))(n-m)_{(f)}
+  &\to\operatorname{Hom}_{S_{(f)}}(M(m)_{(f)},N(n)_{(f)}).
+\end{align*}
+
+Se se reportar às definições desses homomorfismos, vê-se então (levando em conta \sref{II.8.2.9.1-fr}) que a restrição de \sref{II.8.14.2.4-fr} a $D_+(f)$ corresponde ao homomorfismo canônico
+\[
+  M_f\otimes_{S_f}N_f\to(M\otimes_S N)_f
+\]
+definido em \sref[0]{0.1.3.4-fr}, e sabe-se que este último homomorfismo é um isomorfismo.
+Do mesmo modo, a restrição de \sref{II.8.14.2.3-fr} a $D_+(f)$ corresponde ao homomorfismo canônico \sref[0]{0.1.3.5-fr}
+\[
+  (\operatorname{Hom}_S(M,N))_f\to
+  \operatorname{Hom}_{S_f}(M_f,N_f)
+\]
+levando em conta que, como $M$ é de tipo finito, o módulo $\operatorname{Hom}_S(M,N)$, soma direta dos subgrupos formados pelos homomorfismos \emph{homogêneos} de $S$-módulos \sref{II.2.1.2-fr}, coincide com o conjunto de \emph{todos} os homomorfismos $M\to N$ de $S$-módulos.
+A hipótese de que $M$ admite uma apresentação finita implica então \sref[0]{0.1.3.5-fr} que o homomorfismo canônico considerado é, de fato, um isomorfismo.
+\end{proof}
+
+\begin{proposition}[8.14.4]
+\label{II.8.14.4-fr}
+Se $U$ é um aberto quase-compacto de $X$, existe um inteiro $d$ tal que, para todo inteiro $n$ múltiplo de $d$, $\mathcal{O}_X(n)|U$ é invertível, tendo por inverso $\mathcal{O}_X(-n)|U$.
+\end{proposition}
+
+\begin{proof}
+Como $q(U)$ é quase-compacto, ele é recoberto por um número finito de abertos afins $V_i$, e assim todo $x\in U$ está contido em algum aberto afim da forma $D_+(f)$, onde $f$ é um elemento homogêneo de grau $>0$ de um dos anéis $\Gamma(V_i,\mathcal{S})$.
+Como $U$ é quase-compacto, é possível recobri-lo por um número finito de tais abertos $D_+(f_j)$;
+seja $d$ um múltiplo comum dos graus dos $f_j$.
+Esse $d$ tem a propriedade requerida, por \sref{II.2.5.17-fr}.
+\end{proof}
+
+\begin{env}[8.14.5]
+\label{II.8.14.5-fr}
+Sob as hipóteses e com a notação de \sref{II.8.14.1-fr}, definiram-se, em \sref{II.3.3.2-fr}, homomorfismos canônicos de $\mathcal{O}_Y$-módulos
+\begin{equation}
+\label{II.8.14.5.1-fr}
+  \alpha_n:\mathcal{M}_n\to
+  q_*(\mathcal{P}\mathit{roj}_0(\mathcal{M}(n)))
+  \qquad(n\in\mathbf{Z})
+\tag{8.14.5.1}
+\end{equation}
+
+Generalizando a notação de \sref{II.3.3.1-fr}, pomos, para todo $\mathcal{S}_X$-\emph{módulo graduado} $\mathcal{F}$,
+\begin{equation}
+\label{II.8.14.5.2-fr}
+  \bbGamma_*(\mathcal{F})=
+  \bigoplus_{n\in\mathbf{Z}}q_*(\mathcal{F}_n).
+\tag{8.14.5.2}
+\end{equation}
+
+Em particular, $\bbGamma_*(\mathcal{S}_X)=\bigoplus_{n\in\mathbf{Z}}q_*(\mathcal{O}_X(n))$ é a $\mathcal{O}_Y$-álgebra graduada denotada por $\bbGamma_*(\mathcal{O}_X)$ em \sref{II.3.3.1.2-fr};
+é claro que $\bbGamma_*(\mathcal{F})$ é um $\bbGamma_*(\mathcal{S}_X)$-\emph{módulo graduado} \sref[0]{0.4.2.2-fr}.
+Quando
+\oldpage[II]{199}
+se toma $\mathcal{M}=\mathcal{S}$ nos homomorfismos \sref{II.8.14.5.1-fr}, obtém-se o homomorfismo de $\mathcal{O}_Y$-álgebras graduadas
+\begin{equation}
+\label{II.8.14.5.3-fr}
+  \alpha:\mathcal{S}\to\bbGamma_*(\mathcal{S}_X)
+\tag{8.14.5.3}
+\end{equation}
+definido anteriormente em \sref{II.3.3.2-fr}, e que faz de $\bbGamma_*(\mathcal{F})$ um $\mathcal{S}$-\emph{módulo graduado};
+os homomorfismos \sref{II.8.14.5.1-fr} definem então um homomorfismo (de grau $0$) de $\mathcal{S}$-\emph{módulos graduados}
+\begin{equation}
+\label{II.8.14.5.4-fr}
+  \alpha:\mathcal{M}\to\bbGamma_*(\mathcal{P}\mathit{roj}(\mathcal{M})).
+\tag{8.14.5.4}
+\end{equation}
+\end{env}
+
+\begin{env}[8.14.6]
+\label{II.8.14.6-fr}
+Em geral, para um $\mathcal{S}_X$-módulo graduado quase-coerente $\mathcal{F}$, o $\mathcal{S}$-módulo graduado $\bbGamma_*(\mathcal{F})$ não é necessariamente quase-coerente.
+Consideremos um aberto $X'$ de $X$ tal que a restrição $q':X'\to Y$ de $q$ a $X'$ seja um morfismo \emph{quase-compacto}.
+Como $q'$ é, além disso, separado, $q'_*(\mathcal{F}')$ é então um $\mathcal{O}_Y$-módulo quase-coerente para todo $\mathcal{O}_{X'}$-módulo quase-coerente $\mathcal{F}'$ \sref[I]{I.9.2.2-fr}[\textit{b}].
+Pomos
+\begin{equation}
+\label{II.8.14.6.1-fr}
+  \mathcal{S}_{X'}=\mathcal{S}_X|X'
+  =\bigoplus_{n\in\mathbf{Z}}\mathcal{O}_X(n)|X'
+\tag{8.14.6.1}
+\end{equation}
+e, para todo $\mathcal{S}_{X'}$-módulo graduado $\mathcal{F}'$,
+\begin{equation}
+\label{II.8.14.6.2-fr}
+  \bbGamma'_*(\mathcal{F}')=
+  \bigoplus_{n\in\mathbf{Z}}q'_*(\mathcal{F}'_n).
+\tag{8.14.6.2}
+\end{equation}
+
+A observação anterior mostra então que, se $\mathcal{F}'$ é um $\mathcal{S}_{X'}$-módulo quase-coerente, $\bbGamma'_*(\mathcal{F}')$ é um $\mathcal{S}$-módulo graduado \emph{quase-coerente} \sref[I]{I.9.6.1-fr}.
+
+Observa-se também que a injeção canônica $j:X'\to X$ é \emph{quase-compacta}, porque $q'=q\circ j$ é quase-compacto e $q$ é separado \sref[I]{I.6.6.4-fr}[v].
+Então $\mathcal{F}=j_*(\mathcal{F}')$ é um $\mathcal{S}_X$-módulo graduado quase-coerente para todo $\mathcal{S}_{X'}$-módulo graduado quase-coerente $\mathcal{F}'$, e das definições anteriores decorre que
+\begin{equation}
+\label{II.8.14.6.3-fr}
+  \bbGamma'_*(\mathcal{F}')=\bbGamma_*(\mathcal{F}).
+\tag{8.14.6.3}
+\end{equation}
+
+Sob as mesmas hipóteses sobre $X'$, para todo $\mathcal{S}$-módulo graduado quase-coerente $\mathcal{M}$, pomos
+\begin{equation}
+\label{II.8.14.6.4-fr}
+  \mathcal{P}\mathit{roj}'(\mathcal{M})
+  =\mathcal{P}\mathit{roj}(\mathcal{M})|X'
+\tag{8.14.6.4}
+\end{equation}
+que é um $\mathcal{S}_{X'}$-módulo graduado quase-coerente.
+O homomorfismo canônico
+\[
+  \mathcal{P}\mathit{roj}(\mathcal{M})\to
+  j_*(\mathcal{P}\mathit{roj}'(\mathcal{M}))
+\]
+\sref[0]{0.4.4.3-fr} fornece, portanto, um homomorfismo canônico $\bbGamma_*(\mathcal{P}\mathit{roj}(\mathcal{M}))\to
+\bbGamma'_*(\mathcal{P}\mathit{roj}'(\mathcal{M}))$ de $\mathcal{S}$-módulos graduados e, por composição com \sref{II.8.14.5.4-fr}, obtém-se um homomorfismo canônico funtorial (de grau $0$) de $\mathcal{S}$-módulos graduados quase-coerentes
+\begin{equation}
+\label{II.8.14.6.5-fr}
+  \alpha':\mathcal{M}\to
+  \bbGamma'_*(\mathcal{P}\mathit{roj}'(\mathcal{M})).
+\tag{8.14.6.5}
+\end{equation}
+\end{env}
+
+\begin{env}[8.14.7]
+\label{II.8.14.7-fr}
+Mantendo as hipóteses sobre $X'$ de \sref{II.8.14.6-fr}, seja $\mathcal{F}'$ um $\mathcal{S}_{X'}$-\emph{módulo graduado quase-coerente}, de modo que $\mathcal{P}\mathit{roj}'(\bbGamma'_*(\mathcal{F}'))$ também seja um $\mathcal{S}_{X'}$-módulo graduado \emph{quase-coerente}.
+\oldpage[II]{200}
+Vamos definir um homomorfismo canônico funtorial (de grau $0$) de $\mathcal{S}_{X'}$-módulos graduados
+\begin{equation}
+\label{II.8.14.7.1-fr}
+  \beta':\mathcal{P}\mathit{roj}'(\bbGamma'_*(\mathcal{F}'))\to\mathcal{F}'.
+\tag{8.14.7.1}
+\end{equation}
+
+Suponhamos, antes de tudo, que $Y=\operatorname{Spec}(A)$ seja afim e que $\mathcal{S}=\widetilde{S}$, onde $S$ é uma $A$-álgebra graduada em graus positivos;
+então $\bbGamma'_*(\mathcal{F}')=\widetilde{M}$, onde $M=\bigoplus_{n\in\mathbf{Z}}\Gamma(X',\mathcal{F}'_n)$ é um $S$-módulo graduado.
+Seja $f\in S_d$ tal que $D_+(f)\subset X'$;
+por definição \sref{II.2.6.2-fr}, $\alpha_d(f)$ restrita a $D_+(f)$ é a seção de $\mathcal{O}_X(d)$ sobre $D_+(f)$ correspondente ao elemento $f/1$ de $(S(d))_{(f)}$ e, portanto, é invertível;
+por conseguinte, também o é $\alpha_{nd}(f^n)$ para todo $n>0$.
+Assim, define-se imediatamente um $S_f$-homomorfismo (de grau $0$) de módulos graduados $\beta_f:M_f\to\Gamma(D_+(f),\mathcal{F}')$ enviando cada elemento $z/f^n\in M_f$ (onde $z\in M$) à seção $(z|D_+(f))(\alpha_{nd}(f^n)|D_+(f))^{-1}$ de $\mathcal{F}'$ sobre $D_+(f)$.
+Além disso, tem-se um diagrama comutativo correspondente a \sref{II.2.6.4.1-fr}, donde resulta a definição de $\beta'$ nesse caso.
+Para passar ao caso geral, é preciso considerar uma $A$-álgebra $A'$, a $A'$-álgebra graduada $S'=S\otimes_A A'$, e utilizar o diagrama comutativo análogo a \sref{II.2.8.13.2-fr};
+deixamos os pormenores ao leitor.
+\end{env}
+
+\begin{proposition}[8.14.8]
+\label{II.8.14.8-fr}
+Se $X'$ é um aberto de $X=\operatorname{Proj}(\mathcal{S})$ tal que $q':X'\to Y$ seja quase-compacto, o homomorfismo $\beta'$ definido em \sref{II.8.14.7-fr} é bijetivo.
+\end{proposition}
+
+\begin{proof}
+Pode-se claramente restringir ao caso em que $Y$ seja afim, e tudo se reduz então a provar (com a notação de \sref{II.8.14.7-fr}) que o homomorfismo $\beta_f:M_f\to\Gamma(D_+(f),\mathcal{F}')$ é um isomorfismo.
+Mas substituir $f$ por uma de suas potências não altera nem $D_+(f)$ nem $\beta_f$;
+como $X'$ é \emph{quase-compacto} por hipótese, pode-se sempre supor, por \sref{II.8.14.4-fr}, que o feixe $\mathcal{O}_X(d)$ seja \emph{invertível}.
+Como $X'$ é um esquema (pois $q'$ é separado), a proposição é então exatamente \sref[I]{I.9.3.1-fr}.
+\end{proof}
+
+\begin{corollary}[8.14.9]
+\label{II.8.14.9-fr}
+Sob as hipóteses de \sref{II.8.14.8-fr}, todo $\mathcal{S}_{X'}$-módulo graduado quase-coerente $\mathcal{F}'$ é isomorfo a um $\mathcal{S}_{X'}$-módulo graduado da forma $\mathcal{P}\mathit{roj}'(\mathcal{M})$, onde $\mathcal{M}$ é um $\mathcal{S}$-módulo graduado quase-coerente.
+Além disso, se $\mathcal{F}'$ é de tipo finito e se supõe que $Y$ seja um esquema quase-compacto ou um pré-esquema cujo espaço subjacente seja noetheriano, pode-se supor que $\mathcal{M}$ seja de tipo finito.
+\end{corollary}
+
+\begin{proof}
+A demonstração, a partir de \sref{II.8.14.8-fr}, segue exatamente o mesmo caminho que a demonstração de \sref{II.3.4.5-fr} a partir de \sref{II.3.4.4-fr}, e deixamos os pormenores ao leitor.
+\end{proof}
+
+\begin{proposition}[8.14.10]
+\label{II.8.14.10-fr}
+Sob as hipóteses de \sref{II.8.14.7-fr}, sejam $\mathcal{M}$ um $\mathcal{S}$-módulo graduado quase-coerente e $\mathcal{F}'$ um $\mathcal{S}_{X'}$-módulo graduado quase-coerente;
+os homomorfismos compostos
+\begin{equation}
+\label{II.8.14.10.1-fr}
+  \mathcal{P}\mathit{roj}'(\mathcal{M})
+  \xrightarrow{\mathcal{P}\mathit{roj}'(\alpha')}
+  \mathcal{P}\mathit{roj}'(\bbGamma'_*(\mathcal{P}\mathit{roj}'(\mathcal{M})))
+  \xrightarrow{\beta'}\mathcal{P}\mathit{roj}'(\mathcal{M})
+\tag{8.14.10.1}
+\end{equation}
+\begin{equation}
+\label{II.8.14.10.2-fr}
+  \bbGamma'_*(\mathcal{F}')
+  \xrightarrow{\alpha'}
+  \bbGamma'_*(\mathcal{P}\mathit{roj}'(\bbGamma'_*(\mathcal{F}')))
+  \xrightarrow{\bbGamma'_*(\beta')}\bbGamma'_*(\mathcal{F}')
+\tag{8.14.10.2}
+\end{equation}
+são os isomorfismos identidade.
+\end{proposition}
+
+\begin{proof}
+A questão é local em $Y$, e a demonstração se faz como em \sref{II.2.6.5-fr};
+deixamos os pormenores ao leitor.
+\end{proof}
+
+\begin{remark}[8.14.11]
+\label{II.8.14.11-fr}
+No capítulo~III \sref[III]{III.2.3.1-fr}, veremos que, quando $Y$ é \emph{localmente noetheriano} e $\mathcal{S}$ é uma $\mathcal{O}_Y$-álgebra graduada quase-coerente \emph{de tipo finito} (caso em que
+\oldpage[II]{201}
+pode-se tomar $X'=X$), então o homomorfismo $\alpha$ \sref{II.8.14.5.4-fr} é \textbf{(TN)}-\emph{bijetivo} para todo $\mathcal{S}$-módulo graduado quase-coerente $\mathcal{M}$ que satisfaça a condição~\textbf{(TF)}.
+\end{remark}
+
+\begin{remark}[8.14.12]
+\label{II.8.14.12-fr}
+A situação descrita em \sref{II.8.14.4-fr} é um caso particular da seguinte.
+Seja $X$ um espaço anelado e seja $\mathcal{S}$ uma $\mathcal{O}_X$-álgebra graduada (em graus positivos e negativos);
+suponhamos que exista um inteiro $d>0$ tal que $\mathcal{S}_d$ e $\mathcal{S}_{-d}$ sejam \emph{invertíveis}, e que o homomorfismo canônico
+\begin{equation}
+\label{II.8.14.12.1-fr}
+  \mathcal{S}_d\otimes_{\mathcal{O}_X}\mathcal{S}_{-d}
+  \to\mathcal{O}_X
+\tag{8.14.12.1}
+\end{equation}
+seja um \emph{isomorfismo} (de modo que $\mathcal{S}_{-d}$ se identifique com $\mathcal{S}_d^{-1}$).
+Diz-se então que a $\mathcal{O}_X$-álgebra graduada $\mathcal{S}$ é \emph{periódica}, \emph{de período $d$}.
+Essa terminologia provém da seguinte propriedade:
+\emph{sob as hipóteses precedentes, para todo $\mathcal{S}$-módulo graduado $\mathcal{F}$, o homomorfismo canônico}
+\begin{equation}
+\label{II.8.14.12.2-fr}
+  \mathcal{S}_d\otimes\mathcal{F}_n\to\mathcal{F}_{n+d}
+\tag{8.14.12.2}
+\end{equation}
+\emph{é um isomorfismo para todo $n\in\mathbf{Z}$.}
+Com efeito, a questão é local sobre $X$, e pode-se supor que $\mathcal{S}_d$ possua uma seção \emph{invertível} $s$ sobre $X$, cuja inversa $s'$ seja uma seção de $\mathcal{S}_{-d}$.
+O homomorfismo $\mathcal{F}_{n+d}\to\mathcal{S}_d\otimes\mathcal{F}_n$ que envia cada seção $z\in\Gamma(U,\mathcal{F}_{n+d})$ à seção $(s|U)\otimes(s'|U)z$ de $\mathcal{S}_d\otimes\mathcal{F}_n$ sobre $U$ é então o inverso de \sref{II.8.14.12.2-fr}, donde a afirmação.
+Isso induz, para todo $k\in\mathbf{Z}$, um isomorfismo canônico
+\[
+  (\mathcal{S}_d)^{\otimes k}\otimes\mathcal{F}_n
+  \xrightarrow{\sim}\mathcal{F}_{n+kd}.
+\]
+Por conseguinte, \emph{um $\mathcal{S}$-módulo graduado $\mathcal{F}$ é conhecido quando se conhecem os $\mathcal{S}_0$-módulos $\mathcal{F}_i$ $(0\leqslant i\leqslant d-1)$ e os homomorfismos canônicos}
+\[
+  \mathcal{S}_i\otimes\mathcal{F}_j\to\mathcal{F}_{i+j}
+  \qquad\text{para }0\leqslant i,j\leqslant d-1
+\]
+(pondo $\mathcal{F}_{i+j}=\mathcal{S}_d\otimes_{\mathcal{S}_0}
+\mathcal{F}_{i+j-d}$ quando $i+j\geqslant d$).
+Naturalmente, para que esses homomorfismos definam uma estrutura bem determinada de $\mathcal{S}$-módulo sobre a soma direta dos $(\mathcal{S}_d)^{\otimes k}\otimes\mathcal{F}_i$ $(k\in\mathbf{Z},\ 0\leqslant i\leqslant d-1)$, eles devem satisfazer certas condições de associatividade que não explicitaremos.
+
+No caso $d=1$ (que é o considerado em \sref{subsection:II.3.3-fr}), pode-se dizer, portanto, que a categoria dos $\mathcal{S}$-módulos graduados (resp. quase-coerentes, se $X$ é um pré-esquema e $\mathcal{S}$ é quase-coerente) é \emph{equivalente} à categoria dos $\mathcal{S}_0$-módulos arbitrários (resp. quase-coerentes);
+é nesse sentido que se podem considerar os resultados deste número como generalizações dos do §\hyperref[section:II.3-fr]{3}.
+Além disso, vê-se que, sob condições de finitude adequadas, os resultados deste número (juntamente com \sref{II.8.14.11-fr}) reduzem, em certa medida, o estudo das álgebras graduadas quase-coerentes sobre um pré-esquema, e dos módulos graduados «módulo \textbf{(TN)}» sobre tais álgebras, ao estudo do caso particular em que as álgebras consideradas são \emph{periódicas} (e em que a condição~\textbf{(TN)} para $\mathcal{M}$ \sref{II.3.4.2-fr} implica, portanto, que $\mathcal{M}=0$).
+\end{remark}
+
+\begin{remark}[8.14.13]
+\label{II.8.14.13-fr}
+Sob as hipóteses de \sref{II.8.14.1-fr}, seja $d$ um inteiro $>0$;
+definiu-se um $Y$-isomorfismo canônico $h$ de $X$ sobre $X^{(d)}=\operatorname{Proj}(\mathcal{S}^{(d)})$ \sref{II.3.1.8-fr}.
+Para todo
+\oldpage[II]{202}
+$\mathcal{S}$-módulo graduado quase-coerente $\mathcal{M}$ e todo inteiro $k$ tal que $0\leqslant k\leqslant d-1$, tem-se também (com a notação de \sref{II.3.1.1-fr}) um $h$-isomorfismo canônico
+\begin{equation}
+\label{II.8.14.13.1-fr}
+  (\mathcal{P}\mathit{roj}(\mathcal{M}))^{(d,k)}
+  \xleftarrow{\sim}\mathcal{P}\mathit{roj}(\mathcal{M}^{(d,k)}).
+\tag{8.14.13.1}
+\end{equation}
+
+Suponhamos, inicialmente, que $Y=\operatorname{Spec}(A)$ seja afim, $\mathcal{S}=\widetilde{S}$ e $\mathcal{M}=\widetilde{M}$, onde $S$ é uma $A$-álgebra graduada em graus positivos e $M$ um $S$-módulo graduado.
+Sabe-se que, para todo $f\in S_e$ ($e>0$), $h$ envia $D_+(f)$ sobre $D_+(f^d)$ e corresponde ao isomorfismo canônico $S_{(f^d)}\xrightarrow{\sim}S_{(f)}$ \sref{II.2.2.2-fr}.
+A restrição de \sref{II.8.14.13.1-fr} a $D_+(f^d)$ corresponde então ao di-isomorfismo canônico $M_{f^d}\xrightarrow{\sim}M_f$, restrito aos elementos de $M_{f^d}$ cujo grau é congruente a $k$ módulo $d$.
+Deixamos ao leitor a tarefa de verificar que esses isomorfismos são compatíveis com a passagem de $f$ a um de seus múltiplos homogêneos $fg$, e depois que há uma compatibilidade análoga com a passagem de $S$ a uma $A'$-álgebra graduada $S'=S\otimes_A A'$, onde $A'$ é uma $A$-álgebra.
+Em particular, obtém-se assim um $h$-isomorfismo
+\begin{equation}
+\label{II.8.14.13.2-fr}
+  (\mathcal{S}^{(d)})_{X^{(d)}}
+  \xrightarrow{\sim}(\mathcal{S}_X)^{(d)}
+\tag{8.14.13.2}
+\end{equation}
+que respeita as estruturas multiplicativas da fonte e do alvo e que, graças a \sref{II.8.14.13.1-fr}, se torna um $h$-di-isomorfismo de um $(\mathcal{S}^{(d)})_{X^{(d)}}$-módulo graduado sobre um $(\mathcal{S}_X)^{(d)}$-módulo graduado.
+Analogamente, tem-se um $h$-isomorfismo
+\begin{equation}
+\label{II.8.14.13.3-fr}
+  \mathcal{P}\mathit{roj}_0(\mathcal{S}^{(d,k)}(n))
+  \xrightarrow{\sim}\mathcal{O}_X(nd+k)
+\tag{8.14.13.3}
+\end{equation}
+que completa o resultado de \sref{II.3.2.9-fr}[ii].
+
+O isomorfismo de \sref{II.8.14.13.1-fr} induz imediatamente um isomorfismo de $\mathcal{S}^{(d)}$-módulos graduados
+\begin{equation}
+\label{II.8.14.13.4-fr}
+  \bbGamma_*^{(d)}(\mathcal{P}\mathit{roj}(\mathcal{M}^{(d,k)}))
+  \xrightarrow{\sim}
+  \bbGamma_*((\mathcal{P}\mathit{roj}(\mathcal{M}))^{(d,k)})
+\tag{8.14.13.4}
+\end{equation}
+onde $\bbGamma_*^{(d)}$ corresponde ao morfismo estrutural $q^{(d)}:X^{(d)}\to Y$;
+verifica-se imediatamente que o homomorfismo canônico $\alpha$ \sref{II.8.14.5.4-fr} e o homomorfismo análogo $\alpha^{(d)}$ para $X^{(d)}$ tornam comutativo o diagrama seguinte:
+\begin{equation}
+\label{II.8.14.13.5-fr}
+  \xymatrix{
+    & \mathcal{M}^{(d,k)}\ar[dl]_{\alpha^{(d)}}\ar[dr]^{\alpha} & \\
+    \bbGamma_*^{(d)}(\mathcal{P}\mathit{roj}(\mathcal{M}^{(d,k)}))
+      \ar[rr]^{\sim}
+      && \bbGamma_*((\mathcal{P}\mathit{roj}(\mathcal{M}))^{(d,k)})
+  }
+\tag{8.14.13.5}
+\end{equation}
+A verificação é feita supondo que $Y$ seja afim e calculando as restrições das imagens por $\alpha^{(d)}$ e $\alpha$ de um mesmo elemento de $M^{(d,k)}$ aos abertos $D_+(f^d)$ e $D_+(f)$ (com a mesma notação acima).
+\end{remark}
+
+\begin{proposition}[8.14.14]
+\label{II.8.14.14-fr}
+Seja $Y$ um pré-esquema quase-compacto, seja $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente de tipo finito e seja $\mathcal{M}$ um $\mathcal{S}$-módulo graduado quase-coerente que satisfaça a condição~\textup{\textbf{(TF)}};
+seja $X=\operatorname{Proj}(\mathcal{S})$.
+Então $\mathcal{S}_X$ é uma $\mathcal{O}_X$-álgebra graduada periódica \sref{II.8.14.12-fr}, e existe
+\oldpage[II]{203}
+algum período $d$ de $\mathcal{S}_X$ tal que os $(\mathcal{P}\mathit{roj}(\mathcal{M}))^{(d,k)}$ $(0\leqslant k\leqslant d-1)$ sejam $(\mathcal{S}_X)^{(d)}$-módulos de tipo finito.
+\end{proposition}
+
+\begin{proof}
+Com efeito, \sref{II.3.1.10-fr} prova que existe um $d$ tal que $\mathcal{S}^{(d)}$ seja gerada por $\mathcal{S}_d=(\mathcal{S}^{(d)})_1$, sendo esta última um $\mathcal{S}_0$-módulo de tipo finito.
+Para provar a primeira afirmação, pode-se, portanto, em virtude de \sref{II.8.14.13.2-fr}, reduzir ao caso $d=1$, e então a proposição decorre de \sref{II.3.2.7-fr}.
+Além disso, levando em conta \sref{II.8.14.13.1-fr}, a segunda afirmação é consequência de \sref{II.2.1.6-fr}[iii] e \sref{II.3.4.3-fr}.
+\end{proof}

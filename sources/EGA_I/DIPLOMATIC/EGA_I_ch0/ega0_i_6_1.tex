@@ -1,0 +1,92 @@
+\section{Planicidade}
+\label{section:0.6-fr}
+
+\begin{env}[6.0]
+\label{0.6.0.0-fr}
+A noção de planicidade se deve a J.-P.~Serre [16]; no que segue, omitem-se
+as demonstrações dos resultados que estão expostos na \emph{Algèbre
+commutative} de N.~Bourbaki, à qual remetemos o leitor. Supomos todos os
+anéis comutativos\footnote{Ver a exposição citada de
+N.~Bourbaki para a generalização da maior parte dos resultados ao caso não
+comutativo.}.
+
+\oldpage[0\textsubscript{I}]{55}
+
+Se $M$, $N$ são dois $A$-módulos, $M'$ (resp. $N'$) um submódulo de $M$
+(resp. $N$), denotaremos por $\operatorname{Im}(M'\otimes_A N')$ o submódulo
+de $M\otimes_A N$, imagem da aplicação canônica
+$M'\otimes_A N'\to M\otimes_A N$.
+\end{env}
+
+\subsection{Módulos planos}
+\label{subsection:0.6.1-fr}
+
+\begin{env}[6.1.1]
+\label{0.6.1.1-fr}
+Seja $M$ um $A$-módulo. As propriedades seguintes são equivalentes:
+\begin{enumerate}
+  \item[$a)$] O funtor $M\otimes_A N$ em $N$ é exato na categoria
+    dos $A$-módulos;
+  \item[$b)$] $\operatorname{Tor}_i^A(M,N)=0$ para todo $i>0$ e todo
+    $A$-módulo $N$;
+  \item[$c)$] $\operatorname{Tor}_1^A(M,N)=0$ para todo $A$-módulo $N$.
+\end{enumerate}
+
+Quando $M$ verifica essas condições, diz-se que $M$ é um
+$A$-\emph{módulo plano}. É claro que todo $A$-módulo livre é plano.
+
+Para que $M$ seja um $A$-módulo plano, basta que para todo ideal
+$\mathfrak{J}$ de $A$, de \emph{tipo finito}, a aplicação canônica
+$M\otimes_A\mathfrak{J}\to M\otimes_A A=M$ seja \emph{injetiva}.
+\end{env}
+
+\begin{env}[6.1.2]
+\EGAReaderTarget{canon-ref.0.6.1.2-fr}{0.6.1.2-fr}
+Todo limite indutivo de $A$-módulos planos é um $A$-módulo plano. Para
+que uma soma direta $\bigoplus_{\lambda\in L}M_\lambda$ de $A$-módulos seja
+um $A$-módulo plano, é necessário e suficiente que cada um dos $A$-módulos
+$M_\lambda$ seja plano. Em particular, todo $A$-módulo projetivo é plano.
+
+Seja
+\[
+  0\longrightarrow M'\longrightarrow M\longrightarrow M''\longrightarrow 0
+\]
+uma sequência exata de $A$-módulos, tal que $M''$ seja \emph{plano}. Então, para
+todo $A$-módulo $N$, a sequência
+\[
+  0\longrightarrow M'\otimes N\longrightarrow M\otimes N
+  \longrightarrow M''\otimes N\longrightarrow 0
+\]
+é exata. Além disso, para que $M$ seja plano, é necessário e suficiente então que
+$M'$ o seja (mas pode ocorrer que $M$ e $M'$ sejam planos sem que
+$M''=M/M'$ o seja).
+\end{env}
+
+\begin{env}[6.1.3]
+\label{0.6.1.3-fr}
+Sejam $M$ um $A$-módulo plano, $N$ um $A$-módulo qualquer; para dois
+submódulos $N'$, $N''$ de $N$, tem-se então
+\[
+  \operatorname{Im}(M\otimes(N'+N''))
+  =\operatorname{Im}(M\otimes N')+\operatorname{Im}(M\otimes N'')
+\]
+\[
+  \operatorname{Im}(M\otimes(N'\cap N''))
+  =\operatorname{Im}(M\otimes N')\cap\operatorname{Im}(M\otimes N'')
+\]
+(imagens tomadas em $M\otimes N$).
+\end{env}
+
+\begin{env}[6.1.4]
+\label{0.6.1.4-fr}
+Sejam $M$, $N$ dois $A$-módulos, $M'$ (resp. $N'$) um submódulo de $M$
+(resp. $N$), e suponhamos que um dos módulos $M/M'$, $N/N'$ seja plano.
+Então tem-se
+\[
+  \operatorname{Im}(M'\otimes N')
+  =\operatorname{Im}(M'\otimes N)\cap\operatorname{Im}(M\otimes N')
+\]
+(imagens em $M\otimes N$). Em particular, se $\mathfrak{J}$ é um ideal
+de $A$ e se $M/M'$ é plano, tem-se
+$\mathfrak{J}M'=M'\cap\mathfrak{J}M$.
+\end{env}

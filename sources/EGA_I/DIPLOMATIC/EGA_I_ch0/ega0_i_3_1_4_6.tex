@@ -1,0 +1,95 @@
+% R586: EGA I, 0, 3.1.4--3.1.6.
+% Tradução: OpenAI Codex, GPT-6.1 Sol, esforço Ultra.
+\begin{env}[3.1.4]
+\label{0.3.1.4-fr}
+Quando $\Sigma$ é a espécie de estrutura de grupo ou de anel, o fato de que
+o pré-feixe $U\to\mathcal{F}(U)$ com valores em $\boldsymbol{K}$ é um
+feixe de \emph{conjuntos} implica \emph{ipso facto} que ele é um
+feixe \emph{com valores em $\boldsymbol{K}$} (isto é, um feixe de
+grupos ou de anéis no sentido de (G))%
+\footnote{Isto se deve a que, na categoria $\boldsymbol{K}$, todo morfismo
+que é uma \emph{bijeção} (como aplicação de conjuntos) é um
+\emph{isomorfismo}. Isto já não é verdade quando $\boldsymbol{K}$ é, por exemplo,
+a categoria dos espaços topológicos.}. Mas isto deixa de valer
+quando, por exemplo, $\boldsymbol{K}$ é a categoria dos \emph{anéis
+topológicos} (com as representações contínuas como morfismos): um
+feixe com valores em $\boldsymbol{K}$ é um feixe de anéis
+$U\to\mathcal{F}(U)$ tal que, para todo aberto $U$ e toda cobertura de $U$
+por abertos $U_\alpha\subset U$, a topologia do anel $\mathcal{F}(U)$
+seja \emph{a menos fina} que torna contínuas as representações
+$\mathcal{F}(U)\to\mathcal{F}(U_\alpha)$. Neste caso, diz-se que
+$U\to\mathcal{F}(U)$, considerado como feixe de anéis (sem topologia), é
+\emph{subjacente} ao feixe de anéis topológicos
+$U\to\mathcal{F}(U)$. Os morfismos
+$u_V:\mathcal{F}(V)\to\mathcal{G}(V)$ ($V$ aberto arbitrário de $X$) de
+feixes de anéis topológicos são, portanto, homomorfismos dos feixes de
+anéis subjacentes tais que $u_V$ é \emph{contínuo} para todo aberto
+$V\subset X$; para distingui-los dos homomorfismos quaisquer dos
+feixes de anéis subjacentes, chamam-se homomorfismos
+\emph{contínuos} de feixes de anéis topológicos. Há definições e
+convenções análogas para os feixes de espaços topológicos ou de grupos
+topológicos.
+\end{env}
+
+\oldpage[0\textsubscript{I}]{25}
+
+\begin{env}[3.1.5]
+\label{0.3.1.5-fr}
+É claro que, para toda categoria $\boldsymbol{K}$, se $\mathcal{F}$ é um
+pré-feixe (respectivamente, um feixe) sobre $X$ com valores em $\boldsymbol{K}$ e $U$ é um
+aberto de $X$, os $\mathcal{F}(V)$ para os abertos $V\subset U$ constituem
+um pré-feixe (respectivamente, um feixe) com valores em $\boldsymbol{K}$, que se
+chama pré-feixe (respectivamente, feixe) \emph{induzido} por $\mathcal{F}$ em $U$ e
+se denota por $\mathcal{F}|U$.
+
+Para todo morfismo $u:\mathcal{F}\to\mathcal{G}$ de pré-feixes sobre $X$ com
+valores em $\boldsymbol{K}$, denota-se por $u|U$ o morfismo
+$\mathcal{F}|U\to\mathcal{G}|U$ formado pelos $u_V$ para $V\subset U$.
+\end{env}
+
+\begin{env}[3.1.6]
+\label{0.3.1.6-fr}
+Suponhamos agora que a categoria $\boldsymbol{K}$ admite \emph{limites
+indutivos} (T, 1.8); então, para todo pré-feixe (e, em particular, todo
+feixe) $\mathcal{F}$ sobre $X$ com valores em $\boldsymbol{K}$ e todo $x\in X$,
+pode-se definir o \emph{talo} $\mathcal{F}_x$ como o objeto de $\boldsymbol{K}$
+que é o limite indutivo dos $\mathcal{F}(U)$ segundo o conjunto filtrante (para
+$\supset$) das vizinhanças abertas $U$ de $x$ em $X$, e para os morfismos
+$\rho_U^V:\mathcal{F}(V)\to\mathcal{F}(U)$. Se
+$u:\mathcal{F}\to\mathcal{G}$ é um morfismo de pré-feixes com valores em
+$\boldsymbol{K}$, define-se, para todo $x\in X$, o morfismo
+$u_x:\mathcal{F}_x\to\mathcal{G}_x$ como o limite indutivo dos
+$u_U:\mathcal{F}(U)\to\mathcal{G}(U)$ segundo o conjunto das vizinhanças abertas
+de $x$; define-se assim $\mathcal{F}_x$ como funtor covariante em
+$\mathcal{F}$, com valores em $\boldsymbol{K}$, para todo $x\in X$.
+
+Quando $\boldsymbol{K}$ é, além disso, definida por uma espécie de estrutura com
+morfismos $\Sigma$, ainda se chamam \emph{seções sobre $U$} de um
+\emph{feixe $\mathcal{F}$} com valores em $\boldsymbol{K}$ os elementos de
+$\mathcal{F}(U)$, e escreve-se então $\Gamma(U,\mathcal{F})$ em vez de
+$\mathcal{F}(U)$; para $s\in\Gamma(U,\mathcal{F})$ e $V$ aberto contido em
+$U$, escreve-se $s|V$ em vez de $\rho_V^U(s)$; para todo $x\in U$, a imagem
+canônica de $s$ em $\mathcal{F}_x$ é o \emph{germe} de $s$ no ponto $x$,
+denotado por $s_x$ (\emph{nunca empregaremos a notação $s(x)$ neste sentido},
+pois essa notação fica reservada a outra noção relativa aos feixes
+particulares que serão considerados neste Tratado (5.5.1)).
+
+Se então $u:\mathcal{F}\to\mathcal{G}$ é um morfismo de feixes com valores
+em $\boldsymbol{K}$, escreve-se $u(s)$ em vez de $u_V(s)$ para todo
+$s\in\Gamma(U,\mathcal{F})$.
+
+Se $\mathcal{F}$ é um feixe de grupos comutativos, de anéis ou de
+módulos, diz-se que o conjunto dos $x\in X$ tais que
+$\mathcal{F}_x\neq\{0\}$ é o \emph{suporte} de $\mathcal{F}$, denotado por
+$\operatorname{Supp}(\mathcal{F})$; esse conjunto não é necessariamente
+fechado em $X$.
+
+Quando $\boldsymbol{K}$ é definida por uma espécie de estrutura com morfismos,
+\emph{nós nos absteremos sistematicamente de recorrer ao ponto de
+vista dos ``espaços étalé''} no que diz respeito aos feixes com valores em
+$\boldsymbol{K}$; isto é, nunca consideraremos um feixe como
+um espaço topológico (nem mesmo como o conjunto união de seus talos), e
+tampouco consideraremos um morfismo
+$u:\mathcal{F}\to\mathcal{G}$ de tais feixes sobre $X$ como uma aplicação
+contínua de espaços topológicos.
+\end{env}

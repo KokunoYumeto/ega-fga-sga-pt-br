@@ -1,0 +1,307 @@
+\subsection{Anéis completos de frações}
+\label{subsection:0.7.6-fr}
+
+\begin{env}[7.6.1]
+\label{0.7.6.1-fr}
+Sejam $A$ um anel linearmente topologizado, $(\mathfrak J_\lambda)$ um
+sistema fundamental de vizinhanças de 0 em $A$ formado por ideais, $S$ uma parte
+multiplicativa de $A$. Seja $u_\lambda$ o homomorfismo canônico
+$A\to A_\lambda=A/\mathfrak J_\lambda$ e, para
+$\mathfrak J_\mu\subset\mathfrak J_\lambda$, seja $u_{\lambda\mu}$
+o homomorfismo canônico $A_\mu\to A_\lambda$. Ponhamos
+$S_\lambda=u_\lambda(S)$, de modo que
+$u_{\lambda\mu}(S_\mu)=S_\lambda$. Os $u_{\lambda\mu}$ dão
+canonicamente homomorfismos sobrejetivos
+$S_\mu^{-1}A_\mu\to S_\lambda^{-1}A_\lambda$, para os quais esses anéis
+formam um sistema projetivo; denotemos por $A\{S^{-1}\}$ o limite
+projetivo desse sistema. Essa definição não depende do sistema fundamental
+de vizinhanças $(\mathfrak J_\lambda)$ escolhido; com efeito:
+\end{env}
+
+\begin{proposition}[7.6.2]
+\label{0.7.6.2-fr}
+O anel $A\{S^{-1}\}$ é topologicamente isomorfo ao completamento separado do
+anel $S^{-1}A$ para a topologia da qual um sistema fundamental de vizinhanças
+de 0 é formado pelos $S^{-1}\mathfrak J_\lambda$.
+\end{proposition}
+
+Com efeito, se $v_\lambda$ é o homomorfismo canônico
+$S^{-1}A\to S_\lambda^{-1}A_\lambda$ deduzido de $u_\lambda$, o núcleo de
+$v_\lambda$ é $S^{-1}\mathfrak J_\lambda$ e $v_\lambda$ é sobrejetivo,
+de onde a proposição (7.2.1).
+
+\begin{corollary}[7.6.3]
+\label{0.7.6.3-fr}
+Se $S'$ é a imagem canônica de $S$ no completamento separado $\widehat A$ de
+$A$, $A\{S^{-1}\}$ se identifica canonicamente com
+$\widehat A\{{S'}^{-1}\}$.
+\end{corollary}
+
+Note-se que, mesmo se $A$ é separado e completo, o mesmo não ocorre com
+$S^{-1}A$ para a topologia definida pelos
+$S^{-1}\mathfrak J_\lambda$, como se vê, por exemplo, tomando para $S$
+o conjunto dos $f^n$ ($n\geq0$), onde $f$ é topologicamente nilpotente e não
+nilpotente: com efeito, $S^{-1}A$ não se reduz a 0 e, por outro lado, para todo
+$\lambda$ existe $n$ tal que $f^n\in J_\lambda$, logo
+$1=f^n/f^n\in S^{-1}\mathfrak J_\lambda$ e
+$S^{-1}\mathfrak J_\lambda=S^{-1}A$.
+
+\oldpage[0\textsubscript{I}]{73}
+
+\begin{corollary}[7.6.4]
+\label{0.7.6.4-fr}
+Se, em $A$, $0$ não pertence ao fecho de $S$, o anel $A\{S^{-1}\}$ não se
+reduz a $0$.
+\end{corollary}
+
+Com efeito, $0$ não pertence ao fecho de $\{1\}$ no anel $S^{-1}A$; caso contrário,
+ter-se-ia $1\in S^{-1}\mathfrak J_\lambda$ para todo ideal aberto
+$\mathfrak J_\lambda$ de $A$, e disso resultaria que
+$\mathfrak J_\lambda\cap S\neq\varnothing$ para todo $\lambda$, contrariando
+a hipótese.
+
+\begin{env}[7.6.5]
+\label{0.7.6.5-fr}
+Diremos que $A\{S^{-1}\}$ é o \emph{anel completo das frações} de $A$
+que têm seus denominadores em $S$. Com as notações precedentes, é claro
+que a imagem inversa de $S^{-1}\mathfrak J_\lambda$ em $A$ contém
+$\mathfrak J_\lambda$, logo a aplicação canônica $A\to S^{-1}A$ é
+contínua e, se se compõe essa aplicação com a aplicação canônica
+$S^{-1}A\to A\{S^{-1}\}$, obtém-se um homomorfismo canônico contínuo
+$A\to A\{S^{-1}\}$, limite projetivo dos homomorfismos
+$A\to S_\lambda^{-1}A_\lambda$.
+\end{env}
+
+\begin{env}[7.6.6]
+\label{0.7.6.6-fr}
+O par formado por $A\{S^{-1}\}$ e pela aplicação canônica
+$A\to A\{S^{-1}\}$ é caracterizado pela \emph{propriedade universal}
+seguinte: todo homomorfismo contínuo $u$ de $A$ em um anel linearmente
+topologizado $B$, separado e completo, tal que $u(S)$ seja formado por elementos
+invertíveis em $B$, se fatora de uma só maneira em
+$A\to A\{S^{-1}\}\xrightarrow{u'}B$, onde $u'$ é contínuo. Com efeito, $u$ se
+fatora de uma só maneira em $A\to S^{-1}A\xrightarrow{v'}B$; como, para
+todo ideal aberto $\mathfrak K$ de $B$, $u^{-1}(\mathfrak K)$ contém um
+$\mathfrak J_\lambda$, ${v'}^{-1}(\mathfrak K)$ contém necessariamente
+$S^{-1}\mathfrak J_\lambda$, logo $v'$ é contínuo; como $B$ é separado e
+completo, $v'$ se fatora de uma só maneira em
+$S^{-1}A\to A\{S^{-1}\}\xrightarrow{u'}B$, onde $u'$ é contínuo; de onde nossa
+afirmação.
+\end{env}
+
+\begin{env}[7.6.7]
+\label{0.7.6.7-fr}
+Sejam $B$ um segundo anel linearmente topologizado, $T$ uma parte
+multiplicativa de $B$, $\varphi:A\to B$ um homomorfismo contínuo tal que
+$\varphi(S)\subset T$. Pelo que precede, o homomorfismo contínuo
+$A\xrightarrow{\varphi}B\to B\{T^{-1}\}$ se fatora de modo único em
+$A\to A\{S^{-1}\}\xrightarrow{\varphi'}B\{T^{-1}\}$, onde $\varphi'$ é
+contínuo. Em particular, se $B=A$ e se $\varphi$ é a identidade, vê-se que,
+para $S\subset T$, tem-se um homomorfismo contínuo
+$\rho^{T,S}:A\{S^{-1}\}\to A\{T^{-1}\}$ obtido por passagem ao completamento separado
+a partir de $S^{-1}A\to T^{-1}A$; se $U$ é uma terceira parte
+multiplicativa de $A$ tal que $S\subset T\subset U$, tem-se
+$\rho^{U,S}=\rho^{U,T}\circ\rho^{T,S}$.
+\end{env}
+
+\begin{env}[7.6.8]
+\label{0.7.6.8-fr}
+Sejam $S_1$, $S_2$ duas partes multiplicativas de $A$, e seja $S_2'$ a imagem
+canônica de $S_2$ em $A\{S_1^{-1}\}$; tem-se então um isomorfismo
+topológico canônico
+$A\{(S_1S_2)^{-1}\}\xrightarrow{\sim}A\{S_1^{-1}\}\{{S_2'}^{-1}\}$,
+como se vê partindo do isomorfismo canônico
+$(S_1S_2)^{-1}A\xrightarrow{\sim}{S_2''}^{-1}(S_1^{-1}A)$ (onde $S_2''$ é
+a imagem canônica de $S_2$ em $S_1^{-1}A$), que é bicontínuo.
+\end{env}
+
+\begin{env}[7.6.9]
+\label{0.7.6.9-fr}
+Seja $\mathfrak a$ um ideal \emph{aberto} de $A$; pode-se supor que
+$\mathfrak J_\lambda\subset\mathfrak a$ para todo $\lambda$, e, por conseguinte,
+$S^{-1}\mathfrak J_\lambda\subset S^{-1}\mathfrak a$ no anel
+$S^{-1}A$, isto é, $S^{-1}\mathfrak a$ é um ideal \emph{aberto} de
+$S^{-1}A$; denotaremos por $\mathfrak a\{S^{-1}\}$ seu completamento separado,
+igual a $\varprojlim(S^{-1}\mathfrak a/S^{-1}\mathfrak J_\lambda)$, que é um
+ideal \emph{aberto} de $A\{S^{-1}\}$, isomorfo ao fecho da imagem
+canônica de $S^{-1}\mathfrak a$. Além disso, \emph{o anel discreto
+$A\{S^{-1}\}/\mathfrak a\{S^{-1}\}$ é canonicamente isomorfo a
+$S^{-1}A/S^{-1}\mathfrak a=S^{-1}(A/\mathfrak a)$}. Inversamente, se
+$\mathfrak a'$ é um ideal aberto de $A\{S^{-1}\}$, $\mathfrak a'$ contém
+um ideal da forma $\mathfrak J_\lambda\{S^{-1}\}$, logo é a imagem
+inversa de um ideal de $S^{-1}A/S^{-1}\mathfrak J_\lambda$, que é
+necessariamente (1.2.6) da forma $S^{-1}\mathfrak a$, onde
+$\mathfrak a\supset J_\lambda$. Conclui-se daí que se tem
+$\mathfrak a'=\mathfrak a\{S^{-1}\}$. Em particular (1.2.6):
+\end{env}
+
+\begin{proposition}[7.6.10]
+\label{0.7.6.10-fr}
+A aplicação $\mathfrak p\to\mathfrak p\{S^{-1}\}$ é uma bijeção
+crescente do conjunto dos ideais \textup{primos abertos} $\mathfrak p$ de $A$ tais
+que $\mathfrak p\cap S=\varnothing$ sobre o conjunto dos ideais \textup{primos abertos}
+\oldpage[0\textsubscript{I}]{74}
+de $A\{S^{-1}\}$; além disso, o corpo de frações de
+$A\{S^{-1}\}/\mathfrak p\{S^{-1}\}$ é canonicamente isomorfo ao de
+$A/\mathfrak p$.
+\end{proposition}
+
+\begin{proposition}[7.6.11]
+\label{0.7.6.11-fr}
+\begin{enumerate}
+  \item[\rm(i)] Se $A$ é um anel admissível, o mesmo ocorre com
+    $A'=A\{S^{-1}\}$ e, para todo ideal de definição $\mathfrak J$ de $A$,
+    $\mathfrak J'=\mathfrak J\{S^{-1}\}$ é um ideal de definição de $A'$.
+  \item[\rm(ii)] Sejam $A$ um anel ádico, $\mathfrak J$ um ideal de
+    definição de $A$ tal que $\mathfrak J/\mathfrak J^2$ seja de tipo finito
+    sobre $A/\mathfrak J$; então $A'$ é um anel $\mathfrak J'$-ádico e
+    $\mathfrak J'/\mathfrak J'^2$ é de tipo finito sobre
+    $A'/\mathfrak J'$. Se, além disso, $A$ é noetheriano, o mesmo ocorre com
+    $A'$.
+\end{enumerate}
+\end{proposition}
+
+\begin{enumerate}
+  \item[\rm(i)] Se $\mathfrak J$ é um ideal de definição em $A$, é
+    claro que $S^{-1}\mathfrak J$ é um ideal de definição no anel
+    topológico $S^{-1}A$, pois tem-se
+    $(S^{-1}\mathfrak J)^n=S^{-1}\mathfrak J^n$. Sejam $A''$ o anel separado
+    associado a $S^{-1}A$, $\mathfrak J''$ a imagem de $S^{-1}\mathfrak J$ em
+    $A''$; a imagem de $S^{-1}\mathfrak J^n$ é $\mathfrak J''^n$, logo
+    $\mathfrak J''^n$ tende a 0 em $A''$; como $\mathfrak J'$ é
+    o fecho de $\mathfrak J''$ em $A'$, $\mathfrak J'^n$ está contido
+    no fecho de $\mathfrak J''^n$, logo tende a 0 em $A'$.
+  \item[\rm(ii)] Ponhamos $A_i=A/\mathfrak J^{i+1}$ e, para $i\leq j$, seja
+    $u_{ij}$ o homomorfismo canônico
+    $A/\mathfrak J^{j+1}\to A/\mathfrak J^{i+1}$; seja $S_i$ a imagem
+    canônica de $S$ em $A_i$, e ponhamos $A_i'=S_i^{-1}A_i$; seja, enfim,
+    $u_{ij}':A_j'\to A_i'$ o homomorfismo deduzido canonicamente de $u_{ij}$.
+    Mostremos que o sistema projetivo $(A_i',u_{ij}')$ verifica as condições
+    da prop.~(7.2.7): é claro que os $u_{ij}'$ são sobrejetivos;
+    por outro lado, o núcleo de $u_{ij}'$ é
+    $S_j^{-1}(\mathfrak J^{i+1}/\mathfrak J^{j+1})$ (1.3.2), igual a
+    $\mathfrak J_j'^{i+1}$, onde
+    $\mathfrak J_j'=S_j^{-1}(\mathfrak J/\mathfrak J^{j+1})$; enfim,
+    $\mathfrak J_1'/\mathfrak J_1'^2=S_1^{-1}(\mathfrak J/\mathfrak J^2)$,
+    e, como $\mathfrak J/\mathfrak J^2$ é de tipo finito sobre
+    $A/\mathfrak J^2$, $\mathfrak J_1'/\mathfrak J_1'^2$ é de tipo finito
+    sobre $A_1'$. Enfim, se $A$ é noetheriano, o mesmo ocorre com
+    $A_0'=S_0^{-1}(A/\mathfrak J)$, o que termina de demonstrar a proposição
+    (7.2.8).
+\end{enumerate}
+
+\begin{corollary}[7.6.12]
+\label{0.7.6.12-fr}
+Sob as hipóteses de \textup{(7.6.11, (ii))}, tem-se
+$(\mathfrak J\{S^{-1}\})^n=\mathfrak J^n\{S^{-1}\}$.
+\end{corollary}
+
+Isso resulta, com efeito, de (7.2.7) e da demonstração de (7.6.11).
+
+\begin{proposition}[7.6.13]
+\label{0.7.6.13-fr}
+Sejam $A$ um anel ádico noetheriano, $S$ uma parte multiplicativa de $A$;
+então $A\{S^{-1}\}$ é um $A$-módulo plano.
+\end{proposition}
+
+Com efeito, se $\mathfrak J$ é um ideal de definição de $A$,
+$A\{S^{-1}\}$ é o completamento separado do anel noetheriano $S^{-1}A$ munido
+da topologia $S^{-1}\mathfrak J$-pré-ádica; por conseguinte (7.3.3),
+$A\{S^{-1}\}$ é um $S^{-1}A$-módulo plano; como $S^{-1}A$ é um
+$A$-módulo plano (6.3.1), a proposição resulta da transitividade da
+planicidade (6.2.1).
+
+\begin{corollary}[7.6.14]
+\label{0.7.6.14-fr}
+Sob as hipóteses de \textup{(7.6.13)}, seja $S'\subset S$ uma segunda parte
+multiplicativa de $A$; então $A\{S^{-1}\}$ é um
+$A\{{S'}^{-1}\}$-módulo plano.
+\end{corollary}
+
+Com efeito (7.6.8), $A\{S^{-1}\}$ se identifica canonicamente com
+$A\{{S'}^{-1}\}\{S_0^{-1}\}$, onde $S_0$ é a imagem canônica de $S$ em
+$A\{{S'}^{-1}\}$, e $A\{{S'}^{-1}\}$ é noetheriano (7.6.11).
+
+\begin{env}[7.6.15]
+\label{0.7.6.15-fr}
+Para todo elemento $f$ de um anel linearmente topologizado $A$,
+denotaremos por $A_{\{f\}}$ o anel completo de frações $A\{S_f^{-1}\}$,
+onde $S_f$ é o conjunto multiplicativo dos $f^n$ ($n\geq 0$); para todo
+ideal aberto $\mathfrak a$ de $A$, escreveremos $\mathfrak a_{\{f\}}$ em
+vez de $\mathfrak a\{S_f^{-1}\}$. Se $g$ é um segundo elemento de $A$, tem-se
+um homomorfismo canônico contínuo $A_{\{f\}}\to A_{\{fg\}}$ (7.6.7).
+Quando $f$ percorre uma parte multiplicativa $S$ de $A$, os $A_{\{f\}}$
+formam, portanto, um sistema indutivo filtrante de anéis para os homomorfismos
+precedentes; poremos
+$A_{\{S\}}=\varinjlim_{f\in S}A_{\{f\}}$. Para todo $f\in S$, tem-se um
+homomorfismo $A_{\{f\}}\to A\{S^{-1}\}$ (7.6.7), e
+\oldpage[0\textsubscript{I}]{75}
+esses homomorfismos formam um sistema indutivo; por passagem ao limite
+indutivo, definem, portanto, um homomorfismo canônico
+$A_{\{S\}}\to A\{S^{-1}\}$.
+\end{env}
+
+\begin{proposition}[7.6.16]
+\label{0.7.6.16-fr}
+Se $A$ é um anel noetheriano, $A\{S^{-1}\}$ é um módulo plano sobre
+$A_{\{S\}}$.
+\end{proposition}
+
+Com efeito (7.6.14), $A\{S^{-1}\}$ é plano sobre cada um dos anéis
+$A_{\{f\}}$ para $f\in S$, e a conclusão resulta de (6.2.3).
+
+\begin{proposition}[7.6.17]
+\label{0.7.6.17-fr}
+Seja $\mathfrak p$ um ideal primo aberto em um anel admissível $A$, e
+seja $S=A\setmin\mathfrak p$. Então os anéis $A\{S^{-1}\}$ e $A_{\{S\}}$ são
+anéis locais, o homomorfismo canônico
+$A_{\{S\}}\to A\{S^{-1}\}$ é local e os corpos residuais de $A_{\{S\}}$
+e $A\{S^{-1}\}$ são canonicamente isomorfos ao corpo de frações de
+$A/\mathfrak p$.
+\end{proposition}
+
+Com efeito, seja $\mathfrak J\subset\mathfrak p$ um ideal de definição de
+$A$; tem-se $S^{-1}\mathfrak J\subset S^{-1}\mathfrak p=\mathfrak p
+A_{\mathfrak p}$, logo $A_{\mathfrak p}/S^{-1}\mathfrak J$ é um anel
+local; conclui-se de (7.1.12), (7.6.9) e (7.6.11, (i)) que
+$A\{S^{-1}\}$ é um anel local. Ponhamos
+$\mathfrak m=\varinjlim_{f\in S}\mathfrak p_{\{f\}}$, que é um ideal de
+$A_{\{S\}}$; vamos ver que todo elemento de $A_{\{S\}}$ que não pertence
+a $\mathfrak m$ é invertível. Com efeito, tal elemento é a imagem em
+$A_{\{S\}}$ de um elemento $z\in A_{\{f\}}$ que não pertence a
+$\mathfrak p_{\{f\}}$, para um $f\in S$; sua imagem canônica $z_0$ em
+$A_{\{f\}}/\mathfrak J_{\{f\}}=S_f^{-1}(A/\mathfrak J)$ não pertence, portanto,
+a $S_f^{-1}(\mathfrak p/\mathfrak J)$ (7.6.9), o que significa que
+$z_0=\overline{x}/\overline{f}^k$, onde $x\notin\mathfrak p$ e
+$\overline{x},\overline{f}$ são as classes de $x,f$ mod.~$\mathfrak J$.
+Como $x\in S$, tem-se $g=xf\in S$, e, em $S_g^{-1}A$,
+$y_0=x^{k+1}/g^k$, imagem canônica de $x/f^k\in S_f^{-1}A$, admite um
+inverso $x^{k-1}f^{2k}/g^k$. Isso implica \emph{a fortiori} que a imagem de
+$y_0$ em $S_g^{-1}A/S_g^{-1}\mathfrak J$ é invertível, logo (7.6.9 e
+7.1.12) a imagem canônica $y$ de $z$ em $A_{\{g\}}$ é invertível;
+a imagem de $z$ em $A_{\{S\}}$ (igual à de $y$) é, por conseguinte,
+invertível. Vê-se, portanto, que $A_{\{S\}}$ é um anel local de ideal maximal
+$\mathfrak m$; além disso, a imagem de $\mathfrak p_{\{f\}}$ em
+$A\{S^{-1}\}$ está contida no ideal maximal $\mathfrak p\{S^{-1}\}$ desse
+anel; \emph{a fortiori}, a imagem de $\mathfrak m$ em
+$A\{S^{-1}\}$ está contida em $\mathfrak p\{S^{-1}\}$, logo
+o homomorfismo canônico $A_{\{S\}}\to A\{S^{-1}\}$ é local. Enfim,
+como todo elemento de $A\{S^{-1}\}/\mathfrak p\{S^{-1}\}$ é imagem de um
+elemento de um anel $S_f^{-1}A$ para um $f\in S$ conveniente,
+o homomorfismo $A_{\{S\}}\to A\{S^{-1}\}/\mathfrak p\{S^{-1}\}$ é
+sobrejetivo e dá, portanto, por passagem aos quocientes, um isomorfismo dos corpos
+residuais.
+
+\begin{corollary}[7.6.18]
+\label{0.7.6.18-fr}
+Sob as hipóteses de \textup{(7.6.17)}, se se supõe, além disso, que $A$ é um anel
+ádico noetheriano, os anéis locais $A\{S^{-1}\}$ e $A_{\{S\}}$ são
+noetherianos, e $A\{S^{-1}\}$ é um $A_{\{S\}}$-módulo fielmente plano.
+\end{corollary}
+
+Já se sabe (7.6.11, (ii)) que $A\{S^{-1}\}$ é noetheriano e
+$A_{\{S\}}$-plano (7.6.16); como o homomorfismo
+$A_{\{S\}}\to A\{S^{-1}\}$ é local, conclui-se daí que $A\{S^{-1}\}$ é
+um $A_{\{S\}}$-módulo fielmente plano (6.6.2), e, por conseguinte, que $A_{\{S\}}$
+é noetheriano (6.5.2).
+

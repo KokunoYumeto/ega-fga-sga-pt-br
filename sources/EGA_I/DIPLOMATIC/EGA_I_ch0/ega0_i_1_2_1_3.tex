@@ -1,0 +1,38 @@
+\oldpage[0\textsubscript{I}]{13}
+\subsection{Módulos e anéis de frações}
+\label{subsection:0.1.2-fr}
+
+\begin{env}[1.2.1]
+\label{0.1.2.1-fr}
+Diz-se que um subconjunto $S$ de um anel $A$ é \emph{multiplicativo} se $1\in S$ e se o produto de dois elementos de $S$ pertence a $S$.
+Os exemplos mais importantes para o que segue serão: $1^\circ$ o conjunto $S_f$ das potências $f^n$ ($n\geq 0$) de um elemento $f\in A$; $2^\circ$ o complementar $A\setmin\mathfrak{p}$ de um ideal \emph{primo} $\mathfrak{p}$ de $A$.
+\end{env}
+
+\begin{env}[1.2.2]
+\label{0.1.2.2-fr}
+Sejam $S$ um subconjunto multiplicativo de um anel $A$ e $M$ um $A$-módulo; no conjunto $M\times S$, a relação entre pares $(m_1,s_1)$, $(m_2,s_2)$:
+\[
+  \text{<<~existe $s\in S$ tal que $s(s_1m_2-s_2m_1)=0$~>>}
+\]
+é uma relação de equivalência.
+Denota-se por $S^{-1}M$ o conjunto quociente de $M\times S$ por essa relação, e por $m/s$ a imagem canônica em $S^{-1}M$ do par $(m,s)$; chama-se aplicação \emph{canônica} de $M$ em $S^{-1}M$ a aplicação $i_M^S:m\to m/1$ (também denotada por $i^S$).
+Essa aplicação, em geral, não é nem injetiva nem sobrejetiva; seu núcleo é o conjunto dos $m\in M$ tais que existe um $s\in S$ para o qual $sm=0$.
+
+Em $S^{-1}M$ define-se uma lei de grupo aditivo tomando
+\[
+  (m_1/s_1)+(m_2/s_2)=(s_2m_1+s_1m_2)/(s_1s_2)
+\]
+(verifica-se que isso independe das expressões dos elementos de $S^{-1}M$ considerados).
+Em $S^{-1}A$ define-se, além disso, uma lei multiplicativa tomando $(a_1/s_1)(a_2/s_2)=(a_1a_2)/(s_1s_2)$, e finalmente uma lei externa em $S^{-1}M$, com $S^{-1}A$ como conjunto de operadores, pondo $(a/s)(m/s')=(am)/(ss')$.
+Verifica-se assim que $S^{-1}A$ é munido de uma estrutura de anel (chamado \emph{anel de frações de $A$ com denominadores em $S$}) e $S^{-1}M$ de uma estrutura de $S^{-1}A$-módulo (chamado \emph{módulo de frações de $M$ com denominadores em $S$}); para todo $s\in S$, $s/1$ é invertível em $S^{-1}A$, e seu inverso é $1/s$.
+A aplicação canônica $i_A^S$ (respectivamente $i_M^S$) é um homomorfismo de anéis (respectivamente um homomorfismo de $A$-módulos, considerando $S^{-1}M$ como $A$-módulo por meio do homomorfismo $i_A^S:A\to S^{-1}A$).
+\end{env}
+
+\begin{env}[1.2.3]
+\label{0.1.2.3-fr}
+Se $S_f=\{f^n\}_{n\geq 0}$ para um $f\in A$, escreve-se $A_f$ e $M_f$ em vez de $S_f^{-1}A$ e $S_f^{-1}M$; quando $A_f$ é considerado como álgebra sobre $A$, pode-se escrever $A_f=A[1/f]$.
+$A_f$ é isomorfo à álgebra quociente $A[T]/(fT-1)A[T]$.
+Quando $f=1$, $A_f$ e $M_f$ se identificam canonicamente com $A$ e $M$; se $f$ é nilpotente, $A_f$ e $M_f$ se reduzem a $0$.
+
+Quando $S=A\setmin\mathfrak{p}$, onde $\mathfrak{p}$ é um ideal primo de $A$, escreve-se $A_{\mathfrak{p}}$ e $M_{\mathfrak{p}}$ em vez de $S^{-1}A$ e $S^{-1}M$; $A_{\mathfrak{p}}$ é um \emph{anel local} cujo ideal maximal $\mathfrak{q}$ é gerado por $i_A^S(\mathfrak{p})$, e tem-se $(i_A^S)^{-1}(\mathfrak{q})=\mathfrak{p}$; passando aos quocientes, $i_A^S$ dá um monomorfismo do anel íntegro $A/\mathfrak{p}$ no corpo $A_{\mathfrak{p}}/\mathfrak{q}$, que se identifica com o corpo de frações de $A/\mathfrak{p}$.
+\end{env}

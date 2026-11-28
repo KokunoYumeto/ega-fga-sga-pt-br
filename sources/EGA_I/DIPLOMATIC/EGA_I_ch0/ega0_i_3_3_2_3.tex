@@ -1,0 +1,57 @@
+% R592: whole EGA I Chapter0 3.3.2–3; source-faithful translation.
+% OpenAI Codex, GPT-6.1 Sol, Ultra; no human review claimed.
+\begin{env}[3.3.2]
+\label{0.3.3.2-fr}
+Com as mesmas notações, seja $\mathcal{G}_\lambda$ um segundo feixe sobre
+$U_\lambda$ (para todo $\lambda\in L$), com valores em $\boldsymbol{K}$, e seja dado para todo par $(\lambda,\mu)$ um isomorfismo
+\[
+  \omega_{\lambda\mu}:
+  \mathcal{G}_\mu|(U_\lambda\cap U_\mu)
+  \xrightarrow{\sim}
+  \mathcal{G}_\lambda|(U_\lambda\cap U_\mu),
+\]
+esses isomorfismos verificam a condição de colagem. Suponhamos, por fim, dado
+para cada $\lambda$ um morfismo
+$u_\lambda:\mathcal{F}_\lambda\to\mathcal{G}_\lambda$, e que os diagramas
+\begin{equation}
+\begin{tikzcd}[column sep=huge,row sep=large]
+\mathcal{F}_\mu|(U_\lambda\cap U_\mu)
+  \arrow[r,"u_\mu"] \arrow[d]
+  & \mathcal{G}_\mu|(U_\lambda\cap U_\mu) \arrow[d] \\
+\mathcal{F}_\lambda|(U_\lambda\cap U_\mu)
+  \arrow[r,"u_\lambda"']
+  & \mathcal{G}_\lambda|(U_\lambda\cap U_\mu)
+\end{tikzcd}
+\tag{3.3.2.1}\label{0.3.3.2.1-fr}
+\end{equation}
+sejam comutativos. Então, se $\mathcal{G}$ é obtido por colagem dos
+$\mathcal{G}_\lambda$ por meio dos $\omega_{\lambda\mu}$, existe um
+morfismo $u:\mathcal{F}\to\mathcal{G}$ e um só tal que os diagramas
+
+\oldpage[0\textsubscript{I}]{29}
+
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+\mathcal{F}|U_\lambda
+  \arrow[r,"u|U_\lambda"] \arrow[d]
+  & \mathcal{G}|U_\lambda \arrow[d] \\
+\mathcal{F}_\lambda
+  \arrow[r,"u_\lambda"']
+  & \mathcal{G}_\lambda
+\end{tikzcd}
+\]
+sejam comutativos~; isso decorre imediatamente de (3.2.3). A correspondência entre
+a família $(u_\lambda)$ e $u$ é uma bijeção funtorial do subconjunto de
+$\prod_\lambda\operatorname{Hom}(\mathcal{F}_\lambda,\mathcal{G}_\lambda)$
+que verifica as condições (3.3.2.1) sobre
+$\operatorname{Hom}(\mathcal{F},\mathcal{G})$.
+\end{env}
+
+\begin{env}[3.3.3]
+\label{0.3.3.3-fr}
+Com as notações de (3.3.1), seja $V$ um aberto de $X$~; é imediato que
+as restrições a $V\cap U_\lambda\cap U_\mu$ dos $\theta_{\lambda\mu}$
+satisfazem a condição de colagem para os feixes induzidos
+$\mathcal{F}_\lambda|(V\cap U_\lambda)$ e que o feixe sobre $V$ obtido por
+colagem destes últimos se identifica canonicamente com $\mathcal{F}|V$.
+\end{env}
