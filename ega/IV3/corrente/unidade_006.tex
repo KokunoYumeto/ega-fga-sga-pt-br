@@ -1,0 +1,1758 @@
+\section{Estudo das fibras dos morfismos planos de apresentação finita}
+\label{section:IV.12-fr}
+
+\setcounter{subsection}{-1}
+\subsection{Introdução.}
+\label{subsection:IV.12.0-fr}
+
+\emph{Utilizaremos em toda esta seção as notações gerais de}
+\sref{IV.9.4.1-fr}.
+
+\begin{env}[12.0.1]
+\label{IV.12.0.1-fr}
+Dado um morfismo \emph{localmente de apresentação finita} $f:X\to Y$, vimos
+\sref{IV.9.9} que, para certas propriedades \emph{locais} $\boldsymbol{P}$ de
+pré-esquemas sobre corpos ou de Módulos sobre esses pré-esquemas, o
+conjunto $E$ dos $x\in X$ tais que a propriedade $\boldsymbol{P}$ se verifica,
+para a \emph{fibra} $X_{f(x)}$, no ponto $x$ dessa fibra, é \emph{localmente construtível em} $X$. Propomo-nos mostrar que, para a maioria dessas
+propriedades, se se supuser além disso que o morfismo $f$ é \emph{plano},
+então o conjunto $E$ é até \emph{aberto em} $X$. Do mesmo modo, em
+\sref{IV.9.2}–\sref{IV.9.8}, mostramos que, se $f$ é \emph{de apresentação finita} e se, desta vez, $\boldsymbol{P}$ designa certas propriedades \emph{globais}
+de pré-esquemas sobre corpos ou de Módulos sobre esses pré-esquemas, o
+conjunto $F$ dos $y\in Y$ tais que a propriedade $\boldsymbol{P}$ se
+verifica para a fibra $X_y$ é \emph{localmente construtível em} $Y$.
+Mostraremos que, se se supuser além disso que o morfismo $f$ é
+\emph{próprio} e \emph{plano}, $F$ é até \emph{aberto em} $Y$.
+\end{env}
+
+\begin{env}[12.0.2]
+\label{IV.12.0.2-fr}
+O método geral de demonstração das propriedades em questão compreende
+três etapas. Primeiro, reduz-se ao caso em que $Y$ é \emph{afim} e $X$ é de
+apresentação finita; depois:
+\begin{enumerate}[label=\Alph*)]
+\item Com o auxílio de \sref{IV.8.9.1-fr} (e, eventualmente, de outros
+resultados da \S~8) e de \sref{IV.11.2.6-fr}, reduz-se ao caso em que
+$X$ e $Y$ são \emph{noetherianos}.
+\item Aplicam-se os resultados da \S~9 recordados em
+\sref{IV.12.0.1-fr}, que demonstram que $E$ (resp.\ $F$) é \emph{construtível}.
+\item Para ver que $E$ é aberto, basta, em virtude de
+\EGAUnavailableHyperref{0.9.2.5}{($\mathbf 0_{\mathrm{III}}$,~9.2.5)}, demonstrar que, se $x\in E$, toda \emph{generalização}
+$x'$ de $x$ também pertence a $E$. Utilizando
+($\mathbf{II}$, \EGALink{II.7.1.7}{7.1.7}), vê-se que, como $Y$ é \emph{noetheriano}, existem o
+espectro $Y_1$ de um \emph{anel de valoração discreta} e um morfismo
+$h:Y_1\to X$ tais que, se $y_1$ (resp.\ $y'_1$) é o ponto fechado
+(resp.\ o ponto genérico) de $Y_1$, se tenha $h(y_1)=x$ e
+$h(y'_1)=x'$. Faz-se então a mudança de base
+$g=f\circ h:Y_1\to Y$; levando em conta os resultados das
+\S\S~4 e 6 sobre os pré-esquemas localmente noetherianos sobre
+corpos e as mudanças do corpo de base, reduz-se a demonstrar a
+afirmação em questão para um ponto $x_1$ de
+$X_1=X\times_YY_1$ situado sobre $y_1$ e uma generalização
+$x'_1$ de $x_1$ situada sobre $y'_1$. Como
+$Y_1=\operatorname{Spec}(A)$, onde $A$ é um anel de valoração
+discreta, com uniformizante $t$, deve-se finalmente demonstrar,
+para um $A$-módulo $M$, uma propriedade de $M$, sabendo que
+$M/tM$ possui a mesma propriedade e que $t$ é $M$-\emph{regular}
+(o que decorre da hipótese de planicidade); para isso,
+utilizam-se os resultados de \sref{IV.3.4} e
+\sref{IV.5.12}. Procede-se do mesmo modo para o conjunto
+$F\subset Y$.
+\end{enumerate}
+\end{env}
+
+\oldpage[IV-3]{174}
+
+\subsection{Propriedades locais das fibras de um morfismo plano localmente de apresentação finita.}
+\label{subsection:IV.12.1-fr}
+
+\begin{theorem}[12.1.1]
+\EGAReaderTarget{ega4.c04.thm.12-1-1}{IV.12.1.1-fr}
+Sejam $f:X\to Y$ um morfismo localmente de apresentação finita,
+$\mathcal F$ um $\mathcal O_X$-Módulo $f$-plano e de apresentação finita,
+$\Phi$ uma parte finita de $\mathbf Z\cup\{\pm\infty\}$ e $k$ um
+inteiro. As seguintes partes de $X$ são abertas:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item O conjunto dos $x\in X$ tais que as dimensões dos ciclos
+primos associados a $\mathcal F_{f(x)}$ e que contêm $x$ sejam
+elementos de $\Phi$.
+\item O conjunto dos $x\in X$ tais que todos os ciclos primos
+associados a $\mathcal F_{f(x)}$ e que contêm $x$ tenham dimensão $k$.
+\item O conjunto dos $x\in X$ tais que $x$ não pertença a nenhum
+ciclo primo imerso associado a $\mathcal F_{f(x)}$.
+\item O conjunto dos $x\in X$ tais que $\mathcal F_{f(x)}$ seja
+\textup{equidimensional} no ponto $x$ e possua a propriedade $(S_k)$ no ponto $x$ \textup{\sref{IV.5.7.2}}.
+\item O conjunto dos $x\in X$ tais que
+$\operatorname{coprof}((\mathcal F_{f(x)})_x)\leq k$
+\textup{($\mathbf 0$, \EGALink{0.16.4.9}{16.4.9})}.
+\item O conjunto dos $x\in X$ tais que $\mathcal F_{f(x)}$ seja um
+$\mathcal O_{X_{f(x)}}$-Módulo de Cohen--Macaulay no ponto $x$
+\textup{\sref{IV.5.7.1}}.
+\item O conjunto dos $x\in X$ tais que $\mathcal F_{f(x)}$ seja
+geometricamente reduzido no ponto $x$ \textup{\sref{IV.4.6.22}}.
+\item O conjunto dos $x\in X$ tais que $\mathcal F_{f(x)}$ seja
+geometricamente pontualmente íntegro no ponto $x$
+\textup{\sref{IV.4.6.22}}.
+\end{enumerate}\NotaEdicao{À afirmação~(iv), relativa à equidimensionalidade e à propriedade $(S_k)$, deve-se acrescentar ``para $k\geq1$'', conforme a Lista~3. Ver \EGALink{errata3-A57}{Lista~3, A, IV 12.1.1(iv)}.}
+\end{theorem}
+
+\begin{proof}
+Como as questões são locais em $X$, reduz-se primeiro ao caso em que
+$X=\operatorname{Spec}(B)$ e $Y=\operatorname{Spec}(A)$ são afins e
+$f$ é um morfismo de apresentação finita. Existem então um
+subanel noetheriano $A_0$ de $A$, um $A_0$-pré-esquema de tipo
+finito $X_0$ e um $\mathcal O_{X_0}$-Módulo coerente $\mathcal F_0$ tais
+que $\mathcal F_0\otimes_{A_0}A$ é isomorfo a $\mathcal F$
+\sref{IV.8.9.1-fr}; além disso, em virtude de \sref{IV.11.2.6-fr},
+pode-se supor que $\mathcal F_0$ é $Y_0$-\emph{plano} (com $Y_0=\operatorname{Spec}(A_0)$). Se $h:X\to X_0$ é a projeção
+canônica, o conjunto $E$ dos pontos $x\in X$ nos quais se verifica
+uma das propriedades (i) a (viii) é igual a $h^{-1}(E_0)$, onde
+$E_0$ é o conjunto dos $x_0\in X_0$ nos quais se verifica a
+propriedade correspondente para $\mathcal F_0$. Isso resulta, para
+as propriedades (i) a (iii), de \sref{IV.4.2.7}; para (iv) a
+(vi), de \sref{IV.6.7.1}; e para (vii) e (viii), de
+\sref{IV.4.7.11}.
+
+Assim, reduz-se ao caso em que $A$ e $B$ são \emph{noetherianos}, $f$ é
+de tipo finito e $\mathcal F=\widetilde M$, sendo $M$ um $B$-módulo
+de tipo finito. Por \sref{IV.9.9.2-fr}, sabe-se que $E$ é \emph{construtível}
+para todas as propriedades consideradas; resta, em cada caso, a
+etapa~C) de \sref{IV.12.0.2-fr}, na qual se deve demonstrar que $E$
+é \emph{estável por generalização}.
+
+\begin{env}[12.1.1.1]
+\label{IV.12.1.1.1-fr}
+Comecemos pelo caso~(iii), o mais simples. Seja $x'\ne x$ uma
+generalização de $x$ em $X$. Ponhamos $y=f(x)$, $y'=f(x')$; existem o espectro $Y_1$ de um anel de valoração discreta e um
+morfismo $u:Y_1\to X$ tais que, se $y_1$ e $y'_1$ são,
+respectivamente, o ponto fechado e o ponto genérico de $Y_1$,
+se tenha $u(y_1)=x$ e $u(y'_1)=x'$ ($\mathbf{II}$, \EGALink{II.7.1.7}{7.1.7}).
+Ponhamos $g=f\circ u:Y_1\to Y$. Se
+$X_1=X\times_YY_1$, existe uma $Y_1$-seção
+$u_1:Y_1\to X_1$ tal que $u=g_1\circ u_1$, onde
+$g_1:X_1\to X$ é a projeção canônica. Se
+$x_1=u_1(y_1)$, $x'_1=u_1(y'_1)$, tem-se
+$g_1(x_1)=x$ e $g_1(x'_1)=x'$, e $x'_1$ é uma
+generalização de $x_1$. Aplicando novamente
+\sref{IV.4.2.7}, vê-se
+\oldpage[IV-3]{175}
+que se reduz ao caso em que $Y=\operatorname{Spec}(A)$ é o
+espectro de um anel de valoração discreta, sendo $y$ o ponto
+fechado e $y'$ o ponto genérico de $Y$. Se $t$ é um
+uniformizante de $A$, a hipótese de que $\mathcal F$ é $f$-plano
+implica que $t$ é $\mathcal F$-\emph{regular} \EGAUnavailableHyperref{0.6.3.4}{($\mathbf 0_{\mathrm I}$,~6.3.4)}.
+Por hipótese, nenhum dos ciclos primos imersos associados a
+$\mathcal F/t\mathcal F$ contém $x$. Então, de
+\sref{IV.3.4.4}, resulta que $x$ não pertence a nenhum ciclo
+primo imerso associado a $\mathcal F$, e o mesmo vale para toda
+generalização de $x$. Em particular, $x'$ não pertence a nenhum
+ciclo primo imerso associado a $\mathcal F$, nem
+\emph{a fortiori} a nenhum dos associados a $\mathcal F_{y'}$
+(pois $X_{y'}$ é um subpré-esquema induzido em um aberto de $X$).
+\end{env}
+
+\begin{env}[12.1.1.2]
+\label{IV.12.1.1.2-fr}
+Consideremos agora os casos~(iv) e~(v) (o caso~(vi) não passa de
+um caso particular de~(v)). Procede-se como acima, usando
+\sref{IV.6.7.1} em lugar de \sref{IV.4.2.7}, e reduz-se ao caso
+em que $Y$ é o espectro de um anel de valoração discreta $A$.
+
+O anel $C=\mathcal O_{X,x}$ é então um localizado de uma
+$A$-álgebra de tipo finito; portanto, é catenário
+\sref{IV.5.6.4}. Por hipótese, o $C$-módulo $M_x/tM_x$
+satisfaz $(S_k)$ e é equidimensional (resp.\ tem-se
+$\operatorname{coprof}(M_x/tM_x)\leq k$). Deduz-se, pois, de
+\sref{IV.5.12.2} (resp.\ de ($\mathbf 0$, \EGALink{0.16.4.10}{16.4.10})) que $M_x$
+satisfaz $(S_k)$ e é equidimensional (resp.\ que
+$\operatorname{coprof}(M_x)\leq k$), pois $t$ é $M_x$-regular
+e pertence ao ideal maximal de $C$. Daí as conclusões, já que
+$x'$ é uma generalização de $x$ e
+$(\mathcal F_{y'})_{x'}=\mathcal F_{x'}$.
+\end{env}
+
+\begin{env}[12.1.1.3]
+\label{IV.12.1.1.3-fr}
+Passemos aos casos~(vii) e~(viii). Pode-se evidentemente substituir $Y$ pelo
+subesquema íntegro cujo espaço subjacente é
+$\overline{\{y'\}}$ e $X$ por
+$f^{-1}(\overline{\{y'\}})$ sem alterar as fibras em $y$ e
+$y'$; pode-se, portanto, supor que $A$ é íntegro, com corpo
+de frações $K=\boldsymbol{k}(y')$. Sabe-se por \sref{IV.4.5.11} e
+\sref{IV.4.7.8} que existe uma extensão finita $K'$ de $K$
+tal que, para o $(\mathcal O_X\otimes_AK')$-Módulo
+$\mathcal F'=\mathcal F\otimes_AK'$, os ciclos primos associados
+são geometricamente irredutíveis e os comprimentos geométricos
+de $\mathcal F'$ nos pontos maximais $z'_i$ de seu suporte são,
+respectivamente, iguais aos comprimentos de
+$\mathcal F'_{z'_i}$ nesses pontos; é equivalente, portanto, dizer que $\mathcal F$ é
+geometricamente reduzido (resp.\ geometricamente
+pontualmente íntegro) em um ponto $x'$ de
+$X_{y'}=X\otimes_AK$, ou dizer que $\mathcal F'$ é
+\emph{reduzido} (resp.\ \emph{íntegro}) nos pontos de
+$X\otimes_AK'$ situados sobre $x'$, levando em conta \sref{IV.4.2.7}.
+Seja $A'$ uma $A$-álgebra finita cujo corpo de frações é
+$K'$. Por \sref{IV.4.7.11}, em todo ponto de
+$X\otimes_AA'$ situado sobre $x$, o Módulo
+$\mathcal F\otimes_AA'$ possui a propriedade~(vii)
+(resp.~(viii)). Substituindo $A$ por $A'$ e $X$ por
+$X\otimes_AA'$, vê-se que basta demonstrar que $\mathcal F_{f(x')}$
+é \emph{reduzido} (resp.\ \emph{íntegro}) em toda generalização
+$x'$ de $x$. Procede-se então como em
+\sref{IV.12.1.1.1-fr}, utilizando desta vez
+\sref{IV.4.7.11}, e reduz-se novamente ao caso em que $A$
+é um anel de valoração discreta, $y$ é o ponto fechado,
+$y'$ o ponto genérico de $Y$ e o uniformizante $t$ de $A$
+é um elemento $M$-\emph{regular}. Como, por hipótese,
+$\mathcal F/t\mathcal F$ é reduzido (resp.\ íntegro) no ponto $x$,
+resulta de \sref{IV.3.4.6} (resp.\ de
+\sref{IV.3.4.5}) que $\mathcal F$ é reduzido (resp.\ íntegro)
+em $x$ e, portanto, também em uma vizinhança de $x$,
+em particular em $x'$. Isso conclui a demonstração nos
+casos~(vii) e~(viii).
+\end{env}
+
+\begin{env}[12.1.1.4]
+\label{IV.12.1.1.4-fr}
+Resta examinar os casos~(i) e~(ii). Substituindo $Y$ pelo
+subesquema íntegro cujo espaço subjacente é
+$\overline{\{y'\}}$, pode-se restringir ao caso em que $Y$
+é irredutível e $y'$ é seu ponto genérico. Seja $z'$ um ponto
+genérico de um ciclo primo associado a $\mathcal F_{y'}$
+\oldpage[IV-3]{176}
+que contém $x'$, e seja $Z'$ o fecho de $z'$ em $X$, de modo
+que $x\in Z'$. Para tratar o caso~(i), basta demonstrar a
+
+\begin{proposition}[12.1.1.5]
+\label{IV.12.1.1.5-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano,
+$f:X\to Y$ um morfismo localmente de tipo finito e
+$\mathcal F$ um $\mathcal O_X$-Módulo coerente e $f$-\textup{plano}~;
+para todo $y\in Y$, ponhamos
+$\mathcal F_y=\mathcal F\otimes_{\mathcal O_Y}\boldsymbol{k}(y)$.
+Seja $z'$ um ponto de $X$, seja $y'=f(z')$ e
+suponhamos que $z'\in\operatorname{Ass}(\mathcal F_{y'})$.
+Sejam $Z'$ \textup{(resp. $Y'$)} o subpré-esquema reduzido
+de $X$ \textup{(resp. $Y$)} cujo espaço subjacente é o fecho
+de $\{z'\}$ em $X$ \textup{(resp.} de $\{y'\}$ em $Y$\textup{)}.
+Então, para todo $y\in f(Z')$, as dimensões de todas
+as componentes irredutíveis de $Z'_y$ são iguais a
+$\dim(Z'_{y'})$ (dimensão do fecho de $z'$ em
+$X_{y'}$) \textup{(o que exprimiremos adiante
+\sref{IV.13.2.2-fr}, dizendo que a restrição
+$Z'\to Y'$ de $f$ é um morfismo \emph{equidimensional})}~;
+além disso, em todo ponto maximal $z$ de $Z'_y$,
+tem-se $z\in\operatorname{Ass}(\mathcal F_y)$.
+\end{proposition}
+
+Para isso, reduziremos ao caso em que $Y$ é o espectro
+de um anel de valoração discreta. Tomemos o espectro
+$Y_1$ de um anel de valoração discreta e um morfismo
+$h:Y_1\to X$ tal que $h(y_1)=z$ e $h(y'_1)=z'$,
+sendo $y_1$ e $y'_1$, respectivamente, o ponto fechado
+e o ponto genérico de $Y_1$ ($\mathbf{II}$, \EGALink{II.7.1.7}{7.1.7}).
+Sejam $g=f\circ h:Y_1\to Y$,
+$X_1=X\times_YY_1$, e sejam
+$f_1:X_1\to Y_1$ e $g_1:X_1\to X$ as projeções
+canônicas. Existe uma $Y_1$-seção $h_1:Y_1\to X_1$
+tal que $h=g_1\circ h_1$ ($\mathbf I$, \EGALink{I.3.3.14}{3.3.14}).
+Se $Z'_1=Z'_{y'}\otimes_{\mathbf{k}(y')}\boldsymbol{k}(y'_1)$,
+sabe-se por \sref{IV.4.2.6} que as componentes
+irredutíveis de $Z'_1$ dominam $Z'_{y'}$.
+Seja $z'_1$ o ponto genérico de uma dessas componentes
+que contém $h_1(y'_1)$, de modo que
+$f_1(z'_1)=y'_1$ e $g_1(z'_1)=z'$.
+Como $h_1(y_1)$ é uma especialização de
+$h_1(y'_1)$, é \emph{a fortiori} uma especialização
+de $z'_1$. Seja $z_1$ um ponto genérico de uma das
+componentes irredutíveis de
+$\overline{\{z'_1\}}\cap(X_1)_{y_1}$ que contém
+$h_1(y_1)$. Então $g_1(z_1)$ é uma especialização
+de $g_1(z'_1)=z'$ em $X$, e
+$z=h(y_1)=g_1(h_1(y_1))$ é uma especialização de
+$g_1(z_1)$. Mas, como $f(g_1(z_1))=y$ e $z$ é
+um ponto genérico de $Z'_y$, tem-se necessariamente
+$z=g_1(z_1)$.
+
+Suponhamos agora demonstrado que, se se põe
+$\mathcal F_1=\mathcal F\otimes_{\mathcal O_Y}\mathcal O_{Y_1}$,
+então $z_1\in\operatorname{Ass}((\mathcal F_1)_{y_1})$.
+Resultará de \sref{IV.4.2.7} que
+$z\in\operatorname{Ass}(\mathcal F_y)$; além disso,
+as dimensões de
+$\overline{\{z_1\}}\cap(X_1)_{y_1}$ e de
+$\overline{\{z\}}\cap X_y$ são iguais, e também
+são iguais as dimensões de
+$\overline{\{z'_1\}}\cap(X_1)_{y'_1}$ e de
+$\overline{\{z'\}}\cap X_{y'}$
+\sref{IV.4.2.7}. Reduz-se, portanto, como
+anunciado, ao caso em que $Y$ é o espectro de um
+anel de valoração discreta $A$, sendo $y$ e $y'$,
+respectivamente, seu ponto fechado e seu ponto
+genérico.
+
+Nesse caso, como $z'\in\operatorname{Ass}(\mathcal F_{y'})$,
+tem-se \emph{a fortiori}
+$z'\in\operatorname{Ass}(\mathcal F)$. Se $t$ é um
+uniformizante de $A$, então $t$ é $\mathcal F$-regular
+pela planicidade; logo, por \sref{IV.3.4.3}, tem-se
+$z\in\operatorname{Ass}(\mathcal F/t\mathcal F)
+=\operatorname{Ass}(\mathcal F_y)$.
+Quanto à afirmação relativa às dimensões, ela resulta
+de \sref{IV.7.1.13}, aplicado a um subpré-esquema
+fechado de $X$ cujo espaço subjacente é $Z'$.
+
+Abordemos, por fim, o caso~(ii) de \sref{IV.12.1.1-fr}.
+Com as mesmas notações, é preciso demonstrar que, se
+todos os ciclos primos associados a $\mathcal F_y$ e que
+contêm $x$ têm dimensão $k$, o mesmo vale para todos
+os ciclos primos associados a $\mathcal F_{y'}$ e que
+contêm $x'$. Ora, acaba-se de ver que \emph{todo}
+ciclo primo associado a $\mathcal F_{y'}$ e que contém
+$x'$ tem a mesma dimensão que \emph{um} dos ciclos
+primos associados a $\mathcal F_y$ e que contêm $x$; isso demonstra~(ii).
+\end{env}
+\end{proof}
+
+\begin{remarks}[12.1.2]
+\EGAReaderTarget{ega4.c04.item.12-1-2}{IV.12.1.2-fr}
+\begin{enumerate}[label=(\roman*)]
+\item Nas condições de \sref{IV.12.1.1.5-fr}, com
+$\mathcal F=\mathcal O_X$ (de modo que $f$ é \emph{plano}), em geral
+não se pode afirmar que a restrição $Z'\to Y'$ de $f$
+seja um morfismo plano, nem sequer um morfismo \emph{aberto}.
+Isso é mostrado pelo exemplo \sref{IV.6.5.5},
+\oldpage[IV-3]{177}
+(ii), no qual se toma como $Z'$ uma das duas componentes
+irredutíveis de $X=\operatorname{Spec}(B)$. É imediato
+que esse morfismo restrição não é aberto nos pontos
+de $Z'$ situados sobre o
+\textquotedblleft{}ponto duplo\textquotedblright{}
+de $Y'=Y$.
+\item Sob as hipóteses de \sref{IV.12.1.1.5-fr}, com
+$\mathcal F=\mathcal O_X$, não se pode enfraquecer a condição
+\textquotedblleft{}$f$ é plano\textquotedblright{}
+substituindo-a por
+\textquotedblleft{}$f$ é universalmente aberto\textquotedblright{}
+(cf.\ \sref{IV.2.4.6}), como veremos adiante
+em um exemplo \sref{IV.14.4.10-fr},~(i).
+\end{enumerate}\NotaEdicao{A Lista~3 declara incorreto o exemplo do item~(i), pois o morfismo ali considerado é aberto. Em seu lugar, os autores constroem um exemplo a partir do plano afim complexo, identificando dois pontos fechados distintos e fazendo a mudança de base indicada no adendo. O novo exemplo e sua verificação estão integralmente na lista; a afirmação sobre o exemplo antigo deve ser lida com essa retratação. Ver \EGALink{errata3-B33}{Lista~3, B, 33}.}
+\end{remarks}
+
+\begin{corollary}[12.1.3]
+\label{IV.12.1.3-fr}
+Sob as hipóteses de \textup{\sref{IV.12.1.1-fr}}, a função
+$x\leadsto\operatorname{coprof}((\mathcal F_{f(x)})_x)$
+é semicontínua superiormente em $X$, e a função
+$x\leadsto\operatorname{prof}_x^*(\mathcal F_{f(x)})$
+\textup{\sref{IV.10.8.1-fr}} é semicontínua inferiormente em $X$.
+\end{corollary}
+
+\begin{proof}
+A primeira afirmação é apenas uma formulação equivalente
+de \sref{IV.12.1.1-fr},~(v). Para demonstrar a segunda,
+pode-se primeiro, levando em conta \sref{IV.10.8.7-fr} e \sref{IV.10.8.8-fr}, reduzir, como em
+\sref{IV.12.1.1-fr}, ao caso em que $Y$ é o espectro
+de um anel de valoração discreta $A$, com ponto
+fechado $y$ e ponto genérico $y'$, sendo
+$X=\operatorname{Spec}(B)$ afim e
+$\mathcal F=\widetilde M$, onde $M$ é um $B$-módulo
+de tipo finito. Como $\mathcal F$ é $f$-plano, toda
+componente irredutível de $\operatorname{Supp}(\mathcal F)$
+que contém $x\in X_y$ domina $Y$
+\sref{IV.2.3.4}; em outras palavras, seu ponto
+genérico $z'$ pertence a $X_{y'}$; as componentes
+irredutíveis $Z$ de $\operatorname{Supp}(\mathcal F)$
+que contêm uma generalização $x'$ de $x$ pertencente
+a $X_{y'}$ são, portanto, exatamente as que contêm
+$x$; além disso, por \sref{IV.12.1.1.5-fr}, tem-se
+$\dim(Z_{y'})=\dim(Z_y)$, donde, se
+$T=\operatorname{Supp}(\mathcal F)$,
+$\dim_x(T_y)=\dim_{x'}(T_{y'})$.
+Ademais, para um uniformizante $t$ de $A$, viu-se em
+\sref{IV.12.1.1-fr},~(v) que
+$\operatorname{coprof}(M_x)=\operatorname{coprof}(M_x/tM_x)$; como, por outro lado,
+$\operatorname{coprof}(M_{x'})\leq\operatorname{coprof}(M_x)$ \sref{IV.6.11.5},
+resulta que $\operatorname{coprof}((\mathcal F_{y'})_{x'})\leq
+\operatorname{coprof}((\mathcal F_y)_x)$, e a relação
+$\operatorname{prof}_x^*(\mathcal F_y)\leq
+\operatorname{prof}_{x'}^*(\mathcal F_{y'})$
+decorre então de \sref{IV.10.8.7-fr}.
+\end{proof}
+
+\begin{remark}[12.1.4]
+\label{IV.12.1.4-fr}
+Deduz-se também de \sref{IV.12.1.1-fr},~(i) que a função
+$x\leadsto\dim_x(X_{f(x)})$ é semicontínua
+superiormente em $X$, mas veremos mais adiante
+\sref{IV.13.1.3-fr} que essa propriedade vale \emph{mesmo sem
+supor que $f$ seja plano}.
+\end{remark}
+
+\begin{corollary}[12.1.5]
+\label{IV.12.1.5-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano,
+$f:X\to Y$ um morfismo localmente de tipo finito,
+$\mathcal F$ um $\mathcal O_X$-Módulo coerente e $f$-plano,
+$\mathcal G$ um $\mathcal O_Y$-Módulo coerente, $x$ um ponto
+de $X$ e $y=f(x)$. Suponhamos que $\mathcal G$ possua
+a propriedade $(S_k)$ no ponto $y$ e que
+$\mathcal F_y$ possua a propriedade $(S_k)$ no ponto
+$x$ e seja equidimensional no ponto $x$. Então:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $\mathcal F\otimes_{\mathcal O_Y}\mathcal G$ possui a
+propriedade $(S_k)$ no ponto $x$.
+\item Se, além disso, $Y$ é localmente imersível em
+um esquema regular ou é um pré-esquema excelente
+\textup{\sref{IV.7.8.5}}, existe uma vizinhança de $x$ em
+$X$ na qual
+$\mathcal F\otimes_{\mathcal O_Y}\mathcal G$ possui a
+propriedade $(S_k)$ nessa vizinhança.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Com efeito, por \sref{IV.12.1.1-fr},~(iv), existe uma
+vizinhança aberta $V$ de $x$ tal que, para todo
+$x'\in V$, $\mathcal F_{f(x')}$ satisfaz $(S_k)$ no
+ponto $x'$. Por outro lado, $\mathcal G$ satisfaz
+$(S_k)$ em todos os pontos de
+$Y'=\operatorname{Spec}(\mathcal O_y)$
+\sref{IV.5.7.2}. Substituindo $Y$ por $Y'$ e
+$X$ por $V\times_YY'$, reduz-se, levando
+em conta ($\mathbf I$, \EGALink{I.3.6.5}{3.6.5}), ao caso em que
+$\mathcal G$ satisfaz $(S_k)$ em todo $Y$ e em que,
+para todo $y\in f(X)$, $\mathcal F_y$ possui a
+propriedade $(S_k)$ em todos os pontos de
+$f^{-1}(y)$. Como $\mathcal F$ é $f$-plano,
+sabe-se então por \sref{IV.6.4.1} que
+$\mathcal F\otimes_{\mathcal O_Y}\mathcal G$ possui a
+propriedade $(S_k)$ em $X$, o que demonstra~(i).
+Para demonstrar~(ii), basta observar que, sob as
+hipóteses feitas, $\mathcal G$ possui a
+\oldpage[IV-3]{178}
+propriedade $(S_k)$ em uma vizinhança $U$ de $y$
+em $Y$ \sref{IV.6.11.2} e
+\sref{IV.7.8.3},~(iv). Conclui-se então do mesmo
+modo, substituindo desta vez $Y$ por $U$ e $X$
+por $V\times_YU$.
+\end{proof}
+
+\begin{theorem}[12.1.6]
+\label{IV.12.1.6-fr}
+Sejam $f:X\to Y$ um morfismo \textup{plano} e localmente de
+apresentação finita, e $k$ um inteiro. Os seguintes
+subconjuntos de $X$ são abertos:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item O conjunto dos pontos $x\in X$ tais que
+$X_{f(x)}$ satisfaz a propriedade $(S_k)$ no ponto
+$x$.
+\item O conjunto dos pontos $x\in X$ tais que
+$X_{f(x)}$ satisfaz a propriedade geométrica
+$(R_k)$ no ponto $x$, é equidimensional no ponto $x$
+e, além disso, $x$ não pertence a nenhum ciclo
+primo imerso associado a $X_{f(x)}$.
+\item O conjunto dos pontos $x\in X$ tais que
+$X_{f(x)}$ é geometricamente regular \textup{(isto é,} suave\textup{)}
+no ponto $x$.
+\item O conjunto dos pontos $x\in X$ tais que
+$X_{f(x)}$ é geometricamente normal no ponto $x$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+As etapas A) e B) de \sref{IV.12.0.2-fr} são feitas aqui
+como em \sref{IV.12.1.1-fr}: na etapa A), utilizam-se
+\sref{IV.6.7.8} e, para~(ii), também
+\sref{IV.4.2.7}; na etapa B), utilizam-se
+\sref{IV.9.9.2-fr} e \sref{IV.9.9.4-fr}. Resta examinar
+a etapa C) em cada caso.
+\begin{enumerate}[label=(\roman*)]
+\item[(i)] Como em \sref{IV.12.1.1.2-fr}, reduz-se,
+usando \sref{IV.6.7.8}, ao caso em que $Y$ é o
+espectro de um anel de valoração discreta $A$,
+$X=\operatorname{Spec}(B)$, onde $B$ é uma
+$A$-álgebra de tipo finito, e $x$,
+  $x'$ são dois pontos
+de $X$ tais que $f(x)=y$ é o ponto fechado e
+$y'=f(x')$ é o ponto genérico de $Y$, sendo ainda
+$x'$ uma generalização de $x$. Como se trata de
+demonstrar que $X$ satisfaz $(S_k)$ no ponto $x'$,
+pode-se substituir $X$ por
+$\operatorname{Spec}(\mathcal O_{X,x})$, isto é, supor
+que o anel $B$ é local, que o homomorfismo
+$A\to B$ é local e que $B$ é uma $A$-álgebra
+essencialmente de tipo finito \sref{IV.1.3.8}.
+Então, por hipótese, se $t$ é um uniformizante
+de $A$, $t$ é um elemento $B$-regular pela
+planicidade, e $B/tB$ satisfaz $(S_k)$. Mas, como
+$A$ é um anel universalmente catenário
+\sref{IV.5.6.4}, $B$ é catenário; portanto,
+por \sref{IV.5.12.4}, $B$ satisfaz $(S_k)$,
+o que conclui a demonstração no caso~(i).
+
+\item[(iii)] Aqui a etapa C) é desnecessária:
+como $f$ é plano, sabe-se por \sref{IV.6.8.7}
+que, quando $Y$ é localmente noetheriano e $f$
+é localmente de tipo finito, o conjunto dos
+$x\in X$ tais que $X_{f(x)}$ é geometricamente
+regular no ponto $x$ é aberto em $X$.
+
+\item[(ii)] Raciocinando como em
+\sref{IV.12.1.1.3-fr}, para demonstrar que a
+propriedade considerada é estável por
+generalização, pode-se primeiro, considerando
+uma extensão finita qualquer $K'$ de $\boldsymbol{k}(y')$
+e levando em conta a definição
+\sref{IV.6.7.6} da propriedade geométrica
+$(R_k)$, bem como a invariância, sob mudança
+do corpo de base, das outras duas propriedades
+que figuram em~(ii), substituir ali a
+propriedade geométrica $(R_k)$ pela propriedade
+$(R_k)$. Procedendo então como em~(i),
+reduz-se ao caso em que $Y$ é o espectro
+de um anel de valoração discreta $A$; como
+$A$ é catenário, basta aplicar
+\sref{IV.5.12.5} para concluir.
+
+\item[(iv)] O conjunto dos pontos $x\in X$ tais
+que $X_{f(x)}$ é geometricamente normal no
+ponto $x$ está contido no conjunto dos
+$x\in X$ tais que $X_{f(x)}$ é geometricamente
+pontualmente íntegro e satisfaz $(S_2)$ no
+ponto $x$; este último é aberto em $X$ por
+\sref{IV.12.1.1-fr},~(viii). Pode-se, portanto,
+supor desde logo que, para todo $x\in X$,
+$X_{f(x)}$ é geometricamente pontualmente
+íntegro e satisfaz $(S_2)$ no ponto $x$ e,
+\emph{a fortiori}, é equidimensional. Por outro
+lado, pelo critério de Serre \sref{IV.5.8.6},
+dizer que $X_{f(x)}$ é geometricamente normal
+no ponto $x$ significa que $X_{f(x)}$ satisfaz
+$(S_2)$ e a propriedade geométrica $(R_1)$
+em $x$;
+\oldpage[IV-3]{179}
+mas, por~(ii) e pelas observações precedentes,
+esse conjunto é a interseção de dois abertos
+de $X$ e, portanto, é aberto em $X$. C.Q.D.
+\renewcommand{\qedsymbol}{}
+\end{enumerate}
+\end{proof}
+
+\begin{corollary}[12.1.7]
+\label{IV.12.1.7-fr}
+Seja $f:X\to Y$ um morfismo localmente de
+apresentação finita. Então o conjunto dos pontos
+$x\in X$ nos quais $f$ possui uma das seguintes
+propriedades \textup{\sref{IV.6.8.1}}:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item satisfazer a propriedade $(S_k)$;
+\item ter coprofundidade $\leq n$;
+\item ser de Cohen--Macaulay;
+\item ser regular \textup{(ou} suave\textup{, o que dá no mesmo)};
+\item ser normal;
+\item ser reduzido;
+\end{enumerate}
+é aberto em $X$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, decorre de \sref{IV.11.3.1-fr} que o
+conjunto dos $x\in X$ nos quais $f$ é \emph{plano} é
+\emph{aberto}. Pode-se, portanto, limitar ao caso
+em que $f$ é plano; então o corolário decorre
+de \sref{IV.12.1.1-fr},~(iv),~(vi) e~(vii), e de
+\sref{IV.12.1.6-fr},~(i),~(ii) e~(iv).
+\end{proof}
+
+\begin{remarks}[12.1.8]
+\label{IV.12.1.8-fr}
+\begin{enumerate}[label=(\roman*)]
+\item Em \sref{IV.12.1.6-fr},~(ii), não se pode
+suprimir a hipótese de que $x$ não pertence
+a nenhum ciclo primo imerso associado a
+$X_{f(x)}$. Isso é mostrado pelo exemplo
+\sref{IV.5.12.3}, em que se toma
+$X=\operatorname{Spec}(A)$, sendo $Y$ o espectro
+do anel local $A_0$ de $k[T]$ correspondente
+ao ideal primo $(T)$, e o morfismo $X\to Y$
+correspondendo ao homomorfismo injetivo
+$A_0\to A$ obtido, por localização e passagem
+ao quociente, da injeção $k[T]\to k[T,U,V]$;
+esse morfismo é plano, pois $A$ é um
+$A_0$-módulo sem torção ($\mathbf 0_{\mathrm I}$, \EGALink{0.6.3.4}{6.3.4}).
+Aqui a fibra $X_y$ sobre o ponto fechado
+$y$ de $Y$, igual a
+$\operatorname{Spec}(A/tA)$, é irredutível,
+tem dimensão~1 e satisfaz a condição
+geométrica $(R_0)$, pois o anel local
+em seu ponto genérico é um corpo. Em
+contrapartida, sobre o ponto genérico
+$y'$ de $Y$, a fibra $X_{y'}$ possui duas
+componentes irredutíveis de dimensões
+respectivas~0 e~1, e a de dimensão~0
+não é reduzida; logo $X_{y'}$ não
+satisfaz a condição $(R_0)$.
+
+\item Em \sref{IV.12.1.6-fr},~(ii), tampouco
+se pode suprimir a hipótese de que
+$X_{f(x)}$ é equidimensional no ponto
+$x$. Vê-se isso no exemplo \sref{IV.5.12.6},
+com $X=\operatorname{Spec}(A)$ e
+$Y=\operatorname{Spec}(A_0)$, onde $A_0$
+é definido como em~(i); o morfismo
+$X\to Y$ provém novamente da injeção
+$k[T]\to k[T,U,V,W]$ por localização
+e passagem ao quociente, e é plano
+porque $A$ é um $A_0$-módulo sem
+torção ($\mathbf 0_{\mathrm I}$, \EGALink{0.6.3.4}{6.3.4}). A fibra
+$X_y$ sobre o ponto fechado $y$ de
+$Y$ é reduzida (portanto satisfaz
+$(S_1)$) e satisfaz $(R_1)$, mas
+possui duas componentes irredutíveis
+de dimensões~2 e~1, enquanto a
+fibra $X_{y'}$ sobre o ponto genérico
+$y'$ de $Y$ não satisfaz $(R_1)$.
+\end{enumerate}
+\end{remarks}
+
+\subsection{Propriedades locais e globais das fibras
+de um morfismo próprio, plano e de apresentação finita.}
+\label{subsection:IV.12.2-fr}
+
+\begin{theorem}[12.2.1]
+\label{IV.12.2.1-fr}
+Sejam $f:X\to Y$ um morfismo próprio
+de apresentação finita, $\mathcal F$ um
+$\mathcal O_X$-Módulo $f$-plano e de apresentação
+finita, $\Phi$ uma parte finita de
+$\mathbf Z\cup\{\pm\infty\}$ e $k$ um
+inteiro. Os seguintes subconjuntos de $Y$
+são abertos:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item O conjunto dos $y\in Y$ tais que o
+conjunto das dimensões dos ciclos primos
+associados a $\mathcal F_y$ está contido em
+$\Phi$.
+\item O conjunto dos $y\in Y$ tais que o
+conjunto das dimensões das componentes
+irredutíveis de
+$\operatorname{Supp}(\mathcal F_y)$ contém
+$\Phi$.
+\item O conjunto dos $y\in Y$ tais que
+todos os ciclos primos associados a
+$\mathcal F_y$ têm uma mesma dimensão,
+igual a $k$.
+\item O conjunto dos $y\in Y$ tais que
+$\mathcal F_y$ não possui ciclo primo imerso
+associado e o conjunto das dimensões
+das componentes irredutíveis de
+$\operatorname{Supp}(\mathcal F_y)$ é igual a
+$\Phi$.
+\oldpage[IV-3]{180}
+\item O conjunto dos $y\in Y$ tais que
+$\mathcal F_y$ satisfaz a propriedade
+$(S_k)$ e é equidimensional em todos
+os pontos de $X_y$.
+\item O conjunto dos $y\in Y$ tais que
+$\operatorname{coprof}(\mathcal F_y)\leq k$.
+\item O conjunto dos $y\in Y$ tais que
+$\mathcal F_y$ é um
+$\mathcal O_{X_y}$-Módulo de
+Cohen--Macaulay.
+\item O conjunto dos $y\in Y$ tais que
+$\mathcal F_y$ é geometricamente reduzido.
+\item O conjunto dos $y\in Y$ tais que
+$\mathcal F_y$ é geometricamente
+pontualmente íntegro em cada ponto
+de $X_y$.
+\item O conjunto dos $y\in Y$ tais que
+$\mathcal F_y$ é geometricamente íntegro.
+\item O conjunto dos $y\in Y$ tais que
+$\mathcal F_y$ não possui ciclo primo
+imerso associado e a soma $l(y)$ das
+multiplicidades totais
+\textup{\sref{IV.4.7.12}} de $\mathcal F_y$ nos
+pontos maximais de
+$\operatorname{Supp}(\mathcal F_y)$ é
+$\leq k$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Com exceção de~(ii), (iii), (iv), (x)
+e~(xi), as propriedades $\boldsymbol{P}(y)$
+consideradas têm a forma: “para todo
+$x\in X_y$, $\mathcal F_y$ possui a
+propriedade $\boldsymbol{Q}(x)$”, em que $\boldsymbol{Q}(x)$
+é uma das propriedades (i) a (viii)
+de \sref{IV.12.1.1-fr}. Por
+\sref{IV.12.1.1-fr}, o conjunto $U$ dos
+$x\in X$ para os quais $\boldsymbol{Q}(x)$ é
+verdadeira é aberto, e o conjunto
+$V$ dos $y\in Y$ para os quais
+$\boldsymbol{P}(y)$ é verdadeira é precisamente
+$Y\setmin f(X\setmin U)$; nesses casos, portanto,
+o teorema já vale supondo apenas que
+o morfismo $f$ seja \emph{fechado}.
+Para~(iii), aplica-se~(i) com
+$\Phi$ reduzido a um único elemento.
+Resta examinar separadamente os
+casos~(ii), (iv) e~(xi) ((x) decorre imediatamente de~(xi) e de
+(4.7.14)),
+aplicando sempre o método descrito
+em \sref{IV.12.0.2-fr}.
+\end{proof}
+
+\begin{env}[12.2.1.1]
+\label{IV.12.2.1.1-fr}
+Caso~(ii): As etapas A) e B) da
+demonstração procedem como no início de
+\sref{IV.12.1.1-fr}; para a etapa A),
+utilizam-se \sref{IV.8.9.1-fr},
+\sref{IV.11.2.6-fr} e \sref{IV.4.2.7};
+para a etapa B), utiliza-se
+\sref{IV.9.5.5-fr} aplicado a
+$\operatorname{Supp}(\mathcal F)$. Resta
+demonstrar que, se (supondo $Y$
+noetheriano) o conjunto das dimensões
+das componentes irredutíveis de
+$\operatorname{Supp}(\mathcal F_y)$ contém
+$\Phi$, então o mesmo vale para o
+conjunto das dimensões das componentes
+irredutíveis de
+$\operatorname{Supp}(\mathcal F_{y'})$,
+para toda \emph{generalização} $y'$
+de $y$ em $Y$. Seja $Y_1$ o espectro
+de um anel de valoração discreta
+tal que, sendo $y_1$ e $y'_1$ o ponto
+fechado e o ponto genérico de $Y_1$,
+exista um morfismo $h:Y_1\to Y$ com
+$h(y_1)=y$ e $h(y'_1)=y'$
+\sref[II]{II.7.1.7}. Aplicando
+\sref{IV.4.2.7}, vê-se que se pode
+substituir $Y$ por $Y_1$ e $X$ por
+$X_1=X\times_YY_1$; em outras
+palavras, basta considerar o caso em
+que $Y$ é o espectro de um anel de
+valoração discreta, $y$ é seu
+ponto fechado e $y'$ seu ponto
+genérico.
+
+Usando (\textbf{Err}\textsubscript{III},~30),
+pode-se restringir ao caso em que
+$\operatorname{Supp}(\mathcal F)=X$, de
+modo que $f$ é quase-plano
+\sref{IV.2.3.3}; as componentes
+irredutíveis $Z_i$ de $X$ dominam
+então $Y$ \sref{IV.2.3.4}, isto é,
+seus pontos genéricos pertencem a
+$X_{y'}$, e os $Z_i\cap X_{y'}$
+são as componentes irredutíveis de
+$X_{y'}$. Mas toda componente
+irredutível de $X_y$ está contida
+em algum dos $Z_i$ e, portanto,
+é uma componente irredutível de
+$(Z_i)_y$; ora, por
+\sref{IV.7.1.13}, as dimensões de
+todas as componentes irredutíveis
+de $(Z_i)_y$ são iguais a
+$\dim((Z_i)_{y'})$, o que conclui
+a demonstração de~(ii).
+\end{env}
+
+\begin{env}[12.2.1.2]
+\label{IV.12.2.1.2-fr}
+Caso~(iv): O mesmo raciocínio do
+início da demonstração mostra, utilizando \sref{IV.12.1.1-fr},~(iii),
+que já se pode supor (substituindo $Y$ por um aberto de $Y$) que, para todo $y\in Y$,
+$\mathcal F_y$ não possui ciclo primo
+imerso associado. A afirmação do
+caso~(iv) decorre então
+imediatamente das afirmações dos
+casos~(i) e~(ii).
+\end{env}
+
+\oldpage[IV-3]{181}
+\begin{env}[12.2.1.3]
+\label{IV.12.2.1.3-fr}
+Caso~(xi): Para a etapa A) do
+raciocínio, utilizam-se
+\sref{IV.8.9.1-fr},
+\sref{IV.11.2.6-fr} e
+\sref{IV.8.10.5-fr},~(xii)
+(para conservar a hipótese de
+que $f$ é próprio), bem como
+\sref{IV.4.2.7},
+\sref{IV.4.5.6} e
+\sref{IV.4.7.9}. Para a etapa
+B), vê-se, como no caso~(iv),
+que se pode supor que, para
+todo $y\in Y$, $\mathcal F_y$ não
+possui ciclo primo imerso
+associado, e aplica-se
+\sref{IV.9.8.8-fr}, que demonstra
+ser construtível a função
+$z\leadsto l(z)$. Resta,
+portanto, mostrar, supondo
+$Y$ noetheriano e $f$ próprio,
+que, para toda generalização
+$y'$ de um ponto $y\in Y$,
+$l(y')\leq l(y)$. Raciocinando
+como em \sref{IV.12.1.1.3-fr},
+vê-se, com auxílio de
+\sref{IV.4.7.8} e
+\sref{IV.4.5.11}, que se pode
+supor que as componentes
+irredutíveis de
+$\operatorname{Supp}(\mathcal F_{y'})$
+são geometricamente
+irredutíveis e que $l(y')$
+é a \emph{soma dos
+comprimentos} dos
+$(\mathcal F_{y'})_{z'_j}$ nos
+pontos maximais $z'_j$ de
+$\operatorname{Supp}(\mathcal F_{y'})$.
+Aplicando novamente
+\sref{IV.4.2.7},
+\sref{IV.4.5.6} e
+\sref{IV.4.7.9},
+reduz-se, como em
+\sref{IV.12.2.1.1-fr}, ao caso
+em que $Y$ é o espectro de um
+anel de valoração discreta,
+$y$ seu ponto fechado e $y'$
+seu ponto genérico. A
+desigualdade $l(y')\leq l(y)$
+será então consequência do
+
+\begin{lemma}[12.2.1.4]
+\label{IV.12.2.1.4-fr}
+Sejam $Y$ o espectro de um anel
+de valoração discreta, $y$
+seu ponto fechado, $y'$ seu
+ponto genérico, $f:X\to Y$
+um morfismo próprio, $\mathcal F$
+um $\mathcal O_X$-Módulo coerente e
+$f$-plano, e $z_i$ \textup{(resp. $z'_j$)} os pontos maximais de
+$\operatorname{Supp}(\mathcal F_y)$
+\textup{(resp. $\operatorname{Supp}(\mathcal F_{y'})$)}.
+Suponhamos que $\mathcal F_y$ não
+possua ciclo primo imerso
+associado. Então,
+\[
+  \sum_j\operatorname{long}((\mathcal F_{y'})_{z'_j})
+  \leq\sum_i\operatorname{long}((\mathcal F_y)_{z_i}).
+\]
+\end{lemma}
+
+Tem-se $Y=\operatorname{Spec}(A)$,
+onde $A$ é um anel de
+valoração discreta, cujo
+uniformizante designaremos
+por $t$, de modo que
+$\mathcal F_y=\mathcal F/t\mathcal F$.
+Como $\mathcal F$ é $f$-plano,
+os $z'_j$ também são os
+pontos maximais de
+$\operatorname{Supp}(\mathcal F)$
+\sref{IV.2.3.4}; para cada
+$z_i$, designemos por
+$z'_{ik}$ aqueles $z'_j$
+que são generalizações de
+$z_i$; resulta de
+\sref{IV.3.4.1.1} que
+\[
+  \operatorname{long}((\mathcal F_y)_{z_i})
+  \geq\sum_k\operatorname{long}((\mathcal F_{y'})_{z'_{ik}})
+\]
+donde, somando,
+\[
+  \sum\operatorname{long}((\mathcal F_y)_{z_i})
+  \geq\sum\sum_k\operatorname{long}((\mathcal F_{y'})_{z'_{ik}})
+\]
+O lema estará demonstrado se
+estabelecermos que, para todo
+$z'_j$, existe ao menos um
+índice $i$ tal que $z'_j$
+é um dos $z'_{ik}$. Ora,
+como $f$ é próprio (portanto,
+fechado) e $f(z'_j)=y'$,
+existe $x\in X$ que é uma
+especialização de $z'_j$ e
+satisfaz $f(x)=y$; em outras
+palavras,
+$\overline{\{z'_j\}}\cap X_y$
+não é vazio. Como $t$ é
+$\mathcal F$-regular pela
+planicidade, deduz-se de
+\sref{IV.3.4.3} que existe
+ao menos um ponto de
+$\operatorname{Ass}(\mathcal F_y)$
+do qual $z'_j$ é uma
+generalização; mas, por
+hipótese, os pontos de
+$\operatorname{Ass}(\mathcal F_y)$
+são os $z_i$, o que conclui
+a demonstração.
+\end{env}
+
+\begin{corollary}[12.2.2]
+\label{IV.12.2.2-fr}
+Sob as hipóteses de
+\textup{\sref{IV.12.2.1-fr}}:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item A função
+$y\leadsto\dim(\operatorname{Supp}(\mathcal F_y))$
+é contínua (portanto, localmente
+constante) em $Y$.
+\item A função
+$y\leadsto\operatorname{coprof}(\mathcal F_y)$
+\textup{\sref{IV.5.7.1}} é semicontínua
+superiormente em $Y$.
+\item A função $y\leadsto l(y)$
+\textup{\sref{IV.12.2.1-fr}[(xi)]} é
+semicontínua superiormente em
+$Y$ quando os $\mathcal F_y$ não
+possuem ciclo primo imerso
+associado.
+\item A função
+$y\leadsto\operatorname{prof}^{*}(\mathcal F_y)$
+\textup{\sref{IV.10.8.1-fr}} é semicontínua
+inferiormente em $Y$.
+\end{enumerate}
+\end{corollary}
+
+\oldpage[IV-3]{182}
+\begin{proof}
+(i) De \sref{IV.12.2.1-fr},~(i),
+aplicado a $\Phi$ igual ao menor
+intervalo de $\mathbf N$ que
+contém as dimensões dos ciclos
+primos associados a $\mathcal F_y$,
+resulta que
+$z\leadsto\dim(\operatorname{Supp}(\mathcal F_z))$
+é semicontínua superiormente no
+ponto $y$; por outro lado, de
+\sref{IV.12.2.1-fr},~(ii), aplicado
+a $\Phi$ igual ao conjunto das
+dimensões das componentes
+irredutíveis de
+$\operatorname{Supp}(\mathcal F_y)$,
+resulta que a mesma função é
+semicontínua inferiormente no
+ponto $y$, donde a conclusão.
+As afirmações~(ii) e~(iii)
+são apenas outras formulações
+de \sref{IV.12.2.1-fr},~(vi)
+e~(xi). Por fim, segundo
+\sref{IV.12.1.3-fr}, o conjunto
+dos $x\in X$ tais que
+$\operatorname{prof}^{*}_x(\mathcal F_{f(x)})\leq k$ é aberto,
+e a conclusão de~(iv) decorre
+do mesmo raciocínio empregado
+no início de \sref{IV.12.2.1-fr}.
+\end{proof}
+
+\begin{remarks}[12.2.3]
+\label{IV.12.2.3-fr}
+\begin{enumerate}[label=(\roman*)]
+\item Observe-se que, em
+\sref{IV.12.2.1-fr},~(ii), pode-se
+dispensar a hipótese de que $f$
+seja \emph{próprio}.
+
+\item Em \sref{IV.12.2.1-fr},~(ii),
+não se pode substituir a condição
+de que o conjunto $E(y)$ das
+dimensões das componentes
+irredutíveis de
+$\operatorname{Supp}(\mathcal F_y)$
+contenha $\Phi$ pela condição de
+que $E(y)$ seja \emph{igual a}
+$\Phi$. Com efeito, seja $k$ um
+corpo e consideremos o espaço
+projetivo tridimensional
+$P=\mathbf P^3_k=\operatorname{Proj}(C)$, onde
+$C=k[t_0,t_1,t_2,t_3]$ (com os
+$t_i$ indeterminadas). Em $P$,
+seja $X_0$ o subesquema
+fechado “reunião da reta $X_1$
+definida por $t_1=t_3=0$ e do
+plano $X_2$ definido por
+$t_2\setmin t_3=0$”. Isso expressa
+geometricamente que
+$X_0$ é igual a $\operatorname{Proj}(C/\mathfrak a)$, onde o ideal
+graduado $\mathfrak a$ é
+$\mathfrak b\mathfrak c$, com
+$\mathfrak b=Ct_1+Ct_3$ e
+$\mathfrak c=C(t_2\setmin t_3)$.
+Consideremos o morfismo
+$f_0:X_0\to X_1$ que,
+geometricamente, é a “projeção
+de $X_0$ sobre $X_1$ a partir
+da reta no infinito $D$ definida
+por $t_0=t_2=0$”. Em termos
+algébricos, $f_0$ corresponde
+ao homomorfismo de álgebras
+graduadas
+$k[t_0,t_2]\longrightarrow k[t_0,t_1,t_2,t_3]/\mathfrak a$
+obtido por passagem ao quociente
+a partir da injeção canônica
+$k[t_0,t_2]\to k[t_0,t_1,t_2,t_3]$. É claro
+que $f_0$ é um morfismo
+projetivo, portanto
+\emph{próprio}; o mesmo vale
+para sua restrição $f:X\to Y$,
+onde $Y=D_+(t_0)$ e
+$X=f_0^{-1}(Y)$. Para ver que
+$f$ é \emph{plano}, basta
+observar que $k[t_2]$ é um
+domínio de ideais principais
+e que o anel
+$C'=k[t_1,t_2,t_3]/(t_2\setmin t_3)((t_1)+(t_3))$
+é um $k[t_2]$-módulo sem
+torção ($\mathbf 0_{\mathrm I}$, \EGALink{0.6.3.4}{6.3.4}).
+Para todo $y\in Y$ diferente
+do ponto $y_0$ definido por
+$t_2=0$, $f^{-1}(y)$ tem,
+portanto, duas componentes
+irredutíveis, de dimensões~0
+e~1, enquanto $f^{-1}(y_0)$
+possui uma só componente
+irredutível, de dimensão~1.
+
+\item Em \sref{IV.12.2.1-fr},~(i),
+tampouco pode-se substituir a
+condição de que o conjunto
+$E'(y)\supset E(y)$ das
+dimensões dos ciclos primos
+associados a $\mathcal F_y$
+esteja contido em $\Phi$
+pela condição de que seja
+\emph{igual a} $\Phi$. Sejam
+$k$ um corpo, $A$ o anel
+de polinômios $k[t]$ e $B$
+o subanel
+$k[t^4,t^3u,tu^3,u^4]$
+de $k[t,u]$ ($t,u$
+indeterminadas). O anel $B$
+não é integralmente fechado:
+$t^2u^2$ pertence a seu
+fecho integral, mas não a
+$B$. Se $\mathfrak m$ é o
+ideal maximal de $B$
+gerado por $t^4,t^3u,tu^3$
+e $u^4$, então $\mathfrak m$
+é um ideal primo associado
+\emph{imerso} de $B/Bt^4$.
+Ponhamos
+$Y=\operatorname{Spec}(A)$,
+$X=\operatorname{Spec}(B)$,
+e seja $f:X\to Y$ o
+morfismo correspondente ao
+homomorfismo $A\to B$ que
+envia $t$ em $t^4$. Como
+esse homomorfismo faz de
+$B$ um $A$-módulo sem
+torção, $f$ é plano
+($\mathbf 0_{\mathrm I}$, \EGALink{0.6.3.4}{6.3.4}). Se $y$
+é o ponto de $Y$
+correspondente ao ideal
+maximal $tA$, o pré-esquema
+$f^{-1}(y)$ é irredutível
+e de dimensão~1, mas possui
+um ciclo primo imerso
+associado de dimensão~0.
+Em contrapartida, se $y'$
+é o ponto genérico de $Y$,
+$f^{-1}(y')$ não tem ciclo
+primo imerso associado,
+pois é o espectro de uma
+$\boldsymbol{k}(y')$-álgebra íntegra
+de dimensão~1. Neste
+exemplo, $f$ é um
+morfismo afim não próprio;
+pode-se daí deduzir imediatamente um
+exemplo análogo em que $f$
+é próprio e plano,
+considerando $X$ como
+um aberto denso em toda
+parte de um esquema
+projetivo sobre $Y$
+\sref[II]{II.5.3.4} e
+\sref[II]{II.5.3.2},
+ou procedendo diretamente
+como na Observação~(ii).
+
+As Observações~(ii) e~(iii)
+mostram a necessidade de
+incluir em
+\sref{IV.12.2.1-fr},~(iv)
+a condição de que
+$\mathcal F_y$ não possua
+ciclo primo imerso
+associado.
+
+\item Em \sref{IV.12.2.1-fr},~(xi),
+não se pode suprimir a hipótese
+de que $f$ seja próprio.
+Com efeito, sejam $k$ um corpo,
+$Y$ a “reta afim”, espectro
+do anel de polinômios $k[t]$
+($t$ indeterminada), e $X$
+o esquema \emph{soma} de $Y$ e
+o aberto complementar do
+ponto fechado $y$ de $Y$
+definido por $t=0$. É claro
+que o morfismo $f:X\to Y$,
+igual às injeções canônicas
+nas duas componentes de $X$,
+é plano e que, tomando
+$\mathcal F=\mathcal O_X$, nenhum
+$\mathcal F_z$ possui ciclo
+primo imerso associado
+para $z\in Y$. Contudo,
+$l(y)=1$ e $l(z)=2$
+para todo $z\neq y$.
+
+\item Em \sref{IV.12.2.1-fr},~(xi),
+tampouco pode-se suprimir a
+hipótese de que $\mathcal F_y$
+não possua ciclo primo
+imerso associado. Isso
+é mostrado pelo exemplo
+da Observação~(ii): com
+$\mathcal F=\mathcal O_X$,
+$l(y_0)=1$ e $l(y)=2$
+para $y\neq y_0$ em $Y$.
+
+\item Não sabemos se, em
+\sref{IV.12.2.1-fr},~(xi),
+se pode substituir a
+hipótese de que $\mathcal F$
+é $f$-plano pela de que
+$\operatorname{Supp}(\mathcal F)=X$
+e $f$ é universalmente
+aberto. Retomando a
+demonstração de
+\sref{IV.12.2.1.4-fr},
+vê-se, usando também
+\sref{IV.14.3.6-fr}, que
+seria necessário resolver
+a seguinte questão: sejam
+$A$ um anel local
+noetheriano, $M$ um
+$A$-módulo
+\oldpage[IV-3]{183}
+de tipo finito, $t$ um elemento do ideal
+maximal $\mathfrak m$
+de $A$ que não está
+contido em nenhum ideal
+primo minimal de $A$;
+se existe um desses
+ideais primos minimais
+$\mathfrak p$ tal que
+$\dim(A/\mathfrak p)=1$,
+é verdade que
+$\mathfrak m$ é um ideal
+primo associado a
+$M/tM$ (sem supor que
+$t$ seja $M$-regular)?
+
+Observe-se, contudo, que
+em \sref{IV.12.2.1-fr},~(xi)
+não se pode simplesmente
+suprimir a hipótese de que
+$\mathcal F$ é $f$-plano.
+Tomar-se-á de fato aqui o $P$ da
+Observação~(ii) e, em seguida, em $P$,
+o subesquema fechado
+$X_0$ que é a reunião
+das três retas
+$X_1,X_2,X_3$ definidas,
+respectivamente, por
+$t_1=t_3=0$,
+$t_1\setmin t_0=t_3=0$ e
+$t_2=t_3=0$. Define-se
+a projeção $f_0$ de
+$X_0$ sobre $X_1$ como
+antes, e sua restrição
+$f:X\to Y$, onde
+$Y=D_+(t_0)$ é a reta
+afim e $X=f_0^{-1}(Y)$.
+O morfismo $f$ é próprio,
+mas não plano, e, tomando
+$\mathcal F=\mathcal O_X$,
+$\mathcal F_y$ não possui
+ciclo primo imerso
+associado para nenhum
+$y\in Y$. Mas
+$l(y_0)=1$ e $l(y)=2$
+para $y\neq y_0$ em $Y$.
+\end{enumerate}
+\end{remarks}
+
+\begin{theorem}[12.2.4]
+\label{IV.12.2.4-fr}
+Sejam $f:X\to Y$ um morfismo
+próprio, plano e de apresentação
+finita, e $k$ um inteiro
+$\geq 1$. Os seguintes
+subconjuntos de $Y$ são abertos:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item O conjunto dos $y\in Y$
+tais que $X_y$ possui a
+propriedade $(S_k)$.
+\item O conjunto dos $y\in Y$
+tais que $X_y$ satisfaz a
+propriedade geométrica
+$(R_k)$, é
+equidimensional em cada ponto
+e não possui ciclo primo
+imerso associado.
+\item O conjunto dos $y\in Y$
+tais que $X_y$ é
+geometricamente regular
+\textup{(isto é,} suave sobre $\boldsymbol{k}(y)$\textup{)}.
+\item O conjunto dos $y\in Y$
+tais que $X_y$ é
+geometricamente normal.
+\item O conjunto dos $y\in Y$
+tais que $X_y$ é
+geometricamente reduzido.
+\item O conjunto dos $y\in Y$
+tais que $X_y$ é
+geometricamente reduzido e
+o número geométrico de
+componentes conexas de $X_y$
+é igual a $k$.
+\item O conjunto dos $y\in Y$
+tais que $X_y$ é
+geometricamente pontualmente
+íntegro \textup{\sref{IV.4.6.9}}.
+\item O conjunto dos $y\in Y$
+tais que $X_y$ é
+geometricamente íntegro.
+\item O conjunto dos $y\in Y$
+tais que $X_y$ não possui
+ciclo primo imerso associado
+e a multiplicidade total
+\textup{\sref{IV.4.7.4}} de $X_y$
+sobre $\boldsymbol{k}(y)$ é $\leq k$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Com exceção de~(vi), essas
+afirmações são casos particulares
+de afirmações de
+\sref{IV.12.2.1-fr}, ou se deduzem
+de afirmações de
+\sref{IV.12.1.6-fr} como no início
+da demonstração de
+\sref{IV.12.2.1-fr}. Para~(vi),
+reduz-se, como sempre
+(levando em conta a invariância
+do número geométrico de
+componentes conexas por mudança
+de base \sref{IV.4.5.6}),
+ao caso em que $Y$ é noetheriano.
+O conjunto $U$ dos $y\in Y$
+tais que $X_y$ é geometricamente
+reduzido é aberto em $Y$, em
+virtude de~(v). De
+\sref[III]{III.7.8.7} e
+\sref[III]{III.7.8.6} resulta
+então que, para todo $y\in U$,
+existe uma vizinhança
+$V\subset U$ de $y$ e um
+inteiro $m$ tais que, para
+\emph{todo} $z\in V$,
+$\Gamma(X_z,\mathcal O_{X_z})$
+é isomorfo a $(\boldsymbol{k}(z))^m$.
+Mas, em virtude de
+\sref[III]{III.4.3.4}, $m$
+é então o número geométrico
+de componentes conexas de
+$X_z$, de onde a conclusão.
+Dar-se-á outra demonstração
+de~(vi) em \sref{IV.15.5.9-fr}.
+\end{proof}
+
+\subsection{Propriedades cohomológicas locais das fibras de um morfismo plano e localmente de apresentação finita.}
+\label{subsection:IV.12.3-fr}
+
+\begin{lemma}[12.3.1]
+\label{IV.12.3.1-fr}
+Sejam $A$ um anel, $B$ uma
+$A$-álgebra de apresentação
+finita que é um $A$-módulo
+plano, e $M$ um $B$-módulo
+de apresentação finita que
+é um $A$-módulo plano.
+Então, as seguintes condições
+são equivalentes:
+\begin{enumerate}[label=\emph{\alph*)}]
+\item $M$ é um $B$-módulo
+projetivo.
+\item $M$ é um $B$-módulo
+plano.
+\item Para todo $y\in\operatorname{Spec}(A)$,
+$M\otimes_A\boldsymbol{k}(y)$ é um
+$(B\otimes_A\boldsymbol{k}(y))$-módulo
+projetivo.
+\end{enumerate}
+\end{lemma}
+
+\oldpage[IV-3]{184}
+\begin{proof}
+A equivalência de \emph{a)}
+e \emph{b)} resulta de
+Bourbaki, \emph{Alg.\ comm.},
+cap.~II, \textsection\,5,
+n\textsuperscript{o}\,2,
+cor.~2 do teo.~1.
+Como \emph{a)} implica
+trivialmente \emph{c)},
+resta provar que \emph{c)}
+implica \emph{b)}.
+Isso resulta do critério
+de planicidade por fibras
+\sref{IV.11.3.10-fr}, aplicado
+com $g=h$, $f=1_X$.
+\end{proof}
+
+\begin{proposition}[12.3.2]
+\label{IV.12.3.2-fr}
+Sejam $A$ um anel, $B$ uma
+$A$-álgebra de apresentação
+finita que é um $A$-módulo
+plano, e $M$ um $B$-módulo
+de apresentação finita que
+é um $A$-módulo plano.
+Então:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item Existe uma resolução
+à esquerda de $M$ por
+$B$-módulos livres de
+tipo finito.
+\item Tem-se
+\begin{equation}
+    \tag{12.3.2.1}
+    \label{IV.12.3.2.1-fr}
+    \operatorname{dim.proj}_B(M)
+    =\sup_{y\in\operatorname{Spec}(A)}
+    \operatorname{dim.proj}_{B\otimes_A\mathbf{k}(y)}(M\otimes_A\boldsymbol{k}(y))
+    =\operatorname{Tor.dim}_B(M)
+  \end{equation}
+Aqui, $\operatorname{Tor.dim}_B(M)$
+é o menor inteiro $i$
+tal que
+$\operatorname{Tor}^B_j(M,N)=0$
+para todo $j>i$ e todo
+$B$-módulo $N$
+(e é $+\infty$ se não
+existe tal inteiro $i$).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\begin{enumerate}[label=(\roman*)]
+\item Em virtude de
+\sref{IV.8.9.1-fr}, existem
+um subanel noetheriano $A_0$
+de $A$, uma $A_0$-álgebra
+de tipo finito $B_0$ e um
+$B_0$-módulo de tipo finito
+$M_0$ tais que
+$B$ seja isomorfo a $B_0\otimes_{A_0}A$ e $M$ a $M_0\otimes_{A_0}A$.
+Por \sref{IV.11.2.7-fr}, pode-se
+supor, além disso, que $B_0$
+e $M_0$ são $A_0$-módulos
+planos. Existe então uma
+resolução à esquerda
+$(L_0)_\bullet$ de $M_0$
+formada por $B_0$-módulos
+livres de tipo finito.
+Como $M_0$ e os $L_{0i}$
+são $A_0$-módulos planos,
+$(L_0)_\bullet\otimes_{A_0}A$
+é uma resolução à esquerda
+de $M$ formada por
+$B$-módulos livres de
+tipo finito
+\sref{IV.2.1.10}.
+
+\item Em virtude de
+($\mathbf 0$, \EGALink{0.17.2.2}{17.2.2}),~(ii),
+$\operatorname{Tor.dim}_B(M)\leq\operatorname{dim.proj}_B(M)$,
+e a definição de dimensão projetiva mostra imediatamente que, para todo $y\in\operatorname{Spec}(A)$, tem-se
+$\operatorname{dim.proj}_{B\otimes_A\mathbf{k}(y)}(M\otimes_A\boldsymbol{k}(y))\leq\operatorname{dim.proj}_B(M)$.
+Para provar as desigualdades
+inversas, consideremos uma
+resolução à esquerda $(L_i)$
+de $M$ por $B$-módulos livres
+de tipo finito, e suponhamos
+que $\operatorname{Tor.dim}_B(M)=n$
+(respectivamente,
+$\operatorname{dim.proj}_{B\otimes_A\mathbf{k}(y)}(M\otimes_A\boldsymbol{k}(y))\leq n$
+para todo $y\in\operatorname{Spec}(A)$).
+Então,
+$R=\operatorname{Im}(L_n\to L_{n-1})=\operatorname{Ker}(L_{n-1}\to L_{n-2})$
+é um $B$-módulo de tipo
+finito que é também um $A$-módulo
+plano, em virtude das hipóteses
+sobre $M$ e $B$ e de
+\sref{IV.2.1.10}.
+Além disso, tem-se
+$\operatorname{Tor}^B_{n+1}(M,N)=\operatorname{Tor}^B_1(R,N)$
+para todo $B$-módulo $N$
+(M, V, 7). A hipótese
+$\operatorname{Tor.dim}_B(M)=n$
+implica, portanto,
+$\operatorname{Tor}^B_1(R,N)=0$
+para todo $B$-módulo $N$;
+isto é, $R$ é um $B$-módulo
+plano, logo projetivo em
+virtude de \sref{IV.12.3.1-fr}.
+Isso estabelece que
+$\operatorname{dim.proj}_B(M)\leq n$.
+Por outro lado, a hipótese
+$\operatorname{dim.proj}_{B\otimes_A\mathbf{k}(y)}(M\otimes_A\boldsymbol{k}(y))\leq n$
+para todo $y\in\operatorname{Spec}(A)$
+implica, por tensorização
+com $\boldsymbol{k}(y)$, que em cada
+uma das sequências seguintes
+(exatas em virtude da
+planicidade sobre $A$ de
+$M$, dos $L_i$ e de $R$
+\sref{IV.2.1.10})
+\[
+    0\to R\otimes_A\boldsymbol{k}(y)\to L_{n-1}\otimes_A\boldsymbol{k}(y)\to\ldots
+    \to L_0\otimes_A\boldsymbol{k}(y)\to M\otimes_A\boldsymbol{k}(y)\to0
+  \]
+$R\otimes_A\boldsymbol{k}(y)$ é um $(B\otimes_A\boldsymbol{k}(y))$-módulo projetivo (para $y\in\operatorname{Spec}(A)$).
+Conclui-se então, novamente
+por \sref{IV.12.3.1-fr}, que
+$R$ é um $B$-módulo
+projetivo, de modo que
+$\operatorname{dim.proj}_B(M)\leq n$.
+\end{enumerate}
+\end{proof}
+
+\begin{proposition}[12.3.3]
+\label{IV.12.3.3-fr}
+Sejam $f:X\to S$ um morfismo localmente de apresentação finita e
+$\mathcal L_\bullet$ um complexo de $\mathcal O_X$-Módulos quase-coerentes
+de apresentação finita. Para todo $s\in S$, seja
+$(\mathcal L_\bullet)_s$ o complexo
+$\mathcal L_\bullet\otimes_{\mathcal O_S}\boldsymbol{k}(s)$ de
+$\mathcal O_{X_s}$-Módulos de tipo finito.
+Suponhamos que $\mathcal L_{n-1}$ seja $f$-plano.
+Então, o conjunto $U$ dos $x\in X$ tais que
+$(\mathcal H_n((\mathcal L_\bullet)_{f(x)}))_x=0$ é aberto em $X$.
+Se, além disso, $\mathcal L_n$ é $f$-plano, tem-se
+$\mathcal H_n(\mathcal L_\bullet)|U=0$.
+\end{proposition}
+
+\begin{proof}
+É claro que basta considerar o caso $n=1$, no qual o complexo
+$\mathcal L_\bullet$ se reduz a
+$0\to\mathcal L_2\xrightarrow{u}\mathcal L_1\xrightarrow{v}\mathcal L_0\to0$.
+Pode-se primeiro reduzir ao caso em que $S=\operatorname{Spec}(A)$ e $X$
+\oldpage[IV-3]{185}
+são afins, e depois ao caso em que $S$ é \emph{noetheriano}.
+Com efeito, por \sref{IV.8.9.1-fr} e \sref{IV.8.5.2-fr}, existem
+um pré-esquema noetheriano $S'=\operatorname{Spec}(A')$, onde $A'$ é um subanel
+de $A$, um morfismo de tipo finito $f':X'\to S'$ e três
+$\mathcal O_{X'}$-Módulos coerentes $\mathcal L'_i$
+($0\leq i\leq2$), tais que
+$X=X'\times_{S'}S$, $f=f'_{(S)}$ e
+$\mathcal L_i=\mathcal L'_i\otimes_{S'}S$, juntamente com dois
+homomorfismos $u'$, $v'$ tais que $u=u'\otimes1$,
+$v=v'\otimes1$ e $v'\circ u'=0$.
+Pode-se supor, além disso, que $\mathcal L'_0$ é $f'$-plano
+\sref{IV.11.2.7-fr} e que $\mathcal L'_1$ é $f'$-plano quando
+se supõe que $\mathcal L_1$ seja $f$-plano.
+Por planicidade fiel, a hipótese
+$(\mathcal H_n((\mathcal L_\bullet)_{f(x)}))_x=0$
+equivale a
+$(\mathcal H_n((\mathcal L'_\bullet)_{f'(x')}))_{x'}=0$,
+onde $x'$ é a projeção de $x$ em $X'$.
+Assim, se $U'$ é o conjunto dos $x'\in X'$ tais que
+$(\mathcal H_n((\mathcal L'_\bullet)_{f'(x')}))_{x'}=0$,
+$U$ é a imagem inversa de $U'$ pela projeção $X\to X'$.
+Isso reduz a primeira afirmação ao caso em que $S$ é noetheriano.
+
+Para a segunda afirmação, observe-se também que $A$ é o limite
+indutivo filtrante de seus subanéis $A_\lambda$ que são
+$A'$-álgebras de tipo finito. Ponhamos $X_\lambda=X'\times_{S'}S_\lambda$, onde $S_\lambda=\operatorname{Spec}(A_\lambda)$, $\mathcal L_i^{(\lambda)}=\mathcal L'_i\otimes_{S'}S_\lambda$; sejam
+$u_\lambda=u'\otimes1:\mathcal L_2^{(\lambda)}\to\mathcal L_1^{(\lambda)}$ e
+$v_\lambda=v'\otimes1:\mathcal L_1^{(\lambda)}\to\mathcal L_0^{(\lambda)}$,
+de modo que
+$\mathcal H_1(\mathcal L_\bullet^{(\lambda)})
+=\operatorname{Ker}(v_\lambda)/\operatorname{Im}(u_\lambda)$.
+Ora, como o funtor $\varinjlim$ é exato na categoria dos grupos comutativos, tem-se
+$\operatorname{Ker}(v)=\varinjlim(\operatorname{Ker}(v_\lambda))$,
+$\operatorname{Im}(u)=\varinjlim(\operatorname{Im}(u_\lambda))$ e
+$\mathcal H_1(\mathcal L_\bullet)
+=\varinjlim\mathcal H_1(\mathcal L_\bullet^{(\lambda)})$.
+Se se tiver suposto que $\mathcal L_1$ é $f$-plano e, reduzindo
+ao caso $X=U$, se tiver provado que
+$\mathcal H_1(\mathcal L_\bullet^{(\lambda)})=0$ para todo $\lambda$,
+deduzir-se-á, de fato, que $\mathcal H_1(\mathcal L_\bullet)=0$.
+
+\medskip
+I) Suponhamos, de agora em diante, que $S$ seja noetheriano.
+Sabe-se, sem nenhuma hipótese de planicidade sobre $\mathcal L_0$,
+que o conjunto $U$ é \emph{construtível} em $X$
+\sref{IV.9.9.6-fr}. Usando agora
+\hyperref[0.9.2.5]{($\mathbf 0_{\mathrm{III}}$,~9.2.5)},
+resta mostrar que, para toda \emph{generalização} $x'$ de $x\in U$ em $X$, tem-se também $x'\in U$.
+O método exposto em \sref{IV.12.0.2-fr} aplica-se sem alteração,
+levando em conta que, para um pré-esquema $Z$ sobre um corpo
+$k$ e uma extensão $k'$ de $k$, a projeção
+$Z\otimes_k k'\to Z$ é fielmente plana.
+Pode-se, portanto, supor que $S$ seja o espectro de um anel
+de valoração discreta $A$, com uniformizante $t$, que $x$ esteja
+sobre o ponto fechado de $S$ e que $x'$ esteja sobre o ponto
+genérico de $S$.
+A hipótese de que $\mathcal L_0$ é $f$-plano implica que $t$ é
+$\mathcal L_0$-regular
+\hyperref[0.6.3.4]{($\mathbf 0_{\mathrm I}$,~6.3.4)}.
+Reduz-se, assim, à prova do lema seguinte, no qual
+$B$, $M$, $N$ e $P$ serão substituídos, respectivamente, por
+$\mathcal O_x$, $(\mathcal L_2)_x$, $(\mathcal L_1)_x$ e $(\mathcal L_0)_x$.
+
+\begin{lemma}[12.3.3.1]
+\label{IV.12.3.3.1-fr}
+Sejam $B$ um anel local noetheriano, $M,N,P$ três
+$B$-módulos, com $N$ de tipo finito, e
+$M\xrightarrow{u}N\xrightarrow{v}P$ dois homomorfismos
+tais que $v\circ u=0$.
+Seja $t$ um elemento do ideal maximal de $B$ tal que $t$ seja $P$-regular e que a sequência
+\begin{equation}
+  \tag{12.3.3.2}
+  \label{IV.12.3.3.2-fr}
+  M/tM\xrightarrow{u\otimes1_{B/tB}}N/tN
+  \xrightarrow{v\otimes1_{B/tB}}P/tP
+\end{equation}
+seja exata. Então a sequência $M\xrightarrow{u}N\xrightarrow{v}P$
+é exata.
+\end{lemma}
+
+Observemos primeiro que, se se substitui $M$ por sua imagem
+$Q$ em $N$ e $u$ pela injeção $j:Q\to N$, a imagem de
+$j\otimes1$ é a mesma que a de $u\otimes1$.
+Pode-se, portanto, sem alterar a hipótese nem a conclusão,
+supor que $u$ seja injetivo.
+Por outro lado, se $R$ é a imagem de $v$ e $p:N\to R$
+é a sobrejeção canônica, $t$ é evidentemente $R$-regular,
+$p\circ u=0$, e o núcleo de $p\otimes1$ está contido
+no de $v\otimes1$.
+Logo, é igual a ele se a sequência \sref{IV.12.3.3.2-fr} é
+exata. Como, além disso,
+$\operatorname{Ker}(p)
+=\operatorname{Ker}(v)$,
+\oldpage[IV-3]{186}
+vê-se que, para provar o lema, também se pode supor que
+$v$ seja sobrejetivo. O lema será então consequência do seguinte.
+
+\begin{lemma}[12.3.3.3]
+\label{IV.12.3.3.3-fr}
+Sejam $B$ um anel, $M,N,P$ três $B$-módulos, e
+$u:M\to N$, $v:N\to P$ dois homomorfismos tais que $u$
+seja injetivo, $v$ seja sobrejetivo e $v\circ u=0$.
+Seja $t$ um elemento de $B$ tal que $t$ seja $P$-regular.
+Então se tem
+\begin{equation}
+  \tag{12.3.3.4}
+  \label{IV.12.3.3.4-fr}
+  \operatorname{Ker}(v\otimes1)/\operatorname{Im}(u\otimes1)
+  =(\operatorname{Ker}(v)/\operatorname{Im}(u))\otimes_B(B/tB)
+\end{equation}
+a menos de um isomorfismo canônico.
+\end{lemma}
+
+Com efeito, a hipótese de que a sequência
+\sref{IV.12.3.3.2-fr} é exata implicará então
+$(\operatorname{Ker}v/\operatorname{Im}u)\otimes_B(B/tB)=0$.
+Como $t$ pertence ao ideal maximal de $B$ e
+$\operatorname{Ker}(v)$ é um $B$-módulo de tipo finito
+(pois $B$ é suposto noetheriano em \sref{IV.12.3.3.1-fr}),
+o lema de Nakayama provará que
+$\operatorname{Ker}(v)=\operatorname{Im}(u)$.
+
+Resta, pois, demonstrar \sref{IV.12.3.3.3-fr}.
+Ponhamos $u'=u\otimes1$, $v'=v\otimes1$,
+$Z=\operatorname{Ker}(v)$ e $H=Z/\operatorname{Im}(u)$,
+de modo que se tem as sequências exatas
+\begin{gather*}
+  0\to M\to Z\to H\to0\\
+  0\to Z\to N\xrightarrow{v}P\to0
+\end{gather*}
+Tensorizando por $B/tB$ e usando o lema
+\sref{IV.3.4.1.4} e o fato de que $t$ é $P$-regular,
+obtêm-se as sequências exatas
+\begin{gather*}
+  M/tM\xrightarrow{w'}Z/tZ\to H/tH\to0\\
+  0\to Z/tZ\to N/tN\xrightarrow{v'}P/tP\to0
+\end{gather*}
+Daí, $\operatorname{Ker}(v')=Z/tZ$, e, como
+$\operatorname{Im}(w')=\operatorname{Im}(u')$,
+obtém-se \sref{IV.12.3.3.4-fr}.
+
+\medskip
+II) Suponhamos agora, além disso, que $\mathcal L_1$ seja
+$f$-plano. Substituindo ainda, se necessário, $X$ por
+$U$, pode-se supor que $X=U$.
+Trata-se de verificar que, para todo $x\in X$,
+$(\mathcal H_1(\mathcal L_\bullet))_x=0$.
+Seja $s=f(x)$ e seja $\mathfrak n$ o ideal
+$\mathfrak m_s\mathcal O_{X,x}$, que está contido no ideal
+maximal de $\mathcal O_{X,x}$.
+Como $(\mathcal H_1(\mathcal L_\bullet))_x$ é um
+$\mathcal O_{X,x}$-módulo de tipo finito
+(pois $X$ é localmente noetheriano), ele é separado
+para a topologia $\mathfrak n$-ádica
+\hyperref[0.7.3.5]{($\mathbf 0_{\mathrm I}$,~7.3.5)}.
+Basta, portanto, mostrar que seu \emph{completamento separado}
+para essa topologia é 0.
+Ora, em virtude de \sref[III]{III.7.4.7.2}, esse
+completamento separado é igual a
+$\varprojlim_k\mathcal H_1(\mathcal L_\bullet\otimes_{\mathcal O_S}
+(\mathcal O_{S,s}/\mathfrak m_s^{k+1}))$.
+Bastará, pois, provar que cada termo desse sistema
+projetivo é nulo.
+Isso é verdadeiro por hipótese para $k=0$;
+raciocinemos, então, por indução sobre $k$.
+A conclusão resultará do lema mais geral seguinte,
+que se aplicará com $A=\mathcal O_{S,s}/\mathfrak m_s^{k+1}$
+e $\mathfrak J$ igual ao ideal maximal
+$\mathfrak m_s/\mathfrak m_s^{k+1}$ de $A$.
+
+\begin{lemma}[12.3.3.5]
+\label{IV.12.3.3.5-fr}
+Sejam $A$ um anel, $\mathfrak J$ um ideal nilpotente de
+$A$ e $L_\bullet:P\xrightarrow{u}Q\xrightarrow{v}R$
+um complexo de $A$-módulos.
+Põe-se $A_0=A/\mathfrak J$ e
+$L_\bullet^{(0)}=L_\bullet\otimes_AA_0:
+P_0\xrightarrow{u_0}Q_0\xrightarrow{v_0}R_0$.
+Supõe-se que $\operatorname{gr}_{\mathfrak J}^{\bullet}(A)$
+seja um $A_0$-módulo plano e que $Q$ e $R$ sejam
+$A$-módulos planos.
+Então, a relação $\mathrm H_1(L_\bullet^{(0)})=0$
+implica $\mathrm H_1(L_\bullet)=0$.
+\end{lemma}
+
+Ponhamos
+$L_\bullet^{(k)}=L_\bullet\otimes_A(A/\mathfrak J^{k+1}):
+P_k\xrightarrow{u_k}Q_k\xrightarrow{v_k}R_k$.
+Como existe um inteiro $k\geq1$ tal que
+$L_\bullet^{(k)}=L_\bullet$, bastará provar, por
+indução sobre $k$, que a sequência
+$P_k\xrightarrow{u_k}Q_k\xrightarrow{v_k}R_k$ é
+\oldpage[IV-3]{187}
+exata (essa afirmação decorre da hipótese para $k=0$).
+Seja, pois, $x\in Q_k$ um elemento tal que $v_k(x)=0$.
+Como, pela hipótese de indução, a sequência
+$P_{k-1}\xrightarrow{u_{k-1}}Q_{k-1}\xrightarrow{v_{k-1}}R_{k-1}$
+é exata, a imagem canônica de $x$ em
+$Q_{k-1}=Q_k/(\mathfrak J^kQ/\mathfrak J^{k+1}Q)$
+pertence a $\operatorname{Im}(u_{k-1})$.
+Existe, portanto, $z\in P_k$ tal que $x=u_k(z)+x'$,
+com $x'\in\mathfrak J^kQ/\mathfrak J^{k+1}Q$.
+Como $v_k\circ u_k=0$, a relação $v_k(x)=0$
+implica $v_k(x')=0$.
+Além disso, tem-se evidentemente
+$v_k(x')\in\mathfrak J^kR/\mathfrak J^{k+1}R$.
+Tudo se reduz, pois, a provar que a sequência
+\[
+  \mathfrak J^kP/\mathfrak J^{k+1}P\xrightarrow{u'}
+  \mathfrak J^kQ/\mathfrak J^{k+1}Q\xrightarrow{v'}
+  \mathfrak J^kR/\mathfrak J^{k+1}R
+\]
+na qual $u'$ e $v'$ provêm de $u$ e $v$ por restrição
+e passagem aos quocientes, é exata.
+Ora, por hipótese, $\mathfrak J^k/\mathfrak J^{k+1}$
+é um $(A/\mathfrak J)$-módulo plano.
+Logo, a sequência
+\[
+  (P/\mathfrak JP)\otimes_{A/\mathfrak J}
+  (\mathfrak J^k/\mathfrak J^{k+1})\xrightarrow{u''}
+  (Q/\mathfrak JQ)\otimes_{A/\mathfrak J}
+  (\mathfrak J^k/\mathfrak J^{k+1})\xrightarrow{v''}
+  (R/\mathfrak JR)\otimes_{A/\mathfrak J}
+  (\mathfrak J^k/\mathfrak J^{k+1})
+\]
+é exata.
+Mas
+$(Q/\mathfrak JQ)\otimes_{A/\mathfrak J}
+(\mathfrak J^k/\mathfrak J^{k+1})
+=Q\otimes_A(\mathfrak J^k/\mathfrak J^{k+1})$
+identifica-se com $\mathfrak J^kQ/\mathfrak J^{k+1}Q$
+em virtude da planicidade de $Q$ sobre $A$.
+Do mesmo modo,
+$(R/\mathfrak JR)\otimes_{A/\mathfrak J}
+(\mathfrak J^k/\mathfrak J^{k+1})$
+identifica-se com $\mathfrak J^kR/\mathfrak J^{k+1}R$.
+Finalmente, a imagem de $u'$ identifica-se com a
+de $u''$, o que conclui a demonstração.
+\end{proof}
+
+\begin{corollary}[12.3.4]
+\label{IV.12.3.4-fr}
+Sejam $f:X\to S$ um morfismo plano e localmente de apresentação
+finita, e $\mathcal F$ e $\mathcal G$ dois $\mathcal O_X$-Módulos
+de apresentação finita e $f$-planos.
+Seja $n$ um inteiro $\geq0$ e seja $U$ o conjunto dos
+$x\in X$ tais que
+$\bigl(\mathscr{E}\!xt^n_{\mathcal O_{X_{f(x)}}}
+(\mathcal F_{f(x)},\mathcal G_{f(x)})\bigr)_x=0$
+\textup{(resp.
+$\bigl(\mathscr{T}\!or_n^{\mathcal O_{X_{f(x)}}}
+(\mathcal F_{f(x)},\mathcal G_{f(x)})\bigr)_x=0$)}.
+Então, $U$ é aberto e tem-se
+$\mathscr{E}\!xt^n_{\mathcal O_X}(\mathcal F,\mathcal G)|U=0$
+\textup{(resp. $\mathscr{T}\!or_n^{\mathcal O_X}(\mathcal F,\mathcal G)|U=0$)}.
+\end{corollary}
+
+\begin{proof}
+Pode-se, evidentemente, restringir ao caso em que $S$ e
+$X$ são afins. Então, por \sref{IV.12.3.2-fr}, existe uma
+resolução à esquerda $\mathcal L_\bullet=(\mathcal L_i)$ de
+$\mathcal F$ formada por $\mathcal O_X$-Módulos \emph{livres de tipo finito}.
+Se se puser $\mathcal M^\bullet=\mathscr{H}\!om(\mathcal L_\bullet,\mathcal G)$
+(respectivamente, $\mathcal N_\bullet=\mathcal L_\bullet\otimes_{\mathcal O_X}\mathcal G$),
+deduz-se que cada $\mathcal M^i$ (respectivamente, $\mathcal N_i$)
+é isomorfo a um $\mathcal O_X$-Módulo da forma $\mathcal G^m$.
+Logo, os $\mathcal M^i$ e os $\mathcal N_i$ são $\mathcal O_X$-Módulos
+de apresentação finita e $f$-planos.
+Além disso, para toda mudança de base $S'\to S$, se se puser
+$X'=X\times_SS'$, $\mathcal F'=\mathcal F\otimes_SS'$,
+$\mathcal G'=\mathcal G\otimes_SS'$,
+$\mathcal L'_\bullet
+=\mathcal L_\bullet\otimes_SS'$ ainda será uma resolução à esquerda de
+$\mathcal F'$ por $\mathcal O_{X'}$-Módulos livres de tipo finito
+\sref{IV.2.1.10}.
+E $\mathcal M'^\bullet=\mathcal M^\bullet\otimes_SS'$ é igual a
+$\mathscr{H}\!om(\mathcal L'_\bullet,\mathcal G')$
+(respectivamente, $\mathcal N'_\bullet=\mathcal N_\bullet\otimes_SS'$
+é igual a $\mathcal L'_\bullet\otimes_{\mathcal O_{X'}}\mathcal G'$)
+pelo que precede.
+Em particular, para todo $s\in S$, tem-se
+$\mathscr{E}\!xt^n_{\mathcal O_{X_s}}(\mathcal F_s,\mathcal G_s)
+=\mathcal H^n((\mathcal M^\bullet)_s)$
+(respectivamente,
+$\mathscr{T}\!or_n^{\mathcal O_{X_s}}(\mathcal F_s,\mathcal G_s)
+=\mathcal H_n((\mathcal N_\bullet)_s)$).
+Aplicando \sref{IV.12.3.3-fr} aos complexos de Módulos
+$f$-planos $\mathcal M^\bullet$ e $\mathcal N_\bullet$,
+deduz-se imediatamente o corolário.
+\end{proof}
+
+%
+
+%

@@ -1,0 +1,756 @@
+\section{Anéis japoneses}
+\label{section:0.23-fr}
+
+Os resultados deste parágrafo serão completados em \textbf{IV}, (\EGALink{IV.7.6}{7.6}) e (\EGALink{IV.7.7}{7.7}).
+
+\subsection{Anéis japoneses}
+\label{subsection:0.23.1-fr}
+
+\begin{definition}[23.1.1]
+\label{0.23.1.1-fr}
+Diz-se que um anel íntegro $A$ é um anel japonês se, para toda
+extensão finita $K'$ de seu corpo de frações $K$, o fecho integral
+$A'$ de $A$ em $K'$ é
+\oldpage[0\textsubscript{IV-1}]{214}
+um $A$-módulo de tipo finito \textup{(em outras palavras, uma $A$-álgebra} finita\textup{)}. Diz-se
+que um anel $A$ é universalmente japonês se toda $A$-álgebra íntegra de
+tipo finito é um anel japonês.
+\end{definition}
+
+É claro que, se $A$ é um anel japonês, todo anel de frações
+$S^{-1}A$ é então um anel japonês, pois (com as notações anteriores)
+$S^{-1}A'$ é o fecho integral de $S^{-1}A$ em $K'$ e é
+evidentemente um $S^{-1}A$-módulo de tipo finito.
+
+Um anel íntegro noetheriano, mesmo um \emph{anel de valoração discreta},
+não é necessariamente um anel japonês [30].
+
+\begin{proposition}[23.1.2]
+\label{0.23.1.2-fr}
+Sejam $A$ um anel noetheriano íntegro, $K$ seu corpo de frações. Se, para
+toda extensão \textup{radicial} finita $K'$ de $K$, o fecho integral de $A$
+em $K'$ é um $A$-módulo de tipo finito, então $A$ é um anel japonês.
+\end{proposition}
+
+\begin{proof}
+Como $A$ é noetheriano, basta, para verificar que $A$ é um anel
+japonês, ver que, para toda extensão \emph{quase-galoisiana} finita $L$ de
+$K$, o fecho integral $B$ de $A$ em $L$ é um $A$-módulo de tipo
+finito. Ora, $L$ é uma extensão \emph{galoisiana} da maior extensão
+radicial $K'$ de $K$ contida em $L$~; e, se $A'$ é o fecho
+integral de $A$ em $K'$, $B$ é o fecho integral de $A'$ em $L$.
+Mas sabe-se que, em uma extensão \emph{separável} de $K'$, o fecho integral
+de $A'$ é um $A'$-módulo de tipo finito (Bourbaki, \emph{Alg. comm.},
+cap.~V, §~1, n\textsuperscript{o}~6, cor.~1 da prop.~20), donde a
+proposição.
+\end{proof}
+
+Resulta de (\EGALink{0.23.1.2}{23.1.2}) que, quando $K$ é de \emph{característica} $0$, dizer que
+$A$ é um anel japonês significa que seu \emph{fecho integral} $A'$ é
+um $A$-módulo de tipo finito.
+
+\begin{theorem}[23.1.3]
+\label{0.23.1.3-fr}
+\textnormal{(Tate).} Sejam $A$ um anel íntegro noetheriano, $x\neq0$ um
+elemento de $A$. Suponhamos verificadas as condições seguintes~:
+\begin{enumerate}
+  \item[\textup{(i)}] $A$ é integralmente fechado.
+  \item[\textup{(ii)}] $\mathfrak p=xA$ é primo e $A$ é separado e completo para
+  a topologia $\mathfrak p$-pré-ádica.
+  \item[\textup{(iii)}] $A/xA$ é um anel japonês.
+\end{enumerate}
+
+Então $A$ é um anel japonês.
+\end{theorem}
+
+Utilizaremos o lema seguinte~:
+
+\begin{lemma}[23.1.3.1]
+\label{0.23.1.3.1-fr}
+Sejam $A$ um anel, $x$ um elemento de $A$ não divisor de $0$ em $A$ e
+tal que $xA=\mathfrak p$ seja primo~; então, para todo inteiro $n>0$,
+a imagem inversa de $x^nA_{\mathfrak p}$ em $A$ é $x^nA$.
+\end{lemma}
+
+\begin{proof}
+De fato, suponhamos que $b\in A$ seja um elemento tal que
+$b/1=x^na/s$ em $A_{\mathfrak p}$, em que $a\in A$ e
+$s\notin\mathfrak p$~; existe, portanto, $s'\notin\mathfrak p$ tal que
+$s'sb=x^nas'$, donde $s'sb\in\mathfrak p$, e, como
+$s's\notin\mathfrak p$, isso implica $b\in\mathfrak p$, em outras palavras,
+$b=xb'$ com $b'\in A$~; como $x$ não é divisor de $0$, conclui-se
+$s'sb'=x^{n-1}as'$ e basta raciocinar por indução sobre $n$.
+\end{proof}
+
+\begin{proof}
+Para demonstrar o teorema, pode-se limitar ao caso em que o corpo de frações
+$K$ de $A$ é de característica $p>0$, pois $A$ é integralmente fechado.
+Seja $K'$ uma extensão radicial finita de $K$, de modo que existe uma
+potência $q=p^e$ tal que $K'^q\subset K$~; substituindo $K'$ por uma
+extensão radicial maior, pode-se até supor que existe $y\in K'$
+tal que $y^q=x$. Seja $A'$ o fecho integral de $A$ em $K'$~; como
+$A$ é integralmente fechado, $A'$ é o conjunto dos $x'\in K'$ tais que
+$x'^q\in A'\cap K=A$. Ponhamos $V=A_{\mathfrak p}$~; como o ideal maximal
+$\mathfrak m=xV$ de $V$ é principal, sabe-se que o anel local
+noetheriano $V$ é um \emph{anel de valoração discreta} (\EGALink{0.17.1.4}{17.1.4})~; como
+$V$ é integralmente fechado, o mesmo
+\oldpage[0\textsubscript{IV-1}]{215}
+raciocínio acima mostra que o fecho integral $V'$ de $V$ em
+$K'$ é o conjunto dos $x'\in K'$ tais que $x'^q\in V$~; sabe-se
+(Bourbaki, \emph{Alg. comm.}, cap.~VI, §~8, n\textsuperscript{o}~6,
+prop.~6, e cap.~V, §~2, n\textsuperscript{o}~3, lema~4) que $V'$ é um
+\emph{anel de valoração discreta}, cujo ideal maximal $\mathfrak m'$ é
+o conjunto dos $x'\in K'$ tais que $x'^q\in\mathfrak m$ e, além disso, o corpo
+residual $V'/\mathfrak m'$ é uma extensão \emph{finita} de
+$V/\mathfrak m$ (\emph{loc. cit.}, cap.~VI, §~8,
+n\textsuperscript{o}~1, lema~2). Mostremos que, para todo inteiro $n>0$, tem-se
+\begin{equation}
+\label{0.23.1.3.2-fr}
+  \mathfrak m'^n\cap A'=y^nA'.
+  \tag{23.1.3.2}
+\end{equation}
+
+De fato, como $y^q=x$, tem-se $y\in\mathfrak m'$, logo
+$y^nA'\subset\mathfrak m'^n\cap A'$. Reciprocamente, seja
+$x'\in\mathfrak m'^n\cap A'$, e ponhamos $x'=z'y^n$ com $z'\in K'$. Tem-se
+$x'^q\in A$~; por outro lado, $x'$ é soma de produtos
+$t'_1\ldots t'_n$ com $t'_i\in\mathfrak m'$, portanto
+$t_i'^q\in\mathfrak m$, e conclui-se que
+$x'^q\in\mathfrak m^n\cap A$. Ora, o lema (\EGALink{0.23.1.3.1}{23.1.3.1}) prova que
+$\mathfrak m^n\cap A=x^nA$, logo tem-se $z'^qx^n\in x^nA$, ou ainda
+$z'^q\in A$, pois $x\neq0$, o que estabelece (\EGALink{0.23.1.3.2}{23.1.3.2}).
+
+Mostremos, em segundo lugar, que em $A'$ a topologia $xA'$-pré-ádica é
+\emph{separada}~; essa topologia é também a topologia $yA'$-pré-ádica de
+$A'$, e resulta de (\EGALink{0.23.1.3.2}{23.1.3.2}) que essa topologia é induzida pela
+topologia $\mathfrak m'$-\emph{pré-ádica} de $V'$, que é separada, pois $V'$ é
+um anel de valoração discreta.
+
+Provemos em seguida que $A'/xA'$ é um $A$-módulo \emph{de tipo finito}. Como $x=y^q$
+e $y^kA'/y^{k+1}A'$ é isomorfo a $A'/yA'$, pode-se limitar a
+mostrar que $A'/yA'$ é um $A$-módulo de tipo finito~; mas a fórmula
+(\EGALink{0.23.1.3.2}{23.1.3.2}), aplicada para $n=1$, mostra que $A'/yA'$ é um subanel de
+$V'/\mathfrak m'$, isto é, do \emph{corpo residual} de $V'$, que é uma
+extensão \emph{finita} do corpo residual $V/\mathfrak m$ de $V$. Ora,
+$V/\mathfrak m$ é o corpo de frações de $A/\mathfrak p$, e, como
+$A'$ é inteiro sobre $A$, $A'/yA'$ é inteiro sobre $A/\mathfrak p$, portanto
+contido no fecho integral de $A/\mathfrak p$ em
+$V'/\mathfrak m'$~; como, por hipótese, $A/\mathfrak p$ é um anel
+japonês noetheriano, $A'/yA'$ é um $(A/\mathfrak p)$-módulo de tipo finito,
+e \emph{a fortiori} um $A$-módulo de tipo finito.
+
+Isso posto, como a topologia $xA'$-pré-ádica de $A'$ é separada, $A'$ é um
+subanel de seu completamento $\widehat{A}'$ para essa topologia~; mas, como
+$A'/xA'$ é um $A$-módulo de tipo finito e $A$ é separado e completo para
+a topologia $xA$-pré-ádica, $\widehat{A}'$ é um $A$-módulo de tipo finito em
+virtude de (\textbf{0}\textsubscript{I}, \EGALink{0.7.2.9}{7.2.9}), logo o mesmo vale para $A'$, C.Q.D.
+\end{proof}
+
+\begin{corollary}[23.1.4]
+\label{0.23.1.4-fr}
+Seja $A$ um anel japonês noetheriano e integralmente fechado. Então todo
+anel de séries formais $A[[T_1,\ldots,T_r]]$ é um anel japonês.
+\end{corollary}
+
+\begin{proof}
+Sabe-se que, para todo anel noetheriano integralmente fechado $B$, o anel de
+séries formais $B[[T]]$ é noetheriano e integralmente fechado (Bourbaki,
+\emph{Alg. comm.}, cap.~V, §~1, n\textsuperscript{o}~4, prop.~14)~; pode-se,
+portanto, por indução sobre $n$, limitar a provar que $A[[T]]$ é um anel
+japonês. Ora, o elemento $x=T$ verifica todas as condições de (\EGALink{0.23.1.3}{23.1.3}), donde
+a conclusão.
+\end{proof}
+
+\begin{theorem}[23.1.5]
+\label{0.23.1.5-fr}
+\textnormal{(Nagata).} Todo anel local noetheriano íntegro \textup{completo} $A$ é
+um anel japonês.
+\end{theorem}
+
+\begin{proof}
+Sabe-se (\EGALink{0.19.8.8}{19.8.8}, (ii)) que existe um subanel $B$ de $A$ que é um
+anel local completo e \emph{regular}, tal que $A$ é uma $B$-álgebra \emph{finita}~;
+basta evidentemente provar
+\oldpage[0\textsubscript{IV-1}]{216}
+que $B$ é um anel japonês, em outras palavras, pode-se limitar ao caso em que
+$A$ é, além disso, \emph{regular}. Raciocinemos por indução sobre
+$n=\dim(A)$, sendo o teorema evidente para $n=0$. Suponhamos, portanto, $n>0$, e,
+denotando por $\mathfrak m$ o ideal maximal de $A$, seja $x$ um elemento de
+$\mathfrak m\setmin\mathfrak m^2$~; sabe-se (\EGALink{0.17.1.8}{17.1.8}) que $A/xA$ é um anel
+regular e, além disso, ((\EGALink{0.17.1.7}{17.1.7}) e (\EGALink{0.16.3.4}{16.3.4})) que
+$\dim(A/xA)=n-1$~; ademais, o ideal $xA$ é fechado em $A$
+(\textbf{0}\textsubscript{I}, \EGALink{0.7.3.5}{7.3.5}), logo $A/xA$ é completo. Em virtude da hipótese
+de indução, $A/xA$ é, portanto, um anel japonês, e resulta então de
+(\EGALink{0.23.1.3}{23.1.3}) que o mesmo ocorre com $A$.
+\end{proof}
+
+\begin{corollary}[23.1.6]
+\label{0.23.1.6-fr}
+Sejam $A$ um anel local noetheriano íntegro completo, $K$ seu corpo de
+frações, $K'$ uma extensão finita de $K$~; então o fecho integral
+$A'$ de $A$ em $K'$ é um anel local completo.
+\end{corollary}
+
+\begin{proof}
+Já se sabe por (\EGALink{0.23.1.5}{23.1.5}) que $A'$ é uma $A$-álgebra finita, portanto um anel
+semilocal noetheriano completo e, por conseguinte, um \emph{produto direto}
+de anéis locais~; mas, como $A'$ é íntegro, é necessariamente um
+anel local.
+\end{proof}
+
+\begin{proposition}[23.1.7]
+\label{0.23.1.7-fr}
+Sejam $A$ um anel local noetheriano íntegro, $K$ seu corpo de frações,
+$K'$ uma extensão finita de $K$, $A'$ o fecho integral de $A$ em
+$K'$. Supõe-se que o completamento $\widehat A$ é \textup{reduzido}, e denota-se por
+$R$ seu anel total de frações.
+\begin{enumerate}
+  \item[\textup{(i)}] Se o anel $R\otimes_KK'$ é reduzido \textup{(o que ocorre em
+  particular quando $K'$ é uma extensão \emph{separável} de $K$, sendo $R$
+  produto direto de corpos, extensões de $K$ (Bourbaki, \emph{Alg.},
+  cap.~VIII, §~7, n\textsuperscript{o}~3, cor.~1 do teorema~1))}, então $A'$ é
+  um $A$-módulo de tipo finito.
+  \item[\textup{(ii)}] Se, em particular, $R$ é uma $K$-álgebra separável, então $A$
+  é um anel japonês.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Ponhamos, para simplificar, $A_1=\widehat A$,
+$A'_1=A'\otimes_AA_1$, $K'_1=K'\otimes_AA_1$. Como $A_1$ é um
+$A$-módulo plano (\textbf{0}\textsubscript{I}, \EGALink{0.7.3.5}{7.3.5}), $A'_1$ identifica-se a um
+subanel de $K'_1$ e é evidentemente \emph{inteiro} sobre $A_1$. Por outro lado, se
+se põe $K_1=K\otimes_AA_1$, pode-se escrever
+$K'_1=K'\otimes_KK_1$~; como $A$ é íntegro e $A_1$ é um $A$-módulo
+plano, todo elemento $\neq0$ de $A$ é $A_1$-regular
+(\textbf{0}\textsubscript{I}, \EGALink{0.6.3.4}{6.3.4})~; como $K=S^{-1}A$, em que $S=A\setmin\{0\}$, tem-se
+$K_1=S^{-1}A_1$, e a observação anterior prova que $K_1$ identifica-se a um
+\emph{subanel} do anel total de frações $R$ de $A_1$. Como todo
+$K$-módulo é plano, $K'_1$ identifica-se a um \emph{subanel} de $K'\otimes_KR$,
+que, por hipótese, é \emph{reduzido} e é uma $R$-álgebra \emph{finita}. Denotemos por
+$\mathfrak q_i$ ($1\leqslant i\leqslant n$) os ideais primos minimais de
+$A_1$, por $B_i$ o anel íntegro $A_1/\mathfrak q_i$, por $L_i$ o corpo de
+frações de $B_i$, de modo que $R$ é produto direto dos $L_i$, e
+$K'\otimes_KR$ produto direto das $K'\otimes_KL_i$~; essas últimas
+$K$-álgebras, sendo reduzidas, são produtos diretos de corpos,
+extensões \emph{finitas} dos $L_i$. Como $B_i$ é um anel local íntegro
+\emph{completo}, o teorema de Nagata (\EGALink{0.23.1.5}{23.1.5}) prova que o fecho
+integral de $B_i$ em $K'\otimes_KL_i$ é um $B_i$-módulo de tipo finito e,
+\emph{a fortiori}, um $A_1$-módulo de tipo finito~; como todo elemento de
+$K'\otimes_KL_i$ que é inteiro sobre $A_1$ é também inteiro sobre $B_i$ (sendo
+anulado por $\mathfrak q_i$), conclui-se finalmente que o fecho
+integral de $A_1$ em $K'\otimes_KR$ é um $A_1$-módulo de tipo finito. Mas,
+como $A'_1$ está contido nesse fecho integral e $A_1$ é
+noetheriano, $A'_1$ é também um $A_1$-módulo de tipo finito. Por fim, como $A_1$
+é um $A$-módulo fielmente plano (\textbf{0}\textsubscript{I}, \EGALink{0.7.3.5}{7.3.5}), conclui-se
+que $A'$ é um $A$-módulo de tipo finito (Bourbaki, \emph{Alg. comm.},
+cap.~I, §~3, n\textsuperscript{o}~6, prop.~11).
+
+\oldpage[0\textsubscript{IV-1}]{217}
+
+(ii) A hipótese implica que os $L_i$ são extensões separáveis
+de $K$, logo $K'\otimes_KL_i$ é reduzido (Bourbaki, \emph{Alg.}, cap.~VIII,
+§~7, n\textsuperscript{o}~3, teorema~1) e pode-se aplicar (i) a \emph{toda}
+extensão finita $K'$ de $K$, o que demonstra nossa afirmação.
+\end{proof}
+
+\subsection{Fecho integral de um anel local noetheriano íntegro.}
+\label{subsection:0.23.2-fr}
+
+\begin{env}[23.2.1]
+\label{0.23.2.1-fr}
+No que segue, para todo anel $A$, denotaremos por $A_{\mathrm{red}}$, para
+simplificar, o quociente de $A$ por seu nilradical (de modo que, se
+$X=\operatorname{Spec}(A)$, tem-se
+$X_{\mathrm{red}}=\operatorname{Spec}(A_{\mathrm{red}})$).
+
+Diremos que um anel \emph{local} $A$ é \emph{unirramificado} se o anel
+$A_{\mathrm{red}}$ é íntegro e se o fecho integral de
+$A_{\mathrm{red}}$ é um anel \emph{local}, o que generaliza a definição
+dada em (\textbf{III}, \EGALink{III.4.3.6}{4.3.6}). Diremos que $A$ é \emph{geometricamente
+unirramificado} se é unirramificado e se o corpo residual do anel local,
+fecho integral de $A_{\mathrm{red}}$, é uma extensão \emph{radicial}
+do de $A$. É claro que um anel local integralmente fechado é
+geometricamente unirramificado~; resulta de (\EGALink{0.23.1.6}{23.1.6}) que um anel local
+noetheriano íntegro \emph{completo} é unirramificado.
+\end{env}
+
+\begin{lemma}[23.2.2]
+\label{0.23.2.2-fr}
+\textnormal{(*)}\footnote{No restante deste número, utilizamos
+noções e resultados expostos no cap.~IV, §§~2 e 5~; como os resultados
+deste número não são utilizados antes do cap.~IV, §~6, isso não acarreta
+círculo vicioso.} Sejam $A$ um anel íntegro, $A'$ seu fecho integral~; para
+que o morfismo canônico
+$f:\operatorname{Spec}(A')\to\operatorname{Spec}(A)$ seja radicial, é necessário e
+suficiente que, para todo $\mathfrak p\in\operatorname{Spec}(A)$,
+$A_{\mathfrak p}$ seja geometricamente unirramificado~; quando isso ocorre,
+$f$ é um homeomorfismo.
+\end{lemma}
+
+\begin{proof}
+De fato, para todo $\mathfrak p\in\operatorname{Spec}(A)$, o fecho
+integral de $A_{\mathfrak p}$ é $A'_{\mathfrak p}$ (Bourbaki,
+\emph{Alg. comm.}, cap.~V, §~1, n\textsuperscript{o}~5, prop.~16), e todos
+os ideais primos de $A'_{\mathfrak p}$ acima de
+$\mathfrak pA_{\mathfrak p}$ são maximais (\emph{loc. cit.}, §~2,
+n\textsuperscript{o}~1, prop.~1). Dizer que $f$ é \emph{injetivo} significa, portanto, que,
+para todo $\mathfrak p\in\operatorname{Spec}(A)$, $A'_{\mathfrak p}$ é um
+anel \emph{local}, isto é, que os $A_{\mathfrak p}$ são
+unirramificados. Dizer que todo $A_{\mathfrak p}$ é geometricamente unirramificado
+significa então que $f$ é radicial em virtude de (\textbf{I}, \EGALink{I.3.5.8}{3.5.8}). Quando isso
+ocorre, $f$ é sobrejetivo e fechado (\textbf{II}, \EGALink{II.6.1.10}{6.1.10}), portanto um homeomorfismo.
+\end{proof}
+
+\begin{lemma}[23.2.3]
+\label{0.23.2.3-fr}
+Sejam $A$ um anel íntegro, $K$ seu corpo de frações, $B$ um anel
+noetheriano, $\varphi:A\to B$ um homomorfismo de anéis que torna $B$ um
+$A$-módulo plano. Seja $K'$ uma extensão de $K$~; ponhamos
+$B_1=B_{\mathrm{red}}$, e seja $R$ o anel total de frações de $B_1$.
+Então, para toda sub-$A$-álgebra $A'$ de $K'$, o homomorfismo canônico
+\begin{equation}
+\label{0.23.1.8.1-fr}
+  (A'\otimes_AB)_{\mathrm{red}}
+  \longrightarrow(K'\otimes_AR)_{\mathrm{red}}
+  \tag{23.2.3.1}\EGAAddedLabel{editorial.0.23.2.3.1}
+\end{equation}
+é injetivo.
+\end{lemma}
+
+\begin{proof}
+Pode-se, de fato, considerar o homomorfismo canônico
+$h:A'\otimes_AB\to K'\otimes_AR$ como composto dos homomorfismos seguintes
+\[
+  A'\otimes_AB\xrightarrow{u}K'\otimes_AB
+  \xrightarrow{v}K'\otimes_AB_1\xrightarrow{w}K'\otimes_AR.
+\]
+Como $B$ é um $A$-módulo plano, $u$ é injetivo~; do mesmo modo, sendo $K'$ um
+$K$-módulo plano e $K$ um $A$-módulo plano, $K'$ é um $A$-módulo plano, e
+$w$ é, portanto, injetivo, pois $B_1$ é reduzido, logo o homomorfismo
+$B_1\to R$ injetivo. Por fim, pela mesma razão, se $\mathfrak N$ é
+\oldpage[0\textsubscript{IV-1}]{218}
+o nilradical de $B$, o núcleo de $v$ é $K'\otimes_A\mathfrak N$, logo está
+contido no nilradical de $K'\otimes_AB$~; conclui-se imediatamente que, se
+a imagem por $h=w\circ v\circ u$ de um elemento $x\in A'\otimes_AB$ é
+nilpotente, $x$ é nilpotente, o que prova o lema.
+\end{proof}
+
+\begin{proposition}[23.2.4]
+\label{0.23.2.4-fr}
+Sejam $A$ um anel íntegro, $K$ seu corpo de frações, $B$ um anel
+noetheriano, $\mathfrak q_i$ ($1\leqslant i\leqslant n$) seus ideais primos
+minimais, $\varphi:A\to B$ um homomorfismo de anéis. Supõe-se que os
+$B/\mathfrak q_i$ são anéis japoneses e que $B$ é um $A$-módulo
+plano. Seja $K'$ uma extensão finita de $K$, e seja $(C_\lambda)$ a família
+filtrante crescente dos subanéis de $K'$ que são $A$-álgebras
+finitas e admitem $K'$ como corpo de frações~; a união $A'$ dos
+$C_\lambda$ é, portanto, o fecho integral de $A$ em $K'$. Então~:
+\begin{enumerate}
+  \item[\textup{(i)}] Existe um índice $\alpha$ tal que, para $\lambda\geqslant
+  \alpha$, o homomorfismo canônico
+  \begin{equation}
+  \label{0.23.2.4.1-fr}
+    (C_\alpha\otimes_AB)_{\mathrm{red}}
+    \longrightarrow(C_\lambda\otimes_AB)_{\mathrm{red}}
+    \tag{23.2.4.1}
+  \end{equation}
+  é bijetivo.
+  \item[\textup{(ii)}] Se, além disso, $B$ é um $A$-módulo fielmente plano, o morfismo
+  $\operatorname{Spec}(A')\to\operatorname{Spec}(C_\alpha)$ é radicial.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Seja $B_1=B_{\mathrm{red}}$, e seja $R$ o anel total de
+frações de $B_1$~; como $A$ é íntegro e $B$ um $A$-módulo plano, todo
+elemento $\neq0$ de $A$ é $B$-regular (\textbf{0}\textsubscript{I}, \EGALink{0.6.3.4}{6.3.4}), logo
+o homomorfismo composto $A\xrightarrow{\varphi}B\to B_1$ prolonga-se em um
+homomorfismo $K\to R$~; pode-se então escrever
+$K'\otimes_AR=(K'\otimes_AK)\otimes_KR$ e, como $K'\otimes_AK$
+identifica-se a $K'$, tem-se $K'\otimes_AR=K'\otimes_KR$. Como $R$ é produto
+direto dos corpos de frações $L_i$ dos $B/\mathfrak q_i$,
+$K'\otimes_AR$ é produto direto dos $K'\otimes_KL_i$ e, por conseguinte,
+$(K'\otimes_AR)_{\mathrm{red}}$ é produto direto de um número finito
+de extensões finitas dos $L_i$. Em virtude da hipótese, o fecho
+integral de $B/\mathfrak q_i$ em uma extensão finita de $L_i$ é um
+$(B/\mathfrak q_i)$-módulo de tipo finito, portanto um $B$-módulo de tipo finito~;
+conclui-se que o fecho integral $B'$ de $B$ em
+$(K'\otimes_AR)_{\mathrm{red}}$ é um $B$-módulo de tipo finito. Em virtude de
+(\EGALink{0.23.2.3}{23.2.3}), os $(C_\lambda\otimes_AB)_{\mathrm{red}}$ identificam-se
+canonicamente a subanéis de $(K'\otimes_AR)_{\mathrm{red}}$ que são
+$B$-álgebras \emph{finitas}, portanto contidas em $B'$. Como $B$ é noetheriano
+e $B'$ um $B$-módulo de tipo finito, a família filtrante dos
+$(C_\lambda\otimes_AB)_{\mathrm{red}}$ admite um \emph{maior elemento}
+$(C_\alpha\otimes_AB)_{\mathrm{red}}$, o que prova (i).
+
+(ii) Como $B$ é um $A$-módulo fielmente plano, basta
+(\textbf{IV}, \EGALink{IV.2.6.1}{2.6.1}, (v)) mostrar que o morfismo
+$\operatorname{Spec}(A'\otimes_AB)\to
+\operatorname{Spec}(C_\alpha\otimes_AB)$ é radicial ou, o que dá no
+mesmo (\textbf{I}, \EGALink{I.5.1.6}{5.1.6}), que o morfismo
+$\operatorname{Spec}(A'\otimes_AB)_{\mathrm{red}}\to
+\operatorname{Spec}(C_\alpha\otimes_AB)_{\mathrm{red}}$ é radicial~; mas
+tem-se $A'\otimes_AB=\varinjlim_\lambda(C_\lambda\otimes_AB)$, logo
+(\textbf{IV}, \EGALink{IV.5.13.2}{5.13.2})
+$(A'\otimes_AB)_{\mathrm{red}}=
+\varinjlim_\lambda(C_\lambda\otimes_AB)_{\mathrm{red}}$, e a conclusão
+resulta de (i).
+\end{proof}
+
+\begin{corollary}[23.2.5]
+\label{0.23.2.5-fr}
+Sejam $A$ um anel local noetheriano íntegro, $K$ seu corpo de frações,
+$K'$ uma extensão finita de $K$. Seja $(C_\lambda)$ a família filtrante
+crescente dos subanéis de $K'$ que são $A$-álgebras finitas \textup{(portanto
+anéis noetherianos semilocais (Bourbaki, \emph{Alg. comm.}, cap.~IV,
+§~2, n\textsuperscript{o}~5, cor.~3 da prop.~9))} e admitem $K'$ como
+corpo de frações. Então existe $\alpha$ tal que o homomorfismo
+$(\widehat C_\alpha)_{\mathrm{red}}\to
+(\widehat C_\lambda)_{\mathrm{red}}$ é um isomorfismo para
+$\lambda\geqslant\alpha$, e, se $A'$ é o fecho integral de $A$ em
+$K'$, o morfismo
+$\operatorname{Spec}(A')\to\operatorname{Spec}(C_\alpha)$ é radicial
+\textup{(cf. (\EGALink{0.23.2.2}{23.2.2}))}.
+\end{corollary}
+
+\oldpage[0\textsubscript{IV-1}]{219}
+
+\begin{proof}
+Aplica-se (\EGALink{0.23.2.4}{23.2.4}) tomando $B=\widehat A$~; como os
+$B/\mathfrak q_i$ são anéis locais noetherianos completos, são
+anéis japoneses (\EGALink{0.23.1.5}{23.1.5}) e $B$ é um $A$-módulo fielmente plano
+(\textbf{0}\textsubscript{I}, \EGALink{0.7.3.5}{7.3.5})~; além disso, tem-se
+$C_\lambda\otimes_AB=\widehat C_\lambda$ (Bourbaki, \emph{Alg. comm.},
+cap.~III, §~3, n\textsuperscript{o}~4, teorema~3 e cap.~IV, §~2,
+n\textsuperscript{o}~5, cor.~3 da prop.~9).
+\end{proof}
+
+\begin{corollary}[23.2.6]
+\label{0.23.2.6-fr}
+Sob as hipóteses de \textup{(\EGALink{0.23.2.5}{23.2.5})}, o fecho integral $A'$ de $A$ em
+$K'$ é um anel semilocal~; se $\mathfrak m$ é o ideal maximal de $A$,
+então, para todo ideal maximal $\mathfrak m'$ de $A'$,
+$A'/\mathfrak m'$ é uma extensão finita de $A/\mathfrak m$.
+\end{corollary}
+
+\begin{proof}
+O fato de que o homomorfismo
+$(\widehat C_\alpha)_{\mathrm{red}}\to
+(\widehat C_\lambda)_{\mathrm{red}}$ é bijetivo para
+$\lambda\geqslant\alpha$ implica que o número de ideais maximais de
+$C_\lambda$ é \emph{constante} para $\lambda\geqslant\alpha$ e que, se
+$\mathfrak m_\alpha$ é um ideal maximal de $C_\alpha$ e
+$\mathfrak m_\lambda$ o único ideal maximal de $C_\lambda$ acima de
+$\mathfrak m_\alpha$, os corpos $C_\lambda/\mathfrak m_\lambda$ e
+$C_\alpha/\mathfrak m_\alpha$ são canonicamente isomorfos. A conclusão
+resulta de que $\mathfrak m'=\varinjlim\mathfrak m_\lambda$ e
+$A'/\mathfrak m'=\varinjlim(C_\lambda/\mathfrak m_\lambda)$
+(\textbf{0}\textsubscript{III}, \EGALink{0.10.3.1.3}{10.3.1.3}).
+\end{proof}
+
+\begin{proposition}[23.2.7]
+\label{0.23.2.7-fr}
+\textnormal{(Y. Mori).} Sejam $A$ um anel local noetheriano íntegro, $K$ seu
+corpo de frações, $A'$ o fecho integral de $A$. Então $A'$ é um
+anel de Krull \textup{(Bourbaki, \emph{Alg. comm.}, cap.~VII, §~1)} semilocal~;
+em outras palavras, existe uma família $(V_\lambda)$ de anéis de valoração
+discreta que têm $K$ como corpo de frações, tais que
+$A'=\bigcap_\lambda V_\lambda$ e que todo $x\in K$ pertença a todos os
+$V_\lambda$, salvo a um número finito deles. Além disso, existe um
+subanel $C$ de $K$ que é uma $A$-álgebra finita e tal que os
+$V_\lambda$ são os fechos integrais dos anéis
+$C_{\mathfrak p_\lambda}$, em que $(\mathfrak p_\lambda)$ é a família dos
+ideais primos de altura $1$ do anel local $C$.
+\end{proposition}
+
+Provemos primeiro o lema seguinte~:
+
+\begin{lemma}[23.2.7.1]
+\label{0.23.2.7.1-fr}
+Sejam $A$, $B$ dois anéis, $\varphi:A\to B$ um homomorfismo que torna $B$
+um $A$-módulo fielmente plano. Supõe-se que $A$ é íntegro~; então, se
+$C=B_{\mathrm{red}}$, o homomorfismo composto
+$\psi:A\to B\to B_{\mathrm{red}}=C$ é injetivo e prolonga-se em um
+homomorfismo injetivo do corpo de frações $K$ de $A$ no anel total
+de frações $R$ de $C$~; além disso, se $C'$ é o fecho integral de
+$C$ em $R$, $C'\cap K$ é o fecho integral de $A$.
+\end{lemma}
+
+\begin{proof}
+Como $A$ é íntegro e $\varphi$ injetivo, a interseção de $\varphi(A)$
+e do nilradical $\mathfrak N$ de $B$ reduz-se a $0$, e, como
+$C=B/\mathfrak N$, $\psi$ é injetivo. Como todo $a\neq0$ em $A$ não é
+divisor de zero em $A$, também não o é em $B$ por planicidade
+(\textbf{0}\textsubscript{I}, \EGALink{0.6.3.4}{6.3.4})~; deduz-se que $a$ tampouco é divisor
+de $0$ em $C$, pois, se se tivesse $ax\in\mathfrak N$ para um
+$x\notin\mathfrak N$ em $B$, disso se deduziria $a^nx^n=0$ para um inteiro $n$,
+o que contradiz o que precede, pois $x^n\neq0$. Pode-se, portanto, prolongar
+$\psi$ em um homomorfismo injetivo de $K$ em $R$. Para provar a última
+afirmação, observemos que é claro que o fecho integral $A'$ de $A$ está
+contido em $C'\cap K$. Reciprocamente, seja $x\in C'\cap K$~; $x$ é, portanto,
+inteiro sobre $C$ e, \emph{a fortiori}, sobre $B$, em outras palavras, $B[x]$ é uma
+$B$-álgebra finita~; ademais, $K$ identifica-se a um subanel de
+$B\otimes_AK$, e o subanel $B[x]$ de $B\otimes_AK$ identifica-se a
+$B\otimes_AA[x]$ por planicidade~; conclui-se que $A[x]$ é um $A$-módulo
+de tipo finito (Bourbaki, \emph{Alg. comm.}, cap.~I\textsuperscript{o}, §~3,
+n\textsuperscript{o}~6, prop.~11), portanto que $x\in A'$.
+\end{proof}
+
+Estabelecido este lema, vamos aplicá-lo à injeção canônica de $A$
+em seu completamento $\widehat A$, que é um $A$-módulo fielmente plano~;
+$B=(\widehat A)_{\mathrm{red}}=\widehat A/\mathfrak N$ (em que $\mathfrak N$ é
+o nilradical de $\widehat A$) é um anel local noetheriano completo reduzido,
+cujo anel total de
+\oldpage[0\textsubscript{IV-1}]{220}
+frações $R$ é, portanto, produto direto de um número finito de corpos $L_i$~;
+a imagem canônica $B_i$ de $B$ em $L_i$ é um anel local noetheriano
+\emph{íntegro} e \emph{completo}, do qual $L_i$ é o corpo de frações, e o
+fecho integral $B'$ de $B$ em $R$ é \emph{produto direto} dos
+$B'_i$, em que $B'_i$ é o fecho integral de $B_i$. Mas, em virtude de
+(\EGALink{0.23.1.5}{23.1.5}), $B'_i$ é uma $B_i$-álgebra \emph{finita}, portanto um anel local
+\emph{noetheriano} integralmente fechado. Sabe-se (Bourbaki,
+\emph{Alg. comm.}, cap.~VII, §~1, n\textsuperscript{o}~3, cor. do teorema~2) que
+$B'_i$ é um anel de Krull. Ora, para todo $i$, tem-se um homomorfismo
+$\varphi_i:K\to L_i$, que é injetivo e, por conseguinte,
+$\varphi_i^{-1}(B'_i)$ é um anel de Krull em $K$. Mas, como
+$A'=B'\cap K$ em virtude do lema e
+$B'=\bigcap_i\varphi_i^{-1}(B'_i)$, $A'$ é interseção de um número finito
+de anéis de Krull e é, por conseguinte, um anel de Krull.
+Para provar a última afirmação da proposição, observemos que existe uma
+$A$-álgebra finita $C\subset K$ tal que o morfismo
+$\operatorname{Spec}(A')\to\operatorname{Spec}(C)$ é radicial e um
+homeomorfismo (\EGALink{0.23.2.4}{23.2.4})~; para todo ideal primo
+$\mathfrak p'\in\operatorname{Spec}(A')$, $\mathfrak p'$ é, portanto, o único
+ideal primo de $A'$ acima de $\mathfrak p=\mathfrak p'\cap C$ e
+$A'_{\mathfrak p'}$ o fecho integral de $C_{\mathfrak p}$~; por outro lado,
+o fato de que $\operatorname{Spec}(A')\to\operatorname{Spec}(C)$ é um
+homeomorfismo implica que a aplicação
+$\mathfrak p'\leadsto\mathfrak p'\cap C$ é uma \emph{bijeção} do conjunto dos
+ideais primos de altura $1$ de $A'$ sobre o conjunto dos ideais primos de
+altura $1$ de $C$~; donde a conclusão, levando em conta Bourbaki,
+\emph{Alg. comm.}, cap.~VII, §~1, n\textsuperscript{o}~6, teorema~4.
+
+\begin{remarks}[23.2.8]
+\label{0.23.2.8-fr}
+\begin{enumerate}
+  \item[(i)] Deve-se ter o cuidado de observar, na aplicação de (\EGALink{0.23.2.6}{23.2.6}) e
+  (\EGALink{0.23.2.7}{23.2.7}), que o anel $A'$ \emph{não é necessariamente um anel
+  noetheriano}, como mostra um exemplo de Nagata com $\dim(A)=3$ [30].
+
+  \item[(ii)] As conclusões de (\EGALink{0.23.2.7}{23.2.7}) ainda são válidas se $A'$ é
+  o fecho integral de $A$ em uma extensão \emph{finita} $K'$ de $K$~;
+  basta, de fato, considerar uma $A$-álgebra finita $B$ da qual $K'$ é o
+  corpo de frações~; $B$ é um anel semilocal noetheriano, portanto
+  interseção de um número finito de anéis locais noetherianos
+  $B_{\mathfrak m_i}$ ($\mathfrak m_i$ ideais maximais de $B$), e seu fecho
+  integral (que é igual a $A'$) é interseção dos
+  $A'_{\mathfrak m_i}$ (Bourbaki, \emph{Alg. comm.}, cap.~II, §~3,
+  n\textsuperscript{o}~3, cor.~4 do teorema~1), que são os fechos integrais
+  dos $B_{\mathfrak m_i}$, portanto anéis de Krull por (\EGALink{0.23.2.7}{23.2.7})~; por
+  conseguinte, $A'$ é um anel de Krull.
+
+  \item[(iii)] Pode-se mostrar ([30], 3.3.10) que, para todo anel noetheriano
+  íntegro $A$ (não necessariamente local), o fecho integral de $A$ é um
+  anel de Krull.
+\end{enumerate}
+\end{remarks}
+
+\begin{corollary}[23.2.9]
+\label{0.23.2.9-fr}
+Sejam $A$ um anel noetheriano íntegro, $A'$ seu fecho integral. Suponhamos
+que, para todo anel $C$ tal que $A\subset C\subset A'$ e tal que $C$ seja
+uma $A$-álgebra finita, e para todo ideal primo $\mathfrak q$ de altura $1$
+em $C$, $\mathfrak q\cap A$ seja um ideal primo de altura $1$ em $A$.
+Seja $P$ o conjunto dos ideais primos de altura $1$ em $A$~; tem-se então
+\[
+  A'=\bigcap_{\mathfrak p\in P}A'_{\mathfrak p}.
+\]
+\end{corollary}
+
+\begin{proof}
+Como $A'$ é um $A$-módulo sem torção, tem-se
+$A'=\bigcap_{\mathfrak m}A'_{\mathfrak m}$, em que $\mathfrak m$ percorre o conjunto dos ideais
+maximais de $A$ (Bourbaki, \emph{Alg. comm.}, cap.~II, §~3,
+n\textsuperscript{o}~3, cor.~4 do teorema~1)~;
+basta, portanto, provar que $A'_{\mathfrak m}$ é a interseção dos
+$A'_{\mathfrak p}$ para os ideais primos $\mathfrak p\subset\mathfrak m$
+de altura $1$. Como $A'_{\mathfrak m}$ é o fecho integral de
+$A_{\mathfrak m}$, vê-se que se pode limitar a demonstrar o corolário para
+$A_{\mathfrak m}$. Ora, há então, em virtude de (\EGALink{0.23.2.7}{23.2.7}), uma
+$A_{\mathfrak m}$-álgebra
+\oldpage[0\textsubscript{IV-1}]{221}
+finita $B$ contida em $A'_{\mathfrak m}$ tal
+que $A'_{\mathfrak m}$ é a interseção dos fechos integrais dos anéis
+$B_{\mathfrak q}$, em que $\mathfrak q$ percorre o conjunto dos ideais primos de
+altura $1$ de $B$. Mas $B$ é da forma $C_{\mathfrak m}$, em que $C$ é
+uma $A$-álgebra finita~; portanto, para todo ideal primo $\mathfrak q$ de altura
+$1$ em $B$, $\mathfrak q\cap A$ é, por hipótese, um ideal primo de
+altura $1$ em $A$~; como o fecho integral de $B_{\mathfrak q}$
+contém o de $A_{\mathfrak q\cap A}$ e este último contém
+$A'_{\mathfrak m}$, resulta que $A'_{\mathfrak m}$ é, de fato,
+a interseção dos $A'_{\mathfrak p}$ para $\mathfrak p\in P$ e
+$\mathfrak p\subset\mathfrak m$, o que termina a demonstração.
+\end{proof}
+
+\begin{remarks}[23.2.10]
+\label{0.23.2.10-fr}
+\begin{enumerate}
+  \item[(i)] Veremos (\textbf{IV}, \EGALink{IV.5.6.3}{5.6.3} e \EGALink{IV.5.6.10}{5.6.10}) que a hipótese de (\EGALink{0.23.2.9}{23.2.9})
+  é verificada quando $A$ é \emph{universalmente catenário}, em particular
+  (\textbf{IV}, \EGALink{IV.5.10.17}{5.10.17} e \EGALink{IV.5.11.2}{5.11.2}) quando $A$ é \emph{quociente de um anel
+  regular}~; por fim, ela é evidentemente verificada se
+  $\operatorname{Spec}(A')\to\operatorname{Spec}(A)$ é um homeomorfismo,
+  em particular se esse morfismo é \emph{radicial} (\EGALink{0.23.2.2}{23.2.2}).
+
+  \item[(ii)] A conclusão de (\EGALink{0.23.2.9}{23.2.9}) já não é necessariamente correta
+  quando se omite a hipótese sobre as sub-$A$-álgebras finitas de $A'$. De
+  fato, pode-se definir um anel local noetheriano íntegro $A$, de dimensão
+  $2$, cujo fecho integral $A'$ é uma $A$-álgebra finita, mas tal que
+  há um ideal primo $\mathfrak p'$ de $A'$ de altura $1$ acima
+  do ideal maximal $\mathfrak m$ (de altura $2$) de $A$, e tal, além disso, que,
+  para todo ideal primo $\mathfrak p$ de altura $1$ em $A$,
+  $A_{\mathfrak p}$ é integralmente fechado (\textbf{IV}, \EGALink{IV.5.6.11}{5.6.11})~; a interseção
+  desses anéis $A_{\mathfrak p}$ não pode então ser igual a $A'$, pois $A'$
+  é um anel de Krull (Bourbaki, \emph{Alg. comm.}, cap.~VII, §~1,
+  n\textsuperscript{o}~5, prop.~9).
+\end{enumerate}
+\end{remarks}
+
+\begin{flushright}
+\emph{(Continua.)}
+\end{flushright}
+\cleardoublepage
+\markboth{CAPÍTULO IV}{CAPÍTULO IV}
+\oldpage[IV-1]{222}
+\thispagestyle{plain}
+
+\begin{center}
+{\Large CAPÍTULO IV}
+
+\vspace{1.5cm}
+{\LARGE\bfseries ESTUDO LOCAL DOS ESQUEMAS\\[0.3em]
+E DOS MORFISMOS DE ESQUEMAS}
+
+\vspace{1.5cm}
+{\large\bfseries Sumário}
+\end{center}
+
+\medskip
+\begin{tabular}{@{}r p{0.84\textwidth}}
+§ 1. & Condições de finitude relativas. Conjuntos construtíveis nos pré-esquemas.\\
+§ 2. & Mudança de base e planicidade.\\
+§ 3. & Ciclos primos associados e decomposições primárias.\\
+§ 4. & Mudança do corpo de base nos pré-esquemas.\\
+§ 5. & Dimensão e profundidade nos pré-esquemas.\\
+§ 6. & Morfismos planos de pré-esquemas localmente noetherianos.\\
+§ 7. & Aplicação às relações entre um anel local noetheriano e seu completamento.
+Anéis excelentes.\\
+§ 8. & Limites projetivos de pré-esquemas.\\
+§ 9. & Propriedades construtíveis.\\
+§ 10. & Pré-esquemas de Jacobson.\\
+§ 11.\footnotemark[1] & Propriedades topológicas dos morfismos planos de apresentação finita.
+Critérios locais de planicidade.\\
+§ 12. & Estudo das fibras dos morfismos planos de apresentação finita.\\
+§ 13. & Morfismos equidimensionais.\\
+§ 14. & Morfismos universalmente abertos.\\
+§ 15. & Estudo das fibras de um morfismo universalmente aberto.\\
+§ 16. & Invariantes diferenciais. Morfismos diferencialmente suaves.\\
+§ 17. & Morfismos suaves, não ramificados, étales.\\
+§ 18. & Complementos sobre os morfismos étales. Anéis locais henselianos.\\
+§ 19. & Imersões regulares e transversalmente regulares.\\
+§ 20. & Seções hiperplanas~; projeções genéricas.\\
+§ 21. & Prolongamentos infinitesimais.\\
+\end{tabular}
+\begin{NotaEdicaoBloco}
+A Lista~3 atualiza o sumário: em \S~18 acrescenta ``e anéis estritamente locais''; para \S\S~19--21 dá os títulos ``Imersões regulares e planicidade normal'', ``Funções meromorfas e pseudomorfismos'' e ``Divisores''. Na introdução da p.~223 original, manda ainda ler ``localmente de apresentação finita'' e, no outro lugar indicado, ``como sendo''. O sumário anterior é conservado aqui como parte da abertura original. Ver \EGALink{errata3-B16}{Lista~3, B, 16}.
+\end{NotaEdicaoBloco}
+
+\footnotetext[1]{A ordem e o conteúdo dos §§ 11 a 21 são dados apenas a título
+indicativo e poderão ser modificados antes de sua publicação.}
+
+\clearpage
+\oldpage[IV-1]{223}
+
+Os assuntos tratados neste Capítulo suscitam as seguintes observações~:
+
+\medskip
+\noindent
+\emph{a)} Seu caráter comum é serem relativos a propriedades
+\emph{locais} de pré-esquemas ou de morfismos, i.e. consideradas em um ponto,
+ou nos pontos de uma fibra, ou em uma vizinhança (não especificada) de um ponto ou
+de uma fibra. Essas propriedades são geralmente de natureza \emph{topológica},
+\emph{diferencial} ou \emph{dimensional} (i.e. fazendo intervir as
+noções de \emph{dimensão} e de \emph{profundidade}) e estão ligadas às
+propriedades dos \emph{anéis locais} nos pontos considerados. Um problema típico
+é relacionar, para um morfismo dado $f:X\to Y$ e um ponto
+$x\in X$, as propriedades de $X$ em $x$ com as de $Y$ em $y=f(x)$ e da
+fibra $X_y=f^{-1}(y)$ em $x$. Outro é determinar a natureza
+topológica (por exemplo, a construtibilidade, ou o fato de ser aberto ou
+fechado) do conjunto dos pontos $x\in X$ nos quais $X$ possui certa
+propriedade ou para os quais a fibra $X_{f(x)}$ que passa por $x$ possui
+certa propriedade em $x$. Do mesmo modo, haverá interesse na natureza topológica
+do conjunto dos pontos $y\in Y$ tais que $X$ tenha certa propriedade em
+todos os pontos da fibra $X_y$, ou tais que essa fibra tenha certa
+propriedade.
+
+\medskip
+\noindent
+\emph{b)} As noções mais importantes para os capítulos seguintes são
+a de \emph{morfismo plano de apresentação finita} e as de
+\emph{morfismo suave} e de \emph{morfismo étale}, que são casos
+particulares daquela. Seu estudo detalhado (juntamente com o de questões conexas)
+começa propriamente no §~11.
+
+\medskip
+\noindent
+\emph{c)} Os §§~1 a 10 podem ser considerados de natureza preliminar
+e desenvolvem três tipos de técnicas, utilizadas não somente nos
+outros parágrafos do capítulo, mas também, naturalmente, nos capítulos
+seguintes~:
+
+\medskip
+\noindent
+\emph{c} 1) Nos §§~1 a 4 são considerados diversos aspectos da noção de
+\emph{mudança de base}, sobretudo em relação com condições de
+\emph{finitude} ou de \emph{planicidade}~; neles se inicia a técnica de
+\emph{descida} em seus aspectos mais elementares (as questões
+de «~efetividade~» ligadas a essa técnica serão estudadas no cap.~V).
+
+\medskip
+\noindent
+\emph{c} 2) Os §§~5 a 7 se concentram no que se pode chamar de
+técnicas \emph{noetherianas}, sendo os pré-esquemas considerados sempre
+supostos localmente noetherianos, enquanto, ao contrário, nenhuma condição de
+finitude é geralmente imposta aos \emph{morfismos}~; isso se deve
+essencialmente a que as noções de dimensão e de profundidade só são
+manejáveis, em geral, para os anéis locais noetherianos. Recordemos que o §~7
+constitui uma teoria «~fina~» dos anéis locais noetherianos, bastante pouco
+utilizada no restante do capítulo.
+
+\medskip
+\noindent
+\emph{c} 3) Os §§~8 a 10 fornecem, entre outras coisas, o meio de \emph{eliminar as
+hipóteses noetherianas} sobre os pré-esquemas estudados, substituindo-as por
+hipóteses convenientes de \emph{finitude} (a «~apresentação finita~») sobre os
+\emph{morfismos} considerados~: a vantagem dessa substituição é que essas
+últimas hipóteses são \emph{estáveis por mudança de base}, o que não
+ocorre com as hipóteses noetherianas sobre os pré-esquemas. A técnica
+que permite essa passagem repousa, por um lado, na utilização da noção de
+\emph{limite projetivo} de pré-esquemas, graças à qual se pode reduzir uma
+questão à mesma questão sob hipóteses \emph{noetherianas}~; por outro
+lado, no emprego sistemático dos \emph{conjuntos construtíveis}, que têm
+o duplo interesse de se conservarem por imagem inversa (por um morfismo
+\oldpage[IV-1]{224}
+qualquer) e por imagem direta (por um morfismo de apresentação finita), e
+de terem propriedades topológicas manejáveis nos pré-esquemas localmente
+noetherianos. As mesmas técnicas permitem até frequentemente a redução a
+anéis noetherianos mais particulares, por exemplo as
+$\mathbf Z$-\emph{álgebras de tipo finito}, e é aí que as propriedades dos
+anéis «~excelentes~» (estudadas no §~7) intervêm de modo decisivo.
+Independentemente, aliás, da questão da eliminação das hipóteses
+noetherianas, as técnicas dos §§~8 a 10, de natureza muito elementar, são
+de uso constante em quase todas as aplicações.
+
+\setcounter{section}{0}
+

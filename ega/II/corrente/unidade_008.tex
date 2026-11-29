@@ -1,0 +1,744 @@
+\section{Critérios valorativos}
+\label{section:II.7-fr}
+
+Neste parágrafo, damos critérios de valoração de separação e da propriedade de ser próprio para um morfismo, isto é, critérios que fazem intervir um esquema auxiliar variável da forma $\operatorname{Spec}(A)$, onde $A$ é um anel de valoração.
+Mediante hipóteses «noetherianas» convenientes, pode-se, nesses critérios, restringir ao caso em que $A$ é um anel de valoração \emph{discreta}.
+Este será, sem dúvida, o único caso que teremos de aplicar no que segue, e só introduzimos os anéis de valoração arbitrários, no caso geral, para estabelecer a ligação com os desenvolvimentos clássicos.
+
+\subsection{Recordação sobre os anéis de valoração}
+\label{subsection:II.7.1-fr}
+
+\begin{env}[7.1.1]
+\label{II.7.1.1-fr}
+Entre as diversas propriedades equivalentes que caracterizam os anéis de valoração, utilizaremos a seguinte:
+diz-se que um anel $A$ é um \emph{anel de valoração} se é um anel íntegro que não é um corpo e se, no conjunto dos anéis locais contidos no corpo de frações $K$ de $A$ e distintos de $K$, $A$ é \emph{maximal} para a relação de dominação \sref[I]{I.8.1.1-fr}.
+Recordemos que um anel de valoração é \emph{integralmente fechado}.
+Se $A$ é um anel de valoração, $A_{\mathfrak{p}}$ é também um anel de valoração para todo ideal primo $\mathfrak{p}\neq0$ de $A$.
+\end{env}
+
+\begin{env}[7.1.2]
+\label{II.7.1.2-fr}
+Sejam $K$ um corpo e $A$ um subanel local de $K$ que não seja um corpo;
+\oldpage[II]{139}
+existe então um anel de valoração que tem $K$ como corpo de frações e domina $A$ (\cite[p.~1-07, lema~2]{I-1}).
+
+Por outro lado, sejam $B$ um anel de valoração, $k$ seu corpo residual, $K$ seu corpo de frações e $L$ uma extensão de $k$.
+Existe então um anel de valoração \emph{completo} $C$ que domina $B$ e cujo corpo residual é $L$.
+Com efeito, $L$ é uma extensão algébrica de uma extensão transcendente pura
+$L'=k(T_\mu)_{\mu\in M}$;
+sabe-se que se pode prolongar a valoração de $K$ correspondente a $B$ a uma valoração de
+$K'=K(T_\mu)_{\mu\in M}$
+de modo que $L'$ seja o corpo residual dessa valoração (\cite[p.~98]{II-24});
+substituindo $B$ pelo completamento do anel dessa valoração prolongada, vê-se que se pode limitar ao caso em que $B$ é completo e $L$ é um fecho algébrico de $k$.
+Se $\overline{K}$ é um fecho algébrico de $K$, pode-se então prolongar a $\overline{K}$ a valoração que define $B$, e o corpo residual correspondente é um fecho algébrico de $k$, como se vê levantando a $\overline{K}$ os coeficientes de um polinômio mônico de $k[T]$.
+Fica-se, portanto, finalmente reduzido ao caso em que $L=k$, e basta então tomar para $C$ o completamento de $B$ para responder à questão.
+\end{env}
+
+\begin{env}[7.1.3]
+\label{II.7.1.3-fr}
+Sejam $K$ um corpo e $A$ um subanel de $K$;
+o fecho integral $A'$ de $A$ em $K$ é a interseção dos anéis de valoração que contêm $A$ e têm $K$ como corpo de frações (\cite[p.~51, th.~2]{I-11}).
+A proposição \sref{II.7.1.2-fr} exprime-se sob a forma geométrica equivalente seguinte.
+\end{env}
+
+\begin{proposition}[7.1.4]
+\label{II.7.1.4-fr}
+Sejam $Y$ um pré-esquema, $p:X\to Y$ um morfismo, $x$ um ponto de $X$, $y=p(x)$, e $y'\neq y$ uma especialização \sref[0]{0.2.1.2-fr} de $y$.
+Existe então um esquema local $Y'$, espectro de um anel de valoração, e um morfismo separado $f:Y'\to Y$ tais que, se $a$ designa o único ponto fechado de $Y'$ e $b$ o ponto genérico de $Y'$, tenha-se
+$f(a)=y'$ e $f(b)=y$.
+Pode-se, além disso, supor satisfeita uma das duas propriedades adicionais seguintes:
+\begin{enumerate}
+  \item[\rm{(i)}] $Y'$ é o espectro de um anel de valoração completo cujo corpo residual é algebricamente fechado, e existe um $\boldsymbol{k}(y)$-homomorfismo $\boldsymbol{k}(x)\to \boldsymbol{k}(b)$.
+  \item[\rm{(ii)}] Existe um $\boldsymbol{k}(y)$-isomorfismo $\boldsymbol{k}(x)\xrightarrow{\sim}\boldsymbol{k}(b)$.
+\end{enumerate}
+\end{proposition}
+
+
+Seja $Y_1$ o subpré-esquema fechado reduzido de $Y$ que tem $\overline{\{y\}}$ como espaço subjacente \sref[I]{I.5.2.1-fr}, e seja $X_1$ o subpré-esquema fechado imagem inversa $p^{-1}(Y_1)$;
+como $y'\in\overline{\{y\}}$ por hipótese e $\boldsymbol{k}(x)$ é o mesmo em $X$ e em $X_1$, pode-se supor que $Y$ seja \emph{íntegro}, de ponto genérico $y$.
+$\mathcal{O}_{y'}$ é então um anel local íntegro que não é um corpo, cujo corpo de frações é $\mathcal{O}_y=\boldsymbol{k}(y)$, e $\boldsymbol{k}(x)$ é uma extensão de $\boldsymbol{k}(y)$.
+
+Para realizar as condições $f(a)=y'$ e $f(b)=y$, assim como a condição
+adicional (i) (resp. (ii)), toma-se
+$Y'=\operatorname{Spec}(A')$, onde $A'$ é um anel de valoração que domina
+$\mathcal{O}_{y'}$ e que é completo e tem um corpo residual
+algebricamente fechado extensão de $\boldsymbol{k}(x)$ (resp. um anel de valoração $A'$
+que domina $\mathcal{O}_{y'}$ e cujo corpo de frações é $\boldsymbol{k}(x)$);
+a existência de $A'$ é garantida por
+(\EGAHyperref[II.7.1.2-fr]{7.1.2}).
+
+
+\begin{env}[7.1.5]
+\label{II.7.1.5-fr}
+Recordemos que um anel local $A$ é dito \emph{de dimensão $1$} se existe um ideal primo distinto do ideal maximal $\mathfrak{m}$ e se todo ideal primo de $A$ distinto de $\mathfrak{m}$ é um ideal primo \emph{minimal};
+quando $A$ é \emph{íntegro}, isso equivale a dizer que $\mathfrak{m}$ e $(0)$ são os únicos ideais primos e que $\mathfrak{m}\neq(0)$;
+em outros termos, $Y=\operatorname{Spec}(A)$ reduz-se a dois
+\oldpage[II]{140}
+pontos $a$ e $b$: $a$ é o único ponto \emph{fechado}, tem-se $\mathfrak{j}_a=\mathfrak{m}$, e $\boldsymbol{k}(a)=k$ é o \emph{corpo residual} $k=A/\mathfrak{m}$;
+$b$ é o \emph{ponto genérico} de $Y$, $\mathfrak{j}_b=(0)$, sendo o conjunto $\{b\}$ o único aberto de $Y$ distinto de $\varnothing$ e de $Y$ (aberto que é, portanto, \emph{denso em toda parte}), e $\boldsymbol{k}(b)=K$ é o \emph{corpo de frações} de $A$.
+\end{env}
+
+\begin{env}[7.1.6]
+\label{II.7.1.6-fr}
+Para um anel local $A$, noetheriano e de dimensão $1$, sabe-se (\cite[pp.~2-08 e 17-01]{I-1}) que as seguintes condições são equivalentes:
+\begin{enumerate}
+    \item[\rm{\textit{(a)}}] $A$ é normal;
+    \item[\rm{\textit{(b)}}] $A$ é regular;
+    \item[\rm{\textit{(c)}}] $A$ é um anel de valoração;
+\end{enumerate}
+além disso, $A$ é então um \emph{anel de valoração discreta}.
+As Proposições~\sref{II.7.1.2-fr} e \sref{II.7.1.3-fr} têm então os seguintes análogos para os anéis de valoração discreta:
+\end{env}
+
+\begin{proposition}[7.1.7]
+\label{II.7.1.7-fr}
+Sejam $A$ um anel local íntegro noetheriano que não seja um corpo, $K$ seu corpo de frações e $L$ uma extensão de tipo finito de $K$;
+existe então um anel de valoração discreta que tem $L$ como corpo de frações e domina $A$.
+\end{proposition}
+
+
+Suponhamos, antes de tudo, que $L=K$.
+Sejam $\mathfrak{m}$ o ideal maximal de $A$, $(x_1,\ldots,x_n)$ um sistema de geradores não nulos de $\mathfrak{m}$ e $B$ o subanel $A[x_2/x_1,\ldots,x_n/x_1]$ de $K$, que é noetheriano.
+É imediato que o ideal $\mathfrak{m}B$ de $B$ é idêntico ao ideal principal $x_1B$;
+se $\mathfrak{p}$ é um ideal primo minimal sobre $x_1B$, então $\mathfrak{p}$ é de posto $1$ (\cite[t.~I, p.~277]{I-13});
+em outras palavras, $B_{\mathfrak{p}}$ é um anel local noetheriano \emph{de dimensão $1$};
+é claro que $\mathfrak{p}B_{\mathfrak{p}}\cap A$ é um ideal de $A$ que contém $\mathfrak{m}$ e não contém $1$, sendo, portanto, igual a $\mathfrak{m}$, e assim $B_{\mathfrak{p}}$ \emph{domina} $A$ \sref[I]{I.8.1.1-fr}.
+Decorre do Teorema de Krull--Akizuki (\cite[p.~293]{II-25}) que o fecho integral $C$ de $B_{\mathfrak{p}}$ é um anel noetheriano (embora $C$ não seja necessariamente um $B_{\mathfrak{p}}$-módulo de tipo finito);
+se $\mathfrak{n}$ é um ideal maximal de $C$, então $C_{\mathfrak{n}}$ é um anel local noetheriano normal de dimensão $1$ (\cite[p.~295]{II-25}) e, portanto, um anel de valoração discreta que domina $B_{\mathfrak{p}}$ e, \emph{a fortiori}, $A$.
+
+Agora, se $L$ é uma extensão de tipo finito de $K$, pode-se, pelo que precede, reduzir ao caso em que $A$ já é um anel de valoração discreta.
+Seja $w$ uma valoração de $K$ associada a $A$;
+existe uma valoração discreta $w'$ de $L$ que \emph{prolonga} $w$: com efeito, por indução sobre o número de geradores de $L$, reduz-se ao caso em que $L=K(\alpha)$, e então a proposição é clássica (\cite[p.~106]{II-24}).
+
+
+\begin{corollary}[7.1.8]
+\label{II.7.1.8-fr}
+Sejam $A$ um anel íntegro noetheriano, $K$ seu corpo de frações e $L$ uma extensão de tipo finito de $K$.
+Então o fecho integral de $A$ em $L$ é a interseção dos anéis de valoração discreta que têm $L$ como corpo de frações e contêm $A$.
+\end{corollary}
+
+
+Com efeito, tal anel de valoração discreta, sendo normal, contém \emph{a fortiori} todo elemento de $L$ integral sobre $A$.
+Basta, portanto, provar que, se $x\in L$ não é integral sobre $A$, existe um anel de valoração discreta $C$ que tem $L$ como corpo de frações, contém $A$ e não contém $x$.
+A hipótese sobre $x$ implica que $x\notin B=A[1/x]$ ou, em outras palavras, que $1/x$ não é invertível no anel noetheriano $B$.
+Existe, portanto, um ideal primo $\mathfrak{p}$ de $B$ que contém $1/x$.
+O anel local íntegro $B_{\mathfrak{p}}$ é noetheriano e está contido em $L$, que é uma extensão de tipo finito do corpo de frações de $B_{\mathfrak{p}}$ (este último contendo $K$).
+Por \sref{II.7.1.7-fr}, existe, portanto, um anel de valoração discreta $C$ que domina $B_{\mathfrak{p}}$ e tem $L$ como corpo de frações;
+como $1/x\in\mathfrak{p}B_{\mathfrak{p}}$ pertence ao ideal maximal de $C$, tem-se $x\notin C$, o que conclui a demonstração.
+
+
+A forma geométrica de \sref{II.7.1.7-fr} é a seguinte:
+\oldpage[II]{141}
+\begin{proposition}[7.1.9]
+\label{II.7.1.9-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $p:X\to Y$ um morfismo localmente de tipo finito, $x$ um ponto de $X$, $y=p(x)$ e $y'\neq y$ uma especialização de $y$.
+Existe então um esquema local $Y'$, espectro de um anel de valoração discreta, um morfismo separado $f:Y'\to Y$ e uma $Y$-aplicação racional $g$ de $Y'$ em $X$ tais que, denotando-se por $a$ o ponto fechado de $Y'$ e por $b$ seu ponto genérico, tem-se $f(a)=y'$, $f(b)=y$, $g(b)=x$, e tais que, no diagrama comutativo
+\[
+\tag{7.1.9.1}
+\label{II.7.1.9.1-fr}
+\begin{tikzcd}[column sep=large,row sep=large]
+& \boldsymbol{k}(x) \arrow[dl,"\gamma"'] \\
+\boldsymbol{k}(b) & \boldsymbol{k}(y) \arrow[u,"\pi"'] \arrow[l,"\varphi"]
+\end{tikzcd}
+\]
+(onde $\pi$, $\varphi$ e $\gamma$ são os homomorfismos correspondentes, respectivamente, a $p$, $f$ e $g$), o homomorfismo $\gamma$ é bijetivo.
+\end{proposition}
+
+
+Como em \sref{II.7.1.4-fr}, pode-se reduzir ao caso em que $Y$ é íntegro, com ponto genérico $y$ (levando em conta \sref[I]{I.6.3.4-fr}[iv]), e, como a questão é local em $X$ e $Y$, pode-se supor que $p$ é de tipo finito;
+está-se então na situação de \sref{II.7.1.4-fr}, com a propriedade adicional de que $\boldsymbol{k}(x)$ é uma extensão \emph{de tipo finito} de $\boldsymbol{k}(y)$ \sref[I]{I.6.4.11-fr} e de que $\mathcal{O}_{y'}$ é noetheriano;
+isso permite aplicar \sref{II.7.1.7-fr} e tomar $Y'=\operatorname{Spec}(A')$, onde $A'$ é um anel de valoração discreta que domina $\mathcal{O}_{y'}$ e cujo corpo de frações é $\boldsymbol{k}(x)$.
+Define-se, assim, um diagrama comutativo \sref{II.7.1.9.1-fr} no qual $\gamma$ é uma bijeção, e $\pi$ e $\varphi$ correspondem aos morfismos $p$ e $f$.
+Além disso, como $X$ e $Y$ são localmente noetherianos \sref[I]{I.6.6.2-fr} e $Y'$ é íntegro, existe uma única $Y$-aplicação racional $g$ de $Y'$ em $X$ à qual corresponde o isomorfismo $\gamma$ \sref[I]{I.7.1.15-fr}, o que conclui a demonstração.
+
+
+\subsection{Critério valuativo de separação}
+\label{subsection:II.7.2-fr}
+
+\begin{proposition}[7.2.1]
+\label{II.7.2.1-fr}
+Sejam $X$ e $Y$ dois pré-esquemas e $f:X\to Y$ um morfismo quase-compacto.
+As duas condições seguintes são equivalentes:
+\begin{enumerate}
+    \item[\rm{(a)}] O morfismo $f$ é fechado.
+    \item[\rm{(b)}] Para todo $x\in X$ e toda especialização $y'$ de $y=f(x)$, distinta de $y$, existe uma especialização $x'$ de $x$ tal que $f(x')=y'$.
+\end{enumerate}
+\end{proposition}
+
+
+A condição~\textit{(b)} exprime que $f(\overline{\{x\}})=\overline{\{y\}}$ e é, portanto, consequência de~\textit{(a)}.
+Para mostrar que \textit{(b)} implica \textit{(a)}, consideremos um subconjunto fechado $X'$ do espaço subjacente $X$;
+seja $Y'=\overline{f(X')}$, e mostremos que $Y'=f(X')$.
+Consideremos os subpré-esquemas fechados reduzidos de $X$ e $Y$ cujos espaços subjacentes são, respectivamente, $X'$ e $Y'$ \sref[I]{I.5.2.1-fr};
+existe então um morfismo $f':X'\to Y'$ tal que o diagrama
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+X' \arrow[r,"f'"] \arrow[d] & Y' \arrow[d] \\
+X \arrow[r,"f"'] & Y
+\end{tikzcd}
+\]
+é comutativo \sref[I]{I.5.2.2-fr} e, como $f$ é quase-compacto, $f'$ também o é.
+Fica-se, portanto, reduzido a demonstrar que, se $f$ é um morfismo quase-compacto e \emph{dominante}, então
+\oldpage[II]{142}
+a condição~\textit{(b)} implica que $f(X)=Y$.
+Ora, seja $y'$ um ponto de $Y$, e seja $y$ o ponto genérico de um componente irredutível de $Y$ que contém $y'$;
+em virtude de~\textit{(b)}, basta mostrar que $f^{-1}(y)$ não é vazio.
+Mas sabe-se que essa propriedade decorre do fato de $f$ ser quase-compacto e dominante \sref[I]{I.6.6.5-fr}.
+
+
+\begin{corollary}[7.2.2]
+\label{II.7.2.2-fr}
+Seja $f:X\to Y$ uma imersão quase-compacta.
+Para que o espaço subjacente $X$ seja fechado em $Y$, é necessário e suficiente que ele contenha toda especialização, em $Y$, de cada um de seus pontos.
+\end{corollary}
+
+\begin{proposition}[7.2.3]
+\label{II.7.2.3-fr}
+Sejam $Y$ um pré-esquema \textup{(resp.} um pré-esquema localmente noetheriano) e $f:X\to Y$ um morfismo \textup{(resp.} um morfismo localmente de tipo finito).
+As seguintes condições são equivalentes:
+\begin{enumerate}
+    \item[\rm{(a)}] $f$ é separado.
+    \item[\rm{(b)}] O morfismo diagonal $X\to X\times_YX$ é quase-compacto e, para todo $Y$-pré-esquema da forma $Y'=\operatorname{Spec}(A)$, sendo $A$ um anel de valoração \textup{(resp.} um anel de valoração discreta), quaisquer dois $Y$-morfismos de $Y'$ em $X$ que coincidam no ponto genérico de $Y'$ são iguais.
+    \item[\rm{(c)}] O morfismo diagonal $X\to X\times_YX$ é quase-compacto e, para todo $Y$-pré-esquema da forma $Y'=\operatorname{Spec}(A)$, sendo $A$ um anel de valoração \textup{(resp.} um anel de valoração discreta), quaisquer duas $Y'$-seções de $X'=X_{(Y')}$ que coincidam no ponto genérico de $Y'$ são iguais.
+\end{enumerate}
+\end{proposition}
+
+
+A equivalência entre \textit{(b)} e \textit{(c)} decorre da correspondência bijetiva entre os $Y$-morfismos de $Y'$ em $X$ e as $Y'$-seções de $X'$ \sref[I]{I.3.3.14-fr}.
+Se $X$ é separado sobre $Y$, a condição~\textit{(b)} é satisfeita, em virtude de \sref[I]{I.7.2.2.1-fr}, pois $Y'$ é íntegro.
+Resta mostrar que \textit{(b)} implica que o morfismo diagonal $\Delta:X\to X\times_YX$ é fechado, o que equivale a mostrar que ele satisfaz o critério de \sref{II.7.2.2-fr}.
+Sejam, pois, $z$ um ponto da diagonal $\Delta(X)$ e $z'\neq z$ uma especialização de $z$ em $X\times_YX$.
+Existe então \sref{II.7.1.4-fr} um anel de valoração $A$ e um morfismo $f$ de $Y'=\operatorname{Spec}(A)$ em $X\times_YX$ que envia o ponto fechado $a$ de $Y'$ a $z'$ e o ponto genérico $b$ de $Y'$ a $z$;
+esse morfismo faz de $Y'$ um $(X\times_YX)$-pré-esquema e, \emph{a fortiori}, um $Y$-pré-esquema.
+Compondo com $f$ as duas projeções de $X\times_YX$, obtêm-se dois $Y$-morfismos $g_1$ e $g_2$ de $Y'$ em $X$ que, por hipótese, coincidem no ponto $b$;
+eles são, portanto, iguais a um único morfismo $g$, o que implica \sref[I]{I.5.3.1-fr} que $f$ se fatora como $f=\Delta\circ g$ e, por conseguinte, $z'\in\Delta(X)$.
+Se se supuser que $Y$ é localmente noetheriano e $f$ é localmente de tipo finito, então $X\times_YX$ é localmente noetheriano \sref[I]{I.6.6.7-fr};
+pode-se, portanto, retomar o raciocínio precedente supondo que $A$ é um anel de valoração discreta, em virtude de \sref{II.7.1.9-fr}.
+
+
+\begin{remark}[7.2.4]
+\label{II.7.2.4-fr}
+\begin{enumerate}
+    \item[\rm{(i)}] A hipótese de que o morfismo $\Delta$ seja quase-compacto é sempre satisfeita quando $Y$ é localmente noetheriano e $f$ é localmente de tipo finito, pois $X\times_YX$ é então localmente noetheriano \sref[I]{I.6.6.4-fr}[i].
+        No caso geral, ela significa também que, para toda cobertura $(U_\alpha)$ de $X$ por abertos afins, os conjuntos $U_\alpha\cap U_\beta$ são \emph{quase-compactos}.
+    \item[\rm{(ii)}] Para que $f$ seja separado, \emph{basta} exigir a condição~\textup{(b)} ou \textup{(c)} apenas para anéis de valoração $A$ \emph{completos} cujos corpos residuais sejam \emph{algebricamente fechados};
+        isso decorre da demonstração de \sref{II.7.2.3-fr} e de \sref{II.7.1.4-fr}.
+\end{enumerate}
+\end{remark}
+\oldpage[II]{143}
+
+\subsection{Critério valuativo de propriedade}
+\label{subsection:II.7.3-fr}
+
+\begin{proposition}[7.3.1]
+\label{II.7.3.1-fr}
+Sejam $A$ um anel de valoração, $Y=\operatorname{Spec}(A)$, $b$ o ponto genérico de $Y$, $X$ um \emph{esquema} íntegro e $f:X\to Y$ um morfismo \emph{fechado} tal que $f^{-1}(b)$ consista em um único ponto $x$ e que o homomorfismo correspondente $\boldsymbol{k}(b)\to \boldsymbol{k}(x)$ seja bijetivo.
+Então $f$ é um isomorfismo.
+\end{proposition}
+
+
+Como $f$ é fechado e dominante, tem-se $f(X)=Y$;
+basta \sref[I]{I.4.2.2-fr} provar que, para todo $y'\neq b$ em $Y$, existe \emph{um único} ponto $x'$ tal que $f(x')=y'$ e que o homomorfismo correspondente $\mathcal{O}_{y'}\to\mathcal{O}_{x'}$ é bijetivo, pois então $f$ será um homeomorfismo.
+Ora, se $f(x')=y'$, então $\mathcal{O}_{x'}$ é um anel local contido em $K=\boldsymbol{k}(x)=\boldsymbol{k}(b)$ e que domina $\mathcal{O}_{y'}$;
+este último é o anel local $A_{y'}$ e, portanto, é um anel de valoração \sref{II.7.1.1-fr} que tem $K$ como corpo de frações.
+Além disso, $\mathcal{O}_{x'}\neq K$, pois $x'$ não é o ponto genérico de $X$ \sref[0]{0.2.1.3-fr};
+conclui-se, portanto, que $\mathcal{O}_{x'}=\mathcal{O}_{y'}$.
+Como $X$ é um esquema íntegro, a igualdade $\mathcal{O}_{x'}=\mathcal{O}_{x''}$ implica $x'=x''$ \sref[I]{I.8.2.2-fr}, o que conclui a demonstração.
+
+
+\begin{env}[7.3.2]
+\label{II.7.3.2-fr}
+Sejam $A$ um anel de valoração, $Y=\operatorname{Spec}(A)$, $b$ o ponto
+genérico de $Y$, de modo que $\mathcal{O}_b=\boldsymbol{k}(b)$ é igual a $K$, corpo de
+frações de $A$;
+seja $f:X\to Y$ um morfismo.
+Sabe-se \sref[I]{I.7.1.4-fr} que as $Y$-\emph{seções racionais} de $X$ estão em correspondência bijetiva com os \emph{germes} de $Y$-seções (definidas em vizinhanças de $b$) no ponto $b$, donde se obtém uma aplicação canônica
+\[
+\tag{7.3.2.1}
+\label{II.7.3.2.1-fr}
+\Gamma_{\mathrm{rat}}(X/Y)\longrightarrow
+\Gamma(f^{-1}(b)/\operatorname{Spec}(K))
+\]
+sendo os elementos de $\Gamma(f^{-1}(b)/\operatorname{Spec}(K))$ identificados, por definição \sref[I]{I.3.4.5-fr}, com os \emph{pontos de $f^{-1}(b)=X\otimes_AK$ racionais sobre $K$}.
+Quando $f$ é \emph{separado}, decorre de \sref[I]{I.5.4.7-fr} que a aplicação \sref{II.7.3.2.1-fr} é \emph{injetiva}, pois $Y$ é um esquema íntegro.
+
+Compondo \sref{II.7.3.2.1-fr} com a aplicação canônica $\Gamma(X/Y)\to\Gamma_{\mathrm{rat}}(X/Y)$ \sref[I]{I.7.1.2-fr}, obtém-se uma aplicação canônica
+\[
+\tag{7.3.2.2}
+\label{II.7.3.2.2-fr}
+\Gamma(X/Y)\longrightarrow \Gamma(f^{-1}(b)/\operatorname{Spec}(K)).
+\]
+Quando $f$ é \emph{separado}, essa aplicação é novamente \emph{injetiva} \sref[I]{I.5.4.7-fr}.
+\end{env}
+
+\begin{proposition}[7.3.3]
+\label{II.7.3.3-fr}
+Sejam $A$ um anel de valoração com corpo de frações $K$, $Y=\operatorname{Spec}(A)$, $b$ o ponto genérico de $Y$ e $f:X\to Y$ um morfismo \emph{separado} e \emph{fechado}.
+Então a aplicação canônica \sref{II.7.3.2.2-fr} é bijetiva \textup{(o que equivale a dizer que ela é \emph{sobrejetiva} e implica que as $Y$-seções racionais de $X$ estão \emph{definidas em toda parte})}.
+\end{proposition}
+
+
+Seja, pois, $x$ um ponto de $f^{-1}(b)$ que é \emph{racional sobre $K$}.
+Como $f$ é separado, também o é o morfismo $f^{-1}(b)\to\operatorname{Spec}(K)$ correspondente a $f$ \sref[I]{I.5.5.1-fr}[iv] e, como toda seção de $f^{-1}(b)$ é uma imersão fechada \sref[I]{I.5.4.6-fr}, $\{x\}$ é fechado \emph{em $f^{-1}(b)$}.
+Consideremos o subpré-esquema fechado reduzido $X'$ de $X$ que tem como espaço subjacente o fecho $\overline{\{x\}}$ de $\{x\}$ \emph{em} $X$.
+É claro que a restrição de $f$ a $X'$ satisfaz as hipóteses de \sref{II.7.3.1-fr} e é, portanto, um \emph{isomorfismo} de $X'$ sobre $Y$, cujo isomorfismo inverso é a $Y$-seção procurada de $X$.
+
+
+\begin{env}[7.3.4]
+\label{II.7.3.4-fr}
+Para enunciar os dois resultados seguintes, utilizaremos uma terminologia que será justificada e discutida no Capítulo~IV: se $F$ é um subconjunto
+\oldpage[II]{144}
+de um pré-esquema $Y$, define-se a \emph{codimensão} de $F$ em $Y$, denotada por $\operatorname{codim}_YF$, como o ínfimo dos inteiros $\dim(\mathcal{O}_z)$ quando $z$ percorre $F$.
+\end{env}
+
+\begin{corollary}[7.3.5]
+\label{II.7.3.5-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano reduzido e $N$ o conjunto dos pontos $y\in Y$ nos quais $Y$ não é regular \sref[0]{0.4.1.4-fr};
+suponha-se que $\operatorname{codim}_YN\geq2$.
+Seja $f:X\to Y$ um morfismo de tipo finito, \emph{separado} e \emph{fechado}, e seja $g$ uma $Y$-seção racional de $X$;
+se $Y'$ é o conjunto dos pontos de $Y$ nos quais $g$ não está definida \textup{(conjunto que é \emph{fechado} \sref[I]{I.7.2.1-fr})}, então $\operatorname{codim}_YY'\geq2$.
+\end{corollary}
+
+
+Basta provar que $g$ está definida em todo ponto $z\in Y$ tal que $\dim\mathcal{O}_z\leq1$.
+Se $\dim\mathcal{O}_z=0$, então $z$ é o ponto genérico de um componente irredutível de $Y$ \sref[I]{I.1.1.14-fr} e, portanto, pertence a todo aberto denso em toda parte de $Y$ e, em particular, ao domínio de definição de $g$.
+Suponhamos, pois, que $\dim\mathcal{O}_z=1$; por hipótese, $\mathcal{O}_z$ é então um anel local noetheriano regular e, portanto, por \sref{II.7.1.6-fr}, um \emph{anel de valoração discreta}.
+Seja $Z=\operatorname{Spec}(\mathcal{O}_z)$;
+como $U=Y\setmin Y'$ é denso em toda parte, $U\cap Z$ não é vazio \sref[I]{I.2.4.2-fr};
+seja $g'$ a aplicação racional de $Z$ em $X$ induzida por $g$ \sref[I]{I.7.2.8-fr};
+basta mostrar que $g'$ é um \emph{morfismo} \sref[I]{I.7.2.9-fr}.
+Ora, $g'$ pode ser considerada uma $Z$-seção racional do $Z$-pré-esquema $f^{-1}(Z)=X\times_YZ$;
+é claro que o morfismo $f^{-1}(Z)\to Z$ correspondente a $f$ é fechado, e decorre de \sref[I]{I.5.5.1-fr}[i] que ele é separado;
+conclui-se, portanto, de \sref{II.7.3.3-fr} que $g'$ está definida em toda parte;
+como $Z$ é reduzido e $X$ é separado sobre $Y$, $g'$ é um morfismo \sref[I]{I.7.2.2-fr}.
+
+
+\begin{corollary}[7.3.6]
+\label{II.7.3.6-fr}
+Sejam $S$ um pré-esquema localmente noetheriano e $X$ e $Y$ dois $S$-pré-esquemas;
+suponha-se que $Y$ seja reduzido e, além disso, que o conjunto $N$ dos pontos $y\in Y$ nos quais $Y$ não é regular satisfaça $\operatorname{codim}_YN\geq2$;
+suponha-se, por fim, que o morfismo estrutural $X\to S$ seja próprio.
+Seja $f$ uma $S$-aplicação racional de $Y$ em $X$, e seja $Y'$ o conjunto dos pontos de $Y$ nos quais $f$ não está definida;
+então $\operatorname{codim}_YY'\geq2$.
+\end{corollary}
+
+
+Sabe-se \sref[I]{I.7.1.2-fr} que se podem identificar as $S$-aplicações racionais de $Y$ em $X$ com as $Y$-seções racionais de $X\times_SY$;
+como o morfismo estrutural $X\times_SY\to Y$ é fechado \sref{II.5.4.1-fr}, pode-se aplicar \sref{II.7.3.5-fr}, donde resulta o corolário.
+
+
+\begin{remark}[7.3.7]
+\label{II.7.3.7-fr}
+As hipóteses sobre $Y$ em \sref{II.7.3.5-fr} e \sref{II.7.3.6-fr} são satisfeitas, em particular, quando $Y$ é \emph{normal} \sref[0]{0.4.1.4-fr}, em virtude de \sref{II.7.1.6-fr}.
+\end{remark}
+
+Podemos caracterizar os morfismos universalmente fechados (resp. os morfismos próprios) por uma recíproca de \sref{II.7.3.3-fr}:
+\begin{theorem}[7.3.8]
+\label{II.7.3.8-fr}
+Sejam $Y$ um pré-esquema \textup{(resp.} um pré-esquema localmente noetheriano) e $f:X\to Y$ um morfismo quase-compacto separado \textup{(resp.} um morfismo de tipo finito).
+As seguintes condições são equivalentes:
+\begin{enumerate}
+    \item[\rm{(a)}] $f$ é universalmente fechado \textup{(resp.} próprio).
+    \item[\rm{(b)}] Para todo $Y$-esquema da forma $Y'=\operatorname{Spec}(A)$, sendo $A$ um anel de valoração \textup{(resp.} um anel de valoração discreta) com corpo de frações $K$, a aplicação canônica
+        \[
+\operatorname{Hom}_Y(Y',X)\longrightarrow
+\operatorname{Hom}_Y(\operatorname{Spec}(K),X)
+\]
+        correspondente à injeção canônica $A\to K$ é sobrejetiva \textup{(resp.} bijetiva).
+\oldpage[II]{145}
+  \item[\rm{(c)}] Para todo $Y$-esquema da forma $Y'=\operatorname{Spec}(A)$, em que $A$ é um anel de valoração \textup{(resp.} um anel de valoração discreta), a aplicação canônica \sref{II.7.3.2.2-fr} relativa ao $Y'$-pré-esquema $X_{(Y')}$ é sobrejetiva \textup{(resp.} bijetiva).
+\end{enumerate}
+\end{theorem}
+
+
+A equivalência entre \textit{(b)} e \textit{(c)} decorre imediatamente de \sref[I]{I.3.3.14-fr};
+\textit{(a)} implica \textit{(c)}, pois \textit{(a)} implica, em qualquer das duas hipóteses, que $f_{(Y')}$ é separado \sref[I]{I.5.5.1-fr}[iv] e fechado, e basta aplicar \sref{II.7.3.3-fr}.
+Resta provar que \textit{(b)} implica \textit{(a)}.
+
+Consideremos primeiro o caso em que $Y$ é arbitrário e $f$ é separado e quase-compacto.
+Se $f$ satisfaz a condição~\textit{(b)}, então também a satisfaz
+$f_{(Y'')}:X_{(Y'')}\to Y''$,
+em que $Y''$ é um $Y$-pré-esquema arbitrário, em virtude da equivalência entre \textit{(b)} e \textit{(c)} e do fato de que
+$X_{(Y'')}\times_{Y''}Y'=X\times_YY'$
+para todo morfismo $Y'\to Y''$ \sref[I]{I.3.3.9.1-fr};
+como, além disso, $f_{(Y'')}$ é separado e quase-compacto quando $f$ o é (\sref[I]{I.5.5.1-fr}[iv] e \sref[I]{I.6.6.4-fr}[iii]), fica-se reduzido a provar que \textit{(b)} implica que $f$ é \emph{fechado}.
+Para isso, basta verificar a condição~\textit{(b)} de \sref{II.7.2.1-fr}.
+Sejam, pois, $x\in X$ e $y'$ uma especialização de $y=f(x)$, distinta de $y$;
+em virtude de \sref{II.7.1.4-fr}, existem um esquema $Y'$, espectro de um anel de valoração, e um morfismo separado $g:Y'\to Y$ tais que, se $a$ designa o ponto fechado e $b$ o ponto genérico de $Y'$, tem-se $g(a)=y'$, $g(b)=y$, e existe um $\boldsymbol{k}(y)$-homomorfismo $\boldsymbol{k}(x)\to \boldsymbol{k}(b)$.
+Este último corresponde canonicamente a um $Y$-morfismo $\operatorname{Spec}(\boldsymbol{k}(b))\to X$ \sref[I]{I.2.4.6-fr}, e decorre então de \textit{(b)} que existe um $Y$-morfismo $h:Y'\to X$ ao qual corresponde o morfismo precedente.
+Tem-se então $h(b)=x$;
+se se puser $h(a)=x'$, então $x'$ é uma especialização de $x$ e
+$f(x')=f(h(a))=g(a)=y'$.
+
+Se agora $Y$ é localmente noetheriano e $f$ de tipo finito, a hipótese~\textit{(b)} implica primeiro que $f$ é \emph{separado}, em virtude de \sref{II.7.2.3-fr}, pois o morfismo diagonal $X\to X\times_YX$ é quase-compacto \sref{II.7.2.4-fr}.
+Além disso, para provar que $f$ é próprio, basta mostrar que
+$f_{(Y'')}:X_{(Y'')}\to Y''$
+é \emph{fechado} para todo $Y$-pré-esquema $Y''$ \emph{de tipo finito}, levando em conta \sref{II.5.6.3-fr}.
+Como $Y''$ é então localmente noetheriano, pode-se retomar o raciocínio do primeiro caso tomando para $Y'$ o espectro de um anel de valoração discreta e aplicando \sref{II.7.1.9-fr} em vez de \sref{II.7.1.4-fr}.
+
+
+\begin{remark}[7.3.9]
+\label{II.7.3.9-fr}
+\begin{enumerate}
+  \item[\rm{(i)}] Quando $Y$ é um pré-esquema arbitrário e $f$ um morfismo separado, para que $f$ seja universalmente fechado, \emph{basta} que a condição~\textup{(b)} ou a condição~\textup{(c)} seja verificada para os anéis de valoração $A$ \emph{completos} cujo corpo residual seja \emph{algebricamente fechado};
+  isso decorre, com efeito, da demonstração precedente e de \sref{II.7.1.4-fr}.
+
+  \item[\rm{(ii)}] Do critério~\textup{(c)} de \sref{II.7.3.8-fr} deduz-se uma nova demonstração, mais próxima dos métodos clássicos, do fato de que um morfismo projetivo $X\to Y$ é fechado \sref{II.5.5.3-fr}.
+  Com efeito, pode-se supor que $Y$ é afim e, por conseguinte, identificar $X$ com um subpré-esquema fechado de um fibrado projetivo $\mathbf{P}_Y^n$ \sref{II.5.3.3-fr};
+  para provar que $X\to Y$ é fechado, basta verificar que o mesmo vale para o morfismo estrutural $\mathbf{P}_Y^n\to Y$, e o critério~\textup{(c)} de \sref{II.7.3.8-fr}, juntamente com \sref{II.4.1.3.1-fr}, mostra que se fica reduzido a provar o seguinte fato:
+  \emph{se $Y$ é o espectro de um anel de valoração $A$, de corpo de frações $K$, todo ponto de $\mathbf{P}_Y^n$ com valores em $K$ provém}, por restrição ao ponto genérico de $Y$, \emph{de um ponto de $\mathbf{P}_Y^n$ com valores em $A$}.
+  Ora, todo $\mathcal{O}_Y$-módulo invertível é trivial \sref[I]{I.2.4.8-fr};
+  portanto, resulta de \sref{II.4.2.6-fr} que um ponto de $\mathbf{P}_Y^n$ com valores em $K$ se identifica com uma classe de sistemas $(\zeta c_0,\zeta c_1,\ldots,\zeta
+c_n)$ com entradas em $K$, em que $\zeta\neq0$ e os $c_i$ são elementos de $K$, não todos nulos.
+  Multiplicando os $c_i$ por um elemento de $A$ de
+\oldpage[II]{146}
+  valoração conveniente, pode-se supor que todos os $c_i$ pertencem a $A$ e que ao menos um deles é invertível.
+  Mas então, por \sref{II.4.2.6-fr}, o sistema $(c_0,\ldots,c_n)$ também define um ponto de $\mathbf{P}_Y^n$ com valores em $A$, o que demonstra a afirmação.
+
+  \item[\rm{(iii)}] Os critérios \sref{II.7.2.3-fr} e \sref{II.7.3.8-fr} são especialmente cômodos quando se considera o dado de um $Y$-pré-esquema $X$ como equivalente ao dado do funtor
+\[
+X(Y')=\operatorname{Hom}_Y(Y',X)
+\]
+em um $Y$-pré-esquema $Y'$;
+  esses critérios nos permitirão, por exemplo, provar que, sob certas condições, os ``esquemas de Picard'' são próprios.
+\end{enumerate}
+\end{remark}
+
+\begin{corollary}[7.3.10]
+\label{II.7.3.10-fr}
+Sejam $Y$ um esquema íntegro \textup{(resp.} um esquema íntegro localmente noetheriano), $X$ um esquema íntegro e $f:X\to Y$ um morfismo dominante.
+\begin{enumerate}
+  \item[\rm{(i)}] Se $f$ é quase-compacto e universalmente fechado, todo anel de valoração cujo corpo de frações seja o corpo $R(X)$ das funções racionais sobre $X$ e que domine um anel local de $Y$ domina também um anel local de $X$.
+  \item[\rm{(ii)}] Reciprocamente, suponha-se que $f$ seja de tipo finito e que a propriedade enunciada em~\textup{(i)} seja verificada por todo anel de valoração \textup{(resp.} todo anel de valoração discreta) que tenha $R(X)$ como corpo de frações.
+  Então $f$ é próprio.
+\end{enumerate}
+\end{corollary}
+
+
+Observemos antes de tudo que as hipóteses implicam, em todos os casos, que $f$ é separado \sref[I]{I.5.5.9-fr}.
+\begin{enumerate}
+  \item[\rm{(i)}] Sejam $K=R(Y)$, $L=R(X)$, $y$ um ponto de $Y$ e $A$ um anel de valoração que tenha $L$ como corpo de frações e domine $\mathcal{O}_y$;
+  a injeção $\mathcal{O}_y\to A$ define, portanto, um morfismo $h$ de $Y'=\operatorname{Spec}(A)$ em $Y$ \sref[I]{I.2.4.4-fr} tal que $h(a)=y$, denotando por $a$ o ponto fechado de $Y'$;
+  além disso, se $\eta$ é o ponto genérico de $Y$, que é também o de $\operatorname{Spec}(\mathcal{O}_y)$, tem-se $h(b)=\eta$, denotando por $b$ o ponto genérico de $Y'$ (pois $K\subset L$ por hipótese).
+  Se $\xi$ é o ponto genérico de $X$, tem-se por hipótese $\boldsymbol{k}(\xi)=\boldsymbol{k}(b)=L$, donde resulta um $Y$-morfismo $g:\operatorname{Spec}(L)\to X$ tal que $g(b)=\xi$;
+  em virtude de \sref{II.7.3.8-fr}, $g$ provém de um $Y$-morfismo $g':Y'\to X$.
+  Se $x=g'(a)$, é claro que $A$ domina $\mathcal{O}_x$.
+
+  \item[\rm{(ii)}] Como a questão é local sobre $Y$, pode-se supor que $Y$ seja afim (resp. afim e noetheriano).
+  Como $f$ é de tipo finito, pode-se aplicar, em ambos os casos, o lema de Chow \sref{II.5.6.1-fr}.
+  Existem, portanto, um morfismo projetivo $p:P\to Y$, uma imersão $j:X'\to P$ e um morfismo projetivo, sobrejetivo e birracional $g:X'\to X$, sendo $X'$ íntegro, tais que o diagrama
+  \[
+\begin{tikzcd}[column sep=large,row sep=large]
+P \arrow[d,"p"'] & X' \arrow[l,"j"'] \arrow[d,"g"] \\
+Y & X \arrow[l,"f"]
+\end{tikzcd}
+\]
+  é comutativo.
+  Basta provar que $j$ é uma imersão \emph{fechada}, pois então $f\circ g=p\circ j$ será um morfismo projetivo, e portanto próprio, e, como $g$ é sobrejetivo, $f$ será também próprio \sref{II.5.4.3-fr}.
+  Seja $Z$ o subpré-esquema fechado reduzido de $P$ cujo espaço subjacente é $\overline{j(X')}$ \sref[I]{I.5.2.1-fr};
+  como $X'$ é íntegro, $j$ se fatora como $i\circ h$, onde $i:Z\to P$ é a injeção canônica, $h:X'\to Z$ uma imersão aberta dominante \sref[I]{I.5.2.3-fr}, e $Z$ é íntegro;
+\oldpage[II]{147}
+  além disso, $Z$ é projetivo sobre $Y$, e vê-se que se pode limitar ao caso em que $P$ é \emph{íntegro} e $j$ \emph{dominante} e \emph{birracional}, reduzindo-se tudo a mostrar que $j$ é \emph{sobrejetivo}.
+  Com efeito, seja $z\in P$;
+  $\mathcal{O}_z$ é um anel local íntegro (resp. íntegro e noetheriano) cujo corpo de frações é
+  \[
+L=R(P)=R(X')=R(X).
+\]
+  Pode-se limitar ao caso em que $z$ não é o ponto genérico de $P$.
+  Existe então, por \sref{II.7.1.2-fr} e \sref{II.7.1.7-fr}, um anel de valoração (resp. um anel de valoração discreta) $A$ que tem $L$ como corpo de frações e domina $\mathcal{O}_z$.
+  \emph{A fortiori}, $A$ domina $\mathcal{O}_y$, onde $y=p(z)$, e, por hipótese, existe então um $x\in X$ tal que $A$ domina $\mathcal{O}_x$.
+  Como $g$ é próprio, a primeira parte da demonstração mostra que $A$ domina também $\mathcal{O}_{x'}$ para algum $x'\in X'$;
+  segue-se que $\mathcal{O}_z$ e $\mathcal{O}_{j(x')}=\mathcal{O}_{x'}$ são aparentados \sref[I]{I.8.1.4-fr} e, como $P$ é um esquema, isso implica $z=j(x')$ \sref[I]{I.8.2.2-fr} e conclui a demonstração.
+\end{enumerate}
+
+
+\begin{corollary}[7.3.11]
+\label{II.7.3.11-fr}
+Sejam $X$ e $Y$ dois esquemas íntegros, e seja $f:X\to Y$ um morfismo dominante, quase-compacto e universalmente fechado.
+Suponha-se, além disso, que $Y$ seja afim, com anel (íntegro) $B$.
+Então $\Gamma(X,\mathcal{O}_X)$ é canonicamente isomorfo a um subanel do fecho integral de $B$ em $R(X)$.
+\end{corollary}
+
+
+Com efeito, por \sref[I]{I.8.2.1.1-fr}, $\Gamma(X,\mathcal{O}_X)$ identifica-se com a interseção dos $\mathcal{O}_x$ para $x\in X$;
+em virtude de \sref{II.7.3.10-fr}, \sref{II.7.1.2-fr} e \sref{II.7.1.3-fr}, $\Gamma(X,\mathcal{O}_X)$ fica, portanto, contido na interseção dos anéis de valoração que contêm $B$ e têm $R(X)$ como corpo de frações;
+a conclusão segue então de \sref{II.7.1.3-fr}.
+
+
+\begin{remark}[7.3.12]
+\label{II.7.3.12-fr}
+Sob as hipóteses de \sref{II.7.3.11-fr}, e supondo-se que $R(X)$ seja uma extensão de tipo finito de $R(Y)$, pode-se, em muitos casos, concluir que $\Gamma(X,\mathcal{O}_X)$ é um \emph{módulo finitamente gerado} sobre o anel $B=\Gamma(Y,\mathcal{O}_Y)$.
+Isto ocorrerá, por exemplo, quando $B$ for uma \emph{álgebra de tipo finito sobre um corpo}, pois se sabe então que o fecho integral de $B$ numa extensão de tipo finito do seu corpo de frações é um $B$-módulo finitamente gerado (\cite[t.~I, p.~267, th.~9]{I-13});
+a conclusão resulta então de \sref{II.7.3.11-fr} e do fato de $B$ ser noetheriano.
+
+Em particular, \emph{um esquema $X$ próprio e afim sobre um corpo $K$ é finito}.
+Com efeito, em virtude de \sref{II.1.6.4-fr}, \sref{II.5.4.6-fr} e \sref[I]{I.6.4.4-fr}[(c)], pode-se reduzir ao caso em que $X$ é \emph{reduzido}.
+Além disso, basta provar que cada um dos subpré-esquemas fechados de $X$ cujo espaço subjacente é um componente irredutível de $X$ (que são em número finito) é finito sobre $K$; assim, levando em conta \sref{II.5.4.5-fr}, reduz-se finalmente ao caso em que $X$ é \emph{íntegro}.
+Mas então o resultado decorre das observações precedentes.
+
+No capítulo~III, voltaremos a demonstrar a proposição precedente por outros métodos e como consequência de resultados mais gerais, mostrando que, se $f:X\to Y$ é próprio e $Y$ localmente noetheriano, $f_*(\mathcal{F})$ é coerente para todo $\mathcal{O}_X$-módulo coerente $\mathcal{F}$ \sref[III]{III.4.4.2-fr}.
+
+Observemos, por fim, que o critério~\sref{II.7.3.10-fr} é tomado como \emph{definição} dos morfismos próprios na geometria algébrica clássica.
+Nós o mencionamos aqui apenas a título de observação, pois o critério~\sref{II.7.3.8-fr} parece mais manejável em todas as aplicações que conhecemos.
+\end{remark}
+
+\oldpage[II]{148}
+
+\subsection{Curvas algébricas e corpos de funções de dimensão 1}
+\label{subsection:II.7.4-fr}
+
+O objetivo deste número é mostrar como se formula, na linguagem dos esquemas, a noção clássica de curva algébrica (tal como é exposta, por exemplo, no livro de C.~Chevalley \cite{II-23}).
+Em todo este número, \emph{denota-se por $k$ um corpo; todos os esquemas considerados são $k$-esquemas de tipo finito, e todos os morfismos são $k$-morfismos}.
+
+\begin{proposition}[7.4.1]
+\label{II.7.4.1-fr}
+Seja $X$ um pré-esquema de tipo finito sobre $k$ (portanto, noetheriano);
+sejam $x_i$ $(1\leq i\leq n)$ os pontos genéricos das componentes irredutíveis $X_i$ de $X$, e seja $K_i=\boldsymbol{k}(x_i)$ $(1\leq i\leq n)$.
+As condições seguintes são equivalentes:
+\begin{enumerate}
+    \item[\rm{(a)}] Cada um dos $K_i$ é uma extensão de $k$ cujo grau de transcendência é igual a 1.
+    \item[\rm{(b)}] Para todo ponto fechado $x$ de $X$, o anel local $\mathcal{O}_x$ tem dimensão 1 \sref{II.7.1.5-fr}.
+    \item[\rm{(c)}] Os subconjuntos fechados irredutíveis de $X$ distintos dos $X_i$ são exatamente os pontos fechados de $X$.
+\end{enumerate}
+\end{proposition}
+
+
+Como $X$ é quase-compacto, todo subconjunto fechado irredutível $F$ de $X$ contém um ponto fechado \sref[0]{0.2.1.3-fr}.
+Em virtude de \sref[I]{I.2.4.2-fr}, há uma correspondência biunívoca entre os ideais primos de $\mathcal{O}_x$ e os subconjuntos fechados irredutíveis de $X$ que contêm $x$ \sref[I]{I.1.1.14-fr};
+daí decorre imediatamente a equivalência entre \textit{(b)} e \textit{(c)}.
+Por outro lado, se $\mathfrak{p}_\alpha$ $(1\leq\alpha\leq r)$ são os ideais primos minimais do anel local noetheriano $\mathcal{O}_x$, então os anéis locais $\mathcal{O}_x/\mathfrak{p}_\alpha$ são íntegros e têm por corpos de frações os $K_i$ tais que $x\in X_i$.
+Além disso, sabe-se (\cite[p.~4-06, th.~2]{I-1}) que a dimensão de uma $k$-álgebra local íntegra de tipo finito é igual ao grau de transcendência sobre $k$ de seu corpo de frações.
+Por fim, a dimensão de $\mathcal{O}_x$ é o supremo das dimensões dos anéis $\mathcal{O}_x/\mathfrak{p}_\alpha$;
+ora, a condição~\textit{(a)} implica que essas dimensões são iguais a 1, logo \textit{(a)} implica \textit{(b)};
+reciprocamente, se $\mathcal{O}_x$ tem dimensão 1, nenhum dos $\mathfrak{p}_\alpha$ pode ser igual ao ideal maximal de $\mathcal{O}_x$, pois, caso contrário, $\mathcal{O}_x$ teria dimensão 0;
+portanto, cada um dos anéis $\mathcal{O}_x/\mathfrak{p}_\alpha$ tem dimensão 1, o que mostra que \textit{(b)} implica \textit{(a)}.
+
+
+Observa-se que, sob as condições de \sref{II.7.4.1-fr}, o conjunto $X$ é \emph{vazio} ou \emph{infinito}, como decorre imediatamente de \sref[I]{I.6.4.4-fr}.
+
+\begin{definition}[7.4.2]
+\label{II.7.4.2-fr}
+Chama-se \emph{curva algébrica} sobre $k$ um \emph{esquema} algébrico não vazio sobre $k$ que satisfaz as condições de \sref{II.7.4.1-fr}.
+\end{definition}
+
+Na linguagem da dimensão, que será introduzida no capítulo~IV, isso se expressará dizendo que uma curva algébrica sobre $k$ é um $k$-esquema algébrico não vazio \emph{cujas componentes irredutíveis são todas de dimensão 1}.
+
+Observa-se que, se $X$ é uma curva algébrica sobre $k$, então os subpré-esquemas fechados reduzidos $X_i$ $(1\leq i\leq n)$ de $X$ cujos espaços subjacentes são as componentes irredutíveis de $X$ também são curvas algébricas sobre $k$.
+
+\begin{corollary}[7.4.3]
+\label{II.7.4.3-fr}
+Seja $X$ uma curva algébrica irredutível.
+O único ponto não fechado de $X$ é seu ponto genérico.
+Os subconjuntos fechados de $X$ distintos de $X$ são os conjuntos finitos de pontos fechados;
+estes são também os únicos subconjuntos de $X$ que não são densos em toda parte.
+\end{corollary}
+
+
+Se um ponto $x\in X$ não é fechado, seu fecho em $X$ é um subconjunto fechado irredutível de $X$ e, portanto, é necessariamente todo $X$, em virtude de \sref{II.7.4.1-fr}; assim, $x$ é o ponto genérico de $X$.
+Um subconjunto fechado $F$ de $X$ distinto de $X$ não pode conter
+\oldpage[II]{149}
+o ponto genérico de $X$ e, portanto, todos os seus pontos são fechados (em $X$ e, \emph{a fortiori}, em $F$);
+considerando o subpré-esquema fechado reduzido de $X$ cujo espaço subjacente é $F$ \sref[I]{I.5.2.1-fr}, resulta então de \sref[I]{I.6.2.2-fr} que $F$ é finito e discreto.
+O fecho em $X$ de todo subconjunto infinito de $X$ é, portanto, necessariamente igual a $X$.
+
+
+Quando $X$ é uma curva algébrica qualquer, aplicando-se \sref{II.7.4.3-fr} às componentes irredutíveis de $X$, vê-se que os únicos pontos não fechados de $X$ são os pontos genéricos dessas componentes.
+
+\begin{corollary}[7.4.4]
+\label{II.7.4.4-fr}
+Sejam $X$ e $Y$ duas curvas algébricas irredutíveis sobre $k$, e seja $f:X\to Y$ um $k$-morfismo.
+Para que $f$ seja dominante, é necessário e suficiente que $f^{-1}(y)$ seja finito para todo $y\in Y$.
+\end{corollary}
+
+
+Com efeito, se $f$ não é dominante, então $f(X)$ é necessariamente um subconjunto \emph{finito} de $Y$, em virtude de \sref{II.7.4.3-fr}; logo, não é possível que $f^{-1}(y)$ seja finito para todo ponto de $Y$, pois, caso contrário, $X$ seria finito, o que é absurdo \sref{II.7.4.1-fr}.
+Reciprocamente, se $f$ é dominante, então, para todo $y\in Y$ distinto do ponto genérico $\eta$ de $Y$, $f^{-1}(y)$ é fechado em $X$, pois $\{y\}$ é fechado em $Y$ \sref{II.7.4.3-fr};
+além disso, por hipótese, $f^{-1}(y)$ não contém o ponto genérico $\xi$ de $X$ e, portanto, é finito, em virtude de \sref{II.7.4.3-fr}.
+Finalmente, para ver que, quando $f$ é dominante, $f^{-1}(\eta)$ é finito, observa-se que a fibra $f^{-1}(\eta)$ é um esquema irredutível de tipo finito sobre $\boldsymbol{k}(\eta)$ e tem $\xi$ como ponto genérico (\sref[I]{I.6.3.9-fr} e \sref[I]{I.6.4.11-fr}).
+Como $\boldsymbol{k}(\xi)$ e $\boldsymbol{k}(\eta)$ são extensões de tipo finito de $k$, ambas de grau de transcendência 1, $\boldsymbol{k}(\xi)$ é necessariamente uma extensão finita de $\boldsymbol{k}(\eta)$; logo, $\xi$ é fechado em $f^{-1}(\eta)$ \sref[I]{I.6.4.2-fr}, e $f^{-1}(\eta)$ consiste, portanto, no único ponto $\xi$.
+
+
+Veremos no Capítulo~III que um morfismo \emph{próprio} $f:X\to Y$ de pré-esquemas noetherianos, tal que $f^{-1}(y)$ seja finito para todo $y\in Y$, é necessariamente \emph{finito};
+decorrerá, portanto, de \sref{II.7.4.4-fr} que um morfismo dominante próprio de uma curva algébrica irredutível em uma curva algébrica é \emph{finito}.
+
+\begin{corollary}[7.4.5]
+\label{II.7.4.5-fr}
+Seja $X$ uma curva algébrica sobre $k$.
+Para que $X$ seja regular, é necessário e suficiente que $X$ seja normal ou, equivalentemente, que os anéis locais de seus pontos fechados sejam anéis de valoração discreta.
+\end{corollary}
+
+
+Decorre imediatamente da condição~\textit{(b)} de \sref{II.7.4.1-fr} e de \sref{II.7.1.6-fr}.
+
+
+\begin{corollary}[7.4.6]
+\label{II.7.4.6-fr}
+Sejam $X$ uma curva algébrica reduzida e $\mathcal{A}$ uma $\mathcal{R}(X)$-álgebra coerente reduzida;
+então o fecho integral $X'$ de $X$ relativamente a $\mathcal{A}$ \sref{II.6.3.4-fr} é uma curva algébrica normal, e o morfismo canônico $X'\to X$ é finito.
+\end{corollary}
+
+
+O fato de $X'\to X$ ser finito decorre de \sref{II.6.3.10-fr};
+$X'$ é, portanto, um $k$-esquema algébrico;
+além disso, se $x_i$ $(1\leq i\leq n)$ são os pontos genéricos das componentes irredutíveis de $X$, e $x'_j$ $(1\leq j\leq m)$ os pontos genéricos das componentes irredutíveis de $X'$, cada $\boldsymbol{k}(x'_j)$ é uma extensão algébrica finita de um dos $\boldsymbol{k}(x_i)$ \sref{II.6.3.6-fr} e, portanto, tem grau de transcendência 1 sobre $k$.
+Assim, $X'$ é de fato uma curva algébrica sobre $k$ e, além disso, sabe-se que $X'$ é soma de um número finito de esquemas íntegros e normais (\sref{II.6.3.6-fr} e \sref{II.6.3.7-fr}).
+
+
+\begin{env}[7.4.7]
+\label{II.7.4.7-fr}
+Diz-se que uma curva algébrica $X$ sobre $k$ é \emph{completa} se é \emph{própria} sobre $k$.
+\end{env}
+
+\begin{corollary}[7.4.8]
+\label{II.7.4.8-fr}
+Para que uma curva algébrica reduzida $X$ sobre $k$ seja completa, é necessário e suficiente que sua normalização $X'$ seja completa.
+\end{corollary}
+
+\oldpage[II]{150}
+
+Com efeito, o morfismo canônico $f:X'\to X$ é finito \sref{II.7.4.6-fr} e, portanto, próprio \sref{II.6.1.11-fr} e sobrejetivo \sref{II.6.3.8-fr};
+se $g:X\to\operatorname{Spec}(k)$ é o morfismo estrutural, então $g$ e $g\circ f$ são próprios simultaneamente, como resulta de \sref{II.5.4.2-fr}[(ii)] e \sref{II.5.4.3-fr}[(ii)], pois $g$ é separado por hipótese.
+
+
+\begin{proposition}[7.4.9]
+\label{II.7.4.9-fr}
+Sejam $X$ uma curva algébrica \emph{normal} sobre $k$ e $Y$ um $k$-esquema algébrico \textup{próprio} sobre $k$.
+Então toda $k$-aplicação racional de $X$ em $Y$ está definida em toda parte ou, em outras palavras, é um morfismo.
+\end{proposition}
+
+
+Com efeito, decorre de \sref{II.7.3.7-fr} que, nos pontos $x\in X$ onde tal aplicação não está definida, a dimensão de $\mathcal{O}_x$ deveria ser $\geq2$; logo, o conjunto desses pontos é vazio;
+a última afirmação decorre de \sref[I]{I.7.2.3-fr}.
+
+
+\begin{corollary}[7.4.10]
+\label{II.7.4.10-fr}
+Uma curva algébrica normal sobre $k$ é quase-projetiva sobre $k$.
+\end{corollary}
+
+
+Como $X$ é soma de um número finito de curvas algébricas íntegras e normais \sref{II.6.3.8-fr}, pode-se restringir ao caso em que $X$ é íntegro \sref{II.5.3.6-fr}.
+Como $X$ é quase-compacto, ele é recoberto por um número finito de abertos afins $U_i$ $(1\leq i\leq n)$ e, como cada um deles é de tipo finito sobre $k$, existem um inteiro $n_i$ e uma $k$-imersão $f_i:U_i\to\mathbf{P}_k^{n_i}$ \sref{II.5.3.3-fr} e \sref{II.5.3.4-fr}[(i)].
+Como $U_i$ é denso em $X$, decorre de \sref{II.7.4.9-fr} que $f_i$ se prolonga a um $k$-morfismo $g_i:X\to\mathbf{P}_k^{n_i}$, de onde se obtém um $k$-morfismo $g=(g_1,\ldots,g_n)_k$ de $X$ no produto $P$ dos $\mathbf{P}_k^{n_i}$ sobre $k$.
+Além disso, para cada $i$, como a restrição de $g_i$ a $U_i$ é uma imersão, o mesmo vale para a restrição de $g$ a $U_i$ \sref[I]{I.5.3.14-fr}.
+Como os $U_i$ recobrem $X$ e $g$ é separado \sref[I]{I.5.5.1-fr}[(v)], $g$ é uma imersão de $X$ em $P$ \sref[I]{I.8.2.8-fr}.
+Como o morfismo de Segre \sref{II.4.3.3-fr} fornece uma imersão de $P$ em $\mathbf{P}_k^N$, isso conclui a prova de que $X$ é quase-projetiva.
+
+
+\begin{corollary}[7.4.11]
+\label{II.7.4.11-fr}
+Toda curva algébrica normal $X$ é isomorfa ao esquema induzido sobre um aberto denso em toda parte de uma curva algébrica normal e completa $\widehat{X}$, determinada a menos de isomorfismo único.
+\end{corollary}
+
+
+Se $X_1$ e $X_2$ são duas curvas normais e completas, decorre imediatamente de \sref{II.7.4.9-fr} que todo isomorfismo de um aberto $U_1$ denso em $X_1$ sobre um aberto $U_2$ denso em $X_2$ se prolonga de maneira única a um isomorfismo de $X_1$ sobre $X_2$;
+daí resulta a afirmação de unicidade.
+Para provar a existência de $\widehat{X}$, basta observar que se pode considerar $X$ como um subesquema de $\mathbf{P}_k^n$ \sref{II.7.4.10-fr}.
+Seja $\overline{X}$ o fecho de $X$ em $\mathbf{P}_k^n$ \sref[I]{I.9.5.11-fr};
+como $X$ é induzido por $\overline{X}$ sobre um aberto denso em $\overline{X}$ \sref[I]{I.9.5.10-fr}, os pontos genéricos $x_i$ das componentes irredutíveis de $X$ são também os das componentes irredutíveis de $\overline{X}$, e os $\boldsymbol{k}(x_i)$ são os mesmos para ambos os esquemas; portanto, por \sref{II.7.4.1-fr}, $\overline{X}$ é uma curva algébrica sobre $k$, reduzida \sref[I]{I.9.5.9-fr} e projetiva sobre $k$ \sref{II.5.5.1-fr}, e assim completa \sref{II.5.5.3-fr}.
+Tomemos então como $\widehat{X}$ a \emph{normalização} de $\overline{X}$, que continua completa \sref{II.7.4.8-fr};
+além disso, se $h:\widehat{X}\to\overline{X}$ é o morfismo canônico, a restrição de $h$ a $h^{-1}(X)$ é um isomorfismo sobre $X$, pois $X$ é normal \sref{II.6.3.4-fr}, e, como $h^{-1}(X)$ contém os pontos genéricos das componentes irredutíveis de $\widehat{X}$ \sref{II.6.3.8-fr}, é denso em $\widehat{X}$, o que conclui a demonstração.
+
+
+\oldpage[II]{151}
+\begin{remark}[7.4.12]
+\label{II.7.4.12-fr}
+Mostraremos no Capítulo~III que a conclusão de \sref{II.7.4.10-fr} vale mesmo sem supor que a curva seja normal (nem sequer reduzida);
+mostraremos também que, para que uma curva algébrica (reduzida ou não) seja afim, é necessário e suficiente que suas componentes irredutíveis (reduzidas) não sejam completas.
+\end{remark}
+
+\begin{corollary}[7.4.13]
+\label{II.7.4.13-fr}
+Sejam $X$ uma curva \textup{normal} irredutível de corpo $R(X)=K$, $Y$ uma curva íntegra \textup{completa} de corpo $L=R(Y)$.
+Existe uma correspondência biunívoca canônica entre os $k$-morfismos \emph{dominantes} $X\to Y$ e os $k$-monomorfismos $L\to K$.
+\end{corollary}
+
+
+Em virtude de \sref{II.7.4.9-fr}, as $k$-aplicações racionais de $X$ em $Y$ se identificam com os $k$-morfismos $u:X\to Y$.
+Como os morfismos $u$ dominantes se caracterizam pela condição $u(x)=y$ (denotando por $x$ e $y$ os pontos genéricos respectivos de $X$ e $Y$), o corolário resulta dessas observações e de \sref[I]{I.7.1.13-fr}.
+
+
+\begin{env}[7.4.14]
+\label{II.7.4.14-fr}
+Pode-se precisar o resultado de \sref{II.7.4.13-fr} quando se toma como $Y$ a \emph{reta projetiva} $\mathbf{P}_k^1=\operatorname{Proj}(k[T_0,T])$, onde $T_0$ e $T$ são duas indeterminadas.
+Trata-se de um esquema íntegro \sref{II.2.4.4-fr}, e o esquema induzido sobre o aberto $D_+(T_0)$ de $Y$ é isomorfo a $\operatorname{Spec}(k[T])$ \sref{II.2.3.6-fr}; portanto, o ponto genérico de $Y$ é o ideal $(0)$ de $k[T]$, e seu corpo de funções racionais é $k(T)$, o que mostra que $Y$ é uma curva algébrica completa sobre $k$.
+Além disso, o único ideal primo homogêneo de $S=k[T_0,T]$ que contém $T_0$ e é distinto de $S_+$ é o ideal principal $(T_0)$; por conseguinte, o complemento de $D_+(T_0)$ em $Y=\mathbf{P}_k^1$ reduz-se a \emph{um ponto fechado}, chamado «ponto no infinito», que denotaremos por $\infty$ (para um estudo geral das relações entre fibrados vetoriais e fibrados projetivos, veja \sref{subsection:II.8.4-fr}).
+Com estas notações:
+\end{env}
+
+\begin{corollary}[7.4.15]
+\label{II.7.4.15-fr}
+Seja $X$ uma curva \textup{normal} irredutível de corpo $R(X)=K$.
+Existe uma correspondência biunívoca canônica entre o conjunto $K$ e o conjunto dos morfismos $u$ de $X$ em $\mathbf{P}_k^1$ distintos do morfismo constante de valor $\infty$.
+Para que $u$ seja dominante, é necessário e suficiente que o elemento correspondente de $K$ seja transcendente sobre $k$.
+\end{corollary}
+
+
+O enunciado resulta imediatamente de \sref{II.7.4.9-fr} e do lema seguinte:
+\begin{lemma}[7.4.15.1]
+\label{II.7.4.15.1-fr}
+Seja $X$ um pré-esquema íntegro sobre $k$, e seja $K=R(X)$ seu corpo de funções racionais.
+Existe uma correspondência biunívoca canônica entre o conjunto $K$ e o conjunto das aplicações racionais $u$ de $X$ em $\mathbf{P}_k^1$ distintas do morfismo constante de valor $\infty$.
+Para que tal aplicação racional seja dominante, é necessário e suficiente que o elemento correspondente de $K$ seja transcendente sobre $k$.
+\end{lemma}
+Antes de tudo, as aplicações racionais de $X$ em $\mathbf{P}_k^1$ correspondem biunivocamente aos pontos de $\mathbf{P}_k^1$ a valores na extensão $K$ de $k$ \sref[I]{I.7.1.12-fr}.
+Se tal ponto está situado no ponto genérico de $\mathbf{P}_k^1$ \sref[I]{I.3.4.5-fr}, a aplicação racional correspondente é evidentemente dominante.
+No caso contrário, como todo ponto de $\mathbf{P}_k^1$ distinto do ponto genérico é fechado \sref{II.7.4.3-fr}, a imagem do domínio de definição $U$ de $u$ pelo único morfismo $U\to\mathbf{P}_k^1$ da classe $u$ \sref[I]{I.7.2.2-fr} reduz-se a um ponto fechado $y$ de $\mathbf{P}_k^1$, e esse morfismo (que não está necessariamente definido em todo $X$) não é, portanto, dominante;
+por abuso de linguagem, diz-se então que a aplicação racional $u$ é «constante, de valor $y$».
+Resta pôr em correspondência biunívoca os pontos de $\mathbf{P}_k^1$ a valores em $K$ que não estão situados em $\infty$ \sref[I]{I.3.4.5-fr} e os elementos de $K$, e verificar que tal ponto está situado no ponto genérico de $\mathbf{P}_k^1$ se, e somente se, corresponde a um
+\oldpage[II]{152}
+elemento transcendente sobre $k$.
+Mas isto é imediato \sref{II.4.2.6-fr}[exemplo~1].
+
+
+\begin{corollary}[7.4.16]
+\label{II.7.4.16-fr}
+Sejam $X$ e $Y$ duas curvas algébricas sobre $k$, \textup{normais, completas} e irredutíveis;
+sejam $K=R(X)$ e $L=R(Y)$ seus corpos de funções.
+Existe uma correspondência biunívoca canônica entre o conjunto dos $k$-isomorfismos $X\xrightarrow{\sim}Y$ e o conjunto dos $k$-isomorfismos $L\xrightarrow{\sim}K$.
+\end{corollary}
+
+
+É uma consequência evidente de \sref{II.7.4.13-fr}.
+
+
+\begin{env}[7.4.17]
+\label{II.7.4.17-fr}
+Este corolário \sref{II.7.4.16-fr} mostra que uma curva algébrica sobre $k$, normal, completa e irredutível, é \emph{determinada por seu corpo $K$ de funções racionais a menos de isomorfismo único};
+por definição, $K$ é uma extensão de tipo finito de $k$, de grau de transcendência $1$ (o que classicamente se denomina um \emph{corpo de funções algébricas de uma variável}).
+Além disso:
+\end{env}
+
+\begin{proposition}[7.4.18]
+\label{II.7.4.18-fr}
+Para toda extensão $K$ de $k$, de tipo finito e de grau de transcendência $1$, existe uma curva algébrica $X$ (determinada a menos de isomorfismo único), normal, completa e irredutível, tal que $R(X)=K$.
+O conjunto dos anéis locais de $X$ identifica-se \sref[I]{I.8.2.1-fr} com o conjunto formado pelo corpo $K$ e pelos anéis de valoração que contêm $k$ e têm $K$ como corpo de frações.
+\end{proposition}
+
+
+Com efeito, $K$ é uma extensão de grau finito de uma extensão puramente transcendente $k(T)$ de $k$, que se identifica, como se viu, com o corpo das funções racionais da reta projetiva $Y=\mathbf{P}_k^1$.
+Seja $X$ o \emph{fecho integral} de $Y$ relativamente a $K$ \sref{II.6.3.4-fr};
+então $X$ é uma curva algébrica normal de corpo $K$ \sref{II.6.3.7-fr}, e é completa, pois o morfismo $X\to Y$ é finito \sref{II.7.4.6-fr}.
+Os anéis locais $\mathcal{O}_x$ de $X$ são: o corpo $K$ quando $x$ é o ponto
+genérico; se $x$ é distinto do ponto genérico, $\mathcal{O}_x$ é um
+anel de valoração discreta que contém $k$ e tem $K$ como corpo de
+frações (\EGAHyperref[II.7.4.5-fr]{7.4.5}).
+Reciprocamente, seja $A$ um tal anel;
+como o morfismo $X\to\operatorname{Spec}(k)$ é próprio e $A$ domina $k$, ele domina um anel local $\mathcal{O}_x$ de $X$ \sref{II.7.3.10-fr};
+como este último é um anel de valoração que tem $K$ como corpo de frações, ele é necessariamente igual a $A$.
+
+
+\begin{namedtheorem}[7.4.19]{Observações}
+\label{II.7.4.19-fr}
+De \sref{II.7.4.16-fr} e \sref{II.7.4.18-fr} resulta que \emph{o dado de uma curva algébrica sobre $k$, normal, completa e irredutível, é essencialmente equivalente ao dado de uma extensão $K$ de $k$, de tipo finito e de grau de transcendência $1$}.
+Observe-se que, se $k'$ é uma extensão do corpo de base $k$, $X\otimes_k k'$ continuará sendo uma curva algébrica completa sobre $k'$ \sref{II.5.4.2-fr}[(iii)], mas, em geral, não será nem reduzida nem irredutível.
+Será, contudo, reduzida e irredutível se $K$ for uma extensão separável de $k$ e $k$ for algebricamente fechado em $K$ (o que, numa terminologia clássica que não seguiremos, se exprime dizendo que $K$ é uma «extensão regular» de $k$).
+Mas, mesmo nesse caso, pode ocorrer que $X\otimes_k k'$ não seja normal.
+O leitor encontrará detalhes sobre essas questões no Capítulo~IV.
+\end{namedtheorem}
+
+
+%
+
+
+%

@@ -1,0 +1,1249 @@
+\section{Produto de pré-esquemas}
+\label{section:I.3-fr}
+
+\subsection{Soma de pré-esquemas}
+\label{subsection:I.3.1-fr}
+\label{I.3.1}
+
+\phantomsection\label{I.3.1.1-fr}
+Seja $(X_\alpha)$ uma família qualquer de pré-esquemas; seja $X$ um espaço
+topológico que é a \emph{soma} dos espaços subjacentes $X_\alpha$; então $X$
+é a união de subespaços abertos $X'_\alpha$, dois a dois disjuntos, e, para
+cada $\alpha$, há um homeomorfismo $\varphi_\alpha$ de $X_\alpha$ sobre
+$X'_\alpha$. Se se munir cada um dos $X'_\alpha$ do feixe
+$(\varphi_\alpha)_*(\mathscr{O}_{X_\alpha})$, é claro que $X$ se torna um
+pré-esquema, que se chama \emph{soma} da família de pré-esquemas $(X_\alpha)$
+e se denota por $\coprod_\alpha X_\alpha$. Se $Y$ é um pré-esquema, a
+aplicação $f\to(f\circ\varphi_\alpha)$ é uma \emph{bijeção} do conjunto
+$\operatorname{Hom}(X,Y)$ sobre o conjunto produto $\prod_\alpha\operatorname{Hom}(X_\alpha,Y)$. Em
+particular, se os $X_\alpha$ são $S$-pré-esquemas, com morfismos estruturais
+$\psi_\alpha$, então $X$ é um $S$-pré-esquema para o único morfismo
+$\psi:X\to S$ tal que $\psi\circ\varphi_\alpha=\psi_\alpha$ para todo
+$\alpha$. A soma de dois pré-esquemas $X$, $Y$ denota-se por $X\amalg Y$.
+É imediato que, se $X=\operatorname{Spec}(A)$ e $Y=\operatorname{Spec}(B)$, então $X\amalg Y$ se
+identifica canonicamente com $\operatorname{Spec}(A\times B)$.
+
+\subsection{Produto de pré-esquemas}
+\label{subsection:I.3.2-fr}
+
+\begin{definition}[3.2.1]
+\label{I.3.2.1-fr}
+{\itshape Dados dois $S$-pré-esquemas $X$, $Y$, diz-se que uma tripla $(Z,p_1,p_2)$,
+formada por um $S$-pré-esquema $Z$ e por dois $S$-morfismos $p_1:Z\to X$,
+$p_2:Z\to Y$, é um produto dos
+\oldpage[I]{105}
+$S$-pré-esquemas $X$ e $Y$ se, para todo $S$-pré-esquema $T$, a aplicação
+$f\to(p_1\circ f,p_2\circ f)$ é uma bijeção do conjunto dos
+$S$-morfismos de $T$ em $Z$ sobre o conjunto dos pares formados por um
+$S$-morfismo $T\to X$ e um $S$-morfismo $T\to Y$ \textup{(em outras palavras, uma
+bijeção}
+\[
+  \operatorname{Hom}_S(T,Z)\xrightarrow{\sim}
+  \operatorname{Hom}_S(T,X)\times\operatorname{Hom}_S(T,Y))
+\]}.
+\end{definition}
+
+Trata-se, portanto, da noção geral de \emph{produto} de dois objetos de uma
+categoria, aplicada à categoria dos $S$-pré-esquemas (T, I, 1.1); em
+particular, um produto de dois $S$-pré-esquemas é \emph{único} a menos de um
+único $S$-isomorfismo. Em razão dessa unicidade, denota-se na maioria das
+vezes um produto de dois $S$-pré-esquemas $X$, $Y$ por $X\times_S Y$ (ou
+simplesmente por $X\times Y$, quando não houver possibilidade de confusão),
+omitindo-se da notação os morfismos $p_1$, $p_2$ (chamados de
+\emph{projeções canônicas} de $X\times_S Y$ em $X$ e $Y$, respectivamente).
+Se $g:T\to X$, $h:T\to Y$ são dois $S$-morfismos, denota-se por $(g,h)_S$, ou
+simplesmente por $(g,h)$, o $S$-morfismo $f:T\to X\times_S Y$ tal que
+$p_1\circ f=g$, $p_2\circ f=h$. Se $X'$, $Y'$ são dois $S$-pré-esquemas,
+$p'_1$, $p'_2$ são as projeções canônicas de $X'\times_S Y'$ (que se supõe
+existir), e $u:X'\to X$, $v:Y'\to Y$ são dois $S$-morfismos, escreve-se
+$u\times_S v$ (ou simplesmente $u\times v$) para o $S$-morfismo
+$(u\circ p'_1,v\circ p'_2)_S$ de $X'\times_S Y'$ em $X\times_S Y$.
+
+Quando $S$ é um esquema afim de anel $A$, substitui-se frequentemente $S$ por
+$A$ nas notações precedentes.
+
+\begin{proposition}[3.2.2]
+\label{I.3.2.2-fr}
+Sejam $X$, $Y$, $S$ três esquemas afins, e sejam $B$, $C$, $A$ seus anéis
+respectivos. Sejam $Z=\operatorname{Spec}(B\otimes_A C)$ e $p_1$, $p_2$ os $S$-morfismos
+correspondentes, por \sref{I.2.2.4-fr}, aos $A$-homomorfismos canônicos
+$u:b\to b\otimes1$ e $v:c\to1\otimes c$ de $B$ e $C$ em
+$B\otimes_A C$; então $(Z,p_1,p_2)$ é um produto de $X$ e $Y$.
+\end{proposition}
+
+
+Em virtude de \sref{I.2.2.4-fr}, basta verificar que a associação, a cada
+$A$-homomorfismo $f:B\otimes_A C\to L$ (onde $L$ é uma $A$-álgebra), do par
+$(f\circ u,f\circ v)$ define uma bijeção
+\[
+  \operatorname{Hom}_A(B\otimes_A C,L)\xrightarrow{\sim}
+  \operatorname{Hom}_A(B,L)\times\operatorname{Hom}_A(C,L)\footnotemark,
+\]\footnotetext{A notação $\operatorname{Hom}_A$ designa aqui o conjunto dos homomorfismos de
+$A$-\emph{álgebras}.} o que resulta imediatamente das definições e da relação
+$b\otimes c=(b\otimes1)(1\otimes c)$.
+
+
+\begin{corollary}[3.2.3]
+\label{I.3.2.3-fr}
+Seja $T$ um esquema afim de anel $D$, e seja
+$\alpha=({}^a\rho,\widetilde{\rho})$ \textup{(resp.
+$\beta=({}^a\sigma,\widetilde{\sigma})$)} um $S$-morfismo $T\to X$ \textup{(resp.
+$T\to Y$)}, em que $\rho$ \textup{(resp. $\sigma$)} é um $A$-homomorfismo de $B$
+\textup{(resp. $C$)} em $D$; então
+$(\alpha,\beta)_S=({}^a\tau,\widetilde{\tau})$, em que $\tau$ é o homomorfismo
+$B\otimes_A C\to D$ tal que $\tau(b\otimes c)=\rho(b)\sigma(c)$.
+\end{corollary}
+
+\begin{proposition}[3.2.4]
+\label{I.3.2.4-fr}
+Seja $f:S'\to S$ um \textup{monomorfismo} de pré-esquemas \textup{(T, I, 1.1)}, e sejam $X$,
+$Y$ dois $S'$-pré-esquemas, considerados também como $S$-pré-esquemas por
+meio de $f$. Todo produto dos $S$-pré-esquemas $X$, $Y$ é então um produto
+dos $S'$-pré-esquemas $X$, $Y$, e reciprocamente.
+\end{proposition}
+
+
+Sejam $\varphi:X\to S'$, $\psi:Y\to S'$ os morfismos estruturais. Se $T$ é um
+$S$-pré-esquema, e $u:T\to X$, $v:T\to Y$ são dois $S$-morfismos, tem-se por
+definição $f\circ\varphi\circ u=f\circ\psi\circ v=\theta$, morfismo estrutural
+de $T$; a hipótese sobre $f$ implica
+$\varphi\circ u=\psi\circ v=\theta'$, e vê-se que se pode considerar $T$ como
+um $S'$-pré-esquema de morfismo estrutural $\theta'$, e $u$, $v$ como
+$S'$-morfismos. A conclusão da proposição resulta imediatamente, tendo em
+conta \sref{I.3.2.1-fr}.
+
+
+\begin{corollary}[3.2.5]
+\label{I.3.2.5-fr}
+Sejam $X$, $Y$ dois $S$-pré-esquemas, $\varphi:X\to S$, $\psi:Y\to S$ seus
+morfismos estruturais, e seja $S'$ uma parte aberta de $S$ tal que
+$\varphi(X)\subset S'$, $\psi(Y)\subset S'$. Todo produto dos $S$-pré-esquemas
+$X$, $Y$ é também um produto dos $S'$-pré-esquemas $X$, $Y$, e
+reciprocamente.
+\end{corollary}
+
+\oldpage[I]{106}
+Basta aplicar \sref{I.3.2.4-fr} à injeção canônica $S'\to S$.
+
+\begin{theorem}[3.2.6]
+\label{I.3.2.6-fr}
+Dados dois $S$-pré-esquemas $X$, $Y$, existe um produto $X\times_S Y$.
+\end{theorem}
+
+Procederemos em várias etapas.
+
+\begin{lemma}[3.2.6.1]
+\label{I.3.2.6.1-fr}
+Seja $(Z,p,q)$ um produto de $X$ e $Y$, e sejam $U$, $V$ partes abertas de
+$X$, $Y$, respectivamente. Se se puser
+$W=p^{-1}(U)\cap q^{-1}(V)$, a tripla formada por $W$ e pelas restrições de
+$p$ e $q$ a $W$ \textup{(consideradas respectivamente como morfismos
+$W\to U$, $W\to V$)} é um produto de $U$ e $V$.
+\end{lemma}
+
+Com efeito, se $T$ é um $S$-pré-esquema, podem-se identificar os
+$S$-morfismos $T\to W$ com os $S$-morfismos $T\to Z$ que levam $T$ em $W$.
+Se, então, $g:T\to U$, $h:T\to V$ são dois $S$-morfismos quaisquer, podem
+ser considerados respectivamente como $S$-morfismos de $T$ em $X$ e $Y$ e,
+por hipótese, existe um único $S$-morfismo $f:T\to Z$ tal que
+$g=p\circ f$, $h=q\circ f$. Como $p(f(T))\subset U$, $q(f(T))\subset V$,
+tem-se
+\[
+  f(T)\subset p^{-1}(U)\cap q^{-1}(V)=W
+\text{,}\]
+donde a afirmação.
+
+\begin{lemma}[3.2.6.2]
+\label{I.3.2.6.2-fr}
+Sejam $Z$ um $S$-pré-esquema, $p:Z\to X$, $q:Z\to Y$ dois
+$S$-morfismos, $(U_\alpha)$ uma cobertura aberta de $X$, $(V_\lambda)$ uma
+cobertura aberta de $Y$. Supõe-se que, para todo par $(\alpha,\lambda)$, o
+$S$-pré-esquema
+$W_{\alpha\lambda}=p^{-1}(U_\alpha)\cap q^{-1}(V_\lambda)$ e as restrições de
+$p$ e $q$ a $W_{\alpha\lambda}$ constituam um produto de $U_\alpha$ e
+$V_\lambda$. Então $(Z,p,q)$ é um produto de $X$ e $Y$.
+\end{lemma}
+
+Mostremos primeiro que, se $f_1$, $f_2$ são dois $S$-morfismos $T\to Z$, as
+relações $p\circ f_1=p\circ f_2$ e $q\circ f_1=q\circ f_2$ implicam
+$f_1=f_2$. Com efeito, $Z$ é reunião dos $W_{\alpha\lambda}$; portanto, os
+$f_1^{-1}(W_{\alpha\lambda})$ formam uma cobertura aberta de $T$, e o mesmo
+vale para os $f_2^{-1}(W_{\alpha\lambda})$. Além disso, tem-se
+\[
+\begin{aligned}
+  f_1^{-1}(W_{\alpha\lambda})
+  &=f_1^{-1}(p^{-1}(U_\alpha))\cap
+    f_1^{-1}(q^{-1}(V_\lambda)) \\
+  &=f_2^{-1}(p^{-1}(U_\alpha))\cap
+    f_2^{-1}(q^{-1}(V_\lambda))
+   =f_2^{-1}(W_{\alpha\lambda})
+\end{aligned}
+\]
+por hipótese, e tudo se reduz a ver que as restrições de $f_1$ e $f_2$ a
+$f_1^{-1}(W_{\alpha\lambda})=f_2^{-1}(W_{\alpha\lambda})$ são idênticas para
+todo par de índices. Mas, como essas restrições podem ser consideradas
+$S$-morfismos de $f_1^{-1}(W_{\alpha\lambda})$ em $W_{\alpha\lambda}$, nossa
+afirmação resulta das hipóteses e da Definição~\sref{I.3.2.1-fr}.
+
+Suponhamos agora dados dois $S$-morfismos $g:T\to X$, $h:T\to Y$. Ponhamos
+$T_{\alpha\lambda}=g^{-1}(U_\alpha)\cap h^{-1}(V_\lambda)$; os
+$T_{\alpha\lambda}$ formam uma cobertura aberta de $T$. Por hipótese, existe
+um $S$-morfismo $f_{\alpha\lambda}$ tal que $p\circ f_{\alpha\lambda}$ e
+$q\circ f_{\alpha\lambda}$ sejam as restrições respectivas de $g$ e $h$ a
+$T_{\alpha\lambda}$. Além disso, mostremos que as restrições de
+$f_{\alpha\lambda}$ e de $f_{\beta\mu}$ a
+$T_{\alpha\lambda}\cap T_{\beta\mu}$ coincidem, o que concluirá a prova de
+\sref{I.3.2.6.2-fr}. Ora, as imagens de
+$T_{\alpha\lambda}\cap T_{\beta\mu}$ por $f_{\alpha\lambda}$ e
+$f_{\beta\mu}$ estão contidas em $W_{\alpha\lambda}\cap W_{\beta\mu}$ por
+definição. Como
+\[
+  W_{\alpha\lambda}\cap W_{\beta\mu}
+  =p^{-1}(U_\alpha\cap U_\beta)\cap
+   q^{-1}(V_\lambda\cap V_\mu)
+\text{,}\]
+resulta de \sref{I.3.2.6.1-fr} que
+$W_{\alpha\lambda}\cap W_{\beta\mu}$ e as restrições de $p$ e $q$ a esse
+pré-esquema constituem um \emph{produto} de $U_\alpha\cap U_\beta$ e
+$V_\lambda\cap V_\mu$. Como $p\circ f_{\alpha\lambda}$ e
+$p\circ f_{\beta\mu}$ coincidem em
+$T_{\alpha\lambda}\cap T_{\beta\mu}$, e o mesmo ocorre com
+$q\circ f_{\alpha\lambda}$ e $q\circ f_{\beta\mu}$, vê-se que
+$f_{\alpha\lambda}$ e $f_{\beta\mu}$ coincidem em
+$T_{\alpha\lambda}\cap T_{\beta\mu}$.
+
+\oldpage[I]{107}
+\begin{lemma}[3.2.6.3]
+\label{I.3.2.6.3-fr}
+Sejam $(U_\alpha)$ uma cobertura aberta de $X$, $(V_\lambda)$ uma cobertura
+aberta de $Y$, e suponhamos que, para todo par $(\alpha,\lambda)$, exista um
+produto de $U_\alpha$ e $V_\lambda$; então existe um produto de $X$ e $Y$.
+\end{lemma}
+
+Aplicando o Lema~\sref{I.3.2.6.1-fr} aos abertos
+$U_\alpha\cap U_\beta$ e $V_\lambda\cap V_\mu$, vê-se que existe um produto
+dos $S$-pré-esquemas induzidos respectivamente por $X$ e $Y$ sobre esses
+abertos; além disso, a unicidade do produto mostra que, se se puser
+$i=(\alpha,\lambda)$, $j=(\beta,\mu)$, existe um isomorfismo canônico
+$h_{ij}$ (resp. $h_{ji}$) desse produto sobre um $S$-pré-esquema $W_{ij}$
+(resp. $W_{ji}$) induzido por $U_\alpha\times_S V_\lambda$
+(resp. $U_\beta\times_S V_\mu$) sobre um aberto;
+$f_{ij}=h_{ij}\circ h_{ji}^{-1}$ é, portanto, um isomorfismo de $W_{ji}$
+sobre $W_{ij}$. Além disso, para um terceiro par $k=(\gamma,\nu)$, tem-se
+$f_{ik}=f_{ij}\circ f_{jk}$ em $W_{ki}\cap W_{kj}$, como resulta da
+aplicação de \sref{I.3.2.6.1-fr} aos abertos
+$U_\alpha\cap U_\beta\cap U_\gamma$ e
+$V_\lambda\cap V_\mu\cap V_\nu$, em $U_\beta$ e $V_\mu$,
+respectivamente. Por conseguinte, existe um pré-esquema $Z$, uma cobertura
+aberta $(Z_i)$ do espaço subjacente a $Z$ e, para cada $i$, um isomorfismo
+$g_i$ do pré-esquema induzido $Z_i$ sobre o pré-esquema
+$U_\alpha\times_S V_\lambda$, de modo que, para todo par $(i,j)$, se tenha
+$f_{ij}=g_i\circ g_j^{-1}$ \sref{I.2.3.1-fr}; além disso,
+$g_i(Z_i\cap Z_j)=W_{ij}$. Se $p_i$, $q_i$, $\theta_i$ são as projeções e o
+morfismo estrutural do $S$-pré-esquema $U_\alpha\times_S V_\lambda$, vê-se
+imediatamente que $p_i\circ g_i=p_j\circ g_j$ em $Z_i\cap Z_j$, e o mesmo
+vale para os outros dois morfismos. Podem-se, portanto, definir morfismos de
+pré-esquemas $p:Z\to X$ (resp. $q:Z\to Y$, $\theta:Z\to S$) pela condição de
+que $p$ (resp. $q$, $\theta$) coincida com $p_i\circ g_i$
+(resp. $q_i\circ g_i$, $\theta_i\circ g_i$) em cada um dos $Z_i$; $Z$,
+munido de $\theta$, é então um $S$-pré-esquema. Mostremos agora que
+$Z'_i=p^{-1}(U_\alpha)\cap q^{-1}(V_\lambda)$ é igual a $Z_i$. Para todo
+índice $j=(\beta,\mu)$, tem-se
+$Z_j\cap Z'_i=g_j^{-1}(p_j^{-1}(U_\alpha)\cap q_j^{-1}(V_\lambda))$. Ora,
+\[
+  p_j^{-1}(U_\alpha)\cap q_j^{-1}(V_\lambda)
+  =p_j^{-1}(U_\alpha\cap U_\beta)\cap
+   q_j^{-1}(V_\lambda\cap V_\mu)~;
+\]
+em virtude de \sref{I.3.2.6.1-fr}, as restrições de $p_j$ e $q_j$ a
+$p_j^{-1}(U_\alpha)\cap q_j^{-1}(V_\lambda)$ definem nesse
+$S$-pré-esquema uma estrutura de produto de $U_\alpha\cap U_\beta$ e
+$V_\lambda\cap V_\mu$; mas a unicidade do produto implica então que
+$p_j^{-1}(U_\alpha)\cap q_j^{-1}(V_\lambda)=W_{ji}$. Tem-se, por
+conseguinte, $Z_j\cap Z'_i=Z_j\cap Z_i$ para todo $j$, donde $Z'_i=Z_i$.
+Deduz-se então de \sref{I.3.2.6.2-fr} que $(Z,p,q)$ é um produto de $X$ e $Y$.
+
+\begin{lemma}[3.2.6.4]
+\label{I.3.2.6.4-fr}
+Sejam $\varphi:X\to S$, $\psi:Y\to S$ os morfismos estruturais de $X$ e
+$Y$, $(S_i)$ uma cobertura aberta de $S$, e ponhamos
+$X_i=\varphi^{-1}(S_i)$, $Y_i=\psi^{-1}(S_i)$. Se cada um dos produtos
+$X_i\times_S Y_i$ existe, então $X\times_S Y$ existe.
+\end{lemma}
+
+De acordo com \sref{I.3.2.6.3-fr}, tudo se reduz a provar que os produtos
+$X_i\times_S Y_j$ existem quaisquer que sejam $i$ e $j$. Ponhamos
+$X_{ij}=X_i\cap X_j=\varphi^{-1}(S_i\cap S_j)$,
+$Y_{ij}=Y_i\cap Y_j=\psi^{-1}(S_i\cap S_j)$; em virtude de
+\sref{I.3.2.6.1-fr}, o produto $Z_{ij}=X_{ij}\times_S Y_{ij}$ existe.
+Observemos agora que, se $T$ é um $S$-pré-esquema e se $g:T\to X_i$,
+$h:T\to Y_j$ são $S$-morfismos, tem-se necessariamente
+$\varphi(g(T))=\psi(h(T))\subset S_i\cap S_j$, pela definição de
+$S$-morfismo; logo, $g(T)\subset X_{ij}$ e $h(T)\subset Y_{ij}$; é então
+imediato que $Z_{ij}$ é um produto de $X_i$ e $Y_j$.
+
+\begin{env}[3.2.6.5]
+\label{I.3.2.6.5-fr}
+Podemos agora concluir a demonstração do Teorema~\sref{I.3.2.6-fr}. Se $S$
+é um \emph{esquema afim}, existem coberturas $(U_\alpha)$, $(V_\lambda)$
+de $X$ e $Y$, respectivamente, formadas por abertos afins; como
+$U_\alpha\times_S V_\lambda$ existe em virtude de \sref{I.3.2.2-fr}, o mesmo
+vale para $X\times_S Y$ por \sref{I.3.2.6.3-fr}. Se $S$ é um pré-esquema
+qualquer, existe uma cobertura $(S_i)$ de $S$ formada por abertos afins. Se
+$\varphi:X\to S$, $\psi:Y\to S$ são os morfismos estruturais, e se se puser
+$X_i=\varphi^{-1}(S_i)$, $Y_i=\psi^{-1}(S_i)$, os produtos
+$X_i\times_{S_i}Y_i$ existem em virtude do que
+\oldpage[I]{108}
+precede; mas então os produtos $X_i\times_S Y_i$ também existem
+\sref{I.3.2.5-fr}, logo o mesmo vale para $X\times_S Y$ por
+\sref{I.3.2.6.4-fr}.
+\end{env}
+
+\begin{corollary}[3.2.7]
+\label{I.3.2.7-fr}
+Seja $Z=X\times_S Y$ o produto de dois $S$-pré-esquemas, sejam $p$, $q$ as
+projeções de $Z$ sobre $X$ e $Y$, e seja $\varphi$ \textup{(resp. $\psi$)} o morfismo
+estrutural de $X$ \textup{(resp. $Y$)}. Seja $S'$ uma parte aberta de $S$, e seja
+$U$ \textup{(resp. $V$)} uma parte aberta de $X$ \textup{(resp. $Y$)} contida em
+$\varphi^{-1}(S')$ \textup{(resp. $\psi^{-1}(S')$)}. Então o produto
+$U\times_{S'}V$ identifica-se canonicamente com o pré-esquema induzido por
+$Z$ sobre $p^{-1}(U)\cap q^{-1}(V)$ (considerado como um
+$S'$-pré-esquema). Além disso, se $f:T\to X$, $g:T\to Y$ são
+$S$-morfismos tais que $f(T)\subset U$, $g(T)\subset V$, o $S'$-morfismo
+$(f,g)_{S'}$ identifica-se com $(f,g)_S$ considerado como um morfismo com
+valores em $p^{-1}(U)\cap q^{-1}(V)$.
+\end{corollary}
+
+
+Isso resulta do Corolário~\sref{I.3.2.5-fr} e do Lema~\sref{I.3.2.6.1-fr}.
+
+
+\begin{env}[3.2.8]
+\label{I.3.2.8-fr}
+Sejam $(X_\alpha)$, $(Y_\lambda)$ duas famílias de $S$-pré-esquemas, e
+sejam $X$ \textup{(resp. $Y$)} a soma da família $(X_\alpha)$ (resp.
+$(Y_\lambda)$) \EGAHyperref[subsection:I.3.1-fr]{(3.1)}. Então
+$X\times_S Y$ identifica-se com a \emph{soma} da família
+$(X_\alpha\times_S Y_\lambda)$; isso resulta imediatamente de
+\sref{I.3.2.6.3-fr}.
+\end{env}
+
+\begin{env}[3.2.9]
+\label{I.3.2.9}
+
+\oldpage[II]{221}
+Resulta de (\EGALink{I.1.8.1}{1.8.1}) que se pode precisar (\EGALink{I.3.2.2}{3.2.2}) da seguinte
+maneira: $Z=\Spec(B\otimes_A C)$ é não somente um produto de
+$X=\Spec(B)$ e de $Y=\Spec(C)$ na categoria dos $S$-\emph{pré-esquemas},
+mas também na categoria dos \emph{espaços localmente anelados},
+\emph{sobre} $S$ (com uma definição dos $S$-morfismos calcada na
+de (\EGALink{I.2.5.2}{2.5.2})). A demonstração de (\EGALink{I.3.2.6}{3.2.6}) prova então, de
+fato, que, para dois $S$-pré-esquemas quaisquer $X,Y$, o pré-esquema
+$X\times_S Y$ é não somente o produto de $X$ e $Y$ na
+categoria dos $S$-pré-esquemas, mas também na categoria dos espaços
+localmente anelados sobre o pré-esquema $S$.
+\end{env}
+
+
+\subsection{Propriedades formais do produto; mudança do pré-esquema de base}
+\label{subsection:I.3.3-fr}
+
+\begin{env}[3.3.1]
+\label{I.3.3.1-fr}
+O leitor observará que todas as propriedades enunciadas nesta seção,
+com exceção de \sref{I.3.3.13-fr} e \sref{I.3.3.15-fr}, são válidas sem modificação em
+\emph{toda categoria}, sempre que os produtos que intervêm nos
+enunciados \emph{existam} (pois é claro que as noções de objeto sobre
+$S$ e de $S$-morfismo podem ser definidas exatamente como em
+\EGAHyperref[subsection:I.2.5-fr]{(2.5)} para todo objeto $S$ da categoria).
+\end{env}
+
+\begin{env}[3.3.2]
+\label{I.3.3.2-fr}
+Em primeiro lugar, $X\times_S Y$ é um \emph{bifuntor covariante} em $X$ e
+$Y$ na categoria dos $S$-pré-esquemas: basta, com efeito, observar que o
+diagrama
+\[
+  \xymatrix{
+    X\times Y\ar[r]^{f\times 1}\ar[d] &
+    X'\times Y\ar[r]^{f'\times 1}\ar[d] &
+    X''\times Y\ar[d]\\
+    X\ar[r]_f & X'\ar[r]_{f'} & X''
+  }
+\]
+é comutativo.
+\end{env}
+
+\begin{proposition}[3.3.3]
+\label{I.3.3.3-fr}
+Para todo $S$-pré-esquema $X$, a primeira \textup{(resp.} segunda) projeção de
+$X\times_S S$ \textup{(resp. $S\times_S X$)} é um isomorfismo funtorial de
+$X\times_S S$ \textup{(resp. $S\times_S X$)} sobre $X$, cujo isomorfismo inverso é
+$(1_X,\varphi)_S$ \textup{(resp. $(\varphi,1_X)_S$)}, denotando-se por $\varphi$ o
+morfismo estrutural $X\to S$; pode-se, portanto, escrever, a menos de
+isomorfismo canônico,
+\[
+  X\times_S S=S\times_S X=X.
+\]
+\end{proposition}
+
+
+Basta provar que a tripla $(X,1_X,\varphi)$ é um produto de $X$ e $S$. Ora, se
+$T$ é um $S$-pré-esquema, o único $S$-morfismo de $T$ em $S$ é
+necessariamente o morfismo estrutural $\psi:T\to S$. Se $f$ é um
+$S$-morfismo de $T$ em $X$, tem-se necessariamente
+$\psi=\varphi\circ f$, donde a afirmação.
+
+
+\begin{corollary}[3.3.4]
+\label{I.3.3.4-fr}
+Sejam $X$ e $Y$ dois $S$-pré-esquemas, e sejam $\varphi:X\to S$ e
+$\psi:Y\to S$ seus morfismos estruturais. Se se identificarem canonicamente
+$X$ com $X\times_S S$ e $Y$ com $S\times_S Y$, as projeções
+$X\times_S Y\to X$ e $X\times_S Y\to Y$ identificam-se respectivamente
+com $1_X\times\psi$ e $\varphi\times 1_Y$.
+\end{corollary}
+
+A verificação é imediata e fica a cargo do leitor.
+
+\begin{env}[3.3.5]
+\label{I.3.3.5-fr}
+Pode-se definir, da mesma maneira que em
+\EGAHyperref[subsection:I.3.2-fr]{(3.2)}, o produto de um
+\oldpage[I]{109}
+número finito arbitrário $n$ de $S$-pré-esquemas; a existência desses
+produtos decorre de \sref{I.3.2.6-fr} por indução sobre $n$, observando que
+$(X_1\times_S X_2\times\cdots\times_S X_{n-1})\times_S X_n$ satisfaz a
+definição do produto. A unicidade do produto implica, como em toda categoria,
+suas propriedades de \emph{comutatividade} e de \emph{associatividade}. Se,
+por exemplo, $p_1$, $p_2$ e $p_3$ designam as projeções de
+$X_1\times X_2\times X_3$, e se se identificar esse pré-esquema com
+$(X_1\times X_2)\times X_3$, a projeção sobre $X_1\times X_2$
+identifica-se com $(p_1,p_2)_S$.
+\end{env}
+
+\begin{env}[3.3.6]
+\label{I.3.3.6-fr}
+Sejam $S$ e $S'$ dois pré-esquemas, e seja $\varphi:S'\to S$ um morfismo, que
+faz de $S'$ um $S$-pré-esquema. Para todo $S$-pré-esquema $X$, consideremos o
+produto $X\times_S S'$, e sejam $p$ e $\pi'$ suas projeções sobre $X$ e $S'$,
+respectivamente. Munido de $\pi'$, esse produto é um $S'$-pré-esquema; quando
+considerado como tal, é denotado por $X_{(S')}$ ou $X_{(\varphi)}$, e diz-se que
+é o pré-esquema obtido por \emph{extensão do pré-esquema de base} de $S$ a
+$S'$, por meio do morfismo $\varphi$, ou a \emph{imagem inversa} de $X$ por
+$\varphi$. Note-se que, se $\pi$ é o morfismo estrutural de $X$ e $\theta$ o
+morfismo estrutural de $X\times_S S'$, considerado como $S$-pré-esquema, o
+diagrama
+\label{I.3.3.6.base-change-diagram-fr}
+\[
+  \xymatrix{
+    X\ar[d]_{\pi} &
+    X_{(S')}\ar[l]_{p}\ar[ld]_{\theta}\ar[d]^{\pi'}\\
+    S & S'\ar[l]^{\varphi}
+  }
+\]
+é comutativo.
+\end{env}
+
+\begin{env}[3.3.7]
+\label{I.3.3.7-fr}
+Com as notações de \sref{I.3.3.6-fr}, para todo $S$-morfismo $f:X\to Y$,
+denota-se também por $f_{(S')}$ o $S'$-morfismo
+$f\times_S 1:X_{(S')}\to Y_{(S)}$, e diz-se que $f_{(S')}$ é a
+\emph{imagem inversa} do morfismo $f$ por $\varphi$. Portanto, $X_{(S')}$ é um
+\emph{funtor covariante} em $X$, da categoria dos $S$-pré-esquemas para a dos
+$S'$-pré-esquemas.
+\end{env}
+
+\begin{env}[3.3.8]
+\label{I.3.3.8-fr}
+O pré-esquema $X_{(S')}$ pode ainda ser considerado como solução de um
+\emph{problema de aplicação universal}: todo $S'$-pré-esquema $T$ é também um
+$S$-pré-esquema por meio de $\varphi$; todo $S$-morfismo $g:T\to X$ escreve-se
+então de maneira única como $g=p\circ f$, onde $f$ é um $S'$-morfismo
+$T\to X_{(S')}$, como resulta da definição do produto aplicada aos
+$S$-morfismos $f$ e $\psi:T\to S'$ (morfismo
+estrutural de $T$).
+\end{env}
+
+\begin{proposition}[3.3.9]
+\label{I.3.3.9-fr}
+\emph{(``Transitividade da extensão dos pré-esquemas de base'')}. Sejam
+$S''$ um pré-esquema e $\varphi':S''\to S'$ um morfismo. Para todo
+$S$-pré-esquema $X$, existe um isomorfismo canônico funtorial do
+$S''$-pré-esquema $(X_{(\varphi)})_{(\varphi')}$ sobre o $S''$-pré-esquema
+$X_{(\varphi\circ\varphi')}$.
+\end{proposition}
+
+
+Com efeito, sejam $T$ um $S''$-pré-esquema, $\psi$ seu morfismo estrutural, e
+$g$ um $S$-morfismo de $T$ em $X$ (considerando $T$ como um $S$-pré-esquema
+de morfismo estrutural $\varphi\circ\varphi'\circ\psi$). Como $T$ é também um
+$S'$-pré-esquema de morfismo estrutural $\varphi'\circ\psi$, pode-se escrever
+$g=p\circ g'$, onde $g'$ é um $S'$-morfismo $T\to X_{(\varphi)}$, e depois
+$g'=p'\circ g''$, onde $g''$ é um $S''$-morfismo
+$T\to(X_{(\varphi)})_{(\varphi')}$:
+\label{I.3.3.9.transitivity-diagram-fr}
+\[
+  \xymatrix{
+    X\ar[d]_{\pi} &
+    X_{(\varphi)}\ar[l]_{p}\ar[d]_{\pi'} &
+    (X_{(\varphi)})_{(\varphi')}\ar[l]_{p'}\ar[d]_{\pi''}\\
+    S & S'\ar[l]^{\varphi} & S''\ar[l]^{\varphi'}
+  }
+\]
+\oldpage[I]{110}
+Daí a proposição, em razão da unicidade da solução de um problema de aplicação
+universal.
+
+
+Esse resultado também se exprime escrevendo a igualdade (a menos de um
+isomorfismo canônico) $(X_{(S')})_{(S'')}=X_{(S'')}$, se não houver risco de
+confusão, ou ainda
+\begin{equation}
+  (X\times_S S')\times_{S'}S''=X\times_S S''~;
+  \tag{3.3.9.1}\label{I.3.3.9.1-fr}
+\end{equation}
+o caráter funtorial do isomorfismo definido em \sref{I.3.3.9-fr} exprime-se do
+mesmo modo pela fórmula de \emph{transitividade} das imagens inversas de
+morfismos
+\begin{equation}
+  (f_{(S')})_{(S'')}=f_{(S'')}
+  \tag{3.3.9.2}\label{I.3.3.9.2-fr}
+\end{equation}
+para todo $S$-morfismo $f:X\to Y$.
+
+\begin{corollary}[3.3.10]
+\label{I.3.3.10-fr}
+Se $X$ e $Y$ são dois $S$-pré-esquemas, existe um isomorfismo canônico
+funtorial do $S'$-pré-esquema $X_{(S')}\times_{S'}Y_{(S')}$ sobre o
+$S'$-pré-esquema $(X\times_S Y)_{(S')}$. 
+\end{corollary}
+
+
+Tem-se, a menos de isomorfismos canônicos,
+\[
+  (X\times_S S')\times_{S'}(Y\times_S S')
+  =X\times_S(Y\times_S S')=(X\times_S Y)\times_S S'
+\]
+em virtude de \sref{I.3.3.9.1-fr} e da associatividade dos produtos de
+$S$-pré-esquemas.
+
+
+O caráter funtorial do isomorfismo definido no corolário~\sref{I.3.3.10-fr}
+exprime-se pela fórmula
+\begin{equation}
+  (u_{(S')},v_{(S')})_{S'}=((u,v)_S)_{(S')}
+  \tag{3.3.10.1}\label{I.3.3.10.1-fr}
+\end{equation}
+para todo par de $S$-morfismos $u:T\to X$, $v:T\to Y$.
+
+Em outros termos, o funtor de imagem inversa $X_{(S')}$ \emph{comuta com a
+formação dos produtos}; comuta também com a formação das somas
+\sref{I.3.2.8-fr}.
+
+\begin{corollary}[3.3.11]
+\label{I.3.3.11-fr}
+Sejam $Y$ um $S$-pré-esquema e $f:X\to Y$ um morfismo que faz de $X$ um
+$Y$-pré-esquema (e, por conseguinte, também um $S$-pré-esquema). O
+pré-esquema $X_{(S')}$ identifica-se então com o produto
+$X\times_Y Y_{(S')}$, identificando-se a projeção
+$X\times_Y Y_{(S')}\to Y_{(S')}$ com $f_{(S')}$. 
+\end{corollary}
+
+
+Seja $\psi:Y\to S$ o morfismo estrutural de $Y$; tem-se o diagrama comutativo
+\label{I.3.3.11.diagram-fr}
+\[
+  \xymatrix{
+    S'\ar[d] &
+    Y_{(S')}\ar[l]_{\psi_{(S')}}\ar[d] &
+    X_{(S')}\ar[l]_{f_{(S')}}\ar[d]\\
+    S & Y\ar[l]^{\psi} & X\ar[l]^{f}
+  }
+\]
+Ora, $Y_{(S')}$ identifica-se com $S'_{(\psi)}$, e $X_{(S')}$ com
+$S'_{(\psi\circ f)}$; levando em conta \sref{I.3.3.9-fr} e
+\sref{I.3.3.4-fr}, deduz-se o corolário.
+
+
+\begin{env}[3.3.12]
+\label{I.3.3.12-fr}
+Sejam $f:X\to X'$ e $g:Y\to Y'$ dois $S$-morfismos que são
+\emph{monomorfismos} de pré-esquemas (T, I, 1.1); então $f\times_S g$ é um
+\emph{monomorfismo}. Com efeito, se $p$ e $q$ são as projeções de
+$X\times_S Y$, $p'$ e $q'$ as projeções de $X'\times_S Y'$, e $u$ e $v$ são
+$S$-morfismos $T\to X\times_S Y$, então a relação
+$(f\times_S g)\circ u=(f\times_S g)\circ v$ implica
+$p'\circ(f\times_S g)\circ u=p'\circ(f\times_S g)\circ v$, ou seja,
+$f\circ p\circ u=f\circ p\circ v$; como $f$ é um monomorfismo,
+$p\circ u=p\circ v$. Usando o fato de que $g$ é um monomorfismo, obtém-se do
+mesmo modo $q\circ u=q\circ v$, donde $u=v$.
+
+\oldpage[I]{111}
+Segue-se que, para toda extensão $S'\to S$ do pré-esquema de base,
+\label{I.3.3.12.base-change-monomorphism-fr}
+\[
+  f_{(S')}:X_{(S')}\to Y_{(S')}
+\]
+é um monomorfismo.
+\end{env}
+
+\begin{env}[3.3.13]
+\label{I.3.3.13-fr}
+Sejam $S$ e $S'$ dois esquemas afins, e sejam $A$ e $A'$ seus anéis
+respectivos; um morfismo $S'\to S$ corresponde, portanto, a um homomorfismo
+de anéis $A\to A'$. Se $X$ é um $S$-pré-esquema, denota-se também por
+$X_{(A')}$ ou $X\otimes_A A'$ o $S'$-pré-esquema $X_{(S')}$. Quando o próprio
+$X$ é um esquema afim de anel $B$, $X_{(A')}$ é um esquema afim de anel
+$B_{(A')}=B\otimes_A A'$, obtido por extensão a $A'$ do anel dos escalares
+da $A$-álgebra $B$.
+\end{env}
+
+\begin{env}[3.3.14]
+\label{I.3.3.14-fr}
+Com as notações de \sref{I.3.3.6-fr}, para todo \emph{$S$-morfismo}
+$f:S'\to X$, tem-se que $f'=(f,1_{S'})_S$ é um $S'$-morfismo
+$S'\to X'=X_{(S')}$ tal que $p\circ f'=f$, $\pi'\circ f'=1_{S'}$, em outras
+palavras, uma \emph{$S'$-seção de $X'$}; e, reciprocamente, se $f'$ é uma tal
+$S'$-seção, então $f=p\circ f'$ é um $S$-morfismo $S'\to X$. Define-se assim
+uma \emph{correspondência biunívoca} canônica
+\label{I.3.3.14.correspondence-fr}
+\[
+  \operatorname{Hom}_S(S',X)\overset{\sim}{\longrightarrow}
+  \operatorname{Hom}_{S'}(S',X')
+\text{.}\]
+Diz-se que $f'$ é o \emph{morfismo gráfico} de $f$, e ele é denotado por
+$\Gamma_f$.
+\end{env}
+
+\begin{env}[3.3.15]
+\label{I.3.3.15-fr}
+Dado um pré-esquema $X$, que sempre se pode considerar como um
+$\mathbf{Z}$-pré-esquema, resulta em particular de \sref{I.3.3.14-fr} que as
+$X$-\emph{seções} de $X\otimes_{\mathbf{Z}}\mathbf{Z}[T]$ (onde $T$ é uma
+indeterminada) correspondem biunivocamente a \emph{morfismos}
+$\mathbf{Z}[T]\to X$. Mostremos que essas $X$-seções também correspondem
+biunivocamente a \emph{seções do feixe estrutural $\mathcal{O}_X$ sobre $X$}.
+Com efeito, seja $(U_\alpha)$ uma cobertura de $X$ por abertos afins; seja
+$u:X\to X\otimes_{\mathbf{Z}}\mathbf{Z}[T]$ um $X$-morfismo, e seja $u_\alpha$ sua
+restrição a $U_\alpha$; se $A_\alpha$ é o anel do esquema afim $U_\alpha$,
+então $U_\alpha\otimes_{\mathbf{Z}}\mathbf{Z}[T]$ é um esquema afim de anel
+$A_\alpha[T]$ \sref{I.3.2.2-fr}, e $u_\alpha$ corresponde canonicamente a um
+$A_\alpha$-homomorfismo $A_\alpha[T]\to A_\alpha$ \sref{I.1.7.3-fr}. Ora, tal
+homomorfismo é completamente determinado pela imagem de $T$ em $A_\alpha$,
+seja $s_\alpha\in A_\alpha=\Gamma(U_\alpha,\mathcal{O}_X)$; e, ao escrever que as
+restrições de $u_\alpha$ e $u_\beta$ a um aberto afim
+$V\subset U_\alpha\cap U_\beta$ coincidem, vê-se imediatamente que
+$s_\alpha$ e $s_\beta$ coincidem em $V$; portanto, a família $(s_\alpha)$ é
+formada pelas restrições aos $U_\alpha$ de uma seção $s$ de $\mathcal{O}_X$ sobre
+$X$; reciprocamente, é claro que tal seção define uma família $(u_\alpha)$
+de morfismos que são as restrições aos $U_\alpha$ de um $X$-morfismo
+$X\to X\otimes_{\mathbf{Z}}\mathbf{Z}[T]$. Este resultado será generalizado em
+\sref[II]{II.1.7.12-fr}.
+\end{env}
+
+\subsection{Pontos de um pré-esquema com valores em um pré-esquema; pontos geométricos}
+\label{subsection:I.3.4-fr}
+
+\begin{env}[3.4.1]
+\label{I.3.4.1-fr}
+Seja $X$ um pré-esquema; para todo pré-esquema $T$, denota-se ainda por
+$X(T)$ o conjunto $\operatorname{Hom}(T,X)$ dos morfismos $T\to X$, e os elementos desse
+conjunto também são chamados \emph{pontos de $X$ com valores em $T$}. Se a
+todo morfismo $f:T\to T'$ se associar a aplicação $u'\to u'\circ f$ de
+$X(T')$ em $X(T)$, vê-se que, para $X$ fixo, $X(T)$ é um \emph{funtor
+contravariante em $T$}, da categoria dos pré-esquemas para a dos conjuntos.
+Além disso, todo morfismo de pré-esquemas $g:X\to Y$ define um homomorfismo
+funtorial $X(T)\to Y(T)$, que faz corresponder $g\circ v$ a $v\in X(T)$.
+\end{env}
+
+\begin{env}[3.4.2]
+\label{I.3.4.2-fr}
+Dados três conjuntos $P$, $Q$ e $R$, e duas aplicações $\varphi:P\to R$ e
+$\psi:Q\to R$, chama-se \emph{produto fibrado de $P$ e $Q$ sobre $R$}
+(relativamente a $\varphi$ e $\psi$) a parte do
+\oldpage[I]{112}
+conjunto produto $P\times Q$ formada pelos pares $(p,q)$ tais que
+$\varphi(p)=\psi(q)$; ele é denotado por $P\times_R Q$. A Definição~
+\sref{I.3.2.1-fr} do produto de $S$-pré-esquemas também pode ser interpretada,
+com a notação de \sref{I.3.4.1-fr}, pela fórmula
+\[
+  (X\times_S Y)(T)=X(T)\times_{S(T)}Y(T),
+  \tag{3.4.2.1}
+\]
+em que as aplicações \label{I.3.4.2.1-fr}
+$X(T)\to S(T)$ e $Y(T)\to S(T)$ correspondem aos
+morfismos estruturais $X\to S$ e $Y\to S$.
+\end{env}
+
+\begin{env}[3.4.3]
+\label{I.3.4.3-fr}
+Dado um pré-esquema $S$, e considerando-se somente os $S$-pré-esquemas e os
+$S$-morfismos, ainda se denotará por $X(T)_S$ o conjunto $\operatorname{Hom}_S(T,X)$ dos
+$S$-morfismos $T\to X$, permitindo-se suprimir o índice $S$ quando não houver
+possibilidade de confusão; diz-se ainda que os elementos de $X(T)_S$ são os
+\emph{pontos} (ou \emph{$S$-pontos}, quando houver possibilidade de confusão)
+\emph{do $S$-pré-esquema $X$ com valores no $S$-pré-esquema $T$}. Em
+particular, uma \emph{$S$-seção} de $X$ não é senão um \emph{ponto de $X$ com
+valores em $S$}. A fórmula \sref{I.3.4.2.1-fr} também se escreve então
+\label{I.3.4.3.1-fr}
+\[
+  (X\times_S Y)(T)_S=X(T)_S\times Y(T)_S~;
+  \tag{3.4.3.1}
+\]
+mais geralmente, se $Z$ é um $S$-pré-esquema, e $X$, $Y$ e $T$ são
+$Z$-pré-esquemas (portanto, \emph{ipso facto}, $S$-pré-esquemas), tem-se
+\label{I.3.4.3.2-fr}
+\[
+  (X\times_Z Y)(T)_S=X(T)_S\times_{Z(T)_S}Y(T)_S.
+  \tag{3.4.3.2}
+\]
+
+Observe-se que, para demonstrar que uma tripla $(W,r,s)$, formada por um
+$S$-pré-esquema $W$ e por dois $S$-morfismos $r:W\to X$ e $s:W\to Y$, é um
+produto de $X$ e $Y$ (sobre $Z$), basta, por definição, verificar que, para
+\emph{todo $S$-pré-esquema $T$}, o diagrama
+\label{I.3.4.3.product-diagram-fr}
+\[
+  \xymatrix{
+    W(T)_S\ar[r]^{r'}\ar[d]_{s'} & X(T)_S\ar[d]^{\varphi'}\\
+    Y(T)_S\ar[r]_{\psi'} & Z(T)_S
+  }
+\]
+faz de $W(T)_S$ o produto fibrado de $X(T)_S$ e $Y(T)_S$ sobre $Z(T)_S$,
+correspondendo $r'$ e $s'$ a $r$ e $s$, e $\varphi'$ e $\psi'$ aos morfismos
+estruturais $\varphi:X\to Z$ e $\psi:Y\to Z$.
+\end{env}
+
+\begin{env}[3.4.4]
+\label{I.3.4.4-fr}
+Quando, no que precede, $T$ (resp. $S$) é um esquema afim de anel $B$
+(resp. $A$), substitui-se $T$ (resp. $S$) por $B$ (resp. $A$) nas notações
+anteriores, e fala-se então de \emph{pontos de $X$ com valores no anel
+$B$}, ou de \emph{pontos do $A$-pré-esquema $X$ com valores na $A$-álgebra
+$B$} para os elementos de $X(B)$ e de $X(B)_A$ respectivamente. Observe-se que $X(B)$ e
+$X(B)_A$ são agora funtores \emph{covariantes} em $B$. Escreve-se do mesmo
+modo $X(T)_A$ para o conjunto dos pontos do $A$-pré-esquema $X$ com valores
+no $A$-pré-esquema $T$.
+\end{env}
+
+\begin{env}[3.4.5]
+\label{I.3.4.5-fr}
+Consideremos, em particular, o caso em que $T$ é da forma $\operatorname{Spec}(A)$, onde
+$A$ é um anel \emph{local}; os elementos de $X(A)$ correspondem
+biunivocamente aos homomorfismos \emph{locais} $\mathcal{O}_x\to A$ para $x\in X$
+\sref{I.2.4.4-fr}; diz-se que o ponto $x$ do espaço subjacente a $X$ é a
+\emph{localidade} do ponto de $X$ com valores em $A$ que lhe corresponde.
+
+Mais precisamente, chamam-se \emph{pontos geométricos} de um pré-esquema $X$
+os \emph{pontos de $X$ com valores em um corpo $K$}: dar um tal ponto equivale,
+portanto, a dar sua
+\oldpage[I]{113}
+localidade $x$ no espaço subjacente a $X$ e uma \emph{extensão} $K$ de
+$\boldsymbol{k}(x)$; $K$ será chamado o \emph{corpo de valores} do ponto geométrico
+correspondente, e diz-se ainda que esse ponto geométrico está \emph{localizado
+em $x$}. Define-se assim uma aplicação $X(K)\to X$, que envia um ponto
+geométrico com valores em $K$ à sua localidade.
+
+Se $S'=\operatorname{Spec}(K)$ é um $S$-pré-esquema (em outras palavras, se $K$ é
+considerado uma extensão do corpo residual $\boldsymbol{k}(s)$, onde $s\in S$), e se
+$X$ é um $S$-pré-esquema, um elemento de $X(K)_S$, ou, como também se diz, um
+\emph{ponto geométrico de $X$ situado sobre $s$ com valores em $K$}, consiste
+na escolha de um $\boldsymbol{k}(s)$-monomorfismo do corpo residual $\boldsymbol{k}(x)$ em $K$,
+onde $x$ é um ponto de $X$ \emph{situado sobre} $\mathrm{s}$ (portanto, $\boldsymbol{k}(x)$ é
+uma extensão de $\boldsymbol{k}(s)$).
+
+Em particular, se $S=\operatorname{Spec}(K)=\{\xi\}$, \emph{os pontos geométricos de $X$
+com valores em $K$ identificam-se com os pontos $x\in X$ tais que
+$\boldsymbol{k}(x)=K$}; diz-se ainda que estes últimos são os \emph{pontos do
+$K$-pré-esquema $X$ racionais sobre $K$}; se $K'$ é uma extensão de $K$, os
+pontos geométricos de $X$ com valores em $K'$ correspondem, portanto,
+biunivocamente aos pontos de $X'=X_{(K')}$ racionais sobre $K'$~
+\sref{I.3.3.14-fr}.
+
+
+\end{env}
+
+\begin{lemma}[3.4.6]
+\label{I.3.4.6-fr}
+Sejam $X_i$ ($1\leq i\leq n$) $S$-pré-esquemas, $s$ um ponto de $S$, e $x_i$
+($1\leq i\leq n$) pontos de $X_i$ situados sobre $s$. Então existe uma
+extensão $K$ de $\boldsymbol{k}(s)$ e um ponto geométrico do produto
+$Y=X_1\times_S X_2\times\ldots\times_S X_n$, com valores em $K$, cujas
+projeções estejam localizadas nos $x_i$.
+
+
+\end{lemma}
+
+
+Existem $\boldsymbol{k}(s)$-monomorfismos $\boldsymbol{k}(x_i)\to K$, todos em uma mesma
+extensão $K$ de $\boldsymbol{k}(s)$ (Bourbaki, \emph{Alg.}, cap.~V, \textsection4,
+prop.~2). As compostas $\boldsymbol{k}(s)\to \boldsymbol{k}(x_i)\to K$ são todas idênticas;
+portanto, os morfismos $\operatorname{Spec}(K)\to X_i$ correspondentes aos morfismos
+$\boldsymbol{k}(x_i)\to K$ são todos $S$-morfismos, e conclui-se assim que definem um
+único morfismo $\operatorname{Spec}(K)\to Y$. Se $y$ é o ponto correspondente de $Y$, é
+claro que sua projeção sobre cada um dos $X_i$ é $x_i$.
+
+
+\begin{proposition}[3.4.7]
+\label{I.3.4.7-fr}
+Sejam $X_i$ ($1\leq i\leq n$) $S$-pré-esquemas e, para cada índice $i$,
+seja $x_i$ um ponto de $X_i$. Para que exista um ponto $y$ de
+$Y=X_1\times_S X_2\times\ldots\times_S X_n$ cuja imagem seja $x_i$ pela
+projeção de índice $i$ para todo $1\leq i\leq n$, é necessário e suficiente
+que todos os $x_i$ estejam situados sobre um mesmo ponto $s$ de $S$.
+\end{proposition}
+
+
+A condição é evidentemente necessária; o Lema~\sref{I.3.4.6-fr} demonstra que é
+suficiente.
+
+
+\label{I.3.4.7.underlying-map-fr}
+Em outras palavras, se se denota por $(X)$ o conjunto subjacente de $X$,
+vê-se que há uma aplicação canônica \emph{sobrejetiva}
+$(X\times_S Y)\to (X)\times_{(S)}(Y)$; deve-se observar que essa aplicação
+\emph{não é injetiva} em geral; dito de outro modo, \emph{podem existir vários
+pontos distintos $z$ em $X\times_S Y$ com as mesmas projeções $x\in X$ e
+$y\in Y$}; isso já se vê quando $S$, $X$ e $Y$ são espectros primos dos
+corpos $k$, $K$ e $K'$, respectivamente, pois o produto tensorial
+$K\otimes_k K'$ tem, em geral, vários ideais primos distintos
+(cf.~\sref{I.3.4.9-fr}).
+
+\begin{corollary}[3.4.8]
+\label{I.3.4.8-fr}
+Seja $f:X\to Y$ um $S$-morfismo, e seja
+$f_{(S')}:X_{(S')}\to Y_{(S')}$ o $S'$-morfismo deduzido de $f$ por uma
+extensão $S'\to S$ do pré-esquema de base. Seja $p$ (\textup{resp.} $q$) a
+projeção $X_{(S')}\to X$ (\textup{resp.} $Y_{(S')}\to Y$); para toda parte $M$
+de $X$, tem-se
+\label{I.3.4.8.base-change-image-fr}
+\[
+  q^{-1}(f(M))=f_{(S')}(p^{-1}(M))
+\text{.}\]
+\end{corollary}
+
+\oldpage[I]{114}
+
+Com efeito, por \sref{I.3.3.11-fr}, $X_{(S')}$ identifica-se com o produto
+$X\times_Y Y_{(S')}$ graças ao diagrama comutativo
+\label{I.3.4.8.proof-diagram-fr}
+\[
+  \xymatrix{
+    X\ar[d]_f & X_{(S')}\ar[l]_p\ar[d]^{f_{(S')}}\\
+    Y & Y_{(S')}\ar[l]^q
+  }
+\]
+Em virtude de \sref{I.3.4.7-fr}, a relação $q(y')=p(x)$ para $x\in M$ e
+$y'\in Y_{(S')}$ equivale à existência de algum $x'\in X_{(S')}$ tal que
+$p(x')=x$ e $f_{(S')}(x')=y'$, donde resulta o corolário.
+
+
+O Lema~\sref{I.3.4.6-fr} pode ser precisado da seguinte maneira:
+
+\begin{proposition}[3.4.9]
+\label{I.3.4.9-fr}
+Sejam $X$ e $Y$ dois $S$-pré-esquemas, $x$ um ponto de $X$ e $y$ um ponto de
+$Y$, situados sobre o mesmo ponto $s\in S$.
+O conjunto dos pontos de $X\times_S Y$ cujas projeções são $\boldsymbol{x}$ e $y$ está em
+correspondência biunívoca canônica com o conjunto dos tipos de extensões
+compostas de $\boldsymbol{k}(x)$ e $\boldsymbol{k}(y)$ consideradas como extensões de $\boldsymbol{k}(s)$
+\textup{(Bourbaki, \emph{Alg.}, cap.~VIII, \textsection~8, prop.~2)}.
+\end{proposition}
+
+
+Seja $p$ (resp. $q$) a projeção de $X\times_S Y$ sobre $X$ (resp. $Y$), e seja
+$E$ o subespaço $p^{-1}(x)\cap q^{-1}(y)$ do espaço subjacente a
+$X\times_S Y$.
+Observemos, em primeiro lugar, que os morfismos $\operatorname{Spec}(\boldsymbol{k}(x))\to S$ e
+$\operatorname{Spec}(\boldsymbol{k}(y))\to S$ se fatorizam como
+$\operatorname{Spec}(\boldsymbol{k}(x))\to\operatorname{Spec}(\boldsymbol{k}(s))\to S$ e
+$\operatorname{Spec}(\boldsymbol{k}(y))\to\operatorname{Spec}(\boldsymbol{k}(s))\to S$; como
+$\operatorname{Spec}(\boldsymbol{k}(s))\to S$ é um monomorfismo \sref{I.2.4.7-fr}, segue de
+\sref{I.3.2.4-fr} que
+\label{I.3.4.9.tensor-product-fibre-fr}
+\[
+  P=\operatorname{Spec}(\boldsymbol{k}(x))\times_S\operatorname{Spec}(\boldsymbol{k}(y))
+  =\operatorname{Spec}(\boldsymbol{k}(x))\times_{\operatorname{Spec}(\boldsymbol{k}(s))}
+   \operatorname{Spec}(\boldsymbol{k}(y))
+  =\operatorname{Spec}\bigl(\boldsymbol{k}(x)\otimes_{\boldsymbol{k}(s)}\boldsymbol{k}(y)\bigr)
+\]
+Definiremos duas aplicações, $\alpha:P_0\to E$ e $\beta:E\to P_0$, inversas
+uma da outra (onde $P_0$ designa o conjunto subjacente ao pré-esquema $P$).
+Se $i:\operatorname{Spec}(\boldsymbol{k}(x))\to X$ e $j:\operatorname{Spec}(\boldsymbol{k}(y))\to Y$ são os morfismos
+canônicos \sref{I.2.4.5-fr}, toma-se para $\alpha$ a aplicação dos espaços
+subjacentes correspondente ao morfismo $i\times_S j$.
+Por outro lado, todo $z\in E$ define, por hipótese, dois
+$\boldsymbol{k}(s)$-monomorfismos, $\boldsymbol{k}(x)\to \boldsymbol{k}(z)$ e $\boldsymbol{k}(y)\to \boldsymbol{k}(z)$, e,
+portanto, um $\boldsymbol{k}(s)$-monomorfismo produto tensorial $\boldsymbol{k}(x)\otimes_{\boldsymbol{k}(s)}\boldsymbol{k}(y)\to \boldsymbol{k}(z)$ e, por
+conseguinte, um morfismo $\operatorname{Spec}(\boldsymbol{k}(z))\to P$; $\beta(z)$ será a imagem de
+$z$ em $P_0$ por esse morfismo.
+A verificação de que $\alpha\circ\beta$ e $\beta\circ\alpha$ são as aplicações
+identidade decorre de \sref{I.2.4.5-fr} e da definição do produto
+\sref{I.3.2.1-fr}.
+Finalmente, sabe-se que $P_0$ está em correspondência biunívoca com o conjunto
+dos tipos de extensões compostas de $\boldsymbol{k}(x)$ e $\boldsymbol{k}(y)$ (Bourbaki,
+\emph{Alg.}, cap.~VIII, \textsection8, prop.~1).
+
+
+\subsection{Sobrejetividade e injetividade}
+\label{subsection:I.3.5-fr}
+
+\begin{env}[3.5.1]
+\label{I.3.5.1-fr}
+De modo geral, consideremos uma propriedade $\boldsymbol{P}$ dos morfismos de
+pré-esquemas e as duas proposições seguintes:
+\begin{enumerate}
+  \item[\textup{(i)}] \itshape Se $f:X\to X'$ e $g:Y\to Y'$ são dois $S$-morfismos que possuem
+  a propriedade $\boldsymbol{P}$, então $f\times_S g$ também possui a propriedade
+  $\boldsymbol{P}$.
+  \upshape\item[\textup{(ii)}] \itshape Se $f:X\to Y$ é um $S$-morfismo que possui a propriedade
+  $\boldsymbol{P}$, então todo $S'$-morfismo
+  $f_{(S')}:X_{(S')}\to Y_{(S')}$ obtido de $f$ por uma extensão do
+  pré-esquema de base também possui a propriedade $\boldsymbol{P}$.
+\end{enumerate}
+
+\label{I.3.5.1.product-composition-fr}
+\oldpage[I]{115}
+Como $f_{(S')}=f\times_S 1_{S'}$, vê-se que, se para todo pré-esquema $X$ a
+\emph{identidade} $1_X$ possui a propriedade $\boldsymbol{P}$, então (i) implica
+(ii); por outro lado, como $f\times_S g$ é o morfismo composto
+\[
+  X\times_S Y\xrightarrow{f\times 1_Y}X'\times_S Y
+  \xrightarrow{1_X\times g}X'\times_S Y',
+\]
+vê-se que, se o \emph{composto} de dois morfismos que possuem a propriedade
+$\boldsymbol{P}$ também possui essa propriedade, então
+(ii) implica (i).
+\end{env}
+
+Uma primeira aplicação desta observação é a seguinte.
+
+\begin{proposition}[3.5.2]
+\label{I.3.5.2-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[{\rm(i)}] Se $f:X\to X'$ e $g:Y\to Y'$ são $S$-morfismos
+  sobrejetivos, então $f\times_S g$ é sobrejetivo.
+  \item[{\rm(ii)}] Se $f:X\to Y$ é um $S$-morfismo sobrejetivo, então
+  $f_{(S')}$ é sobrejetivo para toda extensão do pré-esquema de base
+  $S'$.
+\end{enumerate}
+\end{proposition}
+
+
+Como o composto de dois morfismos sobrejetivos é sobrejetivo, basta demonstrar
+(ii); mas esta proposição resulta imediatamente de \sref{I.3.4.8-fr} aplicado a
+$M=X$.
+
+
+\begin{proposition}[3.5.3]
+\label{I.3.5.3-fr}
+Para que um morfismo $f:X\to Y$ seja sobrejetivo, é necessário e suficiente
+que, para todo corpo $K$ e todo morfismo $\operatorname{Spec}(K)\to Y$, exista uma extensão
+$K'$ de $K$ e um morfismo $\operatorname{Spec}(K')\to X$ que torne comutativo o diagrama
+seguinte:
+\label{I.3.5.3.surjectivity-diagram-fr}
+\[
+  \xymatrix{
+    X\ar[d]_f & \operatorname{Spec}(K')\ar[l]\ar[d]\\
+    Y & \operatorname{Spec}(K)\ar[l]
+  }
+\]
+
+
+\end{proposition}
+
+
+A condição é suficiente porque, para todo $y\in Y$, basta aplicá-la a um
+morfismo $\operatorname{Spec}(K)\to Y$ correspondente a um monomorfismo
+$\boldsymbol{k}(y)\to K$, sendo $K$ uma extensão de $\boldsymbol{k}(y)$ \sref{I.2.4.6-fr}.
+Reciprocamente, suponhamos que $f$ seja sobrejetivo, e seja $y\in Y$ a imagem
+do único ponto de $\operatorname{Spec}(K)$; existe um $x\in X$ tal que $f(x)=y$;
+consideremos o monomorfismo correspondente $\boldsymbol{k}(y)\to\boldsymbol{k}(x)$
+\sref{I.2.2.1-fr}; basta então tomar $K'$ uma extensão de $\boldsymbol{k}(y)$ tal que
+existam $\boldsymbol{k}(y)$-monomorfismos de $\boldsymbol{k}(x)$ e de $K$ em $K'$ (Bourbaki,
+\emph{Alg.}, cap.~V, \textsection4, prop.~2); o morfismo
+$\operatorname{Spec}(K')\to X$ correspondente a $\boldsymbol{k}(x)\to K'$ é precisamente o
+procurado.
+
+
+Com a linguagem introduzida em \sref{I.3.4.5-fr}, também se pode dizer que
+\emph{todo ponto geométrico de $Y$ com valores em $K$ provém de um ponto
+geométrico de $X$ com valores em uma extensão de $K$}.
+
+\begin{definition}[3.5.4]
+\label{I.3.5.4-fr}
+{\itshape Diz-se que um morfismo de pré-esquemas $f:X\to Y$ é
+universalmente injetivo, ou um morfismo radicial, se, para todo
+corpo $K$, a aplicação correspondente $X(K)\to Y(K)$ é injetiva.}
+\end{definition}
+
+Resulta imediatamente das definições que todo \emph{monomorfismo de
+pré-esquemas} (T,~1.1) é radicial.
+
+\begin{env}[3.5.5]
+\label{I.3.5.5-fr}
+Para que um morfismo $f:X\to Y$ seja radicial, basta que a condição da
+Definição~\sref{I.3.5.4-fr} seja satisfeita para todo corpo
+\emph{algebricamente fechado}.
+Com efeito, se $K$ é um corpo arbitrário e $K'$ uma extensão algebricamente
+fechada de $K$, então o diagrama
+\label{I.3.5.5.algebraic-closure-diagram-fr}
+\[
+  \xymatrix{
+    X(K)\ar[r]^\alpha\ar[d]_\varphi & Y(K)\ar[d]^{\varphi'}\\
+    X(K')\ar[r]_{\alpha'} & Y(K')
+  }
+\]
+\oldpage[I]{116}
+é comutativo, onde $\varphi$ e $\varphi'$ provêm do morfismo
+$\operatorname{Spec}(K')\to\operatorname{Spec}(K)$, e $\alpha$ e $\alpha'$ correspondem a $f$.
+Contudo, $\varphi$ é injetiva, e $\alpha'$ também o é, por hipótese; portanto,
+$\alpha$ é necessariamente injetiva.
+\end{env}
+
+\begin{proposition}[3.5.6]
+\label{I.3.5.6-fr}
+Sejam $f:X\to Y$ e $g:Y\to Z$ dois morfismos de pré-esquemas.
+\begin{enumerate}
+  \item[{\rm(i)}] Se $f$ e $g$ são radiciais, então $g\circ f$ também o é.
+  \item[{\rm(ii)}] Reciprocamente, se $g\circ f$ é radicial, então $f$
+  também o é.
+\end{enumerate}
+\end{proposition}
+
+
+Levando em conta a Definição~\sref{I.3.5.4-fr}, a proposição se reduz às
+afirmações correspondentes para as aplicações $X(K)\to Y(K)\to Z(K)$, e
+essas afirmações são evidentes.
+
+
+\begin{proposition}[3.5.7]
+\label{I.3.5.7-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[{\rm(i)}] Se os $S$-morfismos $f:X\to X'$ e $g:Y\to Y'$ são
+  radiciais, então $f\times_S g$ também o é.
+  \item[{\rm(ii)}] Se o $S$-morfismo $f:X\to Y$ é radicial, então
+  $f_{(S')}:X_{(S')}\to Y_{(S')}$ também o é para toda extensão $S'\to S$
+  do pré-esquema de base.
+\end{enumerate}
+\end{proposition}
+
+
+Em vista de \sref{I.3.5.1-fr}, basta demonstrar (i).
+Viu-se em \sref{I.3.4.2.1-fr} que
+\label{I.3.5.7.field-valued-product-fr}
+\[
+  (X\times_S Y)(K)=X(K)\times_{S(K)}Y(K),\qquad
+  (X'\times_S Y')(K)=X'(K)\times_{S(K)}Y'(K)
+\]
+e a aplicação $(X\times_S Y)(K)\to(X'\times_S Y')(K)$ correspondente a
+$f\times_S g$ identifica-se então com $(u,v)\to(f\circ u,g\circ v)$, de
+modo que a proposição resulta imediatamente.
+
+
+\begin{proposition}[3.5.8]
+\label{I.3.5.8-fr}
+Para que um morfismo $f=(\psi,\theta):X\to Y$ seja radicial, é necessário
+e suficiente que $\psi$ seja injetiva e que, para todo $x\in X$, o monomorfismo
+$\theta^x:\boldsymbol{k}(\psi(x))\to\boldsymbol{k}(x)$ faça de $\boldsymbol{k}(x)$ uma extensão
+radicial de $\boldsymbol{k}(\psi(x))$.
+\end{proposition}
+
+
+Suponhamos que $f$ seja radicial e mostremos primeiro que a igualdade
+$\psi(x_1)=\psi(x_2)=y$ implica necessariamente $x_1=x_2$.
+Com efeito, existe um corpo $K$ que estende $\boldsymbol{k}(y)$, juntamente com
+$\boldsymbol{k}(y)$-monomorfismos $\boldsymbol{k}(x_1)\to K$ e $\boldsymbol{k}(x_2)\to K$ (Bourbaki,
+\emph{Alg.}, cap.~V, \textsection4, prop.~2); os morfismos correspondentes
+$u_1:\operatorname{Spec}(K)\to X$ e $u_2:\operatorname{Spec}(K)\to X$ são então tais que
+$f\circ u_1=f\circ u_2$, e, por hipótese, $u_1=u_2$, o que implica, em
+particular, $x_1=x_2$.
+Consideremos agora $\boldsymbol{k}(x)$ como uma extensão de $\boldsymbol{k}(\psi(x))$ por
+meio de $\theta^x$: se $\boldsymbol{k}(x)$ não é uma extensão radicial de
+$\boldsymbol{k}(\psi(x))$, existem dois $\boldsymbol{k}(\psi(x))$-monomorfismos distintos de
+$\boldsymbol{k}(x)$ em um corpo algebricamente fechado $K$ que estende
+$\boldsymbol{k}(\psi(x))$, e os dois morfismos correspondentes $\operatorname{Spec}(K)\to X$
+contradiriam a hipótese.
+Reciprocamente, em vista de \sref{I.2.4.6-fr}, é imediato que as condições do
+enunciado são suficientes para que $f$ seja radicial.
+
+
+\begin{corollary}[3.5.9]
+\label{I.3.5.9-fr}
+Se $A$ é um anel e $S$ é um conjunto multiplicativo de $A$, então o
+morfismo canônico $\operatorname{Spec}(S^{-1}A)\to\operatorname{Spec}(A)$ é radicial.
+\end{corollary}
+
+
+Com efeito, este morfismo é um monomorfismo \sref{I.1.6.2-fr}.
+
+
+\begin{corollary}[3.5.10]
+\label{I.3.5.10-fr}
+Seja $f:X\to Y$ um morfismo radicial, $g:Y'\to Y$ um morfismo e
+$X'=X_{(Y')}=X\times_Y Y'$.
+Então o morfismo radicial $f_{(Y')}$ \textup{(\EGAHyperref[I.3.5.7-fr]{3.5.7 (ii)})} é uma bijeção do
+espaço subjacente a $X'$ sobre $g^{-1}(f(X))$; além disso, para todo corpo
+$K$, o conjunto $X'(K)$ se identifica com o subconjunto de $Y'(K)$ imagem
+inversa pela aplicação $Y'(K)\to Y(K)$ (correspondente a $g$) do subconjunto
+$X(K)$ de $Y(K)$.
+\end{corollary}
+
+
+A primeira afirmação resulta imediatamente de \sref{I.3.5.8-fr} e
+\sref{I.3.4.8-fr}; a segunda, da comutatividade do diagrama seguinte:
+\oldpage[I]{117}
+\label{I.3.5.10.base-change-points-diagram-fr}
+\[
+  \xymatrix{
+    X'(K)\ar[r]\ar[d] & Y'(K)\ar[d]\\
+    X(K)\ar[r] & Y(K)
+  }
+\]
+
+
+\begin{remark}[3.5.11]
+\label{I.3.5.11-fr}
+\upshape Diremos que um morfismo $f=(\psi,\theta)$ de pré-esquemas é
+\emph{injetivo} se a aplicação $\psi$ é injetiva.
+Para que um morfismo $f=(\psi,\theta):X\to Y$ seja radicial, é necessário
+e suficiente que, para todo morfismo $Y'\to Y$, o morfismo
+$f_{(Y')}:X_{(Y')}\to Y'$ seja injetivo (o que justifica a terminologia de
+morfismo \emph{universalmente injetivo}).
+Com efeito, a condição é necessária em virtude de
+\sref{I.3.5.7-fr}[ii] e \sref{I.3.5.8-fr}.
+Reciprocamente, a condição implica, antes de tudo, que $\psi$ é injetiva;
+se, para algum $x\in X$, o monomorfismo
+$\theta^x:\boldsymbol{k}(\psi(x))\to\boldsymbol{k}(x)$ não fosse radicial, existiriam uma
+extensão $K$ de $\boldsymbol{k}(\psi(x))$ e dois morfismos distintos
+$\operatorname{Spec}(K)\to X$ correspondentes ao mesmo morfismo $\operatorname{Spec}(K)\to Y$
+\sref{I.3.5.8-fr}.
+Mas então, tomando $Y'=\operatorname{Spec}(K)$, haveria duas $Y'$-seções distintas de
+$X_{(Y')}$ \sref{I.3.3.14-fr}, o que contradiz a hipótese de que
+$f_{(Y')}$ é injetivo.
+\end{remark}
+
+\subsection{Fibras}
+\label{subsection:I.3.6-fr}
+
+\begin{proposition}[3.6.1]
+\label{I.3.6.1-fr}
+Sejam $f:X\to Y$ um morfismo, $y$ um ponto de $Y$ e $\mathfrak{a}_y$ um ideal de definição de $\mathcal{O}_y$ para a topologia $\mathfrak{m}_y$-pré-ádica.
+Então a projeção $p:X\times_Y\operatorname{Spec}(\mathcal{O}_y/\mathfrak{a}_y)\to X$ é um homeomorfismo do espaço subjacente ao pré-esquema $X\times_Y\operatorname{Spec}(\mathcal{O}_y/\mathfrak{a}_y)$ sobre a fibra $f^{-1}(y)$, munida da topologia induzida pela do espaço subjacente a $X$.
+
+
+\end{proposition}
+
+
+Como $\operatorname{Spec}(\mathcal{O}_y/\mathfrak{a}_y)\to Y$ é radicial (\sref{I.3.5.4-fr} e \sref{I.2.4.7-fr}), como $\operatorname{Spec}(\mathcal{O}_y/\mathfrak{a}_y)$ se reduz a um único ponto e como o ideal $\mathfrak{m}_y/\mathfrak{a}_y$ é nilpotente por hipótese \sref{I.1.1.12-fr}, já se sabe (\sref{I.3.5.10-fr} e \sref{I.3.3.4-fr}) que $p$ identifica, como \emph{conjunto}, o espaço subjacente a $X\times_Y\operatorname{Spec}(\mathcal{O}_y/\mathfrak{a}_y)$ com $f^{-1}(y)$; tudo se reduz a demonstrar que $p$ é um homeomorfismo.
+Em virtude de \sref{I.3.2.7-fr}, a questão é local em $X$ e $Y$, e pode-se, portanto, supor que $X=\operatorname{Spec}(B)$ e $Y=\operatorname{Spec}(A)$, sendo $B$ uma $A$-álgebra.
+O morfismo $p$ corresponde então ao homomorfismo $1\otimes\varphi:B\to B\otimes_A A'$, onde $A'=A_y/\mathfrak{a}_y$ e $\varphi$ é a aplicação canônica de $A$ em $A'$.
+Todo elemento de $B\otimes_A A'$ escreve-se então sob a forma
+\label{I.3.6.1.localization-fraction-fr}
+\[
+  \sum_i b_i\otimes\varphi(a_i)/\varphi(s)
+  =\left(\sum_i(a_i b_i\otimes 1)\right)(1\otimes\varphi(s))^{-1},
+\]
+onde $s\notin\mathfrak{j}_y$, e aplica-se a Proposição~\sref{I.1.2.4-fr}.
+
+
+\begin{env}[3.6.2]
+\label{I.3.6.2-fr}
+Em todo o restante deste Tratado, quando considerarmos uma \emph{fibra} $f^{-1}(y)$ de um morfismo como munida de uma estrutura de $\boldsymbol{k}(y)$-pré-esquema, \emph{tratar-se-á sempre do pré-esquema obtido transportando a estrutura de $X\times_Y\operatorname{Spec}(\boldsymbol{k}(y))$ pela projeção sobre $X$}.
+Também escreveremos este último produto como $X\otimes_Y \boldsymbol{k}(y)$, ou $X\otimes_{\mathcal{O}_Y}\boldsymbol{k}(y)$; mais geralmente, se $B$ é uma $\mathcal{O}_y$-álgebra, denotaremos por $X\otimes_Y B$ ou $X\otimes_{\mathcal{O}_Y}B$ o produto $X\times_Y\operatorname{Spec}(B)$.
+\end{env}
+
+Com a convenção precedente, resulta de \sref{I.3.5.10-fr} que os pontos de $X$ com valores em uma extensão $K$ de $\boldsymbol{k}(y)$ são identificados com os \emph{pontos de $f^{-1}(y)$ com valores em $K$}.
+
+\begin{env}[3.6.3]
+\label{I.3.6.3-fr}
+Sejam $f:X\to Y$ e $g:Y\to Z$ dois morfismos, e $h=g\circ f$ seu composto; para todo $z\in Z$, a fibra $h^{-1}(z)$ é um pré-esquema isomorfo a
+\label{I.3.6.3.fibre-composition-fr}
+\[
+  X\times_Z\operatorname{Spec}(\boldsymbol{k}(z))
+  =(X\times_Y Y)\times_Z\operatorname{Spec}(\boldsymbol{k}(z))
+  =X\times_Y g^{-1}(z)
+\]
+\oldpage[I]{118}
+Em particular, se $U$ é uma parte aberta de $X$, o pré-esquema induzido sobre $U\cap f^{-1}(y)$ pelo pré-esquema $f^{-1}(y)$ é isomorfo a $f_U^{-1}(y)$ (sendo $f_U$ a restrição de $f$ a $U$).
+\end{env}
+
+\begin{proposition}[3.6.4) \textup{\mdseries (``transitividade das fibras''}]
+\label{I.3.6.4-fr}
+Sejam $f:X\to Y$ e $g:Y'\to Y$ dois morfismos; ponhamos $X'=X\times_Y Y'=X_{(Y')}$ e $f'=f_{(Y')}:X'\to Y'$.
+Para todo $y'\in Y'$, se se põe $y=g(y')$, o pré-esquema $f'^{-1}(y')$ é isomorfo a $f^{-1}(y)\otimes_{\boldsymbol{k}(y)}\boldsymbol{k}(y')$.
+\end{proposition}
+
+
+Com efeito, basta observar que os dois pré-esquemas $(X\otimes_Y \boldsymbol{k}(y))\otimes_{\boldsymbol{k}(y)}\boldsymbol{k}(y')$ e $(X\times_Y Y')\otimes_{Y'}\boldsymbol{k}(y')$ são ambos canonicamente isomorfos a $X\times_Y\operatorname{Spec}(\boldsymbol{k}(y'))$ por \sref{I.3.3.9.1-fr}.
+
+
+Em particular, se $V$ é uma vizinhança aberta de $y$ em $Y$, e se se denota por $f_V$ a restrição de $f$ ao pré-esquema induzido sobre $f^{-1}(V)$, os pré-esquemas $f^{-1}(y)$ e $f_V^{-1}(y)$ identificam-se canonicamente.
+
+\begin{proposition}[3.6.5]
+\label{I.3.6.5-fr}
+Sejam $f:X\to Y$ um morfismo, $y$ um ponto de $Y$, $Z$ o pré-esquema local $\operatorname{Spec}(\mathcal{O}_y)$, e $p=(\psi,\theta)$ a projeção $X\times_Y Z\to X$; então $p$ é um homeomorfismo do espaço subjacente a $X\times_Y Z$ sobre o subespaço $f^{-1}(Z)$ de $X$ \textup{(quando o espaço subjacente a $Z$ é identificado com um subespaço de $Y$, cf.~\sref{I.2.4.2-fr})}, e, para todo $t\in X\times_Y Z$, pondo $z=\psi(t)$, $\theta_t^\sharp$ é um isomorfismo de $\mathcal{O}_z$ sobre $\mathcal{O}_t$.
+\end{proposition}
+
+
+Como $Z$ (identificado com um subespaço de $Y$) está contido em todo aberto afim que contém $y$ \sref{I.2.4.2-fr}, pode-se, como em \sref{I.3.6.1-fr}, reduzir ao caso em que $X=\operatorname{Spec}(A)$ e $Y=\operatorname{Spec}(B)$ são esquemas afins, sendo $A$ uma $B$-álgebra.
+Então $X\times_Y Z$ é o espectro primo de $A\otimes_B B_y$, e esse anel identifica-se canonicamente com $S^{-1}A$, onde $S$ é a imagem de $B\setmin\mathfrak{j}_y$ em $A$ \sref[0]{0.1.5.2-fr}; como $p$ corresponde então ao homomorfismo canônico $A\to S^{-1}A$, a proposição resulta de \sref{I.1.6.2-fr}.
+
+
+\subsection[Aplicação: redução de um pré-esquema módulo~\texorpdfstring{$\mathfrak{J}$}{J}.]{Aplicação: redução de um pré-esquema módulo~\texorpdfstring{$\mathfrak{J}$\protect\footnotemark}{J}.}
+\label{subsection:I.3.7-fr}
+\label{I.3.7-fr}
+
+\footnotetext{Esta seção, que faz uso de noções e resultados posteriores do Capítulo~I e do Capítulo~II, não será utilizada no restante deste Tratado e destina-se unicamente aos leitores familiarizados com a geometria algébrica clássica.}
+
+\begin{env}[3.7.1]
+\label{I.3.7.1-fr}
+Sejam $A$ um anel, $X$ um $A$-pré-esquema e $\mathfrak{J}$ um ideal de $A$; então $X_0=X\otimes_A(A/\mathfrak{J})$ é um $(A/\mathfrak{J})$-pré-esquema, do qual às vezes se diz que é obtido de $X$ por \emph{redução} módulo~$\mathfrak{J}$.
+\end{env}
+
+\begin{env}[3.7.2]
+\label{I.3.7.2-fr}
+Esta terminologia é utilizada sobretudo quando $A$ é um \emph{anel local} e $\mathfrak{J}$ seu ideal maximal, de modo que $X_0$ é um pré-esquema sobre o corpo residual $k=A/\mathfrak{J}$ de $A$.
+
+Quando, além disso, $A$ é íntegro, com corpo de frações $K$, pode-se considerar o $K$-pré-esquema $X'=X\otimes_A K$.
+Por um abuso de linguagem de que não faremos uso, costumava-se até agora dizer que $X_0$ é \emph{deduzido de $X'$} por redução módulo~$\mathfrak{J}$.
+Nos casos em que se utilizava essa linguagem, $A$ era um anel local de dimensão 1 (na maioria das vezes, um anel de valoração discreta), e ficava subentendido (de maneira mais ou menos explícita) que o $K$-pré-esquema dado $X'$ era um subpré-esquema fechado de um $K$-pré-esquema $P'$ (de fato, um espaço projetivo do tipo $\mathbf{P}_K^r$, cf.~\textbf{II},~\EGAUnavailableHyperref{II.4.1.1-fr}{4.1.1}), por sua vez da forma $P'=P\otimes_A K$, onde $P$ é um $A$-pré-esquema dado (de fato, o $A$-esquema $\mathbf{P}_A^r$, com as notações de \textbf{II},~\EGAUnavailableHyperref{II.4.1.1-fr}{4.1.1}).
+Em nossa linguagem, a definição de $X_0$ a partir de $X'$ formula-se como segue:
+
+Considera-se o esquema afim $Y=\operatorname{Spec}(A)$, formado por dois pontos, o único ponto fechado
+\oldpage[I]{119}
+$y=\mathfrak{J}$ e o ponto genérico $(0)$; o conjunto $U$, constituído unicamente pelo ponto genérico, é, portanto, um aberto $U=\operatorname{Spec}(K)$ de $Y$.
+Se $X$ é um $A$-pré-esquema (ou, dito de outro modo, um $Y$-pré-esquema), então $X\otimes_A K=X'$ nada mais é do que o pré-esquema induzido por $X$ sobre $\psi^{-1}(U)$, denotando por $\psi$ o morfismo estrutural $X\to Y$.
+Em particular, se $\varphi$ é o morfismo estrutural $P\to Y$, um subpré-esquema fechado $X'$ de $P'=\varphi^{-1}(U)$ é um subpré-esquema (localmente fechado) de $P$.
+Se $P$ é noetheriano (por exemplo, se $A$ é noetheriano e $P$ é de tipo finito sobre $A$), existe um menor subpré-esquema fechado $X=\overline{X}'$ de $P$ que contém $X$ \sref{I.9.5.10-fr}, e $X'$ é o pré-esquema induzido por $X$ sobre o aberto $\varphi^{-1}(U)\cap X$, sendo, portanto, isomorfo a $X\otimes_A K$ \sref{I.9.5.10-fr}.
+\emph{A imersão de $X'$ em $P'=P\otimes_A K$ permite, portanto, considerar canonicamente $X'$ como sendo da forma $X'=X\otimes_A K$, onde $X$ é um $A$-pré-esquema.}
+Pode-se então considerar o pré-esquema reduzido módulo~$\mathfrak{J}$, $X_0=X\otimes_A k$, que, aliás, nada mais é do que a fibra $\psi^{-1}(y)$ do ponto fechado $y$.
+Até agora, por falta de uma terminologia adequada, havia-se evitado introduzir explicitamente o $A$-pré-esquema $X$.
+Convém, contudo, observar que todas as afirmações feitas habitualmente sobre o pré-esquema «reduzido módulo~$\mathfrak{J}$» $X_0$ devem ser consideradas consequências de afirmações mais completas relativas ao próprio $X$, e só podem ser formuladas e compreendidas satisfatoriamente se interpretadas desse modo.
+Parece, além disso, que as hipóteses feitas se reduzem sempre a hipóteses sobre o próprio $X$ (independentemente do dado prévio de uma imersão de $X'$ em $\mathbf{P}_K^r$), o que permite formular enunciados mais intrínsecos.
+\end{env}
+
+\begin{env}[3.7.3]
+\label{I.3.7.3-fr}
+Assinalemos, por fim, um fato muito particular, que provavelmente contribuiu para
+retardar a clarificação conceitual da situação aqui considerada: se $A$ é um
+anel de valoração discreta e se $X$ é \emph{próprio} sobre $A$ (o que de fato
+ocorre se $X$ é um subpré-esquema fechado de algum $\mathbf{P}_A^r$,
+cf.~\textbf{II},~\EGAUnavailableHyperref{II.5.5.4-fr}{5.5.4}), então os pontos de $X$ com valores em $A$ e os
+pontos de $X'$ com valores em $K$ estão em correspondência biunívoca
+\sref[II]{II.7.3.8-fr}.
+Por essa razão, muitas vezes se acreditou demonstrar resultados relativos a
+$X'$, quando, na realidade, se demonstravam enunciados relativos a $X$; estes
+permanecem válidos (sob essa forma) quando já não se supõe que o anel local de
+base tenha dimensão 1.
+\end{env}
+
+
+%
+
+
+%

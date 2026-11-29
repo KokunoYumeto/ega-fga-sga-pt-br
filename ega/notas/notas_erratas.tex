@@ -1,0 +1,144 @@
+% Notas N074--N075. Sem preâmbulo. A numeração de subseções é integrada pelo editor.
+\subsection{Preliminares I, 2.1.6: uma substituição inaplicável na leitura fornecida da lista 1}
+\label{note:additional-074}
+
+\paragraph{Lugar e testemunhos.}
+O alvo é \EGANoteLink{0.2.1.6}{(0$_{\mathrm I}$,2.1.6)}.
+A entrada correspondente da \EGANoteLink{errata:L1:02}{lista~1}
+manda, no arquivo francês fornecido, substituir
+\[
+ Z_i\cap\complement\Bigl(\bigcup_{j\ne i}Z_j\Bigr)
+ \quad\text{por}\quad
+ \bigcup_{j\ne i}Z_j.
+\]
+São essas as duas expressões completas na instrução do arquivo recebido.
+O corpo francês, nas camadas corrente e diplomática, define
+\[
+ U_i=Z_i\cap\complement\Bigl(\bigcup_{j\ne i}Z_j\Bigr),
+\]
+onde $Z_1,\ldots,Z_n$ são as componentes irredutíveis de $X$, em número finito;
+afirma em seguida que os $U_i$ são abertos, irredutíveis, dois a dois disjuntos,
+e que sua união é densa. O corpo português fornecido conserva essa definição.
+Não houve novo cotejo com uma imagem do impresso histórico; a discrepância
+aqui descrita diz respeito à leitura da lista e à leitura do corpo nos
+arquivos recebidos.
+
+\paragraph{Falha da substituição literal.}
+Tome-se $X=\operatorname{Spec}(k)$, para um corpo $k$.
+Há uma única componente, $Z_1=X$. A expressão que a lista propõe como
+substituta é uma união indexada pelo conjunto vazio, portanto é
+$\varnothing$. Se a usássemos para definir $U_1$, a união dos $U_i$
+seria vazia e não seria densa no espaço não vazio $X$.
+Esse contraexemplo já impede a aplicação literal da instrução.
+Também num espaço discreto com três pontos, cujas componentes são os
+três pontos, as uniões de todas as componentes exceto uma têm duas
+componentes e se intersectam duas a duas, contrariando outras duas
+conclusões do parágrafo.
+
+\paragraph{Leitura correta e verificação.}
+Mantém-se a definição do corpo. Como $X=\bigcup_jZ_j$, vale a identidade
+\[
+ Z_i\cap\complement\Bigl(\bigcup_{j\ne i}Z_j\Bigr)
+ =X\setminus\bigcup_{j\ne i}Z_j.
+\]
+O lado direito é aberto, pois a união retirada é finita e formada por
+fechados. O conjunto é não vazio: se $Z_i$ estivesse contido na união
+finita das outras componentes, sua irredutibilidade implicaria
+$Z_i\subset Z_j$ para algum $j\ne i$, em contradição com a maximalidade
+e a distinção das componentes. Assim $U_i$ é um aberto não vazio de
+$Z_i$, logo é irredutível e denso em $Z_i$. Se $i\ne j$, o conjunto
+$U_i$ não encontra $Z_j$, ao passo que $U_j\subset Z_j$, donde
+$U_i\cap U_j=\varnothing$. Por fim, o fecho de $\bigcup_iU_i$ contém
+cada $Z_i$ e, portanto, é $X$.
+
+\paragraph{Decisão editorial e origem.}
+A instrução da lista é preservada como testemunho textual nas duas
+camadas, mas não é aplicada literalmente ao alvo. Uma nota local
+registra o motivo da decisão. Este achado foi produzido no cotejo
+das erratas desta execução, em 29 de novembro de 2026, e foi reexaminado
+por GPT-6 Astra, OpenAI, ChatGPT Pro mode; o esforço não é exposto.
+A verificação é o contraexemplo e o argumento de topologia acima,
+não a mera concordância da tradução com o francês.
+
+\subsection{Preliminares I, 5.4.3: escolher um gerador no talo na prova da lista 2}
+\label{note:additional-075}
+
+\paragraph{Lugar e leitura fornecida.}
+O adendo $\mathrm{Err}_{\mathrm{III}},2$ da
+\EGANoteLink{errata:L2B:02}{lista~2}
+substitui o final de \EGANoteLink{0.5.4.3}{(0$_{\mathrm I}$,5.4.3)}.
+Seu enunciado afirma que, num espaço localmente anelado $X$, se
+$\mathcal L$ é um $\mathcal O_X$-módulo de tipo finito e existe
+$\mathcal F$ tal que
+\[
+ \mathcal L\otimes_{\mathcal O_X}\mathcal F\simeq\mathcal O_X,
+\]
+então $\mathcal L$ é invertível e
+$\mathcal F\simeq\mathcal L^{-1}$, sem exigir coerência.
+Na demonstração, após escolher geradores locais $s_1,\ldots,s_n$ de
+$\mathcal L$, o arquivo da lista diz que se pode tomar $s=s_1$ com
+$s_x\ne0$ e infere de $\mathcal L_x\simeq\mathcal O_x$ que os demais
+$(s_i)_x$ são múltiplos de $s_x$.
+A tradução da lista conserva essa leitura. Não se atribui essa
+redação ao impresso histórico por um cotejo de imagem que não foi realizado.
+
+\paragraph{Precisão necessária e contraexemplo à inferência.}
+Num anel local, um elemento não nulo de um módulo livre de posto um
+não precisa ser um gerador. Considere-se
+$A=k[t]_{(t)}$, $\mathcal L_x=A$, com o sistema de geradores
+$(s_1)_x=t$, $(s_2)_x=1$. O elemento $t$ é não nulo, mas a equação
+$a t=1$ não tem solução em $A$: sua imagem em $A/(t)=k$ seria $0=1$.
+Portanto, a escolha $s=s_1$ satisfaz a condição escrita na lista e
+não permite a inferência seguinte. Não é um contraexemplo ao enunciado
+de invertibilidade, que permanece válido.
+
+\paragraph{Versão correta.}
+Escolha-se um dos geradores de modo que
+\[
+ s_x\notin\mathfrak m_x\mathcal L_x,
+\]
+onde $\mathfrak m_x$ é o ideal maximal de $\mathcal O_x$.
+Essa condição é equivalente a $s_x$ ser gerador de
+$\mathcal L_x\simeq\mathcal O_x$; a escolha é possível porque
+os $(s_i)_x$ geram o talo.
+
+\paragraph{Verificação completa do argumento reparado.}
+Comecemos pelo fato algébrico utilizado. Se $A$ é local, $M$ é um
+$A$-módulo de tipo finito e $M\otimes_A N\simeq A$, a redução módulo
+$\mathfrak m$ dá
+\[
+ (M/\mathfrak mM)\otimes_{A/\mathfrak m}
+ (N/\mathfrak mN)\simeq A/\mathfrak m.
+\]
+Os dois fatores são espaços vetoriais de dimensão um. Por Nakayama,
+qualquer elemento de $M$ de classe não nula em $M/\mathfrak mM$
+gera $M$. Se $M=Az$, seu anulador anula também $M\otimes_A N\simeq A$,
+logo é zero. Assim $A\to M$, $a\mapsto az$, é um isomorfismo.
+Aplicando isso a todos os talos, obtemos
+$\mathcal L_y\simeq\mathcal O_y$ para todo $y\in X$.
+
+Fixe-se agora $x$. Como $\mathcal L$ é de tipo finito, há um aberto
+$U\ni x$ e um número finito de seções $s_1,\ldots,s_n$ que geram
+$\mathcal L|U$. Escolhido $s$ com a condição corrigida, escreva-se
+$(s_i)_x=a_i s_x$ no talo considerado. Cada $a_i\in\mathcal O_x$ é representado
+por uma seção numa vizinhança de $x$, e a igualdade de germes vale
+como igualdade de seções após reduzir essa vizinhança.
+Como o número de geradores é finito, existe um aberto comum $V\ni x$
+em que todos os $s_i$ são múltiplos de $s$.
+Logo $s$ define uma sobrejeção
+$\mathcal O_X|V\to\mathcal L|V$.
+Em cada $y\in V$, seu alvo é livre de posto um; uma sobrejeção
+de $\mathcal O_y$ para esse módulo corresponde, após trivialização,
+à multiplicação por uma unidade e é, portanto, injetiva.
+O morfismo de feixes é assim um isomorfismo. Isso prova a
+invertibilidade local de $\mathcal L$. Tensorizando o isomorfismo
+$\mathcal L\otimes\mathcal F\simeq\mathcal O_X$ por
+$\mathcal L^{-1}$, obtemos $\mathcal F\simeq\mathcal L^{-1}$.
+
+\paragraph{Decisão editorial e origem.}
+A leitura da lista é mantida; a nota local explicita a escolha de
+um gerador que completa sua demonstração. O achado surgiu no
+cotejo das erratas desta execução, em 29 de novembro de 2026,
+e foi reexaminado por GPT-6 Astra, OpenAI, ChatGPT Pro mode;
+o esforço não é exposto. O registro distingue a inferência insuficiente
+do enunciado correto e fornece a demonstração corrigida.

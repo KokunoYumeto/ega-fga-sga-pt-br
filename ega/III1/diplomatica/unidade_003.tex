@@ -1,0 +1,417 @@
+\section{Conjuntos construtíveis}
+\label{section:0.9-fr}
+
+\subsection{Conjuntos construtíveis}
+\label{subsection:0.9.1-fr}
+
+\begin{definition}[9.1.1]
+\label{0.9.1.1-fr}
+Diz-se que uma aplicação contínua $f:X\to Y$ é quase-compacta se,
+para todo aberto quase-compacto $U$ de $Y$, $f^{-1}(U)$ é quase-compacto. Diz-se
+que um subconjunto $Z$ de um espaço topológico $X$ é retrocompacto
+em $X$ se a injeção canônica $Z\to X$ é quase-compacta, ou seja,
+se, para todo aberto quase-compacto $U$ de $X$, $U\cap Z$ é quase-compacto.
+
+
+\end{definition}
+
+Um subconjunto \emph{fechado} de $X$ é retrocompacto em $X$, mas um subconjunto
+quase-compacto de $X$ não é necessariamente retrocompacto em $X$. Se
+$X$ é quase-compacto, todo subconjunto aberto retrocompacto em $X$ é
+quase-compacto. É claro que toda união \emph{finita} de conjuntos
+retrocompactos em $X$ é retrocompacta em $X$, sendo toda união finita
+de conjuntos quase-compactos quase-compacta. Toda interseção finita
+de abertos retrocompactos em $X$ é um aberto retrocompacto em $X$. Em um
+espaço \emph{localmente noetheriano} $X$, todo conjunto quase-compacto é um
+subespaço noetheriano, e, por conseguinte, \emph{todo subconjunto} de $X$ é
+retrocompacto em $X$.
+
+\begin{definition}[9.1.2]
+\label{0.9.1.2-fr}
+Dado um espaço topológico $X$, diz-se que um subconjunto de $X$ é
+construtível se pertence ao menor conjunto de subconjuntos
+$\mathfrak{F}$ de $X$ que contém todos os subconjuntos abertos retrocompactos de
+$\mathfrak{F}$ e é estável por interseção finita e passagem ao complementar
+\textup{(o que implica que $\mathfrak{F}$ é também} estável por união finita\textup{)}.
+\end{definition}
+
+\begin{proposition}[9.1.3]
+\label{0.9.1.3-fr}
+Para que um subconjunto de $X$ seja construtível, é necessário e suficiente que
+seja união finita de conjuntos da forma $U\cap\complement{V}$, onde $U$ e
+$V$ são abertos retrocompactos em $X$.
+\end{proposition}
+
+É claro que a condição é suficiente. Para ver que ela é
+necessária, consideremos o conjunto $\mathfrak{G}$ das uniões finitas
+de conjuntos da forma $U\cap\complement{V}$, onde $U$ e $V$ são abertos
+retrocompactos em $X$~; basta ver que todo complementar de um
+conjunto de $\mathfrak{G}$ pertence a $\mathfrak{G}$. Seja, portanto,
+$Z=\bigcup_{i\in I}(U_i\cap\complement{V_i})$, onde $I$ é finito, $U_i$ e
+$V_i$ abertos retrocompactos em $X$~; tem-se
+$\complement{Z}=\bigcap_{i\in I}(V_i\cup\complement{U_i})$, logo
+$Z$ é união finita de conjuntos que são interseções de um
+certo número dos $V_i$ e de um certo número de $\complement{U_i}$, portanto
+da forma
+\oldpage[0\textsubscript{III}]{13}
+$V\cap\complement{U}$, onde $U$ é união de um certo número dos $U_i$ e
+$V$ interseção de um certo número dos $V_i$~; mas observou-se acima
+que as uniões e interseções finitas de abertos retrocompactos em
+$X$ são abertos retrocompactos em $X$, donde a conclusão.
+
+\begin{corollary}[9.1.4]
+\label{0.9.1.4-fr}
+Todo subconjunto construtível de $X$ é retrocompacto em $X$.
+\end{corollary}
+
+Basta mostrar que, se $U$ e $V$ são abertos retrocompactos em $X$,
+$U\cap\complement{V}$ é retrocompacto em $X$~; ora, se $W$ é aberto
+quase-compacto em $X$, $W\cap U\cap\complement{V}$ é fechado no espaço
+quase-compacto $W\cap U$, logo é quase-compacto.
+
+Em particular~:
+
+\begin{corollary}[9.1.5]
+\label{0.9.1.5-fr}
+Para que um subconjunto aberto $U$ de $X$ seja construtível, é necessário e
+suficiente que seja retrocompacto em $X$. Para que um subconjunto fechado $F$ de
+$X$ seja construtível, é necessário e suficiente que o aberto $\complement{F}$
+seja retrocompacto.
+\end{corollary}
+
+\begin{env}[9.1.6]
+\label{0.9.1.6-fr}
+Um caso importante é aquele em que todo subconjunto aberto quase-compacto de $X$ é
+retrocompacto, ou seja, em que a interseção de dois subconjuntos abertos
+quase-compactos de $X$ é quase-compacta
+(cf. \hyperref[I.5.5.6-fr]{\textbf{I}, 5.5.6}). Quando o próprio $X$ é
+quase-compacto, isso significa que os subconjuntos abertos retrocompactos em
+$X$ são idênticos aos subconjuntos abertos quase-compactos de $X$, e os
+subconjuntos construtíveis de $X$ às uniões finitas de conjuntos da forma
+$U\cap\complement{V}$, onde $U$ e $V$ são abertos quase-compactos.
+\end{env}
+
+\begin{corollary}[9.1.7]
+\label{0.9.1.7-fr}
+Para que um subconjunto de um espaço noetheriano $X$ seja construtível, é necessário e
+suficiente que seja união finita de subconjuntos localmente fechados de $X$.
+\end{corollary}
+
+\begin{proposition}[9.1.8]
+\label{0.9.1.8-fr}
+Sejam $X$ um espaço topológico, $U$ um subconjunto aberto de $X$.
+\begin{enumerate}
+  \item[\textup{(i)}] Se $T$ é um subconjunto construtível de $X$, $T\cap U$ é um
+    subconjunto construtível de $U$.
+  \item[\textup{(ii)}] Suponhamos ainda $U$ retrocompacto em $X$. Para que um
+    subconjunto $Z$ de $U$ seja construtível em $X$, é necessário e suficiente
+    que seja construtível em $U$.
+\end{enumerate}
+\end{proposition}
+
+\begin{enumerate}
+  \item[(i)] Utilizando (\hyperref[0.9.1.3-fr]{9.1.3}), fica-se reduzido a
+    mostrar que, se $T$ é aberto retrocompacto em $X$, $T\cap U$ é aberto
+    retrocompacto em $U$, ou seja, para todo aberto quase-compacto
+    $W\subset U$, $T\cap U\cap W=T\cap W$ é quase-compacto, o que resulta
+    imediatamente da hipótese.
+  \item[(ii)] Sendo a condição necessária em virtude de (i), resta
+    demonstrar que ela é suficiente. Levando em conta
+    (\hyperref[0.9.1.3-fr]{9.1.3}), basta considerar o caso em que $Z$ é
+    aberto retrocompacto \emph{em $U$}, pois disso resulta então que
+    $U\setmin Z$ é construtível em $X$, e, se $Z$, $Z'$ são dois
+    abertos retrocompactos \emph{em $U$},
+    $Z\cap(U\setmin Z')$ é de fato construtível em $X$. Ora, se $W$ é
+    aberto quase-compacto em $X$ e $Z$ aberto retrocompacto em $U$, tem-se
+    $Z\cap W=Z\cap(W\cap U)$ e, por hipótese, $W\cap U$ é aberto
+    quase-compacto em $U$~; logo $W\cap Z$ é de fato quase-compacto, e, por
+    conseguinte, $Z$ é aberto retrocompacto em $X$, e \emph{a fortiori}
+    construtível em $X$.
+\end{enumerate}
+
+\begin{corollary}[9.1.9]
+\label{0.9.1.9-fr}
+Sejam $X$ um espaço topológico, $(U_i)_{i\in I}$ uma cobertura finita de
+$X$ formada por conjuntos abertos retrocompactos em $X$. Para que um subconjunto $Z$
+de $X$ seja construtível em $X$, é necessário e suficiente que, para todo
+$i\in I$, $Z\cap U_i$ seja construtível em $U_i$.
+\end{corollary}
+
+\begin{env}[9.1.10]
+\label{0.9.1.10-fr}
+Suponhamos, em particular, que $X$ seja quase-compacto e que todo ponto
+\oldpage[0\textsubscript{III}]{14}
+de $X$ admita um sistema fundamental de vizinhanças abertas retrocompactas
+em $X$ (e \emph{a fortiori} quase-compactas)~; então a condição para um
+subconjunto $Z$ de $X$ ser construtível em $X$ é de natureza \emph{local},
+ou seja, é necessário e suficiente que, para todo $x\in X$, exista uma
+vizinhança aberta $V$ de $x$ tal que $V\cap Z$ seja construtível em $V$. Com
+efeito, se essa condição é satisfeita, existe, para todo $x\in X$, uma
+vizinhança aberta $V$ de $x$ \emph{retrocompacta em $X$} e tal que
+$V\cap Z$ seja construtível em $V$, em virtude da hipótese sobre $X$ e de
+(\hyperref[0.9.1.8-fr]{9.1.8, (i)})~; basta então cobrir $X$ por um
+número finito dessas vizinhanças e aplicar
+(\hyperref[0.9.1.9-fr]{9.1.9}).
+\end{env}
+
+\begin{definition}[9.1.11]
+\label{0.9.1.11-fr}
+Seja $X$ um espaço topológico. Diz-se que um subconjunto $T$ de $X$ é
+localmente construtível em $X$ se, para todo $x\in X$, existe
+uma vizinhança aberta $V$ de $x$ tal que $T\cap V$ seja construtível em $V$.
+\end{definition}
+
+Resulta imediatamente de (\hyperref[0.9.1.8-fr]{9.1.8, (i)}) que, se $V$ é
+tal que $V\cap T$ seja construtível em $V$, então, para todo aberto
+$W\subset V$, $W\cap T$ é construtível em $W$. Se $T$ é localmente
+construtível em $X$, então, para todo aberto $U$ de $X$, $T\cap U$ é
+localmente construtível em $U$, como resulta da observação
+precedente. Essa mesma observação mostra que o conjunto dos subconjuntos localmente
+construtíveis em $X$ é estável por união finita e interseção finita~;
+é claro, por outro lado, que ele é também estável por passagem aos
+complementares.
+
+\begin{proposition}[9.1.12]
+\label{0.9.1.12-fr}
+Seja $X$ um espaço topológico. Todo conjunto construtível em $X$ é
+localmente construtível em $X$. A recíproca é verdadeira se $X$ é
+quase-compacto e se sua topologia admite uma base formada por conjuntos
+retrocompactos em $X$.
+\end{proposition}
+
+A primeira afirmação resulta da definição
+(\hyperref[0.9.1.11-fr]{9.1.11}) e a segunda de
+(\hyperref[0.9.1.10-fr]{9.1.10}).
+
+\begin{corollary}[9.1.13]
+\label{0.9.1.13-fr}
+Seja $X$ um espaço topológico cuja topologia admite uma base formada
+por conjuntos retrocompactos em $X$. Então todo subconjunto $T$ localmente
+construtível em $X$ é retrocompacto em $X$.
+\end{corollary}
+
+Com efeito, seja $U$ um conjunto aberto quase-compacto em $X$~; $T\cap U$ é
+localmente construtível em $U$, logo construtível em $U$ em virtude de
+(\hyperref[0.9.1.12-fr]{9.1.12}), e, por conseguinte, quase-compacto em virtude de
+(\hyperref[0.9.1.4-fr]{9.1.4}).
+
+\subsection{Conjuntos construtíveis nos espaços noetherianos}
+\label{subsection:0.9.2-fr}
+
+\begin{env}[9.2.1]
+\label{0.9.2.1-fr}
+Viu-se (\hyperref[0.9.1.7-fr]{9.1.7}) que, em um espaço noetheriano $X$, os
+subconjuntos construtíveis em $X$ são as \emph{uniões finitas de subconjuntos
+localmente fechados} de $X$.
+
+A imagem inversa de um conjunto construtível em $X$ por uma aplicação
+contínua de um espaço noetheriano $X'$ em $X$ é construtível em $X'$.
+Se $Y$ é um subconjunto construtível de um espaço noetheriano $X$, os subconjuntos
+de $Y$ que são construtíveis enquanto subespaços de $Y$ são
+idênticos aos que são construtíveis enquanto subespaços de $X$.
+\end{env}
+
+\begin{proposition}[9.2.2]
+\label{0.9.2.2-fr}
+Sejam $X$ um espaço irredutível noetheriano, $E$ um subconjunto construtível de
+$X$. Para que $E$ seja denso em toda parte em $X$, é necessário e suficiente que $E$
+contenha um subconjunto aberto não vazio de $X$.
+\end{proposition}
+
+\oldpage[0\textsubscript{III}]{15}
+A condição é evidentemente suficiente, sendo todo conjunto aberto não vazio
+denso em $X$. Reciprocamente, seja
+$E=\bigcup_{\boldsymbol{i}=\mathbf{1}}^n(U_i\cap F_{\boldsymbol{i}})$ um subconjunto construtível de $X$, os $U_i$
+sendo abertos não vazios e os $F_i$ fechados em $X$~; tem-se, portanto,
+$\overline{E}\subset\bigcup_i F_i$. Por conseguinte, se $\overline{E}=X$, $X$ é
+igual a um dos $F_i$, logo $E\supset U_i$, o que conclui a demonstração.
+
+Quando $X$ admite um ponto genérico $x$
+(\hyperref[0.2.1.2-fr]{$\mathbf{0}_{\mathrm I}$, 2.1.2}), a condição de
+(\hyperref[0.9.2.2-fr]{9.2.2}) equivale à relação $x\in E$.
+
+\begin{proposition}[9.2.3]
+\label{0.9.2.3-fr}
+Seja $X$ um espaço noetheriano. Para que um subconjunto $E$ de $X$ seja
+construtível, é necessário e suficiente que, para todo subconjunto fechado
+irredutível $Y$ de $X$, $E\cap Y$ seja raro em $Y$ ou contenha um subconjunto
+aberto não vazio de $Y$.
+\end{proposition}
+
+A necessidade da condição provém de que $E\cap Y$ deve ser um
+subconjunto construtível de $Y$ e de (\hyperref[0.9.2.2-fr]{9.2.2}), pois um
+subconjunto não denso de $Y$ é necessariamente raro no espaço irredutível
+$Y$ (\hyperref[0.2.1.1-fr]{$\mathbf{0}_{\mathrm I}$, 2.1.1}). Para provar que a
+condição é suficiente, apliquemos o princípio de indução noetheriana
+(\hyperref[0.2.2.2-fr]{$\mathbf{0}_{\mathrm I}$, 2.2.2}) ao conjunto
+$\mathfrak{F}$ dos subconjuntos fechados $Y$ de $X$ tais que $Y\cap E$ seja
+construtível (em relação a $Y$ ou em relação a $X$, o que dá no
+mesmo)~: pode-se, portanto, supor que, para todo subconjunto fechado $Y\ne X$ de $X$,
+$E\cap Y$ é construtível. Suponhamos primeiro que $X$ não seja
+irredutível, e sejam $X_i$ ($1\leq i\leq m$) suas componentes
+irredutíveis, necessariamente em número finito
+(\hyperref[0.2.2.5-fr]{$\mathbf{0}_{\mathrm I}$, 2.2.5})~; por hipótese, os
+$E\cap X_i$ são construtíveis, logo também sua união $E$. Suponhamos
+em seguida que $X$ seja irredutível~; então, por hipótese, ou $E$ é
+raro, logo $\overline{E}\ne X$ e $E=E\cap\overline{E}$ é construtível~;
+ou $E$ contém um aberto não vazio $U$ de $E$, logo é união de $U$
+e de $E\cap(X\setmin U)$~; mas $X\setmin U$ é um conjunto fechado
+distinto de $X$, logo $E\cap(X\setmin U)$ é construtível~; o próprio $E$
+é, por conseguinte, construtível, o que conclui a demonstração.
+
+\begin{corollary}[9.2.4]
+\label{0.9.2.4-fr}
+Sejam $X$ um espaço noetheriano, $(E_\alpha)$ uma família filtrante
+crescente de subconjuntos construtíveis de $X$, tal que~:
+\begin{enumerate}
+  \item[$1^\circ$] $X$ é união da família $(E_\alpha)$.
+  \item[$2^\circ$] Todo subconjunto fechado irredutível de $X$ está contido no
+    fecho de um dos $E_\alpha$.
+\end{enumerate}
+Então existe um índice $\alpha$ tal que $X=E_\alpha$.
+
+Quando todo subconjunto fechado irredutível de $X$ admite um ponto genérico,
+a hipótese $2^\circ$ pode ser suprimida.
+\end{corollary}
+
+Apliquemos o princípio de indução noetheriana
+(\hyperref[0.2.2.2-fr]{$\mathbf{0}_{\mathrm I}$, 2.2.2}) ao conjunto
+$\mathfrak{M}$ dos subconjuntos fechados de $X$ contidos em pelo menos um dos $E_\alpha$~;
+pode-se, portanto, supor que todo subconjunto fechado $Y\ne X$ de $X$ esteja
+contido em um dos $E_\alpha$. A proposição é evidente se $X$ não é
+irredutível, pois cada uma das componentes irredutíveis $X_i$ de $X$
+($1\leq i\leq m$) está contida em um $E_{\alpha_i}$, e existe um
+$E_\alpha$ que contém todos os $E_{\alpha_i}$. Suponhamos, portanto, $X$
+irredutível. Por hipótese, existe $\beta$ tal que
+$X=\overline{E}_\beta$, logo (\hyperref[0.9.2.2-fr]{9.2.2}) $E_\beta$
+contém um aberto não vazio $U$ de $X$. Mas então o conjunto fechado
+$X\setmin U$ está contido em um $E_\gamma$, e basta tomar
+$E_\alpha$ que contenha $E_\beta$ e $E_\gamma$. Quando todo subconjunto fechado
+irredutível $Y$ de $X$
+\oldpage[0\textsubscript{III}]{16}
+admite um ponto genérico $y$, existe $\alpha$ tal que $y\in E_\alpha$,
+logo $Y=\overline{\{y\}}\subset\overline{E}_\alpha$, e a condição
+$2^\circ$ é consequência de $1^\circ$.
+
+\begin{proposition}[9.2.5]
+\label{0.9.2.5-fr}
+Sejam $X$ um espaço noetheriano, $x$ um ponto de $X$, $E$ um subconjunto
+construtível de $X$. Para que $E$ seja uma vizinhança de $x$, é necessário e
+suficiente que, para todo subconjunto fechado irredutível $Y$ de $X$ que contém $x$,
+$E\cap Y$ seja denso em $Y$ (se existe um ponto genérico $y$ de $Y$,
+isso significa também \textup{(\hyperref[0.9.2.2-fr]{9.2.2})} que $y\in E$).
+\end{proposition}
+
+A condição é evidentemente necessária~; provemos que ela é suficiente.
+Aplicando o princípio de indução noetheriana ao conjunto $\mathfrak{M}$
+dos subconjuntos fechados $Y$ de $X$ que contêm $x$ e tais que $E\cap Y$ seja uma
+vizinhança de $x$ em $Y$, pode-se supor que todo subconjunto fechado $Y\ne X$
+de $X$ que contém $x$ pertença a $\mathfrak{M}$. Se $X$ não é
+irredutível, cada uma das componentes irredutíveis $X_i$ de $X$ que contêm
+$x$ é distinta de $X$, logo $E\cap X_i$ é uma vizinhança de $x$ em
+relação a $X_i$~; por conseguinte, $E$ é uma vizinhança de $x$ na união das
+componentes irredutíveis de $X$ que contêm $x$, e, como essa união é uma
+vizinhança de $x$ em $X$, o mesmo ocorre com $E$. Se $X$ é
+irredutível, $E$ é denso em $X$ por hipótese, logo contém um subconjunto
+aberto não vazio $U$ de $X$ (\hyperref[0.9.2.2-fr]{9.2.2})~; a proposição
+é então evidente se $x\in U$~; caso contrário, $x$ é, por hipótese, interior a
+$E\cap(X\setmin U)$ em relação a $X\setmin U$, logo o fecho em
+$X$ de $X\setmin E$ não contém $x$, e o complementar desse
+fecho é uma vizinhança de $x$ contida em $E$, o que conclui a
+demonstração.
+
+\begin{corollary}[9.2.6]
+\label{0.9.2.6-fr}
+Sejam $X$ um espaço noetheriano, $E$ um subconjunto de $X$. Para que $E$ seja um
+conjunto aberto em $X$, é necessário e suficiente que, para todo subconjunto fechado
+irredutível $Y$ de $X$ que encontra $E$, $E\cap Y$ contenha um subconjunto
+aberto não vazio de $Y$.
+\end{corollary}
+
+A condição é evidentemente necessária~; reciprocamente, se ela é satisfeita,
+implica que $E$ é construtível em virtude de
+(\hyperref[0.9.2.3-fr]{9.2.3}). Além disso,
+(\hyperref[0.9.2.5-fr]{9.2.5}) mostra que $E$ é então vizinhança de cada um
+de seus pontos, donde a conclusão.
+
+\subsection{Funções construtíveis}
+\label{subsection:0.9.3-fr}
+
+\begin{definition}[9.3.1]
+\label{0.9.3.1-fr}
+Seja $h$ uma aplicação de um espaço topológico $X$ em um conjunto $T$.
+Diz-se que $h$ é construtível se $h^{-1}(t)$ é construtível para
+todo $t\in T$, e vazio salvo para um número finito de valores de $t$~; para
+todo subconjunto $S$ de $T$, $h^{-1}(S)$ é então construtível. Diz-se que $h$
+é localmente construtível se todo $x\in X$ possui uma vizinhança
+aberta $V$ tal que $h|V$ seja construtível.
+\end{definition}
+
+Toda função construtível é localmente construtível~; a recíproca
+é verdadeira quando $X$ é quase-compacto e admite uma base formada por conjuntos
+abertos retrocompactos em $X$ (em particular quando $X$ é noetheriano).
+
+\begin{proposition}[9.3.2]
+\label{0.9.3.2-fr}
+Seja $h$ uma aplicação de um espaço noetheriano $X$ em um conjunto $T$.
+Para que $h$ seja construtível, é necessário e suficiente que, para todo subconjunto
+fechado irredutível $Y$ de $X$, exista um subconjunto não vazio $U$ de $Y$,
+aberto em relação a $Y$, e no qual $h$ seja constante.
+\end{proposition}
+
+A condição é necessária~: com efeito, por hipótese, $h$ só toma em $Y$
+um número finito de valores $t_i$, e cada um dos conjuntos
+$h^{-1}(t_i)\cap Y$ é construtível em $Y$
+(\hyperref[0.9.2.1-fr]{9.2.1})~; como não podem ser todos subconjuntos
+raros do espaço $Y$, pelo menos um deles contém um conjunto aberto não vazio
+(\hyperref[0.9.2.3-fr]{9.2.3}).
+
+\oldpage[0\textsubscript{III}]{17}
+Para ver que a condição é suficiente, apliquemos o princípio de
+indução noetheriana ao conjunto $\mathfrak{M}$ dos subconjuntos fechados $Y$
+de $X$ tais que a restrição $h|Y$ seja construtível~; pode-se, portanto,
+supor que, para todo subconjunto fechado $Y\ne X$ de $X$, $h|Y$ é
+construtível. Se $X$ não é irredutível, a restrição de $h$ a
+cada uma das componentes irredutíveis $X_i$ de $X$ (em número finito) é, portanto,
+construtível, e resulta então imediatamente da definição
+(\hyperref[0.9.3.1-fr]{9.3.1}) que $h$ é construtível. Se $X$ é
+irredutível, existe, por hipótese, um subconjunto aberto não vazio $U$ de $X$
+no qual $h$ é constante~; por outro lado, a restrição de $h$ a
+$X\setmin U$ é construtível por hipótese, e disso resulta imediatamente
+que $h$ é construtível.
+
+\begin{corollary}[9.3.3]
+\label{0.9.3.3-fr}
+Seja $X$ um espaço noetheriano no qual todo subconjunto fechado irredutível
+admite um ponto genérico. Se $h$ é uma aplicação de $X$ em um conjunto
+$T$ tal que, para todo $t\in T$, $h^{-1}(t)$ seja construtível, então $h$
+é construtível.
+\end{corollary}
+
+Com efeito, se $Y$ é um subconjunto fechado irredutível de $X$ e $y$ seu ponto
+genérico, $Y\cap h^{-1}(h(y))$ é construtível e contém $y$, logo
+(\hyperref[0.9.2.2-fr]{9.2.2}) esse conjunto contém um subconjunto aberto não
+vazio de $Y$, e basta aplicar (\hyperref[0.9.3.2-fr]{9.3.2}).
+
+\begin{proposition}[9.3.4]
+\label{0.9.3.4-fr}
+Sejam $X$ um espaço noetheriano no qual todo subconjunto fechado irredutível
+admite um ponto genérico, $h$ uma aplicação construtível de $X$ em um
+conjunto ordenado. Para que $h$ seja semicontínua superiormente em $X$,
+é necessário e suficiente que, para todo $x\in X$ e toda generalização
+\textup{(\hyperref[0.2.1.2-fr]{$\mathbf{0}_{\mathrm I}$, 2.1.2})} $x'$ de $x$, se tenha
+$h(x')\leq h(x)$.
+\end{proposition}
+
+A função $h$ só toma um número finito de valores~; dizer que ela é
+semicontínua superiormente significa, portanto, que, para todo $x\in X$,
+o conjunto $E$ dos $y\in X$ tais que $h(y)\leq h(x)$ é uma vizinhança de $x$.
+Por hipótese, $E$ é um subconjunto construtível de $X$~; por outro lado, dizer
+que um subconjunto fechado irredutível $Y$ de $X$ contém $x$ significa que seu
+ponto genérico $y$ é uma generalização de $x$~; a conclusão resulta
+então de (\hyperref[0.9.2.5-fr]{9.2.5}).
+
+
+%
+
+%

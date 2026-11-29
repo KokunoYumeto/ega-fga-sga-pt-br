@@ -1,0 +1,1103 @@
+\section{Anéis regulares}
+\label{section:0.17-fr}
+
+\subsection{Definição dos anéis regulares.}
+\label{subsection:0.17.1-fr}
+
+\begin{proposition}[17.1.1]
+\label{0.17.1.1-fr}
+Sejam $A$ um anel local noetheriano de dimensão $n$, $\mathfrak{m}$ o seu
+ideal maximal e $k=A/\mathfrak{m}$ o seu corpo residual. As condições seguintes
+são equivalentes~:
+\begin{enumerate}
+  \item[\rm a)] O homomorfismo canônico sobrejetivo de $k$-módulos graduados
+  \textup{(\EGALink{0.15.1.1.1}{15.1.1.1})}
+  \[
+    \varphi:\mathbf{S}^\bullet_k(\mathfrak{m}/\mathfrak{m}^2)
+    \longrightarrow\operatorname{gr}^\bullet_{\mathfrak{m}}(A)
+  \]
+  (em que o segundo membro é o $k$-módulo graduado associado a $A$ munido da
+  filtração $\mathfrak{m}$-pré-ádica) é bijetivo.
+  \item[\rm b)] Tem-se
+  $\operatorname{rg}_k(\mathfrak{m}/\mathfrak{m}^2)=n$.
+  \item[\rm c)] O ideal $\mathfrak{m}$ admite um sistema de geradores de $n$
+  elementos.
+  \item[\rm d)] O ideal $\mathfrak{m}$ admite um sistema de geradores que é
+  uma sequência $A$-regular.
+\end{enumerate}
+\end{proposition}
+
+
+\begin{proof}
+Em virtude do lema de Nakayama,
+$\operatorname{rg}_k(\mathfrak{m}/\mathfrak{m}^2)$ é o menor número de
+elementos de um sistema de geradores de $\mathfrak{m}$; portanto, \emph{b)} e \emph{c)} são
+equivalentes. Por outro lado, se $(x_i)_{1\leq i\leq r}$ é um sistema de
+geradores de $\mathfrak{m}$ cujas classes $\overline{x}_i$ módulo
+$\mathfrak{m}^2$ formam uma base do $k$-espaço vetorial
+$\mathfrak{m}/\mathfrak{m}^2$, $\mathbf{S}^\bullet(\mathfrak{m}/\mathfrak{m}^2)$
+é isomorfa ao anel de
+\oldpage[0\textsubscript{IV-1}]{40}
+polinômios $k[\mathrm{T}_1,\ldots,\mathrm{T}_r]$~; levando em conta que todo
+$A$-módulo de tipo finito é separado para a filtração
+$\mathfrak{m}$-pré-ádica ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.5}{7.3.5}), resulta de (\EGALink{0.15.1.9}{15.1.9}) que as
+condições \emph{a)} e \emph{d)} são equivalentes~; além disso, como toda sequência $A$-regular
+de elementos de $\mathfrak{m}$ tem no máximo $n$ elementos (\EGALink{0.16.4.1}{16.4.1}), vê-se que
+\emph{d)} implica \emph{c)}. Resta provar que \emph{c)} implica \emph{a)}.
+Ponhamos, para abreviar,
+$\mathrm{S}=\mathbf{S}^\bullet(\mathfrak{m}/\mathfrak{m}^2)
+=k[\mathrm{T}_1,\ldots,\mathrm{T}_n]$,
+$\mathrm{G}=\operatorname{gr}^\bullet_{\mathfrak{m}}(A)$, e consideremos a sequência
+exata
+$0\longrightarrow\mathfrak{J}\longrightarrow\mathrm{S}
+\xrightarrow{\varphi}\mathrm{G}\longrightarrow0$, em que o núcleo
+$\mathfrak{J}$ de $\varphi$ é, portanto, um ideal graduado de $\mathrm{S}$. Para
+todo inteiro $s>0$, tem-se
+\begin{equation}
+\label{0.17.1.1.1-fr}
+\tag{17.1.1.1}
+  \binom{s+n\setmin 1}{n\setmin 1}
+  =\operatorname{long}(\mathrm{S}_s)
+  =\operatorname{long}(\mathrm{G}_s)
+  +\operatorname{long}(\mathfrak{J}_s).
+\end{equation}
+
+Suponhamos $\mathfrak{J}\neq0$, de modo que existe um elemento homogêneo
+$u\in\mathfrak{J}$ de grau $h>0$~; $\mathfrak{J}_s$ contém
+$u\mathrm{S}_{s-h}$ para $s\geq h$, e, como $u\neq0$ e $\mathrm{S}$ é um
+anel íntegro, $u\mathrm{S}_{s-h}$ é isomorfo a $\mathrm{S}_{s-h}$
+como $k$-espaço vetorial~; ter-se-ia, portanto,
+$\operatorname{long}(\mathfrak{J}_s)\geq
+\operatorname{long}(\mathrm{S}_{s-h})=\binom{s\setmin h+n\setmin 1}{n\setmin 1}$, donde, para
+$s\geq h$,
+\begin{equation}
+\label{0.17.1.1.2-fr}
+\tag{17.1.1.2}
+  \operatorname{long}(\mathrm{G}_s)
+  \leq\binom{s+n\setmin 1}{n\setmin 1}\setmin\binom{s\setmin h+n\setmin 1}{n\setmin 1}.
+\end{equation}
+Ora, o segundo membro de (\EGALink{0.17.1.1.2}{17.1.1.2}) é um polinômio em $s$ de grau
+$\leq n\setmin 2$~; mas tem-se
+$\mathrm{G}_s=\mathfrak{m}^s/\mathfrak{m}^{s+1}$, e, para $s$ suficientemente grande,
+$\operatorname{long}(\mathrm{G}_s)$ é um polinômio em $s$ de grau exatamente
+igual a $n\setmin 1$ cujo coeficiente dominante é $>0$ (\EGALink{0.16.2.1}{16.2.1}), o que contradiz
+a desigualdade (\EGALink{0.17.1.1.2}{17.1.1.2}). C.Q.D.
+\end{proof}
+
+\begin{definition}[17.1.2]
+\label{0.17.1.2-fr}
+Diz-se que um anel local noetheriano que satisfaz as condições equivalentes de
+\textup{(\EGALink{0.17.1.1}{17.1.1})} é regular.
+\end{definition}
+
+\begin{corollary}[17.1.3]
+\label{0.17.1.3-fr}
+Um anel local regular é um anel íntegro, é integralmente fechado e é
+um anel Cohen-Macaulay.
+\end{corollary}
+
+\begin{proof}
+A última afirmação resulta de (\EGALink{0.17.1.1}{17.1.1}, \emph{d)})~; por outro lado, se $A$ é regular,
+$\operatorname{gr}^\bullet_{\mathfrak{m}}(A)$ é um anel íntegro e é
+completamente integralmente fechado, pois é isomorfo a
+$k[\mathrm{T}_1,\ldots,\mathrm{T}_n]$~; conclui-se que $A$ também possui essas
+duas propriedades (Bourbaki, \emph{Alg.~comm.}, cap.~III, \S~2, n\textsuperscript{o}~3, cor. da
+prop.~1 e cap.~V, \S~1, n\textsuperscript{o}~5, prop.~15).
+\end{proof}
+
+\begin{examples}[17.1.4]
+\label{0.17.1.4-fr}
+\begin{enumerate}
+  \item[\rm (i)] Um anel local regular de \emph{dimensão} $0$, sendo um
+  anel íntegro por (\EGALink{0.17.1.3}{17.1.3}), é necessariamente um \emph{corpo}, e
+  reciprocamente.
+  \item[\rm (ii)] Para que um anel local noetheriano de \emph{dimensão} $1$
+  seja regular, é necessário e suficiente que seja um \emph{anel de valoração
+  discreta}~: com efeito, dizer que um anel local noetheriano de dimensão $1$ é
+  regular significa que seu ideal maximal é \emph{principal}, e a conclusão
+  resulta de Bourbaki, \emph{Alg.~comm.}, cap.~VI, \S~3, n\textsuperscript{o}~6, prop.~9.
+  \item[\rm (iii)] Seja $k$ um corpo~; o anel de séries formais
+  $A=k[[\mathrm{T}_1,\ldots,\mathrm{T}_n]]$ é um \emph{anel regular de
+  dimensão $n$}~; com efeito, é claro que os $\mathrm{T}_i$
+  $(1\leq i\leq n)$ geram o ideal maximal $\mathfrak{m}$ de $A$ e formam uma
+  sequência $A$-regular, pois
+  $A/(\mathrm{T}_1A+\ldots+\mathrm{T}_iA)$ é isomorfo a
+  $k[[\mathrm{T}_{i+1},\ldots,\mathrm{T}_n]]$.
+\end{enumerate}
+\end{examples}
+
+\begin{proposition}[17.1.5]
+\label{0.17.1.5-fr}
+Para que um anel local noetheriano $A$ seja regular, é necessário e suficiente
+que seu completamento $\widehat{A}$ o seja.
+\end{proposition}
+
+\begin{proof}
+\oldpage[0\textsubscript{IV-1}]{41}
+Com efeito, o ideal maximal de $\widehat{A}$ é $\mathfrak{m}\widehat{A}$ e
+sabe-se que $\mathfrak{m}^h/\mathfrak{m}^{h+1}$ e
+$(\mathfrak{m}\widehat{A})^h/(\mathfrak{m}\widehat{A})^{h+1}$ são
+$k$-espaços vetoriais isomorfos~; a condição \emph{a)} de (\EGALink{0.17.1.1}{17.1.1}) é, portanto, a
+mesma para $A$ e $\widehat{A}$.
+\end{proof}
+
+\begin{definition}[17.1.6]
+\label{0.17.1.6-fr}
+Dado um anel local noetheriano $A$, com ideal maximal $\mathfrak{m}$, chama-se
+sistema regular de parâmetros de $A$ um sistema de parâmetros
+para $A$ \textup{(\EGALink{0.16.3.5}{16.3.5})} que gera $\mathfrak{m}$.
+\end{definition}
+
+A existência de tal sistema equivale ao fato de $A$ ser \emph{regular} (\EGALink{0.17.1.1}{17.1.1})~;
+se $(x_i)_{1\leq i\leq n}$ é um sistema regular de parâmetros, trata-se de um
+sistema minimal de geradores de $\mathfrak{m}$, cujas classes módulo
+$\mathfrak{m}^2$ formam uma base de $\mathfrak{m}/\mathfrak{m}^2$ sobre $k$~;
+em virtude de (\EGALink{0.17.1.1}{17.1.1}, \emph{a)}) e de (\EGALink{0.15.1.9}{15.1.9}), $(x_i)$ é uma sequência $A$-\emph{regular}
+maximal (daí a terminologia).
+
+Convém observar, contudo, que, em um anel regular, um sistema de
+parâmetros para $A$ que seja também uma sequência $A$-regular \emph{não é
+necessariamente} um sistema regular de parâmetros, como mostra o exemplo
+das potências $k$-ésimas de um sistema regular de parâmetros (\EGALink{0.15.1.20}{15.1.20}).
+
+\begin{proposition}[17.1.7]
+\label{0.17.1.7-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak{m}$ o seu ideal maximal,
+$k=A/\mathfrak{m}$ o seu corpo residual, $(x_i)_{1\leq i\leq r}$ uma sequência
+de elementos de $\mathfrak{m}$, $\mathfrak{J}$ o ideal
+$x_1A+\ldots+x_rA$. As condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\rm a)] $A$ é regular e os $x_i$ fazem parte de um sistema
+  regular de parâmetros de $A$.
+  \item[\rm a')] $A$ é regular e as classes $\overline{x}_i$ dos $x_i$
+  \textup{módulo} $\mathfrak{m}^2$ são linearmente independentes sobre $k$.
+  \item[\rm b)] Os $x_i$ fazem parte de um sistema de parâmetros para $A$ e
+  $A/\mathfrak{J}$ é um anel regular.
+\end{enumerate}
+Além disso, quando essas condições são satisfeitas, $\mathfrak{J}$ é um ideal
+primo.
+\end{proposition}
+
+\begin{proof}
+A última afirmação decorre trivialmente do fato de que $A/\mathfrak{J}$,
+sendo regular, é um anel íntegro (\EGALink{0.17.1.3}{17.1.3}). Ponhamos $n=\dim(A)$. A
+equivalência de \emph{a)} e \emph{a')} é imediata~; com efeito, as classes módulo
+$\mathfrak{m}^2$ dos elementos de um sistema regular de parâmetros formam uma
+base de $\mathfrak{m}/\mathfrak{m}^2$ sobre $k$ e, reciprocamente, se os
+$\overline{x}_i$ $(1\leq i\leq r)$ são linearmente independentes sobre $k$,
+podem-se encontrar $n-r$ elementos $x_i\in\mathfrak{m}$
+$(r+1\leq i\leq n)$ tais que os $\overline{x}_i$ $(1\leq i\leq n)$ formem uma
+base de $\mathfrak{m}/\mathfrak{m}^2$; por conseguinte,
+$(x_i)_{1\leq i\leq n}$ é um sistema regular de parâmetros. Para ver que \emph{a)}
+implica \emph{b)}, observemos que, como os $x_i$ fazem parte de um sistema de
+parâmetros de $A$, tem-se $\dim(A/\mathfrak{J})=n-r$ (\EGALink{0.16.3.6}{16.3.6})~; seja
+$\mathfrak{n}=\mathfrak{m}/\mathfrak{J}$ o ideal maximal de
+$A/\mathfrak{J}$. Tem-se uma sequência exata
+\begin{equation}
+\label{0.17.1.7.1-fr}
+\tag{17.1.7.1}
+  0\longrightarrow(\mathfrak{m}^2+\mathfrak{J})/\mathfrak{m}^2
+  \longrightarrow\mathfrak{m}/\mathfrak{m}^2
+  \longrightarrow\mathfrak{n}/\mathfrak{n}^2\longrightarrow0
+\end{equation}
+pois $\mathfrak{n}^2=(\mathfrak{m}^2+\mathfrak{J})/\mathfrak{J}$~; a hipótese
+\emph{a)} implica que
+$\operatorname{rg}_k((\mathfrak{m}^2+\mathfrak{J})/\mathfrak{m}^2)=r$, logo
+$\operatorname{rg}_k(\mathfrak{n}/\mathfrak{n}^2)=n-r
+=\dim(A/\mathfrak{J})$, o que prova \emph{b)} em virtude de (\EGALink{0.17.1.1}{17.1.1}, \emph{b)}).
+
+Reciprocamente, para provar que \emph{b)} implica \emph{a)}, observemos que o fato de os
+$x_i$ fazerem parte de um sistema de parâmetros implica que
+$\dim(A/\mathfrak{J})=n-r$ (\EGALink{0.16.3.6}{16.3.6})~; a hipótese de que $A/\mathfrak{J}$ é
+regular implica, por outro lado,
+$\operatorname{rg}_k(\mathfrak{n}/\mathfrak{n}^2)=n-r$ (\EGALink{0.17.1.1}{17.1.1})~; além disso,
+tem-se evidentemente
+$\operatorname{rg}_k((\mathfrak{m}^2+\mathfrak{J})/\mathfrak{m}^2)\leq r$,
+logo, de (\EGALink{0.17.1.7.1}{17.1.7.1}), obtém-se
+$\operatorname{rg}_k(\mathfrak{m}/\mathfrak{m}^2)\leq r+(n-r)=n$~; portanto,
+$A$ é regular em virtude de (\EGALink{0.16.2.6}{16.2.6}) e (\EGALink{0.17.1.1}{17.1.1}). Além disso, a relação
+$\operatorname{rg}_k(\mathfrak{m}/\mathfrak{m}^2)=n$ implica então
+$\operatorname{rg}_k((\mathfrak{m}^2+\mathfrak{J})/\mathfrak{m}^2)=r$ e, por
+conseguinte, os $\overline{x}_i$ são linearmente independentes sobre $k$. C.Q.D.
+\end{proof}
+
+\oldpage[0\textsubscript{IV-1}]{42}
+
+\begin{corollary}[17.1.8]
+\label{0.17.1.8-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak{m}$ o seu ideal maximal, $t$ um
+elemento de $\mathfrak{m}$. As condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\rm a)] $A/tA$ é regular e $t$ não é divisor de zero em $A$.
+  \item[\rm b)] $A$ é regular e $t\notin\mathfrak{m}^2$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+É o caso particular $r=1$ de (\EGALink{0.17.1.7}{17.1.7}) (levando em conta que um elemento de
+$\mathfrak{m}$ que não é divisor de $0$ faz parte de um sistema de parâmetros
+(\EGALink{0.16.4.1}{16.4.1})).
+\end{proof}
+
+\begin{corollary}[17.1.9]
+\label{0.17.1.9-fr}
+Sejam $A$ um anel local regular, $\mathfrak{m}$ o seu ideal maximal,
+$\mathfrak{J}$ um ideal de $A$ contido em $\mathfrak{m}$. As condições
+seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\rm a)] O anel $A/\mathfrak{J}$ é regular.
+  \item[\rm b)] $\mathfrak{J}$ é gerado por uma sequência
+  $(x_i)_{1\leq i\leq r}$ que faz parte de um sistema regular de parâmetros
+  de $A$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Já se viu (\EGALink{0.17.1.7}{17.1.7}) que \emph{b)} implica \emph{a)}. Reciprocamente, suponhamos que
+$A/\mathfrak{J}$ seja regular (o que implica que $\mathfrak{J}$ é primo) e sejam
+$n=\dim(A)$, $n-r=\dim(A/\mathfrak{J})$~; com as notações de (\EGALink{0.17.1.7}{17.1.7}), a
+sequência exata (\EGALink{0.17.1.7.1}{17.1.7.1}) dá
+$\operatorname{rg}_k((\mathfrak{m}^2+\mathfrak{J})/\mathfrak{m}^2)=r$, logo existe
+uma sequência $(x_i)_{1\leq i\leq r}$ de elementos de $\mathfrak{J}$ que faz
+parte de um sistema regular de parâmetros de $A$. Ponhamos
+$\mathfrak{J}'=x_1A+\ldots+x_rA$~; resulta de (\EGALink{0.17.1.7}{17.1.7}) que $\mathfrak{J}'$
+é um ideal primo de $A$ e que $A/\mathfrak{J}'$ é regular e de dimensão
+$n-r$~; mas, como
+$A/\mathfrak{J}=(A/\mathfrak{J}')/(\mathfrak{J}/\mathfrak{J}')$ e
+$\mathfrak{J}/\mathfrak{J}'$ é primo no anel íntegro
+$A/\mathfrak{J}'$, as dimensões de $A/\mathfrak{J}$ e de
+$A/\mathfrak{J}'$ só podem ser iguais se
+$\mathfrak{J}=\mathfrak{J}'$ (\EGALink{0.16.1.2.2}{16.1.2.2}).
+\end{proof}
+
+\subsection{Recordações sobre a dimensão projetiva e a dimensão injetiva dos
+módulos.}
+\label{subsection:0.17.2-fr}
+
+\begin{env}[17.2.1]
+\label{0.17.2.1-fr}
+Sejam $A$ um anel e $M$ um $A$-módulo. Recordemos (M, VI, 2) que se chama
+\emph{dimensão projetiva} (resp. \emph{dimensão injetiva}) de $M$ e se
+denota por $\operatorname{dim.proj}(M)$ ou
+$\operatorname{dim.proj}_A(M)$ (resp. $\operatorname{dim.inj}(M)$ ou
+$\operatorname{dim.inj}_A(M)$) o menor $n$ (inteiro ou igual a $+\infty$)
+tal que exista uma resolução projetiva à esquerda (resp. uma resolução
+injetiva à direita) de $M$ que tenha \emph{comprimento $n$}. É equivalente
+\emph{(loc. cit.)} dizer que $n$ é o menor número tal que, para todo
+$A$-módulo $N$, se tenha $\operatorname{Ext}^i_A(M,N)=0$ (resp.
+$\operatorname{Ext}^i_A(N,M)=0$) para todo $i>n$, ou apenas para $i=n+1$.
+Para todo \emph{somando direto} $M'$ de $M$, tem-se, portanto,
+$\operatorname{dim.proj}(M')\leq\operatorname{dim.proj}(M)$, pois
+$\operatorname{Ext}^i_A(M',N)$ é somando direto de
+$\operatorname{Ext}^i_A(M,N)$; do mesmo modo,
+$\operatorname{dim.inj}(M')\leq\operatorname{dim.inj}(M)$. Uma condição
+equivalente a $\operatorname{dim.proj}(M)=n$ (resp.
+$\operatorname{dim.inj}(M)=n$) é que $n$ seja o menor número tal que,
+para toda sequência exata
+\[
+  0\longrightarrow R\longrightarrow P_{n-1}\longrightarrow\ldots
+  \longrightarrow P_0\longrightarrow M\longrightarrow0
+\]
+(resp.
+$0\longrightarrow M\longrightarrow Q_0\longrightarrow\ldots
+\longrightarrow Q_{n-1}\longrightarrow C\longrightarrow0$), na qual todos os
+$P_i$ para $0\leq i<n$ são projetivos (resp. todos os $Q_i$ para $0\leq i<n$
+são injetivos), então $R$ é projetivo (resp. $C$ é injetivo).
+\end{env}
+
+\begin{remarks}[17.2.2]
+\label{0.17.2.2-fr}
+\begin{enumerate}
+  \item[\rm (i)] Dizer que $M$ é um $A$-módulo \emph{projetivo} (resp.
+  \emph{injetivo}) equivale, portanto, a dizer que
+  $\operatorname{dim.proj}(M)=0$ (resp. $\operatorname{dim.inj}(M)=0$).
+  \item[\rm (ii)] Seja $T$ um \emph{funtor covariante} aditivo da categoria
+  dos $A$-módulos em uma categoria abeliana. Resulta imediatamente das
+  definições de (\EGALink{0.17.2.1}{17.2.1}) e da definição dos
+  \oldpage[0\textsubscript{IV-1}]{43}
+  funtores derivados que, se $\operatorname{dim.proj}(M)\leq n$ (resp.
+  $\operatorname{dim.inj}(M)\leq n$), tem-se $L^iT(M)=0$ (resp.
+  $R^iT(M)=0$) \emph{para todo $i>n$}.
+  \item[\rm (iii)] Se se supõe $A$ \emph{noetheriano} e $M$ \emph{de tipo finito}, a última interpretação da dimensão projetiva dada em
+  (\EGALink{0.17.2.1}{17.2.1}) mostra que, se $\operatorname{dim.proj}(M)=n$, $M$ admite uma
+  resolução à esquerda de comprimento $n$ formada por módulos projetivos \emph{de tipo finito}. Se, além disso, $A$ é um anel \emph{local} noetheriano, $M$ admite uma
+  resolução de comprimento $n$ por módulos \emph{livres de tipo finito}, pois
+  todo $A$-módulo projetivo de tipo finito é então livre (Bourbaki,
+  \emph{Alg.~comm.}, cap.~II, \S~3, n\textsuperscript{o}~2, cor.~2 da prop.~5).
+\end{enumerate}
+\end{remarks}
+
+\begin{lemma}[17.2.3]
+\label{0.17.2.3-fr}
+Sejam $A$ um anel e $M$ um $A$-módulo. Para que
+$\operatorname{dim.inj}(M)\leq n$, é necessário e suficiente que, para todo
+$A$-módulo \textup{cíclico} $N$, se tenha $\operatorname{Ext}^{n+1}_A(N,M)=0$.
+\end{lemma}
+
+\begin{proof}
+Com as notações de (\EGALink{0.17.2.1}{17.2.1}), trata-se de provar que $C$ é injetivo;
+para todo $A$-módulo $N$, $\operatorname{Ext}^{n+1}_A(N,M)$ é isomorfo a
+$\operatorname{Ext}^1_A(N,C)$ (M, V, 7); portanto, tem-se
+$\operatorname{Ext}^1_A(N,C)=0$ para todo $A$-módulo $N$ da forma
+$A/\mathfrak{J}$, em que $\mathfrak{J}$ é um ideal qualquer de $A$. A sequência
+exata de Ext mostra então que o homomorfismo canônico
+$\operatorname{Hom}(A,C)\longrightarrow\operatorname{Hom}(\mathfrak{J},C)$ é
+sobrejetivo para todo ideal $\mathfrak{J}$ de $A$, o que implica que $C$ é um
+$A$-módulo injetivo (M, I, 3.2).
+\end{proof}
+
+\begin{lemma}[17.2.4]
+\label{0.17.2.4-fr}
+Sejam $A$ um anel noetheriano e $M$ um $A$-módulo de tipo finito. Para que
+$\operatorname{dim.proj}(M)\leq n$, é necessário e suficiente que, para todo
+$A$-módulo \textup{cíclico} $N$, se tenha $\operatorname{Ext}^{n+1}_A(M,N)=0$.
+\end{lemma}
+
+\begin{proof}
+De fato, sabe-se (M, VI, 2.5) que a condição
+$\operatorname{dim.proj}(M)\leq n$ é equivalente a
+$\operatorname{Ext}^{n+1}_A(M,N)=0$ para todo $A$-módulo $N$ \emph{de tipo finito}; para ver que a condição do enunciado também é suficiente,
+procede-se por indução sobre o número de geradores $m$ de $N$: existe um
+submódulo $N_1$ de $N$ gerado por $m-1$ elementos e tal que
+$N_2=N/N_1$ seja cíclico; da sequência exata
+$0\longrightarrow N_1\longrightarrow N\longrightarrow N_2\longrightarrow0$,
+deduz-se então a sequência exata
+$\operatorname{Ext}^{n+1}_A(M,N_1)\longrightarrow
+\operatorname{Ext}^{n+1}_A(M,N)\longrightarrow
+\operatorname{Ext}^{n+1}_A(M,N_2)$, e a hipótese de indução mostra que a
+condição do enunciado implica, de fato, $\operatorname{Ext}^{n+1}_A(M,N)=0$.
+\end{proof}
+
+\begin{corollary}[17.2.5]
+\label{0.17.2.5-fr}
+Sejam $A$ um anel noetheriano e $M$ um $A$-módulo. Tem-se
+\begin{equation}
+\label{0.17.2.5.1-fr}
+\tag{17.2.5.1}
+  \operatorname{dim.inj}_A(M)
+  =\sup_{\mathfrak{m}}
+  \bigl(\operatorname{dim.inj}_{A_{\mathfrak{m}}}(M_{\mathfrak{m}})\bigr)
+\end{equation}
+e, se $M$ é de tipo finito,
+\begin{equation}
+\label{0.17.2.5.2-fr}
+\tag{17.2.5.2}
+  \operatorname{dim.proj}_A(M)
+  =\sup_{\mathfrak{m}}
+  \bigl(\operatorname{dim.proj}_{A_{\mathfrak{m}}}(M_{\mathfrak{m}})\bigr)
+\end{equation}
+onde $\mathfrak{m}$ percorre o conjunto dos ideais primos (ou o conjunto dos
+ideais maximais) de $A$.
+\end{corollary}
+
+\begin{proof}
+De fato, se $N$ é um $A$-módulo de tipo finito (portanto, de apresentação finita),
+tem-se, para todo subconjunto multiplicativo $S$ de $A$ e para todo $i\geq0$,
+\[
+  S^{-1}\operatorname{Ext}^i_A(N,M)
+  =\operatorname{Ext}^i_{S^{-1}A}(S^{-1}N,S^{-1}M)
+\]
+por planicidade, considerando uma resolução livre de $N$ e usando o
+fato de que a relação precedente é verdadeira para $i=0$ (Bourbaki,
+\emph{Alg.~comm.}, cap.~II, \S~2, n\textsuperscript{o}~7, prop.~19). Em particular,
+$\operatorname{Ext}^i_{A_{\mathfrak{m}}}
+(A_{\mathfrak{m}}/\mathfrak{J}A_{\mathfrak{m}},M_{\mathfrak{m}})
+=(\operatorname{Ext}^i_A(A/\mathfrak{J},M))_{\mathfrak{m}}$ para todo ideal
+primo $\mathfrak{m}$ e todo ideal $\mathfrak{J}$ de $A$; levando-se em
+conta (\EGALink{0.17.2.3}{17.2.3}) e o fato de que todo
+\oldpage[0\textsubscript{IV-1}]{44}
+ideal de $A_{\mathfrak{m}}$ é da forma $\mathfrak{J}A_{\mathfrak{m}}$
+para um ideal conveniente $\mathfrak{J}$ de $A$, deduz-se a fórmula
+(\EGALink{0.17.2.5.1}{17.2.5.1}) do que precede e de Bourbaki, \emph{Alg.~comm.}, cap.~II,
+\S~3, n\textsuperscript{o}~3, teorema~1. Procede-se do mesmo modo para (\EGALink{0.17.2.5.2}{17.2.5.2}), usando desta vez
+(\EGALink{0.17.2.4}{17.2.4}) e trocando os papéis de $M$ e de $N$.
+\end{proof}
+
+Para os anéis noetherianos e os módulos de tipo finito, o estudo da
+dimensão projetiva ou da dimensão injetiva fica, portanto, reduzido, por
+(\EGALink{0.17.2.5}{17.2.5}), ao caso dos anéis \emph{locais}. Tem-se então o
+
+\begin{lemma}[17.2.6]
+\label{0.17.2.6-fr}
+Sejam $A$ um anel local noetheriano, $k$ seu corpo residual e $M$ um
+$A$-módulo de tipo finito. Para que $\operatorname{dim.proj}(M)\leq n$, é
+necessário que $\operatorname{Tor}^A_i(M,k)=0$ para $i>n$, e basta que
+$\operatorname{Tor}^A_{n+1}(M,k)=0$.
+\end{lemma}
+
+\begin{proof}
+A necessidade é um caso particular da observação (\EGALink{0.17.2.2}{17.2.2} (ii)), aplicada ao
+funtor covariante $M\leadsto k\otimes_A M$. Para provar que a condição é
+suficiente, trata-se, com as notações de (\EGALink{0.17.2.1}{17.2.1}), de estabelecer que $R$ é
+projetivo quando se supõe que os $P_i$ são de tipo finito; ora,
+$\operatorname{Tor}^A_{n+1}(M,k)$ é isomorfo a
+$\operatorname{Tor}^A_1(R,k)$ (M, V, 7); e sabe-se que, como $R$ é
+de tipo finito, a condição $\operatorname{Tor}^A_1(R,k)=0$ implica que $R$ é
+livre (Bourbaki, \emph{Alg.~comm.}, cap.~II, \S~3, n\textsuperscript{o}~2, cor.~2 da
+prop.~5).
+\end{proof}
+
+\begin{corollary}[17.2.7]
+\label{0.17.2.7-fr}
+Sob as hipóteses de \textup{(\EGALink{0.17.2.6}{17.2.6})}, seja $x$ um elemento $M$-regular de $A$
+pertencente ao ideal maximal de $A$~; então, tem-se
+\begin{equation}
+\label{0.17.2.7.1-fr}
+\tag{17.2.7.1}
+  \operatorname{dim.proj}(M/xM)=\operatorname{dim.proj}(M)+1.
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Com efeito, da sequência exata
+$0\longrightarrow M\xrightarrow{x}M\longrightarrow M/xM\longrightarrow0$
+definida pela multiplicação por $x$ em $M$, deduz-se a sequência exata de
+Tor~:
+\[
+  \operatorname{Tor}^A_i(M,k)\xrightarrow{x}
+  \operatorname{Tor}^A_i(M,k)\longrightarrow
+  \operatorname{Tor}^A_i(M/xM,k)\longrightarrow
+  \operatorname{Tor}^A_{i-1}(M,k)\xrightarrow{x}
+  \operatorname{Tor}^A_{i-1}(M,k)
+\]
+para todo $i\geq1$. Ora, para todo $A$-módulo $N$, a homotetia de razão $x$
+em $M\otimes_A N$ provém tanto da homotetia de razão $x$ em
+$M$ quanto da homotetia de razão $x$ em $N$~; conclui-se imediatamente,
+visto que a homotetia de razão $x$ em $k$ é nula por definição, que,
+para todo $i$, o homomorfismo
+$\operatorname{Tor}^A_i(M,k)\xrightarrow{x}\operatorname{Tor}^A_i(M,k)$ é
+\emph{nulo}~; em outras palavras, tem-se a sequência exata
+\[
+  0\longrightarrow\operatorname{Tor}^A_i(M,k)\longrightarrow
+  \operatorname{Tor}^A_i(M/xM,k)\longrightarrow
+  \operatorname{Tor}^A_{i-1}(M,k)\longrightarrow0.
+\]
+Se $\operatorname{dim.proj}(M)=n$, tem-se
+$\operatorname{Tor}^A_n(M,k)\neq0$ e
+$\operatorname{Tor}^A_{n+1}(M,k)=\operatorname{Tor}^A_{n+2}(M,k)=0$ em virtude
+de (\EGALink{0.17.2.6}{17.2.6}). Resulta, portanto, do que precede que se tem
+$\operatorname{Tor}^A_{n+1}(M/xM,k)\neq0$ e
+$\operatorname{Tor}^A_{n+2}(M/xM,k)=0$, logo
+$\operatorname{dim.proj}(M/xM)=n+1$ por (\EGALink{0.17.2.6}{17.2.6}).
+\end{proof}
+
+\begin{proposition}[17.2.8]
+\label{0.17.2.8-fr}
+\textnormal{(M.~Auslander)} Seja $A$ um anel. As condições seguintes são
+equivalentes~:
+\begin{enumerate}
+  \item[\rm a)] Todo $A$-módulo tem dimensão projetiva $\leq n$.
+  \item[\rm a')] Todo $A$-módulo de tipo finito tem dimensão projetiva
+  $\leq n$.
+  \item[\rm b)] Todo $A$-módulo tem dimensão injetiva $\leq n$.
+  \item[\rm c)] Para todo par de $A$-módulos $M$, $N$, tem-se
+  $\operatorname{Ext}^{n+1}_A(M,N)=0$.
+  \item[\rm c')] Para todo par de $A$-módulos $M$, $N$ tal que $M$ seja
+  de tipo finito \textup{(ou apenas} cíclico\textup{)}, tem-se
+  $\operatorname{Ext}^{n+1}_A(M,N)=0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\oldpage[0\textsubscript{IV-1}]{45}
+Isto resulta imediatamente de (\EGALink{0.17.2.1}{17.2.1}) e (\EGALink{0.17.2.3}{17.2.3}).
+\end{proof}
+
+O menor número $n$ (inteiro ou igual a $+\infty$) para o qual as condições
+equivalentes de (\EGALink{0.17.2.8}{17.2.8}) são satisfeitas é chamado \emph{dimensão
+cohomológica global} (ou simplesmente \emph{dimensão cohomológica}) de $A$
+e denotado por $\operatorname{dim.coh}(A)$.
+
+\begin{proposition}[17.2.9]
+\label{0.17.2.9-fr}
+Seja $A$ um anel noetheriano. As condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\rm a)] $\operatorname{dim.coh}(A)\leq n$.
+  \item[\rm b)] Todo $A$-módulo de tipo finito tem dimensão injetiva
+  $\leq n$.
+  \item[\rm c)] Para todo par de $A$-módulos de tipo finito, $M$, $N$, tem-se
+  $\operatorname{Ext}^{n+1}_A(M,N)=0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Isto resulta imediatamente da definição e de (\EGALink{0.17.2.4}{17.2.4}).
+\end{proof}
+
+\begin{corollary}[17.2.10]
+\label{0.17.2.10-fr}
+Se $A$ é um anel noetheriano, tem-se
+\begin{equation}
+\label{0.17.2.10.1-fr}
+\tag{17.2.10.1}
+  \operatorname{dim.coh}(A)
+  =\sup_{\mathfrak{m}}
+  \bigl(\operatorname{dim.coh}(A_{\mathfrak{m}})\bigr)
+\end{equation}
+onde $\mathfrak{m}$ percorre o espectro de $A$ \textup{(}ou o conjunto dos ideais
+maximais de $A$\textup{)}.
+\end{corollary}
+
+\begin{proof}
+Isto resulta de (\EGALink{0.17.2.9}{17.2.9}) e (\EGALink{0.17.2.5}{17.2.5}).
+\end{proof}
+
+\begin{proposition}[17.2.11]
+\label{0.17.2.11-fr}
+Sejam $A$ um anel local noetheriano e $k$ seu corpo residual. Para que
+$\operatorname{dim.coh}(A)\leq n$, é necessário que
+$\operatorname{Tor}^A_i(k,k)=0$ para $i>n$, e basta que
+$\operatorname{Tor}^A_{n+1}(k,k)=0$.
+\end{proposition}
+
+\begin{proof}
+Tendo em conta (\EGALink{0.17.2.6}{17.2.6}), basta provar que as relações
+$\operatorname{dim.coh}(A)\leq n$ e
+$\operatorname{dim.proj}_A(k)\leq n$ são equivalentes. É claro que a
+primeira implica a segunda por definição. Inversamente, se
+$\operatorname{dim.proj}_A(k)\leq n$, tem-se
+$\operatorname{Tor}^A_i(M,k)=0$ para $i>n$ e para todo $A$-módulo $M$ em
+virtude de (\EGALink{0.17.2.2}{17.2.2}, (ii))~; portanto, $\operatorname{dim.proj}(M)\leq n$, o que
+demonstra a proposição em virtude de (\EGALink{0.17.2.8}{17.2.8}).
+\end{proof}
+
+\begin{corollary}[17.2.12]
+\label{0.17.2.12-fr}
+Seja $A$ um anel noetheriano. Para que se tenha
+$\operatorname{dim.coh}(A)\leq n$, é necessário que, para todo ideal
+maximal $\mathfrak{m}$ de $A$, se tenha
+$\operatorname{Tor}^{A_{\mathfrak{m}}}_i(A/\mathfrak{m},A/\mathfrak{m})=0$
+para $i>n$, e basta que essas relações sejam verificadas para $i=n+1$.
+\end{corollary}
+
+\begin{proof}
+Isto resulta imediatamente de (\EGALink{0.17.2.11}{17.2.11}) e (\EGALink{0.17.2.10}{17.2.10}).
+\end{proof}
+
+\begin{proposition}[17.2.13]
+\label{0.17.2.13-fr}
+Sejam $A$, $B$ dois anéis locais noetherianos,
+$\varphi:A\longrightarrow B$ um homomorfismo local que faz de $B$ um
+$A$-módulo plano. Então, tem-se
+\begin{equation}
+\label{0.17.2.13.1-fr}
+\tag{17.2.13.1}
+  \operatorname{dim.coh}(A)\leq\operatorname{dim.coh}(B).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Suponhamos que $\operatorname{dim.coh}(B)=n$ seja finita~; basta provar que,
+para todo par $(M,N)$ de $A$-módulos de tipo finito, tem-se
+$\operatorname{Tor}^A_i(M,N)=0$ para $i>n$ (\EGALink{0.17.2.11}{17.2.11}). Como $B$ é um
+$A$-módulo fielmente plano ($\mathbf{0}_{\rm I}$, \EGALink{0.6.6.2}{6.6.2}), equivale
+($\mathbf{0}_{\rm I}$, \EGALink{0.6.4.1}{6.4.1}) a mostrar que
+\begin{equation}
+\label{0.17.2.13.2-fr}
+\tag{17.2.13.2}
+  \operatorname{Tor}^A_i(M,N)\otimes_A B=0.
+\end{equation}
+Ora, se $L_\bullet=(L_j)$ é uma resolução à esquerda de $M$ por
+$A$-módulos livres, do fato de que $B$ é um $A$-módulo plano resulta que
+$L_\bullet\otimes_A B=(L_j\otimes_A B)$ é uma resolução à esquerda do
+$B$-módulo $M\otimes_A B$ por $B$-módulos livres~; além disso, tem-se
+$(L_j\otimes_A B)\otimes_B(N\otimes_A B)
+=(L_j\otimes_A N)\otimes_A B$, de onde se conclui imediatamente que o
+primeiro membro
+\oldpage[0\textsubscript{IV-1}]{46}
+de (\EGALink{0.17.2.13.2}{17.2.13.2}) é igual a
+$\operatorname{Tor}^B_i(M\otimes_A B,N\otimes_A B)$~; a hipótese sobre $B$
+implica que esse $B$-módulo é nulo para $i>n$ (\EGALink{0.17.2.2}{17.2.2}, (ii)), de onde se
+obtém a conclusão.
+\end{proof}
+
+\begin{env}[17.2.14]
+\label{0.17.2.14-fr}
+Sejam $(X,\mathscr{O}_X)$ um espaço anelado e $\mathscr{F}$ um
+$\mathscr{O}_X$-Módulo~; chama-se \emph{dimensão projetiva} (resp.
+\emph{injetiva}) \emph{pontual} de $\mathscr{F}$ e denota-se por
+$\operatorname{dim.proj}(\mathscr{F})$ (resp.
+$\operatorname{dim.inj}(\mathscr{F})$) o número
+$\sup_{x\in X}(\operatorname{dim.proj}(\mathscr{F}_x))$ (resp.
+$\sup_{x\in X}(\operatorname{dim.inj}(\mathscr{F}_x))$). Chama-se
+\emph{dimensão cohomológica pontual de $X$} e denota-se por
+$\operatorname{dim.coh}(X)$ o número
+$\sup_{x\in X}(\operatorname{dim.coh}(\mathscr{O}_x))$. Resulta de
+(\EGALink{0.17.2.5}{17.2.5}) e (\EGALink{0.17.2.10}{17.2.10}) que, quando $A$ é um anel noetheriano, $M$ um
+$A$-módulo de tipo finito e $X=\operatorname{Spec}(A)$, tem-se
+$\operatorname{dim.proj}(\widetilde{M})=\operatorname{dim.proj}(M)$,
+$\operatorname{dim.inj}(\widetilde{M})=\operatorname{dim.inj}(M)$ e
+$\operatorname{dim.coh}(X)=\operatorname{dim.coh}(A)$. Chama-se
+\emph{dimensão projetiva} (resp. \emph{injetiva}) \emph{de $\mathscr{F}$ em
+um ponto $x\in X$} a dimensão projetiva (resp. injetiva) de
+$\mathscr{F}_x$, e \emph{dimensão cohomológica de $X$ em um ponto $x$} a
+dimensão cohomológica de $\mathscr{O}_x$.
+\end{env}
+
+\begin{proposition}[17.2.15]
+\label{0.17.2.15-fr}
+Sejam $X$, $Y$ dois espaços anelados em anéis locais noetherianos e
+$f:X\longrightarrow Y$ um morfismo plano. Se
+$\operatorname{dim.coh}(X)\leq n$, então $Y$ tem dimensão cohomológica
+$\leq n$ em todo ponto de $f(X)$.
+\end{proposition}
+
+\begin{proof}
+Isso decorre imediatamente de (\EGALink{0.17.2.13}{17.2.13}).
+\end{proof}
+
+\subsection{Teoria cohomológica dos anéis regulares}
+\label{subsection:0.17.3-fr}
+
+\begin{theorem}[17.3.1]
+\label{0.17.3.1-fr}
+\textnormal{(Hilbert--Serre)} Seja $A$ um anel local noetheriano. Para que $A$
+tenha dimensão cohomológica finita, é necessário e suficiente que $A$ seja
+regular~; tem-se então
+\begin{equation}
+\label{0.17.3.1.1-fr}
+\tag{17.3.1.1}
+  \operatorname{dim.coh}(A)=\dim(A).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Suponhamos que $A$ seja regular~; sejam $\mathfrak{m}$ seu ideal maximal e
+$\mathbf{x}=(x_i)_{1\leq i\leq n}$ um sistema regular de parâmetros de $A$
+(\EGALink{0.17.1.6}{17.1.6})~; consideremos o complexo da álgebra exterior
+$K_\bullet(\mathbf{x})$ (\textbf{III}, \EGALink{III.1.1.1}{1.1.1}), que é formado por $A$-módulos
+livres, com $K_i(\mathbf{x})=0$ para $i>n$~; como $(x_i)$ é uma sequência
+regular, tem-se $H_i(K_\bullet(\mathbf{x}))=0$ para $i>0$ (\textbf{III},
+\EGALink{III.1.1.4}{1.1.4} e \EGALink{III.1.1.3.3}{1.1.3.3}) e
+$H_0(K_\bullet(\mathbf{x}))=A/(x_1A+\ldots+x_nA)=A/\mathfrak{m}=k$~; os
+$K_i(\mathbf{x})$ formam, portanto, uma \emph{resolução livre} de $k$ de
+comprimento $n$. Ora, o fato de os $x_i$ pertencerem a $\mathfrak{m}$ implica
+imediatamente que, no complexo
+$K_\bullet(\mathbf{x},k)=K_\bullet(\mathbf{x})\otimes_A k$, o operador de bordo
+é \emph{nulo} em todos os graus, de modo que se tem, por definição,
+$\operatorname{Tor}^A_i(k,k)=\bigwedge^i(k^n)$~; a igualdade (\EGALink{0.17.3.1.1}{17.3.1.1}) resulta
+então imediatamente de (\EGALink{0.17.2.11}{17.2.11}) (esse resultado é essencialmente o «~teorema das
+sizígias~» de Hilbert).
+
+Mostremos agora que, se $A$ é um anel local noetheriano,
+$\mathfrak{m}$ seu ideal maximal, e se
+$\operatorname{dim.proj}_A(\mathfrak{m})$ é \emph{finita}, então $A$ é
+regular, o que concluirá a demonstração de (\EGALink{0.17.3.1}{17.3.1}). Procederemos por
+indução sobre $n=\operatorname{rg}_k(\mathfrak{m}/\mathfrak{m}^2)$. Para
+$n=0$, tem-se $\mathfrak{m}=0$ e a afirmação é trivial.
+\end{proof}
+
+\begin{lemma}[17.3.1.2]
+\label{0.17.3.1.2-fr}
+\textnormal{(Nagata)} Se todo elemento de
+$\mathfrak{m}\setmin\mathfrak{m}^2$ é divisor de zero em $A$, existe
+$c\neq0$ em $A$ tal que $c\mathfrak{m}=0$ (em outras palavras, tem-se
+$\mathfrak{m}\in\operatorname{Ass}(A)$).
+\end{lemma}
+
+\begin{proof}
+Pode-se limitar ao caso em que $\mathfrak{m}\neq0$, logo
+$\mathfrak{m}\neq\mathfrak{m}^2$. A hipótese implica que
+$\mathfrak{m}\setmin\mathfrak{m}^2$ está contido na união dos ideais
+$\mathfrak{p}_i$ de $\operatorname{Ass}(A)$ (Bourbaki,
+\emph{Alg.~comm.}, cap.~IV, \S~1, n\textsuperscript{o}~1, cor.~3 da prop.~2)~; portanto,
+$\mathfrak{m}$ está contido na união de $\mathfrak{m}^2$
+\oldpage[0\textsubscript{IV-1}]{47}
+e dos $\mathfrak{p}_i$, logo em um dos $\mathfrak{p}_i$ pois
+$\mathfrak{m}\not\subset\mathfrak{m}^2$ (Bourbaki, \emph{Alg.~comm.},
+cap.~II, \S~1, n\textsuperscript{o}~1, prop.~2)~; como $\mathfrak{m}$ é maximal, isso demonstra o
+lema.
+\end{proof}
+
+\begin{lemma}[17.3.1.3]
+\label{0.17.3.1.3-fr}
+Se $a\in\mathfrak{m}\setmin\mathfrak{m}^2$, $\mathfrak{m}/Aa$ é isomorfo a um
+somando direto de $\mathfrak{m}/a\mathfrak{m}$.
+\end{lemma}
+
+\begin{proof}
+Existe um sistema minimal de geradores de $\mathfrak{m}$ contendo $a$
+(cujas imagens em $\mathfrak{m}/\mathfrak{m}^2$ formam uma base desse
+$k$-espaço vetorial)~; seja $\mathfrak{b}$ o ideal gerado pelos elementos
+desse sistema distintos de $a$. Como a relação $xa\in\mathfrak{b}$ implica
+$x\in\mathfrak{m}$ (considerando a imagem de $xa$ em
+$\mathfrak{m}/\mathfrak{m}^2$), tem-se
+$\mathfrak{b}\cap Aa\subset a\mathfrak{m}$, de onde se obtém um homomorfismo
+$\mathfrak{b}/(\mathfrak{b}\cap Aa)\longrightarrow
+\mathfrak{m}/a\mathfrak{m}$ deduzido da injeção
+$\mathfrak{b}\longrightarrow\mathfrak{m}$ por passagem aos quocientes, e que
+é \emph{injetivo}. Além disso, $\mathfrak{b}+Aa=\mathfrak{m}$, e
+o homomorfismo composto
+\[
+  \mathfrak{m}/Aa=(\mathfrak{b}+Aa)/Aa
+  \xrightarrow{\sim}\mathfrak{b}/(\mathfrak{b}\cap Aa)
+  \longrightarrow\mathfrak{m}/a\mathfrak{m}
+  \longrightarrow\mathfrak{m}/Aa
+\]
+é a identidade~; donde o lema.
+\end{proof}
+
+\begin{lemma}[17.3.1.4]
+\label{0.17.3.1.4-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak{m}$ seu ideal maximal, $E$
+um $A$-módulo de tipo finito e de dimensão projetiva finita. Se
+$a\in\mathfrak{m}$ é $A$-regular e $E$-regular, então $E/aE$ é um
+$(A/aA)$-módulo de dimensão projetiva finita, no máximo igual a
+$\operatorname{dim.proj}_A(E)$.
+\end{lemma}
+
+\begin{proof}
+Raciocinemos por indução sobre $h=\operatorname{dim.proj}_A(E)$, sendo trivial
+o caso $h=0$, pois então $E$ é um $A$-módulo projetivo e, portanto, $E/aE$ é
+um $(A/aA)$-módulo projetivo. Existe uma sequência exata
+\[
+  0\longrightarrow N\longrightarrow L\longrightarrow E\longrightarrow0
+\]
+onde $L$ é livre e $\operatorname{dim.proj}_A(N)=h\setmin 1$ (\EGALink{0.17.2.2}{17.2.2}, (iii)), sendo
+$N$ de tipo finito. Além disso, a sequência
+\[
+  0\longrightarrow N/aN\longrightarrow L/aL\longrightarrow E/aE
+  \longrightarrow0
+\]
+é exata (\EGALink{0.15.1.18}{15.1.18}). Como $a$ é $A$-regular, ele também é $N$-regular, pois
+$L$ é livre~; a hipótese de indução implica que $N/aN$ é um
+$(A/aA)$-módulo de dimensão projetiva $\leq h\setmin 1$ e, como $L/aL$ é um
+$(A/aA)$-módulo livre, $E/aE$ é um $(A/aA)$-módulo de dimensão projetiva
+$\leq h$.
+\end{proof}
+
+Examinemos agora dois casos:
+
+\medskip\noindent I. --- Suponhamos primeiro que todo elemento de
+$\mathfrak{m}\setmin\mathfrak{m}^2$ seja divisor de zero em $A$, caso em que
+(\EGALink{0.17.3.1.2}{17.3.1.2}) existe $c\neq0$ em $A$ tal que $c\mathfrak{m}=0$. Mostremos
+então que $\mathfrak{m}=0$. Se não fosse assim, observemos primeiro que
+$\mathfrak{m}$ não poderia ser um $A$-módulo projetivo, pois seria livre
+(Bourbaki, \emph{Alg.~comm.}, cap.~II, \S~3, n\textsuperscript{o}~2, cor.~2 da prop.~5),
+o que contradiz a relação $c\mathfrak{m}=0$. Ter-se-ia, portanto,
+$n=\operatorname{dim.coh}(A)\geq1$. Como
+$\mathfrak{m}\in\operatorname{Ass}(A)$, existiria uma sequência exata de
+$A$-homomorfismos
+\[
+  0\longrightarrow k\longrightarrow A\longrightarrow E\longrightarrow0.
+\]
+Mas isso é absurdo, pois, em virtude da relação $n\geq1$, a sequência exata
+dos Tor daria a sequência exata
+$0\longrightarrow\operatorname{Tor}^A_{n+1}(E,k)\longrightarrow
+\operatorname{Tor}^A_n(k,k)\longrightarrow0$~; ora, tem-se
+$\operatorname{Tor}^A_{n+1}(E,k)=0$ (\EGALink{0.17.2.2}{17.2.2}, (ii)) e
+$\operatorname{Tor}^A_n(k,k)\neq0$ (\EGALink{0.17.2.11}{17.2.11}), e chegamos a uma
+contradição.
+
+\medskip\noindent II. --- Pode-se, portanto, limitar ao caso em que
+existe $a\in\mathfrak{m}\setmin\mathfrak{m}^2$ que é um elemento $A$-regular e, por
+conseguinte, também $\mathfrak{m}$-regular. Consideremos o anel $A'=A/aA$ e seu
+ideal
+\oldpage[0\textsubscript{IV-1}]{48}
+maximal $\mathfrak{m}'=\mathfrak{m}/aA$~; é claro que
+$\operatorname{rg}_k(\mathfrak{m}'/\mathfrak{m}'^2)=n\setmin 1$. Em virtude de
+(\EGALink{0.17.3.1.4}{17.3.1.4}), $\mathfrak{m}/a\mathfrak{m}$ é um $A'$-módulo de dimensão
+projetiva finita; logo, o mesmo ocorre com
+$\mathfrak{m}'=\mathfrak{m}/aA$, que é um somando direto dele (\EGALink{0.17.3.1.3}{17.3.1.3} e
+\EGALink{0.17.2.1}{17.2.1}). A hipótese de indução implica, portanto, que $A'=A/aA$ é
+regular, o que prova, por (\EGALink{0.17.1.8}{17.1.8}), que $A$ é regular.
+
+\begin{corollary}[17.3.2]
+\label{0.17.3.2-fr}
+Se $A$ é um anel local regular, $A_{\mathfrak{p}}$ é regular para todo ideal
+primo $\mathfrak{p}$ de $A$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, viu-se em (\EGALink{0.17.2.10}{17.2.10}) que
+$\operatorname{dim.coh}(A_{\mathfrak{p}})\leq
+\operatorname{dim.coh}(A)$; portanto, a conclusão decorre imediatamente de
+(\EGALink{0.17.3.1}{17.3.1}).
+\end{proof}
+
+\begin{proposition}[17.3.3]
+\label{0.17.3.3-fr}
+Sejam $A$, $B$ dois anéis locais noetherianos,
+$\varphi:A\longrightarrow B$ um homomorfismo local, $\mathfrak{m}$ \textup{(resp.
+$\mathfrak{n}$)} o ideal maximal de $A$ \textup{(resp. $B$)},
+$k=A/\mathfrak{m}$ \textup{(resp. $k'=B/\mathfrak{n}$)} o corpo residual de $A$
+\textup{(resp. $B$)}. Tem-se, portanto, um homomorfismo canônico de $k'$-espaços
+vetoriais
+\begin{equation}
+\label{0.17.3.3.1-fr}
+\tag{17.3.3.1}
+  \psi:(\mathfrak{m}/\mathfrak{m}^2)\otimes_k k'
+  \longrightarrow\mathfrak{n}/\mathfrak{n}^2.
+\end{equation}
+\begin{enumerate}
+  \item[\rm (i)] Se $B$ é regular e $B$ é um $A$-módulo plano, $A$ é
+  regular.
+  \item[\rm (ii)] As condições seguintes são equivalentes:
+  \begin{enumerate}
+    \item[\textit{a)}] $B$ é regular e o homomorfismo $\psi$ \textup{(\EGALink{0.17.3.3.1}{17.3.3.1})} é
+    injetivo.
+    \item[\textit{b)}] $A$ e $B$ são regulares e, para um sistema regular de
+    parâmetros $(x_i)_{1\leq i\leq m}$ de $A$, os $\varphi(x_i)$ fazem parte
+    de um sistema regular de parâmetros de $B$ \textup{(caso em que essa propriedade
+    vale para \emph{todo} sistema regular de parâmetros de $A$)}.
+    \item[\textit{c)}] $B$ e $B\otimes_A k$ são regulares, e $B$ é um $A$-módulo
+    plano.
+    \item[\textit{d)}] $A$ e $B\otimes_A k$ são regulares, e $B$ é um $A$-módulo
+    plano.
+    \item[\textit{e)}] $A$ e $B\otimes_A k$ são regulares, e tem-se
+    \begin{equation}
+    \label{0.17.3.3.2-fr}
+    \tag{17.3.3.2}
+      \dim(B)=\dim(A)+\dim(B\otimes_A k).
+    \end{equation}
+  \end{enumerate}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\textnormal{(i)} Tem-se
+$\operatorname{dim.coh}(A)\leq\operatorname{dim.coh}(B)$ por (\EGALink{0.17.2.13}{17.2.13});
+portanto, basta aplicar (\EGALink{0.17.3.1}{17.3.1}).
+
+\textnormal{(ii)} Quando se supõe que $A$ é regular e que $(x_i)$ é um sistema
+regular de parâmetros de $A$, dizer que $B$ é um $A$-módulo \emph{plano}
+equivale, em virtude de (\EGALink{0.15.1.21}{15.1.21}), a dizer que a sequência dos
+$y_i=\varphi(x_i)$ é $B$-regular (pois $B\otimes_A k$ é um $k$-módulo
+plano). Por outro lado, como $\dim(A)=m$ e a sequência $(y_i)$ gera o ideal
+$\mathfrak{m}B$, a relação (\EGALink{0.17.3.3.2}{17.3.3.2}), que também se escreve
+$\dim(B/\mathfrak{m}B)=\dim(B)\setmin m$, equivale a dizer que a sequência
+$(y_i)_{1\leq i\leq m}$ faz parte de um sistema de parâmetros de $B$
+(\EGALink{0.16.3.7}{16.3.7}). Vê-se, portanto, que as condições \emph{b)}, \emph{d)} e \emph{e)} equivalem,
+respectivamente, às seguintes:
+\begin{enumerate}
+  \item[\textit{b')}] $A$ e $B$ são regulares e $(y_i)_{1\leq i\leq m}$ faz
+  parte de um sistema regular de parâmetros de $B$.
+  \item[\textit{d')}] $A$ é regular,
+  $B/(\sum_{i=1}^m y_iB)$ é regular e a sequência $(y_i)$ é
+  $B$-regular.
+  \item[\textit{e')}] $A$ é regular,
+  $B/(\sum_{i=1}^m y_iB)$ é regular e a sequência $(y_i)$ faz parte de um
+  sistema de parâmetros de $B$.
+\end{enumerate}
+Ora, \emph{b')} e \emph{e')} são equivalentes em virtude de (\EGALink{0.17.1.7}{17.1.7}); como \emph{d')} implica \emph{e')}
+(\EGALink{0.16.4.1}{16.4.1}) e é implicada por \emph{b')} (\EGALink{0.17.1.7}{17.1.7}), ela é equivalente a ambas. A
+conjunção
+\oldpage[0\textsubscript{IV-1}]{49}
+de \emph{b)} e \emph{d)} implica trivialmente \emph{c)} e, em virtude de (i), \emph{c)} implica \emph{d)}~;
+provou-se, portanto, a equivalência de \emph{b)}, \emph{c)}, \emph{d)} e \emph{e)}. Além disso, é claro que
+\emph{b)} implica \emph{a)}, pois as classes dos $x_i$ em
+$\mathfrak{m}/\mathfrak{m}^2$ formam então uma base desse $k$-espaço vetorial,
+e as classes dos $y_i$ em $\mathfrak{n}/\mathfrak{n}^2$ formam um sistema
+linearmente independente nesse $k'$-espaço vetorial. Resta, pois, provar que
+\emph{a)} implica \emph{e)}. Ponhamos $V=\mathfrak{m}/\mathfrak{m}^2$,
+$W=\mathfrak{n}/\mathfrak{n}^2$; é imediato que
+$\psi(V\otimes_k k')=(\mathfrak{n}^2+\mathfrak{m}B)/\mathfrak{n}^2$. Por um
+lado, em virtude de (\EGALink{0.16.3.9}{16.3.9}),
+\begin{equation}
+\label{0.17.3.3.3-fr}
+\tag{17.3.3.3}
+  \dim(B)\leq\dim(A)+\dim(B\otimes_A k)~;
+\end{equation}
+
+em segundo lugar, segundo (\EGALink{0.16.2.6}{16.2.6}), tem-se
+\begin{equation}
+\label{0.17.3.3.4-fr}
+\tag{17.3.3.4}
+  \dim(A)\leq\operatorname{rg}_{k'}(V\otimes_k k').
+\end{equation}
+
+Por fim, no anel local $B\otimes_A k=B/\mathfrak{m}B$,
+$\mathfrak{n}'=\mathfrak{n}/\mathfrak{m}B$ é o ideal maximal, $k'$ é o corpo
+residual e $\mathfrak{n}'/\mathfrak{n}'^2$ é isomorfo a
+$\mathfrak{n}/(\mathfrak{n}^2+\mathfrak{m}B)
+=W/\psi(V\otimes_k k')$; portanto, segundo (\EGALink{0.16.2.6}{16.2.6}), tem-se
+\begin{equation}
+\label{0.17.3.3.5-fr}
+\tag{17.3.3.5}
+  \dim(B\otimes_A k)
+  \leq\operatorname{rg}_{k'}W
+  \setmin\operatorname{rg}_{k'}\psi(V\otimes_k k').
+\end{equation}
+
+Finalmente, como $B$ é regular por hipótese, tem-se
+$\dim(B)=\operatorname{rg}_{k'}W$ (\EGALink{0.17.1.1}{17.1.1}); conclui-se, portanto, de
+(\EGALink{0.17.3.3.3}{17.3.3.3}), (\EGALink{0.17.3.3.4}{17.3.3.4}) e (\EGALink{0.17.3.3.5}{17.3.3.5}) que
+\[
+  \operatorname{rg}_{k'}W
+  \leq\dim(A)+\dim(B\otimes_A k)
+  \leq\operatorname{rg}_{k'}W
+  +\operatorname{rg}_{k'}(V\otimes_k k')
+  \setmin\operatorname{rg}_{k'}\psi(V\otimes_k k')
+\]
+e dizer que os dois termos extremos dessa desigualdade são iguais significa
+que $\psi$ é \emph{injetivo}. A condição \emph{a)} implica, portanto,
+necessariamente, que em cada uma das relações (\EGALink{0.17.3.3.3}{17.3.3.3}), (\EGALink{0.17.3.3.4}{17.3.3.4}) e
+(\EGALink{0.17.3.3.5}{17.3.3.5}), os dois membros são \emph{iguais}; ora, a igualdade em (\EGALink{0.17.3.3.4}{17.3.3.4})
+(resp. (\EGALink{0.17.3.3.5}{17.3.3.5})) significa que $A$ (resp. $B\otimes_A k$) é
+\emph{regular} (\EGALink{0.17.1.1}{17.1.1}); provou-se assim que \emph{a)} implica \emph{e)}.
+\end{proof}
+
+\begin{proposition}[17.3.4]
+\label{0.17.3.4-fr}
+Seja $A$ um anel local regular de dimensão $n$, $\mathfrak{m}$ seu ideal
+maximal. Para todo $A$-módulo não nulo de tipo finito $M$, tem-se
+\begin{equation}
+\label{0.17.3.4.1-fr}
+\tag{17.3.4.1}
+  \operatorname{prof}(M)+\operatorname{dim.proj}(M)=n.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Argumentem-se por indução sobre $m=\operatorname{prof}(M)$. Se $m=0$, sabe-se
+por (\EGALink{0.16.4.6}{16.4.6}, (i)) que existe um sub-$A$-módulo $N$ de $M$ isomorfo a
+$k=A/\mathfrak{m}$; aplicando a sequência exata de Tor à sequência exata
+$0\longrightarrow N\longrightarrow M\longrightarrow M/N\longrightarrow0$,
+obtém-se uma sequência exata
+\[
+  \operatorname{Tor}^A_{n+1}(M/N,k)\longrightarrow
+  \operatorname{Tor}^A_n(N,k)\longrightarrow
+  \operatorname{Tor}^A_n(M,k),
+\]
+e a hipótese de que $A$ é regular implica
+$\operatorname{Tor}^A_{n+1}(M/N,k)=0$ ((\EGALink{0.17.3.1.1}{17.3.1.1}) e (\EGALink{0.17.2.6}{17.2.6})); logo,
+$\operatorname{Tor}^A_n(k,k)$ é isomorfo a um sub-$A$-módulo de
+$\operatorname{Tor}^A_n(M,k)$; aplicando novamente (\EGALink{0.17.3.1.1}{17.3.1.1}) e (\EGALink{0.17.2.6}{17.2.6}),
+vê-se que $\operatorname{Tor}^A_n(M,k)\neq0$, portanto
+$\operatorname{dim.proj}(M)\geq n$ (\EGALink{0.17.2.6}{17.2.6}); mas, como
+$\operatorname{dim.proj}(M)\leq n$ por (\EGALink{0.17.3.1.1}{17.3.1.1}), tem-se de fato
+$\operatorname{dim.proj}(M)=n$.
+Suponhamos agora que $m>0$, e seja $x$ um elemento $M$-regular pertencente a
+$\mathfrak{m}$; sabe-se então por (\EGALink{0.16.4.6}{16.4.6}, (ii)) que
+$\operatorname{prof}(M/xM)=m\setmin 1$ e, por outro lado, por (\EGALink{0.17.2.7}{17.2.7}),
+$\operatorname{dim.proj}(M/xM)=\operatorname{dim.proj}(M)+1$; a hipótese de
+indução prova imediatamente a relação (\EGALink{0.17.3.4.1}{17.3.4.1}).
+\end{proof}
+
+\oldpage[0\textsubscript{IV-1}]{50}
+
+\begin{corollary}[17.3.5]
+\label{0.17.3.5-fr}
+\begin{enumerate}
+  \item[\rm(i)] Seja $A$ um anel local regular de dimensão $n$; para que um
+  $A$-módulo de tipo finito $M\neq0$ seja livre, é necessário e suficiente
+  que $M$ seja um $A$-módulo Cohen-Macaulay de dimensão $n$.
+  \item[\rm(ii)] Sejam $A$ um anel local regular, $B$ um anel local e
+  $\rho:A\to B$ um homomorfismo local que faz de $B$ um $A$-módulo de tipo finito. Para que $B$ seja um $A$-módulo livre, é necessário e suficiente que
+  $B$ seja um anel Cohen-Macaulay e que $\rho$ seja injetivo \textup{(ou,
+  equivalentemente por (\EGALink{0.16.1.5}{16.1.5}), que $\dim(B)=\dim(A)$)}.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(i) Isto resulta de (\EGALink{0.17.3.4.1}{17.3.4.1}) e do fato de que, para um $A$-módulo de tipo finito, ser projetivo equivale a ser livre (Bourbaki, \emph{Alg. comm.},
+cap.~II, \S~3, n\textsuperscript{o}~2, cor.~2 da prop.~5); portanto, os $A$-módulos livres
+de tipo finito $M$ são caracterizados pela relação
+$\operatorname{dim.proj}(M)=0$ (\EGALink{0.17.2.2}{17.2.2}, (i)).
+
+(ii) Dizer que $B$ é um anel Cohen-Macaulay equivale a dizer que $B$ é um
+$A$-\emph{módulo} Cohen-Macaulay (\EGALink{0.16.5.3}{16.5.3}); portanto, basta aplicar (i), pois
+$\dim B=\dim A$ (\EGALink{0.16.1.5}{16.1.5}).
+\end{proof}
+
+\begin{env}[17.3.6]
+\label{0.17.3.6-fr}
+Diz-se que um anel noetheriano $A$ é \emph{regular} se, para todo ideal
+primo $\mathfrak{p}$ de $A$, o anel local $A_{\mathfrak{p}}$ é regular;
+quando o próprio $A$ é um anel \emph{local}, decorre de (\EGALink{0.17.3.2}{17.3.2}) que essa definição
+é equivalente à de (\EGALink{0.17.1.2}{17.1.2}). Para que $A$ seja regular, \emph{basta}, em virtude de
+(\EGALink{0.17.3.2}{17.3.2}), que $A_{\mathfrak{m}}$ seja regular para todo ideal maximal
+$\mathfrak{m}$ de $A$. Além disso, decorre imediatamente dessa definição que,
+para todo conjunto multiplicativo $S$ de $A$, $S^{-1}A$ é regular.
+\end{env}
+
+\begin{proposition}[17.3.7]
+\label{0.17.3.7-fr}
+Se $A$ é um anel noetheriano regular, todo anel de polinômios
+$A[T_1,\ldots,T_n]$ é regular.\NotaEdicao{A referência (17.1.10) deve ser substituída por (\EGALink{0.17.3.3}{17.3.3}), conforme a Lista~3. Ver \EGALink{errata3-A18}{Lista~3, A, 0IV 17.3.7}.}
+\end{proposition}
+
+\begin{proof}
+Basta evidentemente provar que o anel de polinômios $B=A[T]$ é regular; como
+$B$ é um $A$-módulo livre, para todo ideal primo $\mathfrak{q}$ de $B$,
+$B_{\mathfrak{q}}$ é um $A_{\mathfrak{p}}$-módulo plano, onde
+$\mathfrak{p}=\mathfrak{q}\cap A$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.3.1}{6.3.1}); basta então,
+em virtude de (17.1.10), provar que
+$B_{\mathfrak{q}}/\mathfrak{p}B_{\mathfrak{q}}$ é regular, e, como esse
+anel é um anel local em um ideal primo de
+$A_{\mathfrak{p}}[T]/\mathfrak{p}A_{\mathfrak{p}}[T]=k[T]$ (onde $k$ é o
+corpo residual $A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}}$), basta
+provar que $C=k[T]$ é regular; ora, sendo $C$ principal,
+os anéis locais nos ideais primos de $C$ são anéis de valoração discreta ou
+um corpo (para o ideal $(0)$), portanto regulares (\EGALink{0.17.1.4}{17.1.4}), o que conclui a
+demonstração.
+\end{proof}
+
+\begin{corollary}[17.3.8]
+\label{0.17.3.8-fr}
+Se $A$ é um anel regular, todo anel de séries formais
+$A[[T_1,\ldots,T_n]]$ é regular.
+\end{corollary}
+
+\begin{proof}
+Seja $\mathfrak{J}$ o ideal gerado pelos $T_i$ no anel de polinômios
+$A[T_1,\ldots,T_n]$; como este último é regular por (\EGALink{0.17.3.7}{17.3.7}), e
+$A[[T_1,\ldots,T_n]]$ é o completamento de $A[T_1,\ldots,T_n]$ para a
+topologia $\mathfrak{J}$-pré-ádica (Bourbaki, \emph{Alg. comm.}, cap.~III,
+\S~2, n\textsuperscript{o}~12, \emph{Exemplo 1}), a conclusão decorre do lema seguinte.
+\end{proof}
+
+\begin{lemma}[17.3.8.1]
+\label{0.17.3.8.1-fr}
+Sejam $A$ um anel regular, $\mathfrak{J}$ um ideal de $A$, e
+$\widehat{A}$ o completamento separado de $A$ para a topologia
+$\mathfrak{J}$-pré-ádica. Então $\widehat{A}$ é regular.
+\end{lemma}
+
+\begin{proof}
+Com efeito, basta ver, por (\EGALink{0.17.3.6}{17.3.6}), que, para todo ideal \emph{maximal}
+$\mathfrak{n}$ de $\widehat{A}$, o anel local
+$\widehat{A}_{\mathfrak{n}}$ é regular; sabe-se (Bourbaki,
+\emph{Alg. comm.}, cap.~III, \S~3, n\textsuperscript{o}~4, prop.~8) que
+$\mathfrak{n}$
+\oldpage[0\textsubscript{IV-1}]{51}
+é da forma $\mathfrak{m}\widehat{A}$, onde $\mathfrak{m}$ é um ideal
+maximal de $A$ que contém $\mathfrak{J}$, e que o homomorfismo canônico
+$A\to\widehat{A}$ induz um homomorfismo \emph{injetivo}
+$A_{\mathfrak{m}}\to\widehat{A}_{\mathfrak{n}}$, tal que a topologia
+$\mathfrak{n}\widehat{A}_{\mathfrak{n}}$-pré-ádica de
+$\widehat{A}_{\mathfrak{n}}$ induza em $A_{\mathfrak{m}}$ a topologia
+$\mathfrak{m}A_{\mathfrak{m}}$-pré-ádica, e que $A_{\mathfrak{m}}$ seja
+denso em $\widehat{A}_{\mathfrak{n}}$ para a topologia
+$\mathfrak{n}\widehat{A}_{\mathfrak{n}}$-pré-ádica; por conseguinte, os
+\emph{completamentos} dos anéis locais noetherianos $A_{\mathfrak{m}}$ e
+$\widehat{A}_{\mathfrak{n}}$ são canonicamente \emph{isomorfos}. Ora, por
+hipótese $A_{\mathfrak{m}}$ é regular, logo seu completamento também o é
+(\EGALink{0.17.1.5}{17.1.5}); e, como o completamento de $\widehat{A}_{\mathfrak{n}}$ é regular,
+o mesmo vale para $\widehat{A}_{\mathfrak{n}}$ por (\EGALink{0.17.1.5}{17.1.5}).
+\end{proof}
+
+\begin{corollary}[17.3.9]
+\label{0.17.3.9-fr}
+Seja $A$ um anel noetheriano, quociente de um anel noetheriano regular $B$.
+Se $C$ é uma $A$-álgebra de tipo finito, todo anel de frações $S^{-1}C$
+de $C$ é quociente de um anel regular.
+\end{corollary}
+
+\begin{proof}
+Com efeito, $C$ é quociente de um anel de polinômios $A[T_1,\ldots,T_n]$;
+como $A=B/\mathfrak{J}$, onde $\mathfrak{J}$ é um ideal de $B$, tem-se
+$A[T_1,\ldots,T_n]=B[T_1,\ldots,T_n]/\mathfrak{J}B[T_1,\ldots,T_n]$; em
+virtude de (\EGALink{0.17.3.7}{17.3.7}), pode-se, portanto, reduzir ao caso em que $C$ é
+quociente de um anel regular $B'$; mas, se $S'$ é a imagem inversa de $S$ em
+$B'$, então $S'$ é um conjunto multiplicativo de $B'$ e $S^{-1}C$ é um anel
+quociente de $S'^{-1}B'$, de modo que finalmente tudo se reduz a ver que, quando
+$C$ é \emph{regular}, o mesmo ocorre com $S^{-1}C$, como se viu em (\EGALink{0.17.3.6}{17.3.6}).
+\end{proof}
+
+A importância dos quocientes de anéis regulares decorre, entre outras coisas,
+da propriedade precedente e do fato de que são anéis \emph{catenários}
+(\EGALink{0.16.5.12}{16.5.12}).
+
+Todos os anéis importantes nas aplicações à Geometria Algébrica são quocientes
+de anéis regulares.

@@ -1,0 +1,677 @@
+\section{Anéis de frações}
+\label{section:0.1-fr}
+
+\setcounter{subsection}{-1}
+\subsection{Anéis e álgebras}
+\label{subsection:0.1.0-fr}
+
+\oldpage[0\textsubscript{I}]{11}
+\begin{env}[1.0.1]
+\label{0.1.0.1-fr}
+Todos os anéis considerados neste tratado terão um \emph{elemento unidade};
+todos os módulos sobre um anel desse tipo serão supostos \emph{unitários}; os homomorfismos de anéis serão sempre supostos \emph{levar o elemento unidade ao elemento unidade}; salvo indicação expressa em contrário, um subanel de um anel $A$ será suposto \emph{conter o elemento unidade de $A$}.
+Consideraremos sobretudo anéis \emph{comutativos}, e quando falarmos de anel sem especificar, ficará subentendido que se trata de um anel comutativo.
+Se $A$ é um anel não necessariamente comutativo, por $A$-módulo entenderemos sempre um módulo \emph{à esquerda}, salvo indicação expressa em contrário.
+\end{env}
+
+\begin{env}[1.0.2]
+\label{0.1.0.2-fr}
+Sejam $A$, $B$ dois anéis não necessariamente comutativos, e $\varphi:A\to B$ um homomorfismo.
+Todo $B$-módulo à esquerda (respectivamente, à direita) $M$ pode ser munido de uma estrutura de $A$-módulo à esquerda (respectivamente, à direita) pondo $a.m=\varphi(a).m$ (respectivamente, $m.a=m.\varphi(a)$); quando for necessário distinguir em $M$ as estruturas de $A$-módulo e de $B$-módulo, denotaremos por $M_{[\varphi]}$ o $A$-módulo à esquerda (respectivamente, à direita) assim definido.
+Se $L$ é um $A$-módulo, um homomorfismo $u:L\to M_{[\varphi]}$ é, portanto, um homomorfismo de grupos comutativos tal que $u(a.x)=\varphi(a).u(x)$ para $a\in A$, $x\in L$; diz-se também que é um \emph{$\varphi$-homomorfismo} $L\to M$, e que o par $(\varphi,u)$ (ou, por abuso de linguagem, $u$) é um \emph{di-homomorfismo} de $(A,L)$ em $(B,M)$.
+Os pares $(A,L)$ formados por um anel $A$ e um $A$-módulo $L$ formam, portanto, uma \emph{categoria} cujos morfismos são os di-homomorfismos.
+\end{env}
+
+\begin{env}[1.0.3]
+\label{0.1.0.3-fr}
+Sob as hipóteses de (\EGALink{0.1.0.2}{1.0.2}), se $\mathfrak{J}$ é um ideal à esquerda (respectivamente, à direita) de $A$, denotaremos por $B\mathfrak{J}$ (respectivamente, $\mathfrak{J}B$) o ideal à esquerda (respectivamente, à direita) $B\varphi(\mathfrak{J})$ (respectivamente, $\varphi(\mathfrak{J})B$) de $B$ gerado por $\varphi(\mathfrak{J})$; é também a imagem do homomorfismo canônico $B\otimes_A\mathfrak{J}\to B$ (respectivamente, $\mathfrak{J}\otimes_A B\to B$) de $B$-módulos à esquerda (respectivamente, à direita).
+\end{env}
+
+%
+
+
+%
+%
+%
+\begin{env}[1.0.4]
+\label{0.1.0.4-fr}
+Se $A$ é um anel (comutativo) e $B$ um anel não necessariamente comutativo, dar uma estrutura de \emph{$A$-álgebra} em $B$ equivale a dar um homomorfismo de anéis $\varphi:A\to B$ tal que $\varphi(A)$ esteja contido no centro de $B$.
+Para todo ideal $\mathfrak{J}$ de $A$, $\mathfrak{J}B=B\mathfrak{J}$ é então um ideal bilateral de $B$, e, para todo $B$-módulo $M$, $\mathfrak{J}M$ é então um $B$-módulo igual a $(B\mathfrak{J})M$.
+\end{env}
+
+\begin{env}[1.0.5]
+\label{0.1.0.5-fr}
+Não voltaremos às noções de \emph{módulo de tipo finito} e de \emph{álgebra} (comutativa) \emph{de tipo finito}; dizer que um $A$-módulo $M$ é de tipo finito significa que existe
+
+\oldpage[0\textsubscript{I}]{12}
+uma sequência exata $A^p\to M\to 0$.
+Diz-se que um $A$-módulo $M$ admite uma \emph{apresentação finita} se é isomorfo ao conúcleo de um homomorfismo $A^p\to A^q$; em outras palavras, se existe uma sequência exata $A^p\to A^q\to M\to 0$.
+Observe-se que, sobre um anel \emph{noetheriano} $A$, todo $A$-módulo de tipo finito admite uma apresentação finita.
+
+Recordemos que uma $A$-álgebra $B$ é dita \emph{integral sobre $A$} se todo elemento de $B$ é raiz em $B$ de um polinômio mônico com coeficientes em $A$; isso equivale a dizer que todo elemento de $B$ está contido em uma subálgebra de $B$ que é um \emph{$A$-módulo de tipo finito}.
+Quando isso ocorre e $B$ é comutativa, a subálgebra de $B$ gerada por uma parte finita de $B$ é um $A$-módulo de tipo finito; portanto, para que a álgebra comutativa $B$ seja integral e de tipo finito sobre $A$, é necessário e suficiente que $B$ seja um $A$-módulo de tipo finito; diz-se então também que $B$ é uma $A$-álgebra \emph{integral finita} (ou simplesmente \emph{finita}, se não houver risco de confusão).
+Observe-se que, nessas definições, não se supõe que o homomorfismo $A\to B$ que define a estrutura de $A$-álgebra seja injetivo.
+\end{env}
+
+\begin{env}[1.0.6]
+\label{0.1.0.6-fr}
+Um \emph{anel íntegro} é um anel no qual o produto de uma família finita de elementos $\neq 0$ é $\neq 0$; isso equivale a dizer que, em tal anel, tem-se $0\neq 1$ e o produto de dois elementos $\neq 0$ é não nulo.
+Um ideal \emph{primo} de um anel $A$ é um ideal $\mathfrak{p}$ tal que $A/\mathfrak{p}$ seja um anel íntegro; isso implica, portanto, que $\mathfrak{p}\neq A$.
+Para que um anel $A$ tenha pelo menos um ideal primo, é necessário e suficiente que $A\neq\{0\}$.
+\end{env}
+
+\begin{env}[1.0.7]
+\label{0.1.0.7-fr}
+Um anel \emph{local} é um anel $A$ no qual existe um único ideal maximal, que é então o complemento do conjunto dos elementos invertíveis e contém todos os ideais $\neq A$.
+Se $A$ e $B$ são dois anéis locais, e $\mathfrak{m}$ e $\mathfrak{n}$ seus respectivos ideais maximais, diz-se que um homomorfismo $\varphi:A\to B$ é \emph{local} se $\varphi(\mathfrak{m})\subset\mathfrak{n}$ (ou, equivalentemente, se $\varphi^{-1}(\mathfrak{n})=\mathfrak{m}$).
+Passando aos quocientes, tal homomorfismo define um monomorfismo do corpo residual $A/\mathfrak{m}$ no corpo residual $B/\mathfrak{n}$.
+A composição de dois homomorfismos locais é um homomorfismo local.
+\end{env}
+
+%
+
+
+%
+\subsection{Radical de um ideal. Nilradical e radical de um anel}
+\label{subsection:0.1.1-fr}
+
+\begin{env}[1.1.1]
+\label{0.1.1.1-fr}
+Seja $\mathfrak{a}$ um ideal de um anel $A$; o \emph{radical} de $\mathfrak{a}$, denotado por $\mathfrak{r}(\mathfrak{a})$, é o conjunto dos $x\in A$ tais que $x^n\in\mathfrak{a}$ para pelo menos um inteiro $n>0$; é um ideal que contém $\mathfrak{a}$.
+Tem-se $\mathfrak{r}(\mathfrak{r}(\mathfrak{a}))=\mathfrak{r}(\mathfrak{a})$; a relação $\mathfrak{a}\subset\mathfrak{b}$ implica $\mathfrak{r}(\mathfrak{a})\subset\mathfrak{r}(\mathfrak{b})$; o radical de uma interseção finita de ideais é a interseção de seus radicais.
+Se $\varphi$ é um homomorfismo de um anel $A'$ em $A$, tem-se $\mathfrak{r}(\varphi^{-1}(\mathfrak{a}))=\varphi^{-1}(\mathfrak{r}(\mathfrak{a}))$ para todo ideal $\mathfrak{a}\subset A$.
+Para que um ideal seja o radical de um ideal, é necessário e suficiente que seja uma interseção de ideais primos.
+O radical de um ideal $\mathfrak{a}$ é a interseção dos ideais primos \emph{minimais} entre aqueles que contêm $\mathfrak{a}$; se $A$ é noetheriano, esses ideais primos minimais são em número finito.
+
+O radical do ideal $(0)$ também é chamado de \emph{nilradical} de $A$; é o conjunto $\mathfrak{N}$ dos elementos nilpotentes de $A$.
+Diz-se que o anel $A$ é \emph{reduzido} se $\mathfrak{N}=(0)$; para todo anel $A$, o quociente $A/\mathfrak{N}$ de $A$ por seu nilradical é um anel reduzido.
+\end{env}
+
+\begin{env}[1.1.2]
+\label{0.1.1.2-fr}
+Lembremos que o \emph{radical} $\mathfrak{R}(A)$ de um anel $A$ (não necessariamente comutativo) é a interseção dos ideais maximais à esquerda de $A$ (e também a interseção dos ideais maximais à direita).
+O radical de $A/\mathfrak{R}(A)$ é $(0)$.
+\end{env}
+
+%
+
+
+%
+\oldpage[0\textsubscript{I}]{13}
+\subsection{Módulos e anéis de frações}
+\label{subsection:0.1.2-fr}
+
+\begin{env}[1.2.1]
+\label{0.1.2.1-fr}
+Diz-se que um subconjunto $S$ de um anel $A$ é \emph{multiplicativo} se $1\in S$ e se o produto de dois elementos de $S$ pertence a $S$.
+Os exemplos mais importantes para o que segue serão: $1^\circ$ o conjunto $S_f$ das potências $f^n$ ($n\geq 0$) de um elemento $f\in A$; $2^\circ$ o complementar $A\setmin\mathfrak{p}$ de um ideal \emph{primo} $\mathfrak{p}$ de $A$.
+\end{env}
+
+\begin{env}[1.2.2]
+\label{0.1.2.2-fr}
+Sejam $S$ um subconjunto multiplicativo de um anel $A$ e $M$ um $A$-módulo; no conjunto $M\times S$, a relação entre pares $(m_1,s_1)$, $(m_2,s_2)$:
+\[
+  \text{<<~existe $s\in S$ tal que $s(s_1m_2-s_2m_1)=0$~>>}
+\]
+é uma relação de equivalência.
+Denota-se por $S^{-1}M$ o conjunto quociente de $M\times S$ por essa relação, e por $m/s$ a imagem canônica em $S^{-1}M$ do par $(m,s)$; chama-se aplicação \emph{canônica} de $M$ em $S^{-1}M$ a aplicação $i_M^S:m\to m/1$ (também denotada por $i^S$).
+Essa aplicação, em geral, não é nem injetiva nem sobrejetiva; seu núcleo é o conjunto dos $m\in M$ tais que existe um $s\in S$ para o qual $sm=0$.
+
+Em $S^{-1}M$ define-se uma lei de grupo aditivo tomando
+\[
+  (m_1/s_1)+(m_2/s_2)=(s_2m_1+s_1m_2)/(s_1s_2)
+\]
+(verifica-se que isso independe das expressões dos elementos de $S^{-1}M$ considerados).
+Em $S^{-1}A$ define-se, além disso, uma lei multiplicativa tomando $(a_1/s_1)(a_2/s_2)=(a_1a_2)/(s_1s_2)$, e finalmente uma lei externa em $S^{-1}M$, com $S^{-1}A$ como conjunto de operadores, pondo $(a/s)(m/s')=(am)/(ss')$.
+Verifica-se assim que $S^{-1}A$ é munido de uma estrutura de anel (chamado \emph{anel de frações de $A$ com denominadores em $S$}) e $S^{-1}M$ de uma estrutura de $S^{-1}A$-módulo (chamado \emph{módulo de frações de $M$ com denominadores em $S$}); para todo $s\in S$, $s/1$ é invertível em $S^{-1}A$, e seu inverso é $1/s$.
+A aplicação canônica $i_A^S$ (respectivamente $i_M^S$) é um homomorfismo de anéis (respectivamente um homomorfismo de $A$-módulos, considerando $S^{-1}M$ como $A$-módulo por meio do homomorfismo $i_A^S:A\to S^{-1}A$).
+\end{env}
+
+\begin{env}[1.2.3]
+\label{0.1.2.3-fr}
+Se $S_f=\{f^n\}_{n\geq 0}$ para um $f\in A$, escreve-se $A_f$ e $M_f$ em vez de $S_f^{-1}A$ e $S_f^{-1}M$; quando $A_f$ é considerado como álgebra sobre $A$, pode-se escrever $A_f=A[1/f]$.
+$A_f$ é isomorfo à álgebra quociente $A[T]/(fT-1)A[T]$.
+Quando $f=1$, $A_f$ e $M_f$ se identificam canonicamente com $A$ e $M$; se $f$ é nilpotente, $A_f$ e $M_f$ se reduzem a $0$.
+
+Quando $S=A\setmin\mathfrak{p}$, onde $\mathfrak{p}$ é um ideal primo de $A$, escreve-se $A_{\mathfrak{p}}$ e $M_{\mathfrak{p}}$ em vez de $S^{-1}A$ e $S^{-1}M$; $A_{\mathfrak{p}}$ é um \emph{anel local} cujo ideal maximal $\mathfrak{q}$ é gerado por $i_A^S(\mathfrak{p})$, e tem-se $(i_A^S)^{-1}(\mathfrak{q})=\mathfrak{p}$; passando aos quocientes, $i_A^S$ dá um monomorfismo do anel íntegro $A/\mathfrak{p}$ no corpo $A_{\mathfrak{p}}/\mathfrak{q}$, que se identifica com o corpo de frações de $A/\mathfrak{p}$.
+\end{env}
+
+%
+
+
+%
+\begin{env}[1.2.4]
+\label{0.1.2.4-fr}
+O anel de frações $S^{-1}A$ e o homomorfismo canônico $i_A^S$ são solução de um \emph{problema de aplicação universal}: todo homomorfismo $u$ de $A$ em um anel $B$ tal que $u(S)$ é formado por elementos \emph{invertíveis} em $B$ se fatora de uma única maneira
+\[
+  u:A\xrightarrow[i_A^S]{}S^{-1}A\xrightarrow[u^*]{}B
+\]
+
+\oldpage[0\textsubscript{I}]{14}
+onde $u^*$ é um homomorfismo de anéis.
+Sob as mesmas hipóteses, sejam $M$ um $A$-módulo, $N$ um $B$-módulo e $v:M\to N$ um homomorfismo de $A$-módulos (para a estrutura de $A$-módulo em $N$ definida por $u:A\to B$); então $v$ se fatora de uma única maneira
+\[
+  v:M\xrightarrow[i_M^S]{}S^{-1}M\xrightarrow[v^*]{}N
+\]
+onde $v^*$ é um homomorfismo de $S^{-1}A$-módulos (para a estrutura de $S^{-1}A$-módulo em $N$ definida por $u^*$).
+\end{env}
+
+\begin{env}[1.2.5]
+\label{0.1.2.5-fr}
+Define-se um isomorfismo canônico $S^{-1}A\otimes_A M\xrightarrow{\sim}S^{-1}M$ de $S^{-1}A$-módulos fazendo corresponder ao elemento $(a/s)\otimes m$ o elemento $(am)/s$; o isomorfismo inverso leva $m/s$ a $(1/s)\otimes m$.
+\end{env}
+
+\begin{env}[1.2.6]
+\label{0.1.2.6-fr}
+Para todo ideal $\mathfrak{a}'$ de $S^{-1}A$, $\mathfrak{a}=(i_A^S)^{-1}(\mathfrak{a}')$ é um ideal de $A$, e $\mathfrak{a}'$ é o ideal de $S^{-1}A$ gerado por $i_A^S(\mathfrak{a})$, que se identifica com $S^{-1}\mathfrak{a}$ (\EGALink{0.1.3.2}{1.3.2}).
+A aplicação $\mathfrak{p}'\to(i_A^S)^{-1}(\mathfrak{p}')$ é um isomorfismo, para a estrutura de ordem, do conjunto dos ideais \emph{primos} de $S^{-1}A$ sobre o conjunto dos ideais primos $\mathfrak{p}$ de $A$ tais que $\mathfrak{p}\cap S=\varnothing$.
+Além disso, os anéis locais $A_{\mathfrak{p}}$ e $(S^{-1}A)_{S^{-1}\mathfrak{p}}$ são então canonicamente (\EGALink{0.1.5.1}{1.5.1}) isomorfos.
+\end{env}
+
+\begin{env}[1.2.7]
+\label{0.1.2.7-fr}
+Quando $A$ é um \emph{anel íntegro}, cujo corpo de frações se denota por $K$, a aplicação canônica $i_A^S:A\to S^{-1}A$ é injetiva para todo subconjunto multiplicativo $S$ que não contém $0$, e $S^{-1}A$ se identifica então canonicamente com um subanel de $K$ que contém $A$.
+Em particular, para todo ideal primo $\mathfrak{p}$ de $A$, $A_{\mathfrak{p}}$ é um anel local que contém $A$, de ideal maximal $\mathfrak{p}A_{\mathfrak{p}}$, e tem-se $\mathfrak{p}A_{\mathfrak{p}}\cap A=\mathfrak{p}$.
+\end{env}
+
+\begin{env}[1.2.8]
+\label{0.1.2.8-fr}
+Se $A$ é um anel \emph{reduzido} (\EGALink{0.1.1.1}{1.1.1}), o mesmo vale para $S^{-1}A$: de fato, se $(x/s)^n=0$ para $x\in A$, $s\in S$, isso significa que existe $s'\in S$ tal que $s'x^n=0$, donde $(s'x)^n=0$, o que, por hipótese, implica $s'x=0$, e portanto $x/s=0$.
+\end{env}
+
+%
+
+
+%
+\subsection{Propriedades funtoriais}
+\label{subsection:0.1.3-fr}
+
+\begin{env}[1.3.1]
+\label{0.1.3.1-fr}
+Sejam $M$, $N$ dois $A$-módulos, e $u$ um $A$-homomorfismo $M\to N$.
+Se $S$ é um subconjunto multiplicativo de $A$, define-se um $S^{-1}A$-homomorfismo $S^{-1}M\to S^{-1}N$, denotado por $S^{-1}u$, pondo $(S^{-1}u)(m/s)=u(m)/s$; se $S^{-1}M$ e $S^{-1}N$ são identificados canonicamente com $S^{-1}A\otimes_A M$ e $S^{-1}A\otimes_A N$ (\EGALink{0.1.2.5}{1.2.5}), $S^{-1}u$ é identificado com $1\otimes u$.
+Se $P$ é um terceiro $A$-módulo, e $v$ um $A$-homomorfismo $N\to P$, tem-se $S^{-1}(v\circ u)=(S^{-1}v)\circ(S^{-1}u)$; em outras palavras, $S^{-1}M$ é um \emph{funtor covariante em $M$}, da categoria dos $A$-módulos na dos $S^{-1}A$-módulos (com $A$ e $S$ fixados).
+\end{env}
+
+\begin{env}[1.3.2]
+\label{0.1.3.2-fr}
+O funtor $S^{-1}M$ é \emph{exato}; em outras palavras, se a sequência
+\[
+  M\xrightarrow{u}N\xrightarrow{v}P
+\]
+é exata, o mesmo vale para a sequência
+\[
+  S^{-1}M\xrightarrow{S^{-1}u}S^{-1}N\xrightarrow{S^{-1}v}S^{-1}P.
+\]
+Em particular, se $u:M\to N$ é injetivo (respectivamente sobrejetivo), o mesmo vale para $S^{-1}u$;
+
+\oldpage[0\textsubscript{I}]{15}
+se $N$ e $P$ são dois submódulos de $M$, $S^{-1}N$ e $S^{-1}P$ se identificam canonicamente com submódulos de $S^{-1}M$, e tem-se
+\[
+  S^{-1}(N+P)=S^{-1}N+S^{-1}P
+  \quad\text{e}\quad
+  S^{-1}(N\cap P)=(S^{-1}N)\cap(S^{-1}P).
+\]
+\end{env}
+
+\begin{env}[1.3.3]
+\label{0.1.3.3-fr}
+Seja $(M_\alpha,\varphi_{\beta\alpha})$ um sistema indutivo de $A$-módulos; então $(S^{-1}M_\alpha,S^{-1}\varphi_{\beta\alpha})$ é um sistema indutivo de $S^{-1}A$-módulos.
+Expressando os $S^{-1}M_\alpha$ e $S^{-1}\varphi_{\beta\alpha}$ como produtos tensoriais (\EGALink{0.1.2.5}{1.2.5} e \EGALink{0.1.3.1}{1.3.1}), segue da comutação das operações de produto tensorial e de limite indutivo que se tem um isomorfismo canônico
+\[
+  S^{-1}\varinjlim M_\alpha\xrightarrow{\sim}\varinjlim S^{-1}M_\alpha
+\]
+o que também se exprime dizendo que o funtor $S^{-1}M$ (em $M$) \emph{comuta com os limites indutivos}.
+\end{env}
+
+\begin{env}[1.3.4]
+\label{0.1.3.4-fr}
+Sejam $M$, $N$ dois $A$-módulos; existe um isomorfismo canônico \emph{funtorial} (em $M$ e $N$)
+\[
+  (S^{-1}M)\otimes_{S^{-1}A}(S^{-1}N)
+  \xrightarrow{\sim}
+  S^{-1}(M\otimes_A N)
+\]
+que transforma $(m/s)\otimes(n/t)$ em $(m\otimes n)/st$.
+\end{env}
+
+\begin{env}[1.3.5]
+\label{0.1.3.5-fr}
+Tem-se igualmente um homomorfismo \emph{funtorial} (em $M$ e $N$)
+\[
+  S^{-1}\operatorname{Hom}_A(M,N)
+  \longrightarrow
+  \operatorname{Hom}_{S^{-1}A}(S^{-1}M,S^{-1}N)
+\]
+que faz corresponder a $u/s$ o homomorfismo $m/t\to u(m)/st$.
+Quando $M$ tem uma \emph{apresentação finita}, o homomorfismo anterior é um \emph{isomorfismo}: isso é imediato quando $M$ é da forma $A^r$, e passa-se daí ao caso geral partindo da sequência exata $A^p\to A^q\to M\to 0$ e usando a exatidão do funtor $S^{-1}M$ e a exatidão à esquerda do funtor $\operatorname{Hom}_A(M,N)$ em $M$.
+Note-se que esse caso sempre ocorre quando $A$ é \emph{noetheriano} e o $A$-módulo $M$ é \emph{de tipo finito}.
+\end{env}
+
+%
+
+
+%
+\subsection{Mudança de subconjunto multiplicativo}
+\label{subsection:0.1.4-fr}
+
+\begin{env}[1.4.1]
+\label{0.1.4.1-fr}
+Sejam $S$, $T$ dois subconjuntos multiplicativos de um anel $A$ tais que $S\subset T$; existe um homomorfismo canônico $\rho_A^{T,S}$ (ou simplesmente $\rho^{T,S}$) de $S^{-1}A$ em $T^{-1}A$, que faz corresponder ao elemento denotado por $a/s$ de $S^{-1}A$ o elemento denotado por $a/s$ em $T^{-1}A$; tem-se
+$i_A^T=\rho_A^{T,S}\circ i_A^S$
+Para todo $A$-módulo $M$, existe também uma aplicação $S^{-1}A$-linear de $S^{-1}M$ em $T^{-1}M$ (considerando este último como $S^{-1}A$-módulo por meio do homomorfismo $\rho_A^{T,S}$), que faz corresponder ao elemento $m/s$ de $S^{-1}M$ o elemento $m/s$ de $T^{-1}M$; denota-se essa aplicação por $\rho_M^{T,S}$, ou simplesmente por $\rho^{T,S}$, e tem-se ainda
+$i_M^T=\rho_M^{T,S}\circ i_M^S$
+na identificação canônica (\EGALink{0.1.2.5}{1.2.5}), $\rho_M^{T,S}$ se identifica com $\rho_A^{T,S}\otimes 1$.
+O homomorfismo $\rho_M^{T,S}$ é um \emph{morfismo funtorial} (ou transformação natural) do funtor $S^{-1}M$ no funtor $T^{-1}M$; em outras palavras, o diagrama
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+S^{-1}M \arrow[r,"S^{-1}u"] \arrow[d,"\rho_M^{T,S}"'] & S^{-1}N \arrow[d,"\rho_N^{T,S}"] \\
+T^{-1}M \arrow[r,"T^{-1}u"] & T^{-1}N
+\end{tikzcd}
+\]
+
+\oldpage[0\textsubscript{I}]{16}
+é comutativo para todo homomorfismo $u:M\to N$; note-se ainda que $T^{-1}u$ é inteiramente determinado por $S^{-1}u$, pois, para $m\in M$ e $t\in T$, tem-se
+\[
+  (T^{-1}u)(m/t)=(t/1)^{-1}\rho^{T,S}\bigl((S^{-1}u)(m/1)\bigr).
+\]
+\end{env}
+
+\begin{env}[1.4.2]
+\label{0.1.4.2-fr}
+Com as mesmas notações, para dois $A$-módulos $M$, $N$, os diagramas (cf. (\EGALink{0.1.3.4}{1.3.4}) e (\EGALink{0.1.3.5}{1.3.5}))
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+(S^{-1}M)\otimes_{S^{-1}A}(S^{-1}N) \arrow[r,"\sim"] \arrow[d]
+  & S^{-1}(M\otimes_A N) \arrow[d]
+  \\
+(T^{-1}M)\otimes_{T^{-1}A}(T^{-1}N) \arrow[r,"\sim"]
+  & T^{-1}(M\otimes_A N)
+\end{tikzcd}
+\]
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+S^{-1}\operatorname{Hom}_A(M,N) \arrow[r] \arrow[d]
+  & \operatorname{Hom}_{S^{-1}A}(S^{-1}M,S^{-1}N) \arrow[d] \\
+T^{-1}\operatorname{Hom}_A(M,N) \arrow[r]
+  & \operatorname{Hom}_{T^{-1}A}(T^{-1}M,T^{-1}N)
+\end{tikzcd}
+\]
+são comutativos.
+\end{env}
+
+\begin{env}[1.4.3]
+\label{0.1.4.3-fr}
+Há um caso importante em que o homomorfismo $\rho^{T,S}$ é \emph{bijetivo}, a saber, quando todo elemento de $T$ é divisor de um elemento de $S$; identificam-se então por $\rho^{T,S}$ os módulos $S^{-1}M$ e $T^{-1}M$.
+Diz-se que $S$ é \emph{saturado} se todo divisor em $A$ de um elemento de $S$ pertence a $S$; substituindo $S$ pelo conjunto $T$ de todos os divisores dos elementos de $S$ (conjunto que é multiplicativo e saturado), vê-se que sempre se pode, se desejado, limitar a consideração a módulos de frações $S^{-1}M$ em que $S$ seja saturado.
+\end{env}
+
+\begin{env}[1.4.4]
+\label{0.1.4.4-fr}
+Se $S$, $T$, $U$ são três subconjuntos multiplicativos de $A$ tais que $S\subset T\subset U$, tem-se
+\[
+  \rho^{U,S}=\rho^{U,T}\circ\rho^{T,S}.
+\]
+\end{env}
+
+\begin{env}[1.4.5]
+\label{0.1.4.5-fr}
+Consideremos uma \emph{família filtrante crescente} $(S_\alpha)$ de subconjuntos multiplicativos de $A$ (escreve-se $\alpha\leq\beta$ para $S_\alpha\subset S_\beta$), e seja $S$ o subconjunto multiplicativo $\bigcup_\alpha S_\alpha$; ponhamos
+$\rho_{\beta\alpha}=\rho_A^{S_\beta,S_\alpha}$ para $\alpha\leq\beta$;
+em virtude de (\EGALink{0.1.4.4}{1.4.4}), os homomorfismos $\rho_{\beta\alpha}$ definem um anel $A'$ que é o \emph{limite indutivo} do sistema indutivo de anéis $(S_\alpha^{-1}A,\rho_{\beta\alpha})$.
+Seja $\rho_\alpha$ a aplicação canônica $S_\alpha^{-1}A\to A'$, e ponhamos $\varphi_\alpha=\rho_A^{S,S_\alpha}$; como $\varphi_\alpha=\varphi_\beta\circ\rho_{\beta\alpha}$ para $\alpha\leq\beta$ por (\EGALink{0.1.4.4}{1.4.4}), pode-se definir de modo único um homomorfismo $\varphi:A'\to S^{-1}A$ tal que o diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+  & S_\alpha^{-1}A
+      \arrow[ddl,"\rho_\alpha"']
+      \arrow[d,"\rho_{\beta\alpha}"]
+      \arrow[ddr,"\varphi_\alpha"] & \\
+  & S_\beta^{-1}A
+      \arrow[dl,"\rho_\beta"]
+      \arrow[dr,"\varphi_\beta"'] & \\
+A' \arrow[rr,"\varphi"'] & & S^{-1}A
+\end{tikzcd}
+\qquad(\alpha\leq\beta)
+\]
+seja comutativo.
+De fato, $\varphi$ é um \emph{isomorfismo}: com efeito, é imediato por construção que $\varphi$ é sobrejetivo.
+Por outro lado, se $\rho_\alpha(a/s_\alpha)\in A'$ é tal que $\varphi(\rho_\alpha(a/s_\alpha))=0$, isso significa que $a/s_\alpha=0$ em $S^{-1}A$, isto é, existe $s\in S$ tal que $sa=0$; mas há um $\beta\geq\alpha$ tal que $s\in S_\beta$ e, por conseguinte, como $\rho_\alpha(a/s_\alpha)=\rho_\beta(sa/ss_\alpha)=0$, vê-se que $\varphi$ é injetivo.
+Trata-se do mesmo modo o caso de um $A$-módulo $M$, e assim foram definidos isomorfismos canônicos
+\[
+  \varinjlim S_\alpha^{-1}A\xrightarrow{\sim}
+  (\varinjlim S_\alpha)^{-1}A,
+  \qquad
+  \varinjlim S_\alpha^{-1}M\xrightarrow{\sim}
+  (\varinjlim S_\alpha)^{-1}M,
+\]
+sendo o segundo \emph{funtorial} em $M$.
+\end{env}
+
+\oldpage[0\textsubscript{I}]{17}
+\begin{env}[1.4.6]
+\label{0.1.4.6-fr}
+Sejam $S_1$, $S_2$ dois subconjuntos multiplicativos de $A$; então $S_1S_2$ também é um subconjunto multiplicativo de $A$.
+Denotemos por $S_2'$ a imagem canônica de $S_2$ no anel $S_1^{-1}A$, que é um subconjunto multiplicativo desse anel.
+Para todo $A$-módulo $M$, existe então um isomorfismo funtorial
+\[
+  S_2'^{-1}(S_1^{-1}M)\xrightarrow{\sim}(S_1S_2)^{-1}M
+\]
+que faz corresponder a $(m/s_1)/(s_2/1)$ o elemento $m/(s_1s_2)$.
+\end{env}
+
+%
+
+
+%
+\subsection{Mudança de anel}
+\label{subsection:0.1.5-fr}
+
+\begin{env}[1.5.1]
+\label{0.1.5.1-fr}
+Sejam $A$, $A'$ dois anéis, $\varphi$ um homomorfismo $A'\to A$, e $S$ (respectivamente $S'$) um subconjunto multiplicativo de $A$ (respectivamente $A'$), tal que $\varphi(S')\subset S$; o homomorfismo composto
+$A'\xrightarrow{\varphi}A\longrightarrow S^{-1}A$
+se fatora em
+$A'\longrightarrow S'^{-1}A'\xrightarrow{\varphi^{S'}}S^{-1}A$
+em virtude de (\EGALink{0.1.2.4}{1.2.4}); tem-se $\varphi^{S'}(a'/s')=\varphi(a')/\varphi(s')$.
+Se $A=\varphi(A')$ e $S=\varphi(S')$, $\varphi^{S'}$ é \emph{sobrejetivo}.
+Se $A'=A$ e $\varphi$ é a identidade, $\varphi^{S'}$ não é outro senão o homomorfismo $\rho_A^{S,S'}$ definido em (\EGALink{0.1.4.1}{1.4.1}).
+\end{env}
+
+\begin{env}[1.5.2]
+\label{0.1.5.2-fr}
+Sob as hipóteses de (\EGALink{0.1.5.1}{1.5.1}), seja $M$ um $A$-módulo.
+Existe um homomorfismo canônico funtorial
+\[
+  \sigma:S'^{-1}(M_{[\varphi]})\longrightarrow
+  (S^{-1}M)_{[\varphi^{S'}]}
+\]
+de $S'^{-1}A'$-módulos, que faz corresponder a todo elemento $m/s'$ de $S'^{-1}(M_{[\varphi]})$ o elemento $m/\varphi(s')$ de $(S^{-1}M)_{[\varphi^{S'}]}$; verifica-se imediatamente que essa definição não depende da expressão $m/s'$ do elemento considerado.
+\emph{Quando} $S=\varphi(S')$, o homomorfismo $\sigma$ é \emph{bijetivo}.
+Quando $A'=A$ e $\varphi$ é a identidade, $\sigma$ não é outro senão o homomorfismo $\rho_M^{S,S'}$ definido em (\EGALink{0.1.4.1}{1.4.1}).
+
+Tomando em particular $M=A$, o homomorfismo $\varphi$ define em $A$ uma estrutura de $A'$-álgebra; $S'^{-1}(A_{[\varphi]})$ é então munido de uma estrutura de anel, pela qual se identifica com $(\varphi(S'))^{-1}A$, e o homomorfismo
+$\sigma:S'^{-1}(A_{[\varphi]})\longrightarrow S^{-1}A$
+é um homomorfismo de $S'^{-1}A'$-álgebras.
+\end{env}
+
+\begin{env}[1.5.3]
+\label{0.1.5.3-fr}
+Sejam $M$ e $N$ dois $A$-módulos; compondo os homomorfismos definidos em (\EGALink{0.1.3.4}{1.3.4}) e (\EGALink{0.1.5.2}{1.5.2}), obtém-se um homomorfismo
+\[
+  (S^{-1}M\otimes_{S^{-1}A}S^{-1}N)_{[\varphi^{S'}]}
+  \longleftarrow
+  S'^{-1}((M\otimes_A N)_{[\varphi]})
+\]
+que é um isomorfismo quando $\varphi(S')=S$.
+Do mesmo modo, compondo os homomorfismos (\EGALink{0.1.3.5}{1.3.5}) e (\EGALink{0.1.5.2}{1.5.2}), obtém-se um homomorfismo
+\[
+  S'^{-1}((\operatorname{Hom}_A(M,N))_{[\varphi]})
+  \longrightarrow
+  (\operatorname{Hom}_{S^{-1}A}(S^{-1}M,S^{-1}N))_{[\varphi^{S'}]}
+\]
+que é um isomorfismo quando $\varphi(S')=S$ e $M$ admite uma apresentação finita.
+\end{env}
+
+\begin{env}[1.5.4]
+\label{0.1.5.4-fr}
+Consideremos agora um $A'$-módulo $N'$ e formemos o produto tensorial $N'\otimes_{A'}A_{[\varphi]}$, que pode ser considerado como um $A$-módulo pondo
+$a.(n'\otimes b)=n'\otimes(ab)$
+Existe um isomorfismo funtorial de $S^{-1}A$-módulos
+\[
+  \tau:(S'^{-1}N')\otimes_{S'^{-1}A'}(S^{-1}A)_{[\varphi^{S'}]}
+  \xrightarrow{\sim}
+  S^{-1}(N'\otimes_{A'}A_{[\varphi]})
+\]
+\oldpage[0\textsubscript{I}]{18}
+que faz corresponder ao elemento $(n'/s')\otimes(a/s)$ o elemento
+$(n'\otimes a)/(\varphi(s')s)$; verifica-se separadamente que, quando se
+substitui $n'/s'$ (respectivamente $a/s$) por outra expressão do mesmo elemento,
+$(n'\otimes a)/(\varphi(s')s)$ não muda; por outro lado, pode-se definir um
+homomorfismo inverso de $\tau$ fazendo corresponder a $(n'\otimes a)/s$
+o elemento $(n'/1)\otimes(a/s)$: usa-se o fato de que
+$S^{-1}(N'\otimes_{A'}A_{[\varphi]})$ é canonicamente isomorfo a
+$(N'\otimes_{A'}A_{[\varphi]})\otimes_A S^{-1}A$ (\EGALink{0.1.2.5}{1.2.5}), portanto também a
+$N'\otimes_{A'}(S^{-1}A)_{[\psi]}$, denotando por $\psi$ o homomorfismo
+composto $a'\to\varphi(a')/1$ de $A'$ em $S^{-1}A$.
+\end{env}
+
+\begin{env}[1.5.5]
+\label{0.1.5.5-fr}
+Se $M'$ e $N'$ são dois $A'$-módulos, compondo os isomorfismos (\EGALink{0.1.3.4}{1.3.4})
+e (\EGALink{0.1.5.4}{1.5.4}), obtém-se um isomorfismo
+\[
+  S'^{-1}M'\otimes_{S'^{-1}A'}S'^{-1}N'
+  \otimes_{S'^{-1}A'}S^{-1}A
+  \xrightarrow{\sim}
+  S^{-1}(M'\otimes_{A'}N'\otimes_{A'}A).
+\]
+Do mesmo modo, se $M'$ admite uma apresentação finita, tem-se, em virtude de (\EGALink{0.1.3.5}{1.3.5}) e
+(\EGALink{0.1.5.4}{1.5.4}), um isomorfismo
+\[
+  \operatorname{Hom}_{S'^{-1}A'}(S'^{-1}M',S'^{-1}N')
+  \otimes_{S'^{-1}A'}S^{-1}A
+  \xrightarrow{\sim}
+  S^{-1}(\operatorname{Hom}_{A'}(M',N')\otimes_{A'}A).
+\]
+\end{env}
+
+\begin{env}[1.5.6]
+\label{0.1.5.6-fr}
+Sob as hipóteses de (\EGALink{0.1.5.1}{1.5.1}), seja $T$ (respectivamente $T'$) um segundo subconjunto
+multiplicativo de $A$ (respectivamente $A'$) tal que $S\subset T$ (respectivamente $S'\subset T'$)
+e $\varphi(T')\subset T$. Então o diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+S'^{-1}A' \arrow[r,"\varphi^{S'}"] \arrow[d,"\rho^{T',S'}"']
+  & S^{-1}A \arrow[d,"\rho^{T,S}"] \\
+T'^{-1}A' \arrow[r,"\varphi^{T'}"']
+  & T^{-1}A
+\end{tikzcd}
+\]
+é comutativo. Se $M$ é um $A$-módulo, o diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+S'^{-1}(M_{[\varphi]}) \arrow[r,"\sigma"] \arrow[d,"\rho^{T',S'}"']
+  & (S^{-1}M)_{[\varphi^{S'}]} \arrow[d,"\rho^{T,S}"] \\
+T'^{-1}(M_{[\varphi]}) \arrow[r,"\sigma"']
+  & (T^{-1}M)_{[\varphi^{T'}]}
+\end{tikzcd}
+\]
+é comutativo. Finalmente, se $N'$ é um $A'$-módulo, o diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+(S'^{-1}N')\otimes_{S'^{-1}A'}(S^{-1}A)_{[\varphi^{S'}]}
+  \arrow[r,"\tau","{\sim}"'] \arrow[d]
+  & S^{-1}(N'\otimes_{A'}A_{[\varphi]}) \arrow[d,"\rho^{T,S}"] \\
+(T'^{-1}N')\otimes_{T'^{-1}A'}(T^{-1}A)_{[\varphi^{T'}]}
+  \arrow[r,"\tau"',"{\sim}"]
+  & T^{-1}(N'\otimes_{A'}A_{[\varphi]})
+\end{tikzcd}
+\]
+é comutativo, sendo a seta vertical à esquerda obtida pela aplicação de
+$\rho_{N'}^{T',S'}$ a $S'^{-1}N'$ e de $\rho_A^{T,S}$ a $S^{-1}A$.
+\end{env}
+
+\oldpage[0\textsubscript{I}]{19}
+
+\begin{env}[1.5.7]
+\label{0.1.5.7-fr}
+Sejam $A''$ um terceiro anel, $\varphi':A''\to A'$ um homomorfismo
+de anéis, e $S''$ um subconjunto multiplicativo de $A''$ tal que
+$\varphi'(S'')\subset S'$. Ponhamos $\varphi''=\varphi\circ\varphi'$; então se tem
+\[
+  \varphi''^{S''}=\varphi^{S'}\circ\varphi'^{S''}.
+\]
+Seja $M$ um $A$-módulo; tem-se evidentemente
+$M_{[\varphi'']}=(M_{[\varphi]})_{[\varphi']}$; se $\sigma'$ e $\sigma''$ são
+os homomorfismos definidos a partir de $\varphi'$ e $\varphi''$ como $\sigma$
+é definido em (\EGALink{0.1.5.2}{1.5.2}) a partir de $\varphi$, tem-se a fórmula de transitividade
+\[
+  \sigma''=\sigma\circ\sigma'.
+\]
+Finalmente, seja $N''$ um $A''$-módulo; o $A$-módulo
+$N''\otimes_{A''}A_{[\varphi'']}$ se identifica canonicamente com
+$(N''\otimes_{A''}A'_{[\varphi']})\otimes_{A'}A_{[\varphi]}$
+e, do mesmo modo, o $S^{-1}A$-módulo
+$(S''^{-1}N'')\otimes_{S''^{-1}A''}(S^{-1}A)_{[\varphi''^{S''}]}$
+se identifica canonicamente com
+$((S''^{-1}N'')\otimes_{S''^{-1}A''}(S'^{-1}A')_{[\varphi'^{S''}]})\otimes_{S'^{-1}A'}(S^{-1}A)_{[\varphi^{S'}]}$.
+Com essas identificações, se $\tau'$ e $\tau''$ são os isomorfismos definidos
+a partir de $\varphi'$ e $\varphi''$ como $\tau$ é definido em (\EGALink{0.1.5.4}{1.5.4}) a
+partir de $\varphi$, tem-se a fórmula de transitividade
+\[
+  \tau''=\tau\circ(\tau'\otimes 1).
+\]
+\end{env}
+
+\begin{env}[1.5.8]
+\label{0.1.5.8-fr}
+Seja $A$ um subanel de um anel $B$; para todo ideal primo
+\emph{minimal} $\mathfrak p$ de $A$, existe um ideal primo minimal
+$\mathfrak q$ de $B$ tal que $\mathfrak p=A\cap\mathfrak q$. Com efeito,
+$A_{\mathfrak p}$ é um subanel de $B_{\mathfrak p}$ (\EGALink{0.1.3.2}{1.3.2}) e possui
+\emph{um único} ideal primo $\mathfrak p'$ (\EGALink{0.1.2.6}{1.2.6}); como $B_{\mathfrak p}$ não se
+reduz a $0$, possui pelo menos um ideal primo $\mathfrak q'$ e tem-se
+necessariamente $\mathfrak q'\cap A_{\mathfrak p}=\mathfrak p'$; o ideal primo
+$\mathfrak q_1$ de $B$, imagem inversa de $\mathfrak q'$, é portanto tal que
+$\mathfrak q_1\cap A=\mathfrak p$, e \emph{com mais razão} tem-se
+$\mathfrak q\cap A=\mathfrak p$ para todo ideal primo minimal $\mathfrak q$
+de $B$ contido em $\mathfrak q_1$.
+\end{env}
+
+%
+
+
+%
+\subsection{\texorpdfstring{Identificação do módulo $M_f$ com um limite indutivo}{Identificação do módulo M f com um limite indutivo}}
+\label{subsection:0.1.6-fr}
+
+\begin{env}[1.6.1]
+\label{0.1.6.1-fr}
+Sejam $M$ um $A$-módulo e $f$ um elemento de $A$. Consideremos uma sequência
+$(M_n)$ de $A$-módulos, todos idênticos a $M$, e, para todo par de inteiros
+$m\leq n$, seja $\varphi_{nm}$ o homomorfismo $z\to f^{n-m}z$ de $M_m$
+em $M_n$; é imediato que $((M_n),(\varphi_{nm}))$ é um \emph{sistema
+indutivo} de $A$-módulos; seja $N=\varinjlim M_n$ o limite indutivo desse
+sistema. Vamos definir um $A$-isomorfismo canônico \emph{funtorial} de
+$N$ sobre $M_f$. Para isso, notemos que, para todo $n$,
+$\theta_n:z\to z/f^n$ é um $A$-homomorfismo de $M=M_n$ em $M_f$, e
+das definições resulta que se tem $\theta_n\circ\varphi_{nm}=\theta_m$ para
+$m\leq n$. Existe, portanto, um $A$-homomorfismo $\theta:N\to M_f$ tal que, se
+$\varphi_n$ denota o homomorfismo canônico $M_n\to N$, tem-se
+$\theta_n=\theta\circ\varphi_n$ para todo $n$. Como, por hipótese, todo elemento
+de $M_f$ é da forma $z/f^n$ para pelo menos um $n$, é claro que
+$\theta$ é sobrejetivo. Por outro lado, se $\theta(\varphi_n(z))=0$, isto é,
+$z/f^n=0$, existe um inteiro $k>0$ tal que $f^kz=0$, portanto
+$\varphi_{n+k,n}(z)=0$, o que implica $\varphi_n(z)=0$. Podem-se, assim,
+identificar $M_f$ e $\varinjlim M_n$ por meio de $\theta$.
+\end{env}
+
+\begin{env}[1.6.2]
+\label{0.1.6.2-fr}
+Escrevamos agora $M_{f,n}$, $\varphi_{nm}^f$ e $\varphi_n^f$ em vez de
+$M_n$, $\varphi_{nm}$ e $\varphi_n$. Seja $g$ um segundo elemento de $A$. Como
+$f^n$ divide $f^ng^n$, tem-se um homomorfismo funtorial
+\[
+  \rho_{fg,f}:M_f\longrightarrow M_{fg}\qquad\text{(1.4.1 e 1.4.3)};
+\]
+
+\oldpage[0\textsubscript{I}]{20}
+
+se se identificam $M_f$ e $M_{fg}$ com $\varinjlim M_{f,n}$ e
+$\varinjlim M_{fg,n}$ respectivamente, $\rho_{fg,f}$ se identifica com o
+\emph{limite indutivo} das aplicações
+$\rho_{fg,f}^n:M_{f,n}\to M_{fg,n}$ definidas por
+$\rho_{fg,f}^n(z)=g^nz$. Com efeito, isso resulta imediatamente da
+comutatividade do diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+M_{f,n} \arrow[r,"\rho_{fg,f}^n"] \arrow[d,"\varphi_n^f"']
+  & M_{fg,n} \arrow[d,"\varphi_n^{fg}"] \\
+M_f \arrow[r,"\rho_{fg,f}"]
+  & M_{fg}
+\end{tikzcd}
+\text{.}\]
+\end{env}
+
+\subsection{Suporte de um módulo}
+\label{subsection:0.1.7-fr}
+
+\begin{env}[1.7.1]
+\label{0.1.7.1-fr}
+Dado um $A$-módulo $M$, chama-se \emph{suporte} de $M$ e denota-se por
+$\operatorname{Supp}(M)$ o conjunto dos ideais primos $\mathfrak p$ de $A$
+tais que $M_{\mathfrak p}\neq0$. Para que $M=0$, é necessário e suficiente que
+$\operatorname{Supp}(M)=\varnothing$, pois, se $M_{\mathfrak p}=0$ para todo
+$\mathfrak p$, o anulador de um elemento $x\in M$ não pode estar contido em
+nenhum ideal primo de $A$, sendo, portanto, todo $A$.
+\end{env}
+
+\begin{env}[1.7.2]
+\label{0.1.7.2-fr}
+Se $0\to N\to M\to P\to0$ é uma sequência exata de $A$-módulos, tem-se
+\[
+  \operatorname{Supp}(M)=\operatorname{Supp}(N)\cup\operatorname{Supp}(P)
+\]
+pois, para todo ideal primo $\mathfrak p$ de $A$, a sequência
+$0\to N_{\mathfrak p}\to M_{\mathfrak p}\to P_{\mathfrak p}\to0$ é exata
+(\EGALink{0.1.3.2}{1.3.2}), e, para que $M_{\mathfrak p}=0$, é necessário e suficiente que
+$N_{\mathfrak p}=P_{\mathfrak p}=0$.
+\end{env}
+
+\begin{env}[1.7.3]
+\label{0.1.7.3-fr}
+Se $M$ é soma de uma família $(M_\lambda)$ de submódulos,
+$M_{\mathfrak p}$ é soma dos $(M_\lambda)_{\mathfrak p}$ para todo ideal
+primo $\mathfrak p$ de $A$ (\EGALink{0.1.3.3}{1.3.3} e \EGALink{0.1.3.2}{1.3.2}), portanto
+$\operatorname{Supp}(M)=\bigcup_\lambda\operatorname{Supp}(M_\lambda)$
+\end{env}
+
+\begin{env}[1.7.4]
+\label{0.1.7.4-fr}
+Se $M$ é um $A$-módulo \emph{de tipo finito}, $\operatorname{Supp}(M)$ é
+o conjunto dos ideais primos \emph{que contêm o anulador de $M$}. Com efeito,
+se $M$ é monogênico e gerado por $x$, dizer que $M_{\mathfrak p}=0$ significa
+que existe $s\notin\mathfrak p$ tal que $s.x=0$, portanto $\mathfrak p$ não
+contém o anulador de $x$. Se agora $M$ admite um sistema finito
+$(x_i)_{1\leq i\leq n}$ de geradores e $\mathfrak a_i$ é o anulador
+de $x_i$, resulta de (\EGALink{0.1.7.3}{1.7.3}) que $\operatorname{Supp}(M)$ é o conjunto dos
+$\mathfrak p$ que contêm algum dos $\mathfrak a_i$, ou, equivalentemente,
+o conjunto dos $\mathfrak p$ que contêm $\mathfrak a=\bigcap_i\mathfrak a_i$,
+que é o anulador de $M$.
+\end{env}
+
+\begin{env}[1.7.5]
+\label{0.1.7.5-fr}
+Se $M$ e $N$ são dois $A$-módulos \emph{de tipo finito}, tem-se
+\[
+  \operatorname{Supp}(M\otimes_A N)
+  =\operatorname{Supp}(M)\cap\operatorname{Supp}(N).
+\]
+Trata-se de ver que, se $\mathfrak p$ é um ideal primo de $A$, a
+condição $M_{\mathfrak p}\otimes_{A_{\mathfrak p}}N_{\mathfrak p}\neq0$ é
+equivalente a «~$M_{\mathfrak p}\neq0$ e $N_{\mathfrak p}\neq0$~» (levando
+em conta (\EGALink{0.1.3.4}{1.3.4})). Em outras palavras, trata-se de ver que, se $P$, $Q$ são dois
+módulos de tipo finito sobre um anel \emph{local} $B$, não reduzidos a $0$, então
+$P\otimes_B Q\neq0$. Seja $\mathfrak m$ o ideal maximal de $B$. Em virtude do
+lema de Nakayama, os espaços vetoriais $P/\mathfrak mP$ e
+$Q/\mathfrak mQ$ não se reduzem a $0$, portanto tampouco é nulo seu
+produto tensorial
+$(P/\mathfrak mP)\otimes_{B/\mathfrak m}(Q/\mathfrak mQ)=(P\otimes_B Q)\otimes_B(B/\mathfrak m)$
+donde a conclusão.
+
+Em particular, se $M$ é um $A$-módulo de tipo finito, e $\mathfrak a$ um ideal
+de $A$, $\operatorname{Supp}(M/\mathfrak aM)$ é o conjunto dos ideais
+primos que contêm simultaneamente $\mathfrak a$ e o anulador $\mathfrak n$ de
+$M$ (\EGALink{0.1.7.4}{1.7.4}), isto é, o conjunto dos ideais primos que contêm
+$\mathfrak a+\mathfrak n$.
+\end{env}
+
+%
+
+
+%
+%
+%
+\oldpage[0\textsubscript{I}]{21}
+

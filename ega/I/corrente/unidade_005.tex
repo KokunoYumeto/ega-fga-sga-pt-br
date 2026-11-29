@@ -1,0 +1,1244 @@
+\section{Complementos sobre os feixes}
+\label{section:0.3-fr}
+
+\subsection{Feixes com valores em uma categoria}
+\label{subsection:0.3.1-fr}
+
+\begin{env}[3.1.1]
+\label{0.3.1.1-fr}
+Sejam $\boldsymbol{K}$ uma categoria, $(A_\alpha)_{\alpha\in I}$,
+$(A_{\alpha\beta})_{(\alpha,\beta)\in I\times I}$ duas famílias de objetos de
+$\boldsymbol{K}$ tais que $A_{\beta\alpha}=A_{\alpha\beta}$, e
+$(\rho_{\alpha\beta})_{(\alpha,\beta)\in I\times I}$ uma família de morfismos
+$\rho_{\alpha\beta}:A_\alpha\to A_{\alpha\beta}$. Diremos que um par
+formado por um objeto $A$ de $\boldsymbol{K}$ e uma família de morfismos
+$\rho_\alpha:A\to A_\alpha$ é \emph{solução do problema universal} definido
+pelos dados das famílias $(A_\alpha)$, $(A_{\alpha\beta})$ e
+$(\rho_{\alpha\beta})$ se, para todo objeto $B$ de $\boldsymbol{K}$, a aplicação
+que a todo $f\in\operatorname{Hom}(B,A)$ faz corresponder a família
+$(\rho_\alpha\circ f)\in\prod_\alpha\operatorname{Hom}(B,A_\alpha)$ é uma
+\emph{bijeção} de $\operatorname{Hom}(B,A)$ sobre o conjunto das $(f_\alpha)$
+tais que
+$\rho_{\alpha\beta}\circ f_\alpha=\rho_{\beta\alpha}\circ f_\beta$ para todo
+par de índices $(\alpha,\beta)$. Vê-se imediatamente que, se existe tal
+solução, ela é única a menos de isomorfismo.
+\end{env}
+
+\begin{env}[3.1.2]
+\label{0.3.1.2-fr}
+Não recordaremos a definição de um \emph{pré-feixe}
+$U\to\mathcal{F}(U)$ sobre um espaço topológico $X$, com valores em uma
+categoria $\boldsymbol{K}$ (G, I, 1.9); diremos que tal pré-feixe é um
+\emph{feixe com valores em $\boldsymbol{K}$} se satisfaz o axioma
+seguinte:
+
+\smallskip
+\noindent
+\textup{(F)} \emph{Para toda cobertura $(U_\alpha)$ de um aberto $U$ de $X$
+por abertos $U_\alpha$ contidos em $U$, se se denotar por $\rho_\alpha$
+\textup{(resp. $\rho_{\alpha\beta}$)} o morfismo de restrição}
+\[
+  \mathcal{F}(U)\to\mathcal{F}(U_\alpha)
+  \qquad
+  \bigl(\text{resp. }\mathcal{F}(U_\alpha)
+  \to\mathcal{F}(U_\alpha\cap U_\beta)\bigr),
+\]
+
+\oldpage[0\textsubscript{I}]{24}
+
+\emph{o par formado por $\mathcal{F}(U)$ e a família $(\rho_\alpha)$ é
+solução do problema universal para $(\mathcal{F}(U_\alpha))$,
+$(\mathcal{F}(U_\alpha\cap U_\beta))$ e $(\rho_{\alpha\beta})$ \textup{(\EGALink{0.3.1.1}{3.1.1})}}%
+\footnote{É um caso particular da noção geral de \emph{limite
+projetivo} (não filtrante) (\emph{ver} (T, I, 1.8) e o livro em preparação
+anunciado na Introdução).}.
+
+Isso equivale a dizer que, para todo objeto $T$ de $\boldsymbol{K}$, a
+família $U\to\operatorname{Hom}(T,\mathcal{F}(U))$ é um \emph{feixe
+de conjuntos}.
+\end{env}
+
+\begin{env}[3.1.3]
+\label{0.3.1.3-fr}
+Suponhamos que $\boldsymbol{K}$ seja a categoria definida por uma «espécie de
+estrutura com morfismos» $\Sigma$, sendo os objetos de $\boldsymbol{K}$, portanto,
+os conjuntos munidos de estruturas de espécie $\Sigma$ e os morfismos os de
+$\Sigma$. Suponhamos que a categoria $\boldsymbol{K}$ satisfaça ainda a
+condição seguinte:
+
+\smallskip
+\noindent
+\textup{(E)} Se $(A,(\rho_\alpha))$ é solução de um problema de aplicação
+universal \emph{na categoria $\boldsymbol{K}$} para famílias
+$(A_\alpha)$, $(A_{\alpha\beta})$, $(\rho_{\alpha\beta})$, então é também
+solução do problema de aplicação universal para as mesmas famílias
+\emph{na categoria dos conjuntos} (isto é, quando se consideram $A$,
+os $A_\alpha$ e $A_{\alpha\beta}$ como conjuntos, os $\rho_\alpha$ e
+$\rho_{\alpha\beta}$ como aplicações)%
+\footnote{Pode-se provar que isso também significa que o funtor canônico
+$\boldsymbol{K}\to(\mathrm{Ens})$ \emph{comuta com os limites projetivos} (não
+necessariamente filtrantes).}.
+
+Nessas condições, a condição (F) implica que, considerado como
+pré-feixe de \emph{conjuntos}, $U\to\mathcal{F}(U)$ é um \emph{feixe}.
+Além disso, para que uma aplicação $u:T\to\mathcal{F}(U)$ seja um morfismo de
+$\boldsymbol{K}$, é necessário e suficiente, em virtude de (F), que cada aplicação
+$\rho_\alpha\circ u$ seja um morfismo $T\to\mathcal{F}(U_\alpha)$, o que
+significa que a estrutura de espécie $\Sigma$ em $\mathcal{F}(U)$ é
+\emph{estrutura inicial} para os morfismos $\rho_\alpha$. Reciprocamente,
+suponhamos que um pré-feixe $U\to\mathcal{F}(U)$ sobre $X$, com valores em
+$\boldsymbol{K}$, seja um \emph{feixe de conjuntos} e satisfaça a condição
+anterior; fica claro então que satisfaz (F), logo é um
+\emph{feixe com valores em $\boldsymbol{K}$}.
+\end{env}
+
+%
+
+
+%
+%
+%
+\begin{env}[3.1.4]
+\label{0.3.1.4-fr}
+Quando $\Sigma$ é a espécie de estrutura de grupo ou de anel, o fato de que
+o pré-feixe $U\to\mathcal{F}(U)$ com valores em $\boldsymbol{K}$ é um
+feixe de \emph{conjuntos} implica \emph{ipso facto} que ele é um
+feixe \emph{com valores em $\boldsymbol{K}$} (isto é, um feixe de
+grupos ou de anéis no sentido de (G))%
+\footnote{Isto se deve a que, na categoria $\boldsymbol{K}$, todo morfismo
+que é uma \emph{bijeção} (como aplicação de conjuntos) é um
+\emph{isomorfismo}. Isto já não é verdade quando $\boldsymbol{K}$ é, por exemplo,
+a categoria dos espaços topológicos.}. Mas isto deixa de valer
+quando, por exemplo, $\boldsymbol{K}$ é a categoria dos \emph{anéis
+topológicos} (com as representações contínuas como morfismos): um
+feixe com valores em $\boldsymbol{K}$ é um feixe de anéis
+$U\to\mathcal{F}(U)$ tal que, para todo aberto $U$ e toda cobertura de $U$
+por abertos $U_\alpha\subset U$, a topologia do anel $\mathcal{F}(U)$
+seja \emph{a menos fina} que torna contínuas as representações
+$\mathcal{F}(U)\to\mathcal{F}(U_\alpha)$. Neste caso, diz-se que
+$U\to\mathcal{F}(U)$, considerado como feixe de anéis (sem topologia), é
+\emph{subjacente} ao feixe de anéis topológicos
+$U\to\mathcal{F}(U)$. Os morfismos
+$u_V:\mathcal{F}(V)\to\mathcal{G}(V)$ ($V$ aberto arbitrário de $X$) de
+feixes de anéis topológicos são, portanto, homomorfismos dos feixes de
+anéis subjacentes tais que $u_V$ é \emph{contínuo} para todo aberto
+$V\subset X$; para distingui-los dos homomorfismos quaisquer dos
+feixes de anéis subjacentes, chamam-se homomorfismos
+\emph{contínuos} de feixes de anéis topológicos. Há definições e
+convenções análogas para os feixes de espaços topológicos ou de grupos
+topológicos.
+\end{env}
+
+\oldpage[0\textsubscript{I}]{25}
+
+\begin{env}[3.1.5]
+\label{0.3.1.5-fr}
+É claro que, para toda categoria $\boldsymbol{K}$, se $\mathcal{F}$ é um
+pré-feixe (respectivamente, um feixe) sobre $X$ com valores em $\boldsymbol{K}$ e $U$ é um
+aberto de $X$, os $\mathcal{F}(V)$ para os abertos $V\subset U$ constituem
+um pré-feixe (respectivamente, um feixe) com valores em $\boldsymbol{K}$, que se
+chama pré-feixe (respectivamente, feixe) \emph{induzido} por $\mathcal{F}$ em $U$ e
+se denota por $\mathcal{F}|U$.
+
+Para todo morfismo $u:\mathcal{F}\to\mathcal{G}$ de pré-feixes sobre $X$ com
+valores em $\boldsymbol{K}$, denota-se por $u|U$ o morfismo
+$\mathcal{F}|U\to\mathcal{G}|U$ formado pelos $u_V$ para $V\subset U$.
+\end{env}
+
+\begin{env}[3.1.6]
+\label{0.3.1.6-fr}
+Suponhamos agora que a categoria $\boldsymbol{K}$ admite \emph{limites
+indutivos} (T, 1.8); então, para todo pré-feixe (e, em particular, todo
+feixe) $\mathcal{F}$ sobre $X$ com valores em $\boldsymbol{K}$ e todo $x\in X$,
+pode-se definir o \emph{talo} $\mathcal{F}_x$ como o objeto de $\boldsymbol{K}$
+que é o limite indutivo dos $\mathcal{F}(U)$ segundo o conjunto filtrante (para
+$\supset$) das vizinhanças abertas $U$ de $x$ em $X$, e para os morfismos
+$\rho_U^V:\mathcal{F}(V)\to\mathcal{F}(U)$. Se
+$u:\mathcal{F}\to\mathcal{G}$ é um morfismo de pré-feixes com valores em
+$\boldsymbol{K}$, define-se, para todo $x\in X$, o morfismo
+$u_x:\mathcal{F}_x\to\mathcal{G}_x$ como o limite indutivo dos
+$u_U:\mathcal{F}(U)\to\mathcal{G}(U)$ segundo o conjunto das vizinhanças abertas
+de $x$; define-se assim $\mathcal{F}_x$ como funtor covariante em
+$\mathcal{F}$, com valores em $\boldsymbol{K}$, para todo $x\in X$.
+
+Quando $\boldsymbol{K}$ é, além disso, definida por uma espécie de estrutura com
+morfismos $\Sigma$, ainda se chamam \emph{seções sobre $U$} de um
+\emph{feixe $\mathcal{F}$} com valores em $\boldsymbol{K}$ os elementos de
+$\mathcal{F}(U)$, e escreve-se então $\Gamma(U,\mathcal{F})$ em vez de
+$\mathcal{F}(U)$; para $s\in\Gamma(U,\mathcal{F})$ e $V$ aberto contido em
+$U$, escreve-se $s|V$ em vez de $\rho_V^U(s)$; para todo $x\in U$, a imagem
+canônica de $s$ em $\mathcal{F}_x$ é o \emph{germe} de $s$ no ponto $x$,
+denotado por $s_x$ (\emph{nunca empregaremos a notação $s(x)$ neste sentido},
+pois essa notação fica reservada a outra noção relativa aos feixes
+particulares que serão considerados neste Tratado (\EGALink{0.5.5.1}{5.5.1})).
+
+Se então $u:\mathcal{F}\to\mathcal{G}$ é um morfismo de feixes com valores
+em $\boldsymbol{K}$, escreve-se $u(s)$ em vez de $u_V(s)$ para todo
+$s\in\Gamma(V,\mathcal{F})$.
+
+Se $\mathcal{F}$ é um feixe de grupos comutativos, de anéis ou de
+módulos, diz-se que o conjunto dos $x\in X$ tais que
+$\mathcal{F}_x\neq\{0\}$ é o \emph{suporte} de $\mathcal{F}$, denotado por
+$\operatorname{Supp}(\mathcal{F})$; esse conjunto não é necessariamente
+fechado em $X$.
+
+Quando $\boldsymbol{K}$ é definida por uma espécie de estrutura com morfismos,
+\emph{nós nos absteremos sistematicamente de recorrer ao ponto de
+vista dos ``espaços étalé''} no que diz respeito aos feixes com valores em
+$\boldsymbol{K}$; isto é, nunca consideraremos um feixe como
+um espaço topológico (nem mesmo como o conjunto união de seus talos), e
+tampouco consideraremos um morfismo
+$u:\mathcal{F}\to\mathcal{G}$ de tais feixes sobre $X$ como uma aplicação
+contínua de espaços topológicos.
+\end{env}
+
+%
+
+
+%
+%
+%
+\subsection{Pré-feixes sobre uma base de abertos}
+\label{subsection:0.3.2-fr}
+
+\begin{env}[3.2.1]
+\label{0.3.2.1-fr}
+No que segue, nós nos restringiremos a categorias $\boldsymbol{K}$
+que admitem \emph{limites projetivos} (generalizados, isto é,
+correspondentes a conjuntos pré-ordenados não necessariamente filtrantes,
+cf. (T, 1.8)). Sejam $X$ um espaço topológico e $\mathfrak{B}$ uma base
+de abertos para a topologia de $X$. Chamaremos \emph{pré-feixe sobre
+$\mathfrak{B}$, com valores em $\boldsymbol{K}$}, uma família de objetos
+$\mathcal{F}(U)\in\boldsymbol{K}$, associados a cada $U\in\mathfrak{B}$, e uma
+família de morfismos
+$\rho_U^V:\mathcal{F}(V)\to\mathcal{F}(U)$ definidos para todo par $(U,V)$
+de elementos de $\mathfrak{B}$ tais que $U\subset V$,
+
+\oldpage[0\textsubscript{I}]{26}
+
+com as condições $\rho_U^U=\text{identidade}$ e
+$\rho_U^W=\rho_U^V\circ\rho_V^W$ se $U$, $V$, $W$ em $\mathfrak{B}$ são
+tais que $U\subset V\subset W$. Pode-se associar a ele um \emph{pré-feixe com
+valores em $\boldsymbol{K}$}~: $U\to\mathcal{F}'(U)$ no sentido usual, tomando
+para todo aberto $U$,
+\[
+  \mathcal{F}'(U)=\varprojlim\mathcal{F}(V),
+\]
+onde $V$ percorre o conjunto ordenado (para $\subset$, \emph{não filtrante} em
+geral) dos conjuntos $V\in\mathfrak{B}$ tais que $V\subset U$, pois os
+$\mathcal{F}(V)$ formam um sistema projetivo para os $\rho_V^W$
+($V\subset W\subset U$, $V\in\mathfrak{B}$, $W\in\mathfrak{B}$). De fato,
+se $U$, $U'$ são dois abertos de $X$ tais que $U\subset U'$, define-se
+$\rho'_U{}^{U'}$ como o limite projetivo (para $V\subset U$) dos morfismos
+canônicos $\mathcal{F}'(U')\to\mathcal{F}(V)$, ou seja, como o único
+morfismo $\mathcal{F}'(U')\to\mathcal{F}'(U)$ que, composto com os
+morfismos canônicos $\mathcal{F}'(U)\to\mathcal{F}(V)$, dá os morfismos
+canônicos $\mathcal{F}'(U')\to\mathcal{F}(V)$; a verificação da
+transitividade dos $\rho'_U{}^{U'}$ é então imediata. Além disso, se
+$U\in\mathfrak{B}$, o morfismo canônico
+$\mathcal{F}'(U)\to\mathcal{F}(U)$ é um isomorfismo que permite identificar
+esses dois objetos%
+\footnote{Se $X$ é um espaço \emph{noetheriano}, ainda se pode definir
+$\mathcal{F}'(U)$ e mostrar que é um pré-feixe (no sentido usual)
+supondo apenas que $\boldsymbol{K}$ admite limites projetivos
+para os sistemas projetivos \emph{finitos}. De fato, se $U$ é um aberto
+qualquer de $X$, há uma cobertura \emph{finita} $(V_i)$ de $U$ formada
+por conjuntos de $\mathfrak{B}$; para todo par $(i,j)$ de índices, seja
+$(V_{ijk})$ uma cobertura finita de $V_i\cap V_j$ formada por conjuntos de
+$\mathfrak{B}$. Seja $I$ o conjunto formado pelos $i$ e pelas triplas $(i,j,k)$,
+ordenado pelas únicas relações $i>(i,j,k)$, $j>(i,j,k)$; toma-se então
+como $\mathcal{F}'(U)$ o limite projetivo do sistema dos $\mathcal{F}(V_i)$
+e $\mathcal{F}(V_{ijk})$; verifica-se facilmente que isso não depende das
+coberturas $(V_i)$ e $(V_{ijk})$ e que $U\to\mathcal{F}'(U)$ é um
+pré-feixe.}.
+\end{env}
+
+%
+
+
+%
+%
+%
+\begin{env}[3.2.2]
+\label{0.3.2.2-fr}
+Para que o pré-feixe $\mathcal{F}'$ assim definido seja um \emph{feixe},
+é necessário e suficiente que o pré-feixe $\mathcal{F}$ sobre $\mathfrak{B}$
+satisfaça a condição~:
+
+\smallskip
+\noindent
+\textup{(F\textsubscript{0})} \emph{Para toda cobertura $(U_\alpha)$ de
+$U\in\mathfrak{B}$ por conjuntos $U_\alpha\in\mathfrak{B}$ contidos em
+$U$, e para todo objeto $T\in\boldsymbol{K}$, a aplicação que a cada
+$f\in\operatorname{Hom}(T,\mathcal{F}(U))$ faz corresponder a família
+\[
+  (\rho_{U_\alpha}^{U}\circ f)
+  \in\prod_\alpha\operatorname{Hom}(T,\mathcal{F}(U_\alpha))
+\]
+é uma bijeção de $\operatorname{Hom}(T,\mathcal{F}(U))$ sobre o conjunto das
+famílias $(f_\alpha)$ tais que
+$\rho_V^{U_\alpha}\circ f_\alpha=\rho_V^{U_\beta}\circ f_\beta$ para todo
+par de índices $(\alpha,\beta)$ e todo $V\in\mathfrak{B}$ tal que
+$V\subset U_\alpha\cap U_\beta$}%
+\footnote{Isso significa também que o par formado por $\mathcal{F}(U)$ e os
+$\rho_\alpha=\rho_{U_\alpha}^{U}$ é \emph{solução do problema universal}
+definido em (\EGALink{0.3.1.1}{3.1.1}) pelos dados
+$A_\alpha=\mathcal{F}(U_\alpha)$,
+$A_{\alpha\beta}=\prod\mathcal{F}(V)$ (para os $V\in\mathfrak{B}$ tais que
+$V\subset U_\alpha\cap U_\beta$) e
+$\rho_{\alpha\beta}=(\rho_V''):\mathcal{F}(U_\alpha)\to
+\prod\mathcal{F}(V)$ cujas componentes são $\rho_V''=\rho_V^{U_\alpha}$ e satisfazem, para
+$V\in\mathfrak{B}$, $V'\in\mathfrak{B}$, $W\in\mathfrak{B}$,
+$V\cup V'\subset U_\alpha\cap U_\beta$, $W\subset V\cap V'$,
+$\rho_W^V\circ\rho_V''=\rho_W^{V'}\circ\rho_{V'}''$.}.
+
+A condição é evidentemente necessária. Para mostrar que ela é suficiente,
+consideremos primeiro uma segunda base $\mathfrak{B}'$ da topologia de $X$,
+\emph{contida em $\mathfrak{B}$}, e mostremos que, se $\mathcal{F}''$
+denota o pré-feixe deduzido da subfamília
+$(\mathcal{F}(V))_{V\in\mathfrak{B}'}$, $\mathcal{F}''$ é
+\emph{canonicamente isomorfo} a $\mathcal{F}'$. De fato, em primeiro lugar o
+limite projetivo (para $V\in\mathfrak{B}'$, $V\subset U$) dos morfismos
+canônicos $\mathcal{F}'(U)\to\mathcal{F}(V)$ é um morfismo
+$\mathcal{F}'(U)\to\mathcal{F}''(U)$ para todo aberto $U$. Se
+$U\in\mathfrak{B}$, esse morfismo é um isomorfismo, pois por hipótese os
+morfismos canônicos $\mathcal{F}''(U)\to\mathcal{F}(V)$ para
+$V\in\mathfrak{B}'$, $V\subset U$, se fatoram em
+\[
+  \mathcal{F}''(U)\to\mathcal{F}(U)\to\mathcal{F}(V),
+\]
+e é imediato verificar que as composições dos morfismos
+$\mathcal{F}(U)\to\mathcal{F}''(U)$ e
+$\mathcal{F}''(U)\to\mathcal{F}(U)$ assim definidos são as identidades. Assim,
+para todo aberto $U$, os morfismos
+$\mathcal{F}''(U)\to\mathcal{F}''(W)=\mathcal{F}(W)$ para
+$W\in\mathfrak{B}$ e $W\subset U$ satisfazem as condições que caracterizam o
+limite projetivo dos $\mathcal{F}(W)$ ($W\in\mathfrak{B}$, $W\subset U$), o
+que demonstra nossa afirmação, levando em conta a unicidade de um limite projetivo
+a menos de isomorfismo.
+
+Isso posto, sejam $U$ um aberto qualquer de $X$, $(U_\alpha)$ uma cobertura
+de $U$ por abertos contidos em $U$, e seja $\mathfrak{B}'$ a
+subfamília de $\mathfrak{B}$ constituída pelos conjuntos
+
+\oldpage[0\textsubscript{I}]{27}
+
+de $\mathfrak{B}$ contidos em algum $U_\alpha$; é claro que
+$\mathfrak{B}'$ ainda é uma base da topologia de $U$, portanto
+$\mathcal{F}'(U)$ (resp. $\mathcal{F}'(U_\alpha)$) é o limite projetivo dos
+$\mathcal{F}(V)$ para $V\in\mathfrak{B}'$ e $V\subset U$ (resp.
+$V\subset U_\alpha$); o axioma (F) se verifica então imediatamente pela
+definição do limite projetivo.
+
+Quando (F\textsubscript{0}) é satisfeita, diremos por abuso de linguagem que
+o pré-feixe $\mathcal{F}$ sobre a base $\mathfrak{B}$ é \emph{um feixe}.
+\end{env}
+
+%
+
+
+%
+%
+%
+\begin{env}[3.2.3]
+\label{0.3.2.3-fr}
+Sejam $\mathcal{F}$ e $\mathcal{G}$ dois pré-feixes sobre a base
+$\mathfrak{B}$, com valores em $\boldsymbol{K}$; define-se um \emph{morfismo}
+$u:\mathcal{F}\to\mathcal{G}$ como uma família
+$(u_V)_{V\in\mathfrak{B}}$ de morfismos
+$u_V:\mathcal{F}(V)\to\mathcal{G}(V)$ que satisfazem as condições
+usuais de compatibilidade com os morfismos de restrição $\rho_V^W$. Com
+a notação de (\EGALink{0.3.2.1}{3.2.1}), deduz-se um morfismo
+$u':\mathcal{F}'\to\mathcal{G}'$ dos pré-feixes (ordinários) correspondentes
+tomando como $u_U'$ o limite projetivo dos $u_V$ para
+$V\in\mathfrak{B}$ e $V\subset U$; a verificação das condições de
+compatibilidade com os $\rho'_U{}^{U'}$ decorre do caráter funtorial do
+limite projetivo.
+\end{env}
+
+\begin{env}[3.2.4]
+\label{0.3.2.4-fr}
+Se a categoria $\boldsymbol{K}$ admite limites indutivos e $\mathcal{F}$
+é um pré-feixe sobre a base $\mathfrak{B}$, com valores em $\boldsymbol{K}$,
+para todo $x\in X$, as vizinhanças de $x$ pertencentes a $\mathfrak{B}$ formam
+um conjunto cofinal (para $\supset$) no conjunto das vizinhanças de $x$;
+portanto, se $\mathcal{F}'$ é o pré-feixe (ordinário) correspondente a
+$\mathcal{F}$, o talo $\mathcal{F}_x'$ é igual a
+\[
+  \varinjlim_{\mathfrak{B}}\mathcal{F}(V)
+\]
+tomado sobre o conjunto dos $V\in\mathfrak{B}$ que contêm $x$.
+Se $u:\mathcal{F}\to\mathcal{G}$ é um morfismo de pré-feixes sobre
+$\mathfrak{B}$ com valores em $\boldsymbol{K}$ e
+$u':\mathcal{F}'\to\mathcal{G}'$ é o morfismo correspondente de pré-feixes
+ordinários, $u_x'$ é, do mesmo modo, o limite indutivo dos morfismos
+$u_V:\mathcal{F}(V)\to\mathcal{G}(V)$ para $V\in\mathfrak{B}$ e $x\in V$.
+\end{env}
+
+\begin{env}[3.2.5]
+\label{0.3.2.5-fr}
+Voltemos às condições gerais de (\EGALink{0.3.2.1}{3.2.1}). Se $\mathcal{F}$ é um
+\emph{feixe} ordinário com valores em $\boldsymbol{K}$ e $\mathcal{F}_1$ é o
+feixe \emph{sobre $\mathfrak{B}$} obtido pela restrição de $\mathcal{F}$ a
+$\mathfrak{B}$, o feixe ordinário $\mathcal{F}_1'$ obtido a partir de
+$\mathcal{F}_1$ pelo procedimento de (\EGALink{0.3.2.1}{3.2.1}) é canonicamente isomorfo a
+$\mathcal{F}$, pela condição (F) e pelas propriedades de unicidade do
+limite projetivo. Em geral, identificam-se $\mathcal{F}$ e
+$\mathcal{F}_1'$.
+
+Se $\mathcal{G}$ é um segundo feixe (ordinário) sobre $X$ com valores em
+$\boldsymbol{K}$ e $u:\mathcal{F}\to\mathcal{G}$ é um morfismo, a observação
+anterior mostra que os dados dos
+$u_V:\mathcal{F}(V)\to\mathcal{G}(V)$ \emph{somente para os $V\in\mathfrak{B}$}
+determinam completamente $u$; reciprocamente, dados os $u_V$
+para $V\in\mathfrak{B}$, basta verificar a comutatividade do diagrama
+com os morfismos de restrição $\rho_V^W$ para $V\in\mathfrak{B}$,
+$W\in\mathfrak{B}$ e $V\subset W$, para que exista um morfismo $u'$ e um
+só de $\mathcal{F}$ em $\mathcal{G}$ tal que $u_V'=u_V$ para todo
+$V\in\mathfrak{B}$ (\EGALink{0.3.2.3}{3.2.3}).
+\end{env}
+
+%
+
+
+%
+%
+%
+\begin{env}[3.2.6]
+\label{0.3.2.6-fr}
+Suponhamos ainda que $\boldsymbol{K}$ admite limites projetivos. Então a
+categoria dos \emph{feixes sobre $X$ com valores em $\boldsymbol{K}$} também admite
+\emph{limites projetivos}; se $(\mathcal{F}_\lambda)$ é um sistema
+projetivo de feixes sobre $X$ com valores em $\boldsymbol{K}$, as fórmulas
+\[
+  \mathcal{F}(U)=\varprojlim_\lambda\mathcal{F}_\lambda(U)
+\]
+definem, com efeito, um pré-feixe com valores em $\boldsymbol{K}$, e a
+verificação do axioma (F) decorre da transitividade dos limites
+projetivos; é imediato que $\mathcal{F}$ é então o limite projetivo
+dos $\mathcal{F}_\lambda$.
+
+Quando $\boldsymbol{K}$ é a categoria dos conjuntos, para todo subsistema
+projetivo $(\mathfrak{H}_\lambda)$ de $(\mathcal{F}_\lambda)$ tal
+
+\oldpage[0\textsubscript{I}]{28}
+
+que $\mathfrak{H}_\lambda$ seja um \emph{subfeixe} de
+$\mathcal{F}_\lambda$ para todo $\lambda$,
+$\varprojlim\mathfrak{H}_\lambda$ se identifica canonicamente com um
+\emph{subfeixe} de $\varprojlim\mathcal{F}_\lambda$. Se
+$\boldsymbol{K}$ é a categoria dos grupos comutativos, o funtor covariante
+$\varprojlim\mathcal{F}_\lambda$ é \emph{aditivo} e \emph{exato à esquerda}.
+
+\NotaEdicao{A lista~2A manda escrever $\mathscr H_\lambda$, em vez de $\mathfrak H_\lambda$, nas três ocorrências deste parágrafo. O corpo recebido conserva a letra fraktur; as três ocorrências designam o mesmo feixe, sem mudança do objeto. A compatibilidade das inclusões com os mapas de transição é uma questão distinta, tratada nas notas matemáticas. \EGALink{errata:L2A:02}{Ver a entrada da lista.}}
+\end{env}
+
+%
+
+
+%
+%
+%
+\subsection{Colagem de feixes}
+\label{subsection:0.3.3-fr}
+
+\begin{env}[3.3.1]
+\label{0.3.3.1-fr}
+Suponhamos ainda que a categoria $\boldsymbol{K}$ admita limites projetivos
+(generalizados). Sejam $X$ um espaço topológico e
+$\mathfrak{U}=(U_\lambda)_{\lambda\in L}$ uma cobertura aberta de $X$; para
+cada $\lambda\in L$, seja $\mathcal{F}_\lambda$ um feixe sobre
+$U_\lambda$, com valores em $\boldsymbol{K}$~; para todo par de índices
+$(\lambda,\mu)$, suponhamos dado um \emph{isomorfismo}
+\[
+  \theta_{\lambda\mu}:
+  \mathcal{F}_\mu|(U_\lambda\cap U_\mu)
+  \xrightarrow{\sim}
+  \mathcal{F}_\lambda|(U_\lambda\cap U_\mu);
+\]
+além disso, suponhamos que, para toda tripla $(\lambda,\mu,\nu)$, denotando por
+$\theta'_{\lambda\mu}$, $\theta'_{\mu\nu}$, $\theta'_{\lambda\nu}$ as
+restrições de $\theta_{\lambda\mu}$, $\theta_{\mu\nu}$,
+$\theta_{\lambda\nu}$ a $U_\lambda\cap U_\mu\cap U_\nu$, se tenha
+\[
+  \theta'_{\lambda\nu}
+  =\theta'_{\lambda\mu}\circ\theta'_{\mu\nu}
+\]
+(\emph{condição de colagem} para os $\theta_{\lambda\mu}$). Então,
+existe um feixe $\mathcal{F}$ sobre $X$, com valores em $\boldsymbol{K}$, e para
+cada $\lambda$ um isomorfismo
+\[
+  \eta_\lambda:\mathcal{F}|U_\lambda\xrightarrow{\sim}\mathcal{F}_\lambda
+\]
+tais que, para todo par $(\lambda,\mu)$, denotando por
+$\eta'_\lambda$ e $\eta'_\mu$ as restrições de $\eta_\lambda$ e
+$\eta_\mu$ a $U_\lambda\cap U_\mu$, se tenha
+\[
+  \theta_{\lambda\mu}=\eta'_\lambda\circ{\eta'_\mu}^{-1};
+\]
+além disso, $\mathcal{F}$ e os $\eta_\lambda$ são determinados por essas condições a
+menos de um único isomorfismo. A unicidade decorre, de fato,
+imediatamente de (\EGALink{0.3.2.5}{3.2.5}). Para estabelecer a existência de $\mathcal{F}$, denotemos por
+$\mathfrak{B}$ a base de abertos formada pelos abertos contidos em pelo menos um
+$U_\lambda$ e, para todo $U\in\mathfrak{B}$, escolhamos (pela
+função $\boldsymbol{\tau}$ de Hilbert) um dos $\mathcal{F}_\lambda(U)$ para um dos
+$\lambda$ tais que $U\subset U_\lambda$~; se se denotar esse objeto por
+$\mathcal{F}(U)$, os $\rho_U^V$ para $U\subset V$, $U\in\mathfrak{B}$,
+$V\in\mathfrak{B}$ são definidos de maneira evidente (por meio dos
+$\theta_{\lambda\mu}$), e a condição de transitividade é consequência da
+condição de colagem~; além disso, a verificação de
+(F\textsubscript{0}) é imediata; portanto, o pré-feixe sobre $\mathfrak{B}$
+assim definido é de fato um feixe, e dele se deduz pelo procedimento geral
+(\EGALink{0.3.2.1}{3.2.1}) um feixe (ordinário), ainda denotado por $\mathcal{F}$, que resolve a
+questão. Diz-se que $\mathcal{F}$ é obtido por \emph{colagem dos
+$\mathcal{F}_\lambda$ por meio dos $\theta_{\lambda\mu}$} e, em geral, identificam-se
+$\mathcal{F}_\lambda$ e $\mathcal{F}|U_\lambda$ por meio de
+$\eta_\lambda$.
+
+É claro que todo feixe $\mathcal{F}$ sobre $X$ com valores em
+$\boldsymbol{K}$ pode ser considerado obtido por colagem dos feixes
+$\mathcal{F}_\lambda=\mathcal{F}|U_\lambda$ (onde $(U_\lambda)$ é uma
+cobertura aberta arbitrária de $X$), por meio dos isomorfismos
+$\theta_{\lambda\mu}$ que se reduzem à identidade.
+\end{env}
+
+%
+
+
+%
+%
+%
+\begin{env}[3.3.2]
+\label{0.3.3.2-fr}
+Com as mesmas notações, seja $\mathcal{G}_\lambda$ um segundo feixe sobre
+$U_\lambda$ (para todo $\lambda\in L$), com valores em $\boldsymbol{K}$, e seja dado para todo par $(\lambda,\mu)$ um isomorfismo
+\[
+  \omega_{\lambda\mu}:
+  \mathcal{G}_\mu|(U_\lambda\cap U_\mu)
+  \xrightarrow{\sim}
+  \mathcal{G}_\lambda|(U_\lambda\cap U_\mu),
+\]
+esses isomorfismos verificam a condição de colagem. Suponhamos, por fim, dado
+para cada $\lambda$ um morfismo
+$u_\lambda:\mathcal{F}_\lambda\to\mathcal{G}_\lambda$, e que os diagramas
+\begin{equation}
+\begin{tikzcd}[column sep=huge,row sep=large]
+\mathcal{F}_\mu|(U_\lambda\cap U_\mu)
+  \arrow[r,"u_\mu"] \arrow[d]
+  & \mathcal{G}_\mu|(U_\lambda\cap U_\mu) \arrow[d] \\
+\mathcal{F}_\lambda|(U_\lambda\cap U_\mu)
+  \arrow[r,"u_\lambda"']
+  & \mathcal{G}_\lambda|(U_\lambda\cap U_\mu)
+\end{tikzcd}
+\tag{3.3.2.1}\label{0.3.3.2.1-fr}
+\end{equation}
+sejam comutativos. Então, se $\mathcal{G}$ é obtido por colagem dos
+$\mathcal{G}_\lambda$ por meio dos $\omega_{\lambda\mu}$, existe um
+morfismo $u:\mathcal{F}\to\mathcal{G}$ e um só tal que os diagramas
+
+\oldpage[0\textsubscript{I}]{29}
+
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+\mathcal{F}|U_\lambda
+  \arrow[r,"u|U_\lambda"] \arrow[d]
+  & \mathcal{G}|U_\lambda \arrow[d] \\
+\mathcal{F}_\lambda
+  \arrow[r,"u_\lambda"']
+  & \mathcal{G}_\lambda
+\end{tikzcd}
+\]
+sejam comutativos~; isso decorre imediatamente de (\EGALink{0.3.2.3}{3.2.3}). A correspondência entre
+a família $(u_\lambda)$ e $u$ é uma bijeção funtorial do subconjunto de
+$\prod_\lambda\operatorname{Hom}(\mathcal{F}_\lambda,\mathcal{G}_\lambda)$
+que verifica as condições (\EGALink{0.3.3.2.1}{3.3.2.1}) sobre
+$\operatorname{Hom}(\mathcal{F},\mathcal{G})$.
+\end{env}
+
+\begin{env}[3.3.3]
+\label{0.3.3.3-fr}
+Com as notações de (\EGALink{0.3.3.1}{3.3.1}), seja $V$ um aberto de $X$~; é imediato que
+as restrições a $V\cap U_\lambda\cap U_\mu$ dos $\theta_{\lambda\mu}$
+satisfazem a condição de colagem para os feixes induzidos
+$\mathcal{F}_\lambda|(V\cap U_\lambda)$ e que o feixe sobre $V$ obtido por
+colagem destes últimos se identifica canonicamente com $\mathcal{F}|V$.
+\end{env}
+
+%
+
+
+%
+%
+%
+\subsection{Imagens diretas de pré-feixes}
+\label{subsection:0.3.4-fr}
+
+\begin{env}[3.4.1]
+\label{0.3.4.1-fr}
+Sejam $X$, $Y$ dois espaços topológicos e $\psi:X\to Y$ uma aplicação
+contínua. Seja $\mathcal{F}$ um pré-feixe sobre $X$ com valores numa
+categoria $\boldsymbol{K}$~; para todo aberto $U\subset Y$, seja
+\[
+  \mathcal{G}(U)=\mathcal{F}(\psi^{-1}(U)),
+\]
+e, se $U$, $V$ são duas partes abertas de $Y$ tais que $U\subset V$, seja
+$\rho_U^V$ o morfismo
+\[
+  \mathcal{F}(\psi^{-1}(V))\to\mathcal{F}(\psi^{-1}(U));
+\]
+é imediato que os $\mathcal{G}(U)$ e os $\rho_U^V$ definem um
+\emph{pré-feixe} sobre $Y$ com valores em $\boldsymbol{K}$, a que se chama
+a \emph{imagem direta de $\mathcal{F}$ por $\psi$} e que se denota por
+$\psi_*(\mathcal{F})$. Se $\mathcal{F}$ é um feixe, verifica-se imediatamente
+o axioma (F) para o pré-feixe $\mathcal{G}(U)$, logo
+$\psi_*(\mathcal{F})$ é um feixe.
+\end{env}
+
+\begin{env}[3.4.2]
+\label{0.3.4.2-fr}
+Sejam $\mathcal{F}_1$, $\mathcal{F}_2$ dois pré-feixes sobre $X$ com valores
+em $\boldsymbol{K}$, e seja $u:\mathcal{F}_1\to\mathcal{F}_2$ um morfismo.
+Quando $U$ percorre o conjunto das partes abertas de $Y$, a família de
+morfismos
+\[
+  u_{\psi^{-1}(U)}:
+  \mathcal{F}_1(\psi^{-1}(U))\to\mathcal{F}_2(\psi^{-1}(U))
+\]
+satisfaz as condições de compatibilidade com os morfismos de restrição
+e define, portanto, um morfismo
+\[
+  \psi_*(u):\psi_*(\mathcal{F}_1)\to\psi_*(\mathcal{F}_2).
+\]
+Se $v:\mathcal{F}_2\to\mathcal{F}_3$ é um morfismo de $\mathcal{F}_2$ num
+terceiro pré-feixe sobre $X$ com valores em $\boldsymbol{K}$, tem-se
+\[
+  \psi_*(v\circ u)=\psi_*(v)\circ\psi_*(u);
+\]
+em outras palavras, $\psi_*(\mathcal{F})$ é um \emph{funtor covariante} em
+$\mathcal{F}$, da categoria dos pré-feixes (resp. feixes) sobre $X$ com
+valores em $\boldsymbol{K}$ para a dos pré-feixes (resp. feixes) sobre
+$Y$ com valores em $\boldsymbol{K}$.
+\end{env}
+
+\begin{env}[3.4.3]
+\label{0.3.4.3-fr}
+Sejam $Z$ um terceiro espaço topológico e $\psi':Y\to Z$ uma aplicação
+contínua, e seja $\psi''=\psi'\circ\psi$. É claro que se tem
+\[
+  \psi_*''(\mathcal{F})=\psi_*'(\psi_*(\mathcal{F}))
+\]
+para todo pré-feixe $\mathcal{F}$ sobre $X$ com valores em $\boldsymbol{K}$~; além disso,
+para todo morfismo $u:\mathcal{F}\to\mathcal{G}$ entre tais pré-feixes,
+tem-se
+\[
+  \psi_*''(u)=\psi_*'(\psi_*(u)).
+\]
+Em outras palavras, $\psi_*''$ é o \emph{composto} dos funtores $\psi_*'$
+e $\psi_*$, o que se pode escrever
+\[
+  (\psi'\circ\psi)_*=\psi_*'\circ\psi_*.
+\]
+
+Além disso, para todo aberto $U$ de $Y$, a imagem pela restrição
+$\psi|\psi^{-1}(U)$ do pré-feixe induzido
+$\mathcal{F}|\psi^{-1}(U)$ não é outra senão o pré-feixe induzido
+$\psi_*(\mathcal{F})|U$.
+\end{env}
+
+%
+
+
+%
+%
+%
+\begin{env}[3.4.4]
+\label{0.3.4.4-fr}
+Suponhamos que a categoria $\boldsymbol{K}$ admite limites indutivos, e seja
+$\mathcal{F}$ um pré-feixe sobre $X$ com valores em $\boldsymbol{K}$~; para todo
+$x\in X$, os morfismos
+\[
+  \Gamma(\psi^{-1}(U),\mathcal{F})\to\mathcal{F}_x
+\]
+($U$ vizinhança aberta de $\psi(x)$ em $Y$) formam um sistema indutivo, que
+dá, por passagem
+
+\oldpage[0\textsubscript{I}]{30}
+
+ao limite, um morfismo
+\[
+  \psi_x:(\psi_*(\mathcal{F}))_{\psi(x)}\to\mathcal{F}_x
+\]
+dos talos~; em geral, esse morfismo não é \emph{nem injetivo nem sobrejetivo}.
+Ele é funtorial~; com efeito, se
+$u:\mathcal{F}_1\to\mathcal{F}_2$ é um morfismo de pré-feixes sobre $X$ com
+valores em $\boldsymbol{K}$, o diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+(\psi_*(\mathcal{F}_1))_{\psi(x)}
+  \arrow[r,"\psi_x"] \arrow[d,"{(\psi_*(u))_{\psi(x)}}"']
+  & (\mathcal{F}_1)_x \arrow[d,"u_x"] \\
+(\psi_*(\mathcal{F}_2))_{\psi(x)}
+  \arrow[r,"\psi_x"']
+  & (\mathcal{F}_2)_x
+\end{tikzcd}
+\]
+é comutativo. Se $Z$ é um terceiro espaço topológico,
+$\psi':Y\to Z$ uma aplicação contínua e $\psi''=\psi'\circ\psi$, tem-se
+\[
+  \psi_x''=\psi_x\circ\psi'_{\psi(x)}
+\]
+para $x\in X$.
+\end{env}
+
+\begin{env}[3.4.5]
+\label{0.3.4.5-fr}
+Sob as hipóteses de (\EGALink{0.3.4.4}{3.4.4}), suponhamos ainda que $\psi$ é um
+\emph{homeomorfismo} de $X$ sobre o subespaço $\psi(X)$ de $Y$. Então, para
+todo $x\in X$, $\psi_x$ é um \emph{isomorfismo}. Isso se aplica em
+particular à injeção canônica $j$ de uma parte $X$ de $Y$ em $Y$.
+\end{env}
+
+%
+
+
+%
+%
+%
+\begin{env}[3.4.6]
+\label{0.3.4.6-fr}
+Suponhamos que $\boldsymbol{K}$ seja a categoria dos grupos, ou dos anéis, etc.
+Se $\mathcal{F}$ é um feixe sobre $X$ com valores em $\boldsymbol{K}$, de
+suporte $S$, e se $y\notin\overline{\psi(S)}$, segue da definição de
+$\psi_*(\mathcal{F})$ que
+\[
+  (\psi_*(\mathcal{F}))_y=\{0\},
+\]
+isto é, o suporte de $\psi_*(\mathcal{F})$ está contido em
+$\overline{\psi(S)}$~; mas não está necessariamente contido em
+$\psi(S)$. Sob as mesmas hipóteses, se $j$ é a injeção canônica de uma
+parte $X$ de $Y$ em $Y$, o feixe $j_*(\mathcal{F})$ induz
+$\mathcal{F}$ sobre $X$~; se, além disso, $X$ é \emph{fechada} em $Y$,
+$j_*(\mathcal{F})$ é o feixe sobre $Y$ que induz $\mathcal{F}$ sobre $X$
+e $0$ sobre $Y\setmin X$ (G, II, 2.9.2), mas em geral é distinto deste último
+quando se supõe que $X$ é localmente fechada mas não fechada.
+\end{env}
+
+%
+
+
+%
+%
+%
+\subsection{Imagens inversas de pré-feixes}\EGAAddedLabel{editorial.0.3.5}
+
+\begin{env}[3.5.1]
+\label{0.3.5.1-fr}
+Sob as hipóteses de (\EGALink{0.3.4.1}{3.4.1}), se $\mathcal{F}$ (resp. $\mathcal{G}$) é um
+pré-feixe sobre $X$ (resp. $Y$) com valores em $\boldsymbol{K}$, todo morfismo
+$u:\mathcal{G}\to\psi_*(\mathcal{F})$ de pré-feixes sobre $Y$ também se chama
+um $\psi$-\emph{morfismo} de $\mathcal{G}$ em $\mathcal{F}$, e também se denota
+por $\mathcal{G}\to\mathcal{F}$. Denota-se também por
+$\operatorname{Hom}_\psi(\mathcal{G},\mathcal{F})$ o conjunto
+$\operatorname{Hom}_Y(\mathcal{G},\psi_*(\mathcal{F}))$ dos
+$\psi$-morfismos de $\mathcal{G}$ em $\mathcal{F}$.
+
+Para todo par $(U,V)$, onde $U$ é um aberto de $X$ e $V$ um aberto de $Y$
+tal que $\psi(U)\subset V$, tem-se um morfismo
+$u_{U,V}:\mathcal{G}(V)\to\mathcal{F}(U)$ compondo o morfismo de
+restrição
+$\mathcal{F}(\psi^{-1}(V))\to\mathcal{F}(U)$ e o morfismo
+$u_V:\mathcal{G}(V)\to\psi_*(\mathcal{F})(V)=\mathcal{F}(\psi^{-1}(V))$~; é
+imediato que esses morfismos tornam comutativos os diagramas
+\begin{equation*}
+\begin{tikzcd}[column sep=huge,row sep=large]
+\mathcal{G}(V) \arrow[r,"u_{U,V}"] \arrow[d]
+  & \mathcal{F}(U) \arrow[d] \\
+\mathcal{G}(V') \arrow[r,"u_{U',V'}"']
+  & \mathcal{F}(U')
+\end{tikzcd}
+\tag{3.5.1.1}\label{0.3.5.1.1-fr}
+\end{equation*}
+para $U'\subset U$, $V'\subset V$, $\psi(U')\subset V'$. Reciprocamente, o
+dado de uma família $(u_{U,V})$ de morfismos que tornam comutativos os
+diagramas (\EGALink{0.3.5.1.1}{3.5.1.1}) define um $\psi$-morfismo $u$, pois basta tomar
+\[
+  u_V=u_{\psi^{-1}(V),V}.
+\]
+
+\oldpage[0\textsubscript{I}]{31}
+
+Se a categoria $\boldsymbol{K}$ admite limites projetivos (generalizados), e
+se $\mathfrak{B}$, $\mathfrak{B}'$ são bases das topologias de $X$ e
+$Y$ respectivamente, para definir um $\psi$-morfismo $u$ de \emph{feixes},
+pode-se limitar a dar os $u_{U,V}$ para
+$U\in\mathfrak{B}$, $V\in\mathfrak{B}'$ e $\psi(U)\subset V$, que verificam as
+condições de compatibilidade (\EGALink{0.3.5.1.1}{3.5.1.1}) para $U$, $U'$ em $\mathfrak{B}$ e
+$V$, $V'$ em $\mathfrak{B}'$~; basta, com efeito, definir $u_W$, para
+todo aberto $W\subset Y$, como limite projetivo dos $u_{U,V}$ para
+$V\in\mathfrak{B}'$ e $V\subset W$, $U\in\mathfrak{B}$ e
+$\psi(U)\subset V$.
+
+Quando a categoria $\boldsymbol{K}$ admite limites indutivos, tem-se, para
+todo $x\in X$, um morfismo
+\[
+  \mathcal{G}(V)\to\mathcal{F}(\psi^{-1}(V))\to\mathcal{F}_x
+\]
+para toda vizinhança aberta $V$ de $\psi(x)$ em $Y$, e esses morfismos
+formam um sistema indutivo que dá, por passagem ao limite, um morfismo
+\[
+  \mathcal{G}_{\psi(x)}\to\mathcal{F}_x.
+\]
+\end{env}
+
+%
+
+
+%
+%
+%
+\begin{env}[3.5.2]
+\label{0.3.5.2-fr}
+Sob as hipóteses de (\EGALink{0.3.4.3}{3.4.3}), sejam $\mathcal{F}$, $\mathcal{G}$,
+$\mathcal{H}$ pré-feixes com valores em $\boldsymbol{K}$ sobre $X$, $Y$, $Z$
+respectivamente, e sejam
+$u:\mathcal{G}\to\psi_*(\mathcal{F})$,
+$v:\mathcal{H}\to\psi'_*(\mathcal{G})$ um $\psi$-morfismo e um
+$\psi'$-morfismo respectivamente. Deles se deduz um $\psi''$-morfismo
+\[
+  w:\mathcal{H}\xrightarrow{v}\psi'_*(\mathcal{G})
+  \xrightarrow{\psi'_*(u)}
+  \psi'_*(\psi_*(\mathcal{F}))=\psi''_*(\mathcal{F}),
+\]
+que se chama, por definição, o \emph{composto} de $u$ e de $v$. Podem-se,
+portanto, considerar os pares $(X,\mathcal{F})$ formados por um espaço topológico
+$X$ e um pré-feixe $\mathcal{F}$ sobre $X$ (com valores em $\boldsymbol{K}$)
+como uma \emph{categoria}, cujos morfismos são os pares
+$(\psi,\theta):(X,\mathcal{F})\to(Y,\mathcal{G})$ formados por uma aplicação
+contínua $\psi:X\to Y$ e um $\psi$-morfismo
+$\theta:\mathcal{G}\to\mathcal{F}$.
+\end{env}
+
+\begin{env}[3.5.3]
+\label{0.3.5.3-fr}
+Sejam $\psi:X\to Y$ uma aplicação contínua e $\mathcal{G}$ um
+\emph{pré-feixe} sobre $Y$ com valores em $\boldsymbol{K}$. Chamaremos de
+\emph{imagem inversa de $\mathcal{G}$ por $\psi$} um par
+$(\mathcal{G}',\rho)$, em que $\mathcal{G}'$ é um \emph{feixe} sobre $X$ com
+valores em $\boldsymbol{K}$, e
+$\rho:\mathcal{G}\to\mathcal{G}'$ é um $\psi$-morfismo (isto é, um
+homomorfismo $\mathcal{G}\to\psi_*(\mathcal{G}'))$ tais que, para todo
+\emph{feixe} $\mathcal{F}$ sobre $X$ com valores em $\boldsymbol{K}$,
+a aplicação
+\begin{equation*}
+  \operatorname{Hom}_X(\mathcal{G}',\mathcal{F})
+  \longrightarrow \operatorname{Hom}_\psi(\mathcal{G},\mathcal{F})
+  =\operatorname{Hom}_Y(\mathcal{G},\psi_*(\mathcal{F}))
+\tag{3.5.3.1}\label{0.3.5.3.1-fr}
+\end{equation*}
+que transforma $v$ em $\psi_*(v)\circ\rho$ seja uma \emph{bijeção}~; essa
+aplicação, por ser funtorial em $\mathcal{F}$, define então um
+isomorfismo de funtores em $\mathcal{F}$. Sendo o par
+$(\mathcal{G}',\rho)$ solução de um problema universal, sabe-se que é
+\emph{determinado a menos de um isomorfismo único} quando existe. Escrevem-se
+então $\mathcal{G}'=\psi^*(\mathcal{G})$, $\rho=\rho_{\mathcal{G}}$, e, por
+abuso de linguagem, diz-se que $\psi^*(\mathcal{G})$ é \emph{o feixe imagem
+inversa} de $\mathcal{G}$ por $\psi$, entendendo-se que
+$\psi^*(\mathcal{G})$ é considerado munido do $\psi$-\emph{morfismo
+canônico}
+$\rho_{\mathcal{G}}:\mathcal{G}\to\psi^*(\mathcal{G})$, isto é, do
+\emph{homomorfismo canônico} de pré-feixes sobre $Y$~:
+\begin{equation*}
+  \rho_{\mathcal{G}}:\mathcal{G}\to\psi_*(\psi^*(\mathcal{G})).
+\tag{3.5.3.2}\label{0.3.5.3.2-fr}
+\end{equation*}
+Para todo homomorfismo
+$v:\psi^*(\mathcal{G})\to\mathcal{F}$ (em que $\mathcal{F}$ é um feixe sobre
+$X$ com valores em $\boldsymbol{K}$), põe-se
+$v^\flat=\psi_*(v)\circ\rho_{\mathcal{G}}:
+\mathcal{G}\to\psi_*(\mathcal{F})$. Por definição, \emph{todo} morfismo de
+pré-feixes $u:\mathcal{G}\to\psi_*(\mathcal{F})$ é da forma $v^\flat$ para
+um único $v$, que se denota por $u^\sharp$. Em outras palavras, todo
+morfismo $u:\mathcal{G}\to\psi_*(\mathcal{F})$ de pré-feixes se fatora
+de modo único como
+\begin{equation*}
+  u:\mathcal{G}\xrightarrow{\rho_{\mathcal{G}}}
+  \psi_*(\psi^*(\mathcal{G}))
+  \xrightarrow{\psi_*(u^\sharp)}\psi_*(\mathcal{F}).
+\tag{3.5.3.3}\label{0.3.5.3.3-fr}
+\end{equation*}
+\end{env}
+
+%
+
+
+%
+%
+%
+\oldpage[0\textsubscript{I}]{32}
+
+\begin{env}[3.5.4]
+\label{0.3.5.4-fr}
+Suponhamos agora que a categoria $\boldsymbol{K}$ seja tal\footnote{No
+livro citado na Introdução, daremos condições muito
+gerais sobre a categoria $\boldsymbol{K}$ que assegurem a existência das imagens
+inversas de pré-feixes com valores em $\boldsymbol{K}$.} que \emph{todo}
+pré-feixe $\mathcal{G}$ sobre $Y$ com valores em $\boldsymbol{K}$ admita uma
+imagem inversa por $\psi$, que denotaremos por $\psi^*(\mathcal{G})$.
+
+Veremos que se pode definir $\psi^*(\mathcal{G})$ como \emph{funtor
+covariante} em $\mathcal{G}$, da categoria dos pré-feixes sobre $Y$ com
+valores em $\boldsymbol{K}$ à dos feixes sobre $X$ com valores em
+$\boldsymbol{K}$, de tal modo que o isomorfismo $v\to v^\flat$ seja um
+\emph{isomorfismo de bifuntores}
+\begin{equation*}
+  \operatorname{Hom}_X(\psi^*(\mathcal{G}),\mathcal{F})
+  \xrightarrow{\sim}
+  \operatorname{Hom}_Y(\mathcal{G},\psi_*(\mathcal{F}))
+\tag{3.5.4.1}\label{0.3.5.4.1-fr}
+\end{equation*}
+em $\mathcal{G}$ e $\mathcal{F}$.
+
+Com efeito, para todo morfismo
+$w:\mathcal{G}_1\to\mathcal{G}_2$ de pré-feixes sobre $Y$ com valores em
+$\boldsymbol{K}$, consideremos o morfismo composto
+\[
+  \mathcal{G}_1\xrightarrow{w}\mathcal{G}_2
+  \xrightarrow{\rho_{\mathcal{G}_2}}
+  \psi_*(\psi^*(\mathcal{G}_2))~;
+\]
+a ele corresponde um morfismo
+$(\rho_{\mathcal{G}_2}\circ w)^\sharp:
+\psi^*(\mathcal{G}_1)\to\psi^*(\mathcal{G}_2)$, que denotaremos por
+$\psi^*(w)$. Tem-se, portanto, em virtude de (\EGALink{0.3.5.3.3}{3.5.3.3})
+\begin{equation*}
+  \psi_*(\psi^*(w))\circ\rho_{\mathcal{G}_1}
+  =\rho_{\mathcal{G}_2}\circ w.
+\tag{3.5.4.2}\label{0.3.5.4.2-fr}
+\end{equation*}
+Para todo morfismo $u:\mathcal{G}_2\to\psi_*(\mathcal{F})$, em que
+$\mathcal{F}$ é um feixe sobre $X$ com valores em $\boldsymbol{K}$, tem-se,
+segundo (\EGALink{0.3.5.3.3}{3.5.3.3}), (\EGALink{0.3.5.4.2}{3.5.4.2}) e a definição de $v^\flat$
+\[
+  (u^\sharp\circ\psi^*(w))^\flat
+  =\psi_*(u^\sharp)\circ\psi_*(\psi^*(w))\circ\rho_{\mathcal{G}_1}
+  =\psi_*(u^\sharp)\circ\rho_{\mathcal{G}_2}\circ w
+  =u\circ w
+\]
+ou, equivalentemente,
+\begin{equation*}
+  (u\circ w)^\sharp=u^\sharp\circ\psi^*(w).
+\tag{3.5.4.3}\label{0.3.5.4.3-fr}
+\end{equation*}
+Se se tomar, em particular, como $u$ um morfismo
+\[
+  \mathcal{G}_2\xrightarrow{w'}\mathcal{G}_3
+  \xrightarrow{\rho_{\mathcal{G}_3}}
+  \psi_*(\psi^*(\mathcal{G}_3)),
+\]
+obtém-se
+\[
+  \psi^*(w'\circ w)
+  =(\rho_{\mathcal{G}_3}\circ w'\circ w)^\sharp
+  =(\rho_{\mathcal{G}_3}\circ w')^\sharp\circ\psi^*(w)
+  =\psi^*(w')\circ\psi^*(w),
+\]
+de onde segue nossa afirmação.
+
+Finalmente, para todo feixe $\mathcal{F}$ sobre $X$ com valores em
+$\boldsymbol{K}$, seja $i_{\mathcal{F}}$ o morfismo identidade de
+$\psi_*(\mathcal{F})$ e denotemos por
+\[
+  \sigma_{\mathcal{F}}:
+  \psi^*(\psi_*(\mathcal{F}))\to\mathcal{F}
+\]
+o morfismo $(i_{\mathcal{F}})^\sharp$~; a fórmula (\EGALink{0.3.5.4.3}{3.5.4.3}) dá, em
+particular, a fatoração
+\begin{equation*}
+  u^\sharp:\psi^*(\mathcal{G})
+  \xrightarrow{\psi^*(u)}
+  \psi^*(\psi_*(\mathcal{F}))
+  \xrightarrow{\sigma_{\mathcal{F}}}\mathcal{F}
+\tag{3.5.4.4}\label{0.3.5.4.4-fr}
+\end{equation*}
+para todo morfismo $u:\mathcal{G}\to\psi_*(\mathcal{F})$. Diremos que o
+morfismo $\sigma_{\mathcal{F}}$ é \emph{canônico}.
+\end{env}
+
+%
+
+
+%
+%
+%
+\begin{env}[3.5.5]
+\label{0.3.5.5-fr}
+Seja $\psi':Y\to Z$ uma aplicação contínua, e suponhamos que todo
+pré-feixe $\mathcal{H}$ sobre $Z$ com valores em $\boldsymbol{K}$ admita uma
+imagem inversa $\psi'^*(\mathcal{H})$ por $\psi'$. Então (com as
+hipóteses de (\EGALink{0.3.5.4}{3.5.4})) todo pré-feixe $\mathcal{H}$ sobre $Z$ com valores em
+$\boldsymbol{K}$ admite uma imagem inversa por $\psi''=\psi'\circ\psi$ e tem-se
+um isomorfismo canônico funtorial
+\begin{equation*}
+  \psi''^*(\mathcal{H})\xrightarrow{\sim}
+  \psi^*(\psi'^*(\mathcal{H}))
+\tag{3.5.5.1}\label{0.3.5.5.1-fr}
+\end{equation*}
+
+\oldpage[0\textsubscript{I}]{33}
+
+Isso decorre, com efeito, imediatamente das definições, levando em conta que
+$\psi''_*=\psi'_*\circ\psi_*$. Além disso, se
+$u:\mathcal{G}\to\psi_*(\mathcal{F})$ é um $\psi$-morfismo,
+$v:\mathcal{H}\to\psi'_*(\mathcal{G})$ um $\psi'$-morfismo, e
+$w=\psi'_*(u)\circ v$ seu composto (\EGALink{0.3.5.2}{3.5.2}), verifica-se imediatamente que
+$w^\sharp$ é o morfismo composto
+\[
+  w^\sharp:\psi^*(\psi'^*(\mathcal{H}))
+  \xrightarrow{\psi^*(v^\sharp)}
+  \psi^*(\mathcal{G})
+  \xrightarrow{u^\sharp}\mathcal{F}.
+\]
+\end{env}
+
+%
+
+
+%
+%
+%
+\begin{env}[3.5.6]
+\label{0.3.5.6-fr}
+Tomemos em particular como $\psi$ a aplicação identidade
+$1_X:X\to X$. Então, se existe a imagem inversa por $\psi$ de um pré-feixe
+$\mathcal{F}$ sobre $X$ com valores em $\boldsymbol{K}$, diz-se que essa
+imagem inversa é o \emph{feixe associado ao pré-feixe $\mathcal{F}$}.
+Todo morfismo $u:\mathcal{F}\to\mathcal{F}'$ de $\mathcal{F}$ em um
+\emph{feixe} $\mathcal{F}'$ com valores em $\boldsymbol{K}$ se fatora, portanto,
+de maneira única como
+\[
+  \mathcal{F}\xrightarrow{\rho_{\mathcal{F}}}
+  1_X^*(\mathcal{F})\xrightarrow{u^\sharp}\mathcal{F}'.
+\]
+\end{env}
+
+%
+
+
+%
+%
+%
+\subsection{Feixes simples e feixes localmente simples}\EGAAddedLabel{editorial.0.3.6}
+
+\begin{env}[3.6.1]
+\label{0.3.6.1-fr}
+Diremos que um \emph{pré-feixe} $\mathcal{F}$ sobre $X$, com valores em
+$\boldsymbol{K}$, é \emph{constante} se os morfismos canônicos
+$\mathcal{F}(X)\to\mathcal{F}(U)$ são \emph{isomorfismos} para todo
+aberto não vazio $U\subset X$~; observa-se que $\mathcal{F}$ não é
+necessariamente um feixe. Diz-se que um \emph{feixe} é \emph{simples}
+se é associado (\EGALink{0.3.5.6}{3.5.6}) a um pré-feixe constante. Diz-se que um feixe
+$\mathcal{F}$ é \emph{localmente simples} se cada $x\in X$ admite uma vizinhança
+aberta $U$ tal que $\mathcal{F}|U$ seja simples.
+\end{env}
+
+%
+
+
+%
+%
+%
+\begin{env}[3.6.2]
+\label{0.3.6.2-fr}
+Suponhamos que $X$ seja \emph{irredutível} (\EGALink{0.2.1.1}{2.1.1})~; então as propriedades
+seguintes são equivalentes~:
+\begin{enumerate}
+  \item[a)] \emph{$\mathcal{F}$ é um pré-feixe constante sobre $X$}~;
+  \item[b)] \emph{$\mathcal{F}$ é um feixe simples sobre $X$}~;
+  \item[c)] \emph{$\mathcal{F}$ é um feixe localmente simples sobre $X$}.
+\end{enumerate}
+
+De fato, seja $\mathcal{F}$ um pré-feixe constante sobre $X$~; se $U$, $V$
+são dois abertos não vazios de $X$, $U\cap V$ não é vazio; portanto,
+$\mathcal{F}(X)\to\mathcal{F}(U)\to\mathcal{F}(U\cap V)$ e
+$\mathcal{F}(X)\to\mathcal{F}(U)$ são isomorfismos, e o mesmo vale
+para $\mathcal{F}(U)\to\mathcal{F}(U\cap V)$; do mesmo modo,
+$\mathcal{F}(V)\to\mathcal{F}(U\cap V)$ é um isomorfismo. Daí se conclui
+imediatamente que o axioma (F) de (\EGALink{0.3.1.2}{3.1.2}) é satisfeito, que $\mathcal{F}$ é
+isomorfo ao seu feixe associado e, por conseguinte, que \emph{a)} implica \emph{b)}.
+
+Seja agora $(U_\alpha)$ uma cobertura aberta de $X$ por abertos
+não vazios, e seja $\mathcal{F}$ um feixe sobre $X$ tal que
+$\mathcal{F}|U_\alpha$ seja simples para todo $\alpha$~; como $U_\alpha$ é
+irredutível, $\mathcal{F}|U_\alpha$ é um pré-feixe constante em virtude
+do que precede. Como $U_\alpha\cap U_\beta$ não é vazio,
+$\mathcal{F}(U_\alpha)\to\mathcal{F}(U_\alpha\cap U_\beta)$ e
+$\mathcal{F}(U_\beta)\to\mathcal{F}(U_\alpha\cap U_\beta)$ são
+isomorfismos, donde se deduz um isomorfismo canônico
+$\theta_{\alpha\beta}:\mathcal{F}(U_\alpha)\to\mathcal{F}(U_\beta)$ para todo
+par de índices. Então, aplicando a condição (F) para $U=X$,
+vê-se que, para todo índice $\alpha_0$, $\mathcal{F}(U_{\alpha_0})$ e os
+$\theta_{\alpha_0\alpha}$ são soluções do problema universal, o que (em
+virtude da unicidade) implica que
+$\mathcal{F}(X)\to\mathcal{F}(U_{\alpha_0})$ é um isomorfismo e demonstra,
+portanto, que \emph{c)} implica \emph{a)}.
+\end{env}
+
+%
+
+
+%
+\oldpage[0\textsubscript{I}]{34}
+
+\subsection{Imagens inversas de pré-feixes de grupos ou de anéis}\EGAAddedLabel{editorial.0.3.7}
+
+\begin{env}[3.7.1]
+\label{0.3.7.1-fr}
+Mostraremos que, quando se toma como $\boldsymbol{K}$ a categoria dos
+conjuntos, a imagem inversa por $\psi$ de todo pré-feixe $\mathcal{G}$ com
+valores em $\boldsymbol{K}$ \emph{existe sempre} (com as notações e hipóteses
+sobre $X$, $Y$ e $\psi$ de (\EGALink{0.3.5.3}{3.5.3})). Com efeito, para todo aberto
+$U\subset X$, definimos $\mathcal{G}'(U)$ da seguinte maneira: um elemento
+$s'$ de $\mathcal{G}'(U)$ é uma família $(s'_x)_{x\in U}$, em que
+$s'_x\in\mathcal{G}_{\psi(x)}$ para todo $x\in U$ e em que, para todo
+$x\in U$, vale a condição seguinte: existem uma vizinhança aberta $V$ de
+$\psi(x)$ em $Y$, uma vizinhança $W\subset\psi^{-1}(V)\cap U$ de $x$ e um
+elemento $s\in\mathcal{G}(V)$ tais que $s'_z=s_{\psi(z)}$ para todo $z\in W$.
+Verifica-se imediatamente que $U\to\mathcal{G}'(U)$ satisfaz os axiomas dos
+\emph{feixes}.
+
+Seja agora $\mathcal{F}$ um feixe de conjuntos sobre $X$, e sejam
+$u:\mathcal{G}\to\psi_*(\mathcal{F})$ e
+$v:\mathcal{G}'\to\mathcal{F}$ morfismos. Definem-se $u^\sharp$ e $v^\flat$
+da seguinte maneira: se $s'$ é uma seção de $\mathcal{G}'$ sobre uma
+vizinhança $U$ de $x\in X$, e se $V$ é uma vizinhança aberta de $\psi(x)$
+e $s\in\mathcal{G}(V)$ é tal que $s'_z=s_{\psi(z)}$ para $z$ em uma
+vizinhança de $x$ contida em $\psi^{-1}(V)\cap U$, põe-se
+$u_x^\sharp(s'_x)=u_{\psi(x)}(s_{\psi(x)})$. Do mesmo modo, se
+$s\in\mathcal{G}(V)$ ($V$ aberto em $Y$), $v^\flat(s)$ é a seção de
+$\mathcal{F}$ sobre $\psi^{-1}(V)$ obtida como imagem por $v$ da seção $s'$ de
+$\mathcal{G}'$ tal que $s'_x=s_{\psi(x)}$ para todo $x\in\psi^{-1}(V)$.
+Além disso, o homomorfismo canônico (\EGALink{0.3.5.3}{3.5.3})
+$\rho:\mathcal{G}\to\psi_*(\psi^*(\mathcal{G}))$ define-se da seguinte
+maneira: para todo aberto $V\subset Y$ e toda seção
+$s\in\Gamma(V,\mathcal{G})$, $\rho(s)$ é a seção
+$(s_{\psi(x)})_{x\in\psi^{-1}(V)}$ de $\psi^*(\mathcal{G})$ sobre
+$\psi^{-1}(V)$. A verificação das relações $(u^\sharp)^\flat=u$,
+$(v^\flat)^\sharp=v$ e $v^\flat=\psi_*(v)\circ\rho$ é imediata e
+demonstra nossa afirmação.
+
+Verifica-se que, se $w:\mathcal{G}_1\to\mathcal{G}_2$ é um homomorfismo de
+pré-feixes de conjuntos sobre $Y$, $\psi^*(w)$ se explicita da seguinte
+maneira: se $s'=(s'_x)_{x\in U}$ é uma seção de $\psi^*(\mathcal{G}_1)$
+sobre um aberto $U$ de $X$, $(\psi^*(w))(s')$ é a família
+$(w_{\psi(x)}(s'_x))_{x\in U}$. Finalmente, é imediato que, para todo
+aberto $V$ de $Y$, a imagem inversa de $\mathcal{G}|V$ pela restrição de
+$\psi$ a $\psi^{-1}(V)$ é idêntica ao feixe induzido
+$\psi^*(\mathcal{G})|\psi^{-1}(V)$.
+
+Quando $\psi$ é a identidade $1_X$, recupera-se a definição de um feixe
+de conjuntos associado a um pré-feixe (G, II, 1.2). As considerações
+precedentes aplicam-se sem alteração quando $\boldsymbol{K}$ é a categoria
+dos grupos ou dos anéis (não necessariamente comutativos).
+
+Quando $X$ é uma parte qualquer de um espaço topológico $Y$ e $j$ é a
+injeção canônica $X\to Y$, para todo feixe $\mathcal{G}$ sobre $Y$ com
+valores em uma categoria $\boldsymbol{K}$, chama-se feixe \emph{induzido}
+sobre $X$ por $\mathcal{G}$ a imagem inversa $j^*(\mathcal{G})$ (quando
+existe)~; para os feixes de conjuntos (ou de grupos, ou de anéis),
+recupera-se a definição usual (G, II, 1.5).
+\end{env}
+
+\begin{env}[3.7.2]
+\label{0.3.7.2-fr}
+Mantendo as notações e hipóteses de (\EGALink{0.3.5.3}{3.5.3}), suponhamos que $\mathcal{G}$
+seja um \emph{feixe} de grupos (resp. de anéis) sobre $Y$. A definição das
+seções de $\psi^*(\mathcal{G})$ (\EGALink{0.3.7.1}{3.7.1}) mostra (levando em conta (\EGALink{0.3.4.4}{3.4.4}))
+que o homomorfismo de talos
+$\psi_x\circ\rho_{\psi(x)}:\mathcal{G}_{\psi(x)}\to
+(\psi^*(\mathcal{G}))_x$ é um \emph{isomorfismo funtorial em $\mathcal{G}$},
+que permite identificar esses dois talos~; com essa identificação,
+$u_x^\sharp$ é idêntico ao homomorfismo definido em (\EGALink{0.3.5.1}{3.5.1}) e, em
+particular, tem-se $\operatorname{Supp}(\psi^*(\mathcal{G}))=
+\psi^{-1}(\operatorname{Supp}(\mathcal{G}))$.
+
+Uma consequência imediata desse resultado é que \emph{o funtor
+$\psi^*(\mathcal{G})$ é exato em $\mathcal{G}$} na categoria abeliana
+dos feixes de grupos comutativos.
+\end{env}
+
+%
+
+
+%
+\oldpage[0\textsubscript{I}]{35}
+
+\subsection{Feixes de espaços pseudodiscretos}\EGAAddedLabel{editorial.0.3.8}
+
+\begin{env}[3.8.1]
+\label{0.3.8.1-fr}
+Seja $X$ um espaço topológico cuja topologia admite uma base
+$\mathfrak{B}$ formada por abertos \emph{quase-compactos}. Seja
+$\mathcal{F}$ um \emph{feixe de conjuntos} sobre $X$. Se se munir cada
+$\mathcal{F}(U)$ da topologia \emph{discreta}, $U\to\mathcal{F}(U)$ é um
+\emph{pré-feixe de espaços topológicos}. Veremos que existe um
+\emph{feixe de espaços topológicos $\mathcal{F}'$ associado} a
+$\mathcal{F}$ (\EGALink{0.3.5.6}{3.5.6}) tal que $\Gamma(U,\mathcal{F}')$ seja o espaço
+discreto $\mathcal{F}(U)$ para todo aberto \emph{quase-compacto} $U$.
+Para isso, basta mostrar que o pré-feixe $U\to\mathcal{F}(U)$ de espaços
+topológicos discretos \emph{sobre $\mathfrak{B}$} satisfaz a condição
+$(\mathrm{F}_0)$ de (\EGALink{0.3.2.2}{3.2.2}) e, mais geralmente, que, se $U$ é um aberto
+quase-compacto e $(U_\alpha)$ é uma cobertura de $U$ por elementos de
+$\mathfrak{B}$, a topologia menos fina $\mathcal{T}$ sobre
+$\Gamma(U,\mathcal{F})$ que torna contínuas as aplicações
+$\Gamma(U,\mathcal{F})\to\Gamma(U_\alpha,\mathcal{F})$ é a topologia
+\emph{discreta}. Ora, existe um número finito de índices $\alpha_i$ tais
+que $U=\bigcup_i U_{\alpha_i}$. Seja $s\in\Gamma(U,\mathcal{F})$ e seja
+$s_i$ sua imagem em $\Gamma(U_{\alpha_i},\mathcal{F})$. A interseção das
+imagens inversas dos conjuntos $\{s_i\}$ é, por definição, uma vizinhança
+de $s$ para $\mathcal{T}$. Mas, como $\mathcal{F}$ é um feixe de conjuntos
+e os $U_{\alpha_i}$ cobrem $U$, essa interseção se reduz a $s$, donde
+nossa afirmação.
+
+Observe-se que, se $U$ é um aberto não quase-compacto de $X$, o espaço
+topológico $\Gamma(U,\mathcal{F}')$ ainda tem $\Gamma(U,\mathcal{F})$ como
+conjunto subjacente, mas sua topologia em geral não é discreta. É a menos
+fina que torna contínuas as aplicações
+$\Gamma(U,\mathcal{F})\to\Gamma(V,\mathcal{F})$, para $V\in\mathfrak{B}$ e
+$V\subset U$ (sendo discretos os $\Gamma(V,\mathcal{F})$).
+
+As considerações precedentes aplicam-se sem alteração aos feixes de
+grupos ou de anéis (não necessariamente comutativos) e lhes associam,
+respectivamente, feixes de \emph{grupos topológicos} ou de
+\emph{anéis topológicos}. Para abreviar, diremos que o feixe
+$\mathcal{F}'$ é o feixe de \emph{espaços} (resp. \emph{grupos},
+\emph{anéis}) \emph{pseudodiscretos} associado ao feixe de conjuntos
+(resp. grupos, anéis) $\mathcal{F}$.
+\end{env}
+
+\begin{env}[3.8.2]
+\label{0.3.8.2-fr}
+Sejam $\mathcal{F}$, $\mathcal{G}$ dois feixes de conjuntos (resp. grupos,
+anéis) sobre $X$ e seja $u:\mathcal{F}\to\mathcal{G}$ um homomorfismo.
+Então $u$ é também um homomorfismo \emph{contínuo}
+$\mathcal{F}'\to\mathcal{G}'$, denotando-se por $\mathcal{F}'$ e
+$\mathcal{G}'$ os feixes pseudodiscretos associados a $\mathcal{F}$ e
+$\mathcal{G}$. Isso decorre, de fato, de (\EGALink{0.3.2.5}{3.2.5}).
+\end{env}
+
+\begin{env}[3.8.3]
+\label{0.3.8.3-fr}
+Sejam $\mathcal{F}$ um feixe de conjuntos, $\mathcal{H}$ um subfeixe de
+$\mathcal{F}$, e $\mathcal{F}'$ e $\mathcal{H}'$ os feixes pseudodiscretos
+associados a $\mathcal{F}$ e $\mathcal{H}$, respectivamente. Então, para
+todo aberto $U\subset X$, $\Gamma(U,\mathcal{H}')$ é \emph{fechado} em
+$\Gamma(U,\mathcal{F}')$. Com efeito, é a interseção das imagens inversas
+dos $\Gamma(V,\mathcal{H})$ (para $V\in\mathfrak{B}$, $V\subset U$) pelas
+aplicações contínuas $\Gamma(U,\mathcal{F})\to\Gamma(V,\mathcal{F})$, e
+$\Gamma(V,\mathcal{H})$ é fechado no espaço discreto
+$\Gamma(V,\mathcal{F})$.
+\end{env}
+
+%
+
+
+%

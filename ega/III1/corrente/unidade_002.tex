@@ -1,0 +1,509 @@
+\section{Funtores representáveis}
+\label{section:0.8-fr}
+
+\setcounter{subsection}{0}
+\subsection{Funtores representáveis}
+\label{subsection:0.8.1-fr}
+
+\begin{env}[8.1.1]
+\label{0.8.1.1-fr}
+Denotamos por $\boldsymbol{\mathit{Ens}}$ a categoria dos conjuntos. Seja $\boldsymbol{C}$ uma
+categoria~; para dois objetos $X$, $Y$ de $\boldsymbol{C}$, pomos
+$h_X(Y)=\operatorname{Hom}(Y,X)$~; para todo morfismo $u:Y\to Y'$ em $\boldsymbol{C}$,
+denotamos por $h_X(u)$ a aplicação $v\mapsto vu$ de
+$\operatorname{Hom}(Y',X)$ em $\operatorname{Hom}(Y,X)$. É imediato
+que, com essas definições, $h_X:\boldsymbol{C}\to\boldsymbol{\mathit{Ens}}$ é um \emph{funtor
+contravariante}, isto é, um objeto da categoria, denotada por
+$\boldsymbol{\mathit{Hom}}(\boldsymbol{C}^0,\boldsymbol{\mathit{Ens}})$, dos funtores covariantes da
+categoria $\boldsymbol{C}^0$, dual da categoria $\boldsymbol{C}$, na categoria
+$\boldsymbol{\mathit{Ens}}$ (T, 1.7, \textit{d}) e [29]).
+\end{env}
+
+\begin{env}[8.1.2]
+\label{0.8.1.2-fr}
+Seja agora $w:X\to X'$ um morfismo em $\boldsymbol{C}$~; para todo $Y\in\boldsymbol{C}$ e
+todo $v\in\operatorname{Hom}(Y,X)=h_X(Y)$, tem-se
+$wv\in\operatorname{Hom}(Y,X')=h_{X'}(Y)$~; denotemos por $h_w(Y)$
+a aplicação $v\mapsto wv$ de $h_X(Y)$ em $h_{X'}(Y)$. É imediato
+que, para todo morfismo $u:Y\to Y'$ em $\boldsymbol{C}$, o diagrama
+\[
+  \xymatrix{
+    h_X(Y')\ar[r]^{h_X(u)}\ar[d]_{h_w(Y')} &
+    h_X(Y)\ar[d]^{h_w(Y)}\\
+    h_{X'}(Y')\ar[r]_{h_{X'}(u)} &
+    h_{X'}(Y)
+  }
+\]
+é comutativo~; em outras palavras, $h_w$ é um \emph{morfismo funtorial}
+$h_X\to h_{X'}$ (T, 1.2), ou ainda um morfismo na categoria
+$\boldsymbol{\mathit{Hom}}(\boldsymbol{C}^0,\boldsymbol{\mathit{Ens}})$ (T, 1.7, \textit{d})). As definições de
+$h_X$ e de $h_w$ constituem, portanto, a definição de um \emph{funtor
+covariante canônico}
+\[
+  h:\boldsymbol{C}\to\boldsymbol{\mathit{Hom}}(\boldsymbol{C}^0,\boldsymbol{\mathit{Ens}}).
+  \tag{8.1.2.1}\EGAAddedLabel{editorial.0.8.1.2.1}
+\]
+\end{env}
+
+\begin{env}[8.1.3]
+\label{0.8.1.3-fr}
+Sejam $X$ um objeto de $\boldsymbol{C}$, $F$ um funtor contravariante de $\boldsymbol{C}$ em
+$\boldsymbol{\mathit{Ens}}$ (objeto de $\boldsymbol{\mathit{Hom}}(\boldsymbol{C}^0,\boldsymbol{\mathit{Ens}})$). Seja
+$g:h_X\to F$ um \emph{morfismo funtorial}~: para todo $Y\in\boldsymbol{C}$,
+\oldpage[0\textsubscript{III}]{6}
+$g(Y)$ é, portanto, uma aplicação $h_X(Y)\to F(Y)$ tal que, para todo morfismo
+$u:Y\to Y'$ em $\boldsymbol{C}$, o diagrama
+\[
+  \xymatrix{
+    h_X(Y')\ar[r]^{h_X(u)}\ar[d]_{g(Y')} &
+    h_X(Y)\ar[d]^{g(Y)}\\
+    F(Y')\ar[r]_{F(u)} & F(Y)
+  }
+  \tag{8.1.3.1}\label{0.8.1.3.1-fr}
+\]
+seja comutativo. Em particular, tem-se uma aplicação
+$g(X):h_X(X)=\operatorname{Hom}(X,X)\to F(X)$, donde um elemento
+\[
+  \alpha(g)=(g(X))(1_X)\in F(X)
+  \tag{8.1.3.2}\EGAAddedLabel{editorial.0.8.1.3.2}
+\]
+e, por conseguinte, uma aplicação canônica
+\[
+  \alpha:\operatorname{Hom}(h_X,F)\to F(X).
+  \tag{8.1.3.3}\EGAAddedLabel{editorial.0.8.1.3.3}
+\]
+
+Reciprocamente, consideremos um elemento $\xi\in F(X)$~; para todo morfismo
+$v:Y\to X$ em $\boldsymbol{C}$, $F(v)$ é uma aplicação $F(X)\to F(Y)$~;
+consideremos a aplicação
+\[
+  v\mapsto(F(v))(\xi)
+  \tag{8.1.3.4}\EGAAddedLabel{editorial.0.8.1.3.4}
+\]
+de $h_X(Y)$ em $F(Y)$~; se se denota por $(\beta(\xi))(Y)$ essa
+aplicação,
+\[
+  \beta(\xi):h_X\to F
+  \tag{8.1.3.5}\EGAAddedLabel{editorial.0.8.1.3.5}
+\]
+é um \emph{morfismo funtorial}, pois tem-se, para todo morfismo
+$u:Y\to Y'$ em $\boldsymbol{C}$,
+$(F(vu))(\xi)=(F(u)\circ F(v))(\xi)$, o que verifica a comutatividade de
+(\hyperref[0.8.1.3.1-fr]{8.1.3.1}) para $g=\beta(\xi)$. Define-se assim
+uma aplicação canônica
+\[
+  \beta:F(X)\to\operatorname{Hom}(h_X,F).
+  \tag{8.1.3.6}\EGAAddedLabel{editorial.0.8.1.3.6}
+\]
+\end{env}
+
+\begin{proposition}[8.1.4]
+\label{0.8.1.4-fr}
+As aplicações $\alpha$ e $\beta$ são bijeções inversas uma da
+outra.
+\end{proposition}
+
+Calculemos $\alpha(\beta(\xi))$ para $\xi\in F(X)$~; para todo $Y\in\boldsymbol{C}$,
+$(\beta(\xi))(Y)$ é a aplicação
+$g_1(Y):v\mapsto(F(v))(\xi)$ de $h_X(Y)$ em $F(Y)$. Tem-se, portanto,
+\[
+  \alpha(\beta(\xi))=(g_1(X))(1_X)=(F(1_X))(\xi)
+  =1_{F(X)}(\xi)=\xi.
+\]
+Calculemos agora $\beta(\alpha(g))$ para
+$g\in\operatorname{Hom}(h_X,F)$~; para todo $Y\in\boldsymbol{C}$,
+$(\beta(\alpha(g)))(Y)$ é a aplicação
+$v\mapsto(F(v))((g(X))(1_X))$~; em virtude da comutatividade de
+(\hyperref[0.8.1.3.1-fr]{8.1.3.1}), essa aplicação não é outra senão
+$v\mapsto(g(Y))((h_X(v))(1_X))=(g(Y))(v)$, por definição de $h_X(v)$,
+ou seja, é igual a $g(Y)$, o que demonstra a proposição.
+
+\begin{env}[8.1.5]
+\label{0.8.1.5-fr}
+Recordemos que uma \emph{subcategoria} $\boldsymbol{C}'$ de uma categoria $\boldsymbol{C}$ é definida
+pela condição de que seus objetos sejam objetos de $\boldsymbol{C}$, e de que, se $X'$,
+$Y'$ são dois objetos de $\boldsymbol{C}'$, o conjunto
+$\operatorname{Hom}_{\mathbf{C}'}(X',Y')$ dos morfismos $X'\to Y'$ \emph{em
+$\boldsymbol{C}'$} seja um subconjunto do conjunto $\operatorname{Hom}_{\mathbf{C}}(X',Y')$ dos
+morfismos $X'\to Y'$ \emph{em $\boldsymbol{C}$}, sendo a aplicação canônica de
+<<~composição dos morfismos~>>
+\[
+  \operatorname{Hom}_{\mathbf{C}'}(X',Y')\times\operatorname{Hom}_{\mathbf{C}'}(Y',Z')
+  \to\operatorname{Hom}_{\mathbf{C}'}(X',Z')
+\]
+\oldpage[0\textsubscript{III}]{7}
+a restrição da aplicação canônica
+\[
+  \operatorname{Hom}_{\mathbf{C}}(X',Y')\times\operatorname{Hom}_{\mathbf{C}}(Y',Z')
+  \to\operatorname{Hom}_{\mathbf{C}}(X',Z').
+\]
+
+Diz-se que $\boldsymbol{C}'$ é uma subcategoria \emph{plena} de $\boldsymbol{C}$ se
+$\operatorname{Hom}_{\mathbf{C}'}(X',Y')=\operatorname{Hom}_{\mathbf{C}}(X',Y')$ para todo
+par de objetos de $\boldsymbol{C}'$. A subcategoria $\boldsymbol{C}''$ de $\boldsymbol{C}$ formada pelos objetos de
+$\boldsymbol{C}$ isomorfos aos objetos de $\boldsymbol{C}'$ é então ainda uma subcategoria plena
+de $\boldsymbol{C}$, \emph{equivalente} (T, 1.2) a $\boldsymbol{C}'$, como se verifica facilmente.
+
+Um funtor covariante $F:\boldsymbol{C}_1\to\boldsymbol{C}_2$ é dito \emph{plenamente fiel} se,
+para todo par de objetos $X_1$, $Y_1$ de $\boldsymbol{C}_1$, a aplicação
+$u\mapsto F(u)$ de $\operatorname{Hom}(X_1,Y_1)$ em
+$\operatorname{Hom}(F(X_1),F(Y_1))$ é \emph{bijetiva}~; isso implica que
+a subcategoria $F(\boldsymbol{C}_1)$ de $\boldsymbol{C}_2$ é \emph{plena}. Além disso, se dois
+objetos $X_1$, $X'_1$ têm a mesma imagem $X_2$, existe um único isomorfismo
+$u:X_1\to X'_1$ tal que $F(u)=1_{X_2}$. Para todo objeto $X_2$ de $F(\boldsymbol{C}_1)$,
+seja então $G(X_2)$ um dos objetos $X_1$ de $\boldsymbol{C}_1$ tal que $F(X_1)=X_2$
+($G$ sendo definido por meio do axioma da escolha)~; para todo morfismo
+$v:X_2\to Y_2$ em $F(\boldsymbol{C}_1)$, $G(v)$ é o único morfismo
+$u:G(X_2)\to G(Y_2)$ tal que $F(u)=v$~; $G$ é então um \emph{funtor} de
+$F(\boldsymbol{C}_1)$ em $\boldsymbol{C}_1$~; $FG$ é o funtor identidade em $F(\boldsymbol{C}_1)$, e o
+que precede mostra que existe um isomorfismo de funtores
+$\varphi:\boldsymbol{\mathit{1}}_{\mathbf{C}_1}\to GF$ tal que $F$, $G$, $\varphi$ e a identidade
+$\boldsymbol{\mathit{1}}_{F(\mathbf{C}_1)}\to FG$ definem uma \emph{equivalência} da categoria $\boldsymbol{C}_1$
+e da subcategoria plena $F(\boldsymbol{C}_1)$ de $\boldsymbol{C}_2$ (T, 1.2).
+\end{env}
+
+\begin{env}[8.1.6]
+\label{0.8.1.6-fr}
+Apliquemos a prop. (\hyperref[0.8.1.4-fr]{8.1.4}) ao caso em que o funtor $F$
+é $h_{X'}$, sendo $X'$ um objeto qualquer de $\boldsymbol{C}$~; a aplicação
+$\beta:\operatorname{Hom}(X,X')\to\operatorname{Hom}(h_X,h_{X'})$ não é
+outra aqui senão a aplicação $w\mapsto h_w$ definida em
+(\hyperref[0.8.1.2-fr]{8.1.2})~; sendo essa aplicação \emph{bijetiva},
+vê-se, com a terminologia de (\hyperref[0.8.1.5-fr]{8.1.5}), que~:
+\end{env}
+
+\begin{proposition}[8.1.7]
+\label{0.8.1.7-fr}
+O funtor canônico
+$h:\boldsymbol{C}\to\boldsymbol{\mathit{Hom}}(\boldsymbol{C}^0,\boldsymbol{\mathit{Ens}})$ é plenamente fiel.
+\end{proposition}
+
+\begin{env}[8.1.8]
+\label{0.8.1.8-fr}
+Seja $F$ um funtor contravariante de $\boldsymbol{C}$ em $\boldsymbol{\mathit{Ens}}$~; diz-se que
+$F$ é \emph{representável} se existe um objeto $X\in\boldsymbol{C}$ tal que $F$ seja
+\emph{isomorfo} a $h_X$~; resulta de
+(\hyperref[0.8.1.7-fr]{8.1.7}) que o dado de um $X\in\boldsymbol{C}$ e de um
+isomorfismo de funtores $g:h_X\to F$ determina $X$ a menos de um isomorfismo
+único. A prop. (\hyperref[0.8.1.7-fr]{8.1.7}) significa ainda que $h$
+define uma \emph{equivalência} de $\boldsymbol{C}$ e da subcategoria plena de
+$\boldsymbol{\mathit{Hom}}(\boldsymbol{C}^0,\boldsymbol{\mathit{Ens}})$ formada pelos \emph{funtores
+contravariantes representáveis}. Resulta, aliás, de
+(\hyperref[0.8.1.4-fr]{8.1.4}) que o dado de um morfismo funtorial
+$g:h_X\to F$ equivale ao de um elemento $\xi\in F(X)$~; dizer que $g$ é
+um \emph{isomorfismo} equivale, para $\xi$, à seguinte condição~:
+\emph{para todo objeto $Y$ de $\boldsymbol{C}$ a aplicação
+$v\mapsto(F(v))(\xi)$ de $\operatorname{Hom}(Y,X)$ em $F(Y)$ é
+bijetiva}. Quando $\xi$ satisfaz essa condição, diz-se que o par
+$(X,\xi)$ \emph{representa} o funtor representável $F$. Por abuso de
+linguagem, diz-se também que o objeto $X\in\boldsymbol{C}$ representa $F$ se existe
+$\xi\in F(X)$ tal que $(X,\xi)$ representa $F$, ou seja, se $h_X$ é
+isomorfo a $F$.
+
+Sejam $F$, $F'$ dois funtores contravariantes representáveis de $\boldsymbol{C}$ em
+$\boldsymbol{\mathit{Ens}}$, $h_X\to F$ e $h_{X'}\to F'$ dois isomorfismos de
+funtores. Resulta então de (\hyperref[0.8.1.6-fr]{8.1.6}) que há uma
+correspondência biunívoca canônica entre $\operatorname{Hom}(X,X')$ e
+o conjunto $\operatorname{Hom}(F,F')$ dos morfismos funtoriais $F\to F'$.
+\end{env}
+
+\begin{env}[8.1.9]
+\label{0.8.1.9-fr}
+\textit{Exemplos. I : limites projetivos.} A noção de funtor
+contravariante representável abrange, em particular, a noção <<~dual~>> da
+noção usual de <<~solução de um
+\oldpage[0\textsubscript{III}]{8}
+problema universal~>>. Mais geralmente, vamos ver que a noção de
+\emph{limite projetivo} é um caso particular da de funtor
+representável. Recordemos que, em uma categoria $\boldsymbol{C}$, define-se um
+\emph{sistema projetivo} pelo dado de um conjunto pré-ordenado $I$, de uma
+família $(A_\alpha)_{\alpha\in I}$ de objetos de $\boldsymbol{C}$, e, para todo par
+de índices $(\alpha,\beta)$ tal que $\alpha\leq\beta$, de um morfismo
+$u_{\alpha\beta}:A_\beta\to A_\alpha$. Um \emph{limite projetivo} desse
+sistema em $\boldsymbol{C}$ é constituído por um objeto $B$ de $\boldsymbol{C}$ (denotado por
+$\varprojlim A_\alpha$), e, para cada $\alpha\in I$, um morfismo
+$u_\alpha:B\to A_\alpha$, tais que~: 1\textsuperscript{o}
+$u_\alpha=u_{\alpha\beta}u_\beta$ para $\alpha\leq\beta$~;
+2\textsuperscript{o} Para todo objeto $X$ de $\boldsymbol{C}$ e toda família
+$(v_\alpha)_{\alpha\in I}$ de morfismos $v_\alpha:X\to A_\alpha$, tal
+que $v_\alpha=u_{\alpha\beta}v_\beta$ para $\alpha\leq\beta$, existe um
+único morfismo $v:X\to B$ (denotado por $\varprojlim v_\alpha$) tal que
+$v_\alpha=u_\alpha v$ para todo $\alpha\in I$ (T, 1.8). Isso se interpreta da
+seguinte maneira~: os $u_{\alpha\beta}$ definem canonicamente
+aplicações
+\[
+  \overline{u}_{\alpha\beta}:\operatorname{Hom}(X,A_\beta)
+  \to\operatorname{Hom}(X,A_\alpha)
+\]
+que definem um \emph{sistema projetivo} de conjuntos
+$(\operatorname{Hom}(X,A_\alpha),\overline{u}_{\alpha\beta})$, e
+$(v_\alpha)$ é, por definição, um elemento do conjunto
+$\varprojlim_\alpha\operatorname{Hom}(X,A_\alpha)$~; é claro que
+$X\mapsto\varprojlim\operatorname{Hom}(X,A_\alpha)$ é um
+\emph{funtor contravariante} de $\boldsymbol{C}$ em $\boldsymbol{\mathit{Ens}}$, e a existência
+do limite projetivo $B$ equivale a dizer que
+$(v_\alpha)\mapsto\varprojlim v_\alpha$ é um \emph{isomorfismo} de
+funtores em $X$
+\[
+  \varprojlim\operatorname{Hom}(X,A_\alpha)
+  \xrightarrow{\sim}\operatorname{Hom}(X,B)
+  \tag{8.1.9.1}\EGAAddedLabel{editorial.0.8.1.9.1}
+\]
+ou seja, que o funtor
+$X\mapsto\varprojlim\operatorname{Hom}(X,A_\alpha)$ é
+\emph{representável}.
+\end{env}
+
+\begin{env}[8.1.10]
+\label{0.8.1.10-fr}
+\textit{Exemplos. II : Objeto final.} Sejam $\boldsymbol{C}$ uma categoria, $\{a\}$ um
+conjunto reduzido a um só elemento. Consideremos o funtor contravariante
+$F:\boldsymbol{C}\to\boldsymbol{\mathit{Ens}}$ que, a todo objeto $X$ de $\boldsymbol{C}$, faz corresponder
+o conjunto $\{a\}$ e, a todo morfismo $X\to X'$ em $\boldsymbol{C}$, a única
+aplicação $\{a\}\to\{a\}$. Dizer que esse funtor é \emph{representável}
+significa que existe um objeto $\boldsymbol{e}\in\boldsymbol{C}$ tal que, para todo $Y\in\boldsymbol{C}$,
+$\operatorname{Hom}(Y,\boldsymbol{e})=h_{\mathbf{e}}(Y)$ seja \emph{reduzido a um elemento}~; diz-se
+que $\boldsymbol{e}$ é um \emph{objeto final} de $\boldsymbol{C}$, e é claro que dois objetos
+finais de $\boldsymbol{C}$ são isomorfos (o que permite definir, em geral com o auxílio
+do axioma da escolha, \emph{um} objeto final de $\boldsymbol{C}$ que se denota então por $\boldsymbol{e}_{\mathbf{C}}$). Por
+exemplo, na categoria $\boldsymbol{\mathit{Ens}}$, os objetos finais são os
+conjuntos reduzidos a um elemento~; na categoria das \emph{álgebras
+aumentadas} sobre um corpo $K$ (onde os morfismos são os homomorfismos
+de álgebras compatíveis com as aumentações), $K$ é um objeto final~;
+na categoria dos \emph{$S$-pré-esquemas} (\textbf{I}, \EGALink{I.2.5.1}{2.5.1}), $S$ é um objeto
+final.
+\end{env}
+
+\begin{env}[8.1.11]
+\label{0.8.1.11-fr}
+Para dois objetos $X$, $Y$ de uma categoria $\boldsymbol{C}$, ponhamos
+$h'_X(Y)=\operatorname{Hom}(X,Y)$ e, para todo morfismo $u:Y\to Y'$, seja
+$h'_X(u)$ a aplicação $v\mapsto uv$ de $\operatorname{Hom}(X,Y)$ em
+$\operatorname{Hom}(X,Y')$~; $h'_X$ é então um \emph{funtor covariante}
+$\boldsymbol{C}\to\boldsymbol{\mathit{Ens}}$, donde se deduz, como em
+(\hyperref[0.8.1.2-fr]{8.1.2}), a definição de um funtor covariante
+canônico $h':\boldsymbol{C}^0\to\boldsymbol{\mathit{Hom}}(\boldsymbol{C},\boldsymbol{\mathit{Ens}})$~; um funtor
+\emph{covariante} $F$ de $\boldsymbol{C}$ em $\boldsymbol{\mathit{Ens}}$, ou seja, um objeto de
+$\boldsymbol{\mathit{Hom}}(\boldsymbol{C},\boldsymbol{\mathit{Ens}})$, é então dito \emph{representável}
+se existe um objeto $X\in\boldsymbol{C}$ (necessariamente único a menos de isomorfismo único)
+tal que $F$ seja \emph{isomorfo a $h'_X$}~; deixamos ao leitor
+o cuidado de desenvolver as considerações <<~duais~>> das anteriores para
+essa noção, que abrange desta vez a de \emph{limite indutivo}, e, em
+particular, a noção usual de <<~solução de problema universal~>>.
+\end{env}
+
+\oldpage[0\textsubscript{III}]{9}
+\subsection{Estruturas algébricas nas categorias}
+\label{subsection:0.8.2-fr}
+
+\begin{env}[8.2.1]
+\label{0.8.2.1-fr}
+Dados dois funtores contravariantes $F$, $F'$ de $\boldsymbol{C}$ em
+$\boldsymbol{\mathit{Ens}}$, recordemos que, para todo objeto $Y\in\boldsymbol{C}$, põe-se
+$(F\times F')(Y)=F(Y)\times F'(Y)$, e, para todo morfismo $u:Y\to Y'$ em
+$\boldsymbol{C}$, põe-se $(F\times F')(u)=F(u)\times F'(u)$, que é a aplicação
+$(t,t')\mapsto(F(u)(t),F'(u)(t'))$ de $F(Y')\times F'(Y')$ em
+$F(Y)\times F'(Y)$~; $F\times F':\boldsymbol{C}\to\boldsymbol{\mathit{Ens}}$ é, portanto, um
+\emph{funtor contravariante} (que, aliás, não é outro senão o
+\emph{produto} dos objetos $F$, $F'$ na categoria
+$\boldsymbol{\mathit{Hom}}(\boldsymbol{C}^0,\boldsymbol{\mathit{Ens}})$). Dado um objeto $X\in\boldsymbol{C}$,
+chamamos \emph{lei de composição interna} sobre $X$ a um \emph{morfismo funtorial}
+\[
+  \gamma_X:h_X\times h_X\to h_X.
+  \tag{8.2.1.1}\EGAAddedLabel{editorial.0.8.2.1.1}
+\]
+
+Em outras palavras (T, 1.2), para todo objeto $Y\in\boldsymbol{C}$, $\gamma_X(Y)$ é uma
+aplicação $h_X(Y)\times h_X(Y)\to h_X(Y)$ (portanto, por definição, uma
+\emph{lei de composição interna} sobre o conjunto $h_X(Y)$) sujeita à
+condição de que, para todo morfismo $u:Y\to Y'$ em $\boldsymbol{C}$, o diagrama
+\[
+  \xymatrix{
+    h_X(Y')\times h_X(Y')
+      \ar[rr]^{h_X(u)\times h_X(u)}\ar[dd]_{\gamma_X(Y')} &&
+    h_X(Y)\times h_X(Y)\ar[dd]^{\gamma_X(Y)}\\\\
+    h_X(Y')\ar[rr]_{h_X(u)} && h_X(Y)
+  }
+\]
+seja comutativo~; isso significa que, para as leis de composição
+$\gamma_X(Y)$ e $\gamma_X(Y')$, $h_X(u)$ é um \emph{homomorfismo} de
+$h_X(Y')$ em $h_X(Y)$.
+
+Da mesma maneira, dados dois objetos $Z$, $X$ de $\boldsymbol{C}$, chama-se
+\emph{lei de composição externa sobre $X$, tendo $Z$ como domínio
+de operadores}, um morfismo funtorial
+\[
+  \omega_{X,Z}:h_Z\times h_X\to h_X.
+  \tag{8.2.1.2}\EGAAddedLabel{editorial.0.8.2.1.2}
+\]
+
+Vê-se, como acima, que, para todo $Y\in\boldsymbol{C}$, $\omega_{X,Z}(Y)$ é uma lei
+de composição externa sobre $h_X(Y)$, tendo $h_Z(Y)$ como domínio
+de operadores, e tal que, para todo morfismo $u:Y\to Y'$, $h_X(u)$ e
+$h_Z(u)$ formam um \emph{di-homomorfismo} de
+$(h_Z(Y'),h_X(Y'))$ em $(h_Z(Y),h_X(Y))$.
+\end{env}
+
+\begin{env}[8.2.2]
+\label{0.8.2.2-fr}
+Seja $X'$ um segundo objeto de $\boldsymbol{C}$, e suponhamos dada sobre $X'$ uma lei de
+composição interna $\gamma_{X'}$~; dizemos que um morfismo
+$w:X\to X'$ em $\boldsymbol{C}$ é um \emph{homomorfismo} para essas leis de
+composição se, para todo $Y\in\boldsymbol{C}$, $h_w(Y):h_X(Y)\to h_{X'}(Y)$ é um
+\emph{homomorfismo} para as leis de composição $\gamma_X(Y)$ e
+$\gamma_{X'}(Y)$. Se $X''$ é um terceiro
+\oldpage[0\textsubscript{III}]{10}
+objeto de $\boldsymbol{C}$ munido de uma lei de composição interna $\gamma_{X''}$ e
+$w':X'\to X''$ um morfismo em $\boldsymbol{C}$ que é um homomorfismo para
+$\gamma_{X'}$ e $\gamma_{X''}$, é claro que o morfismo
+$w'w:X\to X''$ é um homomorfismo para as leis de composição $\gamma_X$
+e $\gamma_{X''}$. Um isomorfismo $w:X\xrightarrow{\sim}X'$ em $\boldsymbol{C}$ é
+chamado \emph{isomorfismo para as leis de composição} $\gamma_X$ e
+$\gamma_{X'}$ se $w$ é um homomorfismo para essas leis de composição, e
+se seu morfismo inverso $w^{-1}$ é um homomorfismo para as leis de
+composição $\gamma_{X'}$ e $\gamma_X$.
+
+Definem-se da mesma maneira os \emph{di-homomorfismos} para os pares
+de objetos de $\boldsymbol{C}$ munidos de leis de composição externas.
+\end{env}
+
+\begin{env}[8.2.3]
+\label{0.8.2.3-fr}
+Quando uma lei de composição interna $\gamma_X$ sobre um objeto $X\in \boldsymbol{C}$ é
+tal que $\gamma_X(Y)$ seja uma lei de \emph{grupo} sobre $h_X(Y)$ para
+\emph{todo} $Y\in \boldsymbol{C}$, diz-se que $X$, munido dessa lei, é um
+\emph{$\boldsymbol{C}$-grupo} ou um \emph{$\boldsymbol{C}$-objeto em grupos}. Definem-se da mesma forma os
+\emph{$\boldsymbol{C}$-anéis}, \emph{$\boldsymbol{C}$-módulos}, etc.
+\end{env}
+
+\begin{env}[8.2.4]
+\label{0.8.2.4-fr}
+Suponhamos que o \emph{produto} $X\times X$ de um objeto $X\in \boldsymbol{C}$ por si mesmo
+exista em $\boldsymbol{C}$~; por definição, tem-se então
+$h_{X\times X}=h_X\times h_X$ a menos de um isomorfismo canônico, pois
+se trata de um caso particular de limite projetivo
+(\hyperref[0.8.1.9-fr]{8.1.9})~; uma lei de composição interna sobre $X$ pode,
+portanto, ser considerada como um morfismo funtorial
+$\gamma_X:h_{X\times X}\to h_X$, e determina, portanto, canonicamente
+(\hyperref[0.8.1.6-fr]{8.1.6}) um elemento
+$c_X\in\operatorname{Hom}(X\times X,X)$ tal que $h_{c_X}=\gamma_X$~; nesse
+caso, o dado de uma lei de composição interna sobre $X$ é, portanto,
+equivalente ao de um morfismo $X\times X\to X$~; quando $\boldsymbol{C}$ é a
+categoria \textbf{\textit{Ens}}, reencontra-se a noção clássica de lei de
+composição interna sobre um conjunto. Tem-se um resultado análogo para uma lei
+de composição externa quando o produto $Z\times X$ existe em $\boldsymbol{C}$.
+\end{env}
+
+\begin{env}[8.2.5]
+\label{0.8.2.5-fr}
+Com as notações precedentes, suponhamos ainda que $X\times X\times X$
+exista em $\boldsymbol{C}$~; a caracterização do produto como objeto que representa um
+funtor (\hyperref[0.8.1.9-fr]{8.1.9}) implica a existência de isomorfismos
+canônicos
+\[
+  (X\times X)\times X\xrightarrow{\sim}X\times X\times X
+  \xrightarrow{\sim}X\times(X\times X)~;
+\]
+se se identifica canonicamente $X\times X\times X$ com $(X\times X)\times X$,
+a aplicação $\gamma_X(Y)\times 1_{h_X(Y)}$ identifica-se com
+$h_{c_X\times 1_X}(Y)$ para todo $Y\in \boldsymbol{C}$. É, por conseguinte, equivalente
+dizer que, para todo $Y\in \boldsymbol{C}$, a lei interna $\gamma_X(Y)$ é
+associativa, ou que o diagrama de aplicações
+\[
+  \xymatrix{
+    h_X(Y)\times h_X(Y)\times h_X(Y)
+      \ar[rr]^{\gamma_X(Y)\times 1}\ar[dd]_{1\times\gamma_X(Y)} &&
+    h_X(Y)\times h_X(Y)\ar[dd]^{\gamma_X(Y)}\\\\
+    h_X(Y)\times h_X(Y)\ar[rr]_{\gamma_X(Y)} && h_X(Y)
+  }
+\]
+\oldpage[0\textsubscript{III}]{11}
+é comutativo, ou que o diagrama de morfismos
+\[
+  \xymatrix{
+    X\times X\times X
+      \ar[rr]^{c_X\times 1_X}\ar[dd]_{1_X\times c_X} &&
+    X\times X\ar[dd]^{c_X}\\\\
+    X\times X\ar[rr]_{c_X} && X
+  }
+\]
+é comutativo.
+\end{env}
+
+\begin{env}[8.2.6]
+\label{0.8.2.6-fr}
+Sob as hipóteses de (\hyperref[0.8.2.5-fr]{8.2.5}), se se quer exprimir
+que, para todo $Y\in \boldsymbol{C}$, a lei interna $\gamma_X(Y)$ é uma lei de
+\emph{grupo}, é necessário, por um lado, exprimir que ela é associativa e, por outro,
+que existe uma aplicação $\alpha_X(Y):h_X(Y)\to h_X(Y)$ com as
+propriedades do \emph{inverso} em um grupo~; como, para todo morfismo
+$u:Y\to Y'$ em $\boldsymbol{C}$, viu-se que $h_X(u)$ deve ser um homomorfismo de
+grupos $h_X(Y')\to h_X(Y)$, vê-se primeiro que $\alpha_X:h_X\to h_X$ deve
+ser um \emph{morfismo funtorial}. Podem-se, por outro lado, exprimir as
+propriedades características do inverso $s\leadsto s^{-1}$ em um grupo
+$G$ sem fazer intervir o elemento neutro~: basta escrever que as duas
+aplicações compostas
+\[
+  (s,t)\leadsto(s,s^{-1},t)\leadsto(s,s^{-1}t)\leadsto s(s^{-1}t)
+\]
+\[
+  (s,t)\leadsto(s,s^{-1},t)\leadsto(s,ts^{-1})\leadsto(ts^{-1})s
+\]
+são iguais à segunda projeção $(s,t)\leadsto t$ de $G\times G$ em
+$G$. Em virtude de (\hyperref[0.8.1.3-fr]{8.1.3}), tem-se
+$\alpha_X=h_{a_X}$, onde $a_X\in\operatorname{Hom}(X,X)$~; a primeira
+condição precedente exprime então que o morfismo composto
+\[
+  X\times X\xrightarrow{(1_X,a_X)\times 1_X}X\times X\times X
+  \xrightarrow{1_X\times c_X}X\times X\xrightarrow{c_X}X
+\]
+é a segunda projeção $X\times X\to X$ em $\boldsymbol{C}$, e a segunda condição
+traduz-se da mesma forma.
+\end{env}
+
+\begin{env}[8.2.7]
+\label{0.8.2.7-fr}
+Suponhamos agora que exista em $\boldsymbol{C}$ um \emph{objeto final} $\boldsymbol{e}$
+(\hyperref[0.8.1.10-fr]{8.1.10}). Suponhamos ainda que $\gamma_X(Y)$ seja
+uma lei de grupo sobre $h_X(Y)$ para todo $Y\in \boldsymbol{C}$, e denotemos por
+$\eta_X(Y)$ o elemento neutro de $\gamma_X(Y)$. Como, para todo morfismo
+$u:Y\to Y'$ em $\boldsymbol{C}$, $h_X(u)$ é um homomorfismo de grupos, tem-se
+$\eta_X(Y)=(h_X(u))(\eta_X(Y'))$~; tomando em particular $Y'=\boldsymbol{e}$, caso em que
+$u$ é o único elemento $\varepsilon$ de $\operatorname{Hom}(Y,\boldsymbol{e})$, vê-se
+que o elemento $\eta_X(\boldsymbol{e})$ determina completamente $\eta_X(Y)$ para todo
+$Y\in \boldsymbol{C}$. Ponhamos $e_X=\eta_X(X)$, elemento neutro do grupo
+$h_X(X)=\operatorname{Hom}(X,X)$~; a comutatividade do diagrama
+\[
+  \xymatrix{
+    h_X(\boldsymbol{e})\ar[r]^{h_X(\varepsilon)}\ar[d]_{h_{e_X}(\boldsymbol{e})} &
+    h_X(Y)\ar[d]^{h_{e_X}(Y)}\\
+    h_X(\boldsymbol{e})\ar[r]_{h_X(\varepsilon)} & h_X(Y)
+  }
+\]
+(cf. \hyperref[0.8.1.2-fr]{8.1.2}) mostra que, no conjunto $h_X(Y)$,
+a aplicação $h_{e_X}(Y)$ não é outra senão
+\oldpage[0\textsubscript{III}]{12}
+$s\leadsto\eta_X(Y)$, que transforma todo elemento no elemento neutro. Verifica-se
+então que o fato de $\eta_X(Y)$ ser elemento neutro de
+$\gamma_X(Y)$ para todo $Y\in \boldsymbol{C}$ equivale a dizer que o morfismo composto
+\[
+  X\xrightarrow{(1_X,1_X)}X\times X
+  \xrightarrow{1_X\times e_X}X\times X\xrightarrow{c_X}X,
+\]
+e o análogo em que se permutam $1_X$ e $e_X$ são ambos \emph{iguais a}
+$1_X$.
+\end{env}
+
+\begin{env}[8.2.8]
+\label{0.8.2.8-fr}
+Poder-se-iam, naturalmente, multiplicar sem dificuldade os exemplos de estruturas
+algébricas nas categorias. O exemplo dos grupos foi tratado com
+detalhes suficientes, mas, a seguir, deixamos geralmente ao leitor
+o cuidado de desenvolver considerações análogas nos exemplos de
+estruturas algébricas que encontrarmos.
+\end{env}
+
+
+%
+
+%

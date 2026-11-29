@@ -1,0 +1,2767 @@
+\section{Mudança de base e planicidade}
+\label{section:IV.2-fr}
+
+Este parágrafo (ao contrário do \S~6) recorre apenas excepcionalmente a
+técnicas noetherianas. Os n\textsuperscript{os}~1 e 2 não são praticamente
+mais do que traduções de propriedades elementares da planicidade em Álgebra
+comutativa (cf. Bourbaki, \emph{Alg. comm.}, cap.~I\textsuperscript{o}), e
+são incluídos aqui para a comodidade das referências. Os números seguintes são
+sobretudo dedicados a propriedades de «~descida~» por morfismos planos ou
+fielmente planos: se $g:Y'\to Y$ é um tal morfismo, trata-se de poder
+afirmar que uma parte de $Y$, ou um $\mathcal O_Y$-Módulo, ou um morfismo
+$X\to Y$, possui certa propriedade quando se sabe que sua \emph{imagem
+inversa} por $g$ possui essa propriedade. Limitamo-nos aqui às
+propriedades que não recorrem à técnica geral da «~descida~»,
+que será desenvolvida no capítulo V.
+
+\setcounter{subsection}{0}
+\subsection{Módulos planos sobre os pré-esquemas.}
+\label{subsection:IV.2.1-fr}
+
+\begin{env}[2.1.1]
+\EGAReaderTarget{ega4.c04.statement.2-1-1}{IV.2.1.1-fr}
+Sejam $f:X\to Y$ um morfismo de pré-esquemas e $\mathscr F$ um
+$\mathcal O_X$-Módulo; recordemos $(\mathbf{0}_{\mathrm I},\EGALink{0.6.7.1}{6.7.1})$ que se diz que $\mathscr F$ é
+$f$-\emph{plano} (ou $Y$-\emph{plano}) \emph{em um ponto} $x\in X$ se $\mathscr F_x$ é
+um $\mathcal O_{f(x)}$-módulo plano, $f$-\emph{plano} (ou $Y$-\emph{plano}) se é $f$-plano
+em todo ponto $x\in X$, e, finalmente, que se diz que o morfismo $f$ é \emph{plano no
+ponto} $x\in X$ (resp. \emph{plano}) se $\mathcal O_X$ é $f$-plano no ponto $x$
+(resp. $f$-plano). Quando $f=1_X$, dir-se-á simplesmente que um
+$\mathcal O_X$-Módulo $\mathscr F$ é \emph{plano no ponto} $x$ (resp. \emph{plano})
+se é $X$-plano nesse ponto (resp. em todo ponto $x\in X$), isto é, se
+$\mathscr F_x$ é um $\mathcal O_x$-módulo plano (resp. se o mesmo ocorre para
+todo $x\in X$). Recordemos que demonstramos (\textbf{III}, \EGALink{III.1.4.15.1}{1.4.15.1}) a propriedade
+seguinte:
+\end{env}
+
+%
+%
+\begin{proposition}[2.1.2]
+\label{IV.2.1.2-fr}
+Sejam $A$, $B$ dois anéis, $\varphi:A\to B$ um homomorfismo de anéis,
+$X=\operatorname{Spec}(B)$, $Y=\operatorname{Spec}(A)$, $f:X\to Y$ o
+morfismo correspondente a $\varphi$, e $M$ um $B$-módulo. Para que
+$\mathscr F=\widetilde M$ seja $f$-plano, é necessário e suficiente que $M$ seja um
+$A$-módulo plano.
+\end{proposition}
+
+\oldpage[IV-2]{6}
+\begin{proposition}[2.1.3]
+\label{IV.2.1.3-fr}
+Sejam $f:X\to Y$ um morfismo de pré-esquemas e $\mathscr F$ um
+$\mathcal O_X$-Módulo quase-coerente. As condições seguintes são
+equivalentes:
+\begin{enumerate}
+\item[\emph{a)}] Para toda mudança de base $g:Y'\to Y$, pondo-se
+$X'=X\times_Y Y'$, o funtor
+$\mathscr G'\leadsto\mathscr F\otimes_Y\mathscr G'$ da categoria dos
+$\mathcal O_{Y'}$-Módulos quase-coerentes na dos
+$\mathcal O_{X'}$-Módulos quase-coerentes é exato.
+\item[\emph{a$'$)}] A condição \emph{a)} é verificada para todos os
+morfismos canônicos $g:\operatorname{Spec}(\mathcal O_y)\to Y$ \textup{(\textbf I, \EGALink{I.2.4.1}{2.4.1})},
+onde $y$ percorre $Y$.
+\item[\emph{b)}] $\mathscr F$ é $f$-plano.
+\end{enumerate}
+\end{proposition}
+
+Sendo as questões locais sobre $X$ e $Y$, pode-se limitar ao caso em que
+$Y=\operatorname{Spec}(B)$, $X=\operatorname{Spec}(A)$,
+$\mathscr F=\widetilde M$, onde $M$ é um $A$-módulo. É claro que
+\emph{a)} implica \emph{a$'$)}; a condição \emph{a$'$)} implica que,
+para todo $x\in X$, o funtor $N\leadsto M_{\mathfrak n}\otimes_{B_{\mathfrak n}}N$
+é exato na categoria dos $B_{\mathfrak n}$-módulos, sendo $\mathfrak n$
+o ideal $\mathfrak j_{f(x)}$ de $B$; isto significa que
+$M_{\mathfrak n}$ é um $B_{\mathfrak n}$-módulo plano, e resulta de
+$(\mathbf{0}_{\mathrm I},\EGALink{0.6.3.3}{6.3.3})$ e de (\EGALink{IV.2.1.2}{2.1.2}) que $\mathscr F$ é $f$-plano. Finalmente,
+para ver que \emph{b)} implica \emph{a)}, também pode-se limitar ao caso em que
+$Y'=\operatorname{Spec}(A')$ é afim e $\mathscr G'=\widetilde{N}'$, onde
+$N'$ é um $A'$-módulo; a conclusão decorre então novamente de (\EGALink{IV.2.1.2}{2.1.2}) e
+da definição da planicidade, pois
+$(M\otimes_A N')^{\sim}=\mathscr F\otimes_{\mathcal O_Y}\mathscr G'$.
+
+%
+%
+\begin{proposition}[2.1.4]
+\label{IV.2.1.4-fr}
+Sejam $f:X\to Y$, $g:Y'\to Y$ dois morfismos de pré-esquemas, e $\mathscr F$
+um $\mathcal O_X$-Módulo quase-coerente; ponhamos $X'=X\times_Y Y'$,
+$f'=f_{(Y')}:X'\to Y'$, $\mathscr F'=\mathscr F\otimes_{\mathcal O_Y}\mathcal O_{Y'}$,
+e seja $g'$ a projeção canônica $X'\to X$. Sejam $x'$ um ponto de
+$X'$, $x=g'(x')$, $y'=f'(x')$, $y=g(y')=f(x)$. Se $\mathscr F$ é $f$-plano
+no ponto $x$, $\mathscr F'$ é $f'$-plano no ponto $x'$; em particular, se
+$\mathscr F$ é $f$-plano, $\mathscr F'$ é $f'$-plano; se $f$ é plano,
+$f'$ é plano.
+\end{proposition}
+
+Basta demonstrar a primeira afirmação; aplicando três vezes (\textbf I, \EGALink{I.3.6.5}{3.6.5}),
+bem como (\textbf I, \EGALink{I.2.4.4}{2.4.4}), pode-se reduzir ao caso em que
+$Y=\operatorname{Spec}(\mathcal O_y)$, $X=\operatorname{Spec}(\mathcal O_x)$,
+$Y'=\operatorname{Spec}(\mathcal O_{y'})$, $\mathscr F=\widetilde M$, onde
+$M=\mathscr F_x$; a hipótese e (\EGALink{IV.2.1.2}{2.1.2}) implicam então que $\mathscr F$
+é $f$-plano; em outras palavras, fica-se reduzido a demonstrar um caso particular da
+segunda afirmação, e esta decorre imediatamente de (\EGALink{IV.2.1.3}{2.1.3}).
+
+%
+%
+\begin{proposition}[2.1.5]
+\label{IV.2.1.5-fr}
+Consideremos um diagrama comutativo de morfismos de pré-esquemas
+\[
+\xymatrix{
+  X \ar[d]_f & X' \ar[l]_{g'} \ar[d]^{f'} \\
+  Y & Y' \ar[l]^g \ar[d]^h \\
+  & Z
+}
+\]
+onde $X'=X\times_Y Y'$ e $f'=f_{(Y')}$. Seja $x'$ um ponto de $X'$, e
+ponhamos $x=g'(x')$, $y'=f'(x')$, $y=f(x)=g(y')$, $z=h(y')$. Sejam
+$\mathscr F$ um $\mathcal O_X$-Módulo quase-coerente $f$-plano no ponto $x$
+(\textup{resp.} $f$-plano), e $\mathscr G'$ um $\mathcal O_{Y'}$-Módulo quase-coerente
+$h$-plano no ponto $y'$ (\textup{resp.} $h$-plano); então
+$\mathscr F\otimes_{\mathcal O_{Y'}}\mathscr G'$ é um $\mathcal O_{X'}$-Módulo
+quase-coerente $(h\circ f')$-plano no ponto $x'$ (\textup{resp.} $(h\circ f')$-plano).
+\end{proposition}
+
+Como em (\EGALink{IV.2.1.4}{2.1.4}), reduz-se ao caso em que
+$X=\operatorname{Spec}(\mathcal O_x)$, $Y=\operatorname{Spec}(\mathcal O_y)$,
+\oldpage[IV-2]{7}
+$Y'=\operatorname{Spec}(\mathcal O_{y'})$ e
+$Z=\operatorname{Spec}(\mathcal O_z)$, e basta então demonstrar que
+$\mathscr F\otimes_{\mathcal O_{Y'}}\mathscr G'$ é $(h\circ f')$-plano. Levando em conta
+(\EGALink{IV.2.1.2}{2.1.2}), a proposição resulta de Bourbaki, \emph{Alg. comm.},
+cap.~I\textsuperscript{o}, \S~2, n\textsuperscript{o}~7, prop.~8.
+
+
+%
+%
+\begin{corollary}[2.1.6]
+\label{IV.2.1.6-fr}
+Sejam $f:X\to Y$, $g:Y\to Z$ dois morfismos de pré-esquemas, e seja
+$\mathscr F$ um $\mathcal O_X$-Módulo. Se $\mathscr F$ é $f$-plano no ponto
+$x\in X$ e se $g$ é plano no ponto $f(x)$, então $\mathscr F$ é
+$(g\circ f)$-plano no ponto $x$. Em particular, se $f$ e $g$ são morfismos planos,
+o mesmo vale para $g\circ f$.
+\end{corollary}
+
+Este é o caso particular de (\EGALink{IV.2.1.5}{2.1.5}) com $Y'=Y$,
+$\mathscr G=\mathcal O_{Y'}$.
+
+%
+%
+\begin{corollary}[2.1.7]
+\label{IV.2.1.7-fr}
+Se $f:X\to X'$, $g:Y\to Y'$ são dois $S$-morfismos planos,
+$f\times_S g:X\times_S Y\to X'\times_S Y'$ é um morfismo plano.
+\end{corollary}
+
+Isto resulta de (\EGALink{IV.2.1.4}{2.1.4}) e (\EGALink{IV.2.1.6}{2.1.6}) (cf. \textbf{I}, \EGALink{I.3.5.1}{3.5.1}).
+
+%
+%
+\begin{proposition}[2.1.8]
+\label{IV.2.1.8-fr}
+Sejam $f:X\to Y$ um morfismo de pré-esquemas,
+\[
+0\to\mathscr F'\to\mathscr F\to\mathscr F''\to0
+\]
+uma sequência exata de $\mathcal O_X$-Módulos quase-coerentes, tal que
+$\mathscr F''$ seja $Y$-plano.
+\begin{enumerate}
+\item[\textup{(i)}] Para todo morfismo $g:Y'\to Y$ e todo $\mathcal O_{Y'}$-Módulo
+quase-coerente $\mathscr G'$, a sequência
+$0\to\mathscr F'\otimes_Y\mathscr G'\to
+\mathscr F\otimes_Y\mathscr G'\to
+\mathscr F''\otimes_Y\mathscr G'\to0$
+de $\mathcal O_{X'}$-Módulos (onde $X'=X\times_Y Y'$) é exata.
+\item[\textup{(ii)}] Para que $\mathscr F$ seja $Y$-plano, é necessário e suficiente
+que $\mathscr F'$ o seja.
+\end{enumerate}
+\end{proposition}
+
+Pode-se evidentemente supor $X$, $Y$, $Y'$ afins; a conclusão resulta então
+de (\EGALink{IV.2.1.2}{2.1.2}) e de $(\mathbf{0}_{\mathrm I},\EGALink{0.6.1.2}{6.1.2})$.
+
+%
+%
+\begin{corollary}[2.1.9]
+\label{IV.2.1.9-fr}
+Sejam $\mathscr L^\bullet$ um complexo de $\mathcal O_X$-Módulos
+quase-coerentes e $i$ um índice tal que, denotando por
+$d^i:\mathscr L^i\to\mathscr L^{i+1}$ o operador diferencial,
+$\mathscr B^{i+1}(\mathscr L^\bullet)=\operatorname{Im}(d^i)$ e
+$\mathscr Z'^{i+1}(\mathscr L^\bullet)=\operatorname{Coker}(d^i)$ sejam
+$Y$-planos. Então, com as notações de \textup{(\EGALink{IV.2.1.8}{2.1.8})}, o homomorfismo canônico
+\[
+\mathscr H^i(\mathscr L^\bullet)\otimes_Y\mathscr G'
+\longrightarrow
+\mathscr H^i(\mathscr L^\bullet\otimes_Y\mathscr G')
+\]
+é bijetivo.
+\end{corollary}
+
+Como o produto tensorial é exato à direita, tem-se
+\[
+\mathscr Z'^{i+1}(\mathscr L^\bullet)\otimes_Y\mathscr G'
+=\operatorname{Coker}(d^i\otimes1)
+=\mathscr Z'^{i+1}(\mathscr L^\bullet\otimes_Y\mathscr G')
+\]
+e
+$\mathscr Z'^i(\mathscr L^\bullet)\otimes_Y\mathscr G'
+=\mathscr Z'^i(\mathscr L^\bullet\otimes_Y\mathscr G')$. Além disso, na
+sequência exata
+\[
+0\to\mathscr B^{i+1}(\mathscr L^\bullet)\to\mathscr L^{i+1}
+\to\mathscr Z'^{i+1}(\mathscr L^\bullet)\to0
+\]
+$\mathscr Z'^{i+1}(\mathscr L^\bullet)$ é $Y$-plano; portanto, por
+(\EGALink{IV.2.1.8}{2.1.8}, (i)), tem-se a sequência exata
+\[
+0\to\mathscr B^{i+1}(\mathscr L^\bullet)\otimes_Y\mathscr G'
+\to\mathscr L^{i+1}\otimes_Y\mathscr G'
+\to\mathscr Z'^{i+1}(\mathscr L^\bullet\otimes_Y\mathscr G')\to0
+\]
+donde
+$\mathscr B^{i+1}(\mathscr L^\bullet)\otimes_Y\mathscr G'
+=\operatorname{Im}(d^i\otimes1)
+=\mathscr B^{i+1}(\mathscr L^\bullet\otimes_Y\mathscr G')$. Então, como
+na sequência exata
+\[
+0\to\mathscr H^i(\mathscr L^\bullet)\to\mathscr Z'^i(\mathscr L^\bullet)
+\to\mathscr B^{i+1}(\mathscr L^\bullet)\to0
+\]
+$\mathscr B^{i+1}(\mathscr L^\bullet)$ é $Y$-plano, resulta de
+(\EGALink{IV.2.1.8}{2.1.8}, (i)) e do que precede que tem-se a sequência exata
+\[
+0\to\mathscr H^i(\mathscr L^\bullet)\otimes_Y\mathscr G'
+\to\mathscr Z'^i(\mathscr L^\bullet\otimes_Y\mathscr G')
+\to\mathscr B^{i+1}(\mathscr L^\bullet\otimes_Y\mathscr G')\to0
+\]
+o que demonstra o corolário.
+
+%
+%
+\oldpage[IV-2]{8}
+\begin{corollary}[2.1.10]
+\label{IV.2.1.10-fr}
+Sejam $f:X\to Y$ um morfismo de pré-esquemas, $\mathscr F$ um
+$\mathcal O_X$-Módulo quase-coerente e $Y$-plano, e
+$\mathscr L_\bullet=(\mathscr L_i)$ uma resolução à esquerda de $\mathscr F$
+formada por $\mathcal O_X$-Módulos quase-coerentes e $Y$-planos. Então, para
+todo morfismo $g:Y'\to Y$ e todo $\mathcal O_{Y'}$-Módulo quase-coerente
+$\mathscr G'$, o complexo
+$\mathscr L_\bullet\otimes_Y\mathscr G'=
+(\mathscr L_i\otimes_Y\mathscr G')_{i\geq0}$ é uma resolução à esquerda de
+$\mathscr F\otimes_Y\mathscr G'$.
+
+Além disso, se
+$\mathscr Z_i(\mathscr L_\bullet)=\operatorname{Ker}
+(\mathscr L_i\to\mathscr L_{i-1})$, os $\mathscr Z_i(\mathscr L_\bullet)$
+são $Y$-planos, e tem-se
+$\mathscr Z_i(\mathscr L_\bullet)\otimes_Y\mathscr G'
+=\mathscr Z_i(\mathscr L_\bullet\otimes_Y\mathscr G')
+=\operatorname{Ker}(\mathscr L_i\otimes_Y\mathscr G'
+\to\mathscr L_{i-1}\otimes_Y\mathscr G')$.
+\end{corollary}
+
+Ponhamos
+$\mathscr R_i=\operatorname{Im}(\mathscr L_{i+1}\to\mathscr L_i)
+=\mathscr Z_i(\mathscr L_\bullet)$; tem-se então as sequências exatas
+\[
+0\leftarrow\mathscr F\leftarrow\mathscr L_0\leftarrow\mathscr R_0\leftarrow0
+\]
+\[
+\hbox to 12em{\dotfill}
+\]
+\[
+0\leftarrow\mathscr R_i\leftarrow\mathscr L_{i+1}
+\leftarrow\mathscr R_{i+1}\leftarrow0
+\]
+\[
+\hbox to 12em{\dotfill}
+\]
+e, como $\mathscr F$ e os $\mathscr L_i$ são $Y$-planos, deduz-se de
+(\EGALink{IV.2.1.8}{2.1.8}, (ii)), por recorrência, que todos os $\mathscr R_i$ também são
+$Y$-planos; usando (\EGALink{IV.2.1.8}{2.1.8}, (i)), obtem-se, portanto, as sequências exatas
+\[
+0\leftarrow\mathscr F\otimes_Y\mathscr G'
+\leftarrow\mathscr L_0\otimes_Y\mathscr G'
+\leftarrow\mathscr R_0\otimes_Y\mathscr G'\leftarrow0
+\]
+\[
+0\leftarrow\mathscr R_i\otimes_Y\mathscr G'
+\leftarrow\mathscr L_{i+1}\otimes_Y\mathscr G'
+\leftarrow\mathscr R_{i+1}\otimes_Y\mathscr G'\leftarrow0
+\qquad(i\geq0)
+\]
+que demonstram o corolário.
+
+%
+%
+\begin{proposition}[2.1.11]
+\label{IV.2.1.11-fr}
+Sejam $f:X\to Y$ um morfismo plano e $\mathscr F$ um $\mathcal O_Y$-Módulo
+quase-coerente de apresentação finita. Se $\mathscr J$ é o Ideal de
+$\mathcal O_Y$ anulador de $\mathscr F$, então $f^*(\mathscr J)$ é o Ideal de
+$\mathcal O_X$ anulador de $f^*(\mathscr F)$.
+\end{proposition}
+
+Com efeito, por definição tem-se uma sequência exata $(\mathbf{0}_{\mathrm I},\EGALink{0.5.3.7}{5.3.7})$
+\[
+0\to\mathscr J\to\mathcal O_Y\to
+\mathscr H\!om_{\mathcal O_Y}(\mathscr F,\mathscr F)
+\]
+donde, como $f$ é plano, uma sequência exata
+\[
+0\to f^*(\mathscr J)\to\mathcal O_X\to
+f^*(\mathscr H\!om_{\mathcal O_Y}(\mathscr F,\mathscr F))
+\]
+e, como por hipótese $\mathscr F$ é um $\mathcal O_Y$-Módulo de
+apresentação finita,
+$f^*(\mathscr H\!om_{\mathcal O_Y}(\mathscr F,\mathscr F))$ identifica-se
+canonicamente com
+$\mathscr H\!om_{\mathcal O_X}(f^*(\mathscr F),f^*(\mathscr F))$
+$(\mathbf{0}_{\mathrm I},\EGALink{0.6.7.6}{6.7.6})$, donde a conclusão.
+
+%
+%
+\begin{proposition}[2.1.12]
+\label{IV.2.1.12-fr}
+Sejam $X$ um pré-esquema, $\mathscr F$ um $\mathcal O_X$-Módulo de
+apresentação finita e $x$ um ponto de $X$. As condições seguintes são
+equivalentes:
+\begin{enumerate}
+\item[\emph{a)}] $\mathscr F_x$ é um $\mathcal O_x$-módulo plano.
+\item[\emph{b)}] Existe uma vizinhança aberta $U$ de $x$ tal que
+$\mathscr F|U$ seja um $(\mathcal O_X|U)$-Módulo localmente livre.
+\end{enumerate}
+\end{proposition}
+
+Com efeito, $\mathscr F_x$ é um $\mathcal O_x$-módulo de apresentação finita
+e $\mathcal O_x$ é um anel local; portanto, equivale dizer que
+$\mathscr F_x$ é um $\mathcal O_x$-módulo plano ou um $\mathcal O_x$-módulo
+livre (Bourbaki, \emph{Alg. comm.}, cap.~II, \S~3,
+n\textsuperscript{o}~2, cor.~2 da prop.~5); daí a conclusão, levando em conta
+$(\mathbf{0}_{\mathrm I},\EGALink{0.5.2.7}{5.2.7})$. Note-se que a proposição é válida para qualquer
+\emph{espaço anelado em anéis locais}.
+
+%
+%
+\begin{proposition}[2.1.13]
+\label{IV.2.1.13-fr}
+Seja $f:X\to Y$ um morfismo de pré-esquemas. Se $f$ é plano em um ponto
+$x\in X$ e se o anel $\mathcal O_x$ é reduzido (\textup{resp.} íntegro e integralmente fechado), então o anel $\mathcal O_{f(x)}$
+\oldpage[IV-2]{9}
+é reduzido (\textup{resp.} íntegro e integralmente fechado). Se $f$
+é fielmente plano e se $X$ é reduzido (\textup{resp.} normal), então $Y$ é reduzido
+(\textup{resp.} normal).
+\end{proposition}
+
+Ponhamos $\mathcal O_{f(x)}=A$, $\mathcal O_x=B$. Se $B$ é um $A$-módulo
+plano, é também um $A$-módulo fielmente plano $(\mathbf{0}_{\mathrm I},\EGALink{0.6.6.2}{6.6.2})$; logo
+$A$ identifica-se com um subanel de $B$; se $B$ é reduzido, o mesmo vale
+para $A$. Suponhamos agora que $B$ seja íntegro e
+integralmente fechado, e seja $L$ seu corpo de frações; então
+$A\subset B$ é íntegro; designemos por
+$K\subset L$ seu corpo de frações. A hipótese implica que
+$B\cap K=A$ (Bourbaki, \emph{Alg. comm.}, cap.~I, \S~3,
+n\textsuperscript{o}~5, prop.~10). Se então $t\in K$ é inteiro sobre $A$, é
+também inteiro sobre $B$, logo pertence a $B$ por hipótese e, por conseguinte,
+$t\in A$, o que prova que $A$ é integralmente fechado.
+
+%
+%
+\begin{proposition}[2.1.14]
+\label{IV.2.1.14-fr}
+Seja $f:X\to Y$ um morfismo fielmente plano. Se $X$ é localmente íntegro
+e se o espaço subjacente a $Y$ é localmente noetheriano, então $Y$ é
+localmente íntegro.
+\end{proposition}
+
+Com efeito, todo $y\in Y$ é da forma $f(x)$ para algum $x\in X$, e por
+hipótese $\mathcal O_y$ identifica-se com um subanel de $\mathcal O_x$
+$(\mathbf{0}_{\mathrm I},\EGALink{0.6.6.1}{6.6.1})$; como $\mathcal O_x$ é íntegro, o
+mesmo vale para $\mathcal O_y$, o que prova a proposição (\textbf I, \EGALink{I.5.1.4}{5.1.4}).
+
+%
+%
+\subsection{Módulos fielmente planos sobre os pré-esquemas.}
+\label{subsection:IV.2.2-fr}
+
+\begin{proposition}[2.2.1]
+\label{IV.2.2.1-fr}
+Sejam $f:X\to Y$ um morfismo de pré-esquemas e $\mathscr F$ um
+$\mathcal O_X$-Módulo quase-coerente. As condições seguintes são
+equivalentes:
+\begin{enumerate}
+\item[\emph{a)}] Para toda mudança de base $g:Y'\to Y$, pondo-se
+$X'=X\times_Y Y'$, o funtor
+$\mathscr G'\leadsto\mathscr F\otimes_Y\mathscr G'$ da categoria dos
+$\mathcal O_{Y'}$-Módulos quase-coerentes na dos
+$\mathcal O_{X'}$-Módulos quase-coerentes é exato e fiel.
+\item[\emph{a$'$)}] A condição \emph{a)} é verificada para todos os
+morfismos canônicos $g:\operatorname{Spec}(\mathcal O_y)\to Y$ \textup{(\textbf I, \EGALink{I.2.4.1}{2.4.1})},
+onde $y$ percorre $Y$.
+\item[\emph{a$''$)}] A condição \emph{a)} é verificada para todas as
+imersões canônicas $Y'\to Y$, onde $Y'$ percorre o conjunto dos
+subesquemas abertos afins de $Y$.
+\item[\emph{b)}] $\mathscr F$ é $Y$-plano e, para todo $y\in Y$, designando-se por $X_y$ a fibra $f^{-1}(y)$, o $\mathcal O_{X_y}$-Módulo
+$\mathscr F_y=\mathscr F\otimes_Y \boldsymbol{k}(y)$ satisfaz a condição $\neq0$.
+\end{enumerate}
+\end{proposition}
+
+É claro que \emph{a)} implica \emph{a$'$)} e \emph{a$''$)}; a
+condição \emph{a$'$)} implica primeiro que $\mathscr F$ é $Y$-plano
+(\EGALink{IV.2.1.3}{2.1.3}); por outro lado, ela implica que, para todo $y\in Y$, o funtor
+$N\leadsto\mathscr F\otimes_{\mathcal O_y}\widetilde N$ é fiel na
+categoria dos $\mathcal O_y$-módulos; tomando em particular $N=\boldsymbol{k}(y)$,
+obtém-se a segunda afirmação de \emph{b)}. Para mostrar que \emph{b)}
+implica \emph{a)}, pode-se limitar ao caso em que $Y$ é \emph{afim},
+pois a questão é local sobre $Y$. Do mesmo modo, para provar que
+\emph{a$''$)} implica \emph{a)}, fica-se reduzido a provar que, quando
+$Y$ é afim, o fato de $\mathscr G\leadsto\mathscr F\otimes_Y\mathscr G$
+ser um funtor exato e fiel acarreta a condição \emph{a)}. Em outras palavras,
+fica-se reduzido a provar a seguinte proposição, mais precisa:
+
+%
+%
+\begin{proposition}[2.2.2]
+\label{IV.2.2.2-fr}
+Sejam $Y=\operatorname{Spec}(A)$ um esquema afim, $f:X\to Y$ um morfismo
+de pré-esquemas e $\mathscr F$ um $\mathcal O_X$-Módulo quase-coerente. A
+condição \emph{a)} de \textup{(\EGALink{IV.2.2.1}{2.2.1})} é equivalente a cada uma das seguintes:
+\begin{enumerate}
+\item[\emph{b$'$)}] $\mathscr F$ é $Y$-plano e, para todo ponto \textup{fechado} $y$
+de $Y$, tem-se $\mathscr F_y\neq0$.
+\oldpage[IV-2]{10}
+\item[\emph{c)}] O funtor
+$\mathscr G\leadsto\mathscr F\otimes_Y\mathscr G$ da categoria dos
+$\mathcal O_Y$-Módulos quase-coerentes na dos
+$\mathcal O_X$-Módulos quase-coerentes é exato e fiel.
+\end{enumerate}
+\end{proposition}
+
+Se \emph{b$'$)} é verificada, existe pelo menos um $x\in f^{-1}(y)$ tal que
+$(\mathscr F_y)_x\neq0$; seja $U=\operatorname{Spec}(B)$ uma vizinhança aberta
+afim de $x$, e seja $\mathscr F|U=\widetilde M$, onde $M$ é um $B$-módulo.
+Então \emph{b$'$)} implica que $M/\mathfrak j_yM$ satisfaz a condição $\neq0$
+e, por conseguinte (visto que $M$ é um $A$-módulo plano (\EGALink{IV.2.1.2}{2.1.2})), que
+$M\otimes_A A_y$ é um $A_y$-módulo fielmente plano
+$(\mathbf{0}_{\mathrm I},\EGALink{0.6.4.5}{6.4.5})$. A relação
+$(\mathscr F\otimes_Y\mathscr G)\otimes_{\mathcal O_Y}\mathcal O_y=0$ para um ponto fechado
+$y$ de $Y$ implica
+$(\mathscr F\otimes_{\mathcal O_Y}\mathcal O_y)\otimes_{\mathcal O_y}\mathscr G_y=0$,
+logo $\mathscr G_y=0$. Mas, se $\mathscr G_y=0$ para todo ponto fechado
+de $Y$, conclui-se que $\mathscr G=0$, pois, se $\mathscr G=\widetilde N$,
+o anulador de um elemento de $N$ não está contido em nenhum ideal maximal de
+$A$, logo é o próprio $A$. A relação
+$\mathscr F\otimes_Y\mathscr G=0$ implica, portanto, $\mathscr G=0$, ou seja,
+o funtor $\mathscr G\leadsto\mathscr F\otimes_Y\mathscr G$ é fiel; sabe-se,
+por outro lado, que esse funtor é exato (\EGALink{IV.2.1.3}{2.1.3}), o que mostra que
+\emph{b$'$)} implica \emph{c)}.
+
+%
+%
+Finalmente, para ver que \emph{c)} implica \emph{a)}, pode-se limitar ao
+caso em que $Y'$ também é afim; como $g:Y'\to Y$ é então um morfismo afim,
+o mesmo vale para a projeção $g':X'\to X$ (\textbf{II}, \EGALink{II.1.5.5}{1.5.5}); além disso, o
+funtor $\mathscr H'\leadsto g'_*(\mathscr H')$ é então exato na
+categoria dos $\mathcal O_{X'}$-Módulos quase-coerentes (\textbf I, \EGALink{I.1.6.4}{1.6.4}), e, se
+$g'_*(\mathscr H')=\mathscr H$, tem-se $\mathscr H'=\widetilde{\mathscr H}$,
+logo o funtor precedente também é fiel; para ver que
+$\mathscr G'\leadsto\mathscr F\otimes_Y\mathscr G'$ é exato e fiel, basta,
+portanto, ver que o funtor
+$\mathscr G'\leadsto g'_*(\mathscr F\otimes_Y\mathscr G')$
+o é. Ora, se $f'=f_{(Y')}:X'\to Y'$, tem-se
+$g'_*(\mathscr F\otimes_Y\mathscr G')
+=g'_*(g'^*(\mathscr F)\otimes_{\mathcal O_{X'}}f'^*(\mathscr G'))$; o fato de $g$ ser
+afim implica que se tem um isomorfismo canônico
+\begin{equation}
+\tag{2.2.2.1}
+\label{IV.2.2.2.1-fr}
+\mathscr F\otimes_{\mathcal O_X}f^*(g_*(\mathscr G'))
+\xrightarrow{\sim}
+g'_*(g'^*(\mathscr F)\otimes_{\mathcal O_{X'}}f'^*(\mathscr G')).
+\end{equation}
+Com efeito, sabe-se (\textbf{II}, \EGALink{II.1.5.2}{1.5.2}) que há um isomorfismo canônico
+\[
+f^*(g_*(\mathscr G'))\xrightarrow{\sim}g'_*(f'^*(\mathscr G')),
+\]
+e, por outro lado, há um homomorfismo canônico
+$\mathscr F\to g'_*(g'^*(\mathscr F))$ $(\mathbf{0}_{\mathrm I},\EGALink{0.4.4.3.2}{4.4.3.2})$;
+compondo o homomorfismo
+$\mathscr F\otimes_{\mathcal O_X}f^*(g_*(\mathscr G'))
+\to g'_*(g'^*(\mathscr F))\otimes_{\mathcal O_X}g'_*(f'^*(\mathscr G'))$
+com o homomorfismo canônico $(\mathbf{0}_{\mathrm I},\EGALink{0.4.2.2.1}{4.2.2.1})$, deduz-se daí
+o homomorfismo (\EGALink{IV.2.2.2.1}{2.2.2.1}); a verificação de que se trata de um
+isomorfismo é imediata, reduzindo-se ao caso em que $X$ é afim. Feito isso,
+o funtor $\mathscr G'\leadsto g_*(\mathscr G')$ é exato e fiel e, por hipótese,
+o mesmo vale para
+$\mathscr G\leadsto\mathscr F\otimes_Y\mathscr G
+=\mathscr F\otimes_{\mathcal O_X}f^*(\mathscr G)$; sua composição é, portanto,
+exata e fiel, o que conclui a demonstração de (\EGALink{IV.2.2.1}{2.2.1}) e (\EGALink{IV.2.2.2}{2.2.2}).
+
+%
+%
+\begin{corollary}[2.2.3]
+\label{IV.2.2.3-fr}
+Sejam $X=\operatorname{Spec}(B)$ e $Y=\operatorname{Spec}(A)$ dois esquemas
+afins, $f:X\to Y$ um morfismo e $\mathscr F=\widetilde M$ um
+$\mathcal O_X$-Módulo quase-coerente. Para que $\mathscr F$ verifique as
+condições equivalentes de \textup{(\EGALink{IV.2.2.1}{2.2.1})} (ou de \textup{(\EGALink{IV.2.2.2}{2.2.2})}), é necessário e suficiente
+que o $A$-módulo $M$ seja fielmente plano.
+\end{corollary}
+
+Com efeito, a condição \emph{c)} de (\EGALink{IV.2.2.2}{2.2.2}) significa então que o funtor
+$N\leadsto M\otimes_A N$ da categoria dos $A$-módulos na dos
+$B$-módulos é exato e fiel, e a conclusão resulta de
+$(\mathbf{0}_{\mathrm I},\EGALink{0.6.4.1}{6.4.1})$.
+
+%
+%
+\begin{definition}[2.2.4]
+\label{IV.2.2.4-fr}
+Quando as condições equivalentes de \textup{(\EGALink{IV.2.2.1}{2.2.1})} são satisfeitas, diz-se que o
+$\mathcal O_X$-Módulo quase-coerente $\mathscr F$ é fielmente plano
+relativamente a $f$ (ou a $Y$).
+\end{definition}
+
+%
+%
+\oldpage[IV-2]{11}
+Notaremos que esta noção é local sobre $Y$, mas \emph{não sobre} $X$; em
+particular, pode-se ter $\mathscr F_x=0$ para certos $x\in X$, ou seja,
+$\operatorname{Supp}(\mathscr F)$ não é necessariamente igual a $X$.
+Todavia, decorre imediatamente do critério (\EGALink{IV.2.2.1}{2.2.1}, \emph{b)}) que, para todo
+$y\in Y$, existe pelo menos um $x\in f^{-1}(y)$ tal que
+$(\mathscr F_y)_x=\mathscr F_x\otimes_{\mathcal O_y}\boldsymbol{k}(y)\neq0$, e
+\emph{a fortiori} $\mathscr F_x\neq0$; em outras palavras:
+
+\begin{corollary}[2.2.5]
+\label{IV.2.2.5-fr}
+Se $\mathscr F$ é um $\mathcal O_X$-Módulo quase-coerente, fielmente plano
+relativamente a $f$, tem-se $f(\operatorname{Supp}(\mathscr F))=Y$, e
+\emph{a fortiori} $f$ é um morfismo sobrejetivo.
+\end{corollary}
+
+%
+%
+Este resultado admite uma recíproca parcial~:
+
+\begin{corollary}[2.2.6]
+\label{IV.2.2.6-fr}
+Seja $\mathscr F$ um $\mathcal O_X$-Módulo quase-coerente de tipo finito.
+Para que $\mathscr F$ seja fielmente plano relativamente a $f$, é necessário e
+suficiente que $\mathscr F$ seja $f$-plano e que
+$f(\operatorname{Supp}(\mathscr F))=Y$.
+\end{corollary}
+
+Com efeito, por (\textbf I, \EGALink{I.9.1.13}{9.1.13} e \EGALink{I.3.6.1}{3.6.1}), tem-se
+$\operatorname{Supp}(\mathscr F_y)=f^{-1}(y)\cap\operatorname{Supp}(\mathscr F)$,
+logo, nesse caso, o critério (\EGALink{IV.2.2.1}{2.2.1}, \emph{b)}) não é senão a condição do
+corolário.
+
+Em particular, o $\mathcal O_X$-Módulo $\mathcal O_X$ é fielmente
+plano relativamente a $f$ se e somente se é $f$-plano e se $f$ é sobrejetivo,
+isto é, se e somente se \emph{o morfismo $f$ é fielmente plano}
+$(\mathbf{0}_{\mathrm I},\EGALink{0.6.7.8}{6.7.8})$.
+
+%
+%
+Explicitemos as propriedades que intervêm na definição (\EGALink{IV.2.2.4}{2.2.4})~:
+
+\begin{proposition}[2.2.7]
+\label{IV.2.2.7-fr}
+Sejam $f:X\to Y$ um morfismo de pré-esquemas e $\mathscr F$ um
+$\mathcal O_X$-Módulo quase-coerente fielmente plano relativamente a $f$.
+Então, para que uma sequência $\mathscr G'\to\mathscr G\to\mathscr G''$ de
+$\mathcal O_Y$-Módulos quase-coerentes seja exata, é necessário e suficiente
+que a sequência correspondente
+$\mathscr F\otimes_Y\mathscr G'\to\mathscr F\otimes_Y\mathscr G
+\to\mathscr F\otimes_Y\mathscr G''$ o seja. Em particular, para que um
+homomorfismo $u:\mathscr G\to\mathscr G'$ de $\mathcal O_Y$-Módulos
+quase-coerentes seja injetivo \textup{(resp.} sobrejetivo, bijetivo, nulo), é necessário
+e suficiente que $1_{\mathscr F}\otimes f^*(u):
+\mathscr F\otimes_Y\mathscr G\to\mathscr F\otimes_Y\mathscr G'$ o seja.
+Para que um $\mathcal O_Y$-Módulo quase-coerente $\mathscr G$ seja nulo, é
+necessário e suficiente que $\mathscr F\otimes_Y\mathscr G=0$. Para todo
+$\mathcal O_Y$-Módulo quase-coerente $\mathscr G$, a aplicação
+$\mathscr G'\leadsto\mathscr F\otimes_Y\mathscr G'$ do conjunto dos
+sub-$\mathcal O_Y$-Módulos quase-coerentes de $\mathscr G$ no conjunto dos
+sub-$\mathcal O_X$-Módulos quase-coerentes de
+$\mathscr F\otimes_Y\mathscr G$ é injetiva.
+\end{proposition}
+
+Para demonstrar a última afirmação, isto é, que, para dois
+sub-$\mathcal O_Y$-Módulos quase-coerentes $\mathscr G'$, $\mathscr G''$ de
+$\mathscr G$, a relação
+$\mathscr F\otimes_Y\mathscr G'=\mathscr F\otimes_Y\mathscr G''$ implica
+$\mathscr G'=\mathscr G''$, pode-se (substituindo $\mathscr G''$ por
+$\mathscr G'+\mathscr G''$) reduzir ao caso em que
+$\mathscr G'\subset\mathscr G''$; basta então aplicar a segunda afirmação do
+enunciado à injeção $u:\mathscr G'\to\mathscr G''$.
+
+%
+%
+\begin{corollary}[2.2.8]
+\label{IV.2.2.8-fr}
+Seja $f:X\to Y$ um morfismo fielmente plano. Para todo
+$\mathcal O_Y$-Módulo quase-coerente $\mathscr G$, a aplicação canônica
+\begin{equation}
+\tag{2.2.8.1}
+\label{IV.2.2.8.1-fr}
+\Gamma(Y,\mathscr G)\longrightarrow\Gamma(X,f^*(\mathscr G))
+\end{equation}
+é injetiva.
+\end{corollary}
+
+Com efeito, $\Gamma(Y,\mathscr G)$ identifica-se canonicamente com
+$\operatorname{Hom}_{\mathcal O_Y}(\mathcal O_Y,\mathscr G)$
+$(\mathbf{0}_{\mathrm I},\EGALink{0.5.1.1}{5.1.1})$ e do mesmo modo, $\Gamma(X,f^*(\mathscr G))$ com
+$\operatorname{Hom}_{\mathcal O_X}(\mathcal O_X,f^*(\mathscr G))$. Em virtude
+de (\EGALink{IV.2.2.1}{2.2.1}) e (\EGALink{IV.2.2.4}{2.2.4}), a hipótese implica que o funtor
+$\mathscr G\leadsto f^*(\mathscr G)$ é exato e fiel na categoria dos
+$\mathcal O_Y$-Módulos quase-coerentes e, por conseguinte, um homomorfismo
+$u:\mathcal O_Y\to\mathscr G$ é nulo se e somente se
+$f^*(u):f^*(\mathcal O_Y)=\mathcal O_X\to f^*(\mathscr G)$ é nulo.
+
+%
+%
+\begin{remark}[2.2.9]
+\label{IV.2.2.9-fr}
+Os resultados de (\EGALink{IV.2.2.7}{2.2.7}) e (\EGALink{IV.2.2.8}{2.2.8}) continuam verdadeiros quando os
+$\mathcal O_Y$-Módulos $\mathscr G'$, $\mathscr G$, $\mathscr G''$ que neles
+figuram são arbitrários (não necessariamente quase-coerentes). Com efeito,
+para todo $y\in Y$, existe $x\in f^{-1}(y)$ tal que $\mathscr F_x$ seja um
+$\mathcal O_y$-módulo
+\oldpage[IV-2]{12}
+fielmente plano e, por conseguinte, o funtor
+$\mathscr G_y\leadsto\mathscr G_y\otimes_{\mathcal O_y}\mathscr F_x$ é fiel;
+como, além disso, para \emph{todo} $x\in f^{-1}(y)$ o funtor
+$\mathscr G_y\leadsto\mathscr G_y\otimes_{\mathcal O_y}\mathscr F_x$ é exato,
+deduz-se imediatamente a conclusão.
+\end{remark}
+
+%
+%
+\begin{proposition}[2.2.10]
+\label{IV.2.2.10-fr}
+Sejam $f:X\to Y$, $g:Y'\to Y$, $h:Y'\to Z$ três morfismos de pré-esquemas,
+$X'=X\times_Y Y'$, $\mathscr F$ um $\mathcal O_X$-Módulo quase-coerente,
+fielmente plano relativamente a $Y$, e $\mathscr G'$ um
+$\mathcal O_{Y'}$-Módulo quase-coerente. Para que $\mathscr G'$ seja plano
+\textup{(resp.} fielmente plano) relativamente a $Z$, é necessário e suficiente que
+$\mathscr F\otimes_Y\mathscr G'$ seja um $\mathcal O_{X'}$-Módulo plano
+\textup{(resp.} fielmente plano) relativamente a $Z$.
+\end{proposition}
+
+Já se sabe que, se $\mathscr G'$ é $Z$-plano, o mesmo vale para
+$\mathscr F\otimes_Y\mathscr G'$ (\EGALink{IV.2.1.5}{2.1.5}). Consideremos uma mudança de base
+arbitrária $Z''\to Z$ e ponhamos $X''=X'\times_Z Z''$; se $\mathscr G'$ é
+fielmente plano relativamente a $Z$, o funtor
+\begin{equation}
+\tag{2.2.10.1}
+\label{IV.2.2.10.1-fr}
+\mathscr H''\leadsto\mathscr H''\otimes_Z\mathscr G'
+\leadsto(\mathscr H''\otimes_Z\mathscr G')\otimes_Y\mathscr F
+=\mathscr H''\otimes_Z(\mathscr G'\otimes_Y\mathscr F)
+\end{equation}
+da categoria dos $\mathcal O_{Z''}$-Módulos quase-coerentes para a dos
+$\mathcal O_{X''}$-Módulos é composto de dois funtores exatos e fiéis, logo é
+exato e fiel. Reciprocamente, se esse funtor composto é exato (resp. exato e
+fiel), o mesmo vale para
+$\mathscr H''\leadsto\mathscr H''\otimes_Z\mathscr G'$, pois o funtor
+$\mathscr M'\leadsto\mathscr M'\otimes_Y\mathscr F$ (da categoria dos
+$\mathcal O_{Y'}$-Módulos quase-coerentes para a dos
+$\mathcal O_X$-Módulos quase-coerentes) é exato e fiel por hipótese.
+
+%
+%
+\begin{corollary}[2.2.11]
+\label{IV.2.2.11-fr}
+\begin{enumerate}
+\item[\textup{(i)}] Sejam $f:X\to Y$, $g:Y'\to Y$ dois morfismos,
+$X'=X\times_Y Y'$, e $\mathscr F$ um $\mathcal O_X$-Módulo quase-coerente. Se
+$\mathscr F$ é fielmente plano relativamente a $Y$,
+$\mathscr F'=\mathscr F\otimes_Y\mathcal O_{Y'}$ é fielmente plano
+relativamente a $Y'$.
+\item[\textup{(ii)}] Sejam $f:X\to Y$, $g:Y\to Z$ dois morfismos, e $\mathscr F$ um
+$\mathcal O_X$-Módulo quase-coerente, fielmente plano relativamente a $Y$.
+Para que $g$ seja um morfismo fielmente plano, é necessário e suficiente que
+$\mathscr F$ seja fielmente plano relativamente a $Z$.
+\item[\textup{(iii)}] Sejam $f:X\to Y$, $g:Y\to Z$ dois morfismos, e $\mathscr G$ um
+$\mathcal O_Y$-Módulo quase-coerente. Supõe-se que o morfismo $f$ seja
+fielmente plano. Para que $\mathscr G$ seja plano \textup{(resp.} fielmente plano)
+relativamente a $Z$, é necessário e suficiente que $f^*(\mathscr G)$ seja
+plano \textup{(resp.} fielmente plano) relativamente a $Z$.
+\item[\textup{(iv)}] Sejam $f:X\to Y$, $g:Y\to Z$ dois morfismos, e $x$ um ponto de
+$X$. Supõe-se que $f$ seja plano no ponto $x$. Para que $g\circ f$ seja plano
+no ponto $x$, é necessário e suficiente que $g$ seja plano no ponto $f(x)$.
+\end{enumerate}
+\end{corollary}
+
+Para demonstrar (i), aplica-se (\EGALink{IV.2.2.10}{2.2.10}), substituindo $Z$ por $Y'$ e
+$\mathscr G'$ por $\mathcal O_{Y'}$. Para demonstrar (ii), aplica-se
+(\EGALink{IV.2.2.10}{2.2.10}), tomando como morfismo $Y'\to Y$ a identidade e substituindo
+$\mathscr G'$ por $\mathcal O_Y$. Para demonstrar (iii), toma-se novamente a
+identidade como $Y'\to Y$ em (\EGALink{IV.2.2.10}{2.2.10}), substituindo $\mathscr F$ por
+$\mathcal O_X$ e $\mathscr G'$ por $\mathscr G$. Finalmente, (iv) deduz-se de
+(ii), substituindo $X$ por $\operatorname{Spec}(\mathcal O_x)$,
+$\mathscr F$ por $\mathcal O_X$, $Y$ por
+$\operatorname{Spec}(\mathcal O_{f(x)})$ e $Z$ por
+$\operatorname{Spec}(\mathcal O_{g(f(x))})$, e levando em conta
+$(\mathbf{0}_{\mathrm I},\EGALink{0.6.6.2}{6.6.2})$.
+
+%
+%
+\begin{corollary}[2.2.12]
+\label{IV.2.2.12-fr}
+Sejam $Y$ um esquema afim, $f:X\to Y$ um morfismo quase-compacto e
+$\mathscr F$ um $\mathcal O_X$-Módulo quase-coerente. Se $\mathscr F$ é
+fielmente plano relativamente a $f$, existem um esquema afim $X'$ e um
+isomorfismo local sobrejetivo $g:X'\to X$ tais que $g^*(\mathscr F)$ seja
+fielmente plano relativamente a $f\circ g$.
+\end{corollary}
+
+Com efeito, $X$ é quase-compacto, logo é reunião finita de abertos afins
+$X_i$; basta tomar para $X'$ o esquema afim \emph{soma} dos pré-esquemas
+induzidos nos abertos $X_i$ e
+para $g:X'\to X$ o morfismo canônico; é claro que $g$ é fielmente plano, e
+\oldpage[IV-2]{13}
+a hipótese implica que $g^*(\mathscr F)$ é fielmente plano relativamente a
+$f\circ g$, em virtude de (\EGALink{IV.2.2.11}{2.2.11}, (iii)).
+
+%
+%
+\begin{corollary}[2.2.13]
+\label{IV.2.2.13-fr}
+\begin{enumerate}
+\item[\textup{(i)}] Sejam $f:X\to Y$, $g:Y'\to Y$ dois morfismos,
+$X'=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$. Se $f$ é um morfismo fielmente
+plano, o mesmo vale para $f'$.
+\item[\textup{(ii)}] Se $f:X\to X'$, $g:Y\to Y'$ são dois $S$-morfismos fielmente
+planos,
+\[
+f\times_S g:X\times_S Y\longrightarrow X'\times_S Y'
+\]
+é fielmente plano.
+\item[\textup{(iii)}] Sejam $f:X\to Y$, $g:Y\to Z$ dois morfismos tais que $f$ seja
+fielmente plano. Para que $g$ seja um morfismo plano \textup{(resp.} fielmente plano),
+é necessário e suficiente que $g\circ f$ seja um morfismo plano \textup{(resp.}
+fielmente plano).
+\end{enumerate}
+\end{corollary}
+
+%
+%
+\begin{proposition}[2.2.14]
+\label{IV.2.2.14-fr}
+Seja $f:X\to Y$ um morfismo fielmente plano e quase-compacto. Se $X$ é
+localmente noetheriano, o mesmo vale para $Y$.
+\end{proposition}
+
+Como a questão é local sobre $Y$, pode-se supor que
+$Y=\operatorname{Spec}(A)$ seja afim; como $f$ é quase-compacto, resulta de
+(\EGALink{IV.2.2.12}{2.2.12}) que também se pode restringir ao caso em que
+$X=\operatorname{Spec}(B)$ seja afim. Então, por hipótese, $B$ é um anel
+noetheriano e um $A$-módulo fielmente plano (\EGALink{IV.2.2.3}{2.2.3}); logo, $A$ é noetheriano
+$(\mathbf{0}_{\mathrm I},\EGALink{0.6.5.2}{6.5.2})$.
+
+%
+%
+\begin{proposition}[2.2.15]
+\label{IV.2.2.15-fr}
+Seja $f:X\to Y$ um morfismo fielmente plano. Se $\mathfrak S(X)$ e
+$\mathfrak S(Y)$ denotam, respectivamente, o conjunto dos subpré-esquemas de
+$X$ e de $Y$, a aplicação $Z\leadsto f^{-1}(Z)$ de $\mathfrak S(Y)$ em
+$\mathfrak S(X)$ é injetiva.
+\end{proposition}
+
+Como $f$ é sobrejetivo, tem-se, para o \emph{conjunto} subjacente a um subpré-esquema
+$Z$ de $Y$, $f(f^{-1}(Z))=Z$. Por outro lado, se $U$ é um aberto de $Y$ que
+contém $Z$ e no qual $Z$ é fechado, $f^{-1}(U)$ é aberto em $X$,
+$f^{-1}(Z)$ é fechado em $f^{-1}(U)$, e a restrição $f^{-1}(U)\to U$ de $f$
+é um morfismo fielmente plano. Pode-se, portanto, restringir a consideração a
+subpré-esquemas \emph{fechados} de $Y$. Ora, se $Z$ é um subpré-esquema fechado
+de $Y$ correspondente a um Ideal quase-coerente $\mathscr J$ de
+$\mathcal O_Y$, sabe-se que $f^{-1}(Z)$ corresponde ao Ideal quase-coerente
+$f^*(\mathscr J)\mathcal O_X$ de $\mathcal O_X$ (\textbf I, \EGALink{I.4.4.5}{4.4.5}), e, como $f$ é
+plano, $f^*(\mathscr J)\mathcal O_X$ identifica-se com $f^*(\mathscr J)$.
+Mas a aplicação $\mathscr J\leadsto f^*(\mathscr J)$ do conjunto dos Ideais
+quase-coerentes de $\mathcal O_Y$ no conjunto dos Ideais quase-coerentes de
+$\mathcal O_X$ é injetiva (\EGALink{IV.2.2.7}{2.2.7}), donde a conclusão.
+
+%
+%
+\begin{corollary}[2.2.16]
+\label{IV.2.2.16-fr}
+Sejam $X$, $Y$ dois $S$-pré-esquemas; se $S'\to S$ é um morfismo
+fielmente plano, a aplicação $f\leadsto f_{(S')}$ de
+$\operatorname{Hom}_S(X,Y)$ em
+$\operatorname{Hom}_{S'}(X_{(S')},Y_{(S')})$ é injetiva.
+\end{corollary}
+
+Tem-se $X_{(S')}\times_{S'}Y_{(S')}=(X\times_S Y)_{(S')}$ (\textbf I, \EGALink{I.3.3.10}{3.3.10}), logo o
+morfismo de projeção
+$X_{(S')}\times_{S'}Y_{(S')}\to X\times_S Y$ é fielmente plano (\EGALink{IV.2.2.13}{2.2.13}).
+Os elementos de $\operatorname{Hom}_S(X,Y)$ correspondem biunivocamente aos
+subpré-esquemas de $X\times_S Y$ que são os \emph{gráficos} desses
+$S$-morfismos (\textbf I, \EGALink{I.5.3.11}{5.3.11}), e, se $Z_f$ é o gráfico de
+$f\in\operatorname{Hom}_S(X,Y)$, tem-se $Z_{f_{(S')}}=g^{-1}(Z_f)$ (\textbf I, \EGALink{I.5.3.12}{5.3.12}).
+Basta, portanto, aplicar a $g$ a proposição (\EGALink{IV.2.2.15}{2.2.15}).
+
+%
+%
+\begin{proposition}[2.2.17]
+\label{IV.2.2.17-fr}
+Sejam $A$ um anel e $B$ uma $A$-álgebra tal que $B$ seja um $A$-módulo
+fielmente plano e de apresentação finita. Então o homomorfismo estrutural
+$\varphi:A\to B$ é um isomorfismo do $A$-módulo $A$ sobre um somando
+direto do $A$-módulo $B$. Se $A$ é um anel local, $B$ é um $A$-módulo
+livre e existe uma base desse módulo que contém o elemento unidade de $B$.
+\end{proposition}
+
+\oldpage[IV-2]{14}
+Em virtude de Bourbaki, \emph{Alg. comm.}, cap.~II, \S~3,
+n\textsuperscript{o}~3, prop.~12, basta provar a proposição quando
+$A$ é um anel local; sabe-se então (\emph{loc. cit.},
+n\textsuperscript{o}~2, cor.~2 da prop.~5) que $B$ é um $A$-módulo livre
+de tipo finito, e a conclusão resulta de \emph{loc. cit.}, prop.~5.
+
+%
+%
+\subsection{Propriedades topológicas dos morfismos planos.}
+\label{subsection:IV.2.3-fr}
+
+\begin{lemma}[2.3.1]
+\EGAReaderTarget{ega4.c04.lem.2-3-1}{IV.2.3.1-fr}
+Sejam $f:X\to Y$ um morfismo quase-compacto e quase-separado,
+$g:Y'\to Y$ um morfismo plano~; ponhamos $X'=X\times_Y Y'$,
+$f'=f_{(Y')}:X'\to Y'$. Então, para todo $\mathcal O_X$-Módulo quase-coerente
+$\mathscr F$, o homomorfismo canônico
+\begin{equation}
+\tag{2.3.1.1}
+\label{IV.2.3.1.1-fr}
+  g^*(f_*(\mathscr F))\to
+  f'_*(\mathscr F\otimes_{\mathcal O_Y}\mathcal O_{Y'})
+\end{equation}
+é bijetivo.
+\end{lemma}
+
+É um caso particular de (\textbf{III}, \EGALink{III.1.4.15}{1.4.15}) (aperfeiçoado em (\EGALink{IV.1.7.21}{1.7.21})).
+
+
+%
+%
+\begin{proposition}[2.3.2]
+\label{IV.2.3.2-fr}
+Sejam $S$ um pré-esquema, $f:X\to Y$ um $S$-morfismo quase-compacto e
+quase-separado~; seja $Z$ o subpré-esquema de $Y$, imagem fechada de $X$ por
+$f$ \textup{((\textbf I, \EGALink{I.9.5.3}{9.5.3})} e \textup{(\EGALink{IV.1.7.8}{1.7.8}))}, e seja $j:Z\to Y$ a injeção canônica, de
+modo que $f=j\circ g$, onde $g:X\to Z$ é um morfismo
+(loc. cit.). Seja $h:S'\to S$ um morfismo plano, e ponhamos
+$f'=f_{(S')}:X_{(S')}\to Y_{(S')}$~; então
+$j'=j_{(S')}:Z_{(S')}\to Y_{(S')}$ identifica-se com a injeção canônica do
+subpré-esquema de $Y_{(S')}$, imagem fechada de $X_{(S')}$ por $f'$.
+\end{proposition}
+
+Como o morfismo $Y_{(S')}\to Y$ é plano (\EGALink{IV.2.1.4}{2.1.4}), pode-se limitar ao caso
+em que $S=Y$ (\textbf I, \EGALink{I.3.3.11}{3.3.11})~; se $f=(\psi,\theta)$, sabe-se que $Z$ é o
+subpré-esquema fechado de $S$ definido pelo Ideal (quase-coerente) $\mathscr J$
+de $\mathcal O_S$, núcleo do homomorfismo
+$\theta:\mathcal O_S\to f_*(\mathcal O_X)$ (\textbf I, \EGALink{I.9.5.2}{9.5.2}). Como $h$ é um
+morfismo plano, o Ideal quase-coerente $\mathscr J\mathcal O_{S'}$ de
+$\mathcal O_{S'}$ identifica-se com o núcleo de
+$h^*(\theta):\mathcal O_{S'}\to h^*(f_*(\mathcal O_X))$. Ora, se
+$f'=(\psi',\theta')$, verifica-se facilmente (por exemplo, reduzindo-se ao
+caso em que $Y$ e $Y'$ são afins e utilizando (\textbf I, \EGALink{I.2.2.4}{2.2.4})) que
+$\theta':\mathcal O_{S'}\to f'_*(\mathcal O_{X'})$ é o composto do
+homomorfismo canônico (\EGALink{IV.2.3.1.1}{2.3.1.1})
+$h^*(f_*(\mathcal O_X))\to f'_*(\mathcal O_{X'})$ com $h^*(\theta)$~; a
+conclusão decorre, portanto, de (\EGALink{IV.2.3.1}{2.3.1}) e de (\textbf I, \EGALink{I.9.5.2}{9.5.2}), já que $f'$ é
+quase-compacto e quase-separado (\EGALink{IV.1.1.2}{1.1.2} e \EGALink{IV.1.2.2}{1.2.2}).
+
+
+%
+%
+\begin{env}[2.3.3]
+\label{IV.2.3.3-fr}
+Diremos que um morfismo $f:X\to Y$ é \emph{quase-plano} se existe um
+$\mathcal O_X$-Módulo quase-coerente $\mathscr F$ \emph{de tipo finito} que
+seja \emph{$f$-plano} e cujo suporte seja \emph{igual a} $X$. Diremos que $f$ é
+\emph{quase-fielmente plano} se é \emph{quase-plano} e \emph{sobrejetivo}. Todo morfismo
+plano (resp. fielmente plano) é quase-plano (resp. quase-fielmente plano), pois
+então $\mathscr F=\mathcal O_X$ verifica as condições precedentes.
+\end{env}
+
+Resulta imediatamente de (\EGALink{IV.2.1.4}{2.1.4}) e de (\textbf I, \EGALink{I.9.1.13}{9.1.13}) que, se $f$ é quase-plano,
+então, para todo morfismo $Y'\to Y$, o morfismo
+$f_{(Y')}:X\times_Y Y'\to Y'$ é quase-plano. Do mesmo modo (levando em conta
+(\textbf I, \EGALink{I.3.5.2}{3.5.2})), se $f$ é quase-fielmente plano, o mesmo vale para
+$f_{(Y')}$.
+
+
+%
+%
+\begin{proposition}[2.3.4]
+\EGAReaderTarget{ega4.c04.prop.2-3-4}{IV.2.3.4-fr}
+Seja $f:X\to Y$ um morfismo quase-plano \textup{(\EGALink{IV.2.3.3}{2.3.3})}. Então $f$ possui as
+seguintes propriedades (que são equivalentes em virtude de \textup{(\EGALink{IV.1.10.4}{1.10.4})})~:
+\begin{enumerate}
+  \item[\textup{(i)}] Para todo $x\in X$ e toda generalização $y'$ de $y=f(x)$, existe
+  uma generalização $x'$ de $x$ tal que $f(x')=y'$.
+  \item[\textup{(ii)}] Para todo $x\in X$, a imagem por $f$ de
+  $\operatorname{Spec}(\mathcal O_{X,x})$ é
+  $\operatorname{Spec}(\mathcal O_{Y,y})$.
+\oldpage[IV-2]{15}
+  \item[\textup{(iii)}] Para todo subconjunto fechado irredutível $Y'$ de $Y$, toda
+  componente irredutível de $f^{-1}(Y')$ domina $Y'$.
+\end{enumerate}
+\end{proposition}
+
+Basta, por exemplo, provar (ii). Por hipótese, existe um
+$\mathcal O_X$-Módulo quase-coerente de tipo finito $\mathscr F$, que é
+$f$-plano e tal que $\operatorname{Supp}(\mathscr F)=X$. Para todo $x\in X$,
+$\mathscr F_x$ é então um $\mathcal O_x$-módulo de tipo finito, não nulo,
+e, além disso, $\mathscr F_x$ é um $\mathcal O_y$-módulo \emph{plano}, para o
+homomorfismo $\rho:\mathcal O_y\to\mathcal O_x$. Como este último é local e
+$\mathscr F_x\neq0$, o lema de Nakayama mostra que
+$\mathscr F_x\otimes_{\mathcal O_y}\boldsymbol{k}(y)\neq0$; portanto, $\mathscr F_x$ é um
+$\mathcal O_y$-módulo \emph{fielmente plano} $(\mathbf{0}_{\mathrm I},\EGALink{0.6.4.1}{6.4.1})$. Segue-se
+que, para todo ideal primo $\mathfrak q$ de $\mathcal O_y$, existe um ideal
+primo $\mathfrak p$ de $\mathcal O_x$ tal que
+$\mathfrak q=\rho^{-1}(\mathfrak p)$ $(\mathbf{0}_{\mathrm I},\EGALink{0.6.5.1}{6.5.1})$, o que prova
+(ii).
+
+
+%
+%
+\begin{corollary}[2.3.5]
+\label{IV.2.3.5-fr}
+Seja $f:X\to Y$ um morfismo que verifica as condições equivalentes \textup{(i), (ii),
+(iii)} de \textup{(\EGALink{IV.2.3.4}{2.3.4}) (em particular, um morfismo \emph{quase-plano} ou um morfismo
+\emph{aberto} (\EGALink{IV.1.10.4}{1.10.4}))}.
+\begin{enumerate}
+  \item[\textup{(i)}] Sejam $Z$, $Z'$ dois subconjuntos fechados irredutíveis de $Y$
+  tais que $Z\subset Z'$, e seja $T$ uma componente irredutível de
+  $f^{-1}(Z)$~; então existe uma componente irredutível $T'$ de $f^{-1}(Z')$
+  que contém $T$ (e domina $Z'$).
+  \item[\textup{(ii)}] Para toda componente irredutível $T$ de $X$,
+  $\overline{f(T)}$ é uma componente irredutível de $Y$.
+  \item[\textup{(iii)}] Suponhamos $Y$ irredutível e, se $y$ é seu ponto genérico,
+  suponhamos que $f^{-1}(y)$ seja irredutível. Então $X$ é irredutível.
+\end{enumerate}
+\end{corollary}
+
+(i) Basta aplicar (\EGALink{IV.2.3.4}{2.3.4}, (i)), tomando como $x$ o ponto genérico de $T$
+($y=f(x)$ sendo então o ponto genérico de $Z$) e como $y'$ o ponto genérico
+de $Z'$.
+
+(ii) É claro que $\overline{f(T)}=Z$ é irredutível e, em virtude de (i), $Z$
+não pode estar estritamente contido em um subconjunto fechado irredutível
+$Z'$ de $Y$.
+
+(iii) Em virtude de (ii), toda componente irredutível de $X$ domina $Y$,
+portanto encontra $f^{-1}(y)$~; a conclusão resulta então de
+$(\mathbf{0}_{\mathrm I},\EGALink{0.2.1.8}{2.1.8})$.
+
+
+%
+%
+\begin{proposition}[2.3.6]
+\label{IV.2.3.6-fr}
+Seja $Y$ um pré-esquema cujo conjunto de componentes irredutíveis é
+localmente finito \textup{(o que ocorre se o espaço subjacente a $Y$ é
+\emph{localmente noetheriano} (cf. \textbf{I}, \EGALink{I.6.1.9}{6.1.9}))}.
+\begin{enumerate}
+  \item[\textup{(i)}] Todo subconjunto fechado $W$ de $Y$ estável por
+  generalização $(\mathbf{0}_{\mathrm I},\EGALink{0.2.1.2}{2.1.2})$ é aberto. Em particular, toda
+  componente conexa de $Y$ é aberta.
+  \item[\textup{(ii)}] Seja $f:X\to Y$ um morfismo \emph{fechado} que verifica, além disso,
+  as condições equivalentes \textup{(i), (ii), (iii)} de \textup{(\EGALink{IV.2.3.4}{2.3.4}) (o que ocorrerá se
+  $f$ é \emph{quase-plano} ou \emph{aberto})}. Então a imagem por $f$ de toda componente
+  conexa $C$ de $X$ é uma componente conexa de $Y$.
+  \item[\textup{(iii)}] Seja $f:X\to Y$ um morfismo que verifica as condições
+  equivalentes \textup{(i), (ii), (iii)} de \textup{(\EGALink{IV.2.3.4}{2.3.4})} e tal ainda que, para todo
+  $y\in Y$, o conjunto $f^{-1}(y)$ seja finito \textup{(o que ocorrerá se $f$ é
+  \emph{quase-finito} ou \emph{radicial})}. Então o conjunto das componentes irredutíveis de
+  $X$ é localmente finito.
+\end{enumerate}
+\end{proposition}
+
+(i) Se $y\in W$, os pontos genéricos $\eta_i$ ($1\leq i\leq m$) das
+componentes irredutíveis $Y_i$ de $Y$ que contêm $y$ pertencem, por hipótese,
+a $W$; portanto, como $W$ é fechado, essas próprias componentes estão
+contidas em $W$~; como existe, por hipótese, uma vizinhança $U$ de $y$ tal que
+$U$ seja a reunião dos $U\cap Y_i$ $(\mathbf{0}_{\mathrm I},\EGALink{0.2.1.6}{2.1.6})$, tem-se
+$U\subset W$, logo $W$
+\oldpage[IV-2]{16}
+é aberto. Como, para todo $y\in Y$,
+$\overline{\{y\}}$ é conexo, uma componente conexa de $Y$ é estável por
+generalização; portanto, a segunda afirmação resulta imediatamente da
+primeira.
+
+(ii) Como $C$ é fechado em $X$, $f(C)$ é fechado em $Y$ por hipótese. Além
+disso, como $C$ é estável por generalização, a hipótese sobre $f$ implica que
+$f(C)$ é estável por generalização; portanto, em virtude de (i), $f(C)$ é
+aberto e fechado e, como é conexo, é uma componente conexa de $Y$.
+
+(iii) Seja $x\in X$~; por hipótese, existe uma vizinhança aberta $U$ de
+$y=f(x)$ que encontra apenas um número finito de componentes irredutíveis
+$Y_i$ de $Y$ ($1\leq i\leq n$)~; seja $y_i$ o ponto genérico de $Y_i$
+($1\leq i\leq n$). Para toda componente irredutível $Z$ de $X$ que encontra
+$f^{-1}(U)$, o ponto genérico $z$ de $Z$ está necessariamente em um dos
+conjuntos $f^{-1}(y_i)$ (\EGALink{IV.2.3.4}{2.3.4}). Como cada um desses conjuntos é finito por
+hipótese, isso prova nossa afirmação.
+
+
+%
+%
+\begin{proposition}[2.3.7]
+\label{IV.2.3.7-fr}
+Sejam $f:X\to Y$ um morfismo, $g:Y'\to Y$ um morfismo quase-plano,
+$X'=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$.
+\begin{enumerate}
+  \item[\textup{(i)}] Se $f$ é quase-compacto e dominante, o mesmo vale para $f'$.
+  \item[\textup{(ii)}] Se toda componente irredutível de $X$ domina uma componente
+  irredutível de $Y$, então toda componente irredutível de $X'$ domina uma
+  componente irredutível de $Y'$.
+\end{enumerate}
+\end{proposition}
+
+Designemos por $g':X'\to X$ a projeção canônica, que é um morfismo quase-plano
+(\EGALink{IV.2.3.3}{2.3.3}).
+
+(i) Já se sabe (\EGALink{IV.1.1.2}{1.1.2}) que $f'$ é quase-compacto; além disso, se $y'$ é um
+ponto maximal (\EGALink{IV.1.1.4}{1.1.4}) de $Y'$, $y=g(y')$ é um ponto maximal de $Y$, como
+resulta de (\EGALink{IV.2.3.4}{2.3.4}, (iii)). Por hipótese (\EGALink{IV.1.1.5}{1.1.5}), existe $x\in X$ tal que
+$f(x)=y$~; portanto, por (\textbf I, \EGALink{I.3.4.7}{3.4.7}), existe $x'\in X'$ tal que
+$f'(x')=y'$.
+
+(ii) Seja $x'$ um ponto maximal de $X'$, e seja $x=g'(x')$; resulta de
+(\EGALink{IV.2.3.4}{2.3.4}, (ii)) que $x$ é um ponto maximal de $X$, e, por hipótese, $y=f(x)$ é
+um ponto maximal de $Y$. Ponhamos $y'=f'(x')$, de modo que $g(y')=y$; trata-se
+de mostrar que $y'$ é um ponto maximal de $Y'$. Em virtude de (\textbf I, \EGALink{I.5.1.7}{5.1.7}) e de
+(\EGALink{IV.2.3.3}{2.3.3}), pode-se restringir ao caso em que $X$ e $Y$ são
+\emph{reduzidos}; portanto, $\mathcal O_x$ e $\mathcal O_y$ são
+\emph{corpos}~; além disso, em virtude de (\textbf I, \EGALink{I.3.6.5}{3.6.5}), aplicado duas vezes, e
+de (\textbf I, \EGALink{I.2.4.4}{2.4.4}), pode-se restringir ao caso em que
+$Y=\operatorname{Spec}(\mathcal O_y)$ e
+$Y'=\operatorname{Spec}(\mathcal O_{y'})$. Então $f$ é um morfismo
+\emph{plano}, pois $\mathcal O_y$ é um corpo (\EGALink{IV.2.1.2}{2.1.2}), e o mesmo vale para
+$f'$ (\EGALink{IV.2.1.4}{2.1.4}); portanto, resulta de (\EGALink{IV.2.3.4}{2.3.4}, (ii)) que $y'=f'(x')$ é um ponto
+maximal de $Y'$.
+
+
+%
+%
+\begin{corollary}[2.3.8]
+\label{IV.2.3.8-fr}
+\emph{(Zariski).} Sejam $A$, $B$ dois anéis locais noetherianos,
+$\mathfrak m$, $\mathfrak n$ seus respectivos ideais maximais,
+$\varphi:A\to B$ um homomorfismo local. Supõem-se verificadas as hipóteses
+seguintes~:
+\begin{enumerate}
+  \item[$1^\circ$] $B$ é uma $A$-álgebra essencialmente de tipo finito
+  \textup{(\EGALink{IV.1.3.8}{1.3.8})}.
+  \item[$2^\circ$] O completamento $\widehat A$ de $A$ para a topologia
+  $\mathfrak m$-ádica é íntegro.
+  \item[$3^\circ$] $\varphi$ é injetivo.
+\end{enumerate}
+Então a topologia $\mathfrak m$-ádica de $A$ é induzida pela topologia
+$\mathfrak n$-ádica de $B$.
+\end{corollary}
+
+Ponhamos $B'=B\otimes_A\widehat A$~; em virtude de $1^\circ$, $B'$ é da forma
+$S^{-1}(C\otimes_A\widehat A)$, onde $C$ é uma $A$-álgebra de tipo finito e
+$S$ é um subconjunto multiplicativo de $C$; logo, $B'$ é um anel \emph{noetheriano}.
+Como $A$ se identifica com um subanel de $\widehat A$
+$(\mathbf{0}_{\mathrm I},\EGALink{0.7.3.5}{7.3.5})$, $A$ é íntegro por $2^\circ$. A
+hipótese $3^\circ$ implica então que existe um ideal primo $\mathfrak q$ de $B$
+cuja contração em $A$ é o ideal 0 $(\mathbf{0}_{\mathrm I},\EGALink{0.1.5.8}{1.5.8})$; por conseguinte, o
+homomorfismo local $A\to B/\mathfrak q$ é injetivo. Portanto, basta provar a
+conclusão de (\EGALink{IV.2.3.8}{2.3.8}) supondo ainda que $B$ seja um anel local
+\emph{íntegro}. Apliquemos (\EGALink{IV.2.3.7}{2.3.7}, (ii)) a
+$Y=\operatorname{Spec}(A)$, $X=\operatorname{Spec}(B)$,
+$Y'=\operatorname{Spec}(\widehat A)$ e $X'=\operatorname{Spec}(B')$~; como o
+morfismo $Y'\to Y$ é plano e $X$
+\oldpage[IV-2]{17}
+(que é íntegro) domina o esquema íntegro
+$Y$, toda componente irredutível de $X'$ domina o esquema (íntegro por hipótese) $Y'$. Se $y$, $x$, $y'$ são os pontos fechados de $Y$, $X$ e $Y'$,
+respectivamente, existe um ponto $x'\in X'$ (aliás, único) acima de $x$ e de
+$y'$ (\textbf I, \EGALink{I.3.4.9}{3.4.9}), e $\operatorname{Spec}(\mathcal O_{x'})$ domina, portanto,
+$\operatorname{Spec}(\mathcal O_{y'})$~; tem-se, por conseguinte, um diagrama
+comutativo de homomorfismos \emph{locais} de anéis locais noetherianos
+\[
+\xymatrix{
+  B=\mathcal O_x \ar[r] & \mathcal O_{x'}\\
+  A=\mathcal O_y \ar[u]^{\varphi} \ar[r]_{u} &
+  \mathcal O_{y'}=\widehat A \ar[u]_{v}
+}
+\]
+tal que $u$ e $v$ sejam \emph{injetivos} (\textbf{I}, \EGALink{I.1.2.7}{1.2.7})~; identificando $A$ e $\widehat A$
+com subanéis de $\mathcal O_{x'}$, e designando por $\mathfrak r$ o ideal
+maximal de $\mathcal O_{x'}$, a interseção dos ideais
+$\mathfrak r^k\cap\widehat A$ é, portanto, nula $(\mathbf{0}_{\mathrm I},\EGALink{0.7.3.5}{7.3.5})$~;
+como $\widehat A$ é \emph{completo} e esses ideais são abertos em $\widehat A$, isso
+implica (Bourbaki, \emph{Alg. comm.}, cap.~III, \S~2,
+n\textsuperscript{o}~7, prop.~8) que a topologia de $\widehat A$ é \emph{induzida}
+pela topologia $\mathfrak r$-pré-ádica de $\mathcal O_{x'}$~; \emph{a
+fortiori}, o mesmo vale para a topologia de $A$ $(\mathbf{0}_{\mathrm I},\EGALink{0.7.3.5}{7.3.5})$.
+Além disso, tem-se $\mathfrak n^k\cap A\subset\mathfrak r^k\cap A$; portanto,
+a topologia $\mathfrak n$-pré-ádica de $B$ induz em $A$ uma topologia \emph{mais fina}
+que a topologia $\mathfrak m$-pré-ádica~; mas, como
+$\mathfrak m^k\subset\mathfrak n^k\cap A$, essas duas topologias são
+\emph{idênticas}. C.Q.D.
+
+
+%
+%
+\begin{remark}[2.3.9]
+\label{IV.2.3.9-fr}
+Veremos mais adiante (\EGALink{IV.7.8.3}{7.8.3}, (vii)) que, para os anéis locais noetherianos
+$A$ mais usuais em Geometria Algébrica, a hipótese de que $A$ seja íntegro e integralmente fechado implica que $\widehat A$ também seja
+íntegro e integralmente fechado. Por isso, em Geometria
+Algébrica sobre um corpo de base,
+enuncia-se geralmente (\EGALink{IV.2.3.8}{2.3.8}) sob a hipótese de que $A$ é
+\emph{íntegro e integralmente fechado}.
+\end{remark}
+ 
+
+%
+%
+\begin{theorem}[2.3.10]
+\label{IV.2.3.10-fr}
+Seja $f:X\to Y$ um morfismo quase-plano \textup{(\EGALink{IV.2.3.3}{2.3.3})}. Então, para todo subconjunto
+proconstrutível \textup{(\EGALink{IV.1.9.4}{1.9.4})} $Z$ de $Y$, tem-se
+$f^{-1}(\overline Z)=\overline{f^{-1}(Z)}$.
+\end{theorem}
+
+Como $f$ é contínuo, tem-se
+$\overline{f^{-1}(Z)}\subset f^{-1}(\overline Z)$, e basta provar que, para
+todo $x\in X$ tal que $f(x)\in\overline Z$, $x$ é aderente a
+$f^{-1}(Z)$~; é claro que a questão é local em $Y$, portanto pode-se supor
+$Y$ afim. Pela hipótese, existem um esquema afim $Y'$ e um morfismo
+$g:Y'\to Y$ tais que $g(Y')=Z$ (\EGALink{IV.1.9.5}{1.9.5}, (ix)). Seja $Y_1$ a imagem fechada de
+$Y'$ por $g$ (\textbf{I}, \EGALink{I.9.5.3}{9.5.3}), e seja $X_1$ o subpré-esquema fechado
+$f^{-1}(Y_1)$ de $X$~; se $f_1:X_1\to Y_1$ é a restrição de $f$ a $X_1$,
+sabe-se que $f_1$ é quase-plano (\EGALink{IV.2.3.3}{2.3.3})~; pode-se, por conseguinte, substituir
+$X$, $Y$ por $X_1$, $Y_1$, respectivamente, isto é, supor que $g$ é
+\emph{dominante}. Ponhamos então $X'=X\times_Y Y'$, e sejam $f'$ e $g'$ as
+projeções de $X'$ sobre $Y'$ e $X$, respectivamente, de modo que tem-se o
+diagrama comutativo
+\[
+\xymatrix{
+  X \ar[d]_f & X' \ar[l]_{g'} \ar[d]^{f'} \\
+  Y & Y' \ar[l]^g
+}
+\]
+Como $f$ é quase-plano, $g$ quase-compacto e dominante, resulta de (\EGALink{IV.2.3.7}{2.3.7})
+(onde os papéis de $f$ e $g$ são trocados) que $g'$ é um morfismo dominante,
+o que demonstra o teorema.
+ 
+
+%
+%
+\begin{corollary}[2.3.11]
+\label{IV.2.3.11-fr}
+Sejam $f$ um morfismo quase-plano e quase-compacto, $F$ um subconjunto fechado
+de $X$ tal que $F=f^{-1}(f(F))$~; então tem-se
+$F=f^{-1}(\overline{f(F)})$.
+\end{corollary}
+
+Sejam $Y'$ o subpré-esquema reduzido de $X$ que tem $F$ como espaço subjacente
+(\textbf I, \EGALink{I.5.2.1}{5.2.1}), e seja $j:Y'\to X$ a injeção canônica~; então $f\circ j$ é
+quase-compacto (\EGALink{IV.1.1.2}{1.1.2}),
+\oldpage[IV-2]{18}
+portanto, $Z=f(F)$ é proconstrutível em $Y$ (\EGALink{IV.1.9.5}{1.9.5}, (vii)), e o corolário
+resulta do fato de que $F$ é fechado.
+
+O resultado de (\EGALink{IV.2.3.11}{2.3.11}) também pode ser escrito sob a forma
+$F=f^{-1}(f(X)\cap\overline{f(F)})$; em outras palavras, os conjuntos fechados
+do subespaço $f(X)$ de $Y$ são os subconjuntos $Z\subset f(X)$ tais que
+$f^{-1}(Z)$ é fechado em $X$~; isso também significa que \emph{a topologia
+induzida por $Y$ sobre $f(X)$ é a topologia quociente daquela de $X$ pela
+relação de equivalência definida por $f$}. Em particular~:
+
+
+%
+%
+\begin{corollary}[2.3.12]
+\label{IV.2.3.12-fr}
+Seja $f:X\to Y$ um morfismo quase-fielmente plano \textup{(\EGALink{IV.2.3.3}{2.3.3})} e quase-compacto.
+Então a topologia de $Y$ é a topologia quociente daquela de $X$ pela relação
+de equivalência definida por $f$ \textup{(em outras palavras, para que $Z\subset Y$ seja
+\emph{aberto} (resp. \emph{fechado}) em $Y$, é necessário e suficiente que $f^{-1}(Z)$ seja
+\emph{aberto} (resp. \emph{fechado}) em $X$)}.
+\end{corollary}
+
+Com efeito, tem-se então $f(X)=Y$.
+
+
+%
+%
+\begin{corollary}[2.3.13]
+\label{IV.2.3.13-fr}
+Sejam $X$, $Y$ dois $S$-pré-esquemas, $f:X\to Y$ um $S$-morfismo fielmente
+plano e quase-compacto. Para que $Y$ seja separado sobre $S$, é necessário e
+suficiente que a imersão canônica
+$j:X\times_Y X\to X\times_S X$ \textup{(\textbf{I}, \EGALink{I.5.3.10}{5.3.10})} seja fechada.
+\end{corollary}
+
+Observemos para isso que se tem o diagrama comutativo (\textbf I, \EGALink{I.5.3.5}{5.3.5})
+\[
+\xymatrix{
+  X\times_Y X \ar[r]^j \ar[d]_{\pi} &
+  X\times_S X \ar[d]^{f\times_S f}\\
+  Y \ar[r]_{\Delta_Y} & Y\times_S Y
+}
+\]
+identificando $X\times_Y X$ com o produto dos $(Y\times_S Y)$-pré-esquemas $Y$ e
+$X\times_S X$. Como $f$ é sobrejetivo, o mesmo ocorre com $\pi$ e com
+$f\times_S f$, portanto, a diagonal $\Delta_Y(Y)$ tem como imagem inversa por
+$f\times_S f$ a imagem $j(X\times_Y X)$ (\textbf I, \EGALink{I.3.4.8}{3.4.8}). Como $f\times_S f$ é
+fielmente plano e quase-compacto (\EGALink{IV.1.1.2}{1.1.2} e \EGALink{IV.2.2.13}{2.2.13}), basta aplicar
+(\EGALink{IV.2.3.12}{2.3.12}) a esse morfismo.
+
+
+%
+%
+\begin{corollary}[2.3.14]
+\label{IV.2.3.14-fr}
+Seja $f:X\to Y$ um morfismo quase-fielmente plano e quase-compacto, e seja
+$Z$ um subconjunto de $Y$. Para que $Z$ seja um subconjunto localmente fechado
+proconstrutível de $Y$, é necessário e suficiente que $f^{-1}(Z)$ seja um
+subconjunto localmente fechado proconstrutível de $X$.
+\end{corollary}
+
+Já se sabe (\EGALink{IV.1.9.12}{1.9.12}) que, para que $Z$ seja um subconjunto proconstrutível de
+$Y$, é necessário e suficiente que $f^{-1}(Z)$ seja um subconjunto proconstrutível de
+$X$. A condição é evidentemente necessária. Para provar que é suficiente,
+consideremos o subpré-esquema fechado reduzido $Y_1$ de $Y$ que tem
+$\overline Z$ como espaço subjacente e seja $X_1$ sua imagem inversa por $f$,
+cujo espaço subjacente é
+$f^{-1}(\overline Z)=\overline{f^{-1}(Z)}$ em virtude de (\EGALink{IV.2.3.10}{2.3.10}). Como
+$f^{-1}(Z)$ é localmente fechado em $X$, ele é aberto em
+$\overline{f^{-1}(Z)}$, logo em $X_1$~; ora, o morfismo $f_1:X_1\to Y_1$
+deduzido de $f$ por restrição é quase-fielmente plano e quase-compacto
+(\EGALink{IV.1.1.2}{1.1.2} e \EGALink{IV.2.3.3}{2.3.3})~; deduz-se, portanto, de (\EGALink{IV.2.3.12}{2.3.12}) que $Z$ é aberto em
+$\overline Z$, o que mostra que $Z$ é localmente fechado em $Y$.
+
+
+%
+%
+\begin{remark}[2.3.15]
+\label{IV.2.3.15-fr}
+Não basta, em (\EGALink{IV.2.3.12}{2.3.12}), supor somente que $f$ é \emph{fielmente plano}. Por exemplo,
+tomemos para $Y$ uma curva algébrica reduzida irredutível
+\oldpage[IV-2]{19}
+(\textbf{II}, \EGALink{II.7.4.2}{7.4.2}), para $X$ o pré-esquema \emph{soma} dos esquemas
+$\operatorname{Spec}(\mathcal O_y)$, onde $y$ percorre $Y$ (\textbf I, \EGALink{I.3.1}{3.1}), para $f$ o
+morfismo canônico, que é fielmente plano (\textbf I, \EGALink{I.2.4.2}{2.4.2})~; se $\eta$ denota o
+ponto genérico de $Y$, $Z=\{\eta\}$ não é aberto em $Y$ (\textbf{II}, \EGALink{II.7.4.3}{7.4.3}),
+mas $f^{-1}(Z)=\operatorname{Spec}(\mathcal O_\eta)$, pois
+$\mathcal O_\eta$ é um corpo, e portanto $f^{-1}(Z)$ é aberto em $X$.
+\end{remark}
+
+
+%
+%
+\subsection{Morfismos universalmente abertos e morfismos planos.}\EGAAddedLabel{editorial.IV.2.4}
+
+\begin{env}[2.4.1]
+\label{IV.2.4.1-fr}
+Já definimos (\textbf{II}, \EGALink{II.5.4.9}{5.4.9}) a noção de morfismo
+\emph{universalmente fechado}~; da mesma maneira, estabelecem-se as definições
+seguintes~:
+\end{env}
+
+
+%
+%
+\begin{definition}[2.4.2]
+\label{IV.2.4.2-fr}
+Diz-se que um morfismo de pré-esquemas $f:X\to Y$ é universalmente
+aberto \textup{(resp.} universalmente bicontínuo, \textup{resp.} um
+homeomorfismo universal) se, para todo morfismo $g:Y'\to Y$, o
+morfismo $f_{(Y')}:X\times_Y Y'\to Y'$ é aberto \textup{(resp.} um homeomorfismo
+sobre sua imagem, \textup{resp.} um homeomorfismo sobre $Y'$).
+\end{definition}
+
+Veremos mais adiante (\EGALink{IV.14.3.2}{14.3.2}) que, quando $Y$ é localmente noetheriano, a
+definição de morfismo universalmente aberto dada aqui é equivalente à
+definição (\textbf{III}, \EGALink{III.4.3.9}{4.3.9}) para os morfismos de tipo finito~; o leitor poderá
+verificar que não utilizamos esta última definição antes do \S~14.
+
+
+%
+%
+\begin{proposition}[2.4.3]
+\EGAReaderTarget{ega4.c04.prop.2-4-3}{IV.2.4.3-fr}
+\begin{enumerate}
+\item[\textup{(i)}] Uma imersão \textup{(resp.} uma imersão aberta, \textup{resp.} uma imersão
+fechada) é universalmente bicontínua \textup{(resp.} universalmente aberta, \textup{resp.}
+universalmente fechada).
+\item[\textup{(ii)}] A composição de dois morfismos universalmente abertos \textup{(resp.}
+universalmente fechados, \textup{resp.} universalmente bicontínuos, \textup{resp.} dois
+homeomorfismos universais) também o é.
+\item[\textup{(iii)}] Se $f:X\to Y$ é um $S$-morfismo universalmente aberto \textup{(resp.}
+universalmente fechado, \textup{resp.} universalmente bicontínuo, \textup{resp.} um
+homeomorfismo universal), o mesmo vale para
+$f_{(S')}:X_{(S')}\to Y_{(S')}$ para toda mudança de base $S'\to S$.
+\item[\textup{(iv)}] Se $f:X\to X'$ e $g:Y\to Y'$ são dois $S$-morfismos
+universalmente abertos \textup{(resp.} universalmente fechados, \textup{resp.} universalmente
+bicontínuos, \textup{resp.} dois homeomorfismos universais), o mesmo vale para
+$f\times_S g:X\times_S Y\to X'\times_S Y'$.
+\item[\textup{(v)}] Sejam $f:X\to Y$ e $g:Y\to Z$ dois morfismos tais que $f$ seja
+sobrejetivo~; se $g\circ f$ é universalmente aberto \textup{(resp.} universalmente
+fechado, \textup{resp.} universalmente bicontínuo, \textup{resp.} um homeomorfismo universal), o
+mesmo vale para $g$.
+\item[\textup{(vi)}] Para que $f$ seja um morfismo universalmente aberto \textup{(resp.}
+universalmente fechado, \textup{resp.} universalmente bicontínuo, \textup{resp.} um
+homeomorfismo universal), é necessário e suficiente que $f_{\mathrm{red}}$ o
+seja.
+\item[\textup{(vii)}] Seja $(U_\alpha)$ uma cobertura aberta de $Y$. Para que
+$f:X\to Y$ seja universalmente aberto \textup{(resp.} universalmente fechado, \textup{resp.}
+universalmente bicontínuo, \textup{resp.} um homeomorfismo universal), é necessário e
+suficiente que, para todo $\alpha$, sua restrição
+$f^{-1}(U_\alpha)\to U_\alpha$ o seja.
+\end{enumerate}
+\end{proposition}
+
+
+%
+%
+A afirmação (i) resulta de (\textbf I, \EGALink{I.4.3.2}{4.3.2}). A afirmação (ii) resulta imediatamente
+das definições, e o mesmo vale para (iii), reduzindo-se ao caso em que $Y=S$,
+$Y'=S'$, o que se pode fazer graças a (\textbf I, \EGALink{I.3.3.11}{3.3.11})~; sabe-se que (iv) decorre de
+(ii) e (iii) (\textbf I, \EGALink{I.3.5.1}{3.5.1}). Para provar (v), observemos que, para todo morfismo
+$Z'\to Z$, $f_{(Z')}:X_{(Z')}\to Y_{(Z')}$ é sobrejetivo (\textbf I, \EGALink{I.3.5.2}{3.5.2})~; pode-se,
+portanto, limitar a provar que, se $g\circ f$ é aberto (resp. fechado, resp.
+um
+\oldpage[IV-2]{20}
+homeomorfismo sobre sua imagem, resp. um homeomorfismo bijetivo), o mesmo vale
+para $g$, e trata-se, portanto, de uma questão puramente topológica. No caso em
+que $g\circ f$ é aberto (resp. fechado), o fato de que $g$ é então aberto
+(resp. fechado) resulta de Bourbaki, \emph{Top. gén.}, cap.~I\textsuperscript{o},
+3\textsuperscript{a} ed., \S~5, n\textsuperscript{o}~1, prop.~1~; nos dois
+outros casos, pode-se limitar a supor que
+$g(f(X))=g(Y)=Z$, isto é, ao caso em que $g\circ f$ é um homeomorfismo de $X$
+sobre $Z$~; como $f$ é sobrejetivo, $g$ é necessariamente bijetivo e, como $g$
+é uma aplicação contínua aberta pelo que precede, $g$ é de fato um
+homeomorfismo de $Y$ sobre $Z$.
+
+
+%
+%
+Para provar (vi), observemos que dizer que um morfismo $g$ é aberto (resp.
+fechado, resp. um homeomorfismo sobre sua imagem, resp. um homeomorfismo
+bijetivo) equivale a dizer que $g_{\mathrm{red}}$ possui a mesma propriedade.
+Por outro lado (\textbf{I}, \EGALink{I.5.1.8}{5.1.8}), para todo morfismo $Y'\to Y$, tem-se
+$\bigl(X_{\mathrm{red}}\times_{Y_{\mathrm{red}}}Y_{\mathrm{red}}\bigr)_{\mathrm{red}}
+=(X\times_Y Y')_{\mathrm{red}}$,
+portanto, a observação precedente mostra que, se $f_{\mathrm{red}}$ é
+universalmente aberto (resp. universalmente fechado, resp. universalmente
+bicontínuo, resp. um homeomorfismo universal), o mesmo vale para $f$. A
+recíproca se prova da mesma maneira, observando aqui que, para todo morfismo
+$Y''\to Y_{\mathrm{red}}$, tem-se
+$\bigl(X_{\mathrm{red}}\times_{Y_{\mathrm{red}}}Y''\bigr)_{\mathrm{red}}
+=(X\times_Y Y'')_{\mathrm{red}}$
+(\textbf{I}, \EGALink{I.5.1.8}{5.1.8}).
+
+
+%
+%
+Finalmente, a necessidade de (vii) resulta imediatamente de (iii).
+Reciprocamente, suponhamos satisfeita a condição (vii), e seja
+$g:Y'\to Y$ um morfismo; então os $g^{-1}(U_\alpha)=U'_\alpha$ formam uma
+cobertura aberta de $Y'$ e, se se denotar por $f_\alpha$ a restrição
+$f^{-1}(U_\alpha)\to U_\alpha$ de $f$, e por $f'$ o morfismo $f_{(Y')}$, a
+restrição $f'^{-1}(U'_\alpha)\to U'_\alpha$ não é senão
+$(f_\alpha)_{(U'_\alpha)}$. Pode-se, portanto, limitar a provar que $f$
+é aberto (resp. fechado, resp. um homeomorfismo sobre sua imagem, resp. um
+homeomorfismo sobre $Y$), o que é imediato.
+
+
+%
+%
+\begin{proposition}[2.4.4]
+\label{IV.2.4.4-fr}
+Um morfismo universalmente bicontínuo $f:X\to Y$ é radicial (portanto
+separado \textup{(1.7.7.1)}).
+\end{proposition}
+
+Com efeito, $f$ é universalmente injetivo por hipótese (\textbf I, \EGALink{I.3.5.11}{3.5.11}).
+
+
+%
+%
+\begin{proposition}[2.4.5]
+\EGAReaderTarget{ega4.c04.prop.2-4-5}{IV.2.4.5-fr}
+\begin{enumerate}
+\item[\textup{(i)}] Um morfismo $f:X\to Y$ que é inteiro, sobrejetivo e radicial é um
+homeomorfismo universal.
+\item[\textup{(ii)}] Reciprocamente, suponhamos $Y$ localmente noetheriano. Então, se
+um morfismo de tipo finito $f:X\to Y$ é um homeomorfismo universal, ele é
+finito, sobrejetivo e radicial.
+\end{enumerate}
+\end{proposition}
+
+(i) Basta observar que as três propriedades de $f$ se conservam por mudança
+de base (\textbf{I}, \EGALink{I.3.5.2}{3.5.2}, \textbf{I}, \EGALink{I.3.5.7}{3.5.7} e \textbf{II}, \EGALink{II.6.1.5}{6.1.5}) e, como um morfismo inteiro é fechado
+(\textbf{II}, \EGALink{II.6.1.10}{6.1.10}), é claro que $f$ é um homeomorfismo de $X$ sobre $Y$.
+
+(ii) Como $f$ é de tipo finito e universalmente fechado por hipótese, e é
+separado por (\EGALink{IV.2.4.4}{2.4.4}), ele é próprio (\textbf{II}, \EGALink{II.5.4.1}{5.4.1}), e, para todo $y\in Y$,
+$f^{-1}(y)$ reduz-se a um único elemento; portanto (\textbf{III}, \EGALink{III.4.4.2}{4.4.2}) $f$ é finito;
+é claro que $f$ é sobrejetivo, e ele é radicial, pois é universalmente
+injetivo (\textbf{I}, \EGALink{I.3.5.11}{3.5.11}).
+
+
+%
+%
+\begin{theorem}[2.4.6]
+\label{IV.2.4.6-fr}
+Seja $f:X\to Y$ um morfismo quase-plano \textup{(\EGALink{IV.2.3.3}{2.3.3})} e localmente de apresentação
+finita. Então $f$ é universalmente aberto. Em particular, um morfismo plano
+localmente de apresentação finita é universalmente aberto.
+\end{theorem}
+
+Sabe-se que, para toda mudança de base $Y'\to Y$, $f_{(Y')}$ é quase-plano
+(\EGALink{IV.2.3.3}{2.3.3}) e localmente de apresentação finita (\EGALink{IV.1.4.3}{1.4.3}, (iii)). Basta, portanto,
+provar que $f$ é um
+\oldpage[IV-2]{21}
+morfismo \emph{aberto}. Mas isso resulta do critério (\EGALink{IV.1.10.4}{1.10.4}) para os morfismos
+localmente de apresentação finita, pois as condições \emph{b)}, \emph{b$'$)} e
+\emph{c)} de (\EGALink{IV.1.10.4}{1.10.4}) não são senão as condições (i), (ii), (iii) de (\EGALink{IV.2.3.4}{2.3.4}).
+
+
+%
+%
+\begin{corollary}[2.4.7]
+\label{IV.2.4.7-fr}
+Para todo pré-esquema $Y$, o morfismo estrutural $\mathbf V_Y^n\to Y$ \textup{(onde}
+$\mathbf V_Y^n
+=Y\otimes_{\mathbf Z}\operatorname{Spec}
+  \bigl(\mathbf Z[T_1,\ldots,T_n]\bigr)$,
+\textup{também denotado por $Y[T_1,\ldots,T_n]$)} é universalmente aberto.
+\end{corollary}
+
+Com efeito, para $Y=\operatorname{Spec}(A)$,
+$Y[T_1,\ldots,T_n]=\operatorname{Spec}(A[T_1,\ldots,T_n])$, e
+$A[T_1,\ldots,T_n]$ é uma $A$-álgebra livre de apresentação finita.
+
+
+%
+%
+\begin{remarks}[2.4.8]
+\label{IV.2.4.8-fr}
+\begin{enumerate}
+\item[(i)] Note-se que um morfismo $f:X\to Y$ fielmente plano e
+quase-compacto \emph{não é necessariamente aberto}, mesmo quando $X$ e $Y$
+são noetherianos. Tomemos, por exemplo, para $Y$ uma curva algébrica reduzida
+irredutível (\textbf{II}, \EGALink{II.7.4}{7.4}), de ponto genérico $y$, e seja $X$ o pré-esquema soma $Y\amalg\operatorname{Spec}(\boldsymbol{k}(y))$, sendo $f$ o morfismo canônico;
+é claro que $f$ é plano e sobrejetivo, portanto fielmente plano, e
+quase-compacto, mas a imagem por $f$ da parte aberta
+$\operatorname{Spec}(\boldsymbol{k}(y))$ de $X$ é o conjunto $\{y\}$, que não é aberto em
+$Y$ (\textbf{II}, \EGALink{II.7.4.3}{7.4.3}).
+\item[(ii)] Para todo pré-esquema $X$, o morfismo canônico
+$f:X_{\mathrm{red}}\to X$ é uma imersão fechada e um
+\emph{homeomorfismo universal} (\EGALink{IV.2.4.4}{2.4.4}, (vi)); mas, quando $X$ é localmente
+noetheriano, $f$ só é \emph{plano} se $X$ for reduzido, portanto
+$f=1_X$ (\EGALink{IV.2.2.17}{2.2.17}).
+\end{enumerate}
+\end{remarks}
+
+
+%
+%
+\begin{proposition}[2.4.9]
+\label{IV.2.4.9-fr}
+Seja $Y$ um pré-esquema \emph{discreto}. Então todo morfismo $f:X\to Y$ é
+universalmente aberto.
+\end{proposition}
+
+Como a questão é local sobre $Y$ (\EGALink{IV.2.4.3}{2.4.3}, (vii)), pode-se limitar ao caso em
+que o espaço subjacente de $Y$ se reduz a um ponto~; substituindo $f$ por
+$f_{\mathrm{red}}$ (\EGALink{IV.2.4.3}{2.4.3}, (vi)), pode-se, além disso, supor que $Y$ é o
+espectro de um \emph{corpo} $k$~; por outro lado, para toda mudança de base
+$Y'\to Y$, os abertos de $X'=X\times_Y Y'$ que são imagens inversas dos
+abertos afins de $X$ recobrem $X'$, de modo que se pode supor que
+$X=\operatorname{Spec}(B)$ é afim, sendo $B$ uma \emph{$k$-álgebra}. Trata-se,
+portanto, de provar que, para toda $k$-álgebra $A'$, se se puser
+$B'=B\otimes_k A'$, a imagem por
+$f':\operatorname{Spec}(B')\to\operatorname{Spec}(A')$ de todo aberto da
+forma $U=D(t)$ ($t\in B'$) é aberta em $\operatorname{Spec}(A')$. Ora, $B$ é
+o limite indutivo da família filtrante crescente $(B_\alpha)$ de suas
+sub-$k$-álgebras \emph{de tipo finito}; portanto (como o funtor $\varinjlim$
+comuta com o produto tensorial), $B'$ é o limite indutivo das $A'$-álgebras
+$B_\alpha\otimes_k A'=B'_\alpha$~; existe $\alpha$ tal que $t$ seja a
+imagem em $B'$ de um elemento $t_\alpha\in B'_\alpha$, de modo que $D(t)$ é
+a imagem inversa, pelo morfismo canônico
+$u_\alpha:\operatorname{Spec}(B')\to\operatorname{Spec}(B'_\alpha)$, do
+aberto $U_\alpha=D(t_\alpha)$ (\textbf I, \EGALink{I.1.2.2.2}{1.2.2.2}). Mas, como $k$ é um corpo,
+$B_\alpha$ é uma $k$-álgebra de apresentação finita e um $k$-módulo plano,
+de modo que $B'_\alpha$ é uma $A'$-álgebra de apresentação finita e um
+$A'$-módulo plano~; conclui-se, portanto, de (\EGALink{IV.2.4.6}{2.4.6}) que a imagem de $U_\alpha$
+por $f'_\alpha:\operatorname{Spec}(B'_\alpha)\to\operatorname{Spec}(A')$
+é \emph{aberta} em $\operatorname{Spec}(A')$. Resta, portanto, verificar que
+$f'(U)=f'_\alpha(U_\alpha)$~; é claro que
+$f'(U)\subset f'_\alpha(U_\alpha)$, e resta apenas verificar que, para todo
+ponto $y'\in f'_\alpha(U_\alpha)$, a interseção
+$V=U\cap f'^{-1}(y')$ não é vazia. Ora, tem-se
+$V=u_\alpha^{-1}(V_\alpha)$, onde
+$V_\alpha=U_\alpha\cap f_\alpha'^{-1}(y')$~; em outras palavras,
+$V_\alpha$ é um aberto não vazio (pela definição de $y'$) do pré-esquema
+$\operatorname{Spec}(B'_\alpha\otimes_{A'}\boldsymbol{k}(y'))
+=\operatorname{Spec}(B_\alpha\otimes_k \boldsymbol{k}(y'))$
+e $V$ é sua imagem inversa pelo morfismo
+$v:\operatorname{Spec}(B\otimes_k \boldsymbol{k}(y'))
+\longrightarrow\operatorname{Spec}(B_\alpha\otimes_k \boldsymbol{k}(y'))$.
+Como $B_\alpha$ é uma subálgebra de $B$ e $k$ é um corpo, o homomorfismo
+$B_\alpha\otimes_k \boldsymbol{k}(y')\to B\otimes_k \boldsymbol{k}(y')$
+\oldpage[IV-2]{22}
+é \emph{injetivo} por planicidade; portanto, o morfismo $v$ é \emph{dominante}
+(\textbf I, \EGALink{I.1.2.7}{1.2.7}), o que conclui a demonstração.
+
+
+%
+%
+\begin{corollary}[2.4.10]
+\label{IV.2.4.10-fr}
+Sejam $k$ um corpo e $X$, $Y$ pré-esquemas sobre $k$; então o morfismo de
+projeção $X\times_k Y\to X$ é universalmente aberto. Em particular, para
+toda extensão $K$ de $k$, o morfismo de projeção $X_{(K)}\to X$ é
+universalmente aberto.
+\end{corollary}
+
+Basta aplicar (\EGALink{IV.2.4.9}{2.4.9}) ao morfismo estrutural
+$Y\to\operatorname{Spec}(k)$.
+
+
+%
+%
+\begin{remark}[2.4.11]
+\label{IV.2.4.11-fr}
+Se $f:X\to Y$ é um morfismo \emph{aberto}, sabe-se que, para \emph{todo} subconjunto
+$E$ de $Y$, tem-se
+$f^{-1}(\overline E)=\overline{f^{-1}(E)}$
+(Bourbaki, \emph{Top. gén.}, cap.~I, 3\textsuperscript{a} ed., \S~5,
+n\textsuperscript{o}~4, prop.~7). Esta observação aplica-se, por exemplo,
+quando $f$ é um morfismo \emph{plano localmente de apresentação finita}
+(\EGALink{IV.2.4.6}{2.4.6}), ou um morfismo de projeção $X\times_k Y\to X$ em que $X$, $Y$ são
+pré-esquemas sobre um corpo $k$ (\EGALink{IV.2.4.10}{2.4.10}), e então generaliza (\EGALink{IV.2.3.10}{2.3.10}).
+\end{remark}
+
+
+%
+%
+\subsection{Permanência das propriedades dos Módulos por descida fielmente plana.}\EGAAddedLabel{editorial.IV.2.5}
+
+\begin{proposition}[2.5.1]
+\label{IV.2.5.1-fr}
+Sejam $f:X\to Y$ um morfismo, $\mathscr F$ um $\mathcal O_X$-Módulo
+quase-coerente, $g:Y'\to Y$ um morfismo fielmente plano,
+$X'=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$,
+$\mathscr F'=\mathscr F\otimes_{\mathcal O_Y}\mathcal O_{Y'}$. Para que
+$\mathscr F$ seja plano \textup{(resp.} fielmente plano) relativamente a $f$, é
+necessário e suficiente que $\mathscr F'$ seja plano \textup{(resp.} fielmente plano)
+relativamente a $f'$.
+\end{proposition}
+
+Basta aplicar (\EGALink{IV.2.2.10}{2.2.10}), substituindo $X$, $Y'$, $Z$, $\mathscr F$ e
+$\mathscr G'$ por $Y'$, $X$, $Y$, $\mathcal O_{Y'}$ e $\mathscr F$,
+respectivamente~; conclui-se que, para que $\mathscr F$ seja plano (resp.
+fielmente plano) relativamente a $f$, é necessário e suficiente que
+$\mathscr F'$ seja plano (resp. fielmente plano) relativamente a $g\circ f'$.
+Mas, se $g':X'\to X$ é a projeção canônica, $g'$ é fielmente plano (\EGALink{IV.2.2.13}{2.2.13})
+e tem-se $g\circ f'=f\circ g'$~; portanto, para que $\mathscr F'$ seja plano
+(resp. fielmente plano) relativamente a $f\circ g'$, é necessário e
+suficiente que $\mathscr F$ o seja relativamente a $f$ (\EGALink{IV.2.2.11}{2.2.11}, (iii)).
+
+
+%
+%
+\begin{proposition}[2.5.2]
+\EGAReaderTarget{ega4.c04.prop.2-5-2}{IV.2.5.2-fr}
+Sejam $f:X'\to X$ um morfismo fielmente plano e quase-compacto,
+$\mathscr F$ um $\mathcal O_X$-Módulo quase-coerente,
+$\mathscr F'=f^*(\mathscr F)$. Consideremos, para um Módulo quase-coerente, a
+propriedade de ser~:
+\begin{enumerate}
+\item[\textup{(i)}] de tipo finito~;
+\item[\textup{(ii)}] de apresentação finita~;
+\item[\textup{(iii)}] localmente livre de tipo finito~;
+\item[\textup{(iv)}] localmente livre de posto $n$.
+\end{enumerate}
+Então, se $\boldsymbol{P}$ designa uma das propriedades precedentes, para que
+$\mathscr F$ possua a propriedade $\boldsymbol{P}$, é necessário e suficiente que
+$\mathscr F'$ a possua.
+\end{proposition}
+
+Para que um $\mathcal O_X$-Módulo quase-coerente seja localmente livre de tipo
+finito, é necessário e suficiente que ele seja plano sobre $X$ e de
+apresentação finita (Bourbaki, \emph{Alg. comm.}, cap.~\textbf{II}, \S~5,
+n\textsuperscript{o}~2, cor.~2 do teor.~1, levando em conta (\EGALink{IV.2.1.2}{2.1.2}))~; como
+$\mathscr F$ é plano sobre $X$ se e somente se $\mathscr F'$ é plano sobre
+$X'$ em virtude de (\EGALink{IV.2.5.1}{2.5.1}) (aplicado tomando $f$ como a identidade), vê-se que,
+para provar a proposição no caso (iii), basta tê-la provado nos casos (i) e
+(ii)~; o mesmo ocorre para provar (iv), pois
+$f^*(\mathcal O_Y^n)=\mathcal O_X^n$, logo, se $\mathscr F$ e
+$\mathscr F'$ são localmente livres de tipo finito e $x=f(x')$, o posto de
+$\mathscr F$ em $x$ é igual ao de $\mathscr F'$ em $x'$, e nossa afirmação
+resulta do fato de $f$ ser sobrejetivo. Para tratar os casos (i) e (ii),
+\oldpage[IV-2]{23}
+notemos que a questão é local sobre $X$, e pode-se, portanto, supor $X$ afim~;
+sabe-se então por (\EGALink{IV.2.2.12}{2.2.12}) que existe um esquema \emph{afim} $X''$ e um morfismo
+fielmente plano $g:X''\to X'$ que seja um isomorfismo local~; por conseguinte,
+é equivalente dizer que $f^*(\mathscr F)$ possui a propriedade $\boldsymbol{P}$, ou que
+$g^*(f^*(\mathscr F))$ a possui. Fica-se assim reduzido ao caso em que
+$X=\operatorname{Spec}(A)$, $X'=\operatorname{Spec}(A')$~; levando em conta
+(\EGALink{IV.2.2.3}{2.2.3}) e (\textbf{II}, \EGALink{II.6.1.4.1}{6.1.4.1}), basta, portanto, provar o
+
+\begin{lemma}[2.5.3]
+\label{IV.2.5.3-fr}
+Sejam $A$ um anel, $A'$ uma $A$-álgebra fielmente plana, $M$ um
+$A$-módulo, $M'=M\otimes_A A'$. Para que $M$ seja de tipo finito \textup{(resp.} de
+apresentação finita), é necessário e suficiente que $M'$ o seja.
+\end{lemma}
+
+Para a demonstração, ver Bourbaki, \emph{Alg. comm.},
+cap.~I\textsuperscript{o}, \S~3, n\textsuperscript{o}~6, prop.~11.
+
+%
+%
+\begin{remark}[2.5.4]
+\label{IV.2.5.4-fr}
+As afirmações de (\EGALink{IV.2.5.2}{2.5.2}) para as propriedades (i) e (ii) continuam válidas se
+se supõe apenas $f$ \emph{quase-fielmente plano} (\EGALink{IV.2.3.3}{2.3.3}) e quase-compacto. Com
+efeito, fica-se reduzido (Bourbaki, \emph{loc. cit.}) a provar o
+\end{remark}
+
+\begin{lemma}[2.5.4.1]
+\label{IV.2.5.4.1-fr}
+Seja $\rho:A\to A'$ um homomorfismo de anéis, tal que o morfismo
+correspondente $f:\operatorname{Spec}(A')\to\operatorname{Spec}(A)$ seja
+sobrejetivo~; suponhamos que exista um $A'$-módulo $N'$ de tipo finito, que
+seja $A$-plano e tenha por suporte $\operatorname{Spec}(A')$. Então, se
+$u:P\to Q$ é um homomorfismo de $A$-módulos tal que
+$u\otimes 1:P\otimes_A A'\longrightarrow Q\otimes_A A'$
+seja sobrejetivo, $u$ é sobrejetivo.
+\end{lemma}
+
+Com efeito, deduz-se primeiro que o homomorfismo
+$u\otimes 1_{N'}:(P\otimes_A A')\otimes_{A'}N'
+\longrightarrow(Q\otimes_A A')\otimes_{A'}N'$
+é sobrejetivo. Seja $\mathfrak q$ um ideal primo de $A'$, e seja
+$\mathfrak p=\rho^{-1}(\mathfrak q)$~; o homomorfismo
+$(P\otimes_A N')_{\mathfrak q}\to(Q\otimes_A N')_{\mathfrak q}$
+correspondente é sobrejetivo, e escreve-se
+$u_{\mathfrak p}\otimes 1:
+P_{\mathfrak p}\otimes_{A_{\mathfrak p}}N'_{\mathfrak q}
+\longrightarrow
+Q_{\mathfrak p}\otimes_{A_{\mathfrak p}}N'_{\mathfrak q}$
+$(\mathbf{0}_{\mathrm I},\EGALink{0.1.5.4}{1.5.4})$.
+Por hipótese, tem-se $N'_{\mathfrak q}\ne0$ e $N'_{\mathfrak q}$ é um
+$A_{\mathfrak p}$-módulo plano $(\mathbf{0}_{\mathrm I},\EGALink{0.6.3.1}{6.3.1})$~; em virtude do lema de
+Nakayama, tem-se
+$\mathfrak qN'_{\mathfrak q}\ne N'_{\mathfrak q}$, e \emph{a fortiori}
+$\mathfrak pN'_{\mathfrak q}\ne N'_{\mathfrak q}$, portanto
+$N'_{\mathfrak q}$ é um $A_{\mathfrak p}$-módulo fielmente plano
+$(\mathbf{0}_{\mathrm I},\EGALink{0.6.4.1}{6.4.1})$. Daí resulta que $u_{\mathfrak p}$ é sobrejetivo
+$(\mathbf{0}_{\mathrm I},\EGALink{0.6.4.1}{6.4.1})$, e, como isto ocorre para todo
+$\mathfrak p\in\operatorname{Spec}(A)$, uma vez que $f$ é sobrejetivo,
+conclui-se finalmente que $u$ é sobrejetivo (Bourbaki, \emph{Alg. comm.},
+cap.~II, \S~3, n\textsuperscript{o}~3, teor.~1).
+
+
+%
+%
+\begin{proposition}[2.5.5]
+\label{IV.2.5.5-fr}
+Sejam $f:X\to Y$ um morfismo, $\mathscr F$ um $\mathcal O_X$-Módulo
+quase-coerente de tipo finito e $f$-plano, $\mathscr E$ um
+$\mathcal O_Y$-Módulo quase-coerente de tipo finito~; para todo $y\in Y$,
+põe-se $\mathscr F_y=\mathscr F\otimes_{\mathcal O_Y}\boldsymbol{k}(y)$. Para que um
+ponto $x\in X$ seja ponto maximal de
+$\operatorname{Supp}(\mathscr E\otimes_Y\mathscr F)$, é necessário e
+suficiente que $y=f(x)$ seja ponto maximal de
+$\operatorname{Supp}(\mathscr E)$, e que $x$ seja ponto maximal de
+$\operatorname{Supp}(\mathscr F_y)$ em $f^{-1}(y)$. Se assim for, tem-se
+\end{proposition}
+
+\begin{env}[2.5.5.1]
+\label{IV.2.5.5.1-fr}
+\[
+\operatorname{long}\bigl((\mathscr E\otimes_Y\mathscr F)_x\bigr)
+=\operatorname{long}(\mathscr E_y).
+ \operatorname{long}\bigl((\mathscr F_y)_x\bigr)
+\]
+\end{env}
+
+É claro que
+$f(\operatorname{Supp}(\mathscr E\otimes_Y\mathscr F))
+\subset\operatorname{Supp}(\mathscr E)$ $(\mathbf{0}_{\mathrm I},\EGALink{0.5.2.2}{5.2.2})$~; a imagem
+por $f$ de toda componente irredutível de
+$\operatorname{Supp}(\mathscr E\otimes_Y\mathscr F)$ está, portanto, contida
+em uma componente irredutível de $\operatorname{Supp}(\mathscr E)$. Pode-se
+limitar ao caso em que $\operatorname{Supp}(\mathscr F)=X$. Com efeito
+(\textbf{Err}\textsubscript{III}, 30), como $\mathscr F$ é de tipo
+finito, existe um subpré-esquema fechado $X'$ de $X$ cujo espaço subjacente é
+$\operatorname{Supp}(\mathscr F)$ e um $\mathcal O_{X'}$-Módulo quase-coerente
+de tipo finito $\mathscr G$ tais que, se $j:X'\to X$ é a injeção canônica,
+se tenha $\mathscr F=j_*(\mathscr G)$. Se se puser $f'=f\circ j$, é claro que
+$\mathscr G$ é $f'$-plano e que se tem
+$\operatorname{Supp}(\mathscr E\otimes_Y\mathscr F)
+=\operatorname{Supp}(\mathscr E\otimes_Y\mathscr G)$.
+
+Suponhamos, portanto, $\operatorname{Supp}(\mathscr F)=X$~; se $Z$ é uma
+componente irredutível de $\operatorname{Supp}(\mathscr E)$, tem-se
+$f^{-1}(Z)\subset\operatorname{Supp}(\mathscr E\otimes_Y\mathscr F)$
+(\textbf{I}, \EGALink{I.9.1.13}{9.1.13}),
+e resulta de (\EGALink{IV.2.3.4}{2.3.4}) que toda componente irredutível de $f^{-1}(Z)$ domina
+$Z$~; em outras palavras, se $x$ é ponto genérico de uma componente
+irredutível de $\operatorname{Supp}(\mathscr E\otimes_Y\mathscr F)$ contida
+em $f^{-1}(Z)$, $y=f(x)$ é o ponto genérico de $Z$~; além disso
+$(\mathbf{0}_{\mathrm I},\EGALink{0.2.1.8}{2.1.8})$, $x$ é ponto genérico de uma componente irredutível de
+$f^{-1}(y)=\operatorname{Supp}(\mathscr F_y)$ (\textbf I, \EGALink{I.9.1.13}{9.1.13}), e,
+reciprocamente, todo ponto genérico de uma dessas componentes é ponto genérico
+de uma componente irredutível de $f^{-1}(Z)$.
+
+\oldpage[IV-2]{24}
+Resta provar (\EGALink{IV.2.5.5.1}{2.5.5.1})~; tem-se
+$(\mathscr E\otimes_Y\mathscr F)_x
+=\mathscr E_y\otimes_{\mathcal O_y}\mathscr F_x$
+(\textbf{I}, \EGALink{I.9.1.12}{9.1.12})
+e $(\mathscr F_y)_x=\mathscr F_x/\mathfrak m_y\mathscr F_x$~; fica-se,
+portanto, reduzido a provar o
+
+\begin{lemma}[2.5.5.2]
+\label{IV.2.5.5.2-fr}
+Sejam $A$, $B$ dois anéis locais, $\rho:A\to B$ um homomorfismo local,
+$\mathfrak m$ o ideal maximal de $A$. Sejam $M$ um $A$-módulo, $N$ um
+$B$-módulo que é um $A$-módulo fielmente plano e tal que $N/\mathfrak mN$
+seja um $B$-módulo de comprimento finito~; então se tem
+\end{lemma}
+
+\begin{env}[2.5.5.3]
+\label{IV.2.5.5.3-fr}
+\[
+\operatorname{long}_B(M\otimes_A N)
+=\operatorname{long}_A(M).
+ \operatorname{long}_B(N/\mathfrak mN).
+\]
+\end{env}
+
+Se $M$ tem comprimento infinito, o mesmo vale para $M\otimes_A N$, pois,
+para toda sequência estritamente crescente de $n$ submódulos $M_i$ de $M$
+($1\leq i\leq n$), os $M_i\otimes_A N$ se identificam com sub-$B$-módulos
+dois a dois distintos de $M\otimes_A N$~; como $N\ne\mathfrak mN$, visto que
+$N$ é um $A$-módulo fielmente plano, a fórmula (\EGALink{IV.2.5.5.3}{2.5.5.3}) é verdadeira nesse
+caso. Suponhamos, portanto, $M$ de comprimento finito. Se $M=0$, os dois
+membros de (\EGALink{IV.2.5.5.3}{2.5.5.3}) são nulos, logo pode-se supor $M\ne0$. Os
+$\mathfrak m^kM$ são submódulos de $M$, portanto de comprimento finito, e, se
+$\mathfrak m^kM\ne0$, resulta do lema de Nakayama que
+$\mathfrak m^{k+1}M\ne\mathfrak m^kM$~; logo existe necessariamente um
+inteiro $r$ tal que $\mathfrak m^rM=0$. Os
+$\mathfrak m^kM\otimes_A N$ se identificam então com sub-$B$-módulos de
+$M\otimes_A N$,
+$(\mathfrak m^kM\otimes_A N)/(\mathfrak m^{k+1}M\otimes_A N)$
+sendo isomorfo a
+$(\mathfrak m^kM/\mathfrak m^{k+1}M)\otimes_A N$,
+portanto também a
+$(\mathfrak m^kM/\mathfrak m^{k+1}M)
+\otimes_{A/\mathfrak m}(N/\mathfrak mN)$
+$(0\leq k\leq r\setmin 1)$~;
+o comprimento deste último, considerado como $B$-módulo, é, portanto, o
+produto de $\operatorname{long}_B(N/\mathfrak mN)$ pelo posto do
+$(A/\mathfrak m)$-espaço vetorial
+$\mathfrak m^kM/\mathfrak m^{k+1}M$, e esse posto é também o comprimento do
+$A$-módulo $\mathfrak m^kM/\mathfrak m^{k+1}M$. Somando (para
+$0\leq k\leq r\setmin 1$), deduz-se imediatamente a fórmula (\EGALink{IV.2.5.5.3}{2.5.5.3}).
+
+\begin{remark}[2.5.5.4]
+\label{IV.2.5.5.4-fr}
+Note-se que, quando $N$ é um $A$-módulo \emph{de tipo finito}, dizer que $N$
+é um $A$-módulo fielmente plano equivale a dizer que $N\ne0$ e que $N$ é um
+$A$-módulo \emph{plano}~; com efeito, o lema de Nakayama mostra então que
+$\mathfrak mN\ne N$.
+\end{remark}
+
+
+%
+%
+\begin{lemma}[2.5.6]
+\label{IV.2.5.6-fr}
+Sejam $B$ um anel não necessariamente comutativo, $V$, $W$ dois
+$B$-módulos à esquerda isomorfos, $C$ o anel
+$\operatorname{End}_B(V)$, e seja
+$M=\operatorname{Hom}_B(V,W)$, munido de sua estrutura canônica de
+$C$-módulo à direita. Então $M$ é um $C$-módulo isomorfo a $C_d$~; além
+disso, para todo $u\in M$, as condições seguintes são equivalentes~:
+\begin{enumerate}
+\item[\emph{a)}] $\{u\}$ é uma base do $C$-módulo $M$.
+\item[\emph{b)}] $u$ é um isomorfismo de $V$ sobre $W$.
+\end{enumerate}
+\end{lemma}
+
+Se $u$ é um isomorfismo de $V$ sobre $W$, a aplicação
+$v\leadsto u\circ v$ de $C$ em $M$ é evidentemente uma bijeção, logo
+\emph{b)} implica \emph{a)}. Reciprocamente, suponhamos que $\{u\}$ seja uma
+base do $C$-módulo $M$. Por hipótese, existe um isomorfismo $u'$ de $V$ sobre
+$W$, e $\{u'\}$ é, por conseguinte, uma base de $M$~; existe, portanto, um
+elemento invertível $w$ de $C$ (isto é, um automorfismo de $V$) tal que
+$u=u'\circ w$, o que implica que $u$ é um isomorfismo de $V$ sobre $W$.
+
+\begin{corollary}[2.5.7]
+\label{IV.2.5.7-fr}
+Sendo as hipóteses sobre $B$, $V$ e $W$ as de \textup{(\EGALink{IV.2.5.6}{2.5.6})}, suponhamos, além disso,
+verificada uma das condições seguintes~:
+\begin{enumerate}
+\item[\textup{(i)}] $V$ e $W$ são $B$-módulos noetherianos~;
+\item[\textup{(ii)}] $V$ e $W$ são módulos de apresentação finita sobre um subanel
+comutativo de $B$.
+\end{enumerate}
+Então, as condições \emph{a)} e \emph{b)} de \textup{(\EGALink{IV.2.5.6}{2.5.6})} são também equivalentes
+às seguintes~:
+\begin{enumerate}
+\item[\emph{a}$'$)] $u$ é um gerador do $C$-módulo $M$.
+\item[\emph{b}$'$)] $u$ é um epimorfismo de $V$ sobre $W$.
+\end{enumerate}
+\end{corollary}
+
+Sabe-se, com efeito, que um epimorfismo de um $A$-módulo $E$ sobre si mesmo é
+\emph{bijetivo} nos dois casos seguintes~: $1^\circ$ $E$ é um $A$-módulo
+noetheriano (Bourbaki, \emph{Alg.}, cap.~VIII, \S~2,
+n\textsuperscript{o}~2, lema~3)~; $2^\circ$ $A$ é comutativo e $E$ é um
+$A$-módulo de apresentação finita (\EGALink{IV.8.9.3}{8.9.3})\footnote{O leitor poderá verificar
+que (\EGALink{IV.2.5.7}{2.5.7}) e (\EGALink{IV.2.5.8}{2.5.8}) não são utilizados antes do \S~9.}~; portanto,
+\emph{b)} e \emph{b}$'$) são equivalentes. Por outro lado, se $u$ gera $M$
+\oldpage[IV-2]{25}
+e se $\{u'\}$ é uma base de $M$, existe $v\in C$ tal que
+$u'=u\circ v$, o que prova que $u$ é sobrejetivo~; logo, \emph{a}$'$)
+implica \emph{b}$'$), e, como \emph{a)} implica evidentemente
+\emph{a}$'$), isto conclui a demonstração do corolário.
+
+
+%
+%
+\begin{proposition}[2.5.8]
+\label{IV.2.5.8-fr}
+Sejam $A$ um anel comutativo semilocal, $B$ uma $A$-álgebra (não
+necessariamente comutativa), $V$ e $W$ dois $B$-módulos. Seja $A'$ uma
+$A$-álgebra comutativa que é um $A$-módulo \textup{fielmente plano}~; põe-se
+$B'=B\otimes_A A'$, $V'=V\otimes_A A'$, $W'=W\otimes_A A'$, de modo que $B'$ é uma $A'$-álgebra, e $V'$ e $W'$ são $B'$-módulos.
+Supõe-se, além disso, verificada uma das condições seguintes~:
+\begin{enumerate}
+\item[\textup{(i)}] $A$ e $A'$ são noetherianos, e $V$ e $W$ são $A$-módulos de
+tipo finito.
+\item[\textup{(ii)}] $B$ é um $A$-módulo de tipo finito, e $V$ é um $B$-módulo
+projetivo de tipo finito e um $A$-módulo de apresentação finita.
+\end{enumerate}
+Então, se $V'$ e $W'$ são $B'$-módulos isomorfos, $V$ e $W$ são
+$B$-módulos isomorfos.
+\end{proposition}
+
+Observemos que, no caso (ii), como $W'$ é $A'$-isomorfo a $V'$, ele é um
+$A'$-módulo de tipo finito, de onde resulta que $W$ é um $A$-módulo de tipo
+finito (Bourbaki, \emph{Alg. comm.}, cap.~I\textsuperscript{o}, \S~3,
+n\textsuperscript{o}~6, prop.~11)~; portanto, em todos os casos, $V$ e $W$
+são $A$-módulos de tipo finito. Além disso~:
+
+\begin{env}[2.5.8.1]
+\label{IV.2.5.8.1-fr}
+\itshape Sob uma das hipóteses \textup{(i), (ii)}, $\operatorname{Hom}_B(V,W)$ é um
+$A$-módulo de tipo finito.
+\end{env}
+
+Isso é evidente no caso (i), pois $\operatorname{Hom}_A(V,W)$ é então um
+$A$-módulo de tipo finito, e $\operatorname{Hom}_B(V,W)$ é um sub-$A$-módulo
+de $\operatorname{Hom}_A(V,W)$. No caso (ii), $V$ é somando direto de um
+$B$-módulo livre $B_s^n$, logo $\operatorname{Hom}_B(V,W)$ é somando direto de
+$\operatorname{Hom}_B(B_s^n,W)=W^n$; como $W$ é um $A$-módulo de tipo finito,
+o mesmo vale para $\operatorname{Hom}_B(V,W)$.
+
+Ponhamos
+\[
+C=\operatorname{End}_B(V),\qquad M=\operatorname{Hom}_B(V,W)
+\]
+que são $A$-módulos de tipo finito nos casos (i) e (ii). Sabe-se que, sob
+uma das condições (i), (ii), o homomorfismo canônico
+
+\begin{env}[2.5.8.2]
+\label{IV.2.5.8.2-fr}
+\[
+\operatorname{Hom}_A(V,W)\otimes_A A'\longrightarrow
+\operatorname{Hom}_{A'}(V',W')
+\]
+\end{env}
+
+é \emph{bijetivo} (Bourbaki, \emph{Alg. comm.}, cap.~II, \S~2,
+n\textsuperscript{o}~10, prop.~11). Como $A'$ é um $A$-módulo plano,
+$\operatorname{Hom}_B(V,W)\otimes_A A'$ identifica-se canonicamente com um
+sub-$A'$-módulo de $\operatorname{Hom}_A(V,W)\otimes_A A'$. A imagem desse
+submódulo pelo homomorfismo (\EGALink{IV.2.5.8.2}{2.5.8.2}) está contida em
+$\operatorname{Hom}_{B'}(V',W')$, pois, se $u\in\operatorname{Hom}_B(V,W)$ e
+$a'\in A'$, a imagem de $u\otimes a'$ por (\EGALink{IV.2.5.8.2}{2.5.8.2}) é o homomorfismo
+$u':V'\to W'$ tal que $u'(x\otimes1)=u(x)\otimes a'$~; para todo $b\in B$,
+tem-se, portanto,
+$u'((b\otimes1)(x\otimes1))=u'(bx\otimes1)=u(bx)\otimes a'=bu(x)\otimes a'=(b\otimes1)(u(x)\otimes a')$,
+de onde resulta nossa afirmação. Posto isso~:
+
+\begin{env}[2.5.8.3]
+\label{IV.2.5.8.3-fr}
+\itshape Sob uma das hipóteses \textup{(i), (ii)}, o homomorfismo
+\end{env}
+
+\begin{env}[2.5.8.4]
+\label{IV.2.5.8.4-fr}
+\[
+\operatorname{Hom}_B(V,W)\otimes_A A'\longrightarrow
+\operatorname{Hom}_{B'}(V',W')
+\]
+\itshape é bijetivo.
+\end{env}
+
+Para todo $b\in B$, denotemos por $h(b)$ (resp. $h'(b)$) a homotetia
+$x\leadsto bx$ em $V$ (resp. $W$), que é um $A$-endomorfismo. Seja
+$(b_\alpha)_{\alpha\in I}$ um sistema de geradores da $A$-álgebra $B$~;
+a aplicação
+\[
+u\leadsto(h'(b_\alpha)\circ u\setmin u\circ h(b_\alpha))_{\alpha\in I}
+\]
+de $\operatorname{Hom}_A(V,W)$ em $(\operatorname{Hom}_A(V,W))^I$ é
+$A$-linear, e, por definição, seu \emph{núcleo} é precisamente
+$\operatorname{Hom}_B(V,W)$~; em outras palavras, tem-se uma sequência exata
+\[
+0\longrightarrow\operatorname{Hom}_B(V,W)
+\longrightarrow\operatorname{Hom}_A(V,W)
+\longrightarrow(\operatorname{Hom}_A(V,W))^I.
+\]
+
+O mesmo raciocínio se aplica substituindo $A$, $B$, $V$, $W$ por $A'$,
+$B'$, $V'$, $W'$~; além disso, tem-se um diagrama
+
+\begin{env}[2.5.8.5]
+\label{IV.2.5.8.5-fr}
+\[
+\xymatrix{
+0 \ar[r] & \operatorname{Hom}_B(V,W)\otimes_A A' \ar[r] \ar[d]_{r} &
+\operatorname{Hom}_A(V,W)\otimes_A A' \ar[r] \ar[d]_{s} &
+(\operatorname{Hom}_A(V,W))^I\otimes_A A' \ar[d]_{t}\\
+0 \ar[r] & \operatorname{Hom}_{B'}(V',W') \ar[r] &
+\operatorname{Hom}_{A'}(V',W') \ar[r] &
+(\operatorname{Hom}_{A'}(V',W'))^I
+}
+\]
+\end{env}
+
+onde $r$ é o homomorfismo (\EGALink{IV.2.5.8.4}{2.5.8.4}), $s$ é o homomorfismo (\EGALink{IV.2.5.8.2}{2.5.8.2}), e
+$t$ é o homomorfismo composto
+\[
+(\operatorname{Hom}_A(V,W))^I\otimes_A A'
+\xrightarrow{w}(\operatorname{Hom}_A(V,W)\otimes_A A')^I
+\xrightarrow{s^I}(\operatorname{Hom}_{A'}(V',W'))^I
+\]
+sendo $w$ o homomorfismo canônico (Bourbaki, \emph{Alg.}, cap.~II,
+3\textsuperscript{a} ed., \S~3, n\textsuperscript{o}~7). Verifica-se
+imediatamente que o diagrama (\EGALink{IV.2.5.8.5}{2.5.8.5}) é comutativo e, como $A'$ é um
+$A$-módulo plano, suas linhas são exatas. Por fim, viu-se
+
+\oldpage[IV-2]{26}
+que $s$ é um isomorfismo, e o mesmo vale para $s^I$~; no caso (ii), pode-se
+tomar $I$ \emph{finito}, e sabe-se então que $w$ é bijetivo (Bourbaki,
+\emph{loc. cit.}, prop.~7)~; no caso (i), observa-se que, se $B'$
+(resp. $B''$) é a imagem de $B$ por $h$ (resp. $h'$) em
+$\operatorname{End}_A(V)$ (resp. $\operatorname{End}_A(W)$), $B'$ e $B''$
+são $A$-módulos de tipo finito, de modo que ainda se pode tomar $I$ \emph{finito}.
+Assim, em todos os casos, $t$ é bijetivo, e conclui-se, portanto, que o mesmo
+vale para $r$.
+
+Resulta então de (\EGALink{IV.2.5.8.4}{2.5.8.4}) que, pondo
+\[
+C'=C\otimes_A A',\qquad M'=M\otimes_A A'
+\]
+obtêm-se bijeções canônicas
+
+\begin{env}[2.5.8.6]
+\label{IV.2.5.8.6-fr}
+\[
+C'\xrightarrow{\sim}\operatorname{End}_{B'}(V'),\qquad
+M'\xrightarrow{\sim}\operatorname{Hom}_{B'}(V',W')
+\]
+{\emergencystretch=2em
+das quais a primeira é um isomorfismo de $A'$-álgebras, e a segunda forma
+com a primeira um di-isomorfismo de $C'$-\emph{módulos} à direita.\par}
+\end{env}
+
+
+%
+%
+\begin{env}[2.5.8.7]
+\label{IV.2.5.8.7-fr}
+\emph{Redução ao caso em que $V=B_s$.} A hipótese de que $V'$ e $W'$ são
+$B'$-módulos isomorfos implica que $C'_d$ e $M'$ são $C'$-módulos à direita
+\emph{isomorfos} (\EGALink{IV.2.5.6}{2.5.6}). Mostremos que, para provar (\EGALink{IV.2.5.8}{2.5.8}), basta encontrar um
+elemento $u\in M$ que seja um \emph{gerador} de $M$ como $C$-módulo à direita. Com
+efeito, $u'=u\otimes1$ será um gerador de $M'$ como $C'$-módulo à direita~;
+ora, no caso (i), $V'$ e $W'$ são $A'$-módulos de tipo finito, portanto
+noetherianos, pois $A'$ é noetheriano~; no caso (ii), $V'$ e $W'$ são
+$A'$-módulos (isomorfos) de apresentação finita. Pode-se, portanto, aplicar
+(\EGALink{IV.2.5.7}{2.5.7}) a $A'$, $B'$, $V'$ e $W'$, concluindo-se que $u'$ é um
+$B'$-isomorfismo de $V'$ sobre $W'$. Mas, como $A'$ é fielmente plano sobre
+$A$, isso implica que $u$ é bijetivo $(\mathbf{0}_{\mathrm I},\EGALink{0.6.4.1}{6.4.1})$, isto é, a
+conclusão de (\EGALink{IV.2.5.8}{2.5.8}). Observando que, no caso (i), $C$ e $M$ são $A$-módulos
+de tipo finito, e que, no caso (ii), $C$ é (como se viu em (\EGALink{IV.2.5.8.1}{2.5.8.1})) somando
+direto de $V^n$, portanto um $A$-módulo projetivo de tipo finito, vê-se que
+se está reduzido (mudando as notações) a provar (\EGALink{IV.2.5.8}{2.5.8}) no caso particular
+em que $V=B_s$, e que basta provar a existência de um \emph{gerador} do $B$-módulo
+$W$. Note-se que, então, $B$ é um $A$-módulo \emph{de tipo finito}.
+\end{env}
+
+
+%
+%
+\begin{env}[2.5.8.8]
+\label{IV.2.5.8.8-fr}
+\emph{Redução ao caso em que $A$ e $A'$ são corpos, e $B$ é uma $A$-álgebra
+simples de centro $A$.} Seja $\mathfrak r$ o radical do anel
+semilocal $A$~; basta provar que $W/\mathfrak rW$ é um
+$(B/\mathfrak rB)$-módulo cíclico, pois, se existe um homomorfismo sobrejetivo
+$B_s/\mathfrak rB_s\to W/\mathfrak rW$, ele fornece, por composição, um
+homomorfismo $B_s\to B_s/\mathfrak rB_s\to W/\mathfrak rW$, o qual, por sua
+vez (como $B_s$ é um $B$-módulo livre), pode ser escrito
+$B_s\xrightarrow{f}W\to W/\mathfrak rW$, de modo que o homomorfismo
+sobrejetivo considerado é
+$f\otimes1:B_s\otimes_A(A/\mathfrak r)\longrightarrow W\otimes_A(A/\mathfrak r)$.
+Como $W$ é um $A$-módulo de tipo finito, o lema de Nakayama prova que $f$ é
+sobrejetivo (Bourbaki, \emph{Alg. comm.}, cap.~II, \S~3,
+n\textsuperscript{o}~2, cor.~1 da prop.~4). Se se puser $A_1=A/\mathfrak r$, $A'_1=A'\otimes_A A_1=A'/\mathfrak rA'$,
+$B_1=B/\mathfrak rB=B\otimes_A A_1$, $W_1=W/\mathfrak rW=W\otimes_A A_1$,
+as hipóteses (i) (resp. (ii)) continuam verificadas quando nelas se
+substituem $A$, $A'$, $B$, $V=B_s$, $W$ por $A_1$, $A'_1$, $B_1$,
+$V_1=(B_1)_s$, $W_1$, respectivamente~; além disso,
+$V'_1=V'\otimes_A A_1=V_1\otimes_{A_1}A'_1$ e
+$W'_1=W'\otimes_A A_1=W_1\otimes_{A_1}A'_1$ são isomorfos como
+$B'_1$-módulos (com $B'_1=B'\otimes_A A_1=B_1\otimes_{A_1}A'_1$), e $A'_1$
+é um $A_1$-módulo fielmente plano. Pode-se, portanto, supor, para demonstrar
+(\EGALink{IV.2.5.8}{2.5.8}), que $A$ é um \emph{produto finito de corpos} (comutativos). Como
+$B$ é um $A$-módulo de tipo finito, ele é um anel \emph{artiniano}~; seja
+$\mathfrak R$ seu radical. Basta agora provar que
+$W/\mathfrak RW$ é um $(B/\mathfrak R)$-módulo cíclico, pois vê-se, como
+acima, utilizando o lema de Nakayama, que isso implica que $W$ é um
+$B$-módulo cíclico~; por outro lado, $W'/\mathfrak RW'$ é, como
+$(B'/\mathfrak RB')$-módulo, isomorfo a $(B'/\mathfrak RB')_s$, e tem-se
+$B'/\mathfrak RB'=(B\otimes_A A')\otimes_B(B/\mathfrak R)
+=(B/\mathfrak R)\otimes_A A'$
+e, do mesmo modo,
+$W'/\mathfrak RW'=(W\otimes_A A')\otimes_B(B/\mathfrak R)
+=(W/\mathfrak RW)\otimes_A A'$.
+Pode-se, portanto, supor ainda que $\mathfrak R=0$, isto é, que $B$ é uma
+$A$-álgebra \emph{semissimples}.
+
+Observemos agora que, como $A$ é um produto finito de corpos $k_i$
+$(1\leq i\leq n)$, $A'$ decompõe-se como produto direto de $k_i$-álgebras
+$A'_i$ $(1\leq i\leq n)$, sendo cada $A'_i$ anulada pelos $k_j$ de índice
+$j\ne1$~; a hipótese de que $A'$ é um $A$-módulo fielmente plano implica que
+os $A'_i$ são $\ne0$~; existe, portanto, um quociente $A''_i$ de $A'_i$ que
+é um corpo, e $A''$, produto direto dos $A''_i$, é um $A$-módulo fielmente plano
+e um quociente de $A'$. Considerando então o anel
+$B''=B'\otimes_{A'}A''=B\otimes_A A''$,
+$W''=W'\otimes_{A'}A''=W\otimes_A A''$ é um $B''$-módulo isomorfo a
+$B''_s$~; pode-se, portanto, limitar-se a demonstrar (\EGALink{IV.2.5.8}{2.5.8}) substituindo
+$A'$ por $A''$, isto é, pode-se também supor que $A'$ é um \emph{produto
+finito de corpos}.
+
+Seja $Z$ o centro de $B$, que é um produto finito de corpos e um $A$-módulo
+de tipo finito~; observemos que $B$ e $W$ são $Z$-módulos de tipo finito,
+projetivos como todo $Z$-módulo~; além disso, tem-se
+$B'=B\otimes_Z Z'$ e $W'=W\otimes_Z Z'$, pondo
+$Z'=Z\otimes_A A'$, e $Z'$ é um $Z$-módulo fielmente plano. Pode-se,
+portanto, substituir $A$ por $Z$ na hipótese, ou seja, supor que $A$ é o
+\emph{centro} de $B$, sendo $B$ semissimples e $A'$ um produto finito de corpos. Se
+$k_i$ $(1\leq i\leq n)$ são os corpos componentes de $A$, $B$ decompõe-se
+como produto direto de anéis simples $B_i$, sendo $k_i$ o centro de $B_i$, e
+$W$ é soma direta de submódulos $W_i$ $(1\leq i\leq n)$, sendo $W_i$ anulado
+pelos $B_j$ de índice $j\ne i$~; além disso, o raciocínio acima mostra que se
+pode supor que $A'$ é um produto de corpos $k'_i$ $(1\leq i\leq n)$, sendo
+$k'_i$ uma extensão de $k_i$ e sendo anulado pelos $k_j$ de índice $j\ne i$.
+A hipótese de que $B'_s$ e $W'$ são $B'$-módulos isomorfos implica então
+que, para
+\oldpage[IV-2]{27}
+todo $i$, $(B_i\otimes_{k_i}k'_i)_s$ e
+$W_i\otimes_{k_i}k'_i$ são módulos isomorfos sobre
+$(B_i\otimes_{k_i}k'_i)$~; basta, portanto, provar (\EGALink{IV.2.5.8}{2.5.8}) quando $n=1$, isto
+é, no caso em que $A$ e $A'$ são \emph{corpos} e $B$ é uma álgebra \emph{simples} de
+\emph{centro} $A$.
+\end{env}
+
+
+%
+%
+\begin{env}[2.5.8.9]
+\label{IV.2.5.8.9-fr}
+\emph{Fim da demonstração.} Sabe-se então (Bourbaki, \emph{Alg.},
+cap.~VIII, \S~5, props.~6 e 8) que todo $B$-módulo é soma direta de
+módulos isomorfos a um ideal minimal de $B$, e dois $B$-módulos de posto
+finito sobre $A$ são, portanto, isomorfos se e somente se têm o \emph{mesmo posto}
+sobre $A$. Por hipótese, tem-se $[W':A']=[B'_s:A']$. Mas tem-se
+$[W':A']=[W:A]$ e $[B'_s:A']=[B_s:A]$~; logo, $[W:A]=[B_s:A]$, o que
+termina a demonstração.
+\end{env}
+
+
+%
+%
+\subsection{Permanência de propriedades conjuntistas e topológicas de morfismos
+por descida fielmente plana.}
+\label{subsection:IV.2.6-fr}
+
+\begin{proposition}[2.6.1]
+\EGAReaderTarget{ega4.c04.prop.2-6-1}{IV.2.6.1-fr}
+Sejam $f:X\to Y$ um $S$-morfismo de $S$-pré-esquemas, $g:S'\to S$ um
+morfismo sobrejetivo, $X'\to X_{(S')}$, $Y'=Y_{(S')}$,
+$f'=f_{(S')}:X'\to Y'$. Consideremos, para um morfismo, a propriedade de ser~:
+\begin{enumerate}
+\item[\textup{(i)}] sobrejetivo~;
+\item[\textup{(ii)}] injetivo~;
+\item[\textup{(iii)}] de fibras finitas \textup{(como \emph{conjuntos})}~;
+\item[\textup{(iv)}] bijetivo~;
+\item[\textup{(v)}] radicial.
+\end{enumerate}
+Então, se $\boldsymbol{P}$ designa uma das propriedades precedentes e se $f'$ possui a
+propriedade $\boldsymbol{P}$, o mesmo ocorre com $f$.
+\end{proposition}
+
+Como o morfismo de projeção $Y'\to Y$ também é sobrejetivo (\textbf I, \EGALink{I.3.5.2}{3.5.2}),
+pode-se, em virtude de (\textbf I, \EGALink{I.3.3.11}{3.3.11}), reduzir ao caso em que $Y=S$, $Y'=S'$.
+Para todo $y\in Y$ (resp. $y'\in Y'$), denotemos por $X_y$ (resp.
+$X'_{y'}$) o pré-esquema fibra $f^{-1}(y)$ (resp. $f'^{-1}(y)$)
+(\textbf I, \EGALink{I.3.6.2}{3.6.2})~; sabe-se que, para $y'\in Y'$, $y=g(y')$, há um isomorfismo
+canônico $X'_{y'}\xrightarrow{\sim}X_y\otimes_{\mathbf{k}(y)}\boldsymbol{k}(y')$
+(\textbf{I}, \EGALink{I.3.6.4}{3.6.4})~;
+como o morfismo $\operatorname{Spec}(\boldsymbol{k}(y'))\to\operatorname{Spec}(\boldsymbol{k}(y))$
+é sobrejetivo, o mesmo ocorre com a projeção $X'_{y'}\to X_y$
+(\textbf I, \EGALink{I.3.5.2}{3.5.2})~; portanto, se $X'_{y'}$ não é vazio (resp. tem no máximo um
+ponto, resp. é um conjunto finito), o mesmo ocorre com $X_y$~; como
+$g:Y'\to Y$ é sobrejetivo, isso demonstra a proposição nos casos (i), (ii)
+e (iii), e (iv) resulta de (i) e (ii)~; por fim, para provar (v), basta
+mostrar que, se $f'$ é universalmente injetivo (\textbf I, \EGALink{I.3.5.11}{3.5.11}), o mesmo ocorre
+com $f$~; ora, seja $Y_1\to Y$ um morfismo arbitrário~; ponhamos
+$X_1=X\times_Y Y_1$ e $f_1=f_{(Y_1)}$. Por outro lado, ponhamos $Y'_1=Y_1\times_Y Y'$,
+$X'_1=X'\times_{Y'}Y'_1=X_1\times_{Y_1}Y'_1$, $f'_1=f'_{(Y'_1)}=(f_1)_{(Y'_1)}:X'_1\to Y'_1$~;
+como $g'=g_{(Y_1)}:Y'_1\to Y'$ é sobrejetivo (\textbf I, \EGALink{I.3.5.2}{3.5.2}) e $f'$ é
+universalmente injetivo, $f'_1$ é injetivo, e de (ii) resulta que $f_1$ é
+injetivo, o que prova nossa afirmação.
+
+
+%
+%
+\begin{proposition}[2.6.2]
+\label{IV.2.6.2-fr}
+Com as notações de \textup{(\EGALink{IV.2.6.1}{2.6.1})}, suponhamos que o morfismo $g:S'\to S$
+seja fielmente plano e quase-compacto. Consideremos, para um morfismo, a
+propriedade de ser~:
+\begin{enumerate}
+\item[\textup{(i)}] aberto~;
+\item[\textup{(ii)}] fechado~;
+\item[\textup{(iii)}] quase-compacto e um homeomorfismo sobre o subespaço imagem~;
+\item[\textup{(iv)}] um homeomorfismo.
+\end{enumerate}
+Então, se $\boldsymbol{P}$ designa uma das propriedades precedentes e se $f'$ possui a
+propriedade $\boldsymbol{P}$, o mesmo ocorre com $f$.
+\end{proposition}
+
+\oldpage[IV-2]{28}
+Como o morfismo $Y'\to Y$ é fielmente plano e quase-compacto (\EGALink{IV.2.2.13}{2.2.13} e
+\EGALink{IV.1.1.2}{1.1.2}), pode-se, em virtude de (\textbf I, \EGALink{I.3.3.11}{3.3.11}), reduzir ao caso em que $Y=S$,
+$Y'=S'$. Se $g'$ é a projeção $X'\to X$, sabe-se que, para todo subconjunto
+$M$ de $X$, tem-se $g^{-1}(f(M))=f'(g'^{-1}(M))$ (\textbf{I}, \EGALink{I.3.4.8}{3.4.8}).
+Se $f'$ é um morfismo aberto (resp. fechado), então, para todo subconjunto
+aberto (resp. fechado) $M$ de $X$, $f'(g'^{-1}(M))$ é aberto (resp.
+fechado) em $Y'$, e, como $g$ é fielmente plano e quase-compacto, conclui-se
+que $f(M)$ é aberto (resp. fechado) em $Y$ em virtude de (\EGALink{IV.2.3.12}{2.3.12}). Isso
+demonstra a proposição nos casos (i) e (ii). Demonstremo-la no caso (iii)
+(o que também a demonstrará no caso (iv), levando em conta (\EGALink{IV.2.6.1}{2.6.1},
+(iv)). Em virtude de (\EGALink{IV.2.6.1}{2.6.1}, (ii)), $f$ é injetivo, e resta provar que $f$,
+considerado como aplicação de $X$ sobre $f(X)$, é uma aplicação
+quase-compacta e \emph{aberta}. Como a aplicação $f'$ é quase-compacta, o mesmo ocorre com
+$f$ (\EGALink{IV.1.1.4}{1.1.4}). Basta então provar que, para todo subconjunto fechado $Z$ de
+$X$, tem-se $Z=f^{-1}\overline{(f(Z))}$~; como $g'$ é sobrejetivo, essa relação equivale a
+$g'^{-1}(Z)=g'^{-1}(f^{-1}\overline{(f(Z))})$ ou ainda a
+$g'^{-1}(Z)=f'^{-1}(g^{-1}\overline{(f(Z))})$. Ora, como $f$ é quase-compacto, o mesmo ocorre com sua composta com a
+injeção canônica $Z\to X$ ($Z$ sendo aqui o subpré-esquema fechado reduzido
+de $X$ que tem $Z$ como espaço subjacente). Aplicando (\EGALink{IV.2.3.10}{2.3.10}) ao
+subconjunto $f(Z)$ de $Y$ (imagem do morfismo $f|Z$), obtém-se
+$g^{-1}\overline{(f(Z))}=\overline{g^{-1}(f(Z))}$~;
+a fórmula a demonstrar equivale, portanto, à seguinte:
+$Z'=f'^{-1}\overline{(f'(Z'))}$,
+onde se pôs $Z'=g'^{-1}(Z)$; mas essa fórmula resulta da hipótese de que
+$f'$ é um homeomorfismo de $X'$ sobre $f'(X')$.
+ 
+
+%
+%
+\begin{remark}[2.6.3]
+\label{IV.2.6.3-fr}
+Nos casos (i) e (ii), as conclusões de (\EGALink{IV.2.6.2}{2.6.2}) continuam válidas
+quando se supõe apenas que $g$ é \emph{quase-fielmente plano} (\EGALink{IV.2.3.3}{2.3.3}) e
+\emph{quase-compacto}~; com efeito, em virtude de (\EGALink{IV.2.1.4}{2.1.4}), (\textbf I, \EGALink{I.3.5.2}{3.5.2}) e
+(\textbf I, \EGALink{I.9.1.13.1}{9.1.13.1}), ainda se pode reduzir ao caso em que $Y=S$, $Y'=S'$~; a
+conclusão resulta então de (\EGALink{IV.2.3.12}{2.3.12}). Nos casos (iii) e (iv), as
+conclusões continuam válidas quando se supõe apenas que $g$ é \emph{quase-fielmente
+plano}, desde que já se suponha $f$ quase-compacto~; com efeito, utilizam-se
+então somente (\EGALink{IV.2.3.10}{2.3.10}) e o fato de que $g$ é sobrejetivo. Por fim, se $g$ é
+fielmente plano e localmente de apresentação finita, ou se $g$ é sobrejetivo
+e $S$ é discreto, a conclusão de (\EGALink{IV.2.6.2}{2.6.2}) é válida quando $\boldsymbol{P}$ é a
+propriedade~:
+\begin{enumerate}
+\item[(iii \emph{bis})] \emph{ser um homeomorfismo sobre o subespaço imagem}~;
+\end{enumerate}
+isso resulta, com efeito, da demonstração dada em (\EGALink{IV.2.6.2}{2.6.2}) e da
+Observação (\EGALink{IV.2.4.11}{2.4.11}).
+\end{remark}
+
+
+%
+%
+\begin{corollary}[2.6.4]
+\label{IV.2.6.4-fr}
+Com as notações de \textup{(\EGALink{IV.2.6.1}{2.6.1})}, suponhamos que o morfismo $g:S'\to S$
+seja fielmente plano e quase-compacto. Consideremos, para um morfismo, a
+propriedade de ser~:
+\begin{enumerate}
+\item[\textup{(i)}] universalmente aberto~;
+\item[\textup{(ii)}] universalmente fechado~;
+\item[\textup{(iii)}] quase-compacto e universalmente bicontínuo~;
+\item[\textup{(iv)}] um homeomorfismo universal~;
+\item[\textup{(v)}] quase-compacto~;
+\item[\textup{(vi)}] quase-compacto e dominante.
+\end{enumerate}
+Então, se $\boldsymbol{P}$ designa uma das propriedades precedentes, para que $f$ possua a
+propriedade $\boldsymbol{P}$, é necessário e suficiente que $f'$ a possua.
+\end{corollary}
+
+\oldpage[IV-2]{29}
+As propriedades (v) e (vi) são incluídas apenas a título de lembrete, pois
+decorrem de (\EGALink{IV.1.1.4}{1.1.4}), (\EGALink{IV.1.1.6}{1.1.6}) e (\EGALink{IV.2.3.7}{2.3.7}). Quanto às demais, a condição é
+necessária em virtude de (\EGALink{IV.2.4.3}{2.4.3}). Reciprocamente, suponhamos, por exemplo,
+que $f'$ seja universalmente aberto, e seja $Y_1\to Y$ um morfismo
+qualquer~; ponhamos $X_1=X\times_Y Y_1$ e $f_1=f_{(Y_1)}$. Por outro lado,
+ponhamos $Y'_1=Y_1\times_Y Y'$, $X'_1=X'\times_{Y'}Y'_1=X_1\times_{Y_1}Y'_1$,
+$f'_1=f'_{(Y'_1)}=f_{1(Y'_1)}:X'_1\to Y'_1$~;
+como $g'=g_{(Y')}:Y'_1\to Y'$ é fielmente plano e quase-compacto
+(\EGALink{IV.2.2.13}{2.2.13} e \EGALink{IV.1.1.2}{1.1.2}), e $f'$ é universalmente aberto, $f'_1$ é aberto,
+e resulta de (\EGALink{IV.2.6.2}{2.6.2}) que $f_1$ é aberto~; portanto, $f$ é universalmente
+aberto. O mesmo raciocínio se aplica aos demais casos.
+
+Observe-se ainda aqui que se pode substituir «~fielmente plano~» por
+«~quase-fielmente plano~» e, quando $g$ é além disso localmente de
+apresentação finita, ou quando $g$ é sobrejetivo e $S$ é discreto, pode-se
+substituir a propriedade (iii) por~:
+\begin{enumerate}
+\item[(iii \emph{bis})] \emph{universalmente bicontínuo}.
+\end{enumerate}
+
+%
+%
+\subsection{Permanência de diversas propriedades dos morfismos por descida
+fielmente plana.}
+\label{subsection:IV.2.7-fr}
+
+\begin{proposition}[2.7.1]
+\label{IV.2.7.1-fr}
+Sejam $f:X\to Y$ um $S$-morfismo de $S$-pré-esquemas, $g:S'\to S$ um
+morfismo fielmente plano e quase-compacto, $X'=X_{(S')}$, $Y'=Y_{(S')}$,
+$f'=f_{(S')}:X'\to Y'$. Consideremos, para um morfismo, a propriedade de ser~:
+\begin{enumerate}
+\item[\textup{(i)}] separado~;
+\item[\textup{(ii)}] quase-separado~;
+\item[\textup{(iii)}] localmente de tipo finito~;
+\item[\textup{(iv)}] localmente de apresentação finita~;
+\item[\textup{(v)}] de tipo finito~;
+\item[\textup{(vi)}] de apresentação finita~;
+\item[\textup{(vii)}] próprio~;
+\item[\textup{(viii)}] um isomorfismo~;
+\item[\textup{(ix)}] um monomorfismo~;
+\item[\textup{(x)}] uma imersão aberta~;
+\item[\textup{(xi)}] uma imersão quase-compacta~;
+\item[\textup{(xii)}] uma imersão fechada~;
+\item[\textup{(xiii)}] afim~;
+\item[\textup{(xiv)}] quase-afim~;
+\item[\textup{(xv)}] finito~;
+\item[\textup{(xvi)}] quase-finito~;
+\item[\textup{(xvii)}] inteiro.
+\end{enumerate}
+Então, se $\boldsymbol{P}$ designa uma das propriedades precedentes, para que $f$ possua a
+propriedade $\boldsymbol{P}$, é necessário e suficiente que $f'$ a possua.
+\end{proposition}
+
+Foi demonstrado nos capítulos I, II e no capítulo
+IV, \S~1, que, se $f$ possui uma das propriedades $\boldsymbol{P}$ acima, o mesmo ocorre
+com $f'$ (sem hipótese sobre o morfismo $g:S'\to S$). Resta, portanto,
+demonstrar a recíproca~; como a projeção $Y'\to Y$ é
+
+\oldpage[IV-2]{30}
+um morfismo fielmente plano e quase-compacto (\EGALink{IV.2.2.13}{2.2.13} e \EGALink{IV.1.1.2}{1.1.2}), pode-se
+restringir ao caso em que $S=Y$, $S'=Y'$ em virtude de (\textbf I, \EGALink{I.3.3.11}{3.3.11}).
+
+(i) Dizer que $f$ é separado significa que o morfismo diagonal
+$\Delta_f:X\to X\times_Y X$ é \emph{fechado}~; como
+$\Delta_{f'}=(\Delta_f)_{(Y')}$ (\textbf I, \EGALink{I.5.3.4}{5.3.4}), se $\Delta_{f'}$ é fechado, o
+mesmo ocorre com $\Delta_f$ em virtude de (\EGALink{IV.2.6.2}{2.6.2}), logo $f$ é separado.
+
+(ii) já foi demonstrado sob hipóteses mais fracas (\EGALink{IV.1.2.5}{1.2.5}).
+
+(iii) e (iv)~: A questão é evidentemente local em $X$ e
+$Y$ e, levando em conta (\EGALink{IV.2.2.12}{2.2.12}), basta, portanto, demonstrar o
+
+\begin{lemma}[2.7.1.1]
+\label{IV.2.7.1.1-fr}
+Sejam $A$ um anel, $B$ uma $A$-álgebra, $A'$ uma $A$-álgebra que seja um
+$A$-módulo fielmente plano, $B'=B\otimes_A A'$. Para que $B$ seja uma
+$A$-álgebra de tipo finito \textup{(resp.} de apresentação finita\textup{)}, é necessário e
+suficiente que $B'$ seja uma $A'$-álgebra de tipo finito \textup{(resp.} de apresentação finita\textup{)}.
+\end{lemma}
+
+Já se sabe que a condição é necessária sem hipótese sobre $A'$
+(\EGALink{IV.1.3.4}{1.3.4}, \EGALink{IV.1.3.6}{1.3.6}, \EGALink{IV.1.4.3}{1.4.3} e \EGALink{IV.1.4.6}{1.4.6}). Suponhamos que $B'$ seja uma $A'$-álgebra de
+tipo finito~; seja $(B_\alpha)_{\alpha\in I}$ a família filtrante crescente
+das sub-$A$-álgebras de $B$, de modo que se tem
+$B=\varinjlim B_\alpha$, e, portanto, também
+$B'=\varinjlim(B_\alpha\otimes_A A')$, pois o produto tensorial comuta com
+os limites indutivos~; se $(x'_i)$ é um sistema finito de geradores da
+$A'$-álgebra $B'$, existe um índice $\alpha$ tal que todos os $x'_i$
+pertencem à subálgebra $B_\alpha\otimes_A A'$ de $B'$, donde
+$B'=B_\alpha\otimes_A A'$, e, como $A'$ é fielmente plano,
+$B=B_\alpha$ $(\mathbf{0}_{\mathrm I},\EGALink{0.6.4.1}{6.4.1})$.
+
+Suponhamos agora que $B'$ seja uma $A'$-álgebra de apresentação finita~;
+pelo que precede, já se sabe que $B$ é uma $A$-álgebra de tipo finito,
+logo existe uma $A$-álgebra de polinômios
+$C=A[T_1,\ldots,T_m]$ e um $A$-homomorfismo sobrejetivo de álgebras
+$C\to B$~; seja $\mathfrak J$ o núcleo desse homomorfismo, de modo que
+tem-se uma sequência exata
+$0\to\mathfrak J\to C\to B\to0$,
+e, portanto, também uma sequência exata $0\to\mathfrak J'\to C'\to B'\to0$
+(pois $A'$ é $A$-plano), pondo
+$C'=C\otimes_A A'=A'[T_1,\ldots,T_m]$ e
+$\mathfrak J'=\mathfrak J\otimes_A A'$ (identificado com um ideal de $C'$).
+Como $B'$ é uma $A'$-álgebra de apresentação finita, $\mathfrak J'$ é um
+$C'$-módulo de tipo finito (\EGALink{IV.1.4.4}{1.4.4})~; mas tem-se
+$\mathfrak J'=\mathfrak J\otimes_C C'$ e $C'$ é um $C$-módulo fielmente
+plano (\EGALink{IV.2.2.13}{2.2.13} e \EGALink{IV.2.2.3}{2.2.3})~; sabe-se então que a hipótese de que $\mathfrak J'$ seja
+um $C'$-módulo de tipo finito implica que $\mathfrak J$ é um $C$-módulo de
+tipo finito (Bourbaki, \emph{Alg. comm.}, cap.~I, \S~3,
+n\textsuperscript{o}~6, prop.~11), logo $B$ é uma $A$-álgebra de
+apresentação finita.
+
+%
+%
+(v) resulta de (iii) e de (\EGALink{IV.2.6.2}{2.6.2}, (v)) em virtude de (\EGALink{IV.1.5.2}{1.5.2}).
+
+(vi) resulta igualmente de (iv), (v) e (ii) em virtude de (\EGALink{IV.1.6.1}{1.6.1}).
+
+(vii) resulta de (i), (v) e (\EGALink{IV.2.6.4}{2.6.4}, (ii)) (\textbf{II}, \EGALink{II.5.4.1}{5.4.1}).
+
+(viii) Notemos primeiro que, como $f'$ é um isomorfismo, é um
+homeomorfismo universal, e, portanto, o mesmo ocorre com $f$ (\EGALink{IV.2.6.4}{2.6.4})~;
+conclui-se desde já que $f$ é quase-compacto e separado (\EGALink{IV.2.4.4}{2.4.4}). Ponhamos
+$f=(\psi,\theta)$, onde $\psi$ é, portanto, um homeomorfismo~; trata-se de
+demonstrar que
+$\theta:\mathcal O_Y\to f_*(\mathcal O_X)$
+é um isomorfismo de $\mathcal O_Y$-Módulos. Ora, se se puser
+$f'=(\psi',\theta')$, o homomorfismo
+$\theta':\mathcal O_{Y'}\to f'_*(\mathcal O_{X'})$ é composto do
+homomorfismo canônico
+$g^*(f_*(\mathcal O_X))\to f'_*(\mathcal O_{X'})$ e de $g^*(\theta)$
+(\EGALink{IV.2.3.2}{2.3.2})~; mas o primeiro desses dois homomorfismos é bijetivo em virtude da
+hipótese sobre $g$ (\EGALink{IV.2.3.1}{2.3.1}), de modo que, se $\theta'$ é bijetivo,
+\oldpage[IV-2]{31}
+o mesmo ocorre com $g^*(\theta)$, e, como $g$ é fielmente plano,
+$\theta$ é bijetivo (\EGALink{IV.2.2.7}{2.2.7}), o que demonstra (viii).
+
+(ix) A proposição resulta de (viii), de (\textbf I, \EGALink{I.5.3.4}{5.3.4}) e de (\textbf I, \EGALink{I.5.3.8}{5.3.8}),
+que reduz os monomorfismos aos isomorfismos.
+
+(x) Se $f'$ é uma imersão aberta, $f'(X')$ é aberto em $Y'$, e
+tem-se $f'(X')=g^{-1}(f(X))$ (\textbf I, \EGALink{I.3.4.8}{3.4.8})~; resulta de (\EGALink{IV.2.3.12}{2.3.12}) que
+$f(X)$ é aberto. Pode-se então substituir $Y$ (resp. $Y'$) pelo
+subpré-esquema induzido sobre o aberto $f(X)$ (resp. $f'(X')$), levando em
+conta (\EGALink{IV.1.1.2}{1.1.2}) e (\EGALink{IV.2.2.13}{2.2.13})~; então $f'$ torna-se um isomorfismo, logo o mesmo
+ocorre com $f$ por (viii), e isso estabelece (x).
+
+(xi) Se $f'$ é uma imersão quase-compacta, $f'$ é um morfismo
+quase-compacto e quase-separado (\EGALink{IV.1.2.2}{1.2.2}), logo o mesmo ocorre com $f$ por (ii)
+e (\EGALink{IV.2.6.2}{2.6.2}, (v)). Seja $Z$ o subpré-esquema de $Y$, imagem fechada de $X$ por
+$f$ (\EGALink{IV.1.7.8}{1.7.8}), e ponhamos $f=j\circ g$, onde $j:Z\to Y$ é a injeção
+canônica~; tem-se então $f'=j'\circ g'$ com $j'=j_{(Y')}$,
+$g'=g_{(Y')}$, e sabe-se que $j'$ se identifica com a injeção canônica
+$Z'\to Y'$ do subpré-esquema $Z'$ de $Y'$, imagem fechada de $X'$ por $f'$
+(\EGALink{IV.2.3.2}{2.3.2}). A hipótese sobre $f'$ significa então que $g'$ é uma imersão
+aberta (\textbf I, \EGALink{I.9.5.10}{9.5.10}), logo o mesmo ocorre com $g$ por (x), e isso mostra que
+$f$ é uma imersão.
+
+(xii) Dizer que $f$ (resp. $f'$) é uma imersão fechada significa que
+$f$ (resp. $f'$) é uma imersão quase-compacta e um morfismo fechado~; vê-se,
+portanto, que (xii) resulta de (xi) e de (\EGALink{IV.2.6.2}{2.6.2}, (ii)).
+
+(xiii) e (xiv) Suponhamos que $f'$ seja afim (resp.
+quase-afim)~; notemos então que $f'$ é quase-compacto e quase-separado
+(\textbf{II}, \EGALink{II.5.1.1}{5.1.1}), logo o mesmo ocorre com $f$ por (ii) e (\EGALink{IV.2.6.2}{2.6.2}, (v)). Ponhamos
+$\mathcal A=f_*(\mathcal O_X)$, $\mathcal A'=f'_*(\mathcal O_{X'})$~; em
+virtude de (\EGALink{IV.2.3.1}{2.3.1}), o homomorfismo canônico de $\mathcal O_{Y'}$-Álgebras
+$g^*(\mathcal A)\to\mathcal A'$ é bijetivo~; por conseguinte, se
+$h:Z=\operatorname{Spec}(\mathcal A)\to Y$ é o morfismo estrutural, o
+morfismo estrutural $h':Z'=\operatorname{Spec}(\mathcal A')\to Y'$
+identifica-se com $h_{(Y')}$ (\textbf{II}, \EGALink{II.1.5.2}{1.5.2}). Seja então $u:X\to Z$ (resp.
+$u':X'\to Z'$) o $Y$-morfismo (resp. $Y'$-morfismo) canônico
+correspondente ao homomorfismo identidade de $\mathcal A$ (resp.
+$\mathcal A'$) (\textbf{II}, \EGALink{II.1.2.7}{1.2.7})~; como se tem o diagrama comutativo
+\[
+\xymatrix{
+X \ar[d]_{u} & X' \ar[l] \ar[d]^{u'}\\
+Z \ar[d]_{h} & Z' \ar[l]_{g'} \ar[d]^{h'}\\
+Y & Y' \ar[l]^{g}
+}
+\]
+e $h'\circ u'=f'$, resulta de (\textbf{II}, \EGALink{II.1.2.7}{1.2.7}) que $u'=u_{(Z')}$. Além disso,
+$g'$ é fielmente plano e quase-compacto (\EGALink{IV.1.1.2}{1.1.2} e \EGALink{IV.2.2.13}{2.2.13}). Isso posto, a
+hipótese sobre $f'$ significa que $u'$ é um isomorfismo (resp. uma imersão
+aberta) (\textbf{II}, \EGALink{II.5.1.6}{5.1.6})~; resulta então de (viii) (resp. (x)) que $u$ é um
+isomorfismo (resp. uma imersão aberta), donde (xiii) (resp. (xiv)).
+
+\oldpage[IV-2]{32}
+(xv) Se $f'$ é finito, é afim, e, portanto, $f$ também o é por
+(xiii)~; além disso, com as notações da demonstração de (xiii), $\mathcal A'$
+é um $\mathcal O_{Y'}$-Módulo de tipo finito, e $\mathcal A'$ é isomorfo a
+$g^*(\mathcal A)$~; resulta de (\EGALink{IV.2.5.2}{2.5.2}) que $\mathcal A$ é um
+$\mathcal O_Y$-Módulo de tipo finito, logo $f$ é um morfismo finito.
+
+(xvi) Dizer que $f$ é quase-finito significa que $f$ é um morfismo de
+tipo finito e que, para todo $y\in Y$, $f^{-1}(y)$ é finito (\textbf{II}, \EGALink{II.6.2.2}{6.2.2} e \textbf{I},
+\EGALink{I.6.4.4}{6.4.4})~; a conclusão resulta, portanto, de (v) e de (xv).
+
+(xvii) Vê-se, como em (xv), que $f$ é afim. Pode-se restringir
+ao caso em que $Y=\operatorname{Spec}(A)$, $Y'=\operatorname{Spec}(A')$, e
+então $X=\operatorname{Spec}(B)$, $X'=\operatorname{Spec}(B')$, onde
+$B'=B\otimes_A A'$~; $B$ é igual ao limite indutivo de suas
+sub-$A$-álgebras de tipo finito $B_\alpha$, de modo que se tem
+$B'=\varinjlim B'_\alpha$, onde $B'_\alpha=B_\alpha\otimes_A A'$, e
+$B'_\alpha$ é uma $A'$-álgebra de tipo finito. Mas, por hipótese, $B'$ é
+inteira sobre $A'$, logo $B'_\alpha$ é um $A'$-\emph{módulo} de tipo finito, e
+$B_\alpha$ é, portanto, um $A$-módulo de tipo finito (\EGALink{IV.2.5.2}{2.5.2}). C.Q.D.
+
+%
+%
+\begin{corollary}[2.7.2]
+\label{IV.2.7.2-fr}
+Sendo as hipóteses e as notações as de \textup{(\EGALink{IV.2.7.1}{2.7.1})}, suponhamos que $f$ seja
+quase-compacto~; sejam $\mathcal L$ um $\mathcal O_X$-Módulo invertível,
+$\mathcal L'=\mathcal L\otimes_{\mathcal O_Y}\mathcal O_{Y'}$ sua imagem
+inversa. Para que $\mathcal L$ seja amplo \textup{(resp.} muito amplo\textup{)} para $f$, é
+necessário e suficiente que $\mathcal L'$ seja amplo \textup{(resp.} muito amplo\textup{)} para
+$f'$.
+\end{corollary}
+
+A condição é necessária sem hipótese sobre $g:S'\to S$ (\textbf{II}, \EGALink{II.4.4.10}{4.4.10} e
+\EGALink{II.4.6.13}{4.6.13})~; para ver que ela é suficiente, pode-se, como em (\EGALink{IV.2.7.1}{2.7.1}),
+restringir ao caso em que $S=Y$, $S'=Y'$. A hipótese sobre $\mathcal L'$
+implica que $f'$ é quase-compacto e separado (\textbf{II}, \EGALink{II.4.6.1}{4.6.1}), logo o mesmo ocorre
+com $f$ ((\EGALink{IV.2.6.2}{2.6.2}, (v)) e (\EGALink{IV.2.7.1}{2.7.1}, (i))). Ponhamos
+$\mathcal E=f_*(\mathcal L)$, $\mathcal E'=f'_*(\mathcal L')$~; resulta de
+(\EGALink{IV.2.3.1}{2.3.1}) que o homomorfismo canônico
+$u:g^*(\mathcal E)\to\mathcal E'$ é bijetivo. Se $\mathcal L'$ é \emph{muito amplo}
+para $f$, o homomorfismo canônico
+$\sigma':f'^*(\mathcal E')\to\mathcal L'$ é sobrejetivo, e o morfismo
+$r'=r_{\mathcal L',\sigma'}:X'\to\mathbf P(\mathcal E')$
+é uma \emph{imersão} (\textbf{II}, \EGALink{II.4.4.4}{4.4.4}, \emph{b)}) necessariamente quase-compacta (\EGALink{IV.1.1.2}{1.1.2},
+(v)). O fato de $u:g^*(\mathcal E)\to\mathcal E'$ ser bijetivo implica
+que, se $h:\mathbf P(\mathcal E)\to Y$ e $h':\mathbf P(\mathcal E')\to Y'$
+são os morfismos estruturais, $h'$ se identifica com $h_{(Y')}$ (\textbf{II}, \EGALink{II.4.1.3}{4.1.3})~;
+por outro lado, designando por $g'$ a projeção $X'\to X$, $g'$ é fielmente
+plano (\EGALink{IV.2.2.13}{2.2.13}), tem-se $f\circ g'=g\circ f'$, e verifica-se facilmente que o
+homomorfismo
+$g'^*(\sigma):g'^*(f^*(f_*(\mathcal L)))\to g'^*(\mathcal L)$
+é idêntico ao homomorfismo composto
+\[
+f'^*(g^*(f_*(\mathcal L)))\xrightarrow{f'^*(u)}
+f'^*(f'_*(\mathcal L'))\xrightarrow{\sigma'}\mathcal L'
+\]
+(por exemplo, reduzindo-se ao caso em que $Y$ e $Y'$ são afins). Como
+$\sigma'$ é sobrejetivo e $f'^*(u)$ é bijetivo, vê-se que
+$g'^*(\sigma)$ é sobrejetivo, logo o mesmo ocorre com $\sigma$ (\EGALink{IV.2.2.7}{2.2.7}).
+Conclui-se que o morfismo
+$r=r_{\mathcal L,\sigma}:X\to\mathbf P(\mathcal E)$ está definido em toda
+parte (\textbf{II}, \EGALink{II.3.7.4}{3.7.4})~; além disso, se se puser $P=\mathbf P(\mathcal E)$,
+$P'=\mathbf P(\mathcal E')$ e se $g''$ for a projeção $P'\to P$, $r'$ se
+identifica com $r_{(P')}$ (\textbf{II}, \EGALink{II.4.2.10}{4.2.10}), e $g''$ é fielmente plano e
+quase-compacto (\EGALink{IV.1.1.2}{1.1.2} e \EGALink{IV.2.2.13}{2.2.13}). Conclui-se então de (\EGALink{IV.2.7.1}{2.7.1}, (xi)) que $r$ é
+uma imersão, e, por conseguinte, $\mathcal L$ é \emph{muito amplo}
+(\textbf{II}, \EGALink{II.4.4.4}{4.4.4}, \emph{b)}).
+
+Suponhamos agora que $\mathcal L'$ seja \emph{amplo} para $f'$~; para demonstrar que
+$\mathcal L$ é amplo para $f$, pode-se restringir ao caso em que $Y$ é
+afim (\textbf{II}, \EGALink{II.4.6.4}{4.6.4}), e, em virtude de (\EGALink{IV.2.2.12}{2.2.12}) e de (\textbf{II}, \EGALink{II.4.6.13}{4.6.13}), pode-se também
+supor que $Y'$ é afim. Então $X$ e $X'$ são
+
+\oldpage[IV-2]{33}
+esquemas quase-compactos, e, para provar que $\mathcal L$ é $f$-amplo,
+pode-se aplicar o critério de
+(\textbf{II}, \EGALink{II.4.6.8}{4.6.8}, \emph{c)}). Seja, portanto, $\mathcal F$ um $\mathcal O_X$-Módulo
+quase-coerente de tipo finito~; se
+$\sigma:f^*(f_*(\mathcal F\otimes\mathcal L^{\otimes n}))
+\to\mathcal F\otimes\mathcal L^{\otimes n}$
+é o homomorfismo canônico, vê-se, como acima, que $g'^*(\sigma)$ é o
+homomorfismo composto
+\[
+f'^*(g^*(f_*(\mathcal F\otimes\mathcal L^{\otimes n})))
+\xrightarrow{f'^*(u)}f'^*(f'_*(\mathcal F'\otimes
+\mathcal L'^{\otimes n}))\xrightarrow{\sigma'}
+\mathcal F'\otimes\mathcal L'^{\otimes n}
+\]
+pondo $\mathcal F'=g'^*(\mathcal F)$, levando em conta
+$(\mathbf{0}_{\mathrm I},\EGALink{0.4.3.3.1}{4.3.3.1})$ e designando por $u$ o homomorfismo canônico
+$g^*(f_*(\mathcal F\otimes\mathcal L^{\otimes n}))
+\to f'_*(\mathcal F'\otimes\mathcal L'^{\otimes n})$.
+Ora, sabe-se que $u$ é bijetivo para todo $n$ (\EGALink{IV.2.3.1}{2.3.1})~; por outro lado,
+como $\mathcal F'$ é quase-coerente e de tipo finito, a hipótese de que
+$\mathcal L'$ é amplo para $f'$ implica a existência de um $n_0$ tal que,
+para $n\geq n_0$, $\sigma'$ seja sobrejetivo~; vê-se, portanto, que
+$g'^*(\sigma)$ é sobrejetivo para $n\geq n_0$, e, como $g'$ é fielmente
+plano, $\sigma$ é sobrejetivo para esses valores de $n$ (\EGALink{IV.2.2.7}{2.2.7}), o que
+conclui a demonstração.
+
+%
+%
+\begin{remarks}[2.7.3]
+\label{IV.2.7.3-fr}
+\begin{enumerate}
+\item[(i)] Resulta de (\EGALink{IV.2.6.1}{2.6.1}), (\EGALink{IV.2.6.4}{2.6.4}) e (\EGALink{IV.2.5.4.1}{2.5.4.1}) que as conclusões
+de (\EGALink{IV.2.7.1}{2.7.1}) continuam válidas nos casos (i), (iii), (v), (vii) e
+(xvi) quando se supõe apenas que $g$ é quase-compacto e
+\emph{quase-fielmente plano} (\EGALink{IV.2.3.3}{2.3.3})~; já se observou que (\EGALink{IV.2.7.1}{2.7.1}) é válido
+no caso (ii) supondo apenas que $g$ é sobrejetivo e quase-compacto.
+
+\item[(ii)] Com as notações e hipóteses de (\EGALink{IV.2.7.1}{2.7.1}), pode ocorrer que
+\emph{$f$ seja próprio e $f'$ projetivo sem que $f$ seja quase-projetivo}. Com
+efeito, Hironaka [34] deu um exemplo de morfismo próprio não projetivo
+$f:X\to Y$, em que $X$ e $Y$ são dois esquemas algébricos regulares
+$(\mathbf{0}_{\mathrm I},\EGALink{0.4.1.4}{4.1.4})$ sobre um mesmo corpo $k$, sendo $Y$ projetivo sobre
+$k$~; além disso, $Y$ é reunião de dois abertos afins $Y_i$ $(i=1,2)$ tais
+que $f_i:X\times_Y Y_i\to Y_i$ seja projetivo para $i=1,2$. Seja então
+$Y'=Y_1\amalg Y_2$ o pré-esquema soma~; é claro que o morfismo
+canônico $g:Y'\to Y$, cujas restrições coincidem com as injeções canônicas
+de $Y_1$ e $Y_2$, é fielmente plano, e é quase-compacto em virtude
+de (\textbf I, \EGALink{I.5.5.10}{5.5.10})~; contudo, embora $f':X\times_Y Y'\to Y'$ (coincidindo com
+$f_i$ em cada um dos $Y_i$) seja projetivo (\textbf{II}, \EGALink{II.5.5.6}{5.5.6}), o mesmo não ocorre
+com $f$. Existe, portanto, um $\mathcal O_{X'}$-Módulo invertível
+$\mathcal L'$ que é amplo para $f'$ mas que \emph{não é da forma
+$g'^*(\mathcal L)$ para um $\mathcal O_X$-Módulo invertível $\mathcal L$}, em
+virtude de (\EGALink{IV.2.7.2}{2.7.2}).
+
+\item[(iii)] Sob as hipóteses de (\EGALink{IV.2.7.1}{2.7.1}), pode ocorrer que $f'$ seja
+um \emph{isomorfismo local} sem que $f$ seja uma imersão local. Sejam, com
+efeito, $k$ um corpo, $\overline k$ um fecho algébrico de $k$, $K$ uma
+extensão separável de grau finito de $k$, distinta de $k$~; então o
+morfismo estrutural $f:X\to Y$, em que $X=\operatorname{Spec}(K)$ e
+$Y=\operatorname{Spec}(k)$, não é uma imersão local, mas, tomando
+$Y'=\operatorname{Spec}(\overline k)$, o morfismo $Y'\to Y$ é
+fielmente plano e quase-compacto e $f'$ é um isomorfismo local, pois
+$X'=X\times_Y Y'$ é soma de um número finito de esquemas isomorfos
+a $Y'$.
+\end{enumerate}
+\end{remarks}
+
+%
+%
+\subsection{Pré-esquemas sobre uma base regular de dimensão 1; fecho de um
+subpré-esquema fechado da fibra genérica.}
+\label{subsection:IV.2.8-fr}
+
+\begin{proposition}[2.8.1]
+\label{IV.2.8.1-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, regular, irredutível e de
+dimensão 1, de ponto genérico $\eta$, $f:X\to Y$ um morfismo,
+$X_\eta=f^{-1}(\eta)$ a fibra no ponto
+
+\oldpage[IV-2]{34}
+genérico, $i:X_\eta\to X$ o morfismo canônico. Sejam $\mathcal F$ um
+$\mathcal O_X$-Módulo quase-coerente, $\mathcal F_\eta=i^*(\mathcal F)$,
+$\mathcal G'$ um $\mathcal O_{X_\eta}$-Módulo quociente de $\mathcal F_\eta$,
+e seja $\overline{\mathcal G'}$ o $\mathcal O_X$-Módulo imagem de $\mathcal F$
+pelo homomorfismo composto $(\mathbf{0}_{\mathrm I},\EGALink{0.4.4.3.2}{4.4.3.2})$
+\[
+\mathcal F\xrightarrow{\rho_{\mathcal F}}i_*(i^*(\mathcal F))
+\longrightarrow i_*(\mathcal G').
+\]
+Então $\overline{\mathcal G'}$ é um $\mathcal O_X$-Módulo quociente de
+$\mathcal F$, quase-coerente e $f$-plano, tal que
+$i^*(\overline{\mathcal G'})=\mathcal G'$, e é o único
+$\mathcal O_X$-Módulo quociente de $\mathcal F$ com essas propriedades.
+\end{proposition}
+
+\begin{proof}
+Como $i_*$ é quase-compacto e quase-separado (\EGALink{IV.1.1.2}{1.1.2} e \EGALink{IV.1.2.2}{1.2.2}), resulta de
+(\EGALink{IV.1.7.4}{1.7.4}) que, para todo $\mathcal O_{X_\eta}$-Módulo quase-coerente
+$\mathcal H'$, $i_*(\mathcal H')$ é um $\mathcal O_X$-Módulo
+quase-coerente; além disso, para todo aberto $U$ de $X$, tem-se
+$(i_*(\mathcal H'))|U=(i|U\cap X_\eta)_*(\mathcal H'|U\cap X_\eta)$
+por definição $(\mathbf{0}_{\mathrm I},\EGALink{0.3.4.1}{3.4.1})$. Se a proposição for demonstrada
+quando $X$ e $Y$ são afins, ela resultará por colagem no caso geral, em vista
+da afirmação de unicidade válida no caso afim. Em outras palavras, fica-se reduzido
+a demonstrar o
+
+\begin{lemma}[2.8.1.1]
+\label{IV.2.8.1.1-fr}
+Sejam $A$ um anel noetheriano regular $(\mathbf{0},\EGALink{0.17.3.6}{17.3.6})$, íntegro de dimensão
+1, $K$ seu corpo de frações, $M$ um $A$-módulo, $N'$ um $K$-módulo
+quociente de $M_{(K)}=M\otimes_A K$ por um sub-$K$-módulo $P'$,
+$\overline{N'}$ a imagem de $M$ pelo homomorfismo composto
+$M\to M_{(K)}\to N'$. Então $\overline{N'}$ é um $A$-módulo plano e é
+o único módulo quociente $N$ de $M$ que seja um $A$-módulo plano e tal que o
+núcleo do homomorfismo sobrejetivo $M_{(K)}\to N_{(K)}$ seja igual a $P'$.
+\end{lemma}
+
+Como, para todo ideal maximal $\mathfrak m$ de $A$, $A_{\mathfrak m}$ é um
+anel local regular de dimensão 1, portanto um anel de valoração discreta,
+é equivalente dizer que um $A$-módulo $N$ é plano ou que é
+\emph{livre de torção} $(\mathbf{0}_{\mathrm I},\EGALink{0.6.3.4}{6.3.4})$. Como $N'$ é um espaço vetorial
+sobre $K$, é um $A$-módulo livre de torção, e o mesmo vale para
+$\overline{N'}$, submódulo de $N'$; além disso, verifica-se imediatamente
+que $\overline{N'}_{(K)}$ se identifica com $N'$. Reciprocamente, se $N$ é
+um $A$-módulo quociente de $M$ com as propriedades do enunciado, o fato de
+$N$ ser um $A$-módulo plano implica que o homomorfismo canônico
+$N\to N_{(K)}=N\otimes_A K$ é \emph{injetivo}. Como $N_{(K)}$ se identifica com
+$N'$, a conclusão resulta da comutatividade do diagrama
+\[
+\xymatrix{
+M \ar[r] \ar[d] & N \ar[d] \\
+M_{(K)} \ar[r] & N_{(K)}
+}
+\]
+\end{proof}
+
+%
+%
+\begin{corollary}[2.8.2]
+\label{IV.2.8.2-fr}
+Sob as condições de \textup{(\EGALink{IV.2.8.1}{2.8.1})}, para que $\mathcal F$ seja $f$-plano, é
+necessário e suficiente que o homomorfismo canônico
+$\mathcal F\to i_*(\mathcal F_\eta)=i_*(i^*(\mathcal F))$
+seja injetivo.
+\end{corollary}
+
+\begin{env}[2.8.3]
+\label{IV.2.8.3-fr}
+A formação do $\mathcal O_X$-Módulo $\overline{\mathcal G'}$ é
+\emph{funtorial em $\mathcal F$ e $\mathcal G'$}: mais precisamente, se
+$\mathcal F_1$, $\mathcal F_2$ são dois $\mathcal O_X$-Módulos
+quase-coerentes, $u:\mathcal F_1\to\mathcal F_2$ um
+$\mathcal O_X$-homomorfismo, $\mathcal G'_i$ um
+$\mathcal O_{X_\eta}$-Módulo quociente de $(\mathcal F_i)_\eta$ $(i=1,2)$ e
+$v:\mathcal G'_1\to\mathcal G'_2$ um homomorfismo que torna comutativo o
+diagrama
+\[
+\xymatrix{
+(\mathcal F_1)_\eta \ar[r]^{i^*(u)} \ar[d] &
+(\mathcal F_2)_\eta \ar[d] \\
+\mathcal G'_1 \ar[r]_v & \mathcal G'_2
+}
+\]
+
+\oldpage[IV-2]{35}
+(homomorfismo determinado de maneira única (quando existe) por esta
+propriedade), então o diagrama
+\[
+\xymatrix{
+\mathcal F_1 \ar[r]^u \ar[d] & \mathcal F_2 \ar[d] \\
+i_*(\mathcal G'_1) \ar[r]_{i_*(v)} & i_*(\mathcal G'_2)
+}
+\]
+é comutativo e, por conseguinte, há um único homomorfismo
+$w:\overline{\mathcal G'_1}\to\overline{\mathcal G'_2}$ que torna comutativo
+o diagrama
+\[
+\xymatrix{
+\mathcal F_1 \ar[r]^u \ar[d] & \mathcal F_2 \ar[d] \\
+\overline{\mathcal G'_1} \ar[r]_w & \overline{\mathcal G'_2}
+}
+\]
+\end{env}
+
+%
+%
+\begin{proposition}[2.8.4]
+\label{IV.2.8.4-fr}
+Sendo as hipóteses sobre $Y$ as de \textup{(\EGALink{IV.2.8.1}{2.8.1})}, sejam $X_1$, $X_2$
+dois $Y$-pré-esquemas, $\mathcal F_i$ um $\mathcal O_{X_i}$-Módulo
+quase-coerente, $\mathcal G'_i$ um $\mathcal O_{(X_i)_\eta}$-Módulo
+quociente de $(\mathcal F_i)_\eta$ $(i=1,2)$. Então tem-se
+\end{proposition}
+
+\begin{env}[2.8.4.1]
+\label{IV.2.8.4.1-fr}
+\[
+\overline{\mathcal G'_1}\otimes_{\mathcal O_Y}\overline{\mathcal G'_2}
+=\overline{\mathcal G'_1\otimes_{\mathbf{k}(\eta)}\mathcal G'_2}.
+\]
+\end{env}
+
+\begin{proof}
+Com efeito, ponhamos $X=X_1\times_Y X_2$; o primeiro membro de (2.8.3.1) é
+um $\mathcal O_X$-Módulo quase-coerente que é $Y$-\emph{plano}
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.2.1}{6.2.1}), cuja imagem inversa em $X_\eta$ é
+$\mathcal G'_1\otimes_{\mathbf{k}(\eta)}\mathcal G'_2$ (\textbf I, \EGALink{I.9.1.5}{9.1.5}) e que é um
+quociente de $\mathcal F_1\otimes_{\mathcal O_Y}\mathcal F_2$; a conclusão
+resulta, portanto, da propriedade de unicidade de (\EGALink{IV.2.8.1}{2.8.1}).
+\end{proof}
+
+%
+%
+\begin{proposition}[2.8.5]
+\label{IV.2.8.5-fr}
+Sendo as hipóteses sobre $X$ e $Y$ as de \textup{(\EGALink{IV.2.8.1}{2.8.1})}, seja $Z'$ um
+subpré-esquema fechado de $X_\eta$. Existe então um único subpré-esquema
+fechado $\overline{Z'}$ de $X$ que seja $Y$-\textup{plano} e tal que
+$i^{-1}(\overline{Z'})=Z'$.
+\end{proposition}
+
+\begin{proof}
+Se $\mathcal J'$ é o Ideal quase-coerente de $\mathcal O_{X_\eta}$ que
+define $Z'$, basta aplicar (\EGALink{IV.2.8.1}{2.8.1}) ao caso em que
+$\mathcal F=\mathcal O_X$ e
+$\mathcal G'=\mathcal O_{X_\eta}/\mathcal J'$; se
+$\overline{\mathcal G'}=\mathcal O_X/\mathcal J$, tem-se, com efeito,
+$\mathcal J'=i^*(\mathcal J)\mathcal O_{X_\eta}$, portanto
+$i^{-1}(\overline{Z'})=Z'$ (\textbf I, \EGALink{I.4.4.5}{4.4.5}).
+\end{proof}
+
+Note-se que o pré-esquema $\overline{Z'}$ é a \emph{imagem fechada} de $Z'$
+pelo morfismo composto
+$Z'\longrightarrow X_\eta\xrightarrow{i}X$,
+em que a primeira seta é a injeção canônica (\textbf I, \EGALink{I.9.5.3}{9.5.3}); seu espaço subjacente
+é o fecho \emph{em $X$} de $Z'$ (\textbf I, \EGALink{I.9.5.4}{9.5.4}), o que justifica a notação adotada.
+Diz-se ainda que $\overline{Z'}$ é o subpré-esquema de $X$ \emph{fecho} de
+$Z'$.
+
+\begin{corollary}[2.8.6]
+\label{IV.2.8.6-fr}
+Sejam $X_1$, $X_2$ dois $Y$-pré-esquemas, e $Z'_i$ um subpré-esquema fechado
+de $(X_i)_\eta$ $(i=1,2)$. Então tem-se
+\end{corollary}
+
+\begin{env}[2.8.6.1]
+\label{IV.2.8.6.1-fr}
+\[
+\overline{Z'_1}\times_Y\overline{Z'_2}
+=\overline{Z'_1\times_{\mathbf{k}(\eta)}Z'_2}.
+\]
+\end{env}
+
+\begin{proof}
+Isto resulta de (\EGALink{IV.2.8.4}{2.8.4}) e (\EGALink{IV.2.8.5}{2.8.5}).
+\end{proof}
+
+%
+%
+\oldpage[IV-2]{36}

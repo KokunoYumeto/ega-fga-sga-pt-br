@@ -1,0 +1,1600 @@
+\section{Dimensão e profundidade nos anéis locais noetherianos}
+\label{section:0.16-fr}
+
+\subsection{Dimensão de um anel.}
+\label{subsection:0.16.1-fr}
+
+\begin{env}[16.1.1]
+\label{0.16.1.1-fr}
+Chama-se \emph{dimensão} (ou \emph{dimensão de Krull}) de um anel $A$ e denota-se por
+$\dim A$ a dimensão (combinatória) de seu espectro
+$\operatorname{Spec}(A)$ (\EGALink{0.14.2.1}{14.2.1})~; como as partes fechadas irredutíveis de
+$\operatorname{Spec}(A)$ são os
+$V(\mathfrak{p})$, onde $\mathfrak{p}$ é um ideal primo de $A$ (Bourbaki,
+\emph{Alg.~comm.}, cap.~II, \S~4, n\textsuperscript{o}~3, cor.~1 da prop.~14), isso equivale a
+dizer que $\dim(A)$ é \emph{o supremo dos comprimentos das cadeias}
+(\EGALink{0.14.1.1}{14.1.1})
+\[
+  \mathfrak{p}_0\subset\mathfrak{p}_1\subset\ldots\subset\mathfrak{p}_n
+\]
+\emph{de ideais primos} de $A$. Se $A\neq0$, tem-se $\dim A\geq0$. Um anel artiniano
+$\neq0$ (em particular, um corpo) tem dimensão 0 (Bourbaki,
+\emph{Alg.~comm.}, cap.~IV, \S~2, n\textsuperscript{o}~5, prop.~7)~; um anel de Dedekind que
+não é um corpo (em particular, $\mathbb{Z}$ ou um anel $k[T]$ de
+polinômios em uma indeterminada sobre um corpo $k$) tem dimensão 1 (Bourbaki,
+\emph{Alg.~comm.}, cap.~VII, \S~2). Um anel noetheriano não tem
+necessariamente dimensão finita [30].
+
+Se $(\mathfrak{p}_\alpha)$ é a família dos ideais primos minimais de $A$,
+tem-se (\EGALink{0.14.1.2.1}{14.1.2.1})
+\[
+\label{0.16.1.1.1-fr}
+  \dim(A)=\sup_\alpha(\dim(A/\mathfrak{p}_\alpha)).
+\tag{16.1.1.1}
+\]
+\end{env}
+
+\begin{env}[16.1.2]
+\label{0.16.1.2-fr}
+Para todo ideal $\mathfrak{a}$ de $A$, os ideais primos de
+$A/\mathfrak{a}$ correspondem biunivocamente aos ideais primos de $A$
+que contêm $\mathfrak{a}$, logo
+\[
+\label{0.16.1.2.1-fr}
+  \dim(A/\mathfrak{a})\leq\dim(A).
+\tag{16.1.2.1}
+\]
+
+Se, além disso, $\mathfrak{a}$ \emph{não está contido em nenhum ideal primo minimal}
+$\mathfrak{p}_\alpha$ de $A$, toda cadeia de ideais primos de $A$ que contêm
+$\mathfrak{a}$ pode ser completada por um dos $\mathfrak{p}_\alpha$, logo tem-se
+\[
+\label{0.16.1.2.2-fr}
+  1+\dim(A/\mathfrak{a})\leq\dim(A).
+\tag{16.1.2.2}
+\]
+\end{env}
+
+\oldpage[0\textsubscript{IV-1}]{23}
+\begin{env}[16.1.3]
+\label{0.16.1.3-fr}
+Se $S$ é uma parte multiplicativa de $A$, os ideais primos de $S^{-1}A$
+correspondem biunivocamente aos ideais primos de $A$ que não intersectam
+$S$, logo tem-se
+\[
+\label{0.16.1.3.1-fr}
+  \dim(S^{-1}A)\leq\dim(A).
+\tag{16.1.3.1}
+\]
+
+Para todo ideal primo $\mathfrak{p}$ de $A$, tem-se, por definição (\EGALink{0.14.2.1}{14.2.1}),
+\[
+\label{0.16.1.3.2-fr}
+  \dim(A_{\mathfrak{p}})
+  =\operatorname{codim}(V(\mathfrak{p}),\operatorname{Spec}(A)).
+\tag{16.1.3.2}
+\]
+Esse número é ainda chamado de \emph{altura} do ideal primo $\mathfrak{p}$ e denotado por
+$\operatorname{ht}(\mathfrak{p})$. Mais geralmente, para todo ideal
+$\mathfrak{a}$ de $A$, chama-se \emph{altura} de $\mathfrak{a}$ o número
+\[
+\label{0.16.1.3.3-fr}
+  \operatorname{ht}(\mathfrak{a})
+  =\operatorname{codim}(V(\mathfrak{a}),\operatorname{Spec}(A)).
+\tag{16.1.3.3}
+\]
+
+Se $(\mathfrak{p}_\lambda)$ é a família dos ideais primos minimais entre
+aqueles que contêm $\mathfrak{a}$, tem-se, portanto (\EGALink{0.14.2.1}{14.2.1}),
+\[
+\label{0.16.1.3.4-fr}
+  \operatorname{ht}(\mathfrak{a})
+  =\inf_\lambda(\operatorname{ht}(\mathfrak{p}_\lambda)).
+\tag{16.1.3.4}
+\]
+
+Tem-se evidentemente
+\[
+\label{0.16.1.3.5-fr}
+  \dim(A)=\sup_{\mathfrak{m}}(\dim(A_{\mathfrak{m}}))
+\tag{16.1.3.5}
+\]
+onde $\mathfrak{m}$ percorre o conjunto dos ideais maximais de $A$.
+\end{env}
+
+\begin{env}[16.1.4]
+\label{0.16.1.4-fr}
+Para todo ideal primo $\mathfrak{p}$ de $A$, tem-se (\EGALink{0.14.2.2.2}{14.2.2.2})
+\[
+\label{0.16.1.4.1-fr}
+  \dim(A_{\mathfrak{p}})+\dim(A/\mathfrak{p})\leq\dim A.
+\tag{16.1.4.1}
+\]
+
+Diz-se que $A$ é \emph{catenário} (resp. \emph{equidimensional}, \emph{equicodimensional},
+\emph{biequidimensional}) quando $\operatorname{Spec}(A)$ é catenário (resp.
+equidimensional,
+equicodimensional, biequidimensional). Quando $A$ é noetheriano e
+biequidimensional, os dois membros de (\EGALink{0.16.1.4.1}{16.1.4.1}) são iguais para todo ideal
+primo de $A$ (\EGALink{0.14.3.5}{14.3.5}).
+
+Para todo ideal $\mathfrak{a}$ de $A$, os ideais primos de
+$A/\mathfrak{a}$ correspondem biunivocamente aos ideais primos de $A$
+que contêm $\mathfrak{a}$, logo, \emph{se $A$ é catenário, o mesmo ocorre com}
+$A/\mathfrak{a}$. Do mesmo modo, para toda parte multiplicativa $S$ de $A$, os
+ideais primos de $S^{-1}A$ correspondem biunivocamente aos ideais primos
+de $A$ que não intersectam $S$, logo \emph{se $A$ é catenário, o mesmo ocorre com}
+$S^{-1}A$.
+
+Além disso, como os ideais primos de $A$ contidos em um ideal primo
+$\mathfrak{p}$ correspondem biunivocamente aos ideais primos de
+$A_{\mathfrak{p}}$, para que $A$ seja catenário, é necessário e suficiente que
+$A_{\mathfrak{p}}$ o seja para todo $\mathfrak{p}$. Dizer que $A$ é
+catenário significa, portanto ((\EGALink{0.14.3.2}{14.3.2}) e (\EGALink{0.16.1.3.2}{16.1.3.2})), que, para todo par de ideais
+primos $\mathfrak{p}$, $\mathfrak{q}$ de $A$ tais que
+$\mathfrak{q}\subset\mathfrak{p}$, tem-se
+\[
+\label{0.16.1.4.2-fr}
+  \dim(A_{\mathfrak{q}})
+  +\dim(A_{\mathfrak{p}}/\mathfrak{q}A_{\mathfrak{p}})
+  =\dim(A_{\mathfrak{p}}).
+\tag{16.1.4.2}
+\]
+
+Se $A$ é biequidimensional, o mesmo ocorre com $A_{\mathfrak{p}}$ para
+todo ideal primo $\mathfrak{p}$ de $A$.
+\end{env}
+
+\begin{proposition}[16.1.5]
+\label{0.16.1.5-fr}
+Seja $\rho:A\to B$ um homomorfismo de anéis que faz de $B$ uma
+$A$-álgebra integral. Então, tem-se $\dim(B)\leq\dim(A)$; se, além disso, $\rho$ é
+injetivo, tem-se $\dim(B)=\dim(A)$.
+\end{proposition}
+
+\begin{proof}
+\oldpage[0\textsubscript{IV-1}]{24}
+Se $\mathfrak{n}$ é o núcleo de $\rho$, $\rho(A)$ é isomorfo a
+$A/\mathfrak{n}$; logo, $\dim\rho(A)\leq\dim(A)$ por (\EGALink{0.16.1.2.1}{16.1.2.1}), e, como $B$
+é integral sobre $\rho(A)$, basta demonstrar a segunda afirmação quando
+$A\subset B$. Se
+$\mathfrak{p}'_0\subset\mathfrak{p}'_1\subset\ldots\subset\mathfrak{p}'_n$
+é uma cadeia de ideais primos de $B$, os $\mathfrak{p}'_i\cap A$ são então
+ideais primos distintos em $A$ (Bourbaki, \emph{Alg.~comm.}, cap.~V, \S~2,
+n\textsuperscript{o}~1, cor.~1 da prop.~1) e, portanto, formam uma cadeia de
+ideais primos. Inversamente, para toda cadeia
+$\mathfrak{p}_0\subset\mathfrak{p}_1\subset\ldots\subset\mathfrak{p}_m$
+de ideais primos de $A$, sabe-se que existe, para cada $i$, um ideal primo
+$\mathfrak{p}'_i$ de $B$ tal que $\mathfrak{p}'_i\cap A=\mathfrak{p}_i$ e
+$\mathfrak{p}'_i\subset\mathfrak{p}'_{i+1}$ para $0\leq i\leq m\setmin 1$
+(\emph{loc.~cit.}, cor.~2 do teorema~1). Daí a conclusão.
+\end{proof}
+
+\begin{proposition}[16.1.6]
+\label{0.16.1.6-fr}
+Sejam $B$ um anel íntegro, $A$ um subanel local de $B$ e
+$\mathfrak{m}$ seu ideal maximal. Suponhamos que $A$ seja integralmente
+fechado e que $B$ seja integral sobre $A$; então, para todo ideal maximal
+$\mathfrak{n}$ de $B$, tem-se $\dim(B_{\mathfrak{n}})=\dim(A)$.
+\end{proposition}
+
+\begin{proof}
+A primeira parte do raciocínio de (\EGALink{0.16.1.5}{16.1.5}) mostra que
+$\dim(B_{\mathfrak{n}})\leq\dim(A)$. Inversamente, consideremos uma cadeia de
+ideais primos
+$\mathfrak{p}_0\subset\mathfrak{p}_1\subset\ldots\subset
+\mathfrak{p}_k=\mathfrak{m}$ de $A$; sabe-se que
+$\mathfrak{n}\cap A=\mathfrak{m}$ (Bourbaki, \emph{Alg.~comm.}, cap.~V,
+\S~2, n\textsuperscript{o}~1, prop.~1) e, em virtude das hipóteses feitas,
+pode-se aplicar o segundo teorema de Cohen--Seidenberg (Bourbaki,
+\emph{Alg.~comm.}, cap.~V, \S~2, n\textsuperscript{o}~4, teorema~3), que prova
+a existência de uma cadeia de ideais primos
+$\mathfrak{p}'_0\subset\mathfrak{p}'_1\subset\ldots\subset
+\mathfrak{p}'_k=\mathfrak{n}$ de $B$ tal que
+$\mathfrak{p}'_i\cap A=\mathfrak{p}_i$ para todo $i$; daí se deduz
+imediatamente $\dim(B_{\mathfrak{n}})\geq\dim(A)$, o que prova a proposição.
+\end{proof}
+
+\begin{env}[16.1.7]
+\label{0.16.1.7-fr}
+Seja $M$ um $A$-módulo; chama-se \emph{dimensão de} $M$, e denota-se por
+$\dim_A(M)$ ou $\dim(M)$, a dimensão do anel $A/\operatorname{Ann}(M)$
+(isomorfo ao anel das homotetias $A_M$ de $M$). Tem-se, portanto,
+$\dim(M^k)=\dim(M)$ para todo $k>0$. Se $M$ é \emph{de tipo finito}, os ideais
+primos de $A$ que contêm $\operatorname{Ann}(M)$ são exatamente os que
+pertencem a $\operatorname{Supp}(M)$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.7.4}{1.7.4}), e este último
+é fechado em $\operatorname{Spec}(A)$; portanto, tem-se
+\[
+\label{0.16.1.7.1-fr}
+  \dim(M)=\dim(\operatorname{Supp}(M))\leq\dim(A).
+\tag{16.1.7.1}
+\]
+
+Se $M$, $N$ são dois $A$-módulos tais que $N\subset M$, tem-se
+\[
+\label{0.16.1.7.2-fr}
+  \dim(N)\leq\dim(M),\qquad \dim(M/N)\leq\dim(M).
+\tag{16.1.7.2}
+\]
+
+Se $S$ é um subconjunto multiplicativo de $A$ e $M$ é de tipo finito, tem-se
+\[
+\label{0.16.1.7.3-fr}
+  \dim_{S^{-1}A}(S^{-1}M)\leq\dim_A(M).
+\tag{16.1.7.3}
+\]
+
+Com efeito, tem-se
+$\operatorname{Ann}(S^{-1}M)=S^{-1}\operatorname{Ann}(M)$ (Bourbaki,
+\emph{Alg.~comm.}, cap.~II, \S~2, n\textsuperscript{o}~4) e
+$S^{-1}A/S^{-1}\operatorname{Ann}(M)=S^{-1}(A/\operatorname{Ann}(M))$.
+
+Além disso, toda cadeia maximal de ideais primos que contêm
+$\operatorname{Ann}(M)$ termina em um ideal maximal $\mathfrak{m}$, de modo
+que seu comprimento é igual ao da cadeia dos ideais primos correspondentes de
+$A_{\mathfrak{m}}$ (que contêm
+$\operatorname{Ann}(M_{\mathfrak{m}})=(\operatorname{Ann}(M))_{\mathfrak{m}}$);
+desta observação e de (\EGALink{0.16.1.7.3}{16.1.7.3}), deduz-se
+\[
+\label{0.16.1.7.4-fr}
+  \dim_A(M)=\sup_{\mathfrak{m}}
+  (\dim_{A_{\mathfrak{m}}}(M_{\mathfrak{m}}))
+\tag{16.1.7.4}
+\]
+onde $\mathfrak{m}$ percorre o conjunto dos ideais maximais de $A$.
+
+Diz-se que $M$ é \emph{catenário} (resp. \emph{equidimensional}, \emph{equicodimensional},
+\emph{biequidimensional}) quando $A/\operatorname{Ann}(M)$ o é.
+\end{env}
+
+\oldpage[0\textsubscript{IV-1}]{25}
+\begin{proposition}[16.1.8]
+\label{0.16.1.8-fr}
+Sejam $A$ um anel, $M$ um $A$-módulo de tipo finito e $\mathfrak{p}$ um
+ideal primo de $A$. Tem-se então
+\[
+\label{0.16.1.8.1-fr}
+  \dim_{A_{\mathfrak{p}}}(M_{\mathfrak{p}})
+  +\dim_A(M/\mathfrak{p}M)\leq\dim_A(M).
+\tag{16.1.8.1}
+\]
+\end{proposition}
+
+\begin{proof}
+Tem-se
+$\operatorname{Ann}(M_{\mathfrak{p}})=(\operatorname{Ann}(M))_{\mathfrak{p}}$;
+logo, os ideais primos de $A_{\mathfrak{p}}$ que contêm
+$\operatorname{Ann}(M_{\mathfrak{p}})$ correspondem biunivocamente aos ideais
+primos de $A$ que contêm $\operatorname{Ann}(M)$ e estão contidos em
+$\mathfrak{p}$. Por outro lado, se $\operatorname{Ann}(M)=\mathfrak{n}$,
+$V(\operatorname{Ann}(M/\mathfrak{p}M))=V(\mathfrak{p}+\mathfrak{n})$
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.7.5}{1.7.5}), de modo que os ideais primos de $A$ que contêm
+$\operatorname{Ann}(M/\mathfrak{p}M)$ contêm
+$\mathfrak{p}+\mathfrak{n}$; daí a conclusão.
+
+Esta última observação mostra ainda que se tem
+\[
+\label{0.16.1.8.2-fr}
+  \dim_{A/\mathfrak{p}}(M/\mathfrak{p}M)=\dim_A(M/\mathfrak{p}M).
+\tag{16.1.8.2}
+\]
+\end{proof}
+
+\begin{proposition}[16.1.9]
+\label{0.16.1.9-fr}
+Sejam $A$ um anel noetheriano, $\rho:A\to B$ um homomorfismo de anéis e $M$
+um $B$-módulo tal que $M_{[\rho]}$ seja um $A$-módulo de tipo finito. Então
+tem-se
+\[
+\label{0.16.1.9.1-fr}
+  \dim_A(M_{[\rho]})=\dim_B(M).
+\tag{16.1.9.1}
+\]
+\end{proposition}
+
+\begin{proof}
+Com efeito, o anel $B_M$ das homotetias do $B$-módulo $M$ identifica-se com
+um subanel de $C=\operatorname{End}_A(M_{[\rho]})$, e $C$ é um $A$-módulo de
+tipo finito (Bourbaki, \emph{Alg.~comm.}, cap.~III, \S~3,
+n\textsuperscript{o}~1, lema~2); logo, o mesmo vale para $B_M$; além disso, o
+anel $A_M$ das homotetias do $A$-módulo $M_{[\rho]}$ é um subanel de $B_M$,
+imagem canônica de $A$ em $C$; portanto, $B_M$ é finito sobre $A_M$; a
+conclusão decorre então de (\EGALink{0.16.1.5}{16.1.5}).
+\end{proof}
+
+\begin{env}[16.1.10]
+\label{0.16.1.10-fr}
+Seja $A$ um anel noetheriano; se $M$ é um $A$-módulo de \emph{comprimento finito},
+sabe-se (Bourbaki, \emph{Alg.~comm.}, cap.~IV, \S~2,
+n\textsuperscript{o}~5, prop.~7 e cor.~1 da prop.~7) que
+$\operatorname{Supp}(M)$ é um espaço finito discreto, de modo que
+$\dim(M)=0$ se $M\neq0$; reciprocamente, se $M$ é um $A$-módulo de tipo
+finito tal que $\dim(M)=0$, todo ponto de $\operatorname{Supp}(M)$ é fechado,
+isto é, é um ideal maximal de $A$; portanto (\emph{loc.~cit.}, prop.~7), $M$
+é de comprimento finito.
+\end{env}
+
+\subsection[Dimensão de um anel semilocal noetheriano]{Dimensão de um
+anel semilocal noetheriano\protect\footnote{Este número reproduz a exposição
+feita por Serre em um curso no Collège de France em 1958.}.}
+\label{subsection:0.16.2-fr}
+
+\begin{env}[16.2.1]
+\label{0.16.2.1-fr}
+Sejam $A$ um anel \emph{semilocal noetheriano} e $\mathfrak{r}$ o seu radical;
+recordemos que um \emph{ideal de definição} $\mathfrak{q}$ de $A$ é um ideal tal que
+$\mathfrak{q}\subset\mathfrak{r}$ e que $\mathfrak{q}$ contém uma potência de
+$\mathfrak{r}$; isso equivale a dizer que os únicos ideais primos que contêm
+$\mathfrak{q}$ são \emph{maximais}, ou que $A/\mathfrak{q}$ é um anel \emph{artiniano}. Seja
+$M$ um $A$-módulo de tipo finito; para todo inteiro $n>0$,
+$M/\mathfrak{q}^nM$ é um $A$-módulo de \emph{comprimento finito}, igual a
+$\sum_{i=0}^{n\setmin 1}\operatorname{long}(\gr_i(M))$, onde $\gr_\bullet(M)$ é o
+$(A/\mathfrak{q})$-módulo graduado associado a $M$ munido da filtração
+$\mathfrak{q}$-pré-ádica. Sabe-se que existe um \emph{polinômio} $Q(n)$ com
+coeficientes racionais tal que $\operatorname{long}(\gr_n(M))=Q(n)$ para $n$
+suficientemente grande (\textbf{III}, \EGALink{III.2.5.4}{2.5.4}); daí se deduz imediatamente que existe um
+polinômio $P_{\mathfrak{q}}(M,n)$ em $n$, com coeficientes racionais, tal que
+$\operatorname{long}(M/\mathfrak{q}^nM)=P_{\mathfrak{q}}(M,n)$
+\emph{para $n$ suficientemente grande}~; é claro que esse polinômio é único e que seu
+coeficiente dominante é $>0$ se $M\neq0$; diz-se que ele é o \emph{polinômio de
+Hilbert-Samuel} de $M$ para a filtração $\mathfrak{q}$-pré-ádica.
+\end{env}
+
+\oldpage[0\textsubscript{IV-1}]{26}
+\begin{lemma}[16.2.2.1]
+\label{0.16.2.2.1-fr}
+Seja $(M_n)$ uma filtração $\mathfrak{q}$-boa de $M$ \textup{(Bourbaki,
+\emph{Alg.~comm.}, cap.~III, \S~3, n\textsuperscript{o}~1)}~; então,
+$\operatorname{long}(M/M_n)$ é igual, para $n$ suficientemente grande, a um
+polinômio em $n$ cujo grau e coeficiente dominante são os mesmos que os de
+$P_{\mathfrak{q}}(M,n)$.
+\end{lemma}
+
+\begin{proof}
+Com efeito, existe $n_0$ tal que $M_{n+1}=\mathfrak{q}M_n$ para $n\geq n_0$,
+de onde as inclusões
+$\mathfrak{q}^{n+n_0}M\subset M_{n+n_0}=\mathfrak{q}^nM_{n_0}
+\subset\mathfrak{q}^nM\subset M_n$ para $n$ suficientemente grande, que implicam
+\[
+  P_{\mathfrak{q}}(M,n+n_0)\geq
+  \operatorname{long}(M/M_{n+n_0})\geq
+  P_{\mathfrak{q}}(M,n)\geq\operatorname{long}(M/M_n)
+\]
+e, portanto, a conclusão.
+\end{proof}
+
+Se $\mathfrak{q}'$ é um segundo ideal de definição, tem-se
+$\mathfrak{q}'\supset\mathfrak{q}^m$ para algum inteiro $m$; logo,
+$P_{\mathfrak{q}'}(M,n)\leq P_{\mathfrak{q}}(M,mn)$; por conseguinte, o \emph{grau}
+de $P_{\mathfrak{q}}(M,n)$ \emph{não depende do ideal de definição}
+$\mathfrak{q}$ considerado; denota-se esse grau por $d(M)$.
+
+\begin{lemma}[16.2.2.2]
+\label{0.16.2.2.2-fr}
+Seja $0\to M'\to M\to M''\to0$ uma sequência exata de $A$-módulos de tipo finito. Então o polinômio
+$P_{\mathfrak{q}}(M,n)\setmin P_{\mathfrak{q}}(M',n)\setmin P_{\mathfrak{q}}(M'',n)$
+tem grau $\leq d(M')\setmin 1\leq d(M)\setmin 1$.
+\end{lemma}
+
+\begin{proof}
+Com efeito, a filtração dos
+$M'_n=M'\cap\mathfrak{q}^nM'$ é $\mathfrak{q}$-boa (Bourbaki,
+\emph{Alg.~comm.}, cap.~III, \S~3, n\textsuperscript{o}~1, prop.~1); como
+$\operatorname{long}(M/\mathfrak{q}^nM)=\operatorname{long}(M''/\mathfrak{q}^nM'')+\operatorname{long}(M'/M'_n)$
+o lema resulta imediatamente de (\EGALink{0.16.2.2.1}{16.2.2.1}), aplicado a $M'$.
+\end{proof}
+
+\begin{theorem}[16.2.3]
+\label{0.16.2.3-fr}
+\textup{(Krull--Chevalley--Samuel).}
+Sejam $A$ um anel semilocal noetheriano, $\mathfrak{r}$ o seu radical,
+$M\neq0$ um $A$-módulo de tipo finito e $d(M)$ o grau do polinômio de
+Hilbert--Samuel de $M$ (para um ideal de definição qualquer de $A$); seja,
+por outro lado, $s(M)$ o ínfimo dos inteiros $n$ tais que existem elementos
+$x_1,\ldots,x_n$ de $\mathfrak{r}$ para os quais
+$M/(x_1M+\ldots+x_nM)$ é de comprimento finito. Então
+\[
+  d(M)=s(M)=\dim(M).
+\]
+\end{theorem}
+
+\begin{lemma}[16.2.3.1]
+\label{0.16.2.3.1-fr}
+Para todo $x\in\mathfrak{r}$, seja ${}_xM$ o submódulo de $M$ formado pelos
+elementos anulados por $x$. Então:
+\begin{enumerate}
+  \item[\rm{(i)}] Tem-se $s(M)\leq s(M/xM)+1$.
+  \item[\rm{(ii)}] Sejam $\mathfrak{p}_i$ os ideais primos pertencentes a
+  $\operatorname{Supp}(M)$ e tais que
+  \[
+    \dim(A/\mathfrak{p}_i)=\dim(M)\quad(1\leq i\leq m).
+  \]
+\end{enumerate}
+Se $x\notin\mathfrak{p}_i$ para todo $i$, tem-se
+$\dim(M/xM)\leq\dim(M)\setmin 1$.
+\begin{enumerate}
+  \item[\rm{(iii)}] Se $\mathfrak{q}$ é um ideal de definição de $A$, o
+  polinômio
+  \[
+    P_{\mathfrak{q}}({}_xM,n)\setmin P_{\mathfrak{q}}(M/xM,n)
+  \]
+  tem grau $\leq d(M)\setmin 1$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+A afirmação (i) é trivial, pois, se $(x_i)_{1\leq i\leq m}$ é tal que, para o
+módulo $N=M/xM$, $N/(x_1N+\ldots+x_mN)$ é de comprimento finito, basta
+observar que esse módulo é isomorfo a
+$M/(xM+x_1M+\ldots+x_mM)$.
+
+Para provar (ii), observa-se que, se $\mathfrak{a}$ é o anulador de $M$, os
+ideais primos que contêm o anulador de $M/xM$ são os que contêm
+$\mathfrak{a}+Ax$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.7.5}{1.7.5}); nenhum dos $\mathfrak{p}_i$ pode,
+portanto, conter $\mathfrak{a}+Ax$ e, pela definição de $\dim(M)$ (\EGALink{0.16.1.7}{16.1.7}),
+toda cadeia de ideais primos que contém $\mathfrak{a}+Ax$ tem comprimento
+$\leq\dim(M)\setmin 1$.
+
+\oldpage[0\textsubscript{IV-1}]{27}
+
+Por fim, para demonstrar (iii), observa-se que há duas sequências exatas
+\[
+  0\to{}_xM\to M\xrightarrow{x}xM\to0,\qquad
+  0\to xM\to M\to M/xM\to0
+\]
+e a afirmação decorre imediatamente do lema (\EGALink{0.16.2.2.2}{16.2.2.2}).
+\end{proof}
+
+A demonstração de (\EGALink{0.16.2.3}{16.2.3}) faz-se em três etapas:
+
+\begin{env}[16.2.3.2]
+\label{0.16.2.3.2-fr}
+\emph{Tem-se} $\dim(M)\leq d(M)$.
+\end{env}
+
+Raciocinemos por indução sobre $d(M)$, sendo trivial o caso $d(M)=0$.
+Suponhamos, portanto, que $d(M)\geq1$, e seja
+$\mathfrak{p}_0\in\operatorname{Supp}(M)$ tal que
+$\dim(A/\mathfrak{p}_0)=\dim(M)$. Isso implica que $\mathfrak{p}_0$ é um
+elemento \emph{minimal} de $\operatorname{Supp}(M)$, logo está associado a
+$M$ (Bourbaki, \emph{Alg.~comm.}, cap.~IV, \S~1, n\textsuperscript{o}~4,
+teorema~2) e, por conseguinte, $M$ contém um submódulo $N$ isomorfo a
+$A/\mathfrak{p}_0$ (\emph{loc.~cit.}, \S~1, n\textsuperscript{o}~1); como
+$d(M)\geq d(N)$ por (\EGALink{0.16.2.2.2}{16.2.2.2}), reduz-se a provar que
+$\dim(N)\leq d(N)$. Seja, então,
+$\mathfrak{p}_0\subset\mathfrak{p}_1\subset\ldots\subset\mathfrak{p}_n$ uma
+cadeia de ideais primos distintos em $A$, e mostremos que $n\leq d(N)$. Isso
+é evidente se $n=0$. Caso contrário, existe
+$x\in\mathfrak{p}_1\cap\mathfrak{r}$ tal que $x\notin\mathfrak{p}_0$, pois a
+relação $\mathfrak{p}_0\supset\mathfrak{p}_1\cap\mathfrak{r}$ implicaria
+$\mathfrak{p}_0\supset\mathfrak{r}$, uma vez que $\mathfrak{p}_0$ não contém
+$\mathfrak{p}_1$; logo $\mathfrak{p}_0$ seria maximal, o que é absurdo.
+Tem-se $\mathfrak{p}_i\in\operatorname{Supp}(N/xN)$ para $i\geq1$, logo
+$n\setmin 1\leq\dim(N/xN)$ (\EGALink{0.16.1.7}{16.1.7}). Como ${}_xN=0$ em virtude da escolha de $x$,
+tem-se $d(N/xN)\leq d(N)\setmin 1$ por (\EGALink{0.16.2.3.1}{16.2.3.1}, (iii)). A hipótese de indução
+implica então $d(N/xN)=\dim(N/xN)\geq n\setmin 1$, logo
+$n\setmin 1\leq d(N)\setmin 1$.
+
+\begin{env}[16.2.3.3]
+\label{0.16.2.3.3-fr}
+\emph{Tem-se} $d(M)\leq s(M)$.
+\end{env}
+
+Seja, com efeito, $(x_i)_{1\leq i\leq n}$ uma família de elementos de
+$\mathfrak{r}$ tal que, pondo
+$\mathfrak{a}=x_1A+\ldots+x_nA$, $M/\mathfrak{a}M$ seja de comprimento finito.
+Os ideais associados a $M/\mathfrak{a}M$ são então maximais (Bourbaki,
+\emph{Alg.~comm.}, cap.~IV, \S~2, n\textsuperscript{o}~5, prop.~7) e, como
+são os únicos ideais primos que contêm
+$\mathfrak{q}=\mathfrak{a}+(\mathfrak{r}\cap\operatorname{Ann}(M))$,
+$A/\mathfrak{q}$ é artiniano (\emph{loc.~cit.}, prop.~9) e $\mathfrak{q}$ é
+um ideal de definição de $A$. Mas tem-se
+$\mathfrak{q}^mM/\mathfrak{q}^{m+1}M=
+\mathfrak{a}^mM/\mathfrak{a}^{m+1}M$ e, se $M$ é gerado por $r$ elementos
+$z_j$, $\mathfrak{a}^mM/\mathfrak{a}^{m+1}M$ é um
+$(A/\mathfrak{q})$-módulo gerado pelas imagens canônicas dos
+$x_1^{\nu_1}x_2^{\nu_2}\ldots x_n^{\nu_n}z_j$ em que
+$\sum_i\nu_i=m$, portanto por $r\binom{m+n\setmin 1}{n\setmin 1}$ elementos; o seu
+comprimento é, por conseguinte, $\leq ar\binom{m+n\setmin 1}{n\setmin 1}$, onde $a$ é uma
+constante, e daí se deduz imediatamente que o grau de
+$P_{\mathfrak{q}}(M,n)$ é $\leq n$; portanto $d(M)\leq s(M)$.
+
+\begin{env}[16.2.3.4]
+\label{0.16.2.3.4-fr}
+\emph{Tem-se} $s(M)\leq\dim(M)$.
+\end{env}
+
+Observemos primeiro que $n=\dim(M)$ é finito por (\EGALink{0.16.2.3.2}{16.2.3.2}). Raciocinemos por
+indução sobre $n$; a proposição é evidente para $n=0$, pois então $M$ é de
+comprimento finito (\EGALink{0.16.1.10}{16.1.10}). Suponhamos $n\geq1$, e sejam
+$\mathfrak{p}_i$ $(1\leq i\leq m)$ os ideais primos de
+$\operatorname{Supp}(M)$ tais que $\dim(A/\mathfrak{p}_i)=n$; a definição dos
+$\mathfrak{p}_i$ mostra que eles são elementos minimais de
+$\operatorname{Supp}(M)$, logo são em número finito (Bourbaki,
+\emph{Alg.~comm.}, cap.~IV, \S~1, n\textsuperscript{o}~4, teorema~2). Como
+$n\geq1$, os $\mathfrak{p}_i$ não são maximais e existe, portanto,
+$x\in\mathfrak{r}$ tal que $x\notin\mathfrak{p}_i$ para todo $i$ (Bourbaki,
+\emph{Alg.~comm.}, cap.~II, \S~1, n\textsuperscript{o}~1, prop.~2). Em virtude
+de (\EGALink{0.16.2.3.1}{16.2.3.1}), tem-se $s(M)\leq s(M/xM)+1$ e
+$\dim(M)\geq\dim(M/xM)+1$; a hipótese de indução implica que
+$s(M/xM)\leq\dim(M/xM)$, de onde se segue a conclusão.
+
+\begin{corollary}[16.2.4]
+\label{0.16.2.4-fr}
+Sob as hipóteses de \textup{(\EGALink{0.16.2.3}{16.2.3})}, tem-se
+\begin{equation}
+\label{0.16.2.4.1-fr}
+\tag{16.2.4.1}
+  \dim_{\widehat{A}}(\widehat{M})=\dim_A(M).
+\end{equation}
+\end{corollary}
+
+\oldpage[0\textsubscript{IV-1}]{28}
+
+\begin{proof}
+Com efeito, $M/\mathfrak{r}^nM$ e
+$\widehat{M}/\widehat{\mathfrak{r}}^n\widehat{M}$ são isomorfos, logo
+$d(\widehat{M})=d(M)$.
+\end{proof}
+
+\begin{corollary}[16.2.5]
+\label{0.16.2.5-fr}
+A dimensão de um anel semilocal noetheriano $A$ é finita e igual ao número
+mínimo de elementos do radical de $A$ que geram um ideal de definição.
+\end{corollary}
+
+\begin{proof}
+Esta é a igualdade $s(M)=\dim(M)$ para $M=A$.
+\end{proof}
+
+Em particular:
+
+\begin{corollary}[16.2.6]
+\label{0.16.2.6-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak{m}$ o seu ideal maximal e
+$k=A/\mathfrak{m}$ o seu corpo residual; tem-se
+\begin{equation}
+\label{0.16.2.6.1-fr}
+\tag{16.2.6.1}
+  \dim(A)\leq\operatorname{rg}_k(\mathfrak{m}/\mathfrak{m}^2).
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Com efeito, sabe-se que, se os $x_i$ $(1\leq i\leq n)$ são elementos de
+$\mathfrak{m}$ cujas classes módulo $\mathfrak{m}^2$ formam uma base do
+$k$-espaço vetorial $\mathfrak{m}/\mathfrak{m}^2$, então os $x_i$ geram
+$\mathfrak{m}$ (Bourbaki, \emph{Alg.~comm.}, cap.~II, \S~3,
+n\textsuperscript{o}~2, cor.~2 da prop.~4).
+\end{proof}
+
+\begin{proposition}[16.2.7]
+\label{0.16.2.7-fr}
+Sejam $k$ um corpo, $B$ uma $k$-álgebra graduada de tipo finito em graus
+positivos, gerada por seus elementos homogêneos de grau 1 e tal que $B_0=k$;
+sejam $E$ um $B$-módulo graduado de tipo finito, de modo \textup{(\textbf{III}, \EGALink{III.2.5.4}{2.5.4})} que, para
+$n$ suficientemente grande, $\operatorname{rg}_k(E_n)=r(n)$ é da forma
+$\Phi(n)\setmin\Phi(n\setmin 1)$, onde $\Phi$ é um polinômio em $n$ de grau $d$. Então
+existe em $B$ uma família $(t_i)_{1\leq i\leq d}$ de $d$ elementos homogêneos
+de graus $\geq1$ tais que $E/(\sum_i t_iE)$ tem posto finito sobre $k$.
+\end{proposition}
+
+\begin{proof}
+Seja $\mathfrak{q}$ o ideal maximal $\bigoplus_{n\geq1}B_n$ de $B$ e, para
+todo $n$, seja $E'_{\boldsymbol{n}}$ o $B$-submódulo $\bigoplus_{h\geq n+1}E_h$ de $E$.
+Todo elemento de $B\setmin\mathfrak{q}$ determina uma homotetia injetiva no
+$B$-módulo artiniano $E/E'_n$, e essa homotetia é, portanto, bijetiva
+(Bourbaki, \emph{Alg.}, cap.~VIII, \S~2, n\textsuperscript{o}~2, lema~3), o
+que implica que $(E/E'_n)_{\mathfrak{q}}$ se identifica com $E/E'_n$; como o
+corpo residual de $B_{\mathfrak{q}}$ é $k$, deduz-se da hipótese que
+$\operatorname{long}_{B_{\mathfrak{q}}}((E/E'_n)_{\mathfrak{q}})$ é um
+polinômio em $n$ de grau $d$. Por outro lado, como $E$ é um $B$-módulo
+de tipo finito e $B$ é gerado por seus elementos homogêneos de grau 1, a
+filtração $(E'_n)$ sobre $E$ é $\mathfrak{q}$-boa (Bourbaki,
+\emph{Alg.~comm.}, cap.~III, \S~1, n\textsuperscript{o}~3, lema~1); logo a
+filtração $((E'_{\boldsymbol{n}})_{\mathfrak{q}})$ sobre $E_{\mathfrak{q}}$ é
+$\mathfrak{q}B_{\mathfrak{q}}$-boa. Como $B_{\mathfrak{q}}$ é um anel local
+noetheriano, conclui-se de (\EGALink{0.16.2.3}{16.2.3}) e (\EGALink{0.16.2.2.1}{16.2.2.1}) que
+$\dim(E_{\mathfrak{q}})=d$. Raciocinemos então por indução sobre $d$, sendo o
+lema evidente se $d=0$. Suponhamos $d\geq1$ e observemos que os ideais primos
+minimais $\mathfrak{p}_i$ $(1\leq i\leq r)$ em
+$\operatorname{Ass}(E)$ são \emph{graduados} (Bourbaki,
+\emph{Alg.~comm.}, cap.~IV, \S~3, n\textsuperscript{o}~1, prop.~1), e que
+$\mathfrak{q}$ é distinto da união dos $\mathfrak{p}_i$, pois $d\geq1$; há,
+portanto, um elemento \emph{homogêneo} $t_1\in\mathfrak{q}$ que não pertence
+a nenhum dos $\mathfrak{p}_i$ (Bourbaki, \emph{Alg.~comm.}, cap.~III, \S~1,
+n\textsuperscript{o}~4, prop.~8). Como os ideais primos
+$(\mathfrak{p}_i)_{\mathfrak{q}}$ são os elementos minimais de
+$\operatorname{Ass}(E_{\mathfrak{q}})$ (Bourbaki, \emph{Alg.~comm.}, cap.~IV,
+\S~1, n\textsuperscript{o}~2, prop.~5), tem-se
+$\dim(E_{\mathfrak{q}}/t_1E_{\mathfrak{q}})=d\setmin 1$ (\EGALink{0.16.3.4}{16.3.4}). Basta então
+aplicar a hipótese de indução ao $B$-módulo graduado $E/t_1E$ para obter a
+conclusão.
+\end{proof}
+
+\subsection{Sistemas de parâmetros em um anel local noetheriano.}
+\label{subsection:0.16.3-fr}
+
+\begin{proposition}[16.3.1]
+\label{0.16.3.1-fr}
+Sejam $A$ um anel noetheriano, $\mathfrak{p}$ um ideal primo de $A$ e $n$ um
+inteiro. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[{\upshape a)}] $\operatorname{ht}(\mathfrak{p})=
+  \dim(A_{\mathfrak{p}})\leq n$;
+  \item[{\upshape b)}] Existem $n$ elementos $x_i$ de $A$ $(1\leq i\leq n)$ tais que
+  $\mathfrak{p}$ é minimal no conjunto dos ideais primos que contêm o ideal
+  $\mathfrak{a}$ gerado pelos $x_i$ \textup{(em outras palavras,}
+  $V(\mathfrak{p})$ é uma componente irredutível de $V(\mathfrak{a})$).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A condição $b)$ implica que $\mathfrak{a}A_{\mathfrak{p}}$ é um ideal de
+definição de $A_{\mathfrak{p}}$, donde $a)$ em virtude de (\EGALink{0.16.2.5}{16.2.5}).
+Reciprocamente, se $a)$ se verifica, existe um ideal de definição
+$\mathfrak{b}$ de $A_{\mathfrak{p}}$ gerado por $n$ elementos $x_i/s$, com
+$s\in A\setmin\mathfrak{p}$. Em virtude da correspondência biunívoca entre ideais
+primos de $A_{\mathfrak{p}}$ e ideais primos de $A$ contidos em
+$\mathfrak{p}$, o ideal $\mathfrak{a}$ de $A$ gerado pelos $x_i$ verifica
+$b)$.
+\end{proof}
+
+\oldpage[0\textsubscript{IV-1}]{29}
+
+Para $n=1$, obtém-se o caso particular:
+
+\begin{corollary}[16.3.2]
+\label{0.16.3.2-fr}
+\textup{(«~Hauptidealsatz~»).}
+Para que um ideal primo de um anel noetheriano tenha altura $\leq1$, é
+necessário e suficiente que seja minimal no conjunto dos ideais primos que
+contêm um ideal principal conveniente.
+\end{corollary}
+\begin{corollary}[16.3.3]
+\label{0.16.3.3-fr}
+\textup{(Artin-Tate).}
+Seja $A$ um anel íntegro noetheriano. As condições seguintes são
+equivalentes:
+\begin{enumerate}
+  \item[{\upshape a)}] $A$ é um anel semilocal de dimensão $\leq1$.
+  \item[{\upshape b)}] Existe $f\neq0$ em $A$ tal que $A_f$ é um corpo.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+A condição $a)$ equivale a dizer que $A$ tem apenas um número finito de ideais
+primos $\mathfrak{m}_i\neq0$ e que todos esses ideais são maximais ($0$ sendo
+um ideal primo). Como o produto dos $\mathfrak{m}_i$ não é nulo, pois $A$ é um
+anel íntegro, um elemento $f\neq0$ desse produto pertence a todos os
+$\mathfrak{m}_i$; portanto, $(0)$ é o único ideal primo do anel íntegro $A_f$, isto é, $A_f$ é um corpo. (Observe-se que esta parte da
+demonstração não usa o fato de $A$ ser noetheriano.) Provemos agora que $b)$
+implica $a)$; a hipótese $b)$ significa que todo ideal primo
+$\mathfrak{p}\neq0$ de $A$ contém $f$. Sejam $\mathfrak{p}_i$
+$(1\leq i\leq n)$ os ideais primos minimais entre os que contêm $f$ (em número
+finito, pois $A/fA$ é noetheriano); basta provar que os $\mathfrak{p}_i$ são
+ideais \emph{maximais}, pois então todo ideal primo $\neq0$ contém
+necessariamente um dos $\mathfrak{p}_i$ e, portanto, é igual a ele. Suponhamos,
+pois, que exista um ideal maximal $\mathfrak{m}$ que contenha um dos
+$\mathfrak{p}_i$ e seja distinto de $\mathfrak{p}_i$; então $\mathfrak{m}$ não
+está contido na união dos $\mathfrak{p}_i$ (Bourbaki,
+\emph{Alg.~comm.}, cap.~II, \S~1, n\textsuperscript{o}~1, prop.~2), isto é,
+existe $g\in\mathfrak{m}$ que não pertence a nenhum dos $\mathfrak{p}_i$. Seja
+$\mathfrak{q}$ um dos ideais primos minimais entre os que contêm $g$; decorre
+do «~Hauptidealsatz~» (\EGALink{0.16.3.2}{16.3.2}) que $\mathfrak{q}$ tem altura 1, logo
+$\neq0$; portanto, contém $f$ e, assim, também um dos $\mathfrak{p}_i$; como
+$g\in\mathfrak{q}$ e $g$ não pertence a nenhum dos $\mathfrak{p}_i$,
+$\mathfrak{q}$ é distinto dos $\mathfrak{p}_i$ e teria, então, altura
+$\geq2$, o que é uma contradição.
+\end{proof}
+
+\begin{proposition}[16.3.4]
+\label{0.16.3.4-fr}
+Sejam $A$ um anel semilocal noetheriano, $\mathfrak{r}$ o seu radical, $M$ um
+$A$-módulo de tipo finito e $\mathfrak{p}_i$ os elementos de
+$\operatorname{Supp}(M)$ tais que
+$\dim(A/\mathfrak{p}_i)=\dim(M)$. Então os $\mathfrak{p}_i$ são elementos
+minimais de $\operatorname{Ass}(M)$, e tem-se
+$\dim(M/\mathfrak{p}_iM)=\dim(M)$. Para todo $x\in\mathfrak{r}$, tem-se
+\begin{equation}
+\label{0.16.3.4.1-fr}
+\tag{16.3.4.1}
+  \dim(M/xM)\geq\dim(M)\setmin 1.
+\end{equation}
+Além disso, para que os dois membros de \textup{(\EGALink{0.16.3.4.1}{16.3.4.1})} sejam iguais, é necessário
+e suficiente que $x$ não pertença a nenhum dos $\mathfrak{p}_i$.
+\end{proposition}
+
+\begin{proof}
+A primeira afirmação é imediata, pois os $\mathfrak{p}_i$ são, por definição,
+elementos minimais de $\operatorname{Supp}(M)$ (\EGALink{0.16.1.6}{16.1.6}), e estes últimos são
+também elementos minimais de $\operatorname{Ass}(M)$ (Bourbaki,
+\emph{Alg.~comm.}, cap.~IV, \S~1, n\textsuperscript{o}~4, teorema~2). Além disso,
+$\operatorname{Supp}(M/\mathfrak{p}_iM)$ é o conjunto dos ideais primos que
+contêm $\mathfrak{p}_i$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.7.5}{1.7.5}), portanto
+$\dim(M/\mathfrak{p}_iM)=\dim(A/\mathfrak{p}_i)=\dim(M)$.
+
+Ponhamos $N=M/xM$. Se $x_1,\ldots,x_n$ são elementos de $\mathfrak{r}$ tais
+que $N/(x_1N+\ldots+x_nN)$ tenha comprimento finito, isso significa que
+$M/(xM+x_1M+\ldots+x_nM)$ tem comprimento finito, donde a desigualdade
+(\EGALink{0.16.3.4.1}{16.3.4.1}) em virtude de (\EGALink{0.16.2.3}{16.2.3}).
+
+O fato de os dois membros de (\EGALink{0.16.3.4.1}{16.3.4.1}) serem iguais quando $x$ não pertence a
+nenhum dos $\mathfrak{p}_i$ decorre de (\EGALink{0.16.3.4.1}{16.3.4.1}) e de (\EGALink{0.16.2.3.1}{16.2.3.1}).
+Reciprocamente, se
+\oldpage[0\textsubscript{IV-1}]{30}
+$\dim(M/xM)=\dim(M)\setmin 1$, nenhum dos $\mathfrak{p}_i$ pode pertencer a
+$\operatorname{Supp}(M/xM)$, e os ideais primos desse suporte são os que
+contêm $\operatorname{Ann}(M)+Ax$; como os $\mathfrak{p}_i$ contêm
+$\operatorname{Ann}(M)$, não podem conter $x$.
+\end{proof}
+
+\begin{corollary}[16.3.5]
+\label{0.16.3.5-fr}
+Com as notações de \textup{(\EGALink{0.16.3.4}{16.3.4})}, para todo ideal
+$\mathfrak{a}\subset\mathfrak{p}_i$, tem-se
+$\dim(M/\mathfrak{a}M)=\dim(M)$ e, pondo
+$N=M/\mathfrak{a}M$, a relação $\dim(M/xM)=\dim(M)\setmin 1$ implica
+$\dim(N/xN)=\dim(N)\setmin 1$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, $\operatorname{Supp}(N)$ é o conjunto dos ideais primos que contêm
+$\mathfrak{a}+\operatorname{Ann}(M)$, portanto $\mathfrak{p}_i$ pertence a
+$\operatorname{Supp}(N)$ e, como
+$\dim(N)\leq\dim(M)=\dim(A/\mathfrak{p}_i)$, tem-se
+$\dim(A/\mathfrak{p}_i)=\dim(N)$; além disso, os ideais primos
+$\mathfrak{q}\in\operatorname{Supp}(N)$ tais que
+$\dim(A/\mathfrak{q})=\dim(N)$ são alguns dos $\mathfrak{p}_j$; se $x$ não
+pertence a nenhum dos $\mathfrak{p}_j$, tem-se, portanto,
+$\dim(N/xN)=\dim(N)\setmin 1$ em virtude de (\EGALink{0.16.3.4}{16.3.4}).
+\end{proof}
+
+\begin{definition}[16.3.6]
+\label{0.16.3.6-fr}
+Sejam $A$ um anel semilocal noetheriano, $\mathfrak{r}$ o seu radical e $M$ um
+$A$-módulo de tipo finito, e ponhamos $n=\dim(M)$. Chama-se sistema de
+parâmetros para $M$ todo sistema $(x_i)_{1\leq i\leq n}$ de $n$ elementos de
+$\mathfrak{r}$ tal que $M/(x_1M+\ldots+x_nM)$ tenha comprimento finito.
+\end{definition}
+
+Viu-se em (\EGALink{0.16.2.3}{16.2.3}) que tais sistemas sempre existem.
+
+Viu-se, no decorrer da demonstração de (\EGALink{0.16.2.3.3}{16.2.3.3}), que, se
+$\mathfrak{J}=\sum_{i=1}^n x_iA$ é tal que $M/\mathfrak{J}M$ tem comprimento
+finito, $\mathfrak{q}=\mathfrak{J}+\operatorname{Ann}(M)$ é um \emph{ideal de
+definição} de $A$; reciprocamente, se assim for, $M/\mathfrak{J}M$ é um módulo de tipo finito
+  sobre o anel artiniano $A/\mathfrak{q}$ e, portanto, tem
+comprimento finito. Assim, é equivalente dizer que
+$(x_i)_{1\leq i\leq n}$ é um sistema de parâmetros \emph{para $M$} ou
+\emph{para $A/\operatorname{Ann}(M)$} (ou ainda que suas imagens em
+$A/\operatorname{Ann}(M)$ formam um sistema de parâmetros para esse anel).
+Se $(x_i)_{1\leq i\leq n}$ é um sistema de parâmetros para $M$, o mesmo vale
+para $(x_i^k)$, para todo inteiro $k\geq1$, pois, em virtude do que precede,
+pode-se reduzir ao caso $M=A$; e, se $\mathfrak{J}$ é um ideal de definição
+de $A$, o ideal $\sum_{i=1}^n x_i^kA$ contém $\mathfrak{J}^{kn}$ e, portanto,
+é também um ideal de definição.
+
+\begin{proposition}[16.3.7]
+\label{0.16.3.7-fr}
+Sejam $A$ um anel semilocal noetheriano, $\mathfrak{r}$ o seu radical,
+$x_1,\ldots,x_k$ elementos de $\mathfrak{r}$ e $M$ um $A$-módulo de tipo finito.
+
+Tem-se, então,
+\begin{equation}
+\label{0.16.3.7.1-fr}
+\tag{16.3.7.1}
+  \dim(M/(x_1M+\ldots+x_kM))\geq\dim(M)\setmin k.
+\end{equation}
+
+Além disso, para que os dois membros de \textup{(\EGALink{0.16.3.7.1}{16.3.7.1})} sejam iguais, é necessário
+e suficiente que existam elementos $x_i$
+$(k+1\leq i\leq n=\dim(M))$ de $\mathfrak{r}$ tais que
+$(x_i)_{1\leq i\leq n}$ seja um sistema de parâmetros para $M$.
+\end{proposition}
+
+\begin{proof}
+A desigualdade (\EGALink{0.16.3.7.1}{16.3.7.1}) decorre de (\EGALink{0.16.3.4.1}{16.3.4.1}) por indução sobre $k$. Se os
+dois membros de (\EGALink{0.16.3.7.1}{16.3.7.1}) são iguais e se $x_{k+1},\ldots,x_n$ é um sistema
+de parâmetros para $M/(x_1M+\ldots+x_kM)$, é claro que
+$M/(x_1M+\ldots+x_kM+x_{k+1}M+\ldots+x_nM)$ tem comprimento finito; portanto,
+$(x_i)_{1\leq i\leq n}$ é um sistema de parâmetros para $M$; reciprocamente,
+se existem $x_i$ $(k+1\leq i\leq n)$ com essa propriedade e se se põe
+$N=M/(x_1M+\ldots+x_kM)$, é claro que
+$N/(x_{k+1}N+\ldots+x_nN)$ tem comprimento finito, logo
+$\dim(N)\leq n\setmin k$, e os dois membros são iguais em virtude de (\EGALink{0.16.3.7.1}{16.3.7.1}).
+\end{proof}
+
+\oldpage[0\textsubscript{IV-1}]{31}
+
+\begin{proposition}[16.3.8]
+\label{0.16.3.8-fr}
+Sejam $A$ um anel semilocal noetheriano, $X=\operatorname{Spec}(A)$ o seu
+espectro, $\mathfrak{a}$ um ideal de $A$ distinto de $A$ tal que
+$\operatorname{codim}(V(\mathfrak{a}),X)=r>0$. Existem então $r$ elementos
+$x_1,\ldots,x_r$ de $\mathfrak{a}$, que fazem parte de um sistema de parâmetros
+de $A$, tais que
+\[
+  \operatorname{codim}(V(\mathfrak{a}),
+  V(Ax_1+\ldots+Ax_r))=0.
+\]
+\end{proposition}
+
+\begin{proof}
+Sejam $\mathfrak{p}_i$ $(1\leq i\leq m)$ os ideais primos minimais do
+anel $A$, e $\mathfrak{q}_j$ $(1\leq i\leq n)$ os ideais primos minimais
+entre os que contêm $\mathfrak{a}$~; tem-se (\EGALink{0.14.2.1}{14.2.1})
+$\operatorname{codim}(V(\mathfrak{a}),X)=\inf_j(\operatorname{codim}(V(\mathfrak{q}_j),X))=\inf_j(\dim(A_{\mathfrak{q}_j}))$
+(\EGALink{0.16.1.3.2}{16.1.3.2}). A hipótese $r>0$ implica que $\mathfrak{a}$ não está contido em
+nenhum dos $\mathfrak{p}_i$~; por conseguinte, existe $x\in\mathfrak{a}$ que
+não pertence a nenhum dos $\mathfrak{p}_i$ (Bourbaki, \emph{Alg.~comm.},
+cap.~II, \S~1, n\textsuperscript{o}~1, prop.~2). Tem-se como acima
+$\operatorname{codim}(V(\mathfrak{a}),V(Ax))=\inf_j(\dim((A/Ax)_{\mathfrak{q}_j/Ax}))=\inf_j(\dim(A_{\mathfrak{q}_j}/A_{\mathfrak{q}_j}x))$~;
+mas como $x/1$ não está contido em nenhum dos ideais primos minimais de
+$A_{\mathfrak{q}_j}$ tem-se
+$\dim(A_{\mathfrak{q}_j}/A_{\mathfrak{q}_j}x)
+=\dim(A_{\mathfrak{q}_j})-1$ (\EGALink{0.16.3.4}{16.3.4}), donde
+$\operatorname{codim}(V(\mathfrak{a}),V(Ax))=r-1$. Pela mesma razão, tem-se
+$\dim(A/Ax)=\dim(A)-1$. Raciocinemos agora por indução sobre $r$~; se
+$r>1$, existem $r-1$ elementos $x'_i$ $(2\leq i\leq r)$ de $A'=A/Ax$,
+que fazem parte de um sistema de parâmetros desse anel, pertencem a
+$\mathfrak{a}/Ax$ e são tais que
+$\operatorname{codim}(V(\mathfrak{a}/Ax),V(A'x'_2+\ldots+A'x'_r))=0$.
+Seja $(x'_i)_{r+1\leq i\leq s}$ uma família de elementos de $A'$ tal que
+$(x'_i)_{2\leq i\leq s}$ seja um sistema de parâmetros de $A'$~; para todo
+$i$ tal que $2\leq i\leq s$, seja $x_i$ um representante da classe $x'_i$ em
+$A$, com $x_i\in\mathfrak{a}$ para $2\leq i\leq r$~; é imediato que
+$A/(Ax+Ax_2+\ldots+Ax_s)$ tem comprimento finito, e como $\dim(A)=s$, vê-se
+que $x_1=x$ e os $x_i$ de índices $i\geq2$ satisfazem as condições do
+enunciado.
+\end{proof}
+
+\begin{proposition}[16.3.9]
+\label{0.16.3.9-fr}
+Sejam $A$, $B$ dois anéis locais noetherianos, $\mathfrak{m}$ o ideal maximal
+de $A$, $k$ seu corpo residual, $\varphi:A\to B$ um homomorfismo local.
+\begin{enumerate}
+  \item[\rm{(i)}] Tem-se
+  \begin{equation}
+  \label{0.16.3.9.1-fr}
+  \tag{16.3.9.1}
+    \dim(B)\leq\dim(A)+\dim(B\otimes_A k).
+  \end{equation}
+  \item[\rm{(ii)}] Sejam $M\neq0$ um $A$-módulo de tipo finito e $N\neq0$ um
+  $B$-módulo de tipo finito. Tem-se
+  \begin{equation}
+  \label{0.16.3.9.2-fr}
+  \tag{16.3.9.2}
+    \dim_B(M\otimes_A N)
+    \leq\dim_A(M)+\dim_{B\otimes_A k}(N\otimes_A k).
+  \end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Sejam $m$ a dimensão de $A$ e $(s_i)_{1\leq i\leq m}$ um sistema de
+parâmetros de $A$ (\EGALink{0.16.3.6}{16.3.6}), de modo que, se
+$\mathfrak{a}=\sum_i s_iA$, $A/\mathfrak{a}$ é um $A$-módulo de comprimento
+finito. Então, o anel $A/\mathfrak{a}$ é artiniano, logo o ideal maximal
+$\mathfrak{m}/\mathfrak{a}$ desse anel é nilpotente~; o ideal
+$\mathfrak{m}B/\mathfrak{a}B$ de $B/\mathfrak{a}B$, imagem de
+$(\mathfrak{m}/\mathfrak{a})\otimes_A B$, é, portanto, também nilpotente e,
+por conseguinte, tem-se
+$\dim(B/\mathfrak{a}B)=\dim(B/\mathfrak{m}B)$ (pois os espectros desses dois
+anéis têm o mesmo espaço subjacente). Por outro lado
+$B/\mathfrak{a}B=B/(s_1B+\ldots+s_mB)$, e as imagens dos $s_i$ em $B$
+pertencem ao ideal maximal de $B$. Por conseguinte (\EGALink{0.16.3.7}{16.3.7}), tem-se
+\[
+  \dim(B)\leq m+\dim(B\otimes_A k)
+\]
+o que não é senão (\EGALink{0.16.3.9.1}{16.3.9.1}).
+
+Para provar (\EGALink{0.16.3.9.2}{16.3.9.2}), observemos que, se $\mathfrak{r}$
+(resp.~$\mathfrak{s}$) é o anulador de $\mathbf{M}$ (resp.~$N$)
+\oldpage[0\textsubscript{IV-1}]{32}
+em $A$ (resp.~$B$), tem-se
+$\dim_A(M)=\dim(A/\mathfrak{r})$, $\dim_B(N)=\dim(B/\mathfrak{s})$ por
+definição (\EGALink{0.16.1.7}{16.1.7})~; por outro lado, $\operatorname{Supp}(M\otimes_A N)$ é um
+subconjunto fechado de $\operatorname{Spec}(B)$ que se identifica (\textbf{I}, \EGALink{I.9.1.13}{9.1.13})
+com
+$\operatorname{Supp}(M)\times_{\operatorname{Spec}(A)}\operatorname{Supp}(N)=\operatorname{Spec}((B/\mathfrak{s})\otimes_A(A/\mathfrak{r}))=\operatorname{Spec}(B/(\mathfrak{s}+\mathfrak{r}B))$.
+Como $N\otimes_A k$ é um $B$-módulo de tipo finito, tem-se
+$\dim_{B\otimes_A k}(N\otimes_A k)=\dim_B(N\otimes_A k)$ (\EGALink{0.16.1.9}{16.1.9}), e
+$\operatorname{Supp}(N\otimes_A k)$ é igual a
+$\operatorname{Spec}(B/(\mathfrak{s}+\mathfrak{m}B))$ pelo mesmo raciocínio
+que acima. Aplicando (\EGALink{0.16.3.9.1}{16.3.9.1}) a $A/\mathfrak{r}$ e a
+$B/(\mathfrak{s}+\mathfrak{r}B)$, obtém-se
+\[
+  \dim(B/(\mathfrak{s}+\mathfrak{r}B))
+  \leq\dim(A/\mathfrak{r})+
+  \dim(B/(\mathfrak{s}+\mathfrak{m}B))
+\]
+o que não é senão (\EGALink{0.16.3.9.2}{16.3.9.2}).
+\end{proof}
+
+\begin{corollary}[16.3.10]
+\label{0.16.3.10-fr}
+Sob as hipóteses de (\EGALink{0.16.3.9}{16.3.9}), se $\mathfrak{m}B$ é um ideal de definição
+de $B$, tem-se $\dim(B)\leq\dim(A)$~; se, além disso, $A$ é íntegro e
+$\dim(A)=\dim(B)$, $\varphi$ é injetivo.
+\end{corollary}
+
+\begin{proof}
+A primeira afirmação decorre de (\EGALink{0.16.3.9}{16.3.9}), pois então
+$\dim(B/\mathfrak{m}B)=0$. Pode-se, aliás, substituir $A$ por
+$\varphi(A)$, logo $\dim(B)\leq\dim(\varphi(A))$~; se
+$\mathfrak{a}=\operatorname{Ker}(\varphi)\neq0$, e se $A$ é íntegro, tem-se
+$\dim(\varphi(A))=\dim(A/\mathfrak{a})<\dim(A)$ (\EGALink{0.16.1.2.2}{16.1.2.2}), portanto só se
+pode ter $\dim(A)=\dim(B)$ se $\mathfrak{a}=0$.
+\end{proof}
+
+\subsection[Profundidade e coprofundidade]{Profundidade e
+coprofundidade\protect\footnote{Na 3\textsuperscript{a} parte do cap.~III, desenvolvemos
+a noção de profundidade do ponto de vista cohomológico e em um contexto mais
+geral.}.}
+\label{subsection:0.16.4-fr}
+
+\begin{proposition}[16.4.1]
+\label{0.16.4.1-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak{m}$ o seu ideal maximal e $M$
+um $A$-módulo de tipo finito. Então, toda sequência $M$-regular
+$(x_i)_{1\leq i\leq r}$ (\EGALink{0.15.1.7}{15.1.7}) formada por elementos de $\mathfrak{m}$ faz
+parte de um sistema de parâmetros para $M$.
+\end{proposition}
+
+\begin{proof}
+Raciocinemos por indução sobre $r$~; consideremos o $A$-módulo
+\[
+  N=M/(x_1M+\ldots+x_{r-1}M)~;
+\]
+por hipótese, $x_1,\ldots,x_{r-1}$ fazem parte de um sistema de
+parâmetros para $M$, logo $\dim(N)=\dim(M)-(r-1)$ (\EGALink{0.16.3.7}{16.3.7}). Como, por
+hipótese, a homotetia de razão $x_r$ em $N$ é injetiva, $x_r$ não pertence a
+nenhum dos ideais primos associados a $N$, logo (\EGALink{0.16.3.4}{16.3.4}) tem-se
+$\dim(N/x_rN)=\dim(N)-1$, o que também se escreve
+\[
+  \dim(M/(x_1M+\ldots+x_rM))=\dim(M)-r~;
+\]
+a conclusão decorre, portanto, de (\EGALink{0.16.3.7}{16.3.7}).
+\end{proof}
+
+Para um $A$-módulo $M\neq0$, uma sequência $M$-regular de elementos de
+$\mathfrak{m}$ tem, portanto, \emph{no máximo} $\dim(M)$ elementos.
+
+\begin{lemma}[16.4.2]
+\label{0.16.4.2-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak{m}$ o seu ideal maximal,
+$k=A/\mathfrak{m}$ o seu corpo residual e $M$ um $A$-módulo. Para que uma
+sequência $M$-regular $(x_i)_{1\leq i\leq n}$ de elementos de $\mathfrak{m}$
+seja maximal, é necessário e suficiente que se tenha
+$\operatorname{Hom}_A(k,M/(x_1M+\ldots+x_nM))\neq0$.
+\end{lemma}
+
+\begin{proof}
+Dizer que $(x_i)$ é maximal significa que, para nenhum $x\in\mathfrak{m}$, a
+homotetia de razão $x$ em $N=M/(x_1M+\ldots+x_nM)$ é injetiva, ou ainda que
+$\mathfrak{m}$ está contido na união dos ideais primos associados a $N$
+(Bourbaki, \emph{Alg.~comm.}, cap.~IV, \S~1, n\textsuperscript{o}~1, cor.~2
+da prop.~2), logo é igual a um destes últimos, uma vez que é um ideal
+\oldpage[0\textsubscript{IV-1}]{33}
+maximal (Bourbaki, \emph{Alg.~comm.}, cap.~II, \S~1, n\textsuperscript{o}~1,
+prop.~2)~; em outras palavras, existe um elemento $z\in N$ cujo anulador é
+$\mathfrak{m}$ e, por conseguinte, o submódulo $Az$ de $N$ é isomorfo a
+$A/\mathfrak{m}=k$~; daí o lema.
+\end{proof}
+
+\begin{lemma}[16.4.3]
+\label{0.16.4.3-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak{m}$ seu ideal maximal,
+$k=A/\mathfrak{m}$ seu corpo residual, $M$ um $A$-módulo,
+$(x_i)_{1\leq i\leq n}$ uma sequência $M$-regular de elementos de
+$\mathfrak{m}$. Então os $A$-módulos
+$\operatorname{Hom}_A(k,M/(x_1M+\ldots+x_nM))$ e $\operatorname{Ext}^n_A(k,M)$
+são isomorfos e, para $n\geq1$, são também isomorfos a
+$\operatorname{Ext}^{n-1}_A(k,M/x_1M)$.
+\end{lemma}
+
+\begin{proof}
+Raciocinemos por indução sobre $n$, sendo a proposição evidente para $n=0$.
+Ponhamos $N=M/x_1M$~; a sequência $(x_i)_{2\leq i\leq n}$ é $N$-regular, logo
+\[
+  \operatorname{Hom}_A(k,M/(x_1M+\ldots+x_nM))
+  =\operatorname{Hom}_A(k,N/(x_2N+\ldots+x_nN))
+\]
+é isomorfo a $\operatorname{Ext}^{n-1}_A(k,N)$ em virtude da hipótese de
+indução. Consideremos então a sequência exata
+$0\to M\xrightarrow{x_1}M\to M/x_1M=N\to0$~; dela se deduz a sequência exata de
+Ext
+\begin{equation}
+\label{0.16.4.3.1-fr}
+\tag{16.4.3.1}
+  \operatorname{Ext}^{n-1}_A(k,M)
+  \to\operatorname{Ext}^{n-1}_A(k,N)
+  \to\operatorname{Ext}^n_A(k,M)
+  \xrightarrow{x_1}\operatorname{Ext}^n_A(k,M).
+\end{equation}
+
+Em virtude da hipótese de indução, $\operatorname{Ext}^{n-1}_A(k,M)$ é
+isomorfo a
+\[
+  \operatorname{Hom}_A(k,M/(x_1M+\ldots+x_{n-1}M)),
+\]
+que é nulo, pois $(x_i)_{1\leq i\leq n-1}$ não é uma sequência
+$M$-regular maximal (\EGALink{0.16.4.2}{16.4.2}). Por outro lado, como
+$x_1\in\mathfrak{m}$, a homotetia de razão $x_1$ no $A$-módulo
+$\operatorname{Hom}_A(k,T)$ é nula para todo $A$-módulo $T$, logo o mesmo vale
+para a homotetia de razão $x_1$ em todo $A$-módulo
+$\operatorname{Ext}^m_A(k,T)$~; as afirmações do lema decorrem, portanto,
+imediatamente da sequência exata (\EGALink{0.16.4.3.1}{16.4.3.1}).
+\end{proof}
+
+\begin{corollary}[16.4.4]
+\label{0.16.4.4-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak{m}$ seu ideal maximal,
+$k=A/\mathfrak{m}$ seu corpo residual e $M$ um $A$-módulo de tipo finito
+$\neq0$. Todas as sequências $M$-regulares maximais de elementos de
+$\mathfrak{m}$ têm o mesmo número de elementos, que é o menor inteiro $n$
+tal que $\operatorname{Ext}^n_A(k,M)\neq0$.
+\end{corollary}
+
+\begin{definition}[16.4.5]
+\label{0.16.4.5-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak{m}$ seu ideal maximal e $M$ um
+$A$-módulo de tipo finito. Chama-se profundidade de $M$, e denota-se
+por $\operatorname{prof}_A M$ ou $\operatorname{prof}(M)$, o supremo do número
+de elementos de uma sequência $M$-regular formada por elementos de
+$\mathfrak{m}$.
+\end{definition}
+
+Tem-se, portanto, $\operatorname{prof}(M)=+\infty$ se e somente
+se $M=0$ e, por (\EGALink{0.16.4.1}{16.4.1}),
+\begin{equation}
+\label{0.16.4.5.1-fr}
+\tag{16.4.5.1}
+  \operatorname{prof}(M)\leq\dim(M)\quad\text{se}\quad M\neq0.
+\end{equation}
+
+Tem-se evidentemente $\operatorname{prof}(M^k)=\operatorname{prof}(M)$ para
+todo $k>0$.
+
+\begin{proposition}[16.4.6]
+\EGAReaderTarget{canon-ref.0.16.4.6-fr}{0.16.4.6-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak{m}$ seu ideal maximal e $M$ um
+$A$-módulo de tipo finito.
+\begin{enumerate}
+  \item[\rm{(i)}] Para que $\operatorname{prof}(M)=0$, é necessário e suficiente
+  que $\mathfrak{m}\in\operatorname{Ass}(M)$ \textup{(ou ainda que exista
+  um submódulo de $M$ isomorfo ao corpo residual $k=A/\mathfrak{m}$ de $A$)}.
+  \item[\rm{(ii)}] Para todo elemento $M$-regular $x$ pertencente a
+  $\mathfrak{m}$, tem-se
+  \begin{equation}
+  \label{0.16.4.6.1-fr}
+  \tag{16.4.6.1}
+    \operatorname{prof}(M/xM)=\operatorname{prof}(M)-1.
+  \end{equation}
+  \item[\rm{(iii)}] Se $M\neq0$, tem-se
+  \begin{equation}
+  \label{0.16.4.6.2-fr}
+  \tag{16.4.6.2}
+    \operatorname{prof}(M)
+    \leq\inf_{\mathfrak{p}\in\operatorname{Ass}(M)}\dim(A/\mathfrak{p})
+    \leq\dim(M).
+  \end{equation}
+  \oldpage[0\textsubscript{IV-1}]{34}
+  \item[\rm{(iv)}] Tem-se
+  $\operatorname{prof}_A(M)=
+  \operatorname{prof}_{\widehat{A}}(\widehat{M})$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Dizer que $\operatorname{prof}(M)=0$ significa que não existe nenhum
+$x\in\mathfrak{m}$ tal que a homotetia de razão $x$ em $M$ seja
+injetiva, ou seja, que todo $x\in\mathfrak{m}$ pertence a um ideal
+primo associado a $M$ (Bourbaki, \emph{Alg.~comm.}, cap.~IV, \S~1,
+n\textsuperscript{o}~1, cor.~2 da prop.~2)~; mas $\mathfrak{m}$ só pode ser a
+união dos ideais primos associados a $M$ se for igual a um deles (Bourbaki,
+\emph{Alg.~comm.}, cap.~II, \S~1, n\textsuperscript{o}~1, prop.~2).
+
+(ii) Se $(x_i)_{1\leq i\leq m}$ é uma sequência $(M/xM)$-regular formada
+por elementos de $\mathfrak{m}$, a sequência formada por $x$ e pelos $x_i$
+é $M$-regular, e resulta da definição que ela é maximal quando a
+sequência $(x_i)_{1\leq i\leq m}$ é uma sequência $(M/xM)$-regular maximal~;
+donde a conclusão.
+
+(iii) Raciocinemos por indução sobre $n=\operatorname{prof}(M)$, sendo a
+afirmação evidente para $n=0$. Utilizaremos o lema seguinte~:
+\end{proof}
+
+\begin{lemma}[16.4.6.3]
+\label{0.16.4.6.3-fr}
+Sejam $A$ um anel noetheriano, $M$ um $A$-módulo de tipo finito e $t\in A$
+um elemento $M$-regular. Então, para todo
+$\mathfrak{p}\in\operatorname{Ass}(M)$, todo ideal primo minimal entre aqueles
+que contêm $\mathfrak{p}+At$ é associado a $M/tM$.
+\end{lemma}
+
+\begin{proof}
+Sabe-se que existe uma sequência exata
+\[
+  0\to M'\to M\to M''\to0
+\]
+tal que $\operatorname{Ass}(M')=\{\mathfrak{p}\}$,
+$\operatorname{Ass}(M'')=\operatorname{Ass}(M)\setmin\{\mathfrak{p}\}$ (Bourbaki,
+\emph{Alg.~comm.}, cap.~IV, \S~1, n\textsuperscript{o}~1, prop.~4)~; como $t$
+é $M$-regular, ele é também $M'$-regular e $M''$-regular
+(\emph{loc.~cit.}, \S~1, n\textsuperscript{o}~1, cor.~2 da prop.~2). Deduz-se
+daí que a sequência
+\[
+  0\to M'/tM'\to M/tM\to M''/tM''\to0
+\]
+é exata (\EGALink{0.15.1.18}{15.1.18}). Por conseguinte, tem-se
+$\operatorname{Ass}(M'/tM')\subset\operatorname{Ass}(M/tM)$. Mas os ideais
+primos de $A$ que contêm $\mathfrak{p}$ são os pontos de
+$\operatorname{Supp}(M')$ (\emph{loc.~cit.}, \S~1,
+n\textsuperscript{o}~3, prop.~7), logo os ideais primos que contêm
+$\mathfrak{p}+At$ são os pontos do suporte de
+$M'/tM'=M'\otimes_A(A/tA)$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.7.5}{1.7.5})~; um elemento minimal do
+conjunto desses ideais primos pertence, portanto, a
+$\operatorname{Ass}(M'/tM')$ (Bourbaki, \emph{loc.~cit.}, \S~1,
+n\textsuperscript{o}~3, cor.~1 da prop.~7) e, \emph{a fortiori}, a
+$\operatorname{Ass}(M/tM)$.
+\end{proof}
+
+\begin{proof}
+Estabelecido este lema, voltemos à demonstração de (iii). Seja
+$x\in\mathfrak{m}$ um elemento $M$-regular, de modo que
+$\operatorname{prof}(M/xM)=n-1$ por (ii)~; para todo
+$\mathfrak{p}\in\operatorname{Ass}(M)$, resulta do lema que existe um ideal
+$\mathfrak{p}'$ associado a $M/xM$ e que contém
+$\mathfrak{p}+xA$~; mas, como $x$ é $M$-regular, tem-se
+$x\notin\mathfrak{p}$, donde $\mathfrak{p}'\neq\mathfrak{p}$ e, por
+conseguinte,
+$\dim(A/\mathfrak{p}')\leq\dim(A/\mathfrak{p})-1$. Ora, a hipótese de
+indução mostra que $n-1\leq\dim(A/\mathfrak{p}')$~; conclui-se que
+$n\leq\dim(A/\mathfrak{p})$ para todo
+$\mathfrak{p}\in\operatorname{Ass}(M)$.
+
+(iv) Pode-se restringir ao caso em que $M\neq0$. Recordemos que
+$\widehat{M}=M\otimes_A\widehat{A}$ a menos de isomorfismo canônico
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.3}{7.3.3})~; como $\widehat{A}$ é um $A$-módulo plano, há
+isomorfismos canônicos
+$\operatorname{Ext}^i_A(k,M)\otimes_A\widehat{A}\xrightarrow{\sim}\operatorname{Ext}^i_{\widehat{A}}(k,M\otimes_A\widehat{A})$
+pois $k=k\otimes_A\widehat{A}$ a menos de isomorfismo canônico
+($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.12.3.5}{12.3.5}). A afirmação (iv) decorre, portanto, de
+(\EGALink{0.16.4.4}{16.4.4}) e do fato de que $\widehat{A}$ é um $A$-módulo fielmente plano
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.5}{7.3.5}).
+
+\end{proof}
+
+\begin{env}[16.4.6.4]
+\label{0.16.4.6.4-fr}
+Observe-se que, se $\mathfrak{p}$ é um ideal primo de $A$, pode ocorrer \emph{tanto}
+$\operatorname{prof}_{A_{\mathfrak{p}}}(M_{\mathfrak{p}})
+<\operatorname{prof}_A(M)$ quanto
+$\operatorname{prof}_{A_{\mathfrak{p}}}(M_{\mathfrak{p}})
+>\operatorname{prof}_A(M)$~; para um exemplo do primeiro caso,
+\oldpage[0\textsubscript{IV-1}]{35}
+basta tomar $A$ como um anel local íntegro de dimensão $\geq1$~;
+tem-se $\operatorname{prof}(A)\geq1$, mas $\operatorname{prof}(K)=0$ para o
+corpo de frações $K$ de $A$. Para um exemplo do segundo caso, consideremos um
+anel local noetheriano íntegro $A_0$ de dimensão $\geq2$, de ideal
+maximal $\mathfrak{m}_0$, e seja $k=A_0/\mathfrak{m}_0$ seu corpo residual~;
+seja $A=A_0\oplus\mathfrak{J}$ a extensão trivial de $A_0$ pelo
+$A_0$-módulo $k$ (\EGALink{0.18.2.3}{18.2.3}), sendo o ideal $\mathfrak{J}$ $A_0$-isomorfo a $k$
+(de modo que a multiplicação em $A$ é dada por
+$(x,z)(x',z')=(xx',xz'+x'z)$). É claro que $\mathfrak{J}$ é o nilradical de
+$A$ e que $A/\mathfrak{J}$ é isomorfo a $A_0$, de modo que todo ideal primo
+$\mathfrak{p}$ de $A$ é da forma $\mathfrak{p}_0\oplus\mathfrak{J}$, onde
+$\mathfrak{p}_0$ é um ideal primo de $A_0$~; em particular,
+$\mathfrak{m}=\mathfrak{m}_0\oplus\mathfrak{J}$ é o único ideal maximal de
+$A$. Como todo elemento de $\mathfrak{m}_0$ anula $\mathfrak{J}$, tem-se
+$\operatorname{prof}(A)=\operatorname{prof}(A_{\mathfrak{m}})=0$~; ao
+contrário, se $\mathfrak{p}_0\neq\mathfrak{m}_0$, os elementos de
+$\mathfrak{J}$ são anulados pelos de $\mathfrak{m}_0\setmin\mathfrak{p}_0$, logo
+$A_{\mathfrak{p}}$ é canonicamente isomorfo a
+$(A_0)_{\mathfrak{p}_0}$ e, como $A_0$ é um anel íntegro,
+$\operatorname{prof}(A_{\mathfrak{p}})
+=\operatorname{prof}(A_0)_{\mathfrak{p}_0}\geq1$ se
+$\mathfrak{p}_0\neq0$.
+\end{env}
+
+\begin{corollary}[16.4.7]
+\label{0.16.4.7-fr}
+Para que um anel local noetheriano reduzido $A$ tenha profundidade $0$, é
+necessário e suficiente que $A$ seja um corpo.
+\end{corollary}
+
+\begin{proof}
+Com efeito, como a interseção dos ideais primos minimais de $A$ é $0$, $A$
+não possui ideais primos associados imersos~; em virtude de (\EGALink{0.16.4.6}{16.4.6}, (i)), se
+$\operatorname{prof}(A)=0$, o ideal maximal $\mathfrak{m}$ de $A$ é também um
+ideal primo minimal, logo é o único ideal primo de $A$ e, como $A$ é reduzido,
+$\mathfrak{m}=0$.
+\end{proof}
+
+\begin{proposition}[16.4.8]
+\label{0.16.4.8-fr}
+Sejam $A$, $B$ dois anéis locais noetherianos,
+$\rho:A\to B$ um homomorfismo local e $M$ um $B$-módulo tal que
+$M_{[\rho]}$ seja um $A$-módulo de tipo finito. Então, tem-se
+\begin{equation}
+\label{0.16.4.8.1-fr}
+\tag{16.4.8.1}
+  \operatorname{prof}_A(M_{[\rho]})=\operatorname{prof}_B(M).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Pode-se restringir ao caso $M\neq0$~; suponhamos que
+$\operatorname{prof}_A(M_{[\rho]})=n$. Se $(x_i)_{1\leq i\leq n}$ é uma
+sequência $(M_{[\rho]})$-regular maximal formada por elementos do ideal
+maximal de $A$, os $\rho(x_i)$ constituem uma sequência $M$-regular formada
+por elementos do ideal maximal de $B$, e, portanto, pondo
+$N=M/(\rho(x_1)M+\ldots+\rho(x_n)M)$, tem-se
+$\operatorname{prof}_B(N)=\operatorname{prof}_B(M)-n$ (\EGALink{0.16.4.6}{16.4.6}, (ii))~; de
+modo análogo,
+$N_{[\rho]}=M_{[\rho]}/(x_1M_{[\rho]}+\ldots+x_nM_{[\rho]})$ e
+$\operatorname{prof}_A(N_{[\rho]})=0$~; reduz-se assim a demonstrar
+a proposição quando $n=0$. Seja $k$ o corpo residual de $A$~; como $k$ é um
+quociente de $A$, o $A$-módulo
+$P=\operatorname{Hom}_A(k,M_{[\rho]})$ é um submódulo de
+$\operatorname{Hom}_A(A,M_{[\rho]})=M_{[\rho]}$, e a hipótese implica que
+$P\neq0$ (\EGALink{0.16.4.6}{16.4.6}, (i))~; além disso, $P$ é um $A$-módulo de tipo finito
+(pois $M_{[\rho]}$ é um $A$-módulo de tipo finito), logo um $k$-espaço
+vetorial de dimensão finita, pois é anulado pelo ideal maximal de $A$, e,
+finalmente, um $A$-módulo \emph{de comprimento finito}. Por outro lado, $P$ é também
+um submódulo do \emph{$B$-módulo} $M$ e, como tem comprimento finito enquanto
+$A$-módulo, tem-no \emph{a fortiori} enquanto $B$-módulo. Como é $\neq0$,
+contém um sub-$B$-módulo simples, isto é, isomorfo ao corpo residual de $B$~;
+conclui-se então de (\EGALink{0.16.4.6}{16.4.6}, (i)) que se tem, de fato,
+$\operatorname{prof}_B(M)=0$.
+\end{proof}
+
+\begin{definition}[16.4.9]
+\label{0.16.4.9-fr}
+Sejam $A$ um anel local noetheriano $M$ um $A$-módulo de tipo finito. Se
+$M\neq0$, chama-se coprofundidade de $M$ e denota-se por
+$\operatorname{coprof}_A(M)$ ou $\operatorname{coprof}(M)$ o inteiro finito
+$\dim_A(M)-\operatorname{prof}_A(M)\geq0$ (\EGALink{0.16.4.5.1}{16.4.5.1}). Se $M=0$, põe-se
+$\operatorname{coprof}(M)=0$.
+\end{definition}
+
+Tem-se $\operatorname{coprof}(M^k)=\operatorname{coprof}(M)$ para todo $k>0$.
+
+\begin{proposition}[16.4.10]
+\label{0.16.4.10-fr}
+Sejam $A$ um anel local noetheriano e $M$ um $A$-módulo de tipo finito.
+\oldpage[0\textsubscript{IV-1}]{36}
+\begin{enumerate}
+  \item[\textup{(i)}] Para todo elemento $M$-regular $x$ pertencente ao ideal maximal
+  de $A$, tem-se
+  $\operatorname{coprof}(M/xM)=\operatorname{coprof}(M)$.
+  \item[\textup{(ii)}] Tem-se
+  $\operatorname{coprof}_A(M)=\operatorname{coprof}_{\widehat A}(\widehat M)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Com efeito, (i) resulta de (\EGALink{0.16.3.4}{16.3.4}) e (\EGALink{0.16.4.6}{16.4.6}, (ii)), e (ii) de (\EGALink{0.16.2.4}{16.2.4}) e
+(\EGALink{0.16.4.6}{16.4.6}, (iv)).
+\end{proof}
+
+Mostraremos mais tarde (\textbf{IV}, \EGALink{IV.6.11.5}{6.11.5}) que, para todo ideal primo
+$\mathfrak{p}$ de $A$, tem-se
+$\operatorname{coprof}_{A_{\mathfrak{p}}}(M_{\mathfrak{p}})
+\leq\operatorname{coprof}_A(M)$.
+
+\begin{proposition}[16.4.11]
+\label{0.16.4.11-fr}
+Sob as hipóteses de \textup{(\EGALink{0.16.4.8}{16.4.8})}, tem-se
+\begin{equation}
+\label{0.16.4.11.1-fr}
+\tag{16.4.11.1}
+  \operatorname{coprof}_A(M_{[\rho]})=\operatorname{coprof}_B(M).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Isto resulta de (\EGALink{0.16.1.9}{16.1.9}) e (\EGALink{0.16.4.8}{16.4.8}).
+\end{proof}
+
+\subsection{Módulos Cohen-Macaulay.}
+\label{subsection:0.16.5-fr}
+
+\begin{definition}[16.5.1]
+\label{0.16.5.1-fr}
+Seja $A$ um anel local noetheriano. Diz-se que um $A$-módulo de tipo finito
+$M$ é um módulo Cohen-Macaulay se
+$\operatorname{coprof}(M)=0$, isto é, se $M=0$ ou se $M\neq0$ e
+$\dim(M)=\operatorname{prof}(M)$. Diz-se que $A$ é um
+anel Cohen-Macaulay se o $A$-módulo $A$ é um módulo
+Cohen-Macaulay.
+\end{definition}
+
+Um $A$-módulo de comprimento finito é um módulo Cohen-Macaulay, pois tem
+dimensão $0$ (\EGALink{0.16.1.10}{16.1.10}). Um anel local \emph{reduzido} $A$ \emph{de dimensão} $1$ é um anel
+Cohen-Macaulay, pois então seu ideal maximal $\mathfrak{m}$ não pode estar
+associado a $A$ (Bourbaki, \emph{Alg.~comm.}, cap.~IV, \S~2,
+n\textsuperscript{o}~5, prop.~10); logo, $\operatorname{prof}(A)=1$ em virtude
+de (\EGALink{0.16.4.6}{16.4.6}, (i)). Se $A$ é um \emph{anel local íntegro e integralmente
+fechado de dimensão $\geq2$}, tem-se $\operatorname{prof}(A)\geq2$~: com
+efeito, se $x\neq0$ é um elemento de $\mathfrak{m}$, sabe-se (Bourbaki,
+\emph{Alg.~comm.}, cap.~VII, \S~1, n\textsuperscript{o}~4, prop.~8) que os
+ideais primos associados a $A/xA$ têm altura $1$, sendo, portanto, distintos de
+$\mathfrak{m}$, e sua união é, por conseguinte, distinta de $\mathfrak{m}$
+(Bourbaki, \emph{Alg.~comm.}, cap.~II, \S~1, n\textsuperscript{o}~1,
+prop.~2)~; existem, pois, sequências $(x,y)$ que são $A$-regulares e formadas
+por elementos de $\mathfrak{m}$, de onde decorre nossa afirmação. Conclui-se que
+um anel local \emph{integralmente fechado de dimensão} $2$ é um anel Cohen-Macaulay.
+
+\begin{proposition}[16.5.2]
+\label{0.16.5.2-fr}
+Sejam $A$ um anel local noetheriano e $M$ um $A$-módulo de tipo finito. Para
+que $M$ seja um módulo Cohen-Macaulay, é necessário e suficiente que
+$\widehat M$ seja um $\widehat A$-módulo Cohen-Macaulay.
+\end{proposition}
+
+\begin{proof}
+Isto resulta imediatamente de (\EGALink{0.16.4.10}{16.4.10}, (ii)).
+\end{proof}
+
+\begin{proposition}[16.5.3]
+\label{0.16.5.3-fr}
+Sob as hipóteses de \textup{(\EGALink{0.16.4.8}{16.4.8})}, para que $M$ seja um $B$-módulo
+Cohen-Macaulay, é necessário e suficiente que $M_{[\rho]}$ seja um $A$-módulo
+Cohen-Macaulay.
+\end{proposition}
+
+\begin{proof}
+Isto resulta de (\EGALink{0.16.4.11}{16.4.11}).
+\end{proof}
+
+\begin{proposition}[16.5.4]
+\label{0.16.5.4-fr}
+Sejam $A$ um anel local noetheriano e $M$ um $A$-módulo de tipo finito
+$\neq0$. Se $M$ é um $A$-módulo Cohen-Macaulay, tem-se
+$\dim(A/\mathfrak{p})=\dim(M)$ para todo ideal primo
+$\mathfrak{p}\in\operatorname{Ass}(M)$~; em particular, nenhum ideal primo
+associado a $M$ é imerso.
+\end{proposition}
+
+\begin{proof}
+Isto resulta imediatamente das desigualdades (\EGALink{0.16.4.6.2}{16.4.6.2}).
+\end{proof}
+
+Pode-se ainda dizer que $M$ (ou $\operatorname{Supp}(M)$) é
+\emph{equidimensional} (\EGALink{0.16.1.7}{16.1.7}).
+
+\oldpage[0\textsubscript{IV-1}]{37}
+\begin{proposition}[16.5.5]
+\label{0.16.5.5-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak{m}$ seu ideal maximal, $M$ um
+$A$-módulo de tipo finito $\neq0$ e $x$ um elemento de $\mathfrak{m}$.
+Suponhamos que $M$ seja um módulo Cohen-Macaulay~; então as condições
+seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $x$ é $M$-regular~;
+  \item[\textup{b)}] $\dim(M/xM)=\dim(M)\setmin 1$~;
+  \item[\textup{c)}] $x$ não pertence a nenhum elemento minimal de
+  $\operatorname{Supp}(M)$.
+\end{enumerate}
+Além disso, $M/xM$ é então um módulode Cohen-Macaulay.
+\end{proposition}
+
+\begin{proof}
+Viu-se em (\EGALink{0.16.5.4}{16.5.4}) que todos os elementos $\mathfrak{p}$ de
+$\operatorname{Ass}(M)$ são minimais em $\operatorname{Supp}(M)$ e que
+$\dim(A/\mathfrak{p})=\dim(M)$~; a equivalência de a) e c) resulta, portanto,
+de Bourbaki, \emph{Alg.~comm.}, cap.~IV, \S~1, n\textsuperscript{o}~1, cor.~2 da
+prop.~2~; a equivalência de b) e c) resulta de (\EGALink{0.16.3.4}{16.3.4}). Por fim, o fato de
+$M/xM$ ser um módulo Cohen-Macaulay resulta de (\EGALink{0.16.4.10}{16.4.10}, (i)).
+\end{proof}
+
+\begin{corollary}[16.5.6]
+\label{0.16.5.6-fr}
+Sob as hipóteses de \textup{(\EGALink{0.16.5.5}{16.5.5})}, seja $(x_i)_{1\leq i\leq r}$ uma sequência
+de elementos de $\mathfrak{m}$. As condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] A sequência $(x_i)$ é $M$-regular.
+  \item[\textup{b)}] Tem-se
+  $\dim(M/(x_1M+\ldots+x_rM))=\dim(M)\setmin r$.
+  \item[\textup{c)}] Os $x_i$ fazem parte de um sistema de parâmetros de $M$.
+\end{enumerate}
+Além disso, quando essas condições são satisfeitas,
+$N=M/(x_1M+\ldots+x_rM)$ é um módulo Cohen-Macaulay; portanto, para todo
+ideal $\mathfrak{p}\in\operatorname{Ass}(N)$, tem-se
+$\dim(A/\mathfrak{p})=\dim(M)\setmin r$.
+\end{corollary}
+
+\begin{proof}
+Já se sabe que \emph{b)} e \emph{c)} são equivalentes (\EGALink{0.16.3.6}{16.3.6}) e que \emph{a)} implica \emph{c)}
+(\EGALink{0.16.4.1}{16.4.1}) sem hipótese sobre $M$. Para ver que \emph{c)} implica \emph{a)} e provar a última
+afirmação do enunciado, procedamos por indução sobre $r$, sendo a afirmação
+trivial para $r=0$. Como $x_1$ faz parte de um sistema de parâmetros,
+$\dim(M/x_1M)=\dim(M)\setmin 1$ (\EGALink{0.16.3.6}{16.3.6}), logo $x_1$ é $M$-regular e
+$M/x_1M$ é um módulo Cohen-Macaulay por (\EGALink{0.16.5.5}{16.5.5}). Como a sequência
+$(x_i)_{2\leq i\leq r}$ faz parte de um sistema de parâmetros para
+$P=M/x_1M$, a hipótese de indução mostra que $(x_i)_{2\leq i\leq r}$ é
+uma sequência $P$-regular e que
+$P/(x_2P+\ldots+x_rP)=N$ é um módulo Cohen-Macaulay; além disso,
+$(x_i)_{1\leq i\leq r}$ é $M$-regular.
+\end{proof}
+
+\begin{remark}[16.5.7]
+\label{0.16.5.7-fr}
+Resulta de (\EGALink{0.16.5.6}{16.5.6}) que há identidade entre os \emph{sistemas de parâmetros
+de $M$ e as sequências $M$-regulares maximais de elementos de
+$\mathfrak{m}$} quando $M$ é um módulo Cohen-Macaulay. Reciprocamente,
+resulta de (\EGALink{0.16.4.1}{16.4.1}) que, se um $A$-módulo de tipo finito não nulo é tal que
+existe \emph{uma} sequência $M$-regular que seja um sistema de parâmetros de $M$,
+então $M$ é um módulo Cohen-Macaulay. A última propriedade enunciada em
+(\EGALink{0.16.5.6}{16.5.6}) \emph{caracteriza} também os módulos Cohen-Macaulay~:
+\end{remark}
+
+\begin{proposition}[16.5.8]
+\label{0.16.5.8-fr}
+Sejam $A$ um anel local noetheriano e $M$ um $A$-módulo de tipo finito.
+Suponha-se que, para toda sequência $(x_i)_{1\leq i\leq r}$ de elementos de
+$A$ que faça parte de um sistema de parâmetros de $M$, e para todo ideal primo
+$\mathfrak{p}$ associado a
+$N=M/(x_1M+\ldots+x_rM)$, se tenha
+$\dim(A/\mathfrak{p})=\dim(N)$. Então $M$ é um módulo Cohen-Macaulay.
+\end{proposition}
+
+\begin{proof}
+Seja $(y_i)_{1\leq i\leq n}$ um sistema de parâmetros de $M$; basta mostrar
+que a sequência $(y_i)$ é $M$-regular. Procedamos por indução sobre
+$n=\dim(M)$, sendo a proposição trivial para $n=0$. Por hipótese
+(aplicada com $r=0$), os ideais primos $\mathfrak{p}_j$ associados a $M$
+são todos tais que $\dim(A/\mathfrak{p}_j)=\dim(M)$; como $y_1$ faz parte
+de um sistema de parâmetros
+\oldpage[0\textsubscript{IV-1}]{38}
+de $M$, resulta de (\EGALink{0.16.3.7}{16.3.7}) e (\EGALink{0.16.3.4}{16.3.4}) que $y_1$ não pertence a nenhum dos
+$\mathfrak{p}_j$, sendo, portanto, $M$-regular. Se se põe $P=M/y_1M$,
+$(y_i)_{2\leq i\leq n}$ é um sistema de parâmetros de $P$, e é imediato
+que $P$ satisfaz a hipótese do enunciado; aplicando a hipótese de indução,
+vê-se, portanto, que $(y_i)_{2\leq i\leq n}$ é uma sequência $P$-regular,
+o que demonstra a proposição.
+\end{proof}
+
+\begin{proposition}[16.5.9]
+\label{0.16.5.9-fr}
+Sejam $A$ um anel local noetheriano e $M$ um $A$-módulo de tipo finito;
+suponha-se que $M$ seja um módulo Cohen-Macaulay. Seja
+$\mathfrak{p}\in\operatorname{Supp}(M)$, e ponhamos
+$r=\dim(M)\setmin\dim(M/\mathfrak{p}M)$. Então existe uma sequência $M$-regular
+$(x_i)_{1\leq i\leq r}$ formada por elementos de $\mathfrak{p}$; para toda
+sequência que tenha essas propriedades, tem-se
+\[
+  \dim(M/(x_1M+\ldots+x_rM))
+  =\dim(M/\mathfrak{p}M)=\dim(A/\mathfrak{p}),
+\]
+e $\mathfrak{p}$ é um elemento minimal de
+$\operatorname{Ass}(M/(x_1M+\ldots+x_rM))$.
+\end{proposition}
+
+\begin{proof}
+Provemos primeiro a existência dos $x_i$; não há nada a demonstrar para
+$r=0$. Para $r>0$, procedamos por indução sobre $r$. Como, para todo ideal
+primo $\mathfrak{q}_i$ associado a $M$, se tem
+$\dim(A/\mathfrak{q}_i)=\dim(M)$ (\EGALink{0.16.5.4}{16.5.4}), a hipótese
+$\dim(M/\mathfrak{p}M)<\dim(M)$ implica que $\mathfrak{p}$ não pode estar
+contido em nenhum dos $\mathfrak{q}_i$, sendo estes últimos os ideais primos
+minimais entre os que contêm $\operatorname{Ann}(M)$ (\EGALink{0.16.1.2.2}{16.1.2.2} e \EGALink{0.16.1.7}{16.1.7});
+conclui-se que $\mathfrak{p}$ tampouco está contido na união dos
+$\mathfrak{q}_i$ (Bourbaki, \emph{Alg.~comm.}, cap.~II, \S~1,
+n\textsuperscript{o}~1, prop.~2), e, por conseguinte, existe um
+$x_1\in\mathfrak{p}$ que é $M$-regular (Bourbaki, \emph{Alg.~comm.},
+cap.~IV, \S~1, n\textsuperscript{o}~1, cor.~2 da prop.~2). Deduz-se então de
+(\EGALink{0.16.5.5}{16.5.5}) que $N=M/x_1M$ é um módulo Cohen-Macaulay, de dimensão
+$\dim(M)\setmin 1$; como $x_1\in\mathfrak{p}$, tem-se, além disso,
+$N/\mathfrak{p}N=M/\mathfrak{p}M$, de onde
+$\dim(N)\setmin\dim(N/\mathfrak{p}N)=r\setmin 1$; pode-se, portanto, aplicar a $N$ a
+hipótese de indução, e, se $(x_i)_{2\leq i\leq r}$ é uma sequência
+$N$-regular formada por elementos de $\mathfrak{p}$, é claro que
+$(x_i)_{1\leq i\leq r}$ é uma sequência $M$-regular formada por elementos de
+$\mathfrak{p}$.
+Se se põe $P=M/(x_1M+\ldots+x_rM)$, tem-se
+$P/\mathfrak{p}P=M/\mathfrak{p}M$, pois os $x_i$ estão em
+$\mathfrak{p}$, e $\dim(P)=\dim(P/\mathfrak{p}P)$ por (\EGALink{0.16.5.6}{16.5.6}); mas, como
+$P$ é um módulo Cohen-Macaulay, tem-se também
+$\dim(P)=\dim(A/\mathfrak{p}')$ para todo
+$\mathfrak{p}'\in\operatorname{Ass}(P)$ (\EGALink{0.16.5.4}{16.5.4}). Como
+$\mathfrak{p}\in\operatorname{Supp}(P)$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.7.5}{1.7.5}),
+$\mathfrak{p}$ contém um dos ideais
+$\mathfrak{p}'\in\operatorname{Ass}(P)$ (Bourbaki, \emph{Alg.~comm.},
+cap.~IV, \S~1, n\textsuperscript{o}~4, teorema~2), e, como
+$\dim(P)=\dim(P/\mathfrak{p}P)
+\leq\dim(A/\mathfrak{p})
+\leq\dim(A/\mathfrak{p}')=\dim(P)$,
+tem-se necessariamente $\mathfrak{p}=\mathfrak{p}'$ (\EGALink{0.16.1.2.2}{16.1.2.2}), o que conclui
+a demonstração.
+\end{proof}
+
+\begin{corollary}[16.5.10]
+\label{0.16.5.10-fr}
+Sob as mesmas hipóteses que em \textup{(\EGALink{0.16.5.9}{16.5.9})}~:
+\begin{enumerate}
+  \item[\textup{(i)}] $M_{\mathfrak{p}}$ é um $A_{\mathfrak{p}}$-módulo
+  Cohen-Macaulay.
+  \item[\textup{(ii)}] Tem-se
+  \begin{equation}
+  \label{0.16.5.10.1-fr}
+  \tag{16.5.10.1}
+    \dim(M)=\dim_A(M/\mathfrak{p}M)
+    +\dim_{A_{\mathfrak{p}}}(M_{\mathfrak{p}}).
+  \end{equation}
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Com as notações de (\EGALink{0.16.5.9}{16.5.9}), sejam $x_i'$ as imagens canônicas dos $x_i$ em
+$A_{\mathfrak{p}}$ $(1\leq i\leq r)$; como os $x_i'$ pertencem ao ideal
+maximal de $A_{\mathfrak{p}}$ e formam uma sequência
+$M_{\mathfrak{p}}$-regular pela planicidade (\EGALink{0.15.1.14}{15.1.14}), tem-se
+\[
+  \operatorname{prof}_{A_{\mathfrak{p}}}(M_{\mathfrak{p}})
+  \geq r=\dim(M)\setmin\dim(M/\mathfrak{p}M)
+  \geq\dim_{A_{\mathfrak{p}}}(M_{\mathfrak{p}})
+\]
+(em virtude de (\EGALink{0.16.1.8.1}{16.1.8.1})). Mas, levando em conta (\EGALink{0.16.4.5.1}{16.4.5.1}), os três termos
+dessa desigualdade são necessariamente iguais, donde o corolário.
+\end{proof}
+\oldpage[0\textsubscript{IV-1}]{39}
+
+\begin{corollary}[16.5.11]
+\label{0.16.5.11-fr}
+Seja $A$ um anel local noetheriano; suponhamos que exista um $A$-módulo
+de tipo finito $M$, de suporte $\operatorname{Spec}(A)$, que seja um módulo
+Cohen-Macaulay. Então, para todo ideal primo $\mathfrak{p}$ de $A$, tem-se
+\begin{equation}
+\label{0.16.5.11.1-fr}
+\tag{16.5.11.1}
+  \dim(A)=\dim(A/\mathfrak{p})+\dim(A_{\mathfrak{p}}).
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Com efeito, $\operatorname{Supp}(M/\mathfrak{p}M)
+=\operatorname{Spec}(A/\mathfrak{p})$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.7.5}{1.7.5}) e
+$\operatorname{Supp}(M_{\mathfrak{p}})
+=\operatorname{Spec}(A_{\mathfrak{p}})$; a relação (\EGALink{0.16.5.11.1}{16.5.11.1}) é, portanto,
+um caso particular de (\EGALink{0.16.5.10.1}{16.5.10.1}).
+\end{proof}
+
+\begin{corollary}[16.5.12]
+\label{0.16.5.12-fr}
+Todo anel quociente de um anel local noetheriano $A$ que satisfaça as condições
+de \textup{(\EGALink{0.16.5.11}{16.5.11})} (em particular, todo anel quociente de um anel local de
+Cohen-Macaulay) é catenário.
+\end{corollary}
+
+\begin{proof}
+É evidentemente suficiente provar que o próprio $A$ é catenário, isto é, que,
+para dois ideais primos $\mathfrak{p}\subset\mathfrak{q}$ de $A$, tem-se
+(\EGALink{0.16.1.4.2}{16.1.4.2})
+\[
+  \dim(A_{\mathfrak{q}})
+  =\dim(A_{\mathfrak{p}})
+  +\dim(A_{\mathfrak{q}}/\mathfrak{p}A_{\mathfrak{q}}).
+\]
+Ora, em virtude de (\EGALink{0.16.5.10}{16.5.10}, (i)), $A_{\mathfrak{q}}$ satisfaz as mesmas
+hipóteses que $A$, e a relação precedente não é senão (\EGALink{0.16.5.11.1}{16.5.11.1}) aplicada a
+$A_{\mathfrak{q}}$ e ao ideal primo $\mathfrak{p}A_{\mathfrak{q}}$ de
+$A_{\mathfrak{q}}$.
+\end{proof}
+
+\begin{env}[16.5.13]
+\label{0.16.5.13-fr}
+Sejam $A$ um anel noetheriano e $M$ um $A$-módulo de tipo finito. Diz-se que
+$M$ é um \emph{$A$-módulo Cohen-Macaulay} se, para todo ideal primo
+$\mathfrak{p}$ de $A$, $M_{\mathfrak{p}}$ é um $A_{\mathfrak{p}}$-módulo
+Cohen-Macaulay; em virtude de (\EGALink{0.16.5.10}{16.5.10}), essa definição coincide com
+(\EGALink{0.16.5.1}{16.5.1}) quando $A$ é \emph{local}. Diz-se que $A$ é um
+\emph{anel Cohen-Macaulay} se todos os $A_{\mathfrak{p}}$ o são. É claro
+que, se $M$ (resp. $A$) é um $A$-módulo Cohen-Macaulay (resp. um anel
+Cohen-Macaulay), $S^{-1}M$ é um $S^{-1}A$-módulo Cohen Macaulay (resp.
+$S^{-1}A$ é um anel Cohen-Macaulay) para todo subconjunto multiplicativo
+$S$ de $A$.
+\end{env}

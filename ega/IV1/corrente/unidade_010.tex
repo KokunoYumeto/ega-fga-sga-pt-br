@@ -1,0 +1,2587 @@
+\section{Critérios diferenciais de suavidade formal e de regularidade}
+\label{section:0.22-fr}
+
+Os principais resultados deste parágrafo são~:
+\begin{enumerate}
+  \item[\textit{a)}] Os critérios (\EGALink{0.22.2.2}{22.2.2}) e (\EGALink{0.22.5.8}{22.5.8}), que dão condições
+  necessárias e suficientes para que um anel local noetheriano completo $A$
+  que contém um corpo $k$ seja formalmente suave sobre $k$~; o critério
+  (\EGALink{0.22.5.8}{22.5.8}) enuncia-se sem fazer intervir noções diferenciais, e
+  completa (\EGALink{0.19.6.6}{19.6.6})~; o enunciado (\EGALink{0.22.2.2}{22.2.2}), de natureza um pouco mais técnica,
+  permite dar uma \emph{classificação}, para $k$ fixado, dos anéis
+  locais $A$ considerados (\EGALink{0.22.2.5}{22.2.5})~: eles são dados por sua dimensão $n$ e
+  seu corpo residual $K$, sob a única condição
+  $n\geqslant\operatorname{rg}_K\Upsilon_{K/k}$.
+
+  \item[\textit{b)}] O teorema (\EGALink{0.22.3.3}{22.3.3}) e o corolário (\EGALink{0.22.7.6}{22.7.6}) do critério
+  jacobiano de Nagata (\EGALink{0.22.7.3}{22.7.3}), que dão condições que permitem
+  afirmar que um anel \emph{localizado} de um anel local noetheriano completo
+  $A$ que contém um corpo $k$ é geometricamente regular sobre $k$~; eles
+  desempenharão um papel importante no estudo das propriedades «~finas~» dos
+\oldpage[0\textsubscript{IV-1}]{183}
+  anéis locais feito no cap.~IV, §~7. Não se dispõe, no momento, de nenhuma
+  demonstração de (\EGALink{0.22.7.6}{22.7.6}) independente do critério jacobiano de Nagata.
+
+  \item[\textit{c)}] O critério jacobiano de Zariski (\EGALink{0.22.6.7}{22.6.7}) e suas variantes, que
+  são consequências fáceis de (\EGALink{0.20.7.8}{20.7.8}).
+\end{enumerate}
+
+\subsection{Levantamento da suavidade formal.}
+\label{subsection:0.22.1-fr}
+
+\begin{theorem}[22.1.1]
+\label{0.22.1.1-fr}
+Sejam $s:\Lambda\to A$, $u:A\to B$ dois homomorfismos de anéis,
+$\mathfrak J$ um ideal de $B$, $C$ o anel quociente $B/\mathfrak J$.
+Supõe-se que $C$ seja uma $\Lambda$-álgebra formalmente suave para a topologia
+discreta.
+\begin{enumerate}
+  \item[\textup{(i)}] Suponhamos verificadas as condições seguintes~:
+  \begin{enumerate}
+    \item[\textup{$\alpha$)}] $\mathfrak J/\mathfrak J^2$ é um $C$-módulo projetivo.
+    \item[\textup{$\beta$)}] O homomorfismo canônico
+    $\mathbf S_C^\bullet(\mathfrak J/\mathfrak J^2)\to
+    \operatorname{gr}_{\mathfrak J}^\bullet(B)$ \textup{(\EGALink{0.19.5.2}{19.5.2})} é bijetivo.
+    \item[\textup{$\gamma$)}] O homomorfismo característico
+    $\chi:\Upsilon_{C/A/\Lambda}\to\mathfrak J/\mathfrak J^2$ \textup{(\EGALink{0.20.6.20}{20.6.20})}
+    é injetivo.
+    \item[\textup{$\delta$)}] O $C$-módulo
+    $\Omega^1_{B/A}\otimes_BC$ é projetivo.
+  \end{enumerate}
+  Então $B$, munido da topologia $\mathfrak J$-pré-ádica, é uma
+  $A$-álgebra formalmente suave.
+
+  \item[\textup{(ii)}] Inversamente, suponhamos que $B$ seja uma $A$-álgebra
+  formalmente suave para a topologia $\mathfrak J$-pré-ádica, e que $A$
+  seja uma $\Lambda$-álgebra formalmente suave para a topologia discreta.
+  Então as condições \textup{$\alpha$), $\beta$), $\gamma$), $\delta$)} de \textup{(i)} são
+  verificadas.
+\end{enumerate}\NotaEdicao{A referência (\EGALink{0.20.6.20}{20.6.20}) deve ser lida (\EGALink{0.20.6.10}{20.6.10}), conforme a Lista~3. Ver \EGALink{errata3-A26}{Lista~3, A, 0IV 22.1.1}.}
+\end{theorem}
+
+\begin{proof}
+Em virtude da sequência exata (\EGALink{0.20.6.22.1}{20.6.22.1}) (que é aplicável, pois
+$B/\mathfrak J^2$ é uma extensão $\Lambda$-trivial de $C$ por
+$\mathfrak J/\mathfrak J^2$, sendo $C$ suposta uma $\Lambda$-álgebra
+formalmente suave (\EGALink{0.19.4.4}{19.4.4})), a condição $\gamma$) equivale a
+$\Upsilon^C_{B/A/\Lambda}=0$, ou ainda à seguinte~:
+\begin{enumerate}
+  \item[$\gamma'$)] \emph{O homomorfismo}
+  $u_{B/A/\Lambda}\otimes 1_C:\Omega^1_{A/\Lambda}\otimes_A C\to\Omega^1_{B/\Lambda}\otimes_B C$
+  \emph{é injetivo}.
+\end{enumerate}
+
+(i) As condições $\alpha$) e $\beta$) implicam que $B$ é uma
+$\Lambda$-álgebra formalmente suave para a topologia
+$\mathfrak J$-pré-ádica (\EGALink{0.19.5.4}{19.5.4}). Equivale, portanto, a dizer que $B$ é
+(para a topologia $\mathfrak J$-pré-ádica) uma $A$-álgebra formalmente
+suave, ou uma $A$-álgebra formalmente suave \emph{relativamente a $\Lambda$}.
+Para ver que $B$ é uma $A$-álgebra formalmente suave, basta, portanto, em
+virtude de (\EGALink{0.20.7.2}{20.7.2}), provar que o homomorfismo contínuo de $B$-módulos
+topológicos
+$u_{B/A/\Lambda}:\Omega^1_{A/\Lambda}\otimes_A B\to\Omega^1_{B/\Lambda}$
+é \emph{formalmente invertível à esquerda}. Ora, como $B$ é uma
+$\Lambda$-álgebra formalmente suave, o $B$-módulo topológico
+$\Omega^1_{B/\Lambda}$ é formalmente projetivo (\EGALink{0.20.4.9}{20.4.9}), e sua topologia
+é deduzida da de $B$ (\EGALink{0.20.4.5}{20.4.5}). Em virtude de (\EGALink{0.19.1.9}{19.1.9}), basta, portanto,
+para que $u_{B/A/\Lambda}$ seja formalmente invertível à esquerda, que
+$u_{B/A/\Lambda}\otimes 1_C$ seja \emph{invertível à esquerda}. Mas, em virtude de
+$\gamma'$), esta última aplicação é injetiva, logo tem-se a sequência
+exata (\EGALink{0.20.6.14.7}{20.6.14.7})
+\[
+  0\longrightarrow\Omega^1_{A/\Lambda}\otimes_A C
+  \longrightarrow\Omega^1_{B/\Lambda}\otimes_B C
+  \longrightarrow\Omega^1_{B/A}\otimes_B C\longrightarrow0.
+\]
+Enfim, em virtude de $\delta$), o $C$-módulo
+$\Omega^1_{B/A}\otimes_BC$ é projetivo, logo a sequência exata precedente
+é \emph{cindida}, o que conclui a prova de (i).
+
+(ii) Se $B$ é uma $A$-álgebra formalmente suave para a topologia
+$\mathfrak J$-pré-ádica, e $A$ uma $\Lambda$-álgebra formalmente suave para
+a topologia discreta, $B$ é uma $\Lambda$-álgebra formalmente suave para a
+topologia $\mathfrak J$-pré-ádica (\EGALink{0.19.3.5}{19.3.5}, (ii))~; as condições $\alpha$) e
+$\beta$) resultam, portanto, de (\EGALink{0.19.5.6}{19.5.6}). Além disso, (\EGALink{0.20.7.2}{20.7.2}) mostra que
+$u_{B/A/\Lambda}$ é formalmente
+\oldpage[0\textsubscript{IV-1}]{184}
+invertível à esquerda, logo
+$u_{B/A/\Lambda}\otimes 1_C$ é invertível à esquerda (\EGALink{0.19.1.7}{19.1.7}), e \emph{a
+fortiori} injetivo. Enfim, $\Omega^1_{B/A}$ é um $B$-módulo formalmente
+projetivo (\EGALink{0.20.4.9}{20.4.9}) e, por conseguinte, $\Omega^1_{B/A}\otimes_BC$ é um $C$-módulo
+projetivo (\EGALink{0.19.2.4}{19.2.4}).
+\end{proof}
+
+\begin{corollary}[22.1.2]
+\label{0.22.1.2-fr}
+Sejam $s:\Lambda\to A$, $u:A\to B$ dois homomorfismos de anéis,
+$\mathfrak m$ um ideal maximal de $B$, $K=B/\mathfrak m$ o corpo quociente.
+Supõe-se que as $\Lambda$-álgebras $A$ e $K$ sejam formalmente suaves
+para a topologia discreta. Então as condições seguintes são
+equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $B$ é uma $A$-álgebra formalmente suave para a topologia
+  $\mathfrak m$-pré-ádica.
+  \item[\textup{b)}] O homomorfismo canônico
+  \begin{equation}
+  \tag{22.1.2.1}
+  \label{0.22.1.2.1-fr}
+    \mathbf S_K^\bullet(\mathfrak m/\mathfrak m^2)
+    \longrightarrow\operatorname{gr}_{\mathfrak m}^\bullet(B)
+  \end{equation}
+  é bijetivo, e o homomorfismo característico
+  \begin{equation}
+  \tag{22.1.2.2}
+  \label{0.22.1.2.2-fr}
+    \chi:\Upsilon_{K/A/\Lambda}\longrightarrow\mathfrak m/\mathfrak m^2
+  \end{equation}
+  é injetivo.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Isso resulta imediatamente de (\EGALink{0.22.1.1}{22.1.1}), sendo as condições $\alpha$) e $\delta$)
+aqui trivialmente verificadas, pois $K$ é um corpo.
+\end{proof}
+
+\begin{remark}[22.1.3]
+\label{0.22.1.3-fr}
+Suponhamos verificadas as hipóteses de (\EGALink{0.22.1.2}{22.1.2}) e suponhamos, além disso, que
+$\mathfrak m/\mathfrak m^2$ seja um $K$-espaço vetorial de posto \emph{finito}.
+Então, para que $B$ seja uma $A$-álgebra formalmente suave para a topologia
+$\mathfrak m$-pré-ádica, basta que as condições seguintes sejam
+satisfeitas~:
+
+\begin{env}[22.1.3.1]
+\label{0.22.1.3.1-fr}
+\itshape Dados uma álgebra de polinômios $E=K[T_1,\ldots,T_n]$, o ideal maximal
+$\mathfrak n$ de $E$ gerado pelos $T_i$ $(1\leqslant i\leqslant n)$, e
+um ideal $\mathfrak b\supset\mathfrak n^k$ em $E$, todo
+$A$-homomorfismo $v:B\to E/\mathfrak b$ que, por passagem aos
+quocientes, dá a identidade $K\to K$ se fatora em
+$B\xrightarrow{w}E/\mathfrak n^k\to E/\mathfrak b$,
+onde $w$ é um $A$-homomorfismo.
+\end{env}
+
+\begin{env}[22.1.3.2]
+\label{0.22.1.3.2-fr}
+\itshape Se $F$ é a extensão trivial $D_K(K)$ \textup{(«~álgebra dos números duais sobre
+$K$~»)}, $\rho:A\to F$ um homomorfismo de anéis tal que o composto
+$A\xrightarrow{\rho}F\to K$ seja o homomorfismo canônico, então todo
+$A$-homomorfismo $v:B\to K$ que, por passagem aos quocientes, dá
+a identidade $K\to K$ se fatora em
+$B\xrightarrow{w}F\to K$,
+onde $w$ é um $A$-homomorfismo (para a estrutura de $A$-álgebra em
+$F$ definida por $\rho$).
+\end{env}
+
+Com efeito, viu-se (\EGALink{0.19.5.5}{19.5.5}) que a condição (\EGALink{0.22.1.3.1}{22.1.3.1}) implica que
+o homomorfismo canônico (\EGALink{0.22.1.2.1}{22.1.2.1}) é bijetivo. Em virtude de (\EGALink{0.22.1.2}{22.1.2}),
+basta, em seguida, ver que o homomorfismo canônico
+$u_{B/A/\Lambda}\otimes1_K:\Omega^1_{A/\Lambda}\otimes_AK\to\Omega^1_{B/\Lambda}\otimes_BK$
+é injetivo, ou ainda (pois se trata de espaços vetoriais sobre $K$) que,
+para todo $K$-espaço vetorial $L$, o homomorfismo canônico
+$\operatorname{D\acute{e}r}_\Lambda(B,L)\to\operatorname{D\acute{e}r}_\Lambda(A,L)$ \emph{é
+sobrejetivo} (em virtude de (\EGALink{0.20.4.8}{20.4.8}))~; é claro que, para isso, é necessário
+e suficiente que o homomorfismo canônico
+$\operatorname{D\acute{e}r}_\Lambda(B,K)\to\operatorname{D\acute{e}r}_\Lambda(A,K)$ seja
+sobrejetivo, donde nossa afirmação, em virtude de (\EGALink{0.20.1.5}{20.1.5}).
+
+Observa-se que as duas condições (\EGALink{0.22.1.3.1}{22.1.3.1}) e (\EGALink{0.22.1.3.2}{22.1.3.2}) são implicadas
+pela seguinte~:
+
+\begin{env}[22.1.3.3]
+\label{0.22.1.3.3-fr}
+\itshape Para toda $A$-álgebra local \textup{artiniana} $E$ de corpo residual \textup{igual a}
+$K$, e todo ideal nilpotente $\mathfrak r$ de $E$, todo
+$A$-homomorfismo $B\to E/\mathfrak r$ que, por passagem aos quocientes,
+dá a identidade $K\to K$ se fatora em
+$B\xrightarrow{u}E\to E/\mathfrak r$, onde $u$ é um
+$A$-homomorfismo.
+\end{env}
+\end{remark}
+
+\oldpage[0\textsubscript{IV-1}]{185}
+
+Esse resultado se generaliza como segue~:
+
+\begin{proposition}[22.1.4]
+\label{0.22.1.4-fr}
+Seja $\varphi:A\to B$ um homomorfismo local de anéis locais noetherianos,
+$k$ \textup{(resp. $K$)} o corpo residual de $A$ \textup{(resp. $B$)}. Para que $B$ seja uma
+$A$-álgebra formalmente suave (para as topologias pré-ádicas), é necessário e
+suficiente que, para todo anel local \textup{artiniano} $C$, de corpo residual \textup{igual a}
+$K$, todo homomorfismo local $A\to C$ (que faz de $C$ uma $A$-álgebra
+topológica), e todo ideal nilpotente $\mathfrak J$ de $C$, todo
+$A$-homomorfismo local $B\to C/\mathfrak J$ tal que o homomorfismo
+$K\to K$ obtido por passagem aos quocientes seja a identidade se fatore em
+$B\xrightarrow{f}C\to C/\mathfrak J$,
+onde $f$ é um $A$-homomorfismo local.
+\end{proposition}
+
+\begin{proof}
+Sendo a condição necessária por definição (\EGALink{0.19.3.1}{19.3.1}), mostremos que ela é
+suficiente. Como os $\widehat A$-homomorfismos locais de $\widehat B$ em
+uma $\widehat A$-álgebra local discreta provêm por extensão dos
+$A$-homomorfismos locais de $B$ nessa álgebra, pode-se limitar ao caso
+em que $A$ e $B$ são \emph{completos}, em virtude de (\EGALink{0.19.3.6}{19.3.6}). Quando $A$ é um
+\emph{corpo} $k$, a proposição resulta de (\EGALink{0.22.1.3.3}{22.1.3.3}), onde se toma para
+$\Lambda$ o subcorpo primo de $k$, e de (\EGALink{0.19.6.1}{19.6.1}).
+No caso geral, ponhamos $B_0=B\otimes_Ak=B/\mathfrak mB$
+($\mathfrak m$ ideal maximal de $A$), que é completo. Se $C_0$ é uma
+$k$-álgebra local artiniana de corpo residual igual a $K$, $\mathfrak J_0$
+um ideal nilpotente de $C_0$, todo $k$-homomorfismo local
+$g_0:B_0\to C_0/\mathfrak J_0$ que dá a identidade em $K$ por passagem aos
+quocientes dá, por composição, um $A$-homomorfismo local
+\[
+  g:B\longrightarrow B_0\xrightarrow{g_0}C_0/\mathfrak J_0
+\]
+que, por hipótese, se fatora, portanto, em
+$B\xrightarrow{f}C_0\to C_0/\mathfrak J_0$, onde $f$ é um
+$A$-homomorfismo local~; mas, como $C_0$ é uma $k$-álgebra, $f$ se
+fatora em $B\to B_0\xrightarrow{f_0}C_0$, onde $f_0$ é um
+$k$-homomorfismo local. Vê-se, portanto, que as hipóteses do enunciado são
+ainda satisfeitas quando nele se substituem $B_0$ e $k$ a $B$ e $A$,
+respectivamente~; logo $B_0$ é uma $k$-álgebra \emph{formalmente suave},
+segundo o que se acaba de ver.
+Aplicando (\EGALink{0.19.7.2}{19.7.2}) e (\EGALink{0.19.7.1}{19.7.1}), vê-se que existe um anel local
+noetheriano completo $B'$, um homomorfismo local $A\to B'$ que faz de $B'$ um
+$A$-módulo \emph{plano} e uma $A$-álgebra \emph{formalmente suave}, e um
+$k$-isomorfismo
+$u'_0:B'_0=B'\otimes_Ak\xrightarrow{\sim}B_0$.
+Seja $v'_0$ o isomorfismo inverso de $u'_0$~; propomo-nos
+mostrar que existe um $A$-homomorfismo local $v:B\to B'$ tal que $v'_0$
+provenha de $v$ por passagem aos quocientes. Para isso, denotemos por
+$\mathfrak n$ e $\mathfrak n'$ os ideais maximais respectivos de $B$ e
+$B'$ e, para todo $j$, seja
+$w_j:B/(\mathfrak n^{j+1}+\mathfrak mB)\to B'/(\mathfrak n'^{j+1}+\mathfrak mB')$
+o homomorfismo deduzido de $v'_0$ por passagem aos quocientes~; bastará
+formar, para todo $j$, um $A$-homomorfismo local
+$v_j:B/\mathfrak n^{j+1}\to B'/\mathfrak n'^{j+1}$ tal que os diagramas
+\[
+\xymatrix@C=4em@R=3em{
+  B/\mathfrak n^{j+1} \ar[r]^{v_j} \ar[d] &
+  B'/\mathfrak n'^{j+1} \ar[d] \\
+  B/\mathfrak n^j \ar[r]_{v_{j-1}} & B'/\mathfrak n'^j
+}
+\qquad
+\xymatrix@C=4em@R=3em{
+  B/\mathfrak n^{j+1} \ar[r]^{v_j} \ar[d] &
+  B'/\mathfrak n'^{j+1} \ar[d] \\
+  B/(\mathfrak n^{j+1}+\mathfrak mB) \ar[r]_{w_j} &
+  B'/(\mathfrak n'^{j+1}+\mathfrak mB')
+}
+\]
+sejam comutativos~; sendo $B$ e $B'$ completos, o homomorfismo
+$v=\varprojlim v_j$ satisfará o que se pede.
+Ora, a formação por indução de $v_j$ resulta da hipótese sobre $B$ e
+do
+\oldpage[0\textsubscript{IV-1}]{186}
+mesmo raciocínio que em (\EGALink{0.19.3.10.1}{19.3.10.1}), utilizando o lema
+(\EGALink{0.19.3.10.2}{19.3.10.2}) e o fato de que
+$\mathfrak n'^j+(\mathfrak n'^{j+1}+\mathfrak mB')=\mathfrak n'^j+\mathfrak mB'$.
+Resulta então de (\EGALink{0.19.7.1.4}{19.7.1.4}) que $v$ é um $A$-\emph{isomorfismo}, pois
+$B'$ é um $A$-módulo plano, e $B$ é completo para a topologia
+$\mathfrak m$-pré-ádica, sendo os ideais $\mathfrak m^jB$ fechados em $B$
+para a topologia $\mathfrak n$-ádica ($\mathbf 0_{\mathrm I}$, \EGALink{0.7.3.5}{7.3.5}).
+C.Q.D.
+\end{proof}
+
+\subsection{Caracterização diferencial das álgebras locais formalmente
+suaves sobre um corpo}
+\label{subsection:0.22.2-fr}
+
+\begin{env}[22.2.1]
+\label{0.22.2.1-fr}
+Sejam $k$ um corpo, $P$ seu subcorpo primo, $A$ uma $k$-álgebra que é
+um anel \emph{local}, $\mathfrak m$ seu ideal maximal, $K=A/\mathfrak m$
+seu corpo residual. Como $K$ é separável sobre $P$, $K$ é uma
+$P$-álgebra formalmente suave para a topologia discreta (\EGALink{0.19.6.1}{19.6.1}) e, por
+conseguinte, a $P$-extensão $A/\mathfrak m^2$ de $K$ por
+$\mathfrak m/\mathfrak m^2$ é $P$-\emph{trivial}, e o homomorfismo
+característico
+\begin{equation}
+\tag{22.2.1.1}
+\label{0.22.2.1.1-fr}
+  \chi_{A/k}:\Upsilon_{K/k}\longrightarrow\mathfrak m/\mathfrak m^2
+\end{equation}
+está, portanto, definido (\EGALink{0.20.6.23}{20.6.23}).
+\end{env}
+
+\begin{theorem}[22.2.2]
+\label{0.22.2.2-fr}
+Sob as condições de \textup{(\EGALink{0.22.2.1}{22.2.1})}, para que $A$ seja uma $k$-álgebra
+formalmente suave para a topologia $\mathfrak m$-pré-ádica, é necessário e
+suficiente que as condições seguintes sejam satisfeitas~:
+\begin{enumerate}
+  \item[\textup{(i)}] O homomorfismo canônico
+  $\mathbf S_K^\bullet(\mathfrak m/\mathfrak m^2)\to
+  \operatorname{gr}_{\mathfrak m}^\bullet(A)$ é bijetivo.
+  \item[\textup{(ii)}] O homomorfismo característico
+  $\chi_{A/k}:\Upsilon_{K/k}\to\mathfrak m/\mathfrak m^2$ é injetivo.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+É um caso particular de (\EGALink{0.22.1.2}{22.1.2}), em que se substitui $\Lambda$ por $P$,
+$A$ por $k$ e $B$ por $A$~; $K$ e $k$, sendo separáveis sobre $P$, são,
+com efeito, $P$-álgebras formalmente suaves (\EGALink{0.19.6.1}{19.6.1}).
+\end{proof}
+
+\begin{remark}[22.2.3]
+\label{0.22.2.3-fr}
+A condição (ii) de (\EGALink{0.22.2.2}{22.2.2}) pode ser substituída por qualquer uma das
+seguintes~:
+\begin{enumerate}
+  \item[\textit{a)}] O homomorfismo canônico
+  $\Omega^1_k\otimes_kK\to\Omega^1_A\otimes_AK$ é injetivo.
+  \item[\textit{b)}] Para todo $n$, o homomorfismo canônico
+  $\Omega^1_k\otimes_k(A/\mathfrak m^{n+1})\longrightarrow\Omega^1_A\otimes_A(A/\mathfrak m^{n+1})$
+  é invertível à esquerda.
+  \item[\textit{c)}] O homomorfismo canônico
+  $\Omega^1_k\widehat\otimes_kA\to\widehat\Omega^1_A$ é invertível à
+  esquerda.
+  \item[\textit{d)}] $A$ é uma $k$-álgebra formalmente suave (para a topologia
+  $\mathfrak m$-pré-ádica) \emph{relativamente ao corpo primo}.
+\end{enumerate}
+Com efeito, já se observou em (\EGALink{0.22.1.1}{22.1.1}) que a injetividade de $\chi_{A/k}$
+é equivalente a $a)$, e que a conjunção de $a)$ e da condição (i)
+de (\EGALink{0.22.2.2}{22.2.2}) equivale à de $d)$ e de (i). Enfim, viu-se também em
+(\EGALink{0.22.1.1}{22.1.1}) que $b)$ e $d)$ são equivalentes, e a equivalência de $b)$ e
+$c)$ resulta de (\EGALink{0.19.1.8}{19.1.8}).
+\end{remark}
+\begin{env}[22.2.4]
+\label{0.22.2.4-fr}
+A principal aplicação de (\EGALink{0.22.2.2}{22.2.2}) diz respeito às $k$-álgebras locais
+\emph{noetherianas} e \emph{completas} (caso em que $\mathfrak m/\mathfrak m^2$ é um
+$K$-espaço vetorial de posto \emph{finito}). Mais precisamente, sejam $k$ um
+corpo, $K$ uma extensão de $k$, $V$ um $K$-espaço vetorial de
+\oldpage[0\textsubscript{IV-1}]{187}
+posto \emph{finito}~; consideramos as triplas $(A,\alpha,\beta)$, onde $A$ é uma
+$k$-álgebra local noetheriana completa \emph{formalmente suave} de ideal
+maximal $\mathfrak m$, $\alpha:A/\mathfrak m\xrightarrow{\sim}K$ um
+isomorfismo de $k$-álgebras,
+$\beta:\mathfrak m/\mathfrak m^2\xrightarrow{\sim}V$ um di-isomorfismo
+de espaços vetoriais (para o isomorfismo $\alpha$). Dadas duas dessas
+triplas $(A,\alpha,\beta)$, $(A',\alpha',\beta')$, uma \emph{equivalência} da
+primeira sobre a segunda é um $k$-isomorfismo $u:A\xrightarrow{\sim}A'$ tal
+que (se $\mathfrak m'$ é o ideal maximal de $A'$) os diagramas
+\[
+\xymatrix@C=4em@R=3em{
+  A/\mathfrak m \ar[r]^{\operatorname{gr}^0(u)} \ar[d]_{\alpha} &
+  A'/\mathfrak m' \ar[d]^{\alpha'} \\
+  K \ar[r]_{1_K} & K
+}
+\qquad
+\xymatrix@C=4em@R=3em{
+  \mathfrak m/\mathfrak m^2 \ar[r]^{\operatorname{gr}^1(u)}
+    \ar[d]_{\beta} &
+  \mathfrak m'/\mathfrak m'^2 \ar[d]^{\beta'} \\
+  V \ar[r]_{1_V} & V
+}
+\]
+são comutativos. É imediato que as \emph{classes de equivalência} das
+triplas $(A,\alpha,\beta)$ formam um \emph{conjunto} que denotaremos por
+$\operatorname{FL}(K/k,V)$. Observemos agora que a toda tripla
+$(A,\alpha,\beta)$ está associado o $K$-homomorfismo composto de espaços
+vetoriais
+$\Upsilon_{K/k}\xrightarrow{\chi_{A/k}}\mathfrak m/\mathfrak m^2\xrightarrow{\beta}V$
+(onde $\chi_{A/k}$ é considerado como um di-homomorfismo relativo a
+$\alpha^{-1}$)~; a definição precedente prova (por (\EGALink{0.20.6.22.2}{20.6.22.2})) que esse
+$K$-homomorfismo \emph{só depende da classe de equivalência} de
+$(A,\alpha,\beta)$ em $\operatorname{FL}(K/k,V)$~; em outras palavras,
+definiu-se uma aplicação canônica
+\begin{equation}
+\tag{22.2.4.1}
+\label{0.22.2.4.1-fr}
+  \operatorname{FL}(K/k,V)\longrightarrow
+  \operatorname{Hom}_K(\Upsilon_{K/k},V).
+\end{equation}
+\end{env}
+
+\begin{proposition}[22.2.5]
+\label{0.22.2.5-fr}
+Sejam $k$ um corpo, $K$ uma extensão de $k$, $V$ um $K$-espaço vetorial
+de posto finito. A aplicação canônica \textup{(\EGALink{0.22.2.4.1}{22.2.4.1})} é uma bijeção de
+$\operatorname{FL}(K/k,V)$ sobre o conjunto dos $K$-homomorfismos \emph{injetivos}
+de $\Upsilon_{K/k}$ em $V$.
+\end{proposition}
+
+\begin{proof}
+(i) Para mostrar que (\EGALink{0.22.2.4.1}{22.2.4.1}) é injetiva, é preciso provar o que segue~:
+sejam $A$, $A'$ duas $k$-álgebras locais noetherianas completas
+formalmente suaves, $\mathfrak m$, $\mathfrak m'$ seus ideais maximais
+respectivos, $\alpha:A/\mathfrak m\xrightarrow{\sim}K$,
+$\alpha':A'/\mathfrak m'\xrightarrow{\sim}K$ dois $k$-isomorfismos~;
+suponhamos dados dois $k$-isomorfismos
+$v^0:A/\mathfrak m\xrightarrow{\sim}A'/\mathfrak m'$,
+$v^1:\mathfrak m/\mathfrak m^2\xrightarrow{\sim}\mathfrak m'/\mathfrak m'^2$
+tais que os diagramas
+\begin{equation}
+\tag{22.2.5.1}
+\label{0.22.2.5.1-fr}
+\xymatrix@C=2em@R=3em{
+  A/\mathfrak m \ar[rr]^{v^0} \ar[dr]_{\alpha} & &
+  A'/\mathfrak m' \ar[dl]^{\alpha'} \\
+  & K &
+}
+\qquad
+\xymatrix@C=4em@R=3em{
+  \mathfrak m/\mathfrak m^2 \ar[r]^{v^1} &
+  \mathfrak m'/\mathfrak m'^2 \\
+  \Upsilon_{K/k} \ar[u]^{\chi_A} \ar[ur]_{\chi_{A'}} &
+}
+\end{equation}
+sejam comutativos. Trata-se de provar que existe um $k$-\emph{isomorfismo}
+$u:A\xrightarrow{\sim}A'$ tal que $\operatorname{gr}^0(u)=v^0$ e
+$\operatorname{gr}^1(u)=v^1$. Observemos, em primeiro lugar, que, como $K$ é
+um corpo, o homomorfismo canônico (\EGALink{0.20.6.7.1}{20.6.7.1}) é \emph{bijetivo} (\EGALink{0.20.6.11}{20.6.11}),
+logo já existe um $k$-\emph{isomorfismo}
+$v:A/\mathfrak m^2\xrightarrow{\sim}A'/\mathfrak m'^2$ tal que
+$\operatorname{gr}^0(v)=v^0$ e $\operatorname{gr}^1(v)=v^1$. Notemos
+agora que, como $A'$ é metrizável e completa, e $A$ uma
+$k$-álgebra formalmente suave, o homomorfismo composto
+$A\to A/\mathfrak m^2\xrightarrow{v}A'/\mathfrak m'^2$ se fatora em
+$A\xrightarrow{u}A'\to A'/\mathfrak m'^2$, onde $u$ é
+\oldpage[0\textsubscript{IV-1}]{188}
+um $k$-\emph{homomorfismo} (\EGALink{0.19.3.11}{19.3.11}), e já se tem, portanto,
+$\operatorname{gr}^0(u)=v^0$ e $\operatorname{gr}^1(u)=v^1$. Ora, tem-se o
+diagrama comutativo
+\[
+\xymatrix@C=5em@R=3em{
+  \mathbf S_K^\bullet(\mathfrak m/\mathfrak m^2) \ar[r] \ar[d]_{w} &
+  \operatorname{gr}_{\mathfrak m}^\bullet(A) \ar[d]^{\operatorname{gr}(u)} \\
+  \mathbf S_K^\bullet(\mathfrak m'/\mathfrak m'^2) \ar[r] &
+  \operatorname{gr}_{\mathfrak m'}^\bullet(A')
+}
+\]
+no qual as setas horizontais são os homomorfismos canônicos, e $w$
+provém de $v^0$ e $v^1$~; como $v^0$ e $v^1$ são bijetivos, o mesmo ocorre
+com $w$ e, como $A$ e $A'$ são $k$-álgebras formalmente
+suaves, deduz-se de (\EGALink{0.22.2.2}{22.2.2}, (i)) que $\operatorname{gr}(u)$ é \emph{bijetivo}~;
+mas, como $A$ e $A'$ são separados e completos, isso implica que o próprio $u$
+é \emph{bijetivo} (Bourbaki, \emph{Alg. comm.}, cap.~III, §~2,
+n\textsuperscript{o}~8, cor.~3 do teorema~1).
+
+(ii) Resta mostrar que a imagem de (\EGALink{0.22.2.4.1}{22.2.4.1}) é o conjunto dos
+homomorfismos \emph{injetivos} de $\Upsilon_{K/k}$ em $V$~; já se sabe,
+por (\EGALink{0.22.2.2}{22.2.2}, (ii)), que ela está contida nesse conjunto~; bastará então
+provar o
+\end{proof}
+
+\begin{lemma}[22.2.5.2]
+\label{0.22.2.5.2-fr}
+Para todo $K$-homomorfismo $h:\Upsilon_{K/k}\to V$, existe uma
+$k$-álgebra $A$ que é um anel local noetheriano regular e completo,
+de ideal maximal $\mathfrak m$, de corpo residual $K$, e um $K$-isomorfismo
+$\beta:\mathfrak m/\mathfrak m^2\xrightarrow{\sim}V$ tais que
+$h=\beta\circ\chi_{A/k}$.
+\end{lemma}
+
+\begin{proof}
+Com efeito, se esse lema é provado, o fato de que $A$ é regular implica que
+a condição (i) de (\EGALink{0.22.2.2}{22.2.2}) é satisfeita (\EGALink{0.17.1.1}{17.1.1})~; se, além disso, $h$ é
+injetivo, (\EGALink{0.22.2.2}{22.2.2}) mostrará que $A$ é uma $k$-álgebra formalmente suave
+cuja classe terá $h$ por imagem (em contrapartida, se $h$ não é injetivo, a
+$k$-álgebra $A$ cuja existência é provada por (\EGALink{0.22.2.5.2}{22.2.5.2}) não é formalmente
+suave).
+
+Para provar (\EGALink{0.22.2.5.2}{22.2.5.2}), sejam $B$ a $K$-álgebra $\mathbf S_K^\bullet(V)$,
+$\mathfrak n$ o ideal de aumentação de $B$ e $A=\widehat B$ a
+$K$-álgebra completada de $B$ para a topologia $\mathfrak n$-pré-ádica (de
+modo que $A$ é isomorfa à álgebra de séries formais
+$K[[T_1,\ldots,T_n]]$ se $n=\operatorname{rg}_KV$). Em virtude de (\EGALink{0.20.6.11}{20.6.11}),
+existe em $A/\mathfrak m^2$ (onde $\mathfrak m=\mathfrak nA$) uma estrutura
+de $k$-extensão de $K$ por $V$ (\emph{distinta}, em geral, da estrutura
+$k$-trivial definida pela injeção canônica $k\to K\to A$) tal que $h$
+seja o homomorfismo característico dessa extensão. Se
+$f:k\to A/\mathfrak m^2$ é o homomorfismo estrutural, o fato de que $k$
+é separável sobre o corpo primo permite (\EGALink{0.19.6.1}{19.6.1}) fatorar $f$ em
+$k\xrightarrow{g}A\to A/\mathfrak m^2$, e a $k$-álgebra $A$ assim definida
+satisfaz o que se pede (\EGALink{0.20.6.22.2}{20.6.22.2}).
+\end{proof}
+
+\begin{theorem}[22.2.6]
+\label{0.22.2.6-fr}
+Sejam $k$ um corpo, $K$ uma extensão de $k$. Para que exista uma
+$k$-álgebra local noetheriana $A$, de ideal maximal $\mathfrak m$, tal que
+$A/\mathfrak m=K$ e que $A$ seja formalmente suave (para sua topologia
+$\mathfrak m$-pré-ádica), é necessário e suficiente que $\Upsilon_{K/k}$ seja um
+$K$-espaço vetorial de posto finito. A $k$-álgebra $A$ é então determinada
+(a menos de um $k$-isomorfismo que dá, por passagem aos quocientes, a identidade
+$K\to K$) por sua dimensão, que está submetida à única condição de ser
+$\geqslant\operatorname{rg}_K\Upsilon_{K/k}$.
+\end{theorem}
+
+\begin{proof}
+Como $\mathfrak m/\mathfrak m^2$ é de posto finito sobre $K$, a necessidade
+da condição resulta de (\EGALink{0.22.2.2}{22.2.2}, (ii))~; inversamente, (\EGALink{0.22.2.5}{22.2.5}) mostra que a
+condição é suficiente e que se pode tomar para
+$\mathfrak m/\mathfrak m^2$ um $K$-espaço vetorial de posto qualquer
+$\geqslant\operatorname{rg}_K(\Upsilon_{K/k})$.
+\oldpage[0\textsubscript{IV-1}]{189}
+Em particular, o homomorfismo identidade de $\Upsilon_{K/k}$ associa
+\emph{canonicamente} a $K$ uma $k$-álgebra noetheriana completa,
+formalmente suave, para a qual $\Upsilon_{K/k}$ é isomorfo a
+$\mathfrak m/\mathfrak m^2$.
+\end{proof}
+
+\begin{remarks}[22.2.7]
+\label{0.22.2.7-fr}
+\begin{enumerate}
+  \item[(i)] Seja $\Lambda$ um anel local noetheriano, de corpo residual
+  $k$~; resulta de (\EGALink{0.19.7.1}{19.7.1}) e (\EGALink{0.19.7.2}{19.7.2}) que a determinação das
+  $\Lambda$-álgebras $A$ que são anéis locais noetherianos completos e
+  que são formalmente suaves é \emph{equivalente} ao mesmo problema em que
+  $\Lambda$ é substituído por $k$, e é, portanto, em princípio, inteiramente
+  resolvida por (\EGALink{0.22.2.5}{22.2.5}), que reduz a questão à estrutura dos \emph{corpos
+  residuais} das $k$-álgebras procuradas, como extensões de $k$.
+
+  \item[(ii)] O fato de que $\Upsilon_{K/k}$ seja de posto finito sobre $K$
+  \emph{não implica} que $K$ seja «~de multiplicidade radicial finita~» sobre
+  $k$ (cf. (\EGALink{0.19.6.6}{19.6.6})). Por exemplo, sejam $k_0$ um corpo perfeito de
+  característica $p>0$, $k=k_0(T)$ o corpo de frações racionais em uma
+  indeterminada sobre $k_0$ e $K=k^{p^{-\infty}}$ a menor extensão
+  perfeita de $k$. Tem-se então $\Omega^1_K=\Omega^1_{K/k}=0$ (\EGALink{0.21.4.4}{21.4.4}), logo,
+  por definição (\EGALink{0.20.6.1.1}{20.6.1.1}),
+  $\Upsilon_{K/k}=\Omega^1_k\otimes_kK$, e, como $k^p=k_0(T^p)$, $T$ é
+  uma $p$-base de $k$ sobre $k^p$, logo (\EGALink{0.21.4.5}{21.4.5}), $\Omega^1_k$ é de posto $1$
+  sobre $k$ e, por conseguinte, $\Upsilon_{K/k}$ de posto $1$ sobre $K$. Mas, para todo
+  $n$, o corpo residual do anel local $K\otimes_kk^{p^{-n}}$ é
+  isomorfo a $K$, logo não é separável sobre $k^{p^{-n}}$.
+\end{enumerate}\NotaEdicao{No item~(i), ``formalmente suaves'' significa ``formalmente suaves para as topologias pré-ádicas'', precisão prescrita pela Lista~3. Ver \EGALink{errata3-B15}{Lista~3, B, 15}.}
+\end{remarks}
+
+O teorema (\EGALink{0.22.2.2}{22.2.2}) se generaliza como segue~:
+
+\begin{proposition}[22.2.8]
+\label{0.22.2.8-fr}
+Sob as condições de \textup{(\EGALink{0.22.2.1}{22.2.1})}, suponhamos que a característica $p$ de $k$
+seja $>0$~; seja $(k_\alpha)$ uma família filtrante decrescente de
+subcorpos de $k$, tal que
+$\bigcap_\alpha k_\alpha(k^p)=k^p$. Então a condição \textup{(ii)} de \textup{(\EGALink{0.22.2.2}{22.2.2})} pode
+ser substituída por qualquer uma das seguintes~:
+\begin{enumerate}
+  \item[\textup{a)}] Existe $\alpha_0$ tal que o homomorfismo canônico
+  \[
+    \Omega^1_{k/k_\alpha}\otimes_kK
+    \longrightarrow\Omega^1_{A/k_\alpha}\otimes_AK
+  \]
+  seja injetivo para todo $\alpha\geqslant\alpha_0$.
+  \item[\textup{b)}] Existe $\alpha_0$ tal que $A$ seja uma $k$-álgebra
+  formalmente suave (para a topologia $\mathfrak m$-pré-ádica) relativamente
+  a $k_\alpha$, para todo $\alpha\geqslant\alpha_0$.
+  \item[\textup{c)}] Para todo $\alpha$ e todo inteiro $n\geqslant0$,
+  o homomorfismo canônico
+  \[
+    \Omega^1_{k/k_\alpha}\otimes_k(A/\mathfrak m^{n+1})
+    \longrightarrow
+    \Omega^1_{A/k_\alpha}\otimes_A(A/\mathfrak m^{n+1})
+  \]
+  é invertível à esquerda.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Com efeito, se $A$ é uma $k$-álgebra formalmente suave, ela o é \emph{a
+fortiori} relativamente a todo subcorpo de $k$, o que implica $c)$ em
+virtude de (\EGALink{0.20.7.2}{20.7.2}) e (\EGALink{0.19.1.7}{19.1.7})~; é claro que $c)$ implica $b)$, em virtude
+de (\EGALink{0.20.7.2}{20.7.2}), e que $b)$ implica $a)$. Enfim, levando em conta (\EGALink{0.22.2.3}{22.2.3}),
+resta provar que $a)$ implica que o homomorfismo canônico
+$u:\Omega^1_k\otimes_kK\longrightarrow\Omega^1_A\otimes_AK$
+é \emph{injetivo}. Ora, tem-se, para todo $\alpha$, um diagrama comutativo
+\[
+\xymatrix@C=5em@R=3em{
+  \Omega^1_k\otimes_kK \ar[r]^{u} \ar[d]_{v_\alpha} &
+  \Omega^1_A\otimes_AK \ar[d] \\
+  \Omega^1_{k/k_\alpha}\otimes_kK \ar[r]_{u_\alpha} &
+  \Omega^1_{A/k_\alpha}\otimes_AK
+}
+\]
+\oldpage[0\textsubscript{IV-1}]{190}
+e a hipótese de que $u_\alpha$ é injetivo para
+$\alpha\geqslant\alpha_0$ implica que $\operatorname{Ker}(u)$ está contido
+na \emph{interseção} dos $\operatorname{Ker}(v_\alpha)$. Mas viu-se
+(\EGALink{0.21.8.3}{21.8.3}) que essa interseção é nula em virtude da hipótese
+$\bigcap_\alpha k_\alpha(k^p)=k^p$, o que conclui a demonstração.
+\end{proof}
+
+\begin{proposition}[22.2.9]
+\label{0.22.2.9-fr}
+Sob as hipóteses de \textup{(\EGALink{0.22.2.1}{22.2.1})}, as condições seguintes são
+equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $A/\mathfrak m^2$ é uma $k$-extensão $k$-trivial de $K$ por
+  $\mathfrak m/\mathfrak m^2$.
+  \item[\textup{b)}] $\chi_{A/k}=0$.
+  \item[\textup{c)}] O homomorfismo canônico \textup{(\EGALink{0.20.5.11.2}{20.5.11.2})}
+  \[
+    \delta_{K/A/k}:\mathfrak m/\mathfrak m^2
+    \longrightarrow\Omega^1_{A/k}\otimes_AK
+  \]
+  é injetivo \textup{(em outras palavras, a sequência}
+  \begin{equation}
+  \tag{22.2.9.1}
+  \label{0.22.2.9.1-fr}
+    0\longrightarrow\mathfrak m/\mathfrak m^2
+    \longrightarrow\Omega^1_{A/k}\otimes_AK
+    \longrightarrow\Omega^1_{K/k}\longrightarrow0
+  \end{equation}
+  \textup{é \emph{exata})}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A equivalência de $b)$ e $c)$ resulta da sequência exata (\EGALink{0.20.6.22.1}{20.6.22.1})~;
+a equivalência de $c)$ e $a)$ resulta de (\EGALink{0.20.5.12}{20.5.12}), sendo a sequência (\EGALink{0.22.2.9.1}{22.2.9.1})
+cindida se é exata, pois se trata de espaços vetoriais.
+
+Observa-se que, se $K$ é \emph{separável sobre $k$}, as condições
+equivalentes de (\EGALink{0.22.2.9}{22.2.9}) são satisfeitas, em virtude da definição de
+$\chi_{A/k}$ (\EGALink{0.22.2.1}{22.2.1}) e de (\EGALink{0.20.6.3}{20.6.3}).
+\end{proof}
+
+\begin{corollary}[22.2.10]
+\label{0.22.2.10-fr}
+Sob as hipóteses de \textup{(\EGALink{0.22.2.1}{22.2.1})}, consideremos um subcorpo $k_0$ de $k$. As
+condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $A/\mathfrak m^2$ é uma $k_0$-extensão $k_0$-trivial de $K$
+  por $\mathfrak m/\mathfrak m^2$.
+  \item[\textup{b)}] O homomorfismo composto
+  $\Upsilon_{K/k_0}\longrightarrow\Upsilon_{K/k}\xrightarrow{\chi_{A/k}}\mathfrak m/\mathfrak m^2$
+  é nulo.
+  \item[\textup{c)}] O homomorfismo característico
+  $\chi_{A/k}:\Upsilon_{K/k}\to\mathfrak m/\mathfrak m^2$ se fatora em
+  $\Upsilon_{K/k}\longrightarrow\Upsilon_{K/k/k_0}\xrightarrow{\chi'}\mathfrak m/\mathfrak m^2$.
+\end{enumerate}
+Além disso, quando essas condições são satisfeitas, o homomorfismo $\chi'$ é
+determinado de maneira única e coincide com o homomorfismo característico
+da $k_0$-extensão $k_0$-trivial $A/\mathfrak m^2$ de $K$ por
+$\mathfrak m/\mathfrak m^2$.
+\end{corollary}
+
+\begin{proof}
+Como o composto em $b)$ não é outro senão $\chi_{A/k_0}$, a equivalência de
+$a)$ e $b)$ resulta de (\EGALink{0.22.2.9}{22.2.9})~; por outro lado, $b)$ e $c)$ são
+equivalentes em virtude da sequência exata (\EGALink{0.20.6.18.1}{20.6.18.1})
+\[
+  \Upsilon_{K/k_0}\longrightarrow\Upsilon_{K/k}
+  \longrightarrow\Upsilon_{K/k/k_0}\longrightarrow0
+\]
+e, como o homomorfismo canônico
+$\Upsilon_{K/k}\to\Upsilon_{K/k/k_0}$ é sobrejetivo, isso implica a unicidade
+de $\chi'$~; o fato de que $\chi'$ é o homomorfismo característico da
+$k_0$-extensão $A/\mathfrak m^2$ resulta de (\EGALink{0.20.6.22.2}{20.6.22.2}).
+\end{proof}
+
+\begin{corollary}[22.2.11]
+\label{0.22.2.11-fr}
+Sob as hipóteses de \textup{(\EGALink{0.22.2.1}{22.2.1})}, seja $p$ o expoente característico de $k$,
+e seja $(k_\alpha)$ uma família filtrante decrescente de subcorpos de $k$
+tal que $\bigcap_\alpha k_\alpha(k^p)=k^p$. Se $\Upsilon_{K/k}$ é de posto
+finito sobre $K$, existe um índice $\alpha$ tal que $A/\mathfrak m^2$ seja uma
+$k_\alpha$-extensão $k_\alpha$-trivial de $K$ por
+$\mathfrak m/\mathfrak m^2$.
+\end{corollary}
+
+\begin{proof}
+Sabe-se, com efeito (\EGALink{0.21.8.3}{21.8.3}), que existe então um índice $\alpha$ tal que
+o homomorfismo canônico
+$\Upsilon_{K/k}\to\Upsilon_{K/k/k_\alpha}$ seja \emph{bijetivo}, logo a condição
+$b)$ de (\EGALink{0.22.2.10}{22.2.10}) (na qual $k_\alpha$ substitui $k_0$) é satisfeita.
+\end{proof}
+\oldpage[0\textsubscript{IV-1}]{191}
+
+\subsection{Aplicação às relações entre certos anéis locais e seus completamentos}
+\label{subsection:0.22.3-fr}
+
+\begin{lemma}[22.3.1]
+\label{0.22.3.1-fr}
+Sejam $A_0$ um anel semilocal noetheriano, $A$ uma $A_0$-álgebra finita
+(que é, portanto, um anel semilocal noetheriano, \textup{cf. Bourbaki,
+\emph{Alg. comm.}, cap.~IV, §~2, n\textsuperscript{o}~5, cor.~3 da
+prop.~9)}. Se $\widehat A_0$ e $\widehat A$ são os completamentos de $A_0$ e
+$A$ para suas topologias pré-ádicas respectivas, então, quando se munem
+$A_0$, $A$ e $\widehat A$ das topologias \textup{discretas}, $\widehat A$ é uma
+$A$-álgebra formalmente suave relativamente a $A_0$ \textup{(\EGALink{0.19.9.1}{19.9.1})}.
+\end{lemma}
+
+\begin{proof}
+Sabe-se, com efeito, que
+$\widehat A=A\otimes_{A_0}\widehat A_0$ (Bourbaki,
+\emph{Alg. comm.}, cap.~IV, §~2, n\textsuperscript{o}~5, cor.~3 da
+prop.~9 e cap.~III, §~3, n\textsuperscript{o}~4, teorema~1), logo a proposição
+resulta de (\EGALink{0.19.9.3}{19.9.3}).
+\end{proof}
+
+\begin{proposition}[22.3.2]
+\label{0.22.3.2-fr}
+Sejam $A$ um anel local noetheriano regular, $K$ seu corpo de frações,
+$p$ a característica de $K$. Supõe-se verificada uma das hipóteses
+seguintes~:
+\begin{enumerate}
+  \item[\textup{(i)}] $p=0$.
+  \item[\textup{(ii)}] $p>0$ e existe uma família filtrante decrescente
+  $(A_\alpha)$ de subanéis noetherianos de $A$, tais que $A$ seja uma
+  $A_\alpha$-álgebra finita para todo $\alpha$, que
+  $A^{p^{h(\alpha)}}\subset A_\alpha$ para um inteiro $h(\alpha)$ conveniente,
+  e que, se $K_\alpha$ denota o corpo de frações de $A_\alpha$, se tenha
+  $\bigcap_\alpha K_\alpha(K^p)=K^p$.
+\end{enumerate}
+
+Sejam então $B$ uma $A$-álgebra finita íntegra que contém $A$,
+$\mathfrak n$ um ideal primo de $B$, $C$ o anel local $B_\mathfrak n$,
+$\mathfrak q$ um ideal primo do completamento $\widehat C$ tal que
+$\mathfrak q\cap C=0$, de modo que o anel local
+$\widehat C_\mathfrak q$ é uma álgebra sobre o corpo de frações $L$ de
+$B$. Então $\widehat C_\mathfrak q$ é uma $L$-álgebra formalmente suave
+para sua topologia $\mathfrak q$-ádica e, por conseguinte, um anel
+geometricamente regular sobre $L$ \textup{(\EGALink{0.19.6.5}{19.6.5})}.
+\end{proposition}
+
+\begin{proof}
+Distingamos dois casos.
+
+I) Suponhamos que $\mathfrak n$ contenha o ideal maximal $\mathfrak m$ de
+$A$ e, por conseguinte, $\mathfrak n\cap A=\mathfrak m$. Então $\mathfrak n$ é
+maximal (Bourbaki, \emph{Alg. comm.}, cap.~V, §~2,
+n\textsuperscript{o}~1, prop.~1) e, se $\mathfrak r$ é o radical do
+anel semilocal $B$, $\widehat C$ é o completamento separado de $B$ para a
+topologia $\mathfrak n$-pré-ádica, e um dos componentes do anel
+semilocal $\widehat B$, completamento de $B$ para a topologia
+$\mathfrak r$-pré-ádica (Bourbaki, \emph{Alg. comm.}, cap.~III, §~3,
+n\textsuperscript{o}~4, prop.~8)~; pode-se, portanto, escrever
+$\widehat C_\mathfrak q=\widehat B_{\mathfrak q'}$, onde $\mathfrak q'$ é
+o ideal primo de $\widehat B$ imagem inversa de $\mathfrak q$. Notemos
+agora que $B$ é um subanel de $\widehat B$, e a hipótese
+$\mathfrak q\cap C=0$ implica $\mathfrak q'\cap B=0$, logo
+$\widehat B_{\mathfrak q'}$ é também localizado do anel
+$\widehat B\otimes_B L$ em um de seus ideais primos $\mathfrak q''$, do qual
+$\mathfrak q'$ é a imagem inversa em $\widehat B$. Além disso, tem-se
+$\widehat B=\widehat A\otimes_A B$ (Bourbaki, \emph{Alg. comm.}, cap.~IV,
+§~2, n\textsuperscript{o}~5, cor.~3 da prop.~9 e cap.~III, §~3,
+n\textsuperscript{o}~4, teorema~1), logo
+$\widehat B\otimes_B L=\widehat A\otimes_A L$~; enfim, se $\mathfrak p$ é
+o ideal primo de $\widehat A$, imagem inversa de $\mathfrak q''$, o
+fato de que $A\to B$ é injetivo e a comutatividade do diagrama
+\[
+  \xymatrix{
+    B \ar[r] & \widehat B\\
+    A \ar[u] \ar[r] & \widehat A \ar[u]
+  }
+\]
+implicam que $\mathfrak p\cap A=0$, logo
+$(\widehat A\otimes_A L)_{\mathfrak q''}$ é também localizado do anel
+\[
+  \widehat A_\mathfrak p\otimes_A L
+  =(\widehat A_\mathfrak p\otimes_A K)\otimes_K L
+\]
+\oldpage[0\textsubscript{IV-1}]{192}
+em um de seus ideais primos. Para mostrar que esse anel local é uma $L$-álgebra formalmente suave,
+basta, portanto, provar que $\widehat A_\mathfrak p\otimes_A K$ é uma
+$K$-\emph{álgebra formalmente suave} (\EGALink{0.19.3.5}{19.3.5}, (iii) e (iv))~; aliás,
+$\widehat A_\mathfrak p\otimes_A K=\widehat A_\mathfrak p$, pois
+$\mathfrak p\cap A=0$. Vamos aplicar os critérios (\EGALink{0.22.2.2}{22.2.2}) e (\EGALink{0.22.2.8}{22.2.8}).
+Em primeiro lugar, como $A$ é regular, o mesmo ocorre com $\widehat A$
+(\EGALink{0.17.1.5}{17.1.5}), logo com $\widehat A_\mathfrak p$ (\EGALink{0.17.3.2}{17.3.2}), e a condição (i) de
+(\EGALink{0.22.2.2}{22.2.2}) é verificada (\EGALink{0.17.1.1}{17.1.1}). Basta, por conseguinte (quando $p>0$),
+verificar a condição \emph{b)} de (\EGALink{0.22.2.8}{22.2.8}). Ora, (\EGALink{0.22.3.1}{22.3.1}) mostra que, para todo
+$\alpha$, $\widehat A$ é uma $A$-álgebra formalmente suave relativamente
+a $A_\alpha$ (para as topologias discretas)~; por conseguinte,
+$\widehat A\otimes_{A_\alpha}K_\alpha=\widehat A\otimes_A(A\otimes_{A_\alpha}K_\alpha)$
+é uma $(A\otimes_{A_\alpha}K_\alpha)$-álgebra formalmente suave
+relativamente a $K_\alpha$, para as topologias discretas (\EGALink{0.19.9.2}{19.9.2}, (iii)).
+Mas, como $A$ é uma $A_\alpha$-álgebra \emph{finita}, tem-se
+$A\otimes_{A_\alpha}K_\alpha=K$~; como $\widehat A_\mathfrak p$ é um
+anel de frações de $\widehat A\otimes_A K$, conclui-se daí (\EGALink{0.19.9.2}{19.9.2},
+(iv)) que $\widehat A_\mathfrak p$ é uma $K$-álgebra formalmente suave
+\emph{relativamente a} $K_\alpha$, para a topologia discreta, e \emph{a fortiori}
+para sua topologia $\mathfrak p$-ádica ((\EGALink{0.19.3.8}{19.3.8}) e (\EGALink{0.19.9.5}{19.9.5})). Mas isso é
+precisamente a condição \emph{b)} de (\EGALink{0.22.2.8}{22.2.8}), logo a proposição está demonstrada
+neste caso para $p>0$. Quando $p=0$, o corpo residual de
+$\widehat A_\mathfrak p$ é separável sobre $K$ e, como
+$\widehat A_\mathfrak p$ é um anel regular, é uma $K$-álgebra
+formalmente suave em virtude de (\EGALink{0.19.6.4}{19.6.4}).
+
+II) Caso geral. Seja $\mathfrak s$ o ideal primo $\mathfrak n\cap A$ de
+$A$, e ponhamos $S=A\setmin\mathfrak s$, de modo que $S^{-1}A=A_\mathfrak s$, e
+tem-se $C=(S^{-1}B)_{S^{-1}\mathfrak n}$, onde, desta vez,
+$S^{-1}\mathfrak n$ contém o ideal maximal
+$\mathfrak sA_\mathfrak s$ de $A_\mathfrak s$. Como $A_\mathfrak s$ é
+regular (\EGALink{0.17.3.2}{17.3.2}) e $S^{-1}B$ uma $A_\mathfrak s$-álgebra finita íntegra
+que contém $A_\mathfrak s$, tudo se reduz a verificar a condição (ii) para
+$A_\mathfrak s$ quando $p>0$~: ora, ponhamos
+$\mathfrak s_\alpha=\mathfrak s\cap A_\alpha$ e consideremos o anel local
+$(A_\alpha)_{\mathfrak s_\alpha}$. Para todo $t\notin\mathfrak s$, tem-se, por
+hipótese, pondo $q=p^{h(\alpha)}$, $t^q\in A_\alpha$ e
+$t^q\notin\mathfrak s$, logo $t^q\notin\mathfrak s_\alpha$~; se se põe
+$S_\alpha=A_\alpha\setmin\mathfrak s_\alpha$, vê-se, portanto, que se tem
+$A_\mathfrak s=S_\alpha^{-1}A$, e a hipótese implica que
+$A_\mathfrak s$ é uma $(A_\alpha)_{\mathfrak s_\alpha}$-álgebra finita~;
+além disso, $K_\alpha$ é também o corpo de frações de
+$(A_\alpha)_{\mathfrak s_\alpha}$, o que conclui a demonstração.
+\end{proof}
+
+\begin{theorem}[22.3.3]
+\label{0.22.3.3-fr}
+Sejam $A$ um anel local noetheriano \textup{completo}, $\mathfrak p$ um ideal
+primo de $A$, $B$ o anel localizado $A_\mathfrak p$, $\mathfrak q$ um
+ideal primo do completamento $\widehat B$, $\mathfrak r=\mathfrak q\cap B$.
+Então o anel localizado $\widehat B_\mathfrak q$ de $\widehat B$ é uma
+$B_\mathfrak r$-álgebra formalmente suave para as topologias pré-ádicas.
+\end{theorem}
+
+\begin{proof}
+O ideal primo $\mathfrak r$ de $B$ é da forma
+$\mathfrak n_\mathfrak p$, onde $\mathfrak n\subset\mathfrak p$ é um ideal
+primo de $A$, e tem-se $B_\mathfrak r=A_\mathfrak n$~; seja $k$ o corpo
+residual de $B_\mathfrak r$, que é também o corpo de frações do anel
+local íntegro e completo $A'=A/\mathfrak n$. Como $\widehat B$ é um
+$B$-módulo plano $(\mathbf 0_\mathrm I,~\EGALink{0.7.3.5}{7.3.5})$,
+$\widehat B_\mathfrak q$ é um $B_\mathfrak r$-módulo plano
+$(\mathbf 0_\mathrm I,~\EGALink{0.6.3.2}{6.3.2})$ e, para provar que
+$\widehat B_\mathfrak q$ é uma $B_\mathfrak r$-álgebra formalmente
+suave, basta provar que
+$\widehat B_\mathfrak q\otimes_{B_\mathfrak r}k=\widehat B_\mathfrak q/\mathfrak r\widehat B_\mathfrak q$
+é uma $k$-álgebra formalmente suave (\EGALink{0.19.7.1}{19.7.1}). Ora,
+$\widehat B_\mathfrak q/\mathfrak r\widehat B_\mathfrak q
+=(\widehat B/\mathfrak r\widehat B)_{\mathfrak q'}$, onde $\mathfrak q'$ é
+a imagem canônica de $\mathfrak q$ em
+$\widehat B/\mathfrak r\widehat B$~; tem-se, por definição,
+$\mathfrak q'\cap(B/\mathfrak r)=0$ e
+$B/\mathfrak r=A'_{\mathfrak p'}$, onde
+$\mathfrak p'=\mathfrak p/\mathfrak n$~; além disso,
+$\widehat B/\mathfrak r\widehat B$ é o completamento de $B/\mathfrak r$.
+
+Fica-se, portanto, reduzido a demonstrar o corolário seguinte~:
+\end{proof}
+
+\begin{corollary}[22.3.4]
+\label{0.22.3.4-fr}
+Sejam $A$ um anel local noetheriano \textup{completo} e íntegro, $K$ seu corpo de
+frações, $\mathfrak p$ um ideal primo de $A$, $B$ o anel localizado
+$A_\mathfrak p$. Então, para todo ideal primo $\mathfrak q$
+\oldpage[0\textsubscript{IV-1}]{193}
+do completamento $\widehat B$, tal que $\mathfrak q\cap B=0$, o anel local
+$\widehat B_\mathfrak q$ é uma $K$-álgebra formalmente suave para sua
+topologia $\mathfrak q$-ádica, logo um anel geometricamente regular sobre
+$K$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, resulta de (\EGALink{0.19.8.9}{19.8.9}) que existe um subanel $A_0$ de $A$
+que é um anel de séries formais sobre um corpo de característica $p>0$
+ou sobre um anel de Cohen (recorda-se que os anéis de Cohen têm um corpo
+de frações de característica $0$), e é tal que $A$ seja uma
+$A_0$-álgebra \emph{finita}. Ora, sabe-se que o anel $A_0$ é \emph{regular} (\EGALink{0.17.3.8}{17.3.8}) e
+verifica uma das hipóteses (i), (ii) de (\EGALink{0.22.3.2}{22.3.2}), em virtude de (\EGALink{0.21.8.8}{21.8.8})~;
+basta, portanto, aplicar (\EGALink{0.22.3.2}{22.3.2}), substituindo $B$ por $A$ e $A$ por
+$A_0$.
+\end{proof}
+
+\subsection{Resultados preliminares sobre as extensões finitas de anéis locais cujo ideal maximal é de quadrado nulo}
+\label{subsection:0.22.4-fr}
+\label{0.22.4-fr}
+
+\begin{proposition}[22.4.1]
+\label{0.22.4.1-fr}
+Sejam $A$ um anel local cujo ideal maximal $\mathfrak m$ é de quadrado
+nulo, $K=A/\mathfrak m$ seu corpo residual~; denotemos por $V$ o ideal
+$\mathfrak m$ considerado como $K$-espaço vetorial. Sejam $T_i$
+$(1\leqslant i\leqslant r)$ indeterminadas e, para cada $i$, seja
+$F_i$ um polinômio mônico de $A[T_i]$, de grau $d_i$~; denotemos por $A'$ o
+quociente do anel de polinômios $A[T_1,\ldots,T_r]$ pelo ideal
+$\mathfrak b$ gerado pelos $r$ polinômios $F_i$. Suponhamos que $A'$ seja
+um anel local, e sejam $\mathfrak m'$ seu ideal maximal,
+$K'=A'/\mathfrak m'$ seu corpo residual. Então~:
+\begin{enumerate}
+  \item[\textup{(i)}] Se se põe $d=\prod_{i=1}^r d_i$, $A'$ é um $A$-módulo
+  livre de posto $d$, e tem-se $[K':K]\leqslant d$.
+  \item[\textup{(ii)}] Para que $[K':K]=d$, é necessário e suficiente que
+  $A'\otimes_AK=A'/\mathfrak mA'$ seja um corpo (necessariamente isomorfo a
+  $K'$), ou seja, que $\mathfrak m'=\mathfrak mA'$. Tem-se, nesse caso,
+  $\mathfrak m'^2=0$ e, se $V'$ denota o ideal $\mathfrak m'$ considerado
+  como $K'$-espaço vetorial, o homomorfismo canônico
+  $V\otimes_KK'\to V'$ é bijetivo (e, por conseguinte,
+  $\operatorname{rg}_{K'}V'=\operatorname{rg}_K V$).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Sem supor $A'$ local, é evidente, por divisão euclidiana e
+indução sobre $r$, que, se $t_i$ é a classe de $T_i$ mod.~$\mathfrak b$,
+os monômios
+$M_\nu=t_1^{\nu_1}t_2^{\nu_2}\ldots t_r^{\nu_r}$, onde
+$0\leqslant\nu_i\leqslant d_i\setmin 1$, formam uma \emph{base} do $A$-módulo $A'$. Se
+$A'$ é suposto local, $K'$ é um quociente de
+$A'/\mathfrak mA'=A'\otimes_AK$, logo
+$[K':K]\leqslant[A'\otimes_AK:K]=d$, e só pode haver igualdade se
+$\mathfrak m'=\mathfrak mA'$, o que demonstra (i) e a primeira afirmação
+de (ii). Por outro lado, é claro que, quando
+$\mathfrak m'=\mathfrak mA'$, tem-se $\mathfrak m'^2=0$, e
+$V\otimes_KK'=\mathfrak m\otimes_AA'=\mathfrak mA'=V'$, pois $A'$ é
+um $A$-módulo livre.
+\end{proof}
+
+\begin{remark}[22.4.2]
+\label{0.22.4.2-fr}
+Quando $A$ é artiniano (em outras palavras, $\operatorname{rg}_K(V)$ finito),
+a hipótese de que $A'$ é local implica sempre que
+$\operatorname{rg}_{K'}(\mathfrak m'/\mathfrak m'^2)
+\geqslant\operatorname{rg}_K(V)$, como veremos mais adiante (\EGALink{0.22.5.2}{22.5.2}).
+Observa-se que esses dois postos podem ser iguais sem que se tenha
+$\mathfrak m'=\mathfrak mA'$.
+\end{remark}
+
+\begin{proposition}[22.4.3]
+\label{0.22.4.3-fr}
+Sendo as hipóteses sobre $A$ e as notações as de \textup{(\EGALink{0.22.4.1}{22.4.1})}, suponhamos
+que os $F_i$ sejam da forma
+\begin{equation}
+\label{0.22.4.3.1-fr}
+  F_i(T_i)=T_i^{d_i}+\sum_{1\leqslant k\leqslant d_i}
+  c_{ik}T_i^{d_i-k}
+  \tag{22.4.3.1}
+\end{equation}
+onde $d_i\geqslant2$ para todo $i$, e $c_{ik}\in\mathfrak m$
+(«~polinômios de Eisenstein~»). Então~:
+\begin{enumerate}
+  \item[\textup{(i)}] $A'$ é um anel local, e seu corpo residual
+  $K'=A'/\mathfrak m'$ é isomorfo a $K$.
+
+  \oldpage[0\textsubscript{IV-1}]{194}
+
+  \item[\textup{(ii)}] O núcleo do homomorfismo canônico
+  $V\to V'=\mathfrak m'/\mathfrak m'^2$ é o ideal $\mathfrak n$ de $A$
+  gerado pelos $\xi_i=c_{i,d_i}$ («~termos constantes~» dos $F_i$), e
+  o conúcleo desse homomorfismo tem por base sobre $K'$ as imagens dos $T_i$~;
+  em particular, tem-se
+  \begin{equation}
+  \label{0.22.4.3.2-fr}
+    \operatorname{rg}_{K'}(V')=\operatorname{rg}_K(V)+r\setmin r'
+    \tag{22.4.3.2}
+  \end{equation}
+  onde $r'=\operatorname{rg}_K(\mathfrak n)$. Quando
+  $\operatorname{rg}_K(V)$ é finito (em outras palavras, quando $A$ é
+  artiniano), para que
+  $\operatorname{rg}_{K'}(V')=\operatorname{rg}_K(V)$, é necessário e suficiente
+  que os $\xi_i$ sejam linearmente independentes sobre $K$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) É claro que $A'\otimes_AK=A'/\mathfrak mA'$ é isomorfo a
+$K[T_1,\ldots,T_r]/\mathfrak b'$, onde $\mathfrak b'$ é o ideal gerado
+pelos $r$ polinômios $T_i^{d_i}$~; é, portanto, um anel local de corpo
+residual $K$, cujo ideal maximal é gerado pelas classes dos $T_i$
+mod.~$\mathfrak b'$, donde (i).
+
+(ii) Seja $t_i$ $(1\leqslant i\leqslant r)$ a classe de $T_i$
+mod.~$\mathfrak b$~; resulta de (i) que o ideal maximal $\mathfrak m'$ de
+$A'$ é dado por
+\[
+  \mathfrak m'=\mathfrak mA'+\sum_{i=1}^r t_iA'
+\]
+donde, levando em conta $\mathfrak m^2=0$,
+\[
+  \mathfrak m'^2=\sum_{i,j}t_it_jA'+\sum_i t_i\mathfrak mA'.
+\]
+Conclui-se daí que $A'/\mathfrak m'^2$ é isomorfo ao anel
+$A[T_1,\ldots,T_r]/\mathfrak c$, onde $\mathfrak c$ é o ideal gerado
+pelos elementos
+\[
+  F_i\ (1\leqslant i\leqslant r),\qquad
+  T_iT_j\ (1\leqslant i\leqslant r,\ 1\leqslant j\leqslant r),\qquad
+  xT_i\ (1\leqslant i\leqslant r,\ x\in\mathfrak m).
+\]
+Como $d_i\geqslant2$ e os $T_i^2$ pertencem a
+$\mathfrak c$, as hipóteses feitas implicam que $\mathfrak c$ é também
+gerado pelos elementos
+\[
+  \xi_i\ (1\leqslant i\leqslant r),\qquad
+  T_iT_j\ (1\leqslant i\leqslant r,\ 1\leqslant j\leqslant r),\qquad
+  T_ix\ (1\leqslant i\leqslant r,\ x\in\mathfrak m).
+\]
+
+Sejam
+$\mathfrak c_1=\sum_{i,j}T_iT_jA[T_1,\ldots,T_r]$,
+$\mathfrak c_2=\mathfrak c_1+\sum_i\mathfrak mT_iA[T_1,\ldots,T_r]$, de modo que
+$\mathfrak c=\mathfrak c_2+\sum_i\xi_iA[T_1,\ldots,T_r]$. É claro que
+$A[T_1,\ldots,T_r]/\mathfrak c_1$ é o $A$-módulo soma direta de $A$ e
+dos $At_i^{(1)}$, onde $t_i^{(1)}$ é a classe de $T_i$
+mod.~$\mathfrak c_1$. Deduz-se daí que
+$A[T_1,\ldots,T_r]/\mathfrak c_2$ é soma direta de $A$ e dos
+$Kt_i^{(2)}$, onde $t_i^{(2)}$ é a classe de $T_i$
+mod.~$\mathfrak c_2$. Enfim, $A[T_1,\ldots,T_r]/\mathfrak c$ é soma
+direta de $A/\mathfrak n$ e dos $Kt_i'$, onde $t_i'$ é a classe de $T_i$
+mod.~$\mathfrak c$, e $\mathfrak n$ é o ideal de $A$ gerado pelos
+$\xi_i$~; na identificação de $A'/\mathfrak m'^2$ com
+$A[T_1,\ldots,T_r]/\mathfrak c$, a imagem de $V$ se identifica a
+$\mathfrak m/\mathfrak n$, e o que precede prova, portanto, (ii).
+\end{proof}
+
+\begin{proposition}[22.4.4]
+\label{0.22.4.4-fr}
+Sendo as hipóteses sobre $A$ e as notações as de \textup{(\EGALink{0.22.4.1}{22.4.1})}, suponhamos
+que $K$ seja de característica $p>0$ (logo $p.1\in\mathfrak m$ em
+$A$) e que os $F_i$ sejam da forma
+\begin{equation}
+\label{0.22.4.4.1-fr}
+  F_i(T_i)=T_i^p+p\sum_{k=1}^{p-1}c_{ik}T_i^{p-k}\setmin f_i
+  \tag{22.4.4.1}
+\end{equation}
+com $c_{ik}\in A$ e $f_i\in A$ para todo $i$ e todo $k$ tal que
+$1\leqslant k\leqslant p\setmin 1$~; além disso, se $a_i$ é a classe de $f_i$
+\textup{mod.}~$\mathfrak m$, supõe-se que a família $(a_i)_{1\leqslant i\leqslant r}$
+seja $p$-livre sobre $K^p$ \textup{(«~absolutamente $p$-livre~»)}. Então~:
+\begin{enumerate}
+  \item[\textup{(i)}] $A'$ é um anel local, de ideal maximal $\mathfrak mA'$,
+  cujo corpo residual $K'$ é isomorfo à extensão de $K$ obtida por
+  adjunção dos $a_i^{1/p}$ $(1\leqslant i\leqslant r)$.
+
+  \oldpage[0\textsubscript{IV-1}]{195}
+
+  \item[\textup{(ii)}] Os elementos $d_Af_i\otimes1_{K'}$ formam uma base do núcleo
+  $N=\Upsilon^{K'}_{A'/A}$ do homomorfismo canônico
+  $\Omega^1_A\otimes_AK'\longrightarrow\Omega^1_{A'}\otimes_{A'}K'$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Desta vez, $A'\otimes_AK=A'/\mathfrak mA'$ é isomorfo a
+$K[T_1,\ldots,T_r]/\mathfrak b'$, onde $\mathfrak b'$ é o ideal gerado
+pelos polinômios $T_i^p\setmin a_i$~; a hipótese feita sobre os $a_i$ implica que
+esse anel quociente é um corpo (\EGALink{0.21.1.8}{21.1.8}), donde as afirmações de (i).
+
+Antes de demonstrar (ii), estabeleceremos o
+
+\begin{lemma}[22.4.4.2]
+\label{0.22.4.4.2-fr}
+Sejam $\Lambda$ um anel, $A$ uma $\Lambda$-álgebra, $\mathfrak J$ um
+ideal de $A$ tal que o anel $C=A/\mathfrak J$ seja de característica
+$p>0$ (o que equivale a dizer que $p.1\in\mathfrak J$ em $A$). Seja
+$\pi$ a imagem canônica de $p.1$ em
+$\mathfrak J/\mathfrak J^2$. Se $C$ é uma $(\Lambda/p\Lambda)$-álgebra
+formalmente suave para as topologias discretas, tem-se uma sequência exata
+canônica
+\begin{equation}
+\label{0.22.4.4.3-fr}
+  0\longrightarrow(\mathfrak J/\mathfrak J^2)/C.\pi
+  \longrightarrow\Omega^1_{A/\Lambda}\otimes_AC
+  \longrightarrow\Omega^1_{C/\Lambda}\longrightarrow0.
+  \tag{22.4.4.3}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Ponhamos, com efeito, $A'=A/pA$, $\mathfrak J'=\mathfrak J/pA$, de modo que
+$C=A'/\mathfrak J'$. Como
+$A'=A\otimes_\Lambda(\Lambda/p\Lambda)$, tem-se
+$\Omega^1_{A/\Lambda}\otimes_AA'=\Omega^1_{A'/\Lambda'}$ a menos de um
+isomorfismo canônico, denotando $\Lambda'$ o anel
+$\Lambda/p\Lambda$ (\EGALink{0.20.5.5}{20.5.5}). Aplicando então a sequência exata (\EGALink{0.20.5.14.1}{20.5.14.1}) à
+$\Lambda'$-álgebra formalmente suave $C=A'/\mathfrak J'$, obtém-se a
+sequência exata
+\[
+  0\longrightarrow\mathfrak J'/\mathfrak J'^2
+  \longrightarrow\Omega^1_{A'/\Lambda'}\otimes_{A'}C
+  \longrightarrow\Omega^1_{C/\Lambda'}\longrightarrow0
+\]
+e, como o homomorfismo $\Lambda\to\Lambda'$ é sobrejetivo, tem-se
+$\Omega^1_{C/\Lambda'}=\Omega^1_{C/\Lambda}$ a menos de um isomorfismo
+canônico (\EGALink{0.20.5.15}{20.5.15})~; donde a sequência exata (\EGALink{0.22.4.4.3}{22.4.4.3}), em virtude do que precede.
+\end{proof}
+
+(ii) Como se tem $\mathfrak m'^2=0$, denotaremos ainda por $V'$ o ideal
+$\mathfrak m'$ considerado como $K'$-espaço vetorial, e poremos
+\begin{equation}
+\label{0.22.4.4.4-fr}
+  V_0=V/K.p=\mathfrak m/(\mathfrak m^2+pA),\qquad
+  V_0'=V'/K'.p=\mathfrak m'/(\mathfrak m'^2+pA').
+  \tag{22.4.4.4}
+\end{equation}
+
+Aplicando a sequência exata (\EGALink{0.22.4.4.3}{22.4.4.3}) ao caso em que $\Lambda=\mathbf Z$, à
+$\mathbf Z$-álgebra $A$ (resp. $A'$) e a seu ideal $\mathfrak m$
+(resp. $\mathfrak m'$), obtêm-se, como $K$ (resp. $K'$) é separável sobre
+o corpo primo $\mathbf Z/p\mathbf Z$, logo uma
+$(\mathbf Z/p\mathbf Z)$-álgebra formalmente suave (\EGALink{0.19.6.1}{19.6.1}), as sequências
+exatas
+\begin{equation}
+\label{0.22.4.4.5-fr}
+  0\longrightarrow V_0\longrightarrow\Omega^1_A\otimes_AK
+  \longrightarrow\Omega^1_K\longrightarrow0,\qquad
+  0\longrightarrow V_0'\longrightarrow\Omega^1_{A'}\otimes_{A'}K'
+  \longrightarrow\Omega^1_{K'}\longrightarrow0.
+  \tag{22.4.4.5}
+\end{equation}
+
+Consideremos então o diagrama (\EGALink{0.22.4.4.6}{22.4.4.6}), no qual as duas colunas centrais são
+a segunda sequência (\EGALink{0.22.4.4.5}{22.4.4.5}) e a primeira tensorizada por $K'$~; como a
+primeira sequência exata (\EGALink{0.22.4.4.5}{22.4.4.5}) é formada por espaços vetoriais sobre $K$,
+as duas colunas centrais de (\EGALink{0.22.4.4.6}{22.4.4.6}) são exatas~; além disso, o
+diagrama formado por essas colunas e pelas setas horizontais que as
+ligam é comutativo, em virtude da demonstração de (\EGALink{0.22.4.4.2}{22.4.4.2}) e da
+comutatividade do diagrama (\EGALink{0.20.5.11.3}{20.5.11.3}). A última linha de (\EGALink{0.22.4.4.6}{22.4.4.6})
+é a sequência exata obtida a partir de (\EGALink{0.20.6.1.1}{20.6.1.1}), substituindo nela $A$, $B$,
+$C$ por $\mathbf Z$, $K$ e $K'$~; a linha central é obtida por
+tensorização com $K'$ da sequência exata de $K$-módulos deduzida de
+(\EGALink{0.20.6.1.1}{20.6.1.1}), substituindo nela $A$, $B$, $C$ por $\mathbf Z$, $A$, $K$,
+respectivamente. O diagrama formado por essas duas linhas e pelas setas
+verticais que as ligam é comutativo em virtude da comutatividade de
+(\EGALink{0.20.6.4.3}{20.6.4.3}). Notemos, por outro lado, que se está sob as condições de aplicação
+de (\EGALink{0.22.4.1}{22.4.1}, (ii)), logo a linha superior do diagrama (\EGALink{0.22.4.4.6}{22.4.4.6}) é
+\emph{exata}~; as colunas extremas do diagrama
+\oldpage[0\textsubscript{IV-1}]{196}
+\begin{equation}
+\label{0.22.4.4.6-fr}
+  \xymatrix{
+    && 0 \ar[d] & 0 \ar[d] && \\
+    & 0 \ar[r] \ar[d] & V_0\otimes_KK' \ar[r] \ar[d] & V_0' \ar[r] \ar[d] & 0 \ar[d] & \\
+    0 \ar[r] & N \ar[r] \ar[d] & \Omega^1_A\otimes_AK' \ar[r] \ar[d] &
+      \Omega^1_{A'}\otimes_{A'}K' \ar[r] \ar[d] &
+      \Omega^1_{A'/A}\otimes_{A'}K' \ar[r] \ar[d] & 0 \\
+    0 \ar[r] & \Upsilon_{K'/K} \ar[r] &
+      \Omega^1_K\otimes_KK' \ar[r] \ar[d] & \Omega^1_{K'} \ar[r] \ar[d] &
+      \Omega^1_{K'/K} \ar[r] & 0 \\
+    && 0 & 0 &&
+  }
+  \tag{22.4.4.6}
+\end{equation}
+são, portanto, formadas, respectivamente, pelos \emph{núcleos} e pelos \emph{conúcleos} das setas
+horizontais centrais, o que conclui a prova de que o diagrama é
+\emph{comutativo}. Além disso~:
+
+\begin{lemma}[22.4.4.7]
+\label{0.22.4.4.7-fr}
+Os homomorfismos
+\[
+  N\longrightarrow\Upsilon_{K'/K}\qquad\text{e}\qquad
+  \Omega^1_{A'/A}\otimes_{A'}K'\longrightarrow\Omega^1_{K'/K}
+\]
+do diagrama \textup{(\EGALink{0.22.4.4.6}{22.4.4.6})} são bijetivos.
+\end{lemma}
+
+\begin{proof}
+Com efeito, o diagrama da serpente (Bourbaki, \emph{Alg. comm.}, cap.~I,
+§~1, n\textsuperscript{o}~4, prop.~2) aplicado às duas colunas centrais de
+(\EGALink{0.22.4.4.6}{22.4.4.6}) dá uma sequência exata
+\[
+  0\longrightarrow N\longrightarrow\Upsilon_{K'/K}\longrightarrow0
+  \longrightarrow\Omega^1_{A'/A}\otimes_{A'}K'
+  \longrightarrow\Omega^1_{K'/K}\longrightarrow0.
+\]
+Ora, se $t_i$ é a imagem canônica de $T_i$ em $A'$, a relação
+$F_i(t_i)=0$, juntamente com o fato de que, em $A'$, tem-se
+$p.1\in\mathfrak mA'\subset\mathfrak m'$, mostra imediatamente que se tem
+$d_{A'}f_i\in\mathfrak m'\Omega^1_{A'}$, logo
+$d_{A'}f_i\otimes1_{K'}=0$~; isso prova que os
+$d_Af_i\otimes1_{K'}$ pertencem a $N$. Além disso, suas imagens em
+$\Upsilon_{K'/K}$ são os $d_Ka_i\otimes1_{K'}$, que formam uma \emph{base} de
+$\Upsilon_{K'/K}$ sobre $K'$ (\EGALink{0.21.4.7}{21.4.7})~; levando em conta (\EGALink{0.22.4.4.7}{22.4.4.7}), isso conclui
+a demonstração de (\EGALink{0.22.4.4}{22.4.4}).
+\end{proof}
+\end{proof}
+\begin{env}[22.4.5]
+\label{0.22.4.5-fr}
+Consideremos agora dois anéis $A$, $B$ \emph{de característica} $p>0$, e
+dois homomorfismos
+\[
+  A\xrightarrow{i}B\xrightarrow{j}A
+\]
+\oldpage[0\textsubscript{IV-1}]{197}
+que verificam as condições de (\EGALink{0.21.3.1}{21.3.1}). Seja, além disso, $\mathfrak m$ um ideal
+\emph{de quadrado nulo} em $A$~; ponhamos
+\[
+  K=A/\mathfrak m,\qquad
+  B_{(K)}=B\otimes_AK=B/Bi(\mathfrak m)
+\]
+e sejam
+\[
+  \varphi:A\longrightarrow K,\qquad
+  \psi:B\longrightarrow B_{(K)}
+\]
+os homomorfismos canônicos.
+
+Como $\varphi$ é sobrejetivo, $\Omega^1_{B_{(K)}/A}$ se identifica
+canonicamente a $\Omega^1_{B_{(K)}/K}$ (\EGALink{0.20.5.15}{20.5.15}). Notemos que, como
+$p\geqslant2$, para todo $x\in\mathfrak m$, tem-se $j(i(x))=x^p=0$, ou seja,
+$j(i(\mathfrak m))=0$~; por passagem aos quocientes, deduz-se, portanto, de $j$ um
+homomorfismo
+\[
+  j':B_{(K)}\longrightarrow A
+\]
+tal que, se $i'=\psi\circ i:A\longrightarrow B_{(K)}$, se tenha
+\[
+  j'(i'(x))=x^p\qquad\text{e}\qquad i'(j'(y))=y^p
+  \qquad\text{para }x\in A\text{ e }y\in B_{(K)}.
+\]
+
+Pondo, segundo as notações de (\EGALink{0.21.3.2}{21.3.2}),
+\[
+  \Theta_{B_{(K)}/A}
+  =\Omega^1_{B_{(K)}/A}\otimes_{B_{(K)}}A_{[j']}
+  =\Omega^1_{B_{(K)}/K}\otimes_{B_{(K)}}A_{[j']}
+\]
+tem-se, portanto (\EGALink{0.21.3.2.2}{21.3.2.2}), um homomorfismo canônico
+\begin{equation}
+\label{0.22.4.5.1-fr}
+  \pi_{B_{(K)}/A}:\Theta_{B_{(K)}/A}\longrightarrow\Omega^1_A.
+  \tag{22.4.5.1}
+\end{equation}
+
+Por outro lado, deduzem-se de $i$ e $j$, por passagem aos quocientes (levando em conta
+que $j(i(\mathfrak m))=0$), homomorfismos
+\[
+  K\xrightarrow{i_0}B_{(K)}\xrightarrow{j_0}K
+\]
+de modo que se tem o diagrama comutativo
+\[
+  \xymatrix{
+    A \ar[r]^i \ar[d]_\varphi & B \ar[r]^j \ar[d]_\psi & A \ar[d]^\varphi \\
+    K \ar[r]_{i_0} & B_{(K)} \ar[r]_{j_0} \ar[ur]_{j'} & K
+  }
+\]
+
+É claro, além disso, que se tem
+\[
+  j_0(i_0(s))=s^p\qquad\text{e}\qquad i_0(j_0(t))=t^p
+  \qquad\text{para }s\in K\text{ e }t\in B_{(K)}.
+\]
+
+Define-se, portanto, da mesma maneira,
+\[
+  \Theta_{B_{(K)}/K}
+  =\Omega^1_{B_{(K)}/K}\otimes_{B_{(K)}}K_{[j_0]}
+  =\Theta_{B_{(K)}/A}\otimes_AK
+\]
+logo, tensorizando (\EGALink{0.22.4.5.1}{22.4.5.1}) por $K$, obtém-se um
+$K$-\emph{homomorfismo canônico}
+\begin{equation}
+\label{0.22.4.5.2-fr}
+  \pi'_{B_{(K)}/K}=\pi_{B_{(K)}/A}\otimes1_K:
+  \Theta_{B_{(K)}/K}\longrightarrow\Omega^1_A\otimes_AK.
+  \tag{22.4.5.2}
+\end{equation}
+
+\oldpage[0\textsubscript{IV-1}]{198}
+
+Resulta imediatamente das definições que o diagrama
+\[
+  \xymatrix{
+    \Theta_{B_{(K)}/K} \ar[r]^{\pi'_{B_{(K)}/K}} \ar[dr]_{\pi_{B_{(K)}/K}}
+      & \Omega^1_A\otimes_AK \ar[d]^{\varphi_{K/A}} \\
+    & \Omega^1_K
+  }
+\]
+é comutativo, sendo $\pi_{B_{(K)}/K}$ o homomorfismo canônico
+correspondente a $i_0$ e $j_0$ (\EGALink{0.21.3.2.2}{21.3.2.2}). Por \emph{restrição} a
+$\Xi_{B_{(K)}/K}=\operatorname{Ker}(\pi_{B_{(K)}/K})$, o homomorfismo
+$\pi'_{B_{(K)}/K}$ define, portanto, um \emph{homomorfismo canônico}
+\begin{equation}
+\label{0.22.4.5.3-fr}
+  \Xi_{B_{(K)}/K}\longrightarrow
+  \operatorname{Ker}(\Omega^1_A\otimes_AK\longrightarrow\Omega^1_K)=\Upsilon_{K/A}.
+  \tag{22.4.5.3}
+\end{equation}
+\end{env}
+
+\begin{env}[22.4.6]
+\label{0.22.4.6-fr}
+Sendo as hipóteses e notações as de (\EGALink{0.22.4.5}{22.4.5}), suponhamos, além disso, que
+$\mathfrak m$ seja um ideal \emph{maximal} de quadrado nulo, logo $K$ um
+\emph{corpo}, e denotemos por $V$ o ideal $\mathfrak m$ considerado como $K$-espaço
+vetorial. Como $K$ é uma álgebra formalmente suave sobre seu corpo primo
+$\mathbf F_p$ (\EGALink{0.21.5.2}{21.5.2}) e $A$ é uma álgebra sobre $\mathbf F_p$ (de modo
+que $\Omega^1_A=\Omega^1_{A/\mathbf F_p}$), deduz-se de (\EGALink{0.20.5.14}{20.5.14}) que se tem
+uma \emph{sequência exata}
+\begin{equation}
+\label{0.22.4.6.1-fr}
+  0\longrightarrow V\longrightarrow\Omega^1_A\otimes_AK
+  \longrightarrow\Omega^1_K\longrightarrow0.
+  \tag{22.4.6.1}
+\end{equation}
+
+Tem-se, portanto, por (\EGALink{0.22.4.5.3}{22.4.5.3}), um homomorfismo denotado por
+\begin{equation}
+\label{0.22.4.6.2-fr}
+  \chi'_{B/A}:\Xi_{B_{(K)}/K}\longrightarrow V
+  \tag{22.4.6.2}
+\end{equation}
+que chamaremos de \emph{homomorfismo característico} da $A$-álgebra
+$B$ (relativa a $i$, $j$ e $\mathfrak m$). Resulta das definições que, para
+que $\chi'_{B/A}$ seja \emph{injetivo}, é necessário e suficiente que
+$\pi'_{B_{(K)}/K}$ seja \emph{injetivo}, estando o núcleo deste último evidentemente
+contido em $\Xi_{B_{(K)}/K}$.
+\end{env}
+
+\begin{proposition}[22.4.7]
+\label{0.22.4.7-fr}
+Sejam $A$ um anel local artiniano cujo ideal maximal $\mathfrak m$ é de
+quadrado nulo, $K=A/\mathfrak m$ seu corpo residual, $V$ o ideal $\mathfrak m$
+considerado como $K$-espaço vetorial~; supõe-se que $A$ seja de
+característica $p>0$~; sejam
+\begin{equation}
+\label{0.22.4.7.1-fr}
+  F_i(T_i)=T_i^p\setmin f_i\qquad\text{com }f_i\in A\quad(1\leqslant i\leqslant r)
+  \tag{22.4.7.1}
+\end{equation}
+e denotemos por $B$ o anel quociente de $A[T_1,\ldots,T_r]$ pelo ideal
+gerado pelos $r$ polinômios $F_i$. Então~:
+\begin{enumerate}
+  \item[\rm(i)] $B$ é um anel local.
+  \item[\rm(ii)] Se $\mathfrak m'$ é o ideal maximal de $B$,
+  $K'=B/\mathfrak m'$ seu corpo residual, $V'$ o $B$-módulo
+  $\mathfrak m'/\mathfrak m'^2$ considerado como $K'$-espaço vetorial, então,
+  para que $\operatorname{rg}_K(V)=\operatorname{rg}_{K'}(V')$, é necessário e suficiente que o homomorfismo
+  característico de $K$-espaços vetoriais
+  \begin{equation}
+  \label{0.22.4.7.2-fr}
+    \chi'_{B/A}:\Xi_{B_{(K)}/K}\longrightarrow V
+    \tag{22.4.7.2}
+  \end{equation}
+  \textup{(cf. (\EGALink{0.22.4.6.2}{22.4.6.2}))} seja injetivo.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Denotemos ainda por $a_i$ $(1\leqslant i\leqslant r)$ a classe de $f_i$
+mod.~$\mathfrak m$~; os $a_i$ não são mais necessariamente $p$-independentes
+sobre $K^p$, mas pode-se sempre supor que a subfamília
+\oldpage[0\textsubscript{IV-1}]{199}
+$(a_i)_{s+1\leqslant i\leqslant r}$ é $p$-livre sobre $K^p$ e forma uma
+\emph{$p$-base} sobre $K^p$ do corpo $K^p(a_1,\ldots,a_r)$, de modo que se tem
+\[
+  a_i\in K^p(a_{s+1},\ldots,a_r)\qquad\text{para }1\leqslant i\leqslant s.
+\]
+
+Denotemos por $A''$ o anel quociente de $A[T_{s+1},\ldots,T_r]$ pelo ideal
+gerado pelos $F_i$ de índice $i\geqslant s+1$~; então, por (\EGALink{0.22.4.4}{22.4.4}), $A''$
+é um anel local cujo ideal maximal é $\mathfrak m''=\mathfrak mA''$
+(logo de quadrado nulo) e cujo corpo residual é
+$K''=K(a_{s+1}^{1/p},\ldots,a_r^{1/p})$. Tem-se, portanto,
+$a_i\in K''^p$ para $1\leqslant i\leqslant s$ e, por conseguinte, em $A''$,
+o elemento $f_i$, para $1\leqslant i\leqslant s$, pode ser escrito
+\begin{equation}
+\label{0.22.4.7.3-fr}
+  f_i=g_i^p+h_i
+  \tag{22.4.7.3}
+\end{equation}
+onde $g_i\in A''$ e $h_i\in\mathfrak m''$ (como $\mathfrak m''^2=0$ e
+$p\mathfrak m''=0$, é imediato que $h_i$ é determinado de maneira
+\emph{única} por essas condições). Substituindo $T_i$ por $T_i+g_i$, vê-se, portanto,
+que, se se põe
+\[
+  G_i(T_i)=T_i^p+\sum_{k=1}^{p-1}\binom pk g_i^{p-k}T_i^k\setmin h_i
+  \qquad(1\leqslant i\leqslant s),
+\],
+$B$ é o anel quociente de $A''[T_1,\ldots,T_s]$ pelo ideal gerado pelos
+$G_i$~; ora, todos os coeficientes de $G_i$, salvo o coeficiente dominante,
+pertencem a $\mathfrak m''$, logo se está na situação de (\EGALink{0.22.4.3}{22.4.3}),
+$B$ é um anel local, e seu corpo residual $K'$ é \emph{isomorfo a}
+$K''$, o que prova (i) (que, aliás, resulta diretamente de que
+$B^p\subset A$ e, por conseguinte, só há um ideal de $B$ acima de
+$\mathfrak m$).
+
+Notemos agora que, para que (\EGALink{0.22.4.7.2}{22.4.7.2}) seja injetivo, é necessário e suficiente
+que o mesmo ocorra com
+\[
+  \pi'_{B_{(K)}/K}:\Omega^1_{B_{(K)}/K}\otimes_{B_{(K)}}K
+  \longrightarrow\Omega^1_A\otimes_AK
+\]
+(por (\EGALink{0.22.4.6}{22.4.6})). Ora, $B_{(K)}=B/\mathfrak mB$ é a álgebra quociente de
+$C=K[T_1,\ldots,T_r]$ pelo ideal gerado pelos polinômios
+$\overline F_i=T_i^p\setmin a_i$ e, como $d_{C/K}\overline F_i=0$, resulta de
+(\EGALink{0.20.5.13}{20.5.13}) que $\Omega^1_{B_{(K)}/K}$ é um $B_{(K)}$-módulo livre que tem por
+\emph{base} os $d_{B_{(K)}/K}t_i$, onde $t_i$ é a imagem canônica de $T_i$
+$(1\leqslant i\leqslant r)$. Mas, por definição (\EGALink{0.22.4.5}{22.4.5}), a imagem canônica por
+$j':B_{(K)}\longrightarrow A$ de uma classe mod.~$\mathfrak mB$ de um elemento
+$x\in B$ é o elemento $x^p\in A$~; deduz-se daí imediatamente, pois $t_i^p=f_i$,
+que a imagem de $d_{B_{(K)}/K}t_i\otimes1$ por $\pi'_{B_{(K)}/K}$ é
+$d_Af_i\otimes1$ em $\Omega^1_A\otimes_AK$~; a condição de que
+$\pi'_{B_{(K)}/K}$ seja injetivo é, portanto, \emph{equivalente} ao fato de que os
+$d_Af_i\otimes1_K$ são \emph{linearmente independentes sobre $K$}, ou ainda
+de que suas imagens $d_Af_i\otimes1_{K'}$ são \emph{linearmente independentes
+sobre $K'$} em $\Omega^1_A\otimes_AK'$.
+
+Ora, se se aplica (\EGALink{0.22.4.4}{22.4.4}) à $A$-álgebra $A''$, vê-se que o núcleo do
+homomorfismo canônico
+$\Omega^1_A\otimes_AK'\longrightarrow\Omega^1_{A''}\otimes_{A''}K'$ tem por
+\emph{base} os $d_Af_i\otimes1_{K'}$ para $s+1\leqslant i\leqslant r$. A condição
+precedente equivale, portanto, ainda a dizer que os $d_{A''}f_i\otimes1_{K'}$ são
+\emph{linearmente independentes} em $\Omega^1_{A''}\otimes_{A''}K'$ para
+$1\leqslant i\leqslant s$. Ora, tem-se $d_{A''}f_i=d_{A''}h_i$ por (\EGALink{0.22.4.7.3}{22.4.7.3})~;
+por outro lado, se $V''$ é o $K'$-espaço vetorial $\mathfrak m''$, tem-se
+$\operatorname{rg}_{K'}(V'')=\operatorname{rg}_K(V)$ (\EGALink{0.22.4.1}{22.4.1}, (ii)), e a condição
+$\operatorname{rg}_{K'}(V')=\operatorname{rg}_K(V)$ é, portanto, \emph{equivalente} a
+$\operatorname{rg}_{K'}(V'')=\operatorname{rg}_{K'}(V')$. Mas resulta de (\EGALink{0.22.4.3}{22.4.3}) que esta última
+relação é \emph{equivalente} ao fato de que as classes $h_i$
+\oldpage[0\textsubscript{IV-1}]{200}
+em $V''$ são \emph{linearmente independentes sobre $K'$}. Ora, em
+$\Omega^1_{A''}\otimes_{A''}K'$, os $d_{A''}h_i\otimes1_{K'}$ são as imagens
+canônicas (\EGALink{0.20.5.11.2}{20.5.11.2}) dos $h_i$ pela \emph{injeção}
+$V''\longrightarrow\Omega^1_{A''}\otimes_{A''}K'$ (cf. (\EGALink{0.22.4.6.1}{22.4.6.1})), e isso
+conclui a prova de (\EGALink{0.22.4.7}{22.4.7}).
+\end{proof}
+
+Provou-se, além disso~:
+
+\begin{corollary}[22.4.7.4]
+\label{0.22.4.7.4-fr}
+Para que $\operatorname{rg}_K(V)=\operatorname{rg}_{K'}(V')$, é necessário e suficiente que os elementos
+$d_Af_i\otimes1_K$ $(1\leqslant i\leqslant r)$ sejam linearmente
+independentes no $K$-espaço vetorial $\Omega^1_A\otimes_AK$.
+\end{corollary}
+
+\begin{remark}[22.4.8]
+\label{0.22.4.8-fr}
+Podem-se definir os homomorfismos (\EGALink{0.22.4.5.2}{22.4.5.2}) e (\EGALink{0.22.4.6.2}{22.4.6.2}) sob condições
+um pouco diferentes. Sejam $A$ um anel, $\mathfrak m$ um ideal \emph{de quadrado
+nulo} em $A$, $K=A/\mathfrak m$, $p$ um número primo tal que
+$p.1\in\mathfrak m$ (em outras palavras, $K$ é de característica $p$, mas não
+necessariamente $A$). Seja, por outro lado, $B$ uma $A$-álgebra que é um $A$-módulo
+\emph{fielmente plano} (de modo que $A\subset B$), e suponhamos que se tenha
+\begin{equation}
+\label{0.22.4.8.1-fr}
+  y^p\in A+pB\subset A+\mathfrak mB
+  \tag{22.4.8.1}
+\end{equation}
+para todo $y\in B$. Se $y^p=x+pz$ com $x\in A$, $z\in B$, a \emph{classe}
+mod.~$(A\cap pB)$ de $x$ está bem determinada e, como $A\cap pB=pA$, pois
+$B$ é um $A$-módulo fielmente plano, definiu-se assim uma aplicação
+canônica $j:B\longrightarrow A/pA$, tal que, para $x\in A$, $j(x)$ é a
+classe de $x^p$ mod.~$pA$. Aliás, se $y'\in B$ e
+$y'^p=x'+pz'$ com $x'\in A$, $z'\in B$, é imediato que os elementos
+$(y+y')^p\setmin x\setmin x'$ e $(yy')^p\setmin xx'$ pertencem a $pB$ em virtude do fato de que os
+coeficientes binomiais $\binom pi$ são múltiplos de $p$ para
+$1\leqslant i\leqslant p\setmin 1$. A aplicação $j$ é, portanto, um
+\emph{homomorfismo de anéis}. Por composição, deduz-se de $j$ um
+homomorfismo $j':B\xrightarrow{j}A/pA\longrightarrow A/\mathfrak m=K$ e, por
+conseguinte, um homomorfismo $j_0:B_{(K)}\longrightarrow K$ tal que $j'$ seja o
+composto $B\longrightarrow B_{(K)}=B\otimes_AK\xrightarrow{j_0}K$~; além disso,
+se $i_0:K\longrightarrow B_{(K)}$ é a aplicação canônica, $i_0$ e $j_0$
+verificam as condições de (\EGALink{0.21.3.1}{21.3.1}) para os anéis \emph{de característica
+$p$}, $K$ e $B_{(K)}$. Isso posto, para definir um $K$-homomorfismo
+$\pi'_{B_{(K)}/K}:\Omega^1_{B_{(K)}/K}\otimes_{B_{(K)}}K_{[j_0]}
+\longrightarrow\Omega^1_A\otimes_AK$, basta (\EGALink{0.20.4.8}{20.4.8}) definir uma
+$K$-\emph{derivação}
+\begin{equation}
+\label{0.22.4.8.2-fr}
+  D_0:B_{(K)}\longrightarrow\Omega^1_A\otimes_AK
+  \tag{22.4.8.2}
+\end{equation}
+onde o segundo membro é considerado como um $B_{(K)}$-módulo por meio de $j_0$.
+Para isso, basta definir uma $A$-\emph{derivação}
+\begin{equation}
+\label{0.22.4.8.3-fr}
+  D:B\longrightarrow\Omega^1_A\otimes_AK
+  \tag{22.4.8.3}
+\end{equation}
+que \emph{se anule em} $\mathfrak mB$ (sendo o segundo membro considerado como
+$B$-módulo por meio de $j'$). Ora, se se tem a relação $y^p=x+pz$ com
+$y\in B$, $x\in A$, $z\in B$, o elemento $d_Ax\otimes1_K$ de
+$\Omega^1_A\otimes_AK$ só depende da \emph{classe} $j(y)$ mod.~$pA$ de $x$
+(logo somente de $y$), pois, para todo $t\in A$, tem-se
+$d_A(pt)=p\,d_A(t)$, logo $d_A(pt)\otimes1=0$ em
+$\Omega^1_A\otimes_AK=\Omega^1_A/\mathfrak m\Omega^1_A$, pois
+$p.1\in\mathfrak m$. Pode-se, portanto, tomar
+\[
+  D(y)=d_Ax\otimes1_K.
+\]
+
+O fato de que $D$ é uma derivação resulta facilmente de que $j$ é um
+homomorfismo de anéis~; além disso, para $t\in A$, tem-se
+$d_A(t^px)=t^p d_A(x)+pt^{p-1}x d_A(t)$ e daí se obtém que
+$D(ty)=tD(y)$, logo $D$ é uma $A$-derivação~; enfim, se se tem, além disso,
+$t\in\mathfrak m$, tem-se
+\oldpage[0\textsubscript{IV-1}]{201}
+$D(ty)=tD(y)=0$, pois $\Omega^1_A\otimes_AK$ é anulado por $\mathfrak m$.
+Definiu-se assim o homomorfismo (\EGALink{0.22.4.5.2}{22.4.5.2}) procurado, e é imediato
+verificar que o homomorfismo composto
+\[
+  \Theta_{B_{(K)}/K}\xrightarrow{\pi'_{B_{(K)}/K}}
+  \Omega^1_A\otimes_AK\longrightarrow\Omega^1_K
+\]
+é ainda o homomorfismo canônico $\pi_{B_{(K)}/K}$ (relativo a $i_0$ e
+$j_0$). Tem-se, portanto, também um homomorfismo canônico análogo a (\EGALink{0.22.4.5.3}{22.4.5.3}).
+
+Se agora $K$ é um \emph{corpo}, $A/pA$ é uma $\mathbf F_p$-álgebra,
+e tem-se a sequência exata (\EGALink{0.20.5.14}{20.5.14})
+\[
+  0\longrightarrow V/pA\longrightarrow
+  \Omega^1_{A/pA}\otimes_{A/pA}K\longrightarrow\Omega^1_K\longrightarrow0
+\]
+e, por outro lado, tem-se a sequência exata (\EGALink{0.20.5.12.1}{20.5.12.1})
+\[
+  pA\longrightarrow\Omega^1_A\otimes_A(A/pA)
+  \longrightarrow\Omega^1_{A/pA}\longrightarrow0
+\]
+que mostra, tensorizando com $K$, que os $K$-espaços vetoriais
+$\Omega^1_A\otimes_AK$ e
+$\Omega^1_{A/pA}\otimes_{A/pA}K$ são isomorfos. O análogo de (\EGALink{0.22.4.6.2}{22.4.6.2}) é,
+portanto, aqui um homomorfismo
+\begin{equation}
+\label{0.22.4.8.4-fr}
+  \Xi_{B_{(K)}/K}\longrightarrow V/pA=\mathfrak m/(\mathfrak m^2+pA).
+  \tag{22.4.8.4}
+\end{equation}
+
+Isso posto, \emph{o critério \textup{(\EGALink{0.22.4.7}{22.4.7})}, no qual se substituem $V$ e $V'$ por $V/pA$
+e $V'/pB$, respectivamente, permanece válido supondo apenas que $K$ seja
+de característica $p>0$} (em outras palavras, que $p.1\in\mathfrak m$ em
+$A$), \emph{e que os $F_i(T_i)$ sejam da forma mais geral
+\textup{(\EGALink{0.22.4.4.1}{22.4.4.1})}}~: com efeito, $B$ é um $A$-módulo livre (logo fielmente plano), e
+basta retomar o raciocínio de (\EGALink{0.22.4.7}{22.4.7}), substituindo nele (\EGALink{0.22.4.6.2}{22.4.6.2})
+por (\EGALink{0.22.4.8.4}{22.4.8.4}) e $V''$ por $V''/pA''$.
+\end{remark}
+
+\subsection{Álgebras geometricamente regulares e álgebras formalmente suaves.}
+\label{subsection:0.22.5-fr}
+
+\begin{proposition}[22.5.1]
+\label{0.22.5.1-fr}
+Sejam $A$ um anel local regular, $A'$ um anel local que contém $A$ e que
+é uma $A$-álgebra finita, $\mathfrak m$ \textup{(resp. $\mathfrak m'$)} o ideal maximal
+de $A$ \textup{(resp. $A'$)}, $K=A/\mathfrak m$ \textup{(resp. $K'=A'/\mathfrak m'$)} seu corpo
+residual. Para que $A'$ seja um anel regular, é necessário e suficiente que se
+tenha
+\begin{equation}
+\label{0.22.5.1.1-fr}
+  \operatorname{rg}_K(\mathfrak m/\mathfrak m^2)
+  =\operatorname{rg}_{K'}(\mathfrak m'/\mathfrak m'^2).
+  \tag{22.5.1.1}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Com efeito, o primeiro membro de (\EGALink{0.22.5.1.1}{22.5.1.1}) é $\dim(A)$ (\EGALink{0.17.1.1}{17.1.1}) e, como
+$A\subset A'$ e $A'$ é uma $A$-álgebra finita,
+$\dim(A')=\dim(A)$ (\EGALink{0.16.1.5}{16.1.5})~; a igualdade (\EGALink{0.22.5.1.1}{22.5.1.1}) é, portanto, necessária e
+suficiente para que $A'$ seja regular (\EGALink{0.17.1.1}{17.1.1}).
+\end{proof}
+
+\begin{remarks}[22.5.2]
+\label{0.22.5.2-fr}
+\begin{enumerate}
+  \item[\rm(i)] Sejam $A_1=A/\mathfrak m^2$,
+  $A'_1=A'\otimes_AA_1=A'/\mathfrak m^2A'$~; como
+  $\mathfrak m^2A'\subset\mathfrak m'^2$,
+  $\mathfrak m'_1=\mathfrak m'/\mathfrak m^2A'$ é o ideal maximal de $A'_1$
+  e $\mathfrak m'_1/\mathfrak m_1'^2$ é um $K'$-espaço vetorial isomorfo
+  a $\mathfrak m'/\mathfrak m'^2$~; a condição de regularidade de $A'$ só
+  depende, portanto, da estrutura da $A_1$-\emph{álgebra} $A'_1$, o que vai
+  nos permitir, a seguir, aplicar os resultados preliminares de (\EGALink{0.22.4}{22.4}) sobre
+  as álgebras finitas sobre anéis artinianos.
+  \item[\rm(ii)] Resulta da demonstração de (\EGALink{0.22.5.1}{22.5.1}) e de (\EGALink{0.16.2.6.1}{16.2.6.1})
+  que se tem, em todo caso,
+  \begin{equation}
+  \label{0.22.5.2.1-fr}
+    \operatorname{rg}_K(\mathfrak m/\mathfrak m^2)
+    \leqslant\operatorname{rg}_{K'}(\mathfrak m'/\mathfrak m'^2).
+    \tag{22.5.2.1}
+  \end{equation}
+
+  \oldpage[0\textsubscript{IV-1}]{202}
+
+  \item[\rm(iii)] Suponhamos que $A$ e $A'$ verifiquem as hipóteses gerais
+  de (\EGALink{0.22.4.1}{22.4.1}). Sabe-se (\EGALink{0.19.8.10}{19.8.10}) que existe um anel local \emph{regular}
+  $B$, de ideal maximal $\mathfrak n$, tal que $A$ seja isomorfo a
+  $B/\mathfrak n^2$~; denotemos por $G_i\in B[T_i]$ um polinômio mônico cuja
+  imagem canônica em $A[T_i]$ seja $F_i$ $(1\leqslant i\leqslant r)$~;
+  então, se $B'$ é o anel quociente de $B[T_1,\ldots,T_r]$ pelo ideal
+  gerado pelos $G_i$, é claro que $B'$ é um $B$-módulo livre de posto
+  $d$ e que $A'=B'\otimes_BA=B'/\mathfrak n^2B'$~; como $A'$ é suposto ser
+  um anel \emph{local}, o mesmo ocorre com $B'$ e, se $\mathfrak n'$ é o ideal
+  maximal de $B'$, $B'/\mathfrak n'$ é isomorfo a $K'$ e
+  $\mathfrak n'/\mathfrak n'^2$ isomorfo a $\mathfrak m'/\mathfrak m'^2$
+  como espaço vetorial sobre $K'$~; a desigualdade (\EGALink{0.22.5.2.1}{22.5.2.1}) mostra, portanto, que
+  se tem, sob as hipóteses de (\EGALink{0.22.4.1}{22.4.1}),
+  \begin{equation}
+  \label{0.22.5.2.2-fr}
+    \operatorname{rg}_K(V)\leqslant\operatorname{rg}_{K'}(\mathfrak m'/\mathfrak m'^2).
+    \tag{22.5.2.2}
+  \end{equation}
+\end{enumerate}
+\end{remarks}
+
+\begin{corollary}[22.5.3]
+\label{0.22.5.3-fr}
+Sejam $A$ um anel local regular, $\mathfrak m$ seu ideal maximal,
+$T_i$ $(1\leqslant i\leqslant r)$ indeterminadas e, para cada $i$, seja
+\begin{equation}
+\label{0.22.5.3.1-fr}
+  F_i(T_i)=T_i^{d_i}+\sum_{1\leqslant k\leqslant d_i}c_{ik}T_i^{d_i-k}
+  \tag{22.5.3.1}
+\end{equation}
+um polinômio mônico de $A[T_i]$, tal que $d_i\geqslant2$ para todo $i$ e
+$c_{ik}\in\mathfrak m$. Seja $A'$ o quociente do anel de polinômios
+$A[T_1,\ldots,T_r]$ pelo ideal gerado pelos $r$ polinômios $F_i$. Então~:
+\begin{enumerate}
+  \item[\rm(i)] $A'$ é um anel local, e seu corpo residual $K'$ é
+  isomorfo ao corpo residual $K$ de $A$.
+  \item[\rm(ii)] Para que $A'$ seja um anel regular, é necessário e suficiente
+  que as classes $\xi_i$ \textup{mod.}~$\mathfrak m^2$ dos elementos $c_{i,d_i}$
+  $(1\leqslant i\leqslant r)$ sejam linearmente independentes sobre $K$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Com efeito, com as notações de (\EGALink{0.22.5.2}{22.5.2}, (i)), se $\overline F_i$ denota o
+polinômio de $A_1[T_i]$ obtido aplicando aos coeficientes de $F_i$
+o homomorfismo $A\longrightarrow A_1$, $A'_1$ se define a partir de $A_1$ e
+dos polinômios $\overline F_i$ como em (\EGALink{0.22.4.1}{22.4.1}), e a conclusão resulta,
+portanto, de (\EGALink{0.22.5.1}{22.5.1}) e de (\EGALink{0.22.4.3}{22.4.3}).
+\end{proof}
+
+\begin{theorem}[22.5.4]
+\label{0.22.5.4-fr}
+Sejam $A$ um anel local regular, $K$ seu corpo residual~; supõe-se que
+$K$ seja de característica $p>0$~; sejam
+\begin{equation}
+\label{0.22.5.4.1-fr}
+  F_i(T_i)=T_i^p+p\sum_{k=1}^{p-1}c_{ik}T_i^{p-k}\setmin f_i
+  \tag{22.5.4.1}
+\end{equation}
+com $c_{ik}\in A$ e $f_i\in A$ $(1\leqslant i\leqslant r)$~; seja $B$
+o anel quociente de $A[T_1,\ldots,T_r]$ pelo ideal gerado pelos $r$
+polinômios $F_i$. Então $B$ é um anel local, e as condições seguintes
+são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $B$ é regular~;
+  \item[\textup{b)}] os elementos $d_Af_i\otimes1_K$ $(1\leqslant i\leqslant r)$ são
+  linearmente independentes no $K$-espaço vetorial
+  $\Omega^1_A\otimes_AK$~;
+  \item[\textup{c)}] se $B'=B/\mathfrak m^2B$ e se se põe
+  $\Xi_{B_{(K)}/K}=\Xi_{B'_{(K)}/K}$ \textup{(\EGALink{0.22.4.5}{22.4.5})}, o homomorfismo
+  característico $\Xi_{B_{(K)}/K}\longrightarrow\mathfrak m/\mathfrak m^2$
+  \textup{(\EGALink{0.22.4.6.2}{22.4.6.2})} é injetivo.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Com efeito, $B'$ se define ainda a partir de $A_1=A/\mathfrak m^2$ e dos
+polinômios $\overline F_i$ obtidos aplicando aos $F_i$ o homomorfismo
+$A\longrightarrow A_1$. Levando em conta que $\Omega^1_A\otimes_AK$ é
+canonicamente isomorfo a $\Omega^1_{A_1}\otimes_{A_1}K$ (\EGALink{0.20.5.12}{20.5.12}, (ii)), o
+teorema resulta de (\EGALink{0.22.5.1}{22.5.1}) e de (\EGALink{0.22.4.7.4}{22.4.7.4}), utilizando a observação
+(\EGALink{0.22.4.8}{22.4.8}) quando $A_1$ não é de característica $p$.
+\end{proof}
+
+\oldpage[0\textsubscript{IV-1}]{203}
+
+\begin{env}[22.5.5]
+\label{0.22.5.5-fr}
+Sejam $k$ um corpo de característica $p>0$, $A$ um anel local, $k'$ uma
+extensão radicial \emph{finita} de $k$ tal que $k'^p\subset k$,
+$\mathfrak m$ o ideal maximal de $A$, $K=A/\mathfrak m$ seu corpo residual~;
+recordemos que $A'=A\otimes_kk'$ é um anel local cujo corpo residual é
+o mesmo que o do anel local $K\otimes_kk'$ (Bourbaki,
+\emph{Alg. comm.}, cap.~V, §~2, n\textsuperscript{o}~3, lema~4). Notemos que
+se tem $A'_{(K)}=A'\otimes_AK=K\otimes_kk'$ e, por conseguinte (\EGALink{0.21.3.6}{21.3.6}),
+\begin{equation}
+\label{0.22.5.5.1-fr}
+  \Theta_{A'_{(K)}/K}=\Theta_{k'/k}\otimes_kK
+  \tag{22.5.5.1}
+\end{equation}
+a menos de um isomorfismo canônico. Além disso, sabe-se (\EGALink{0.21.4.7}{21.4.7}) que se tem
+$\Xi_{k'/k}=0$, ou seja, o homomorfismo canônico (\EGALink{0.21.3.2.2}{21.3.2.2})
+\[
+  \pi_{k'/k}:\Theta_{k'/k}\longrightarrow\Omega^1_k
+\]
+é injetivo, de modo que se tem uma \emph{injeção canônica}
+\begin{equation}
+\label{0.22.5.5.2-fr}
+  \Theta_{A'_{(K)}/K}\longrightarrow\Omega^1_k\otimes_kK
+  \tag{22.5.5.2}
+\end{equation}
+que se explicita da seguinte maneira (levando em conta (\EGALink{0.22.5.5.1}{22.5.5.1}))~: para todo
+$x'\in k'$, ao elemento
+$d_{A'_{(K)}/K}(x'\otimes1_K)\otimes1_K$ de
+$\Omega^1_{A'_{(K)}/K}\otimes_{A'_{(K)}}K$, faz-se corresponder o elemento
+$d_k(x'^p)\otimes1_K$ de $\Omega^1_k\otimes_kK$.
+\end{env}
+
+\begin{lemma}[22.5.6]
+\label{0.22.5.6-fr}
+Com as notações de \textup{(\EGALink{0.22.5.5}{22.5.5})}~:
+\begin{enumerate}
+  \item[\rm(i)] O núcleo do homomorfismo canônico
+  $\pi_{A'_{(K)}/K}$ \textup{(\EGALink{0.21.3.2.2}{21.3.2.2})} se identifica por \textup{(\EGALink{0.22.5.5.2}{22.5.5.2})} a
+  $(\Theta_{k'/k}\otimes_kK)\cap\Upsilon_{K/k}$.
+  \item[\rm(ii)] Sejam $A_1=A/\mathfrak m^2$,
+  $A'_1=A_1\otimes_kk'=A'/\mathfrak m^2A'$~; então o homomorfismo
+  característico $\chi'_{A'_1/A_1}$ \textup{(\EGALink{0.22.4.6.2}{22.4.6.2})} se identifica à restrição do
+  homomorfismo característico
+  $\chi_{A/k}:\Upsilon_{K/k}\longrightarrow V=\mathfrak m/\mathfrak m^2$
+  \textup{(\EGALink{0.20.6.24}{20.6.24})} a $(\Theta_{k'/k}\otimes_kK)\cap\Upsilon_{K/k}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) Em virtude de (\EGALink{0.20.6.9}{20.6.9}), aplicado substituindo $A$ pelo corpo primo, $B$
+por $k$, $C$ por $K$ e $E$ por $A_1=A/\mathfrak m^2$ (extensão de $K$ por
+$V=\mathfrak m/\mathfrak m^2$), basta (cf. (\EGALink{0.22.5.5}{22.5.5})) verificar que, se
+$x'\in k'$ e se $z\in A_1$ é um elemento cuja classe mod.
+$\mathfrak m/\mathfrak m^2$ é $x'^p\in k$, então a imagem de
+$d_k(x'^p)\otimes1_K$ pelo homomorfismo canônico
+$\Omega^1_k\otimes_kK\longrightarrow\Omega^1_{A_1}\otimes_{A_1}K$ é
+$d_{A_1}z\otimes1_K$, o que resulta das definições.
+
+(ii) Como $A'_{(K)}=K\otimes_kk'=(A'_1)_{(K)}$ (em virtude da relação
+$K=A_1/(\mathfrak m/\mathfrak m^2)$), $\Theta_{A'_{(K)}/K}$ se identifica a
+$\Theta_{(A'_1)_{(K)}/K}$, e a verificação resulta do mesmo cálculo que em
+(i) e da definição (\EGALink{0.22.4.5.2}{22.4.5.2}) de $\pi'_{(A'_1)_{(K)}/K}$.
+\end{proof}
+
+\begin{proposition}[22.5.7]
+\label{0.22.5.7-fr}
+Sejam $k$ um corpo de característica $p>0$, $A$ uma $k$-álgebra que é um
+anel local regular, $\mathfrak m$ seu ideal maximal, $K=A/\mathfrak m$ seu
+corpo residual~; seja $V=\mathfrak m/\mathfrak m^2$, considerado como
+$K$-espaço vetorial. Sejam $k'$ uma extensão finita de $k$ tal que
+$k'^p\subset k$, e $A'=A\otimes_kk'$~; para que o anel local $A'$ seja
+regular, é necessário e suficiente que a restrição do homomorfismo
+característico $\chi_{A/k}:\Upsilon_{K/k}\longrightarrow V$ \textup{(\EGALink{0.20.6.24}{20.6.24})} a
+$(\Theta_{k'/k}\otimes_kK)\cap\Upsilon_{K/k}$ seja injetiva.
+\end{proposition}
+
+\begin{proof}
+Trata-se de provar que a condição do enunciado é equivalente a
+(\EGALink{0.22.5.1.1}{22.5.1.1}), denotando por $\mathfrak m'$ o ideal maximal de $A'$, por
+$K'=A'/\mathfrak m'$ seu corpo residual. Com as notações da observação
+(\EGALink{0.22.5.2}{22.5.2}, (i)), tem-se $A'_1=A_1\otimes_kk'$. Ora, seja
+$(a_i)_{1\leqslant i\leqslant r}$ uma $p$-base de $k'$ sobre $k$, de modo que
+$a_i^p=b_i\in k$, e $k'$ é isomorfo ao quociente do anel de
+\oldpage[0\textsubscript{IV-1}]{204}
+polinômios $k[T_1,\ldots,T_r]$ pelo ideal gerado pelos polinômios
+$F_i=T_i^p\setmin b_i$ $(1\leqslant i\leqslant r)$~; deduz-se daí que $A'_1$ é
+isomorfo ao quociente do anel de polinômios $A_1[T_1,\ldots,T_r]$ pelo
+ideal gerado pelos $F_i$. Pode-se então aplicar o critério (\EGALink{0.22.4.7}{22.4.7}), e
+a condição do enunciado equivale, portanto, ao fato de que $\chi'_{A'_1/A_1}$ seja
+injetivo~; conclui-se com o auxílio de (\EGALink{0.22.5.6}{22.5.6}).
+\end{proof}
+
+Podemos agora demonstrar a recíproca de (\EGALink{0.19.6.5}{19.6.5})~:
+
+\begin{theorem}[22.5.8]
+\label{0.22.5.8-fr}
+Sejam $k$ um corpo, $p$ seu expoente característico, $A$ uma $k$-álgebra
+local noetheriana. As condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $A$ é uma $k$-álgebra formalmente suave (para sua topologia
+  pré-ádica).
+  \item[\textup{b)}] $A$ é geometricamente regular sobre $k$.
+  \item[\textup{b')}] Para toda extensão finita $k'$ de $k$ tal que $k'^p\subset k$,
+  $A'=A\otimes_kk'$ é um anel regular.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Levando em conta (\EGALink{0.19.6.6}{19.6.6}), pode-se limitar ao caso $p>1$.
+
+O fato de que \emph{a)} implica \emph{b)} não é outro senão (\EGALink{0.19.6.5}{19.6.5}), e \emph{b)} implica
+trivialmente \emph{b')}. Mostremos que \emph{b')} implica que as condições de (\EGALink{0.22.2.2}{22.2.2}) são
+satisfeitas~; isso é evidente para a primeira (\EGALink{0.17.1.1}{17.1.1}), pois \emph{b')} implica,
+de início, que $A$ é regular. Por outro lado, seja $(x_\alpha)_{\alpha\in I}$ uma
+$p$-base de $k^{1/p}$ sobre $k$~; sabe-se que os elementos $d_k(x_\alpha^p)$
+formam uma base do $k$-espaço vetorial $\Omega^1_k$ (\EGALink{0.21.4.5}{21.4.5}), logo os
+elementos $d_k(x_\alpha^p)\otimes1_K$ formam uma base do $K$-espaço vetorial
+$\Omega^1_k\otimes_kK$. Conclui-se daí (cf. (\EGALink{0.22.5.5}{22.5.5})) que, quando $k'$ percorre
+o conjunto das subextensões de $k^{1/p}$, finitas sobre $k$, a família dos
+subespaços $\Theta_{k'/k}\otimes_kK$ de $\Omega^1_k\otimes_kK$ é filtrante
+crescente e tem por união $\Omega^1_k\otimes_kK$. Resulta então de
+(\EGALink{0.22.5.7}{22.5.7}) que a condição \emph{b')} implica que $\chi_{A/k}$ é injetivo, o que
+não é outra coisa senão a condição (ii) de (\EGALink{0.22.2.2}{22.2.2}).
+\end{proof}
+
+\begin{corollary}[22.5.9]
+\label{0.22.5.9-fr}
+Sejam $k$ um corpo, $A$ uma $k$-álgebra local noetheriana formalmente
+suave. Então, para todo ideal primo $\mathfrak p$ de $A$, o anel local
+$A_{\mathfrak p}$ é uma $k$-álgebra formalmente suave (para a topologia
+$\mathfrak p$-pré-ádica).
+\end{corollary}
+
+\begin{proof}
+Com efeito, com as notações de (\EGALink{0.22.5.8}{22.5.8}, \emph{b')}), basta mostrar que
+o anel local $A_{\mathfrak p}\otimes_kk'$ é regular~; mas, como é um
+anel de frações do anel local $A\otimes_kk'$ e este último é
+regular por hipótese, o mesmo ocorre com $A_{\mathfrak p}\otimes_kk'$
+(\EGALink{0.17.3.6}{17.3.6}).
+\end{proof}
+
+\begin{remarks}[22.5.10]
+\label{0.22.5.10-fr}
+\begin{enumerate}
+  \item[\rm(i)] A conclusão de (\EGALink{0.22.5.8}{22.5.8}) deixa de valer quando, na
+  condição \emph{b')}, se limita às extensões \emph{monogênicas} $k'=k(x)$ de $k$
+  (com $x^p\in k$). Pode ocorrer, com efeito, que, para \emph{todas} essas extensões $k'$,
+  se tenha
+  $\Upsilon_{K/k}\cap(\Theta_{k'/k}\otimes_kK)=0$, \emph{embora}
+  $\Upsilon_{K/k}\neq0$~; isso significa que, para todo $x\in k^{1/p}$ tal que
+  $x\notin k$, deve-se ter
+  $d_k(x^p)\otimes1_K\notin\Upsilon_{K/k}$, ou ainda $d_K(x^p)\neq0$,
+  isto é, $x^p\notin K^p$~; em outras palavras, deve-se ter
+  $K^p\cap k=k^p$, embora $K$ seja uma extensão \emph{inseparável} de $k$.
+  Ora, constroem-se facilmente exemplos de tais extensões~: partamos de um
+  corpo perfeito $k_0$ de característica $p>0$, sejam $X$, $Y$, $Z$ três
+  indeterminadas e ponhamos $k=k_0(X,Y)$ e
+  $K=k(X^{1/p}+ZY^{1/p})$~; verifica-se facilmente que $K$ satisfaz as condições
+  precedentes, logo $\Upsilon_{K/k}\neq0$. Apliquemos agora o lema
+  (\EGALink{0.22.2.5.2}{22.2.5.2}) tomando $V=K$ e, para $h$, o homomorfismo \emph{nulo}~; $A$ é então
+  um anel de valoração discreta que tem $K$ por corpo residual, com
+  $\chi_{A/k}=0$, e não é, portanto, uma $k$-álgebra formalmente suave por
+  (\EGALink{0.22.2.2}{22.2.2})~; contudo, $A\otimes_kk'$ é um anel \emph{regular} para toda
+  extensão \emph{monogênica} $k'\subset k^{1/p}$ de $k$.
+
+  \oldpage[0\textsubscript{IV-1}]{205}
+
+  \item[\rm(ii)] O corolário (\EGALink{0.22.5.9}{22.5.9}) leva a considerar a questão
+  seguinte~: se $A$ é uma $k$-álgebra noetheriana, sob quais condições
+  o conjunto dos ideais primos $\mathfrak p\in\operatorname{Spec}(A)$ tais que
+  $A_{\mathfrak p}$ seja uma $k$-álgebra formalmente suave é
+  \emph{aberto}~? Abordaremos mais tarde alguns casos particulares dessa questão.
+\end{enumerate}
+\end{remarks}
+
+\subsection{Critério jacobiano de Zariski.}
+\label{subsection:0.22.6-fr}
+
+\begin{theorem}[22.6.1]
+\label{0.22.6.1-fr}
+\textnormal{(critério jacobiano de suavidade formal).}
+Sejam $A$, $B$ dois anéis topológicos,
+$u:A\longrightarrow B$ um homomorfismo contínuo que faz de $B$ uma
+$A$-álgebra \textup{formalmente suave}, $\mathfrak J$ um ideal de $B$ (não
+necessariamente fechado), $C=B/\mathfrak J$ a $A$-álgebra topológica quociente.
+Para que $C$ seja uma $A$-álgebra formalmente suave, é necessário e suficiente que
+o homomorfismo canônico \textup{(cf. (\EGALink{0.20.5.11.2}{20.5.11.2}))}
+\begin{equation}
+\label{0.22.6.1.1-fr}
+  \delta_{C/B/A}:\mathfrak J/\mathfrak J^2
+  \longrightarrow\Omega^1_{B/A}\otimes_BC
+  \tag{22.6.1.1}
+\end{equation}
+seja formalmente invertível à esquerda \textup{(cf. (\EGALink{0.19.1.5}{19.1.5}))}.
+\end{theorem}
+
+\begin{proof}
+Com efeito, dizer que $B$ (resp. $C$) é uma $A$-álgebra formalmente suave
+significa (\EGALink{0.19.4.4}{19.4.4}) que se tem
+$\operatorname{Exalcotop}_A(B,L)=0$ (resp.
+$\operatorname{Exalcotop}_A(C,L)=0$) para todo $B$-módulo (resp. $C$-módulo)
+discreto $L$ anulado por um ideal aberto de $B$ (resp. $C$). Como, por hipótese,
+$\operatorname{Exalcotop}_A(B,L)=0$ para todo $C$-módulo discreto $L$ anulado
+por um ideal aberto de $C$, dizer que $C$ é uma $A$-álgebra formalmente suave
+significa, portanto, que o homomorfismo canônico
+$\operatorname{Exalcotop}_A(C,L)\longrightarrow
+\operatorname{Exalcotop}_A(B,L)$ é \emph{injetivo}, e o teorema resulta, portanto, de
+(\EGALink{0.20.7.8}{20.7.8}).
+\end{proof}
+
+Recordemos (\EGALink{0.19.5.3}{19.5.3}) que, quando $B$ e $C$ são $A$-álgebras formalmente
+suaves, $\mathfrak J/\mathfrak J^2$ é um $C$-módulo topológico
+\emph{formalmente projetivo}~; além disso, os homomorfismos canônicos
+$\varphi_n:\mathbf S_C^n(\mathfrak J/\mathfrak J^2)
+\longrightarrow\mathfrak J^n/\mathfrak J^{n+1}$ são
+\emph{bimorfismos formais} quando $B$ é suposto ser um anel
+\emph{pré-admissível}.
+\begin{corollary}[22.6.2]
+\label{0.22.6.2-fr}
+Sendo as hipóteses e notações as de \textup{(\EGALink{0.22.6.1}{22.6.1})}, suponhamos, além disso, que,
+em $B$, o quadrado de todo ideal aberto seja aberto, e que, em $\mathfrak J$, a
+topologia induzida pela de $B$ seja idêntica à topologia deduzida da
+de $B$ \textup{(\EGALink{0.19.0}{19.0})} \textup{(observa-se que essas duas condições são verificadas quando
+$B$ é \emph{noetheriano} e sua topologia \emph{pré-ádica} ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.2}{7.3.2}), ou se a
+topologia de $B$ é a topologia $\mathfrak J$-\emph{pré-ádica})}. Seja
+$(\mathfrak b_\lambda)$ um sistema fundamental de ideais abertos de $B$ e
+ponhamos $B_\lambda=B/\mathfrak b_\lambda$ para todo $\lambda$. Então~:
+\begin{enumerate}
+  \item[\rm(i)] As condições seguintes são equivalentes~:
+  \begin{enumerate}
+    \item[\textup{a)}] $C$ é uma $A$-álgebra formalmente suave.
+    \item[\textup{b)}] Para todo $\lambda$, o homomorfismo de $B_\lambda$-módulos
+    \begin{equation}
+    \label{0.22.6.2.1-fr}
+      (\mathfrak J/\mathfrak J^2)\otimes_BB_\lambda
+      \longrightarrow\Omega^1_{B/A}\otimes_BB_\lambda
+      \tag{22.6.2.1}
+    \end{equation}
+    deduzido de $\delta_{C/B/A}$ por tensorização é invertível à esquerda
+    \textup{(em outras palavras, um isomorfismo sobre um fator direto de
+    $\Omega^1_{B/A}\otimes_BB_\lambda$)}.
+  \end{enumerate}
+  \item[\rm(ii)] Suponhamos, além disso, que o anel topológico $C$ seja
+  pré-admissível \textup{($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.1.2}{7.1.2})} e
+  \oldpage[0\textsubscript{IV-1}]{206}
+  seja $\mathfrak L$ um ideal de definição de $C$~; então as condições \textup{a)}
+  e \textup{b)} de \textup{(i)} equivalem também a~:
+  \begin{enumerate}
+    \item[\textup{c)}] O homomorfismo de $(C/\mathfrak L)$-módulos
+    \[
+      (\mathfrak J/\mathfrak J^2)\otimes_C(C/\mathfrak L)
+      \longrightarrow\Omega^1_{B/A}\otimes_B(C/\mathfrak L)
+    \]
+    é invertível à esquerda.
+  \end{enumerate}
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+As hipóteses implicam que, em $\Omega^1_{B/A}$, a topologia é deduzida da
+de $B$ (\EGALink{0.20.4.5}{20.4.5}), logo (i) resulta de (\EGALink{0.22.6.1}{22.6.1}) e de (\EGALink{0.19.1.7}{19.1.7}). Por outro
+lado, recordemos (\EGALink{0.20.4.9}{20.4.9}) que, como $B$ é uma $A$-álgebra formalmente
+suave, $\Omega^1_{B/A}$ é um $B$-módulo \emph{formalmente projetivo}, logo
+$\Omega^1_{B/A}\otimes_BB_\lambda$ é um $B_\lambda$-módulo projetivo para
+todo $\lambda$ (\EGALink{0.19.2.4}{19.2.4})~; a equivalência de \emph{c)} com \emph{a)} e \emph{b)} quando $C$ é
+pré-admissível resulta então de (\EGALink{0.19.1.9}{19.1.9}).
+\end{proof}
+
+Em particular~:
+
+\begin{corollary}[22.6.3]
+\label{0.22.6.3-fr}
+Sejam $A$ um anel, $B$ uma $A$-álgebra, $\mathfrak J$ um ideal de $B$,
+$C=B/\mathfrak J$~; supõem-se $A$, $B$, $C$ munidos das topologias discretas
+e que $B$ é uma $A$-álgebra formalmente suave. Para que $C$ seja uma
+$A$-álgebra formalmente suave, é necessário e suficiente que o homomorfismo
+canônico \textup{(\EGALink{0.22.6.1.1}{22.6.1.1})} seja invertível à esquerda.
+\end{corollary}
+
+Observa-se que, como \emph{toda} $A$-álgebra $C$ é quociente de uma álgebra de
+polinômios $A[T_\alpha]_{\alpha\in I}$, e esta última é formalmente
+suave (\EGALink{0.19.3.3}{19.3.3}), o critério (\EGALink{0.22.6.3}{22.6.3}) permite, em princípio, reconhecer se $C$
+é uma $A$-álgebra formalmente suave.
+
+\begin{proposition}[22.6.4]
+\label{0.22.6.4-fr}
+Sejam $A$ um anel, $B$ uma $A$-álgebra formalmente suave (para as
+topologias discretas), $\mathfrak J$ um ideal de $B$, $C=B/\mathfrak J$~;
+supõe-se que $\mathfrak J/\mathfrak J^2$ seja um $C$-módulo de tipo finito. Sejam
+$\mathfrak p$ um ideal primo de $C$, $\boldsymbol{k}(\mathfrak p)$ o corpo residual de
+$C_{\mathfrak p}$, $\mathfrak p'$ a imagem inversa de $\mathfrak p$ em
+$B$, $\mathfrak q$ o ideal primo de $A$ imagem inversa de $\mathfrak p'$.
+As condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $C_{\mathfrak p}$ é uma $A_{\mathfrak q}$-álgebra formalmente
+  suave (para as topologias discretas).
+  \item[\textup{a')}] $C_{\mathfrak p}$ é uma $A$-álgebra formalmente suave (para
+  as topologias discretas).
+  \item[\textup{b)}] O homomorfismo canônico
+  \begin{equation}
+  \label{0.22.6.4.1-fr}
+    (\mathfrak J/\mathfrak J^2)\otimes_C\boldsymbol{k}(\mathfrak p)
+    \longrightarrow\Omega^1_{B/A}\otimes_B\boldsymbol{k}(\mathfrak p)
+    \tag{22.6.4.1}
+  \end{equation}
+  é injetivo.
+  \item[\textup{c)}] Existe $f\in C\setmin\mathfrak p$ tal que $C_f$ seja uma
+  $A$-álgebra formalmente suave.
+\end{enumerate}
+Se, além disso, $B$ é noetheriano, as condições precedentes são ainda
+equivalentes a
+\begin{enumerate}
+  \item[\textup{d)}] $C_{\mathfrak p}$ é uma $A_{\mathfrak q}$-álgebra formalmente
+  suave para a topologia $\mathfrak p$-pré-ádica em $C_{\mathfrak p}$ e a
+  topologia discreta (ou a topologia $\mathfrak q$-pré-ádica) em
+  $A_{\mathfrak q}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Como $A_{\mathfrak q}$ é uma $A$-álgebra formalmente suave (\EGALink{0.19.3.5}{19.3.5}, (iv)
+e (ii)), já se sabe que \emph{a)} e \emph{a')} são equivalentes (\EGALink{0.19.3.5}{19.3.5}, (ii)). Tem-se
+$C_{\mathfrak p}=B_{\mathfrak p'}/\mathfrak J B_{\mathfrak p'}$, e
+$B_{\mathfrak p'}$ é uma $A$-álgebra formalmente suave para a topologia
+discreta (\EGALink{0.19.3.5}{19.3.5}, (iv))~; além disso,
+$\Omega^1_{B_{\mathfrak p'}/A}=(\Omega^1_{B/A})_{\mathfrak p'}$ (\EGALink{0.20.5.9}{20.5.9}).
+A equivalência de \emph{a')} e \emph{b)} resulta então da aplicação de (\EGALink{0.22.6.3}{22.6.3}) a
+$B_{\mathfrak p'}$ e $C_{\mathfrak p}$, levando em conta que
+$\Omega^1_{B/A}$ é um $B$-módulo projetivo ((\EGALink{0.20.4.9}{20.4.9}) e (\EGALink{0.19.2.1}{19.2.1})) e
+$\mathfrak J/\mathfrak J^2$ um $B$-módulo de tipo finito, e utilizando
+(\EGALink{0.19.1.12}{19.1.12}). A aplicação de (\EGALink{0.19.1.12}{19.1.12}) prova também a equivalência de \emph{b)} e \emph{c)}.
+Enfim, notemos que, como $B_{\mathfrak p'}$ é uma
+$A_{\mathfrak q}$-álgebra formalmente suave para as topologias
+
+\oldpage[0\textsubscript{IV-1}]{207}
+
+discretas (\EGALink{0.19.3.5}{19.3.5}, (iv)), $B_{\mathfrak p'}$, munido da topologia
+$\mathfrak p'$-pré-ádica, é ainda uma $A_{\mathfrak q}$-álgebra
+formalmente suave quando se toma em $A_{\mathfrak q}$ a topologia
+discreta ou a topologia $\mathfrak q$-pré-ádica (\EGALink{0.19.3.8}{19.3.8}). Para mostrar
+a equivalência de \emph{b)} e \emph{d)} quando $B$ é noetheriano, apliquemos (\EGALink{0.22.6.2}{22.6.2}) ao
+anel $A_{\mathfrak q}$ discreto (ou $\mathfrak q$-pré-ádico) e ao anel
+$B_{\mathfrak p'}$, munido da topologia $\mathfrak p'$-pré-ádica~; como
+$C_{\mathfrak p}$ é pré-admissível e $\mathfrak pC_{\mathfrak p}$ é
+um ideal de definição para sua topologia, pode-se invocar a equivalência de
+\emph{c)} e \emph{a)} em (\EGALink{0.22.6.2}{22.6.2}).
+\end{proof}
+
+\begin{corollary}[22.6.5]
+\label{0.22.6.5-fr}
+Sob as hipóteses gerais de \textup{(\EGALink{0.22.6.4}{22.6.4})}, o conjunto dos
+$\mathfrak p\in\operatorname{Spec}(C)$ tais que $C_{\mathfrak p}$ seja uma $A$-álgebra
+formalmente suave \textup{(ou uma $A_{\mathfrak q}$-álgebra formalmente suave,
+denotando por $\mathfrak q$ a imagem inversa de $\mathfrak p$ em $A$)}
+para as topologias discretas é aberto em $\operatorname{Spec}(C)$.
+\end{corollary}
+
+Isso resulta da forma \emph{c)} de (\EGALink{0.22.6.4}{22.6.4}). Observa-se que, quando $B$ é
+noetheriano, podem-se substituir as topologias discretas pelas topologias
+pré-ádicas.
+
+\begin{corollary}[22.6.6]
+\label{0.22.6.6-fr}
+Sob as hipóteses gerais de \textup{(\EGALink{0.22.6.4}{22.6.4})}, as condições seguintes são
+equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $C$ é uma $A$-álgebra formalmente suave (para as topologias
+  discretas).
+  \item[\textup{b)}] Para todo $\mathfrak p\in\operatorname{Spec}(C)$ \textup{(ou somente para todo ideal}
+  maximal \textup{$\mathfrak p$ de $C$)}, $C_{\mathfrak p}$ é uma $A$-álgebra
+  formalmente suave \textup{(ou uma $A_{\mathfrak q}$-álgebra formalmente suave,
+  denotando por $\mathfrak q$ a imagem inversa de $\mathfrak p$ em $A$)}
+  para as topologias discretas.
+\end{enumerate}
+Além disso, quando $B$ é noetheriano, podem-se substituir em \textup{b)} as topologias
+discretas pelas topologias pré-ádicas em $A_{\mathfrak q}$ e
+$C_{\mathfrak p}$.
+\end{corollary}
+
+\begin{proof}
+A última afirmação resulta de (\EGALink{0.22.6.4}{22.6.4}). Em virtude de (\EGALink{0.22.6.3}{22.6.3}), a condição
+\emph{a)} equivale ao fato de que o homomorfismo (\EGALink{0.22.6.1.1}{22.6.1.1}) é invertível à esquerda~;
+a equivalência de \emph{a)} e \emph{b)} resulta, portanto, de (\EGALink{0.19.1.14}{19.1.14}), levando em conta o fato de que
+$\Omega^1_{B/A}$ é um $B$-módulo projetivo e $\mathfrak J/\mathfrak J^2$
+um $C$-módulo de tipo finito.
+\end{proof}
+
+\begin{proposition}[22.6.7]
+\label{0.22.6.7-fr}
+Sejam $k_0$ um corpo, $k$ uma extensão separável de $k_0$, $C$ uma
+$k$-álgebra de tipo finito.
+\begin{enumerate}
+  \item[\rm(i)] Seja $\mathfrak p$ um ideal primo de $C$. As condições
+  seguintes são equivalentes~:
+  \begin{enumerate}
+    \item[\textup{a)}] $C_{\mathfrak p}$ é uma $k_0$-álgebra formalmente suave para
+    a topologia discreta.
+    \item[\textup{b)}] $C_{\mathfrak p}$ é uma $k_0$-álgebra formalmente suave para
+    a topologia $\mathfrak p$-pré-ádica.
+    \item[\textup{c)}] Existe $f\in C\setmin\mathfrak p$ tal que $C_f$ seja uma
+    $k_0$-álgebra formalmente suave para a topologia discreta.
+    \item[\textup{d)}] $C_{\mathfrak p}$ é um anel geometricamente regular
+    \textup{(\EGALink{0.19.6.5}{19.6.5})} sobre $k_0$.
+  \end{enumerate}
+  Além disso, o conjunto dos $\mathfrak p\in\operatorname{Spec}(C)$ que têm qualquer uma
+dessas propriedades é aberto em $\operatorname{Spec}(C)$.
+  \item[\rm(ii)] As condições seguintes são equivalentes~:
+  \begin{enumerate}
+    \item[\textup{a)}] $C$ é uma $k_0$-álgebra formalmente suave para a topologia
+    discreta.
+    \item[\textup{b)}] Todo $\mathfrak p\in\operatorname{Spec}(C)$ verifica as condições
+    equivalentes de \textup{(i)}.
+    \item[\textup{c)}] Todo ideal maximal $\mathfrak m$ de $C$ verifica as condições
+    equivalentes de \textup{(i)}.
+    \item[\textup{d)}] Para toda extensão $k'$ de $k_0$, $C\otimes_{k_0}k'$ é um
+    anel regular \textup{(\EGALink{0.17.3.6}{17.3.6})}~; diz-se ainda que $C$ é um anel
+    geometricamente regular sobre $k_0$.
+  \end{enumerate}
+
+  \oldpage[0\textsubscript{IV-1}]{208}
+
+  \item[\rm(iii)] Sejam $B=k[T_1,\ldots,T_r]$ uma álgebra de polinômios,
+  $\mathfrak J$ um ideal de $B$ tais que $C$ seja isomorfo a
+  $B/\mathfrak J$. Seja $\mathfrak q$ um ideal primo de $B$ que contém
+  $\mathfrak J$ e seja $\mathfrak p=\mathfrak q/\mathfrak J$. As condições
+  de \textup{(i)} são então ainda equivalentes à seguinte \textup{(«~critério jacobiano de
+  Zariski~»)}~:
+  \begin{enumerate}
+    \item[\textup{e)}] Existe um sistema de elementos
+    $(f_i)_{1\leq i\leq m}$ de $\mathfrak J$, que geram o ideal
+    $\mathfrak J_{\mathfrak q}$ em $B_{\mathfrak q}$, e
+    $k_0$-derivações $D_j$ de $B$ em si mesmo $(1\leq j\leq m)$ tais que
+    $\det(D_j(f_i))\notin\mathfrak q$.
+  \end{enumerate}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Sabe-se que $C$ é sempre isomorfa a uma $k$-álgebra da forma
+$B/\mathfrak J$. Como $B$ é uma $k$-álgebra formalmente suave (\EGALink{0.19.3.3}{19.3.3}) e
+$k$, sendo separável sobre $k_0$, é uma $k_0$-álgebra formalmente suave
+(\EGALink{0.19.6.1}{19.6.1}), $B$ é uma $k_0$-álgebra formalmente suave (\EGALink{0.19.3.5}{19.3.5}, (ii)).
+A equivalência das condições \emph{a)}, \emph{b)}, \emph{c)} de (i) resulta, portanto, de (\EGALink{0.22.6.4}{22.6.4}), e
+a de \emph{a)}, \emph{b)}, \emph{c)} em (ii) resulta de (\EGALink{0.22.6.6}{22.6.6})~; a equivalência de \emph{a)} e \emph{d)}
+em (i) resulta de (\EGALink{0.22.5.8}{22.5.8})~; como todo localizado de $C\otimes_{k_0}k'$ é
+também um localizado de $C_{\mathfrak p}\otimes_{k_0}k'$ para um ideal primo
+$\mathfrak p\in\operatorname{Spec}(C)$ conveniente, a equivalência de \emph{d)} e \emph{b)} em (ii)
+resulta da equivalência de \emph{d)} e \emph{a)} em (i). Enfim, como
+$\Omega^1_{B/k_0}$ é um $B$-módulo projetivo, a equivalência do critério de
+Zariski \emph{e)} com as outras condições de (i) decorre de (\EGALink{0.19.1.12}{19.1.12}) e de
+(\EGALink{0.22.6.3}{22.6.3}), levando em conta (\EGALink{0.20.4.8}{20.4.8}).
+\end{proof}
+
+Zariski se interessava, de fato, por um critério diferencial de \emph{regularidade} para os
+anéis locais $C_{\mathfrak p}$. Como equivale a dizer que um anel
+local noetheriano que contém um corpo é regular ou é formalmente suave
+como álgebra sobre seu subcorpo primo (\EGALink{0.19.6.4}{19.6.4}), obtém-se imediatamente tal
+critério substituindo $k_0$ pelo subcorpo primo de $k$ em (\EGALink{0.22.6.7}{22.6.7})~; em
+particular, obtém-se o resultado seguinte, que reencontraremos mais tarde
+(\textbf{IV}, \EGALink{IV.6.12.5}{6.12.5}) como caso particular de resultados mais gerais de Nagata~:
+
+\begin{corollary}[22.6.8]
+\label{0.22.6.8-fr}
+\textnormal{(Zariski).}
+Seja $C$ uma álgebra de tipo finito sobre um corpo. Então o conjunto dos
+$\mathfrak p\in\operatorname{Spec}(C)$ tais que $C_{\mathfrak p}$ seja um anel local
+regular é \textup{aberto} em $\operatorname{Spec}(C)$.
+\end{corollary}
+
+\begin{remarks}[22.6.9]
+\label{0.22.6.9-fr}
+\begin{enumerate}
+  \item[\rm(i)] Os enunciados de (\EGALink{0.22.6.7}{22.6.7}) são ainda válidos se, em vez de
+  supor $k$ separável sobre $k_0$, se supõe apenas que é de
+  \emph{multiplicidade radicial finita}, ou seja (\EGALink{0.19.6.6}{19.6.6}), que existe
+  uma extensão radicial finita $k'_0$ de $k_0$ tal que o corpo residual do
+  anel artiniano local $k\otimes_{k_0}k'_0$ seja uma extensão \emph{separável}
+  $k'$ de $k'_0$. Existe então um $k'_0$-monomorfismo
+  $k'\longrightarrow k\otimes_{k_0}k'_0$ que, composto com o homomorfismo
+  canônico $k\otimes_{k_0}k'_0\longrightarrow k'$, dá a identidade, pois
+  $k'$ é uma $k'_0$-álgebra formalmente suave (\EGALink{0.19.6.1}{19.6.1})~; conclui-se daí que
+  $C\otimes_{k_0}k'_0$ é munido de uma estrutura de $k'$-álgebra de tipo finito,
+  e, como $k'$ é separável sobre $k'_0$, pode-se aplicar (\EGALink{0.22.6.7}{22.6.7}) a essa
+  $k'$-álgebra~; conclui-se daí nossa afirmação aplicando (\EGALink{0.19.4.7}{19.4.7}). Como
+  não teremos de nos servir dessa generalização, deixamos seus
+  detalhes ao leitor. Ignoramos, em contrapartida, se os resultados de (\EGALink{0.22.6.7}{22.6.7}) são
+  válidos sem \emph{nenhuma} hipótese sobre a extensão $k$ de $k_0$.
+  \item[\rm(ii)] Sob as hipóteses gerais de (\EGALink{0.22.6.7}{22.6.7}), seja $(k_\alpha)$
+  uma família filtrante decrescente de subcorpos de $k$ que contêm $k_0$ e
+  tal que
+  $\bigcap_\alpha k_\alpha(k^p)=k_0(k^p)$ (onde $p$ é o expoente
+  característico de $k_0$). Utilizando um método de contagem das dimensões
+  devido a Nagata, pode-se mostrar que, no critério jacobiano (\EGALink{0.22.6.7}{22.6.7}, (iii)),
+  pode-se limitar a derivações $D_j$ de $B$ que sejam
+  \emph{$k_\alpha$-derivações} para um $\alpha$ conveniente.
+
+  \oldpage[0\textsubscript{IV-1}]{209}
+
+  O interesse desse resultado é que sempre há tais famílias
+  $(k_\alpha)$ para as quais $[k:k_\alpha]$ seja \emph{finito} (\EGALink{0.21.8.6}{21.8.6}). Não
+  demonstraremos esse refinamento do critério de Zariski, do qual não teremos
+  de fazer uso. Em (\EGALink{0.22.7}{22.7}), vai-se dar, para os anéis locais completos,
+  uma variante (também devida a Nagata) do critério de Zariski, que se demonstra
+  essencialmente pelo mesmo método (com dificuldades técnicas um pouco
+  maiores).
+\end{enumerate}
+\end{remarks}
+
+\subsection{O critério jacobiano de Nagata.}
+\label{subsection:0.22.7-fr}
+
+\begin{env}[22.7.1]
+\label{0.22.7.1-fr}
+O critério jacobiano de Nagata é o análogo do critério jacobiano de Zariski,
+mas para anéis quocientes de anéis de \emph{séries formais} sobre um
+corpo. Daremos dele, como Nagata [31], duas versões, apresentadas aqui
+como critérios de suavidade formal.
+\end{env}
+
+\begin{proposition}[22.7.2]
+\label{0.22.7.2-fr}
+Sejam $k$ um corpo, $A=k[[T_1,\ldots,T_r]]$ um anel de séries formais sobre
+$k$, munido de sua estrutura usual de $k$-álgebra, $\mathfrak q$ um ideal de
+$A$, $B=A/\mathfrak q$. Seja $\mathfrak p$ um ideal primo de $A$ que contém
+$\mathfrak q$. Supõe-se que exista uma sub-$k$-álgebra $C'$ de
+$C=A/\mathfrak p$, isomorfa a uma álgebra de séries formais
+$k[[X_1,\ldots,X_s]]$, tal que $C$ seja finita sobre $C'$ e que o corpo de
+frações $L$ de $C$ seja uma extensão separável de
+$L'=k((X_1,\ldots,X_s))$ \textup{(hipótese sempre satisfeita se $k$ é de
+característica 0)}. Então as condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $B_{\mathfrak p}=A_{\mathfrak p}/\mathfrak qA_{\mathfrak p}$ é
+  uma $k$-álgebra formalmente suave para a topologia
+  $\mathfrak p$-pré-ádica.
+  \item[\textup{b)}] Existem $k$-derivações $D_i$ $(1\leq i\leq m)$ de $A$ em
+  si mesmo, e elementos $f_i$ $(1\leq i\leq m)$ de $\mathfrak q$, tais
+  que as imagens dos $f_i$ em $\mathfrak qA_{\mathfrak p}$ gerem esse
+  ideal de $A_{\mathfrak p}$, e que se tenha
+  $\det(D_i.f_j)\notin\mathfrak p$.
+  \item[\textup{c)}] $B_{\mathfrak p}$ é um anel regular.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+O corpo residual de $B_{\mathfrak p}$ é $\boldsymbol{k}(\mathfrak p)$~; como
+$k((X_1,\ldots,X_s))$ é separável sobre $k$ (\EGALink{0.21.9.6.4}{21.9.6.4}), $\boldsymbol{k}(\mathfrak p)$ é
+separável sobre $k$ por hipótese, e já se sabe que, nessas condições, as
+propriedades \emph{a)} e \emph{c)} são equivalentes (\EGALink{0.19.6.4}{19.6.4}). Aliás,
+$A_{\mathfrak p}$ é um anel regular ((\EGALink{0.17.1.4}{17.1.4}) e (\EGALink{0.17.3.2}{17.3.2})) e, como seu
+corpo residual $\boldsymbol{k}(\mathfrak p)$ é separável sobre $k$, $A_{\mathfrak p}$ é
+formalmente suave sobre $k$ para a topologia $\mathfrak p$-pré-ádica
+(\EGALink{0.19.6.4}{19.6.4}). Resulta, portanto, de (\EGALink{0.22.6.2}{22.6.2}, (ii)) que a condição \emph{a)} equivale ao
+fato de que o homomorfismo de $L$-espaços vetoriais
+\begin{equation}
+\label{0.22.7.2.1-fr}
+  j_0:(\mathfrak q/\mathfrak q^2)\otimes_AL
+  \longrightarrow\Omega^1_{A_{\mathfrak p}/k}\otimes_{A_{\mathfrak p}}L
+  =\Omega^1_{A/k}\otimes_AL
+  \tag{22.7.2.1}
+\end{equation}
+seja \emph{injetivo}.
+
+Consideremos, por outro lado, o homomorfismo composto
+\begin{equation}
+\label{0.22.7.2.2-fr}
+  j:(\mathfrak q/\mathfrak q^2)\otimes_AL
+  \xrightarrow{j_0}\Omega^1_{A/k}\otimes_AL
+  \longrightarrow\widehat\Omega^1_{A/k}\otimes_AL
+  \tag{22.7.2.2}
+\end{equation}
+e mostremos que a condição \emph{b)} equivale a dizer que $j$ é \emph{injetivo}. Notemos,
+com efeito, que
+$(\mathfrak q/\mathfrak q^2)\otimes_AL
+=(\mathfrak qA_{\mathfrak p}/\mathfrak q^2A_{\mathfrak p})
+\otimes_{A_{\mathfrak p}}L$~;
+a condição \emph{b)} significa que, se $F_i=j(f'_i\otimes1)$, onde $f'_i$ é a imagem
+de $f_i$ em
+$\mathfrak qA_{\mathfrak p}/\mathfrak q^2A_{\mathfrak p}$, a matriz
+$(\mathopen{<}F_i,D_j\otimes1\mathclose{>})$ é invertível~; logo isso implica que os
+$F_i$ são linearmente independentes, e \emph{a fortiori} que o mesmo ocorre
+com os $f'_i\otimes1$~; mas, como estes últimos geram
+$(\mathfrak qA_{\mathfrak p}/\mathfrak q^2A_{\mathfrak p})
+\otimes_{A_{\mathfrak p}}L$, conclui-se daí que $j$ é injetivo. Inversamente,
+suponhamos $j$ injetivo, e tomemos os $f_i$ tais que os $f'_i\otimes1$
+formem
+
+\oldpage[0\textsubscript{IV-1}]{210}
+
+uma base de
+$(\mathfrak qA_{\mathfrak p}/\mathfrak q^2A_{\mathfrak p})
+\otimes_{A_{\mathfrak p}}L$~; então os $F_i$ formam uma base da imagem de
+$j$~; mas sabe-se (\EGALink{0.21.9.3}{21.9.3}) que $\widehat\Omega^1_{A/k}$ é um $A$-módulo
+livre de posto $r$, e as $k$-derivações de $A$ em si mesmo geram seu
+dual~; o fato de que os $F_i$ sejam linearmente independentes implica, portanto,
+a existência de $k$-derivações $D_i$ de $A$ em si mesmo tais que a matriz
+$(\mathopen{<}F_i,D_j\otimes1\mathclose{>})$ seja invertível, em outras palavras, a condição
+\emph{b)}.
+
+Essas observações já mostram que \emph{b)} implica \emph{a)}. Para provar, inversamente, que
+a condição \emph{a)} implica que $j$ é injetivo, consideremos o diagrama
+comutativo
+\begin{equation}
+\label{0.22.7.2.3-fr}
+\xymatrix{
+  (\mathfrak q/\mathfrak q^2)\otimes_AL
+    \ar[r]^j \ar[d]_\alpha &
+  \widehat\Omega^1_{A/k}\otimes_AL \ar@{=}[d] \\
+  (\mathfrak p/\mathfrak p^2)\otimes_AL
+    \ar[r]_i &
+  \widehat\Omega^1_{A/k}\otimes_AL
+}
+\tag{22.7.2.3}
+\end{equation}
+e notemos o lema seguinte~:
+\end{proof}
+
+\begin{lemma}[22.7.2.4]
+\label{0.22.7.2.4-fr}
+Sejam $R$ um anel local regular, $\mathfrak m$ seu ideal maximal,
+$K=R/\mathfrak m$ seu corpo residual. Se $\mathfrak n$ é um ideal de $R$ tal
+que $R/\mathfrak n$ seja regular, então o homomorfismo canônico
+\begin{equation}
+\label{0.22.7.2.5-fr}
+  \alpha:(\mathfrak n/\mathfrak n^2)\otimes_RK
+  \longrightarrow(\mathfrak m/\mathfrak m^2)\otimes_RK
+  \tag{22.7.2.5}
+\end{equation}
+é injetivo.
+\end{lemma}
+
+\begin{proof}
+Com efeito, sabe-se (\EGALink{0.17.1.6}{17.1.6}) que $\mathfrak n$ é gerado por uma sequência
+$(x_i)_{1\leq i\leq t}$ que faz parte de um sistema regular de parâmetros
+$(x_i)_{1\leq i\leq n}$ de $R$~; as imagens dos $x_i$ $(1\leq i\leq t)$
+formam uma base de $(\mathfrak n/\mathfrak n^2)\otimes_RK$, e suas imagens
+por $\alpha$ fazem parte da base de
+$(\mathfrak m/\mathfrak m^2)\otimes_RK$ formada pelas imagens dos $x_i$ para
+$1\leq i\leq n$, donde o lema.
+\end{proof}
+
+\begin{proof}
+Esse lema e o diagrama (\EGALink{0.22.7.2.3}{22.7.2.3}) reduzem, portanto (em virtude da hipótese \emph{a)}),
+a provar que $i$ é \emph{injetivo}. Ora, na sequência
+\begin{equation}
+\label{0.22.7.2.6-fr}
+  \mathfrak p/\mathfrak p^2\xrightarrow{h}
+  \widehat\Omega^1_{A/k}\widehat\otimes_A(A/\mathfrak p)
+  \xrightarrow{g}\widehat\Omega^1_{(A/\mathfrak p)/k}\longrightarrow0
+  \tag{22.7.2.6}
+\end{equation}
+sabe-se (\EGALink{0.20.7.20}{20.7.20}) que $g$ é sobrejetivo e que a imagem de $h$ é densa no
+núcleo de $g$ para a topologia $\mathfrak m$-ádica (sendo $\mathfrak m$
+o ideal maximal de $A$)~; como $\widehat\Omega^1_{A/k}$ é um $A$-módulo de
+tipo finito, todos os submódulos do $(A/\mathfrak p)$-módulo
+$\widehat\Omega^1_{A/k}\otimes_A(A/\mathfrak p)
+=\widehat\Omega^1_{A/k}\widehat\otimes_A(A/\mathfrak p)$
+são fechados para a topologia $\mathfrak m$-ádica ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.5}{7.3.5}),
+logo a sequência (\EGALink{0.22.7.2.6}{22.7.2.6}) é \emph{exata}. Tensorizando por $L$, obtém-se a sequência
+exata
+\[
+  (\mathfrak p/\mathfrak p^2)\otimes_AL\xrightarrow{i}
+  \widehat\Omega^1_{A/k}\otimes_AL\longrightarrow
+  \widehat\Omega^1_{(A/\mathfrak p)/k}\otimes_{A/\mathfrak p}L
+  \longrightarrow0.
+\]
+
+Ora, a hipótese de separabilidade feita sobre $L$ implica, em virtude de (\EGALink{0.21.9.5}{21.9.5}),
+que $\widehat\Omega^1_{(A/\mathfrak p)/k}\otimes_{A/\mathfrak p}L$ é de
+posto $s$ sobre $L$~; como $\widehat\Omega^1_{A/k}\otimes_AL$ é de posto $r$
+sobre $L$ (\EGALink{0.21.9.3}{21.9.3}), tem-se $\operatorname{rg}_L(\operatorname{Im}(i))=r\setmin s$. Mas, como
+$A/\mathfrak p$ é finita sobre uma subálgebra isomorfa a
+$k[[T_1,\ldots,T_s]]$, tem-se $\dim(A/\mathfrak p)=s$ ((\EGALink{0.17.1.4}{17.1.4}) e (\EGALink{0.16.1.5}{16.1.5}))~;
+logo
+\[
+  r\setmin s=\dim(A)\setmin\dim(A/\mathfrak p)=\dim(A_{\mathfrak p})
+\]
+\oldpage[0\textsubscript{IV-1}]{211}
+por (\EGALink{0.16.5.11}{16.5.11}). Ora, como $A_{\mathfrak p}$ é regular (\EGALink{0.17.3.2}{17.3.2}),
+$\dim(A_{\mathfrak p})$ é igual ao posto sobre $L$ de
+$\mathfrak pA_{\mathfrak p}/\mathfrak p^2A_{\mathfrak p}$ (\EGALink{0.17.1.1}{17.1.1}), logo ao
+posto sobre $L$ de $(\mathfrak p/\mathfrak p^2)\otimes_AL$, o que conclui
+a prova de que $i$ é injetivo.
+\end{proof}
+
+\begin{theorem}[22.7.3]
+\label{0.22.7.3-fr}
+Sejam $k$ um corpo, $A$ um anel local noetheriano completo de corpo residual
+$K$. Supõe-se que~:
+\begin{enumerate}
+  \item[$1^\circ$] $[k:k^p]<+\infty$ (onde $p$ é o expoente característico
+  de $k$)~;
+  \item[$2^\circ$] $K$ é uma extensão finita de uma extensão separável
+  $K_0$ de $k$~;
+  \item[$3^\circ$] $A$ é munido de uma estrutura de $K_0$-álgebra formalmente
+  suave (para a topologia pré-ádica).
+\end{enumerate}
+
+Sejam $\mathfrak q$ um ideal de $A$, $B=A/\mathfrak q$, $\mathfrak p$ um
+ideal primo de $A$ que contém $\mathfrak q$. As condições seguintes são
+equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $B_{\mathfrak p}$ é uma $k$-álgebra formalmente suave (para a
+  topologia $\mathfrak p$-pré-ádica).
+  \item[\textup{b)}] Existem $k$-derivações $D_i$ de $A$ em si mesmo
+  $(1\leq i\leq m)$ e elementos $f_i$ $(1\leq i\leq m)$ de
+  $\mathfrak q$, tais que as imagens dos $f_i$ em
+  $\mathfrak qA_{\mathfrak p}$ gerem esse ideal de $A_{\mathfrak p}$, e
+  que se tenha $\det(D_if_j)\notin\mathfrak p$.
+  \item[\textup{b')}] Existe uma subextensão $k'$ de $K_0$, que contém $K_0^p$,
+  tal que $[K_0:k']<+\infty$, $k'$-derivações $D_i$ de $A$ em
+  si mesmo $(1\leq i\leq m)$ e elementos $f_i$ de $\mathfrak q$
+  $(1\leq i\leq m)$, tais que as imagens dos $f_i$ em
+  $\mathfrak qA_{\mathfrak p}$ gerem esse ideal de $A_{\mathfrak p}$ e
+  que se tenha $\det(D_if_j)\notin\mathfrak p$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Distingamos dois casos, conforme $p=1$ ou $p>1$.
+
+A) $k$ \emph{é de característica} $0$. Como $K$ é então uma
+extensão separável de $K_0$, resulta de (\EGALink{0.19.6.4}{19.6.4}) que $A$ é
+$K_0$-isomorfo a um anel de séries formais $K[[T_1,\ldots,T_r]]$ munido de
+sua estrutura usual de $K$-álgebra. Mas então, levando em conta (\EGALink{0.19.8.8}{19.8.8}, (ii))
+aplicado a $A/\mathfrak p$, vê-se que as condições gerais de (\EGALink{0.22.7.2}{22.7.2})
+são verificadas substituindo nele $k$ por $K$. Além disso, em virtude de (\EGALink{0.19.6.4}{19.6.4}),
+equivale a dizer que $B_{\mathfrak p}$ é uma $k$-álgebra
+formalmente suave ou uma $K$-álgebra formalmente suave, sendo as duas condições
+equivalentes ao fato de que $B_{\mathfrak p}$ é um anel regular.
+Podem-se, portanto, aplicar as conclusões de (\EGALink{0.22.7.2}{22.7.2}), e é imediato que isso
+prova a equivalência de \emph{a)}, \emph{b)} e \emph{b')} (com $k'=K_0$ em \emph{b')}).
+
+B) $k$ \emph{é de característica} $p>0$. Como $A$ é uma
+$K_0$-álgebra formalmente suave e $K_0$ é separável sobre $k$,
+resulta de (\EGALink{0.19.3.5}{19.3.5}, (ii)) e (\EGALink{0.19.6.1}{19.6.1}) que $A$ é uma $k$-álgebra
+formalmente suave~; em virtude de (\EGALink{0.22.5.9}{22.5.9}), $A_{\mathfrak p}$ é também uma
+$k$-álgebra formalmente suave para a topologia $\mathfrak p$-pré-ádica.
+Resulta, portanto, ainda de (\EGALink{0.22.6.2}{22.6.2}, (ii)) que a condição \emph{a)} equivale ao fato de que
+o homomorfismo $j_0$ definido em (\EGALink{0.22.7.2.1}{22.7.2.1}) (onde $L=\boldsymbol{k}(\mathfrak p)$) é
+\emph{injetivo}. Portanto, (\EGALink{0.19.1.12}{19.1.12}, \emph{c)}) já mostra, portanto, que \emph{b)} implica \emph{a)}~; como, por
+outro lado, \emph{b')} implica trivialmente \emph{b)}, tudo se reduz a mostrar que a hipótese
+de que $j_0$ é injetivo implica \emph{b')}.
+
+Denotemos primeiro por $k'$ uma subextensão qualquer de $K_0$ tal que
+$[K_0:k']<+\infty$. Notemos que $\widehat\Omega^1_{A/k'}$ é um $A$-módulo
+livre de tipo finito. Pelo raciocínio de (\EGALink{0.22.7.2}{22.7.2}), basta mostrar que
+(para uma escolha conveniente de $k'$) o homomorfismo composto
+\begin{equation}
+\label{0.22.7.3.1-fr}
+  j':(\mathfrak q/\mathfrak q^2)\otimes_AL
+  \xrightarrow{j_0}\Omega^1_{A/k}\otimes_AL
+  \longrightarrow\widehat\Omega^1_{A/k'}\otimes_AL
+  \tag{22.7.3.1}
+\end{equation}
+\oldpage[0\textsubscript{IV-1}]{212}
+é \emph{injetivo}. Consideremos ainda o diagrama comutativo
+\begin{equation}
+\label{0.22.7.3.2-fr}
+\xymatrix{
+  (\mathfrak q/\mathfrak q^2)\otimes_AL
+    \ar[r]^{j_0} \ar[d]_\alpha &
+  \Omega^1_{A/k}\otimes_AL \ar[r] \ar@{=}[d] &
+  \widehat\Omega^1_{A/k'}\otimes_AL \ar@{=}[d] \\
+  (\mathfrak p/\mathfrak p^2)\otimes_AL
+    \ar[r]_{i_0} &
+  \Omega^1_{A/k}\otimes_AL \ar[r] &
+  \widehat\Omega^1_{A/k'}\otimes_AL
+}
+\tag{22.7.3.2}
+\end{equation}
+
+Como $j_0$ é injetivo, tem-se $\operatorname{Ker}(i_0\circ\alpha)=0$. Mas, como
+$A_{\mathfrak p}$ é um anel regular e a hipótese \emph{a)} implica que
+$B_{\mathfrak p}=A_{\mathfrak p}/\mathfrak qA_{\mathfrak p}$ é também um
+anel regular (\EGALink{0.19.6.5}{19.6.5}), o lema (\EGALink{0.22.7.2.4}{22.7.2.4}) mostra que $\alpha$ é injetivo,
+donde $\alpha^{-1}(\operatorname{Ker} i_0)=0$. Se $i'$ é o composto dos homomorfismos da
+segunda linha de (\EGALink{0.22.7.3.2}{22.7.3.2}), tem-se, da mesma maneira,
+$\operatorname{Ker}(j')=\alpha^{-1}(\operatorname{Ker}(i'))$, e tudo se reduz, portanto, a mostrar que, para uma
+escolha conveniente de $k'$, tem-se
+\begin{equation}
+\label{0.22.7.3.3-fr}
+  \operatorname{Ker}(i')=\operatorname{Ker}(i_0).
+  \tag{22.7.3.3}
+\end{equation}
+
+Mas o mesmo raciocínio que em (\EGALink{0.22.7.2}{22.7.2}) mostra que se tem uma sequência exata
+\[
+  (\mathfrak p/\mathfrak p^2)\otimes_AL\xrightarrow{i'}
+  \widehat\Omega^1_{A/k'}\otimes_AL\longrightarrow
+  \widehat\Omega^1_{(A/\mathfrak p)/k'}\otimes_{A/\mathfrak p}L
+  \longrightarrow0.
+\]
+
+Ora, as hipóteses feitas permitem aplicar (\EGALink{0.21.9.8}{21.9.8}), logo existe uma
+subextensão $k'$ de $K_0$ que contém $K_0^p$, tal que
+$[K_0:k']<+\infty$, e para a qual se tem
+\[
+  \operatorname{rg}_L\bigl(\widehat\Omega^1_{(A/\mathfrak p)/k'}
+  \otimes_{A/\mathfrak p}L\bigr)
+  =\dim(A/\mathfrak p)+\operatorname{rg}_L\Upsilon_{L/k}
+  +\operatorname{rg}_{K_0}\Omega^1_{K_0/k'}.
+\]
+
+Mas tem-se
+\[
+  \dim(A/\mathfrak p)=\dim(A)\setmin\dim(A_{\mathfrak p})
+\]
+por (\EGALink{0.16.5.11}{16.5.11})
+\[
+  \dim(A_{\mathfrak p})
+  =\operatorname{rg}_L\bigl((\mathfrak p/\mathfrak p^2)\otimes_AL\bigr)
+\]
+pois $A_{\mathfrak p}$ é regular (\EGALink{0.17.1.1}{17.1.1}) e, enfim,
+\[
+  \dim(A)+\operatorname{rg}_{K_0}\Omega^1_{K_0/k'}
+  =\operatorname{rg}_L\bigl(\widehat\Omega^1_{A/k'}\otimes_AL\bigr)
+\]
+em virtude de (\EGALink{0.21.9.2}{21.9.2})~; obtém-se, portanto,
+\begin{equation}
+\label{0.22.7.3.4-fr}
+  \operatorname{rg}_L(\operatorname{Ker}(i'))=\operatorname{rg}_L\Upsilon_{L/k}.
+  \tag{22.7.3.4}
+\end{equation}
+
+Por outro lado, sendo o corpo residual de $A_{\mathfrak p}$ formalmente suave
+sobre o corpo primo de $k$, tem-se uma sequência exata (\EGALink{0.20.6.22.1}{20.6.22.1})
+\[
+  \Upsilon_{L/k}\xrightarrow{\chi_{A_{\mathfrak p}/k}}
+  (\mathfrak pA_{\mathfrak p})/(\mathfrak pA_{\mathfrak p})^2
+  \xrightarrow{i}\Omega^1_{A_{\mathfrak p}/k}
+  \otimes_{A_{\mathfrak p}}L
+\]
+e, como $A_{\mathfrak p}$ é uma $k$-álgebra formalmente suave para a
+topologia $\mathfrak p$-pré-ádica, segue-se de (\EGALink{0.22.2.2}{22.2.2}) que
+$\chi_{A_{\mathfrak p}/k}$ é um homomorfismo \emph{injetivo}, logo $\operatorname{Ker}(i)$ é
+isomorfo a $\Upsilon_{L/k}$ e, levando em conta (\EGALink{0.22.7.3.4}{22.7.3.4}) e o fato de que
+$\operatorname{Ker}(i)\subset\operatorname{Ker}(i')$, isso conclui a prova de (\EGALink{0.22.7.3.3}{22.7.3.3}) e, por conseguinte, do
+teorema.
+\end{proof}
+
+\oldpage[0\textsubscript{IV-1}]{213}
+
+\begin{remark}[22.7.4]
+\label{0.22.7.4-fr}
+Mostrou-se, de fato (utilizando (\EGALink{0.21.9.6}{21.9.6})), que a condição \emph{b')} é ainda
+equivalente às outras condições de (\EGALink{0.22.7.3}{22.7.3}) quando se impõe a $k'$ que
+seja um dos corpos de uma família filtrante decrescente $(k_\alpha)$ de
+subcorpos de $K_0$ que contêm $K_0^p$, tais que
+$[K_0:k_\alpha]<+\infty$ para todo $\alpha$ e que
+$\bigcap_\alpha k_\alpha=K_0^p$.
+\end{remark}
+
+\begin{corollary}[22.7.5]
+\label{0.22.7.5-fr}
+Sob as hipóteses gerais de \textup{(\EGALink{0.22.7.3}{22.7.3})}, o conjunto dos ideais primos
+$\mathfrak n\in\operatorname{Spec}(B)$ tais que $B_{\mathfrak n}$ seja uma
+$k$-álgebra formalmente suave (para a topologia $\mathfrak n$-pré-ádica)
+é aberto em $\operatorname{Spec}(B)$.
+\end{corollary}
+
+\begin{proof}
+Com as notações de (\EGALink{0.22.7.3}{22.7.3}), basta ver que, se $B_{\mathfrak p}$
+é formalmente suave sobre $k$, o mesmo ocorre com $B_{\mathfrak p'}$, para
+todo $\mathfrak p'\in V(\mathfrak q)$ suficientemente próximo de $\mathfrak p$ em
+$\operatorname{Spec}(A)$. Ora, se as $k$-derivações $D_i$ e os elementos
+$f_i$ de $\mathfrak q$ verificam o critério \emph{b)} de (\EGALink{0.22.7.3}{22.7.3}), tem-se também
+$f=\det(D_if_j)\notin\mathfrak p'$ para $\mathfrak p'\in D(f)$~; por outro
+lado, existe um $g\notin\mathfrak p$ tal que as imagens dos $f_i$ em
+$\mathfrak qA_{\mathfrak p'}$ geram $\mathfrak qA_{\mathfrak p'}$ para
+$\mathfrak p'\in D(g)$ (Bourbaki, \emph{Alg. comm.}, cap.~II, §~5,
+n\textsuperscript{o}~1, prop.~2), o que conclui a prova do corolário.
+\end{proof}
+
+\begin{corollary}[22.7.6]
+\label{0.22.7.6-fr}
+\textnormal{(Nagata).} Seja $B$ um anel local noetheriano completo que contém
+um corpo. Então o conjunto dos $\mathfrak n\in\operatorname{Spec}(B)$ tais
+que $B_{\mathfrak n}$ seja regular é aberto em $\operatorname{Spec}(B)$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, $B$ é uma álgebra sobre um corpo \emph{primo} $k$, logo (\EGALink{0.19.8.8}{19.8.8}, (i))
+da forma $A/\mathfrak q$, onde
+$A=K_0[[T_1,\ldots,T_n]]$ é um anel de séries formais e $K_0$ uma
+extensão de $k$~; por outro lado, dizer que $B_{\mathfrak n}$ é regular
+equivale a dizer que é uma $k$-álgebra formalmente suave para a topologia
+$\mathfrak n$-pré-ádica (\EGALink{0.19.6.4}{19.6.4}). Todas as condições de aplicação de
+(\EGALink{0.22.7.5}{22.7.5}) são, portanto, satisfeitas.
+\end{proof}
+
+\begin{remarks}[22.7.7]
+\label{0.22.7.7-fr}
+\begin{enumerate}
+  \item[(i)] Veremos mais adiante, com Nagata, utilizando (\EGALink{0.22.7.6}{22.7.6}), que
+  se pode estender a conclusão de (\EGALink{0.22.7.6}{22.7.6}) ao caso de um anel local
+  noetheriano completo qualquer (\textbf{IV}, \EGALink{IV.6.12.7}{6.12.7}).
+
+  \item[(ii)] A conclusão do teorema (\EGALink{0.22.7.3}{22.7.3}) já não é necessariamente
+  exata quando não se supõe mais que $[k:k^p]$ seja \emph{finito}. Tomemos, por
+  exemplo, $k=\mathbf F_p(X_n)_{n\geqslant0}$,
+  $A=k[[T,U]]$, $\mathfrak q$ igual ao ideal principal $Af$, onde $f=U^p\setmin\sum_{n=0}^{\infty}X_nT^{np}$~;
+  $A$ é um anel fatorial no qual $f$ é um elemento extremal, pois ele
+  é extremal no anel de polinômios $k((T))[U]$, logo também no
+  anel de séries formais $k((T))[[U]]$ (Bourbaki,
+  \emph{Alg. comm.}, cap.~VII, §~3), e \emph{a fortiori} em $A$.
+  Tomemos $\mathfrak p=\mathfrak q$, de modo que $B_{\mathfrak p}$ é o
+  corpo denotado por $E$ em (\EGALink{0.21.9.7}{21.9.7}), que é separável sobre $k$
+  (\emph{loc. cit.}), logo uma $k$-álgebra formalmente suave. Mas tem-se aqui,
+  com as notações de (\EGALink{0.22.7.3}{22.7.3}), $k=K_0=K$, e as $k$-derivações de $A$
+  em si mesmo são as combinações lineares de $\partial/\partial T$ e
+  $\partial/\partial U$~; como se tem
+  $\partial f/\partial T=\partial f/\partial U=0$, os critérios \emph{b)} e \emph{b')} de
+  (\EGALink{0.22.7.3}{22.7.3}) não são verificados.
+\end{enumerate}
+\end{remarks}
+

@@ -1,0 +1,505 @@
+\section{Complementos sobre os módulos planos}
+\label{section:0.10-fr}
+
+Para as demonstrações das propriedades enunciadas sem demonstração nos
+n\textsuperscript{os} (\hyperref[subsection:0.10.1-fr]{10.1}) e
+(\hyperref[subsection:0.10.2-fr]{10.2}), remetemos o leitor a Bourbaki,
+\emph{Alg. comm.}, cap. II e III.
+
+\subsection{Relações entre módulos planos e módulos livres}
+\label{subsection:0.10.1-fr}
+
+\begin{env}[10.1.1]
+\label{0.10.1.1-fr}
+Sejam $A$ um anel, $\mathfrak{J}$ um ideal de $A$, $M$ um $A$-módulo~; para
+todo inteiro $p\geq0$, tem-se um homomorfismo canônico de
+$(A/\mathfrak{J})$-módulos
+\[
+\label{0.10.1.1.1-fr}
+  \varphi_p:(M/\mathfrak{J}M)\otimes_{A/\mathfrak{J}}
+  (\mathfrak{J}^p/\mathfrak{J}^{p+1})
+  \longrightarrow \mathfrak{J}^pM/\mathfrak{J}^{p+1}M
+  \tag{10.1.1.1}
+\]
+que é evidentemente \emph{sobrejetivo}. Denotamos por
+$\operatorname{gr}(A)=\bigoplus_{p\geq0}\mathfrak{J}^p/\mathfrak{J}^{p+1}$ o anel graduado
+associado a $A$ filtrado pelos $\mathfrak{J}^p$, por
+$\operatorname{gr}(M)=\bigoplus_{p\geq0}\mathfrak{J}^pM/\mathfrak{J}^{p+1}M$ o
+$\operatorname{gr}(A)$-módulo graduado associado a $M$ filtrado pelos $\mathfrak{J}^pM$~; tem-se,
+portanto, $\operatorname{gr}_p(A)=\mathfrak{J}^p/\mathfrak{J}^{p+1}$,
+$\operatorname{gr}_p(M)=\mathfrak{J}^pM/\mathfrak{J}^{p+1}M$~; os $\varphi_p$ definem
+um homomorfismo \emph{sobrejetivo} de $\operatorname{gr}(A)$-módulos graduados
+\[
+\label{0.10.1.1.2-fr}
+  \varphi:\operatorname{gr}_{\mathbf{0}}(M)\otimes_{\operatorname{gr}_0(A\boldsymbol{)}}
+  \operatorname{gr}(A)\longrightarrow\operatorname{gr}(M).
+  \tag{10.1.1.2}
+\]
+\end{env}
+
+\oldpage[0\textsubscript{III}]{18}
+\begin{env}[10.1.2]
+\label{0.10.1.2-fr}
+Suponhamos satisfeita \emph{uma} das hipóteses seguintes~:
+\begin{enumerate}
+  \item[(i)] $\mathfrak{J}$ é nilpotente~;
+  \item[(ii)] $A$ é noetheriano, $\mathfrak{J}$ está contido no radical de
+    $A$, e $M$ é de tipo finito.
+\end{enumerate}
+Então as propriedades seguintes são equivalentes~:
+\begin{enumerate}
+  \item[$a)$] $M$ é um $A$-módulo livre.
+  \item[$b)$] $M/\mathfrak{J}M=M\otimes_A(A/\mathfrak{J})$ é um
+    $(A/\mathfrak{J})$-módulo livre, e
+    $\operatorname{Tor}_1^A(M,A/\mathfrak{J})=0$.
+  \item[$c)$] $M/\mathfrak{J}M$ é um $(A/\mathfrak{J})$-módulo livre e
+    o homomorfismo canônico (\hyperref[0.10.1.1.2-fr]{10.1.1.2}) é
+    injetivo (logo bijetivo).
+\end{enumerate}
+\end{env}
+
+\begin{env}[10.1.3]
+\label{0.10.1.3-fr}
+Suponhamos que $A/\mathfrak{J}$ seja um \emph{corpo} (ou seja, que
+$\mathfrak{J}$ seja maximal), e que uma das hipóteses (i), (ii) de
+(\hyperref[0.10.1.2-fr]{10.1.2}) seja satisfeita. Então as propriedades seguintes
+são equivalentes~:
+\begin{enumerate}
+  \item[$a)$] $M$ é um $A$-módulo livre.
+  \item[$b)$] $M$ é um $A$-módulo projetivo.
+  \item[$c)$] $M$ é um $A$-módulo plano.
+  \item[$d)$] $\operatorname{Tor}_1^A(M,A/\mathfrak{J})=0$.
+  \item[$e)$] O homomorfismo canônico
+    (\hyperref[0.10.1.1.2-fr]{10.1.1.2}) é bijetivo.
+\end{enumerate}
+Esse resultado se aplica, em particular, nos dois casos seguintes~:
+\begin{enumerate}
+  \item[(i)] $M$ é um módulo \emph{qualquer} sobre um anel local $A$ cujo
+    ideal maximal $\mathfrak{J}$ é \emph{nilpotente} (por exemplo, um anel
+    local artiniano).
+  \item[(ii)] $M$ é um módulo \emph{de tipo finito} sobre um anel \emph{local
+    noetheriano}.
+\end{enumerate}
+\end{env}
+
+\subsection{Critérios locais de planicidade}
+\label{subsection:0.10.2-fr}
+
+\begin{env}[10.2.1]
+\label{0.10.2.1-fr}
+Sendo as hipóteses e notações as de
+(\hyperref[0.10.1.1-fr]{10.1.1}), consideremos as condições seguintes~:
+\begin{enumerate}
+  \item[$a)$] $M$ é um $A$-módulo plano.
+  \item[$b)$] $M/\mathfrak{J}M$ é um $(A/\mathfrak{J})$-módulo plano e
+    $\operatorname{Tor}_1^A(M,A/\mathfrak{J})=0$.
+  \item[$c)$] $M/\mathfrak{J}M$ é um $(A/\mathfrak{J})$-módulo plano e
+    o homomorfismo canônico (\hyperref[0.10.1.1.2-fr]{10.1.1.2}) é
+    bijetivo.
+  \item[$d)$] Para todo $n\geq1$, $M/\mathfrak{J}^nM$ é um
+    $(A/\mathfrak{J}^n)$-módulo plano.
+\end{enumerate}
+Têm-se então as implicações
+\[
+  a\Rightarrow b\Rightarrow c\Rightarrow d
+\]
+e, se $\mathfrak{J}$ é \emph{nilpotente}, as quatro condições $a)$, $b)$,
+$c)$, $d)$ são \emph{equivalentes}. O mesmo ocorre se $A$ é noetheriano
+e, além disso, se $M$ é \emph{idealmente separado}, isto é, se, para todo
+ideal $\mathfrak{a}$ de $A$, o $A$-módulo $\mathfrak{a}\otimes_A M$ é
+\emph{separado} para a topologia $\mathfrak{J}$-pré-ádica.
+\end{env}
+
+\begin{env}[10.2.2]
+\label{0.10.2.2-fr}
+Sejam $A$ um anel noetheriano, $B$ uma $A$-álgebra comutativa noetheriana,
+$\mathfrak{J}$ um ideal de $A$ tal que $\mathfrak{J}B$ esteja contido no
+radical de $B$, $M$ um $B$-\emph{módulo} de tipo finito. Então, quando $M$ é
+considerado como $A$-\emph{módulo}, as condições $a)$, $b)$, $c)$, $d)$ de
+(\hyperref[0.10.2.1-fr]{10.2.1}) são \emph{equivalentes}.
+
+\oldpage[0\textsubscript{III}]{19}
+Esse resultado se aplica sobretudo quando $A$ e $B$ são anéis
+\emph{locais} noetherianos, sendo o homomorfismo $A\to B$ um homomorfismo
+\emph{local}. Mais particularmente, se $\mathfrak{J}$ é então o ideal
+\emph{maximal} de $A$, pode-se, nas condições $b)$ e $c)$, suprimir
+a hipótese de que $M/\mathfrak{J}M$ seja plano, que é automaticamente satisfeita,
+e a condição $d)$ significa que os módulos $M/\mathfrak{J}^nM$ são
+\emph{livres} sobre os $A/\mathfrak{J}^n$.
+\end{env}
+
+\begin{env}[10.2.3]
+\label{0.10.2.3-fr}
+Sendo as hipóteses sobre $A$, $B$, $\mathfrak{J}$, $M$ as formuladas no
+início de (\hyperref[0.10.2.2-fr]{10.2.2}), sejam $\widehat A$ o completamento
+separado de $A$ para a topologia $\mathfrak{J}$-pré-ádica, $\widehat M$ o
+completamento separado de $M$ para a topologia $\mathfrak{J}B$-pré-ádica. Então,
+para que $M$ seja um $A$-módulo plano, é necessário e suficiente que $\widehat M$
+seja um $\widehat A$-módulo plano.
+\end{env}
+
+\begin{env}[10.2.4]
+\label{0.10.2.4-fr}
+Sejam $\rho:A\to B$ um homomorfismo local de anéis locais noetherianos, $k$
+o corpo residual de $A$, $M$, $N$ dois $B$-módulos de tipo finito, $N$
+sendo suposto $A$-\emph{plano}. Seja $u:M\to N$ um $B$-homomorfismo. Então as
+condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[a)] $u$ é injetivo e $\operatorname{Coker}(u)$ é um $A$-módulo plano.
+  \item[b)] $u\otimes1:M\otimes_A k\to N\otimes_A k$ é injetivo.
+\end{enumerate}
+\end{env}
+
+\begin{env}[10.2.5]
+\label{0.10.2.5-fr}
+Sejam $\rho:A\to B$, $\sigma:B\to C$ homomorfismos locais de anéis
+locais noetherianos, $k$ o corpo residual de $A$, $M$ um $C$-módulo de tipo
+finito. Supõe-se que $B$ seja um $A$-módulo \emph{plano} Então as condições
+seguintes são equivalentes~:
+\begin{enumerate}
+  \item[$a)$] $M$ é um $B$-módulo plano.
+  \item[$b)$] $M$ é um $A$-módulo plano, e $M\otimes_A k$ é um
+    $(B\otimes_A k)$-módulo plano.
+\end{enumerate}
+\end{env}
+
+\begin{proposition}[10.2.6]
+\label{0.10.2.6-fr}
+Sejam $A$, $B$ dois anéis locais noetherianos, $\rho:A\to B$ um
+homomorfismo local, $\mathfrak{J}$ um ideal de $B$ contido no ideal
+maximal, $M$ um $B$-módulo de tipo finito. Suponhamos que, para todo $n\geq0$,
+$M_n=M/\mathfrak{J}^{n+1}M$ seja um $A$-módulo plano. Então $M$ é um
+$A$-módulo plano.
+\end{proposition}
+
+É necessário provar que, para todo homomorfismo injetivo $u:N'\to N$ de
+$A$-módulos de tipo finito, $v=1\otimes u:M\otimes_A N'\to M\otimes_A N$ é
+injetivo. Ora, $M\otimes_A N'$ e $M\otimes_A N$ são $B$-módulos de tipo
+finito, logo separados para a topologia $\mathfrak{J}$-pré-ádica
+(\hyperref[0.7.3.5-fr]{$\mathbf{0}_{\mathrm I}$, 7.3.5})~; basta, portanto, provar que
+o homomorfismo
+$\widehat v:(M\otimes_A N'){\,\widehat{\,}\,}\to(M\otimes_A N){\,\widehat{\,}\,}$ dos
+completamentos separados é injetivo. Ora, tem-se $\widehat v=\varprojlim v_n$, onde
+$v_n$ é o homomorfismo $1\otimes u:M_n\otimes_A N'\to M_n\otimes_A N$~;
+como, por hipótese, $M_n$ é $A$-plano, $v_n$ é injetivo para todo $n$, logo
+o mesmo ocorre com $v$, sendo o funtor $\varprojlim$ exato à esquerda.
+
+\begin{corollary}[10.2.7]
+\label{0.10.2.7-fr}
+Sejam $A$ um anel noetheriano, $B$ um anel local noetheriano,
+$\rho:A\to B$ um homomorfismo, $f$ um elemento do ideal maximal de $B$, $M$
+um $B$-módulo de tipo finito. Suponhamos que a homotetia
+$f_M:x\to fx$ de $M$ seja injetiva e que $M/fM$ seja um $A$-módulo
+plano. Então $M$ é um $A$-módulo plano.
+\end{corollary}
+
+Ponhamos $M_i:f^iM$ para $i\geq0$~; como $f_M$ é injetiva,
+$M_i/M_{i+1}$ é isomorfo a $M/fM$, logo $A$-plano para todo $i\geq0$~; da
+sequência exata
+\[
+  0\longrightarrow M_i/M_{i+1}\longrightarrow M/M_{i+1}
+  \longrightarrow M/M_i\longrightarrow0
+\]
+deduz-se, por indução sobre $i$, que $M/M_i$ é $A$-\emph{plano} para todo
+$i\geq0$ (\hyperref[0.6.1.2-fr]{$\mathbf{0}_{\mathrm I}$, 6.1.2})~; pode-se, portanto,
+aplicar (\hyperref[0.10.2.6-fr]{10.2.6}). Pode-se também raciocinar diretamente
+como segue~: para todo $A$-módulo $N$ de tipo finito, $M\otimes_A N$ é um
+$B$-módulo de tipo finito~; como $f$ pertence ao radical $\mathfrak n$ de
+$B$, a topologia $(f)$-ádica sobre $M\otimes_A N$ é mais fina que a
+\oldpage[0\textsubscript{III}]{20}
+topologia $\mathfrak u$-ádica, e sabe-se que esta última é \emph{separada}
+(\hyperref[0.7.3.5-fr]{$\mathbf{0}_{\mathrm I}$, 7.3.5}). Aliás, como $M/M_i$ é
+$A$-plano, tem-se
+\[
+  f^i(M\otimes_A N)=\operatorname{Im}(M_i\otimes_A N\to M\otimes_A N)
+  =\operatorname{Ker}(M\otimes_A N\to(M/M_i)\otimes_A N)
+\]
+(\hyperref[0.6.1.2-fr]{$\mathbf{0}_{\mathrm I}$, 6.1.2}). Sejam então $N$ um
+$A$-módulo de tipo finito, $N'$ um submódulo de $N$, $j:N'\to N$ a injeção
+canônica~; no diagrama comutativo
+\[
+\xymatrix{
+  M\otimes_A N'\ar[r]\ar[d]_{1_M\otimes j} &
+  (M/M_i)\otimes_A N'\ar[d]^{1_{M/M_i}\otimes j}\\
+  M\otimes_A N\ar[r] & (M/M_i)\otimes_A N
+}
+\]
+$1_{M/M_i}\otimes j$ é injetivo, pois $M/M_i$ é $A$-plano~; conclui-se
+daí que
+\[
+  \operatorname{Ker}(M\otimes_A N'\to M\otimes_A N)
+  \subset\operatorname{Ker}(M\otimes_A N'\to(M/M_i)\otimes_A N')
+\]
+qualquer que seja $i$~; como a interseção dos segundos membros se reduz a
+$0$, como se viu acima, o mesmo ocorre com o primeiro membro, e, por
+conseguinte, $M$ é $A$-plano.
+
+\begin{proposition}[10.2.8]
+\label{0.10.2.8-fr}
+Sejam $A$ um anel noetheriano reduzido, $M$ um $A$-módulo de tipo finito.
+Supõe-se que, para toda $A$-álgebra $B$ que é um anel de valoração
+discreta, $M\otimes_A B$ seja um $B$-módulo plano (logo livre
+\textup{(\hyperref[0.10.1.3-fr]{10.1.3}))}. Então $M$ é um $A$-módulo plano.
+\end{proposition}
+
+Sabe-se que, para que $M$ seja plano, é necessário e suficiente que, para todo ideal
+maximal $\mathfrak m$ de $A$, $M_{\mathfrak m}$ seja um
+$A_{\mathfrak m}$-módulo plano
+(\hyperref[0.6.3.3-fr]{$\mathbf{0}_{\mathrm I}$, 6.3.3})~; pode-se, portanto, restringir-se ao caso
+em que $A$ é \emph{local} (\hyperref[0.1.2.8-fr]{$\mathbf{0}_{\mathrm I}$, 1.2.8}).
+Sejam então $\mathfrak m$ o ideal maximal de $A$, $\mathfrak p_i$
+$(1\leq i\leq r)$ seus ideais primos mínimos, $k$ o corpo residual
+$A/\mathfrak m$. Sabe-se (\hyperref[II.7.1.7-fr]{\textbf{II}, 7.1.7}) que existe,
+para cada $i$, um anel de valoração discreta $B_i$ com o mesmo corpo de
+frações $K_i$ que o anel íntegro $A/\mathfrak p_i$, e que domina este
+último. Ponhamos $M_i=M\otimes_A B_i$. Por hipótese, $M_i$ é livre sobre
+$B_i$, logo tem-se, denotando por $k_i$ o corpo residual de $B_i$
+\[
+\label{0.10.2.8.1-fr}
+  \operatorname{rg}_{k_i}(M_i\otimes_{B_i}k_i)
+  =\operatorname{rg}_{K_i}(M_i\otimes_{B_i}K_i)
+  \tag{10.2.8.1}
+\]
+Mas é claro que o homomorfismo composto
+$A\to A/\mathfrak p_i\to B_i$ é local, logo $k$ é uma extensão de $k$,
+e tem-se
+$M_i\otimes_{B_i}k_i=M\otimes_A k_i=(M\otimes_A k)\otimes_k k_i$, e, por
+outro lado, $M_i\otimes_{B_i}K_i=M\otimes_A K_i$. A igualdade
+(\hyperref[0.10.2.8.1-fr]{10.2.8.1}) implica, portanto,
+\[
+  \operatorname{rg}_k(M\otimes_A k)=\operatorname{rg}_{K_i}(M\otimes_A K_i)
+  \qquad\text{para }1\leq i\leq r
+\]
+e, como $A$ é reduzido, sabe-se que essa condição implica que $M$ é um
+$A$-módulo \emph{livre} (Bourbaki, \emph{Alg. comm.}, cap. II, \S~3,
+n\textsuperscript{o}~2, prop. 7).
+
+\subsection{Existência de extensões planas de anéis locais}
+\label{subsection:0.10.3-fr}
+
+\begin{proposition}[10.3.1]
+\label{0.10.3.1-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak J$ seu ideal maximal,
+$k=A/\mathfrak J$ seu corpo residual. Seja $K$ uma extensão do corpo $k$. Existe
+um homomorfismo local de $A$ em um anel local noetheriano $B$, tal
+que $B/\mathfrak J B$ seja $k$-isomorfo a $K$, e que $B$ seja um
+$A$-módulo plano.
+\end{proposition}
+
+Demonstramos essa proposição em várias etapas.
+
+\begin{env}[10.3.1.1]
+\label{0.10.3.1.1-fr}
+Suponhamos primeiro que $K=k(T)$, onde $T$ é uma indeterminada. No anel de
+polinômios $A'=A[T]$, consideremos o ideal primo
+$\mathfrak J'=\mathfrak J A'$ formado pelos
+\oldpage[0\textsubscript{III}]{21}
+polinômios cujos coeficientes pertencem ao ideal $\mathfrak J$~; é claro
+que $A'/\mathfrak J'$ é canonicamente isomorfo a $k[T]$. Mostremos que
+o anel de frações $B=A'_{\mathfrak J'}$ responde à questão~; ele é
+evidentemente um anel local noetheriano cujo ideal maximal é
+$\mathfrak L=\mathfrak J B$. Além disso,
+$B/\mathfrak L=(A'/\mathfrak J')_{\mathfrak J'}=(k[T])_{\mathfrak J'}$
+não é outro senão o corpo de frações $K$ de $k[T]$. Finalmente, $B$ é um
+$A'$-módulo plano e $A'$ um $A$-módulo livre, logo $B$ é um $A$-módulo plano
+(\hyperref[0.6.2.1-fr]{$\mathbf{0}_{\mathrm I}$, 6.2.1}).
+\end{env}
+
+\begin{env}[10.3.1.2]
+\label{0.10.3.1.2-fr}
+Suponhamos em seguida que $K=k(t)=k[t]$, onde $t$ é algébrico sobre $k$~; seja
+$f\in k[T]$ o polinômio mínimo de $t$~; existe um polinômio mônico
+$F\in A[T]$ cuja imagem canônica em $k[T]$ seja $f$. Ponhamos ainda
+$A'=A[T]$, e seja $\mathfrak J'$ o ideal $\mathfrak J A'+(F)$ em $A'$.
+Vamos ver que o anel quociente $B=A'/(F)$ responde desta vez à
+questão. Antes de tudo, é claro que $B$ é um $A$-módulo \emph{livre},
+logo plano. O anel $A'/\mathfrak J'$ é isomorfo a
+\[
+  (A'/\mathfrak J A')/((\mathfrak J A'+(F))/\mathfrak J A')
+  =k[T]/(f)=K~;
+\]
+a imagem $\mathfrak L$ de $\mathfrak J'$ em $B$ é, portanto, maximal e tem-se
+evidentemente $\mathfrak L=\mathfrak J B$. Finalmente, $B$ é um anel semilocal,
+pois é um $A$-módulo de tipo finito (Bourbaki, \emph{Alg. comm.}, cap.
+IV, \S~2, n\textsuperscript{o}~5, cor. 3 da prop. 9), e seus ideais
+maximais estão em correspondência biunívoca com os de $B/\mathfrak J B$
+([13], vol. I, p. 259)~; o que precede prova, portanto, que $B$ é um anel
+local.
+\end{env}
+
+\begin{lemma}[10.3.1.3]
+\label{0.10.3.1.3-fr}
+Seja $(A_\lambda,f_{\mu\lambda})$ um sistema indutivo filtrante de anéis
+locais, tal que os $f_{\mu\lambda}$ sejam homomorfismos locais~; seja
+$\mathfrak m_\lambda$ o ideal maximal de $A_\lambda$, e seja
+$K_\lambda=A_\lambda/\mathfrak m_\lambda$. Então
+$A'=\varinjlim A_\lambda$ é um anel local do qual
+$\mathfrak m'=\varinjlim\mathfrak m_\lambda$ é o ideal maximal, e
+$K=\varinjlim K_\lambda$ o corpo residual. Além disso, se
+$\mathfrak m_\mu=\mathfrak m_\lambda A_\mu$ para $\lambda<\mu$, tem-se
+$\mathfrak m'=\mathfrak m_\lambda A'$ para todo $\lambda$. Se, além disso, para
+$\lambda<\mu$, $A_\mu$ é um $A_\lambda$-módulo plano, e se todos os
+$A_\lambda$ são noetherianos, então $A'$ é noetheriano e é um
+$A_\lambda$-módulo plano para todo $\lambda$.
+\end{lemma}
+
+Como $f_{\mu\lambda}(\mathfrak m_\lambda)\subset\mathfrak m_\mu$ para
+$\lambda<\mu$ por hipótese, os $\mathfrak m_\lambda$ formam um sistema
+indutivo, e seu limite $\mathfrak m'$ é evidentemente um ideal de $A'$. Além
+disso, se $x'\notin\mathfrak m'$, existe $\lambda$ tal que
+$x'=f_\lambda(x_\lambda)$ para um $x_\lambda\in A_\lambda$
+($f_\lambda:A_\lambda\to A'$ denotando o homomorfismo canônico)~; como
+$x'\notin\mathfrak m'$, tem-se necessariamente
+$x_\lambda\notin\mathfrak m_\lambda$, logo $x_\lambda$ admite um inverso
+$y_\lambda$ em $A_\lambda$, e $y'=f_\lambda(y_\lambda)$ é o inverso de
+$x'$ em $A'$, o que prova que $A'$ é um anel local de ideal maximal
+$\mathfrak m'$~; a afirmação relativa a $K$ resulta imediatamente do fato de que
+$\varinjlim$ é um funtor exato. A hipótese
+$\mathfrak m_\mu=\mathfrak m_\lambda A_\mu$ significa que a aplicação
+canônica
+$\mathfrak m_\lambda\otimes_{A_\lambda}A_\mu\to\mathfrak m_\mu$ é
+sobrejetiva~; a relação $\mathfrak m'=\mathfrak m_\lambda A'$ resulta, portanto,
+ainda da exatidão do funtor $\varinjlim$ e do fato de que ele comuta com
+o produto tensorial.
+
+Suponhamos agora que, para $\lambda<\mu$, se tenha
+$\mathfrak m_\mu=\mathfrak m_\lambda A_\mu$ e que $A_\mu$ seja um
+$A_\lambda$-módulo plano. Então $A'$ é um $A_\lambda$-módulo plano para todo
+$\lambda$, em virtude de (\hyperref[0.6.2.3-fr]{$\mathbf{0}_{\mathrm I}$, 6.2.3})~;
+como $A'$ e $A_\lambda$ são anéis locais e
+$\mathfrak m'=\mathfrak m_\lambda A'$, $A'$ é até mesmo um
+$A_\lambda$-módulo \emph{fielmente plano}
+(\hyperref[0.6.6.2-fr]{$\mathbf{0}_{\mathrm I}$, 6.6.2}). Suponhamos finalmente, além disso,
+os $A_\lambda$ \emph{noetherianos}~; as topologias
+$\mathfrak m_\lambda$-pré-ádicas são então separadas
+(\hyperref[0.7.3.5-fr]{$\mathbf{0}_{\mathrm I}$, 7.3.5})~; mostremos que disso resulta
+primeiro que, sobre $A'$, a topologia $\mathfrak m'$-ádica é \emph{separada}.
+Com efeito, se $x'\in A'$ pertence a todos os $\mathfrak m'^{n}$ $(n>0)$,
+é a imagem de um $x_\mu\in A_\mu$ para um certo índice $\mu$, e, como
+a imagem inversa em $A_\mu$ de
+$\mathfrak m'^{n}=\mathfrak m_\mu^n A'$ é $\mathfrak m_\mu^n$
+(\hyperref[0.6.6.1-fr]{$\mathbf{0}_{\mathrm I}$, 6.6.1}), $x_\mu$ pertence a todos
+os $\mathfrak m_\mu^n$, logo $x_\mu=0$ por hipótese, e, consequentemente,
+$x'=0$. Denotemos por $\widehat A'$ o completamento de $A'$ para a topologia
+$\mathfrak m'$-ádica~; o que precede mostra que se tem
+$A'\subset\widehat A'$. Vamos mostrar que $\widehat A'$ é
+\emph{noetheriano} e $A_\lambda$-\emph{plano} para todo $\lambda$~; disso
+\oldpage[0\textsubscript{III}]{22}
+resulta que $\widehat A'$ é $A'$-plano
+(\hyperref[0.6.2.3-fr]{$\mathbf{0}_{\mathrm I}$, 6.2.3}), e, como
+$\mathfrak m'\widehat A'\ne\widehat A'$, $\widehat A'$ é um $A'$-módulo
+fielmente plano (\hyperref[0.6.6.2-fr]{$\mathbf{0}_{\mathrm I}$, 6.6.2}), donde se
+conclui finalmente que $A'$ é \emph{noetheriano}
+(\hyperref[0.6.5.2-fr]{$\mathbf{0}_{\mathrm I}$, 6.5.2}), o que conclui a
+demonstração do lema.
+
+Tem-se $\widehat A'=\varprojlim_n A'/\mathfrak m'^{n}$~; em razão de
+$A'$ ser $A_\lambda$-plano, tem-se
+\[
+  \mathfrak m'^{n}/\mathfrak m'^{n+1}
+  =(\mathfrak m_\lambda^n/\mathfrak m_\lambda^{n+1})
+    \otimes_{A_\lambda}A'
+  =(\mathfrak m_\lambda^n/\mathfrak m_\lambda^{n+1})
+    \otimes_{K_\lambda}(K_\lambda\otimes_{A_\lambda}A')
+  =(\mathfrak m_\lambda^n/\mathfrak m_\lambda^{n+1})
+    \otimes_{K_\lambda}K~;
+\]
+como $\mathfrak m_\lambda^n/\mathfrak m_\lambda^{n+1}$ é um
+$K_\lambda$-espaço vetorial de dimensão finita,
+$\mathfrak m'^{n}/\mathfrak m'^{n+1}$ é um $K$-espaço vetorial de
+dimensão finita para todo $n\geq0$. Resulta, portanto, de
+(\hyperref[0.7.2.12-fr]{$\mathbf{0}_{\mathrm I}$, 7.2.12}) e
+(\hyperref[0.7.2.8-fr]{$\mathbf{0}_{\mathrm I}$, 7.2.8}) que $\widehat A'$ é
+\emph{noetheriano}. Sabe-se ainda que o ideal maximal de $\widehat A'$ é
+$\mathfrak m'\widehat A'$ e que
+$\widehat A'/\mathfrak m'^{n}\widehat A'$ é isomorfo a
+$A'/\mathfrak m'^{n}$~; como
+$A'/\mathfrak m'^{n}=(A_\lambda/\mathfrak m_\lambda^n)
+\otimes_{A_\lambda}A'$, $A'/\mathfrak m'^{n}$ é um
+$(A_\lambda/\mathfrak m_\lambda^n)$-módulo plano
+(\hyperref[0.6.2.1-fr]{$\mathbf{0}_{\mathrm I}$, 6.2.1})~; o critério
+(\hyperref[0.10.2.2-fr]{10.2.2}) é, portanto, aplicável à
+$A_\lambda$-álgebra noetheriana $\widehat A'$, e mostra que $\widehat A'$
+é $A_\lambda$-\emph{plano}. C.Q.D.
+
+\begin{env}[10.3.1.4]
+\label{0.10.3.1.4-fr}
+Abordemos agora o caso geral. Existe um ordinal $\gamma$ e, para
+todo ordinal $\lambda\leq\gamma$, um subcorpo $k_\lambda$ de $K$ que contém
+$k$, tais que~: $1^\circ$ Para todo $\lambda<\gamma$, $k_{\lambda+1}$ seja
+uma extensão de $k_\lambda$ gerada por um só elemento~; $2^\circ$ Para
+todo ordinal $\mu$ sem predecessor,
+$k_\mu=\bigcup_{\lambda<\mu}k_\lambda$~; $3^\circ$ $K=k_\gamma$. Basta, com
+efeito, considerar uma bijeção $\xi\to t_\xi$ do conjunto dos
+ordinais $\xi\leq\beta$ (para um $\beta$ conveniente) sobre $K$, definir
+$k_\lambda$ por indução transfinita (para $\lambda\leq\beta$) como a
+união dos $k_\mu$ para $\mu<\lambda$ se $\lambda$ não tem predecessor,
+e, se $\lambda=\nu+1$, como $k_\nu(t_\xi)$, onde $\xi$ é o menor
+ordinal tal que $t_\xi\notin k_\nu$~; $\gamma$ é então, por definição, o menor
+ordinal $\leq\beta$ tal que $k_\gamma=K$.
+
+Isso posto, vamos definir, por indução transfinita, uma família
+de anéis locais noetherianos $A_\lambda$ para $\lambda\leq\gamma$, e
+homomorfismos locais $f_{\mu\lambda}:A_\lambda\to A_\mu$ para
+$\lambda\leq\mu$, que satisfazem as condições seguintes~:
+\begin{enumerate}
+  \item[(i)] $(A_\lambda,f_{\mu\lambda})$ é um sistema indutivo e $A_0=A$.
+  \item[(ii)] Para todo $\lambda$, tem-se um $k$-isomorfismo
+    $A_\lambda/\mathfrak J A_\lambda\xrightarrow{\sim}k_\lambda$.
+  \item[(iii)] Para $\lambda\leq\mu$, $A_\mu$ é um $A_\lambda$-módulo plano.
+\end{enumerate}
+
+Suponhamos, portanto, os $A_\lambda$ e os $f_{\mu\lambda}$ definidos para
+$\lambda<\mu<\xi$, e suponhamos em primeiro lugar que $\xi=\zeta+1$, de modo
+que $k_\xi=k_\zeta(t)$. Se $t$ é transcendente sobre $k_\zeta$, define-se
+$A_\xi$ segundo o procedimento de (\hyperref[0.10.3.1.1-fr]{10.3.1.1}) como
+igual a $(A_\zeta[t])_{\mathfrak J A_\zeta[t]}$~;
+$f_{\zeta\xi}$ é a aplicação canônica, e, para $\lambda<\zeta$, toma-se
+$f_{\xi\lambda}=f_{\xi\zeta}\circ f_{\zeta\lambda}$~; a verificação das
+condições (i) a (iii) é então imediata, tendo em vista o que foi demonstrado em
+(\hyperref[0.10.3.1.1-fr]{10.3.1.1}). Suponhamos em seguida $t$ algébrico, e
+sejam $h$ seu polinômio mínimo em $k_\zeta[T]$, $H$ um polinômio mônico de
+$A_\zeta[T]$ cuja imagem em $k_\zeta[T]$ seja $h$~; toma-se então $A_\xi$
+igual a $A_\zeta[T]/(H)$, os $f_{\xi\lambda}$ sendo definidos como
+anteriormente~; a verificação das condições (i) a (iii) resulta então do
+que foi visto em (\hyperref[0.10.3.1.2-fr]{10.3.1.2}).
+
+Suponhamos agora que $\xi$ não tenha predecessor~; toma-se então
+para $A_\xi$ o limite indutivo do sistema indutivo de anéis locais
+$(A_\lambda,f_{\mu\lambda})$ para $\lambda<\xi$~; $f_{\xi\lambda}$ é definida
+como a aplicação canônica para $\lambda<\xi$. O fato de $A_\xi$ ser
+local noetheriano, de os $f_{\xi\lambda}$ serem homomorfismos locais,
+e as condições (i) a (iii) para $\lambda\leq\xi$
+\oldpage[0\textsubscript{III}]{23}
+resultam então da hipótese de indução e do lema
+(\hyperref[0.10.3.1.3-fr]{10.3.1.3}). Feita essa construção, é claro
+que o anel $B=A_\gamma$ satisfaz o enunciado de
+(\hyperref[0.10.3.1-fr]{10.3.1}).
+\end{env}
+
+Observe-se que, em virtude de (\hyperref[0.10.2.1-fr]{10.2.1, $c)$}), tem-se um
+isomorfismo canônico
+\[
+\label{0.10.3.1.5-fr}
+  \operatorname{gr}(A)\otimes_k K\xrightarrow{\sim}\operatorname{gr}(B).
+  \tag{10.3.1.5}
+\]
+
+Por outro lado, pode-se substituir $B$ por seu completamento $\mathfrak J B$-ádico
+$\widehat B$ sem mudar as conclusões de
+(\hyperref[0.10.3.1-fr]{10.3.1}), pois $\widehat B$ é um $B$-módulo plano
+(\hyperref[0.7.3.3-fr]{$\mathbf{0}_{\mathrm I}$, 7.3.3}), logo um $A$-módulo plano
+(\hyperref[0.6.2.1-fr]{$\mathbf{0}_{\mathrm I}$, 6.2.1}).
+
+Demonstrou-se ainda o
+
+\begin{corollary}[10.3.2]
+\label{0.10.3.2-fr}
+Se $K$ é uma extensão de grau finito, pode-se supor que $B$ seja uma
+$A$-álgebra finita.
+\end{corollary}
+
+
+%
+
+%

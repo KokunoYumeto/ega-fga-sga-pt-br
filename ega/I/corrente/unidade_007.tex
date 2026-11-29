@@ -1,0 +1,991 @@
+\section{Feixes quase-coerentes e feixes coerentes}
+\label{section:0.5-fr}
+
+\subsection{Feixes quase-coerentes}
+\label{subsection:0.5.1-fr}
+
+\begin{env}[5.1.1]
+\label{0.5.1.1-fr}
+Sejam $(X,\mathcal{O}_X)$ um espaço anelado, $\mathcal{F}$ um
+$\mathcal{O}_X$-Módulo. O dado de um homomorfismo
+$u:\mathcal{O}_X\to\mathcal{F}$ de $\mathcal{O}_X$-Módulos equivale ao
+da seção $s=u(1)\in\Gamma(X,\mathcal{F})$. Com efeito, quando $s$ é
+dada, para toda seção $t\in\Gamma(U,\mathcal{O}_X)$, tem-se necessariamente
+$u(t)=t\cdot(s|U)$; diz-se que $u$ é \emph{definido pela seção $s$}. Se
+agora $I$ é um conjunto de índices qualquer, consideremos o feixe
+soma direta $\mathcal{O}_X^{(I)}$, e, para todo $i\in I$, seja $h_i$
+a injeção canônica do $i$-ésimo fator em $\mathcal{O}_X^{(I)}$; sabe-se
+que $u\to(u\circ h_i)$ é um isomorfismo de
+$\operatorname{Hom}_{\mathcal{O}_X}(\mathcal{O}_X^{(I)},\mathcal{F})$ no
+produto
+$\bigl(\operatorname{Hom}_{\mathcal{O}_X}(\mathcal{O}_X,\mathcal{F})\bigr)^I$.
+Há, portanto, uma correspondência biunívoca canônica entre os homomorfismos
+$u:\mathcal{O}_X^{(I)}\to\mathcal{F}$ e as \emph{famílias de seções
+$(s_i)_{i\in I}$ de $\mathcal{F}$ sobre $X$}. O homomorfismo $u$
+correspondente a $(s_i)$ aplica um elemento
+$(a_i)\in(\Gamma(U,\mathcal{O}_X))^{(I)}$ em
+$\sum_{i\in I}a_i\cdot(s_i|U)$.
+
+Diz-se que $\mathcal{F}$ é \emph{gerado pela família $(s_i)$} se
+o homomorfismo $\mathcal{O}_X^{(I)}\to\mathcal{F}$ definido
+\oldpage[0\textsubscript{I}]{45}
+por essa família é \emph{sobrejetivo} (em outras palavras, se, para todo
+$x\in X$, $\mathcal{F}_x$ é um $\mathcal{O}_x$-módulo gerado pelos
+$(s_i)_x$). Diz-se que $\mathcal{F}$ é \emph{gerado por suas seções
+sobre $X$} se é gerado pela família de todas essas seções (ou
+por uma subfamília), em outras palavras, se existe um homomorfismo sobrejetivo
+$\mathcal{O}_X^{(I)}\to\mathcal{F}$ para um $I$ conveniente.
+
+Observe-se que um $\mathcal{O}_X$-Módulo $\mathcal{F}$ pode ser tal que
+exista um ponto $x_0\in X$ para o qual $\mathcal{F}|U$ não seja gerado por
+suas seções sobre $U$, \emph{qualquer que seja a vizinhança aberta $U$ de
+$x_0$}: basta tomar $X=\mathbb{R}$, como $\mathcal{O}_X$ o feixe
+simples $\mathbb{Z}$, como $\mathcal{F}$ o subfeixe algébrico de
+$\mathcal{O}_X$ tal que $\mathcal{F}_0=\{0\}$, $\mathcal{F}_x=\mathbb{Z}$ para
+$x\ne0$, e, por fim, $x_0=0$: a única seção de $\mathcal{F}|U$ sobre
+$U$ é $0$ para uma vizinhança $U$ de $0$.
+\end{env}
+
+\begin{env}[5.1.2]
+\label{0.5.1.2-fr}
+Seja $f:X\to Y$ um morfismo de espaços anelados. Se $\mathcal{F}$ é um
+$\mathcal{O}_X$-Módulo gerado por suas seções sobre $X$, então
+o homomorfismo canônico
+$f^*(f_*(\mathcal{F}))\to\mathcal{F}$ (\EGALink{0.4.4.3.3}{4.4.3.3}) é \emph{sobrejetivo}: com
+efeito, com as notações de (\EGALink{0.5.1.1}{5.1.1}), $s_i\otimes1$ é uma seção de
+$f^*(f_*(\mathcal{F}))$ sobre $X$, e sua imagem em $\mathcal{F}$ é
+$s_i$. O exemplo de (\EGALink{0.5.1.1}{5.1.1}), em que $f$ é a identidade, mostra que a recíproca
+dessa proposição é inexata em geral.
+
+\NotaEdicao{O adendo da lista~1 acrescenta: se $\mathcal G$ é um $\mathcal O_Y$-módulo gerado por suas seções sobre $Y$, então $f^*\mathcal G$ é gerado por suas seções sobre $X$. Com efeito, aplique-se $f^*$ à sobrejeção $\mathcal O_Y^{(I)}\to\mathcal G$ definida por essas seções; o funtor é exato à direita e comuta com somas diretas, e $f^*\mathcal O_Y=\mathcal O_X$. \EGALink{errata:L1:06}{Ver a entrada da lista.}}
+\end{env}
+
+\begin{env}[5.1.3]
+\label{0.5.1.3-fr}
+Diz-se que um $\mathcal{O}_X$-Módulo $\mathcal{F}$ é \emph{quase-coerente}
+se, para todo $x\in X$, há uma vizinhança aberta $U$ de $x$ tal que
+$\mathcal{F}|U$ seja isomorfo ao \emph{conúcleo} de um homomorfismo da
+forma
+$\mathcal{O}_X^{(I)}|U\to\mathcal{O}_X^{(J)}|U$, onde $I$ e $J$ são
+conjuntos de índices arbitrários. É claro que o próprio $\mathcal{O}_X$ é
+um $\mathcal{O}_X$-Módulo quase-coerente, e que toda soma direta finita de
+$\mathcal{O}_X$-Módulos quase-coerentes é um $\mathcal{O}_X$-Módulo
+quase-coerente. Diz-se que uma $\mathcal{O}_X$-\emph{Álgebra} $\mathcal{A}$ é
+\emph{quase-coerente} se o é como $\mathcal{O}_X$-Módulo.
+\end{env}
+
+\begin{env}[5.1.4]
+\label{0.5.1.4-fr}
+Seja $f:X\to Y$ um morfismo de espaços anelados. Se $\mathcal{G}$ é um
+$\mathcal{O}_Y$-Módulo quase-coerente, então $f^*(\mathcal{G})$ é um
+$\mathcal{O}_X$-Módulo quase-coerente. Com efeito, para todo $x\in X$, há
+uma vizinhança aberta $V$ de $f(x)$ em $Y$ tal que $\mathcal{G}|V$ seja o
+conúcleo de um homomorfismo
+$\mathcal{O}_Y^{(I)}|V\to\mathcal{O}_Y^{(J)}|V$. Se $U=f^{-1}(V)$, e se
+$f_U$ é a restrição de $f$ a $U$, tem-se
+$f^*(\mathcal{G})|U=f_U^*(\mathcal{G}|V)$; como $f_U^*$ é exato à direita
+e comuta com as somas diretas, $f_U^*(\mathcal{G}|V)$ é conúcleo de um
+homomorfismo
+$\mathcal{O}_X^{(I)}|U\to\mathcal{O}_X^{(J)}|U$.
+\end{env}
+
+
+%
+
+
+%
+\subsection{Feixes de tipo finito}
+\label{subsection:0.5.2-fr}
+
+\begin{env}[5.2.1]
+\label{0.5.2.1-fr}
+Diz-se que um $\mathcal{O}_X$-Módulo $\mathcal{F}$ é \emph{de tipo finito} se,
+para todo $x\in X$, existe uma vizinhança aberta $U$ de $x$ tal que
+$\mathcal{F}|U$ seja gerado por uma família \emph{finita} de seções
+sobre $U$, ou ainda seja isomorfo a um feixe quociente de um
+feixe da forma $(\mathcal{O}_X|U)^p$, onde $p$ é finito. Todo feixe
+quociente de um feixe de tipo finito é de tipo finito, assim como toda soma
+direta finita e todo produto tensorial finito de feixes de tipo finito. Um
+$\mathcal{O}_X$-Módulo de tipo finito não é necessariamente quase-coerente,
+como se pode ver para o $\mathcal{O}_X$-Módulo
+$\mathcal{O}_X/\mathcal{F}$, onde $\mathcal{F}$ é o exemplo de (\EGALink{0.5.1.1}{5.1.1}). Se
+$\mathcal{F}$ é de tipo finito, $\mathcal{F}_x$ é um
+$\mathcal{O}_x$-módulo de tipo finito para todo $x\in X$, mas o exemplo
+(\EGALink{0.5.1.1}{5.1.1}) mostra que essa condição necessária não é em geral
+suficiente.
+\end{env}
+
+\begin{env}[5.2.2]
+\label{0.5.2.2-fr}
+Seja $\mathcal{F}$ um $\mathcal{O}_X$-Módulo \emph{de tipo finito}. Se $s_i$
+$(1\leq i\leq n)$ são seções de $\mathcal{F}$ sobre uma vizinhança
+aberta $U$ de um ponto $x\in X$ e se os $(s_i)_x$ geram
+$\mathcal{F}_x$, existe uma vizinhança aberta $V\subset U$ de $x$ tal que
+os $(s_i)_y$ geram $\mathcal{F}_y$ para todo $y\in V$ (FAC, I, 2, 12,
+prop.~1). Conclui-se daí, em particular, que o suporte de $\mathcal{F}$ é
+\emph{fechado}.
+
+\oldpage[0\textsubscript{I}]{46}
+
+Do mesmo modo, se $u:\mathcal{F}\to\mathcal{G}$ é um homomorfismo tal que
+$u_x=0$, então existe uma vizinhança $U$ de $x$ tal que $u_y=0$ para todo
+$y\in U$.
+\end{env}
+
+\begin{env}[5.2.3]
+\label{0.5.2.3-fr}
+Suponhamos $X$ \emph{quase-compacto}, e sejam $\mathcal{F}$, $\mathcal{G}$ dois
+$\mathcal{O}_X$-Módulos tais que $\mathcal{G}$ seja de \emph{tipo finito},
+$u:\mathcal{F}\to\mathcal{G}$ um homomorfismo \emph{sobrejetivo}. Suponhamos,
+além disso, que $\mathcal{F}$ seja limite indutivo de um sistema indutivo
+$(\mathcal{F}_\lambda)$ de $\mathcal{O}_X$-Módulos. Então existe um índice
+$\mu$ tal que o homomorfismo $\mathcal{F}_\mu\to\mathcal{G}$ seja
+\emph{sobrejetivo}. Com efeito, para todo $x\in X$, existe um sistema finito de
+seções $s_i$ de $\mathcal{G}$ sobre uma vizinhança aberta $U(x)$ de $x$
+tal que os $(s_i)_y$ geram $\mathcal{G}_y$ para todo $y\in U(x)$; há,
+portanto, uma vizinhança aberta $V(x)\subset U(x)$ de $x$ e $n$ seções $t_i$ de
+$\mathcal{F}$ sobre $V(x)$ tais que
+$s_i|V(x)=u(t_i)$ para todo $i$; pode-se, além disso, supor que os $t_i$ sejam
+as imagens canônicas de seções de um mesmo feixe
+$\mathcal{F}_{\lambda(x)}$ sobre $V(x)$. Cubramos então $X$ com um
+número finito de vizinhanças $V(x_k)$, e seja $\mu$ um índice superior a todos
+os $\lambda(x_k)$; é claro que esse índice satisfaz o que se pede.
+
+Supondo ainda $X$ quase-compacto, seja $\mathcal{F}$ um
+$\mathcal{O}_X$-Módulo de tipo finito gerado por suas seções sobre $X$
+(\EGALink{0.5.1.1}{5.1.1}); então $\mathcal{F}$ é gerado por uma subfamília \emph{finita}
+dessas seções: com efeito, basta cobrir $X$ por um número finito de
+vizinhanças abertas $U_k$ tais que, para cada $k$, haja um número finito de
+seções $s_{ik}$ de $\mathcal{F}$ sobre $X$ cujas restrições a
+$U_k$ gerem $\mathcal{F}|U_k$; é claro que os $s_{ik}$ geram
+então $\mathcal{F}$.
+\end{env}
+
+\begin{env}[5.2.4]
+\label{0.5.2.4-fr}
+Seja $f:X\to Y$ um morfismo de espaços anelados. Se $\mathcal{G}$ é um
+$\mathcal{O}_Y$-Módulo de tipo finito, então $f^*(\mathcal{G})$ é um
+$\mathcal{O}_X$-módulo de tipo finito. Com efeito, para todo $x\in X$, há uma
+vizinhança aberta $V$ de $f(x)$ em $Y$ e um homomorfismo sobrejetivo
+$v:\mathcal{O}_Y^p|V\to\mathcal{G}|V$. Se $U=f^{-1}(V)$ e se $f_U$ é a
+restrição de $f$ a $U$, tem-se
+$f^*(\mathcal{G})|U=f_U^*(\mathcal{G}|V)$; como $f_U^*$ é exato à direita
+(\EGALink{0.4.3.1}{4.3.1}) e comuta com as somas diretas (\EGALink{0.4.3.2}{4.3.2}), $f_U^*(v)$ é um
+homomorfismo sobrejetivo
+$\mathcal{O}_X^p|U\to f^*(\mathcal{G})|U$.
+\end{env}
+
+\begin{env}[5.2.5]
+\label{0.5.2.5-fr}
+Diz-se que um $\mathcal{O}_X$-Módulo $\mathcal{F}$ \emph{admite uma apresentação
+finita} se, para todo $x\in X$, existe uma vizinhança aberta $U$ de $x$ tal
+que $\mathcal{F}|U$ seja isomorfo a um \emph{conúcleo de um
+$(\mathcal{O}_X|U)$-homomorfismo}
+$\mathcal{O}_X^p|U\to\mathcal{O}_X^q|U$, sendo $p$ e $q$ dois inteiros $>0$.
+Tal $\mathcal{O}_X$-Módulo é, portanto, de tipo finito e quase-coerente. Se
+$f:X\to Y$ é um morfismo de espaços anelados, e se $\mathcal{G}$ é um
+$\mathcal{O}_Y$-Módulo que admite uma apresentação finita,
+$f^*(\mathcal{G})$ admite uma apresentação finita, como mostra o
+raciocínio de (\EGALink{0.5.1.4}{5.1.4}).
+\end{env}
+
+\begin{env}[5.2.6]
+\label{0.5.2.6-fr}
+Seja $\mathcal{F}$ um $\mathcal{O}_X$-Módulo que admite uma apresentação finita
+(\EGALink{0.5.2.5}{5.2.5}); então, para todo $\mathcal{O}_X$-Módulo $\mathcal{H}$,
+o homomorfismo canônico funtorial
+\[
+  \bigl(\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{F},\mathcal{H})\bigr)_x
+  \longrightarrow
+  \operatorname{Hom}_{\mathcal{O}_x}(\mathcal{F}_x,\mathcal{H}_x)
+\]
+é \emph{bijetivo} (T, 4.1.1).
+\end{env}
+
+\begin{env}[5.2.7]
+\label{0.5.2.7-fr}
+Sejam $\mathcal{F}$, $\mathcal{G}$ dois $\mathcal{O}_X$-Módulos que têm uma
+apresentação finita. Se, para um $x\in X$, $\mathcal{F}_x$ e $\mathcal{G}_x$
+são dois $\mathcal{O}_x$-módulos \emph{isomorfos}, então existe uma
+vizinhança aberta $U$ de $x$ tal que $\mathcal{F}|U$ e $\mathcal{G}|U$ sejam
+\emph{isomorfos}. Com efeito, se
+$\varphi:\mathcal{F}_x\to\mathcal{G}_x$ e
+$\psi:\mathcal{G}_x\to\mathcal{F}_x$ são dois isomorfismos inversos, existe,
+por (\EGALink{0.5.2.6}{5.2.6}), uma vizinhança aberta $V$ de $x$ e uma seção $u$
+(resp. $v$) de
+$\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{F},\mathcal{G})$ (resp.
+$\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{G},\mathcal{F})$) sobre $V$
+tal
+
+\oldpage[0\textsubscript{I}]{47}
+
+que $u_x=\varphi$ (resp. $v_x=\psi$). Como $(u\circ v)_x$ e
+$(v\circ u)_x$ são os automorfismos identidade, existe uma vizinhança
+aberta $U\subset V$ de $x$ tal que $(u\circ v)|U$ e $(v\circ u)|U$ sejam os
+automorfismos identidade, de onde a proposição.
+\end{env}
+
+
+%
+
+
+%
+\subsection{Feixes coerentes}
+\label{subsection:0.5.3-fr}
+
+\begin{env}[5.3.1]
+\label{0.5.3.1-fr}
+Diz-se que um $\mathcal{O}_X$-Módulo $\mathcal{F}$ é \emph{coerente} se
+satisfaz as duas condições seguintes:
+\begin{enumerate}
+  \item[$a)$] $\mathcal{F}$ é de tipo finito.
+  \item[$b)$] Para todo aberto $U\subset X$, todo inteiro $n>0$ e todo
+    homomorfismo
+    $u:\mathcal{O}_X^n|U\to\mathcal{F}|U$, o núcleo de $u$ é de tipo finito.
+\end{enumerate}
+Observe-se que essas duas condições têm caráter \emph{local}.
+
+Para a maioria das demonstrações das propriedades dos feixes coerentes
+lembradas a seguir, cf. (FAC), I, 2.
+\end{env}
+
+\begin{env}[5.3.2]
+\label{0.5.3.2-fr}
+Todo $\mathcal{O}_X$-Módulo coerente admite uma apresentação finita (\EGALink{0.5.2.5}{5.2.5}); a
+recíproca não é necessariamente exata, pois o próprio $\mathcal{O}_X$ não é
+necessariamente um $\mathcal{O}_X$-Módulo coerente.
+
+Todo sub-$\mathcal{O}_X$-Módulo \emph{de tipo finito} de um
+$\mathcal{O}_X$-Módulo coerente é coerente; toda soma direta \emph{finita}
+de $\mathcal{O}_X$-Módulos coerentes é um $\mathcal{O}_X$-Módulo coerente.
+\end{env}
+
+\begin{env}[5.3.3]
+\label{0.5.3.3-fr}
+Se $0\to\mathcal{F}\to\mathcal{G}\to\mathcal{H}\to0$ é uma sequência exata de
+$\mathcal{O}_X$-Módulos e se dois desses $\mathcal{O}_X$-Módulos são
+coerentes, o mesmo vale para o terceiro.
+\end{env}
+
+\begin{env}[5.3.4]
+\label{0.5.3.4-fr}
+Se $\mathcal{F}$ e $\mathcal{G}$ são dois $\mathcal{O}_X$-Módulos coerentes,
+$u:\mathcal{F}\to\mathcal{G}$ um homomorfismo, $\operatorname{Im}(u)$,
+$\operatorname{Ker}(u)$ e $\operatorname{Coker}(u)$ são
+$\mathcal{O}_X$-Módulos coerentes. Em particular, se $\mathcal{F}$ e
+$\mathcal{G}$ são sub-$\mathcal{O}_X$-Módulos coerentes de um
+$\mathcal{O}_X$-Módulo coerente, $\mathcal{F}+\mathcal{G}$ e
+$\mathcal{F}\cap\mathcal{G}$ são coerentes.
+
+\NotaEdicao{A lista~1 acrescenta que, numa sequência exata $\mathcal A\to\mathcal B\to\mathcal C\to\mathcal D\to\mathcal E$, a coerência de $\mathcal A,\mathcal B,\mathcal D,\mathcal E$ implica a de $\mathcal C$. De fato, $\mathcal C$ é extensão de $\operatorname{Coker}(\mathcal A\to\mathcal B)$ por $\operatorname{Ker}(\mathcal D\to\mathcal E)$, ambos coerentes; aplica-se também (\EGALink{0.5.3.3}{5.3.3}). \EGALink{errata:L1:08}{Ver a entrada da lista.}}
+\end{env}
+
+\begin{env}[5.3.5]
+\label{0.5.3.5-fr}
+Se $\mathcal{F}$ e $\mathcal{G}$ são dois $\mathcal{O}_X$-Módulos coerentes,
+o mesmo vale para $\mathcal{F}\otimes_{\mathcal{O}_X}\mathcal{G}$ e para
+$\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{F},\mathcal{G})$.
+\end{env}
+
+\begin{env}[5.3.6]
+\label{0.5.3.6-fr}
+Sejam $\mathcal{F}$ um $\mathcal{O}_X$-Módulo coerente, $\mathcal{J}$ um
+feixe coerente de ideais de $\mathcal{O}_X$. Então o
+$\mathcal{O}_X$-Módulo $\mathcal{J}\mathcal{F}$ é coerente, como imagem
+de $\mathcal{J}\otimes_{\mathcal{O}_X}\mathcal{F}$ pelo homomorfismo
+canônico
+$\mathcal{J}\otimes_{\mathcal{O}_X}\mathcal{F}\to\mathcal{F}$
+(\EGALink{0.5.3.4}{5.3.4} e \EGALink{0.5.3.5}{5.3.5}).
+\end{env}
+
+\begin{env}[5.3.7]
+\label{0.5.3.7-fr}
+Diz-se que uma $\mathcal{O}_X$-Álgebra $\mathcal{A}$ é \emph{coerente} se
+$\mathcal{A}$ é um $\mathcal{O}_X$-Módulo coerente. Em particular,
+$\mathcal{O}_X$ é um \emph{feixe coerente de anéis} se, e somente se,
+para todo aberto $U\subset X$ e todo homomorfismo da forma
+$u:\mathcal{O}_X^p|U\to\mathcal{O}_X|U$, o núcleo de $u$ é um
+$(\mathcal{O}_X|U)$-Módulo de tipo finito.
+
+Se $\mathcal{O}_X$ é um feixe coerente de anéis, todo
+$\mathcal{O}_X$-Módulo $\mathcal{F}$ que admite uma apresentação finita (\EGALink{0.5.2.5}{5.2.5})
+é coerente, em virtude de (\EGALink{0.5.3.4}{5.3.4}).
+
+O \emph{anulador} de um $\mathcal{O}_X$-Módulo $\mathcal{F}$ é o núcleo
+$\mathcal{J}$ do homomorfismo canônico
+$\mathcal{O}_X\to\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{F},\mathcal{F})$
+que, a toda seção $s\in\Gamma(U,\mathcal{O}_X)$, faz corresponder a
+multiplicação por $s$ em
+$\operatorname{Hom}(\mathcal{F}|U,\mathcal{F}|U)$; se $\mathcal{O}_X$ é
+coerente e se $\mathcal{F}$ é um $\mathcal{O}_X$-Módulo coerente,
+$\mathcal{J}$ é coerente (\EGALink{0.5.3.4}{5.3.4} e \EGALink{0.5.3.5}{5.3.5}) e, para todo $x\in X$,
+$\mathcal{J}_x$ é o anulador de $\mathcal{F}_x$ (\EGALink{0.5.2.6}{5.2.6}).
+\end{env}
+
+\oldpage[0\textsubscript{I}]{48}
+
+\begin{env}[5.3.8]
+\label{0.5.3.8-fr}
+Suponhamos $\mathcal{O}_X$ coerente; sejam $\mathcal{F}$ um
+$\mathcal{O}_X$-Módulo coerente, $x$ um ponto de $X$, $M$ um submódulo de
+tipo finito de $\mathcal{F}_x$; existe então uma vizinhança aberta $U$ de $x$
+e um sub-$(\mathcal{O}_X|U)$-Módulo coerente $\mathcal{G}$ de
+$\mathcal{F}|U$ tal que $\mathcal{G}_x=M$ (T, 4.1, lema 1).
+
+Esse resultado, juntamente com as propriedades dos sub-$\mathcal{O}_X$-Módulos de um
+$\mathcal{O}_X$-Módulo coerente, impõe condições necessárias aos anéis
+$\mathcal{O}_x$ para que $\mathcal{O}_X$ seja coerente. Por exemplo (\EGALink{0.5.3.4}{5.3.4}),
+a interseção de dois ideais de tipo finito de $\mathcal{O}_x$ deve ainda ser
+um ideal de tipo finito.
+\end{env}
+
+\begin{env}[5.3.9]
+\label{0.5.3.9-fr}
+Suponhamos $\mathcal{O}_X$ coerente, e seja $M$ um $\mathcal{O}_x$-módulo
+que admite uma apresentação finita, portanto isomorfo a um conúcleo de um
+homomorfismo $\varphi:\mathcal{O}_x^p\to\mathcal{O}_x^q$; então existe uma
+vizinhança aberta $U$ de $x$ e um $(\mathcal{O}_X|U)$-Módulo coerente
+$\mathcal{F}$ tal que $\mathcal{F}_x$ seja isomorfo a $M$. Com efeito, em virtude
+de (\EGALink{0.5.2.6}{5.2.6}), existe uma seção $u$ de
+$\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{O}_X^p,\mathcal{O}_X^q)$ tal que $u_x=\varphi$; o conúcleo
+$\mathcal{F}$ do homomorfismo
+$u:\mathcal{O}_X^p|U\to\mathcal{O}_X^q|U$ satisfaz o que se pede (\EGALink{0.5.3.4}{5.3.4}).
+
+\NotaEdicao{A lista~2A manda explicitar que a seção $u$ do feixe de homomorfismos é tomada sobre uma vizinhança aberta $U$ de $x$. É nesse aberto, eventualmente reduzido, que se forma o conúcleo do homomorfismo $\mathcal O_X^p|U\to\mathcal O_X^q|U$. \EGALink{errata:L2A:06}{Ver a entrada da lista.}}
+\end{env}
+
+\begin{env}[5.3.10]
+\label{0.5.3.10-fr}
+Suponhamos $\mathcal{O}_X$ coerente, e seja $\mathcal{J}$ um feixe coerente
+de ideais em $\mathcal{O}_X$. Para que um
+$(\mathcal{O}_X/\mathcal{J})$-Módulo $\mathcal{F}$ seja coerente, é necessário e
+suficiente que seja coerente como $\mathcal{O}_X$-Módulo. Em particular,
+$\mathcal{O}_X/\mathcal{J}$ é um feixe coerente de anéis.
+\end{env}
+
+\begin{env}[5.3.11]
+\label{0.5.3.11-fr}
+Seja $f:X\to Y$ um morfismo de espaços anelados, e suponhamos
+$\mathcal{O}_X$ coerente; então, para todo $\mathcal{O}_Y$-Módulo coerente
+$\mathcal{G}$, $f^*(\mathcal{G})$ é um $\mathcal{O}_X$-Módulo coerente. Com
+efeito, com as notações de (\EGALink{0.5.2.4}{5.2.4}), pode-se supor que $\mathcal{G}|V$ seja
+conúcleo de um homomorfismo
+$v:\mathcal{O}_Y^q|V\to\mathcal{O}_Y^p|V$; como $f_U^*$ é exato à direita,
+$f^*(\mathcal{G})|U=f_U^*(\mathcal{G}|V)$ é conúcleo do homomorfismo
+$f_U^*(v):\mathcal{O}_X^q|U\to\mathcal{O}_X^p|U$, de onde nossa afirmação.
+\end{env}
+
+\begin{env}[5.3.12]
+\label{0.5.3.12-fr}
+Sejam $Y$ uma parte fechada de $X$, $j:Y\to X$ a injeção canônica,
+$\mathcal{O}_Y$ um feixe de anéis sobre $Y$, e ponhamos
+$\mathcal{O}_X=j_*(\mathcal{O}_Y)$. Para que um $\mathcal{O}_Y$-Módulo
+$\mathcal{G}$ seja de tipo finito (resp. quase-coerente, coerente), é necessário e
+suficiente que $j_*(\mathcal{G})$ seja um $\mathcal{O}_X$-Módulo de tipo finito
+(resp. quase-coerente, coerente).
+\end{env}
+
+
+%
+
+
+%
+\subsection{Feixes localmente livres}
+\label{subsection:0.5.4-fr}
+
+\begin{env}[5.4.1]
+\label{0.5.4.1-fr}
+Seja $X$ um espaço anelado. Diz-se que um $\mathcal{O}_X$-Módulo $\mathcal{F}$
+é \emph{localmente livre} se, para todo $x\in X$, existe uma vizinhança
+aberta $U$ de $x$ tal que $\mathcal{F}|U$ seja isomorfo a um
+$(\mathcal{O}_X|U)$-Módulo da forma $\mathcal{O}_X^{(I)}|U$, onde $I$ pode
+depender de $U$. Se, para todo $U$, $I$ é finito, diz-se que $\mathcal{F}$ é
+\emph{de posto finito}; se, para todo $U$, $I$ tem o mesmo número finito de elementos
+$n$, diz-se que $\mathcal{F}$ é \emph{de posto $n$}. Um
+$\mathcal{O}_X$-Módulo localmente livre de posto 1 é ainda chamado de
+\emph{invertível} (cf. (\EGALink{0.5.4.3}{5.4.3})). Se $\mathcal{F}$ é um
+$\mathcal{O}_X$-Módulo localmente livre de posto finito, para todo $x\in X$,
+$\mathcal{F}_x$ é um $\mathcal{O}_x$-módulo livre de posto finito $n(x)$, e
+existe uma vizinhança $U$ de $x$ tal que $\mathcal{F}|U$ seja de posto $n(x)$;
+se $X$ é conexo, $n(x)$ é, portanto, \emph{constante}.
+
+É claro que todo feixe localmente livre é quase-coerente, e, se
+$\mathcal{O}_X$ é um feixe coerente de anéis, todo
+$\mathcal{O}_X$-Módulo localmente livre de posto finito é coerente.
+
+Se $\mathcal{L}$ é localmente livre,
+$\mathcal{L}\otimes_{\mathcal{O}_X}\mathcal{F}$ é um funtor \emph{exato}
+em $\mathcal{F}$ na categoria dos $\mathcal{O}_X$-Módulos.
+
+Teremos sobretudo de considerar $\mathcal{O}_X$-Módulos localmente livres
+de posto finito,
+
+\oldpage[0\textsubscript{I}]{49}
+
+e, quando falarmos de feixes localmente livres sem outra especificação,
+ficará subentendido que são de \emph{posto finito}.
+
+\NotaEdicao{A lista~1 acrescenta: se $\mathcal O_X$ e $\mathcal F$ são coerentes e $\mathcal F_x\simeq\mathcal O_x^n$, há uma vizinhança aberta $U$ de $x$ em que $\mathcal F|U$ é localmente livre de posto $n$. Aplica-se (\EGALink{0.5.2.7}{5.2.7}) a esse isomorfismo de talos e aos dois feixes coerentes $\mathcal F$ e $\mathcal O_X^n$. \EGALink{errata:L1:09}{Ver a entrada da lista.}}
+\end{env}
+
+\begin{env}[5.4.2]
+\label{0.5.4.2-fr}
+Se $\mathcal{L}$, $\mathcal{F}$ são dois $\mathcal{O}_X$-Módulos, tem-se um
+homomorfismo canônico funtorial
+\[
+  \check{\mathcal{L}}\otimes_{\mathcal{O}_X}\mathcal{F}
+  =\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{L},\mathcal{O}_X)
+   \otimes_{\mathcal{O}_X}\mathcal{F}
+  \longrightarrow
+  \mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{L},\mathcal{F})
+  \tag{5.4.2.1}\label{0.5.4.2.1-fr}
+\]
+definido da seguinte maneira: para todo aberto $U$, a todo par $(u,t)$, onde
+\[
+  u\in\Gamma\bigl(U,
+    \mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{L},\mathcal{O}_X)\bigr)
+  =\operatorname{Hom}(\mathcal{L}|U,\mathcal{O}_X|U)
+  \quad\text{e}\quad
+  t\in\Gamma(U,\mathcal{F}),
+\]
+faz-se corresponder o elemento de
+$\operatorname{Hom}(\mathcal{L}|U,\mathcal{F}|U)$ que, para todo $x\in U$,
+faz corresponder a $s_x\in\mathcal{L}_x$ o elemento $u_x(s_x)t_x$ de
+$\mathcal{F}_x$. Se $\mathcal{L}$ é \emph{localmente livre de posto finito},
+esse homomorfismo é \emph{bijetivo}; sendo a propriedade local, pode-se, com
+efeito, limitar-se ao caso em que $\mathcal{L}=\mathcal{O}_X^n$; como, para todo
+$\mathcal{O}_X$-Módulo $\mathcal{G}$,
+$\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{O}_X^n,\mathcal{G})$ é
+canonicamente isomorfo a $\mathcal{G}^n$, fica-se reduzido ao caso
+$\mathcal{L}=\mathcal{O}_X$, que é imediato.
+\end{env}
+
+\begin{env}[5.4.3]
+\EGAReaderTarget{canon-ref.0.5.4.3-fr}{0.5.4.3-fr}
+Se $\mathcal{L}$ é invertível, o mesmo vale para seu dual
+$\check{\mathcal{L}}=
+\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{L},\mathcal{O}_X)$, pois se reduz
+imediatamente (sendo a questão local) ao caso $\mathcal{L}=\mathcal{O}_X$. Além
+disso, tem-se um isomorfismo canônico
+\[
+  \mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{L},\mathcal{O}_X)
+  \otimes_{\mathcal{O}_X}\mathcal{L}
+  \xrightarrow{\sim}
+  \mathcal{O}_X
+  \tag{5.4.3.1}\label{0.5.4.3.1-fr}
+\]
+com efeito, por (\EGALink{0.5.4.2}{5.4.2}), basta definir um isomorfismo canônico
+$\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{L},\mathcal{L})
+\xrightarrow{\sim}\mathcal{O}_X$. Ora, para \emph{todo}
+$\mathcal{O}_X$-Módulo $\mathcal{F}$, tem-se um homomorfismo canônico
+$\mathcal{O}_X\longrightarrow
+\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{F},\mathcal{F})$ (\EGALink{0.5.3.7}{5.3.7}). Resta
+provar que, se $\mathcal{F}=\mathcal{L}$ é invertível, esse homomorfismo
+é bijetivo e, como a questão é local, fica-se reduzido ao caso
+$\mathcal{L}=\mathcal{O}_X$, que é imediato.
+
+Em razão do que precede, põe-se
+$\mathcal{L}^{-1}=
+\mathcal{H}\!om_{\mathcal{O}_X}(\mathcal{L},\mathcal{O}_X)$, e diz-se que
+$\mathcal{L}^{-1}$ é o \emph{inverso} de $\mathcal{L}$. A terminologia
+\og feixe invertível\fg{} pode ser justificada da seguinte maneira quando $X$ se
+reduz a um ponto e $\mathcal{O}_X$ é um anel \emph{local} $A$ de ideal
+maximal $\mathfrak m$; se $M$ e $M'$ são dois $A$-módulos (sendo $M$ de
+tipo finito) tais que $M\otimes_A M'$ seja isomorfo a $A$, como
+$(A/\mathfrak m)\otimes_A(M\otimes_A M')$ se identifica a
+$(M/\mathfrak mM)\otimes_{A/\mathfrak m}(M'/\mathfrak mM')$, esse último
+produto tensorial de espaços vetoriais sobre o corpo $A/\mathfrak m$ é
+isomorfo a $A/\mathfrak m$, o que exige que $M/\mathfrak mM$ e
+$M'/\mathfrak mM'$ tenham dimensão 1. Para todo elemento $z\in M$
+que não pertence a $\mathfrak mM$, tem-se, portanto, $M=Az+\mathfrak mM$, o que
+implica $M=Az$ pelo lema de Nakayama, sendo $M$ de tipo finito.
+Além disso, como o anulador de $z$ anula $M\otimes_A M'$, isomorfo a
+$A$, esse anulador é $\{0\}$, e $M$ é, por conseguinte, \emph{isomorfo a $A$}.
+No caso geral, isso mostra que, se $\mathcal{L}$ é um
+$\mathcal{O}_X$-Módulo de tipo finito, tal que exista um
+$\mathcal{O}_X$-Módulo $\mathcal{F}$ para o qual
+$\mathcal{L}\otimes_{\mathcal{O}_X}\mathcal{F}$ seja isomorfo a
+$\mathcal{O}_X$, e se, além disso, os anéis $\mathcal{O}_x$ são anéis
+locais, então $\mathcal{L}_x$ é um $\mathcal{O}_x$-módulo isomorfo a
+$\mathcal{O}_x$ para todo $x\in X$. Se $\mathcal{O}_X$ e $\mathcal{L}$ são
+supostos \emph{coerentes}, conclui-se, portanto, que $\mathcal{L}$ é invertível
+em virtude de (\EGALink{0.5.2.7}{5.2.7}).
+
+\NotaEdicao{O adendo $\mathrm{Err}_{\mathrm{III}},2$ elimina as hipóteses finais de coerência: em um espaço localmente anelado, se $\mathcal L$ é de tipo finito e $\mathcal L\otimes\mathcal F\simeq\mathcal O_X$, então $\mathcal L$ é invertível e $\mathcal F\simeq\mathcal L^{-1}$. Para a prova local, dentre geradores $s_i$ perto de $x$, escolha-se $s$ com $s_x\notin\mathfrak m_x\mathcal L_x$, de modo que $s_x$ gere $\mathcal L_x\simeq\mathcal O_x$. A condição $s_x\ne0$, usada na leitura fornecida da lista, sozinha é insuficiente: em $k[t]_{(t)}$, o elemento $t$ é não nulo e não gera o módulo livre de posto um. Reduzindo a vizinhança, todos os $s_i$ são múltiplos de $s$; a aplicação $\mathcal O_X\to\mathcal L$ é então sobrejetiva e, como cada talo de $\mathcal L$ é livre de posto um, injetiva. \EGALink{errata:L2B:02}{Ver a entrada da lista.}}
+\end{env}
+
+\begin{env}[5.4.4]
+\label{0.5.4.4-fr}
+Se $\mathcal{L}$ e $\mathcal{L}'$ são dois $\mathcal{O}_X$-Módulos
+invertíveis, o mesmo vale para
+$\mathcal{L}\otimes_{\mathcal{O}_X}\mathcal{L}'$, pois, sendo a questão
+local, pode-se supor que $\mathcal{L}=\mathcal{O}_X$, e o resultado é
+então trivial. Para todo inteiro $n\geq1$, denota-se por
+$\mathcal{L}^{\otimes n}$ o produto tensorial de $n$ feixes
+
+\oldpage[0\textsubscript{I}]{50}
+
+idênticos a $\mathcal{L}$; põe-se, por convenção,
+$\mathcal{L}^{\otimes0}=\mathcal{O}_X$ e, para $n\geq1$,
+$\mathcal{L}^{\otimes(-n)}=(\mathcal{L}^{-1})^{\otimes n}$. Com essas
+notações, existe então um \emph{isomorfismo canônico funtorial}
+\[
+  \mathcal{L}^{\otimes m}\otimes_{\mathcal{O}_X}\mathcal{L}^{\otimes n}
+  \xrightarrow{\sim}
+  \mathcal{L}^{\otimes(n+m)}
+  \tag{5.4.4.1}\label{0.5.4.4.1-fr}
+\]
+quaisquer que sejam os inteiros racionais $m,n$: com efeito, em virtude das
+definições, reduz-se imediatamente ao caso em que $m=-1$, $n=1$, e
+o isomorfismo em questão foi então definido em (\EGALink{0.5.4.3}{5.4.3}).
+\end{env}
+
+\begin{env}[5.4.5]
+\EGAReaderTarget{canon-ref.0.5.4.5-fr}{0.5.4.5-fr}
+Seja $f:Y\to X$ um morfismo de espaços anelados. Se $\mathcal{L}$ é um
+$\mathcal{O}_X$-Módulo localmente livre (resp. invertível),
+$f^*(\mathcal{L})$ é um $\mathcal{O}_Y$-Módulo localmente livre (resp.
+invertível): isso resulta imediatamente do fato de que as imagens inversas de dois
+$\mathcal{O}_X$-Módulos localmente isomorfos são localmente isomorfas, de
+que $f^*$ comuta com as somas diretas finitas e de que
+$f^*(\mathcal{O}_X)=\mathcal{O}_Y$ (\EGALink{0.4.3.4}{4.3.4}). Além disso, sabe-se que se tem um
+homomorfismo canônico funtorial
+\[
+  f^*(\check{\mathcal{L}})
+  \longrightarrow
+  \bigl(f^*(\mathcal{L})\bigr)\check{}
+\]
+(\EGALink{0.4.4.6}{4.4.6}), e, quando $\mathcal{L}$ é localmente livre, esse homomorfismo é
+\emph{bijetivo}: com efeito, fica-se ainda reduzido ao caso em que
+$\mathcal{L}=\mathcal{O}_X$, que é trivial. Conclui-se daí que, se
+$\mathcal{L}$ é invertível, $f^*(\mathcal{L}^{\otimes n})$ se identifica
+canonicamente a $(f^*(\mathcal{L}))^{\otimes n}$ para todo inteiro racional
+$n$.
+\end{env}
+
+\begin{env}[5.4.6]
+\label{0.5.4.6-fr}
+Seja $\mathcal{L}$ um $\mathcal{O}_X$-Módulo invertível; denota-se por
+$\Gamma_*(X,\mathcal{L})$ ou simplesmente $\Gamma_*(\mathcal{L})$ o grupo
+abeliano soma direta
+$\bigoplus_{n\in\mathbb{Z}}\Gamma(X,\mathcal{L}^{\otimes n})$; ele é munido
+de uma estrutura de \emph{anel graduado}, fazendo-se corresponder ao par
+$(s_n,s_m)$, onde $s_n\in\Gamma(X,\mathcal{L}^{\otimes n})$,
+$s_m\in\Gamma(X,\mathcal{L}^{\otimes m})$, a seção de
+$\mathcal{L}^{\otimes(n+m)}$ sobre $X$ que corresponde canonicamente
+(\EGALink{0.5.4.4.1}{5.4.4.1}) à seção $s_n\otimes s_m$ de
+$\mathcal{L}^{\otimes n}\otimes_{\mathcal{O}_X}\mathcal{L}^{\otimes m}$;
+a associatividade dessa multiplicação verifica-se de maneira imediata. É
+claro que $\Gamma_*(X,\mathcal{L})$ é um funtor covariante em
+$\mathcal{L}$, com valores na categoria dos anéis graduados.
+
+Se agora $\mathcal{F}$ é um $\mathcal{O}_X$-Módulo qualquer, põe-se
+\[
+  \Gamma_*(\mathcal{L},\mathcal{F})
+  =\bigoplus_{n\in\mathbb{Z}}
+   \Gamma\bigl(X,
+     \mathcal{F}\otimes_{\mathcal{O}_X}\mathcal{L}^{\otimes n}\bigr).
+\]
+Mune-se esse grupo abeliano de uma estrutura de \emph{módulo graduado} sobre
+o anel graduado $\Gamma_*(\mathcal{L})$ da seguinte maneira: ao par
+$(s_n,u_m)$, onde $s_n\in\Gamma(X,\mathcal{L}^{\otimes n})$ e
+$u_m\in\Gamma(X,
+\mathcal{F}\otimes\mathcal{L}^{\otimes m})$, faz-se
+corresponder a seção de
+$\mathcal{F}\otimes\mathcal{L}^{\otimes(m+n)}$ que corresponde
+canonicamente (\EGALink{0.5.4.4.1}{5.4.4.1}) a $s_n\otimes u_m$; a verificação dos axiomas dos
+módulos é imediata. Para $X$ e $\mathcal{L}$ fixos,
+$\Gamma_*(\mathcal{L},\mathcal{F})$ é um funtor covariante em
+$\mathcal{F}$ com valores na categoria dos
+$\Gamma_*(\mathcal{L})$-módulos graduados; para $X$ e $\mathcal{F}$ fixos,
+é um funtor covariante em $\mathcal{L}$ com valores na categoria dos
+grupos abelianos.
+
+Se $f:Y\to X$ é um morfismo de espaços anelados, o homomorfismo canônico
+(\EGALink{0.4.4.3.2}{4.4.3.2})
+\[
+  \rho:\mathcal{L}^{\otimes n}
+  \longrightarrow
+  f_*\bigl(f^*(\mathcal{L}^{\otimes n})\bigr)
+\]
+define um homomorfismo de grupos abelianos
+\[
+  \Gamma(X,\mathcal{L}^{\otimes n})
+  \longrightarrow
+  \Gamma\bigl(Y,f^*(\mathcal{L}^{\otimes n})\bigr),
+\]
+e, como
+$f^*(\mathcal{L}^{\otimes n})=(f^*(\mathcal{L}))^{\otimes n}$, resulta das
+definições dos homomorfismos canônicos (\EGALink{0.4.4.3.2}{4.4.3.2}) e (\EGALink{0.5.4.4.1}{5.4.4.1}) que os
+homomorfismos precedentes definem um \emph{homomorfismo funtorial
+de anéis graduados}
+$\Gamma_*(\mathcal{L})\to\Gamma_*(f^*(\mathcal{L}))$. O mesmo homomorfismo
+canônico (\EGALink{0.4.4.3}{4.4.3}) define do mesmo modo um homomorfismo de grupos abelianos
+\[
+  \Gamma\bigl(X,
+    \mathcal{F}\otimes\mathcal{L}^{\otimes n}\bigr)
+  \longrightarrow
+  \Gamma\bigl(Y,
+    f^*(\mathcal{F}\otimes\mathcal{L}^{\otimes n})\bigr),
+\]
+e, como
+\[
+  f^*(\mathcal{F}\otimes\mathcal{L}^{\otimes n})
+  =f^*(\mathcal{F})\otimes
+   (f^*(\mathcal{L}))^{\otimes n}
+  \quad\text{(4.3.3.1),}
+\]
+
+\oldpage[0\textsubscript{I}]{51}
+
+esses homomorfismos (para $n$ variável) definem um
+\emph{di-homomorfismo de módulos graduados}
+\[
+  \Gamma_*(\mathcal{L},\mathcal{F})
+  \longrightarrow
+  \Gamma_*(f^*(\mathcal{L}),f^*(\mathcal{F})).
+\]
+\end{env}
+
+\begin{env}[5.4.7]
+\EGAReaderTarget{canon-ref.0.5.4.7-fr}{0.5.4.7-fr}
+Pode-se mostrar que existe um \emph{conjunto} $\mathfrak{M}$ (também denotado por
+$\mathfrak{M}(X)$) de $\mathcal{O}_X$-Módulos invertíveis tal que todo
+$\mathcal{O}_X$-Módulo invertível seja isomorfo a um único elemento de
+$\mathfrak{M}$\footnote{Ver o livro em preparação citado na
+Introdução.}; define-se em $\mathfrak{M}$ uma lei de composição
+fazendo-se corresponder a dois elementos $\mathcal{L}$, $\mathcal{L}'$ de
+$\mathfrak{M}$ o único elemento de $\mathfrak{M}$ isomorfo a
+$\mathcal{L}\otimes\mathcal{L}'$. Com essa lei de
+composição, $\mathfrak{M}$ é um \emph{grupo isomorfo ao grupo de
+cohomologia} $H^1(X,\mathcal{O}_X^*)$, onde $\mathcal{O}_X^*$ é o
+subfeixe de $\mathcal{O}_X$ tal que $\Gamma(U,\mathcal{O}_X^*)$ seja o
+grupo dos elementos invertíveis do anel $\Gamma(U,\mathcal{O}_X)$ para
+todo aberto $U\subset X$ ($\mathcal{O}_X^*$ é, portanto, um feixe de grupos
+abelianos \emph{multiplicativos}).
+
+Observe-se, para isso, que, para todo aberto $U\subset X$, o grupo das seções
+$\Gamma(U,\mathcal{O}_X^*)$ se identifica canonicamente ao \emph{grupo dos
+automorfismos} do $(\mathcal{O}_X|U)$-Módulo $\mathcal{O}_X|U$,
+fazendo a identificação corresponder a uma seção $\varepsilon$ de
+$\mathcal{O}_X^*$ sobre $U$ o automorfismo $u$ de $\mathcal{O}_X|U$
+tal que $u_x(s_x)=\varepsilon_xs_x$ para todo $x\in U$ e todo
+$s_x\in\mathcal{O}_x$. Seja então $\mathfrak{U}=(U_\lambda)$ uma cobertura
+aberta de $X$; o dado, para todo par de índices $(\lambda,\mu)$, de um
+automorfismo $\theta_{\lambda\mu}$ de
+$\mathcal{O}_X|(U_\lambda\cap U_\mu)$ equivale a dar uma
+$1$-\emph{cocadeia} da cobertura $\mathfrak{U}$, com valores em
+$\mathcal{O}_X^*$, e dizer que os $\theta_{\lambda\mu}$ satisfazem a
+condição de colagem (\EGALink{0.3.3.1}{3.3.1}) significa que a cocadeia correspondente é
+um \emph{cociclo}. Do mesmo modo, o dado, para todo $\lambda$, de um automorfismo
+$\omega_\lambda$ de $\mathcal{O}_X|U_\lambda$ equivale ao dado de uma
+$0$-cocadeia da cobertura $\mathfrak{U}$, com valores em
+$\mathcal{O}_X^*$, e seu \emph{cobordo} corresponde à família dos
+automorfismos
+$(\omega_\lambda|U_\lambda\cap U_\mu)\circ
+ (\omega_\mu|U_\lambda\cap U_\mu)^{-1}$.
+Pode-se fazer corresponder a todo $1$-cociclo de $\mathfrak{U}$ com valores
+em $\mathcal{O}_X^*$ o elemento de $\mathfrak{M}$ isomorfo ao
+$\mathcal{O}_X$-Módulo invertível obtido por colagem a partir da
+família de automorfismos $(\theta_{\lambda\mu})$ correspondente a esse cociclo,
+e a dois cociclos cohomólogos correspondem dois elementos iguais de
+$\mathfrak{M}$ (\EGALink{0.3.3.2}{3.3.2}); em outras palavras, definiu-se assim uma aplicação
+$\varphi_{\mathfrak{U}}:H^1(\mathfrak{U},\mathcal{O}_X^*)\to\mathfrak{M}$.
+Além disso, se $\mathfrak{B}$ é uma segunda cobertura aberta de $X$, mais fina
+que $\mathfrak{U}$, o diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+H^1(\mathfrak{U},\mathcal{O}_X^*)
+  \arrow[dd]
+  \arrow[rrd,"\varphi_{\mathfrak{U}}"] & & \\
+& & \mathfrak{M} \\
+H^1(\mathfrak{B},\mathcal{O}_X^*)
+  \arrow[rru,swap,"\varphi_{\mathfrak{B}}"] & &
+\end{tikzcd}
+\]
+onde a seta vertical é o homomorfismo canônico (G, II, 5.7), é
+comutativo, como resulta de (\EGALink{0.3.3.3}{3.3.3}). Por passagem ao limite indutivo,
+obtém-se, portanto, uma aplicação
+$H^1(X,\mathcal{O}_X^*)\to\mathfrak{M}$, identificando-se o grupo de cohomologia de \v{C}ech
+$\check{H}^1(X,\mathcal{O}_X^*)$, como se sabe, ao primeiro grupo
+de cohomologia $H^1(X,\mathcal{O}_X^*)$ (G, II, 5.9, cor. do teorema~5.9.1).
+Essa aplicação é \emph{sobrejetiva}: com efeito, por definição, para todo
+$\mathcal{O}_X$-Módulo invertível $\mathcal{L}$, há uma cobertura aberta
+$(U_\lambda)$ de $X$ tal que $\mathcal{L}$ se obtém por colagem dos
+feixes $\mathcal{O}_X|U_\lambda$ (\EGALink{0.3.3.1}{3.3.1}). Ela também é
+\emph{injetiva}, pois basta prová-lo para as aplicações
+$H^1(\mathfrak{U},\mathcal{O}_X^*)\to\mathfrak{M}$, e isso resulta então de
+(\EGALink{0.3.3.2}{3.3.2}). Resta mostrar que
+
+\oldpage[0\textsubscript{I}]{52}
+
+a bijeção assim definida é um homomorfismo de grupos. Ora, dados
+dois $\mathcal{O}_X$-Módulos invertíveis $\mathcal{L}$, $\mathcal{L}'$, há
+uma cobertura aberta $(U_\lambda)$ tal que $\mathcal{L}|U_\lambda$ e
+$\mathcal{L}'|U_\lambda$ sejam isomorfos a $\mathcal{O}_X|U_\lambda$ para
+todo $\lambda$; há, portanto, para cada índice $\lambda$, um elemento
+$a_\lambda$ (resp. $a'_\lambda$) de $\Gamma(U_\lambda,\mathcal{L})$ (resp.
+$\Gamma(U_\lambda,\mathcal{L}'))$ tal que os elementos de
+$\Gamma(U_\lambda,\mathcal{L})$ (resp. $\Gamma(U_\lambda,\mathcal{L}'))$
+sejam os $s_\lambda\cdot a_\lambda$ (resp.
+$s_\lambda\cdot a'_\lambda$), onde $s_\lambda$ percorre
+$\Gamma(U_\lambda,\mathcal{O}_X)$. Os cociclos correspondentes
+$(\varepsilon_{\lambda\mu})$, $(\varepsilon'_{\lambda\mu})$ são tais que
+$s_\lambda\cdot a_\lambda=s_\mu\cdot a_\mu$ (resp.
+$s_\lambda\cdot a'_\lambda=s_\mu\cdot a'_\mu$) sobre
+$U_\lambda\cap U_\mu$ seja equivalente a
+$s_\lambda=\varepsilon_{\lambda\mu}s_\mu$ (resp.
+$s_\lambda=\varepsilon'_{\lambda\mu}s_\mu$) sobre
+$U_\lambda\cap U_\mu$. Como as seções de
+$\mathcal{L}\otimes_{\mathcal{O}_X}\mathcal{L}'$ sobre $U_\lambda$
+são as somas finitas dos
+$s_\lambda s'_\lambda\cdot(a_\lambda\otimes a'_\lambda)$, onde $s_\lambda$ e
+$s'_\lambda$ percorrem $\Gamma(U_\lambda,\mathcal{O}_X)$, é claro que
+o cociclo $(\varepsilon_{\lambda\mu}\varepsilon'_{\lambda\mu})$ corresponde
+a $\mathcal{L}\otimes_{\mathcal{O}_X}\mathcal{L}'$, o que conclui a
+demonstração\footnote{Para uma forma geral desse resultado, ver o livro
+citado na nota da p.~51.}.
+\end{env}
+
+\begin{env}[5.4.8]
+\label{0.5.4.8-fr}
+Seja $f=(\psi,\omega)$ um morfismo $Y\to X$ de espaços anelados. O funtor
+$f^*$, restrito à categoria dos $\mathcal{O}_X$-Módulos invertíveis,
+define uma aplicação (ainda denotada por $f^*$ por abuso de linguagem) do conjunto
+$\mathfrak{M}(X)$ no conjunto $\mathfrak{M}(Y)$. Por outro lado, tem-se um
+homomorfismo canônico (T, 3.2.2)
+\[
+  H^1(X,\mathcal{O}_X^*)\longrightarrow H^1(Y,\mathcal{O}_Y^*).
+  \tag{5.4.8.1}\label{0.5.4.8.1-fr}
+\]
+Quando se identificam canonicamente (\EGALink{0.5.4.7}{5.4.7}) $\mathfrak{M}(X)$ e
+$H^1(X,\mathcal{O}_X^*)$ (resp. $\mathfrak{M}(Y)$ e
+$H^1(Y,\mathcal{O}_Y^*)$), o homomorfismo (\EGALink{0.5.4.8.1}{5.4.8.1}) \emph{se identifica à
+aplicação $f^*$}. Com efeito, se $\mathcal{L}$ provém de um cociclo
+$(\varepsilon_{\lambda\mu})$ correspondente a uma cobertura aberta
+$(U_\lambda)$ de $X$, basta mostrar que $f^*(\mathcal{L})$ provém
+de um cociclo cuja classe de cohomologia é imagem, por (\EGALink{0.5.4.8.1}{5.4.8.1}), da de
+$(\varepsilon_{\lambda\mu})$. Ora, se $\theta_{\lambda\mu}$ é
+o automorfismo de $\mathcal{O}_X|(U_\lambda\cap U_\mu)$ que corresponde a
+$\varepsilon_{\lambda\mu}$, é claro que $f^*(\mathcal{L})$ se obtém por
+colagem dos $\mathcal{O}_Y|\psi^{-1}(U_\lambda)$ por meio dos
+automorfismos $f^*(\theta_{\lambda\mu})$, e basta, portanto, verificar que
+esses últimos correspondem ao cociclo
+$(\omega^\sharp(\varepsilon_{\lambda\mu}))$, o que resulta imediatamente das
+definições (identificou-se $\varepsilon_{\lambda\mu}$ à sua imagem canônica
+por $\rho$ (\EGALink{0.3.7.2}{3.7.2}), seção de $\psi^*(\mathcal{O}_X^*)$ sobre
+$\psi^{-1}(U_\lambda\cap U_\mu)$).
+\end{env}
+
+\begin{env}[5.4.9]
+\label{0.5.4.9-fr}
+Sejam $\mathcal{E}$, $\mathcal{F}$ dois $\mathcal{O}_X$-Módulos,
+sendo $\mathcal{F}$ suposto \emph{localmente livre}, e seja $\mathcal{G}$ um
+$\mathcal{O}_X$-Módulo \emph{extensão de $\mathcal{F}$ por $\mathcal{E}$},
+em outras palavras, tal que exista uma sequência exata
+\[
+  0\longrightarrow\mathcal{E}\xrightarrow{j}\mathcal{G}
+  \xrightarrow{p}\mathcal{F}\longrightarrow 0.
+\]
+Então, para todo $x\in X$, existe uma vizinhança aberta $U$ de $x$ tal que
+$\mathcal{G}|U$ seja isomorfo à \emph{soma direta}
+$\mathcal{E}|U\oplus\mathcal{F}|U$. Pode-se, com efeito, limitar-se ao caso em que
+$\mathcal{F}=\mathcal{O}_X^n$; sejam $e_i$ ($1\leq i\leq n$) as seções
+canônicas (\EGALink{0.5.5.5}{5.5.5}) de $\mathcal{O}_X^n$; existe então uma vizinhança aberta
+$U$ de $x$ e $n$ seções $s_i$ de $\mathcal{G}$ sobre $U$ tais que
+$p(s_i|U)=e_i|U$ para $1\leq i\leq n$. Isso posto, seja $f$
+o homomorfismo $\mathcal{F}|U\to\mathcal{G}|U$ definido pelas seções
+$s_i|U$ (\EGALink{0.5.1.1}{5.1.1}). É imediato que, para todo aberto $V\subset U$ e toda
+seção $s\in\Gamma(V,\mathcal{G})$, tem-se
+$s-f(p(s))\in\Gamma(V,\mathcal{E})$, de onde nossa afirmação.
+\end{env}
+
+\begin{env}[5.4.10]
+\label{0.5.4.10-fr}
+Sejam $f:X\to Y$ um morfismo de espaços anelados, $\mathcal{F}$ um
+$\mathcal{O}_X$-Módulo, $\mathcal{L}$ um $\mathcal{O}_Y$-Módulo localmente
+livre de posto finito. Existe então um isomorfismo canônico
+\[
+  f_*(\mathcal{F})\otimes_{\mathcal{O}_Y}\mathcal{L}
+  \xrightarrow{\sim}
+  f_*\bigl(\mathcal{F}\otimes_{\mathcal{O}_X}f^*(\mathcal{L})\bigr)
+  \tag{5.4.10.1}\label{0.5.4.10.1-fr}
+\]
+
+\oldpage[0\textsubscript{I}]{53}
+
+Com efeito, para todo $\mathcal{O}_Y$-Módulo $\mathcal{L}$, tem-se um
+homomorfismo canônico
+\[
+  f_*(\mathcal{F})\otimes_{\mathcal{O}_Y}\mathcal{L}
+  \xrightarrow{1\otimes\rho}
+  f_*(\mathcal{F})\otimes_{\mathcal{O}_Y}f_*(f^*(\mathcal{L}))
+  \xrightarrow{\alpha}
+  f_*\bigl(\mathcal{F}\otimes_{\mathcal{O}_X}f^*(\mathcal{L})\bigr)
+\]
+sendo $\rho$ o homomorfismo (\EGALink{0.4.4.3.2}{4.4.3.2}) e $\alpha$ o homomorfismo (\EGALink{0.4.2.2.1}{4.2.2.1}).
+Para mostrar que, quando $\mathcal{L}$ é localmente livre, esse homomorfismo
+é bijetivo, basta, sendo a questão local em $Y$, considerar o
+caso em que $\mathcal{L}=\mathcal{O}_Y^n$; além disso, como $f_*$ e $f^*$ comutam com as
+somas diretas finitas, pode-se supor $n=1$, e, nesse caso, a proposição
+resulta imediatamente das definições e da relação
+$f^*(\mathcal{O}_Y)=\mathcal{O}_X$.
+\end{env}
+
+
+%
+
+
+%
+\subsection{Feixes sobre um espaço anelado em anéis locais}
+\label{subsection:0.5.5-fr}
+
+\begin{env}[5.5.1]
+\label{0.5.5.1-fr}
+Diremos que um espaço anelado $(X,\mathcal{O}_X)$ é um \emph{espaço
+anelado em anéis locais} se, para todo $x\in X$, $\mathcal{O}_x$ é um
+anel local; esses espaços anelados serão, de longe, os mais frequentes dentre os
+que serão considerados neste trabalho. Denotaremos então por
+$\mathfrak{m}_x$ o \emph{ideal maximal} de $\mathcal{O}_x$, por $\boldsymbol{k}(x)$ o
+\emph{corpo residual} $\mathcal{O}_x/\mathfrak{m}_x$; para todo
+$\mathcal{O}_X$-Módulo $\mathcal{F}$, todo aberto $U$ de $X$, todo ponto
+$x\in U$ e toda seção $f\in\Gamma(U,\mathcal{F})$, denotaremos por
+$f(x)$ a \emph{classe} do germe
+$f_x\in\mathcal{F}_x$ mod.~$\mathfrak{m}_x\mathcal{F}_x$, e diremos que
+é o \emph{valor} de $f$ no ponto $x$. A relação $f(x)=0$ significa,
+portanto, que $f_x\in\mathfrak{m}_x\mathcal{F}_x$; quando ela é satisfeita, diz-se
+(por abuso de linguagem) que $f$ \emph{se anula em $x$}. Deve-se ter o cuidado de não
+confundir essa relação com $f_x=0$.
+\end{env}
+
+\begin{env}[5.5.2]
+\label{0.5.5.2-fr}
+Sejam $X$ um espaço anelado em anéis locais, $\mathcal{L}$ um
+$\mathcal{O}_X$-Módulo invertível, $f$ uma seção de $\mathcal{L}$ sobre
+$X$. Há então \emph{equivalência} entre as três propriedades seguintes
+em um ponto $x\in X$:
+\begin{enumerate}
+  \item[a)] \emph{$f_x$ é um gerador de $\mathcal{L}_x$};
+  \item[b)] \emph{$f_x\notin\mathfrak{m}_x\mathcal{L}_x$} (em outras palavras,
+    $f(x)\neq0$);
+  \item[c)] \emph{Existe uma seção $g$ de $\mathcal{L}^{-1}$ sobre
+    uma vizinhança aberta $V$ de $x$ tal que a imagem canônica de $f\otimes
+    g$ em $\Gamma(V,\mathcal{O}_X)$ \textup{(\EGALink{0.5.4.3}{5.4.3})} seja a seção unidade}.
+\end{enumerate}
+
+Com efeito, sendo a questão local, pode-se limitar-se ao caso em que
+$\mathcal{L}=\mathcal{O}_X$; a equivalência de $a)$ e $b)$ é então
+evidente, e é claro que $c)$ implica $b)$. Por outro lado, se
+$f_x\notin\mathfrak{m}_x$, $f_x$ é invertível em $\mathcal{O}_x$, seja
+$f_xg_x=1_x$. Pela definição dos germes de seções, isso quer dizer que
+existe uma vizinhança $V$ de $x$ e uma seção $g$ de $\mathcal{O}_X$ sobre
+$V$ tal que $fg=1$ em $V$, de onde $c)$.
+
+Resulta imediatamente da condição $c)$ que o conjunto $X_f$ dos $x$
+que satisfazem as condições equivalentes $a)$, $b)$, $c)$ é \emph{aberto} em
+$X$; segundo a terminologia introduzida em (\EGALink{0.5.5.1}{5.5.1}), é o conjunto dos
+$x$ em que $f$ \emph{não se anula}.
+\end{env}
+
+\begin{env}[5.5.3]
+\label{0.5.5.3-fr}
+Sob as hipóteses de (\EGALink{0.5.5.2}{5.5.2}), seja $\mathcal{L}'$ um segundo
+$\mathcal{O}_X$-Módulo invertível; então, se
+$f\in\Gamma(X,\mathcal{L})$, $g\in\Gamma(X,\mathcal{L}')$, tem-se
+\[
+  X_f\cap X_g=X_{f\otimes g}
+\]
+
+Com efeito, reduz-se imediatamente ao caso em que
+$\mathcal{L}=\mathcal{L}'=\mathcal{O}_X$ (sendo a questão local); como
+$f\otimes g$ se identifica então canonicamente ao produto $fg$, a proposição
+é evidente.
+\end{env}
+
+\oldpage[0\textsubscript{I}]{54}
+
+\begin{env}[5.5.4]
+\label{0.5.5.4-fr}
+Seja $\mathcal{F}$ um $\mathcal{O}_X$-Módulo localmente livre de posto $n$;
+é imediato que $\bigwedge^p\mathcal{F}$ é um $\mathcal{O}_X$-Módulo
+localmente livre de posto $\binom{n}{p}$ se $p\leq n$, reduzido a $0$ se $p>n$,
+pois a questão é local e fica-se reduzido ao caso em que
+$\mathcal{F}=\mathcal{O}_X^n$; além disso, para todo $x\in X$,
+\[
+  (\bigwedge^p\mathcal{F})_x/
+  \mathfrak{m}_x(\bigwedge^p\mathcal{F})_x
+\]
+é um espaço vetorial de dimensão $\binom{n}{p}$ sobre $\boldsymbol{k}(x)$, que
+se identifica canonicamente a
+\[
+  \bigwedge^p(\mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x).
+\]
+Sejam
+$s_1,\ldots,s_p$ seções de $\mathcal{F}$ sobre um aberto $U$ de $X$, e
+seja $s=s_1\wedge\ldots\wedge s_p$, que é uma seção de
+$\bigwedge^p\mathcal{F}$ sobre $U$ (\EGALink{0.4.1.5}{4.1.5}); tem-se
+$s(x)=s_1(x)\wedge\ldots\wedge s_p(x)$ e, por conseguinte, dizer que
+$s_1(x),\ldots,s_p(x)$ são \emph{linearmente dependentes} significa que
+$s(x)=0$. Conclui-se daí que o \emph{conjunto dos $x\in U$ tais que
+$s_1(x),\ldots,s_p(x)$ sejam linearmente independentes é aberto em
+$X$}: com efeito, basta, reduzindo-se ao caso em que
+$\mathcal{F}=\mathcal{O}_X^n$, aplicar (\EGALink{0.5.5.2}{5.5.2}) à seção imagem de $s$
+por uma das projeções de
+$\bigwedge^p\mathcal{F}=\mathcal{O}_X^{\binom{n}{p}}$ nos
+$\binom{n}{p}$ fatores.
+
+Em particular, se $s_1,\ldots,s_n$ são $n$ seções de $\mathcal{F}$
+sobre $U$ tais que $s_1(x),\ldots,s_n(x)$ sejam linearmente
+independentes em todo ponto $x\in U$, o homomorfismo
+$u:\mathcal{O}_X^n|U\to\mathcal{F}|U$ definido pelos $s_i$ (\EGALink{0.5.1.1}{5.1.1}) é um
+\emph{isomorfismo}: com efeito, pode-se restringir ao caso em que
+$\mathcal{F}=\mathcal{O}_X^n$ e em que se identificam canonicamente
+$\bigwedge^n\mathcal{F}$ e $\mathcal{O}_X$;
+$s=s_1\wedge\ldots\wedge s_n$ é então uma seção de $\mathcal{O}_X$
+\emph{invertível} sobre $U$, e define-se um homomorfismo inverso
+de $u$ por meio das fórmulas de Cramer.
+\end{env}
+
+\begin{env}[5.5.5]
+\label{0.5.5.5-fr}
+Sejam $\mathcal{E}$, $\mathcal{F}$ dois $\mathcal{O}_X$-Módulos localmente
+livres (de posto finito), e seja $u:\mathcal{E}\to\mathcal{F}$ um
+homomorfismo. Para que exista uma vizinhança $U$ de $x\in X$ tal que $u|U$
+seja \emph{injetivo} e que $\mathcal{F}|U$ seja \emph{soma direta de
+$u(\mathcal{E})|U$ e de um sub-$(\mathcal{O}_X|U)$-Módulo localmente livre
+$\mathcal{G}$}, é necessário e suficiente que
+$u_x:\mathcal{E}_x\to\mathcal{F}_x$ dê, por passagem aos quocientes, um
+homomorfismo \emph{injetivo} de espaços vetoriais
+\[
+  \mathcal{E}_x/\mathfrak{m}_x\mathcal{E}_x
+  \longrightarrow
+  \mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x.
+\]
+A condição é, com efeito, \emph{necessária}, pois $\mathcal{F}_x$ é então
+soma direta dos $\mathcal{O}_x$-módulos livres $u_x(\mathcal{E}_x)$ e
+$\mathcal{G}_x$, portanto $\mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x$ é soma
+direta de
+$u_x(\mathcal{E}_x)/\mathfrak{m}_x u_x(\mathcal{E}_x)$ e de
+$\mathcal{G}_x/\mathfrak{m}_x\mathcal{G}_x$. A condição é
+\emph{suficiente}, pois se pode limitar ao caso em que
+$\mathcal{E}=\mathcal{O}_X^m$; sejam $s_1,\ldots,s_m$ as imagens por $u$ das
+seções $e_i$ de $\mathcal{O}_X^m$ tais que $(e_i)_y$ seja igual ao $i$-ésimo
+elemento da base canônica de $\mathcal{O}_y^m$ para todo $y\in X$
+(\emph{seções canônicas} de $\mathcal{O}_X^m$); por hipótese,
+$s_1(x),\ldots,s_m(x)$ são linearmente independentes, portanto, se $\mathcal{F}$
+é de posto $n$, existem $n-m$ seções $s_{m+1},\ldots,s_n$ de
+$\mathcal{F}$ sobre uma vizinhança $V$ de $x$ tais que os $s_i(x)$
+$(1\leq i\leq n)$ formam uma base de
+$\mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x$. Existe então (\EGALink{0.5.5.4}{5.5.4}) uma
+vizinhança $U\subset V$ de $x$ tal que os $s_i(y)$ $(1\leq i\leq n)$ formam
+uma base de $\mathcal{F}_y/\mathfrak{m}_y\mathcal{F}_y$ para todo $y\in U$,
+e conclui-se daí (\EGALink{0.5.5.4}{5.5.4}) que há um isomorfismo de $\mathcal{F}|U$ em
+$\mathcal{O}_X^n|U$, aplicando os $s_i|U$ $(1\leq i\leq m)$ nos
+$e_i|U$, o que conclui a demonstração.
+\end{env}
+
+
+%
+
+
+%

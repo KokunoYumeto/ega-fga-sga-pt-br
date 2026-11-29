@@ -1,0 +1,1359 @@
+\section{Fibrados projetivos; feixes amplos}
+\label{section:II.4-fr}
+
+
+\subsection{Definição dos fibrados projetivos}
+\label{subsection:II.4.1-fr}
+
+\begin{definition}[4.1.1]
+\label{II.4.1.1-fr}
+Sejam $Y$ um pré-esquema, $\mathcal{E}$ um $\mathcal{O}_Y$-módulo quase-coerente e $\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E})$ a $\mathcal{O}_Y$-álgebra simétrica de $\mathcal{E}$ \sref{II.1.7.4-fr}, que é quase-coerente \sref{II.1.7.7-fr}.
+Chama-se \emph{fibrado projetivo sobre $Y$ definido por $\mathcal{E}$}, e denota-se por $\mathbf{P}(\mathcal{E})$, o $Y$-esquema $P=\operatorname{Proj}(\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E}))$.
+O $\mathcal{O}_P$-módulo $\mathcal{O}_P(1)$ é chamado feixe fundamental sobre $P$.
+\end{definition}
+
+Quando $Y$ é afim de anel $A$, tem-se $\mathcal{E}=\widetilde{E}$, onde $E$ é um $A$-módulo, e escreve-se então $\mathbf{P}(E)$ em vez de $\mathbf{P}(\widetilde{E})$.
+
+Quando se toma $\mathcal{E}=\mathcal{O}_Y^n$, escreve-se $\mathbf{P}_Y^{n-1}$ em vez de $\mathbf{P}(\mathcal{E})$;
+se, além disso, $Y$ é afim de anel $A$, escreve-se também $\mathbf{P}_A^{n-1}$ em vez de $\mathbf{P}_Y^{n-1}$.
+Como $\mathbf{S}_{\mathcal{O}_Y}(\mathcal{O}_Y)$ se identifica canonicamente com $\mathcal{O}_Y[T]$ \sref{II.1.7.4-fr}, $\mathbf{P}_Y^0$ se identifica canonicamente com $Y$ \sref{II.3.1.7-fr};
+o exemplo~\sref{II.2.4.3-fr} não é senão $\mathbf{P}_K^1$.
+
+\begin{env}[4.1.2]
+\label{II.4.1.2-fr}
+Sejam $\mathcal{E}$ e $\mathcal{F}$ dois $\mathcal{O}_Y$-módulos quase-coerentes, e seja $u:\mathcal{E}\to\mathcal{F}$ um $\mathcal{O}_Y$-homomorfismo;
+a ele corresponde canonicamente um homomorfismo $\mathbf{S}(u):\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E})\to
+\mathbf{S}_{\mathcal{O}_Y}(\mathcal{F})$ de $\mathcal{O}_Y$-álgebras graduadas \sref{II.1.7.4-fr}.
+Se $u$ é \emph{sobrejetivo}, o mesmo vale para $\mathbf{S}(u)$ e, por conseguinte, \sref{II.3.6.2-fr}[(i)], $\operatorname{Proj}(\mathbf{S}(u))$ é uma \emph{imersão fechada} $\mathbf{P}(\mathcal{F})\to\mathbf{P}(\mathcal{E})$, que denotaremos por $\mathbf{P}(u)$.
+Pode-se, portanto, dizer que $\mathbf{P}(\mathcal{E})$ é um \emph{funtor contravariante} em $\mathcal{E}$, com a condição de só se tomarem como morfismos dos $\mathcal{O}_Y$-módulos quase-coerentes os homomorfismos \emph{sobrejetivos}.
+
+Supondo ainda que $u$ seja sobrejetivo, e pondo $P=\mathbf{P}(\mathcal{E})$, $Q=\mathbf{P}(\mathcal{F})$ e $j=\mathbf{P}(u)$, tem-se, a menos de isomorfismo,
+\[
+\label{II.4.1.2.1-fr}
+  j^*(\mathcal{O}_P(n))=\mathcal{O}_Q(n)
+  \qquad\text{para todo }n\in\mathbf{Z}
+\tag{4.1.2.1}
+\]
+como resulta de \sref{II.3.6.3-fr}.
+\end{env}
+
+\begin{env}[4.1.3]
+\label{II.4.1.3-fr}
+Seja agora $\psi:Y'\to Y$ um morfismo, e seja $\mathcal{E}'=\psi^*(\mathcal{E})$;
+tem-se então $\mathbf{S}_{\mathcal{O}_{Y'}}(\mathcal{E}')=
+\psi^*(\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E}))$ \sref{II.1.7.5-fr};
+por conseguinte, \sref{II.3.5.3-fr}, tem-se
+\[
+\label{II.4.1.3.1-fr}
+  \mathbf{P}(\psi^*(\mathcal{E}))=
+  \mathbf{P}(\mathcal{E})\times_YY'
+\tag{4.1.3.1}
+\]
+a menos de isomorfismo canônico;
+além disso, tem-se evidentemente
+\[
+  \psi^*((\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E}))(n))
+  =(\mathbf{S}_{\mathcal{O}_{Y'}}(\mathcal{E}'))(n)
+\]
+para todo $n\in\mathbf{Z}$; logo, pondo $P=\mathbf{P}(\mathcal{E})$ e $P'=\mathbf{P}(\mathcal{E}')$, tem-se, por \sref{II.3.5.4-fr}, a menos de isomorfismo,
+\[
+\label{II.4.1.3.2-fr}
+  \mathcal{O}_{P'}(n)=\mathcal{O}_P(n)\otimes_Y\mathcal{O}_{Y'}
+  \qquad\text{para todo }n\in\mathbf{Z}.
+\tag{4.1.3.2}
+\]
+\end{env}
+\oldpage[II]{72}
+\begin{proposition}[4.1.4]
+\label{II.4.1.4-fr}
+Seja $\mathcal{L}$ um $\mathcal{O}_Y$-módulo invertível.
+Para todo $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{E}$, existe um $Y$-isomorfismo canônico $i_{\mathcal{L}}:\mathbf{P}(\mathcal{E})\xrightarrow{\sim}
+\mathbf{P}(\mathcal{E}\otimes\mathcal{L})$;
+além disso, se se puser $P=\mathbf{P}(\mathcal{E})$ e $Q=\mathbf{P}(\mathcal{E}\otimes\mathcal{L})$, então $i_{\mathcal{L}}^*(\mathcal{O}_Q(n))$ é canonicamente isomorfo a $\mathcal{O}_P(n)\otimes_Y\mathcal{L}^{\otimes n}$ para todo $n\in\mathbf{Z}$.
+\end{proposition}
+
+\begin{proof}
+Observemos primeiro que, se $A$ é um anel, $E$ um $A$-módulo e $L$ um $A$-módulo \emph{livre de posto um}, define-se canonicamente um homomorfismo de $A$-módulos
+\[
+  \mathbf{S}_n(E\otimes L)\longrightarrow
+  \mathbf{S}_n(E)\otimes L^{\otimes n}
+\]
+fazendo corresponder a $(x_1\otimes y_1)\ldots(x_n\otimes y_n)$ o elemento
+\[
+  (x_1x_2\ldots x_n)\otimes(y_1\otimes y_2\otimes\ldots\otimes y_n)
+  \qquad(x_i\in E,\ y_i\in L\text{ para }1\leq i\leq n)~;
+\]
+verifica-se imediatamente (reduzindo-se ao caso em que $L=A$) que esse homomorfismo é, de fato, um isomorfismo.
+Conclui-se daí um isomorfismo canônico de $A$-álgebras graduadas $\mathbf{S}_A(E\otimes L)\xrightarrow{\sim}
+\bigoplus_{n\geq0}\mathbf{S}_n(E)\otimes L^{\otimes n}$.
+Voltando às condições de \sref{II.4.1.4-fr}, as observações precedentes permitem definir um isomorfismo canônico de $\mathcal{O}_Y$-álgebras graduadas
+\[
+\label{II.4.1.4.1-fr}
+  \mathbf{S}_{\mathcal{O}_Y}(\mathcal{E}\otimes_{\mathcal{O}_Y}\mathcal{L})
+  \xrightarrow{\sim}
+  \bigoplus_{n\geq0}\mathbf{S}_n(\mathcal{E})
+  \otimes_{\mathcal{O}_Y}\mathcal{L}^{\otimes n}
+\tag{4.1.4.1}
+\]
+definindo esse isomorfismo como um isomorfismo de pré-feixes e levando em conta \sref{II.1.7.4-fr}, \sref[I]{I.1.3.9-fr} e \sref[I]{I.1.3.12-fr}.
+A proposição resulta então de \sref{II.3.1.8-fr}[(iii)] e \sref{II.3.2.10-fr}.
+\end{proof}
+
+\begin{env}[4.1.5]
+\label{II.4.1.5-fr}
+Com as hipóteses de \sref{II.4.1.1-fr}, ponhamos $P=\mathbf{P}(\mathcal{E})$ e denotemos por $p$ o morfismo estrutural $P\to Y$.
+Como, por definição, $\mathcal{E}=(\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E}))_1$, tem-se um homomorfismo canônico $\alpha_1:\mathcal{E}\to p_*(\mathcal{O}_P(1))$ \sref{II.3.3.2.2-fr} e, por conseguinte, \sref[0]{0.4.4.3-fr}, também um homomorfismo canônico
+\[
+\label{II.4.1.5.1-fr}
+  \alpha_1^\sharp:p^*(\mathcal{E})\longrightarrow\mathcal{O}_P(1).
+\tag{4.1.5.1}
+\]
+\end{env}
+
+\begin{proposition}[4.1.6]
+\label{II.4.1.6-fr}
+O homomorfismo canônico \sref{II.4.1.5.1-fr} é sobrejetivo.
+\end{proposition}
+
+\begin{proof}
+Viu-se em \sref{II.3.3.2-fr} que $\alpha_1^\sharp$ corresponde funtorialmente ao homomorfismo canônico $\mathcal{E}\otimes_{\mathcal{O}_Y}\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E})\longrightarrow(\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E}))(1)$;
+como, por definição, $\mathcal{E}$ gera $\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E})$, esse homomorfismo é sobrejetivo, donde a conclusão em virtude de \sref{II.3.2.4-fr}.
+\end{proof}
+
+
+\subsection{Morfismos de um pré-esquema em um fibrado projetivo}
+\label{subsection:II.4.2-fr}
+
+\begin{env}[4.2.1]
+\label{II.4.2.1-fr}
+Conservando as notações de \sref{II.4.1.5-fr}, sejam $X$ um $Y$-pré-esquema, $q:X\to Y$ o morfismo estrutural e $r:X\to P$ um $Y$-\emph{morfismo}, de modo que o diagrama seguinte seja comutativo:
+\[
+  \xymatrix{
+    P \ar[d]_p & X \ar[l]_r \ar[dl]^q
+    \\Y
+  }
+\]
+\oldpage[II]{73}
+
+Como o funtor $r^*$ é exato à direita \sref[0]{0.4.3.1-fr}, deduz-se do homomorfismo de \sref{II.4.1.5.1-fr}, que é sobrejetivo por \sref{II.4.1.6-fr}, um homomorfismo sobrejetivo
+\[
+  r^*(\alpha_1^\sharp):r^*(p^*(\mathcal{E}))\longrightarrow
+  r^*(\mathcal{O}_P(1)).
+\]
+
+Mas $r^*(p^*(\mathcal{E}))=q^*(\mathcal{E})$, e $r^*(\mathcal{O}_P(1))$ é localmente isomorfo a $r^*(\mathcal{O}_P)=\mathcal{O}_X$; em outras palavras, é um feixe \emph{invertível} $\mathcal{L}_r$ sobre $\mathcal{O}_X$.
+Assim, a partir de $r$, definiu-se um $\mathcal{O}_X$-homomorfismo canônico \emph{sobrejetivo}
+\[
+\label{II.4.2.1.1-fr}
+  \varphi_r:q^*(\mathcal{E})\longrightarrow\mathcal{L}_r.
+\tag{4.2.1.1}
+\]
+
+Quando $Y=\operatorname{Spec}(A)$ é afim e $\mathcal{E}=\widetilde{E}$, esse homomorfismo pode ser descrito ainda da maneira seguinte.
+Dado $f\in E$, resulta primeiro de \sref{II.2.6.3-fr} que
+\[
+\label{II.4.2.1.2-fr}
+  r^{-1}(D_+(f))=X_{\varphi_r^\flat(f)}.
+\tag{4.2.1.2}
+\]
+
+Por outro lado, seja $V$ um aberto afim de $X$ contido em $r^{-1}(D_+(f))$, e seja $B$ seu anel, que é uma $A$-álgebra;
+ponhamos $S=\mathbf{S}_A(E)$;
+a restrição de $r$ a $V$ corresponde a um $A$-homomorfismo $\omega:S_{(f)}\to B$, e tem-se $q^*(\mathcal{E})|V=(E\otimes_A B)\supertilde$ e $\mathcal{L}_r|V=\widetilde{L}_r$, onde $L_r=(S(1))_{(f)}\otimes_{S_{(f)}}B_{[\omega]}$ \sref[I]{I.1.6.5-fr}.
+A restrição de $\varphi_r$ a $q^*(\mathcal{E})|V$ corresponde ao $B$-homomorfismo $u:E\otimes_A B\to L_r$ que transforma $x\otimes1$ em $(x/1)\otimes1=(f/1)\otimes\omega(x/f)$.
+A extensão canônica de $\varphi_r$ a um homomorfismo de $\mathcal{O}_X$-álgebras
+\[
+  \psi_r:q^*(\mathbf{S}(\mathcal{E}))=
+  \mathbf{S}(q^*(\mathcal{E}))\longrightarrow
+  \mathbf{S}(\mathcal{L}_r)=\bigoplus_{n\geq0}\mathcal{L}_r^{\otimes n}
+\]
+é, portanto, tal que a restrição de $\psi_r$ a $q^*(\mathbf{S}_n(\mathcal{E}))|V$ corresponde ao homomorfismo $\mathbf{S}_n(E\otimes_A B)=\mathbf{S}_n(E)\otimes_A B\to L_r^{\otimes n}$ que transforma $s\otimes1$ em $(f/1)^{\otimes n}\otimes\omega(s/f^n)$.
+\end{env}
+
+\begin{env}[4.2.2]
+\label{II.4.2.2-fr}
+Reciprocamente, suponhamos dados um morfismo $q:X\to Y$, um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ e um $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{E}$;
+a um homomorfismo $\varphi:q^*(\mathcal{E})\to\mathcal{L}$ corresponde canonicamente um homomorfismo de $\mathcal{O}_X$-álgebras quase-coerentes
+\[
+  \psi:\mathbf{S}(q^*(\mathcal{E}))=q^*(\mathbf{S}(\mathcal{E}))
+  \longrightarrow\bigoplus_{n\geq0}\mathcal{L}^{\otimes n}
+\]
+e, por conseguinte, \sref{II.3.7.1-fr}, um $Y$-morfismo $r_{\mathcal{L},\psi}:G(\psi)\to
+\operatorname{Proj}(\mathbf{S}(\mathcal{E}))=\mathbf{P}(\mathcal{E})$, que denotaremos por $r_{\mathcal{L},\varphi}$.
+Se $\varphi$ é \emph{sobrejetivo}, o mesmo vale para $\psi$ e, portanto, \sref{II.3.7.4-fr}, $r_{\mathcal{L},\varphi}$ está \emph{definido em toda parte}.
+Além disso, com as notações de \sref{II.4.2.1-fr} e \sref{II.4.2.2-fr}:
+\end{env}
+
+\begin{proposition}[4.2.3]
+\label{II.4.2.3-fr}
+Dados um morfismo $q:X\to Y$ e um $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{E}$, as aplicações $r\to(\mathcal{L}_r,\varphi_r)$ e $(\mathcal{L},\varphi)\to r_{\mathcal{L},\varphi}$ põem em correspondência biunívoca o conjunto dos $Y$-morfismos $r:X\to\mathbf{P}(\mathcal{E})$ e o conjunto das classes de equivalência dos pares $(\mathcal{L},\varphi)$ formados por um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ e um homomorfismo sobrejetivo $\varphi:q^*(\mathcal{E})\to\mathcal{L}$, sendo dois pares $(\mathcal{L},\varphi)$ e $(\mathcal{L}',\varphi')$ equivalentes se existir um $\mathcal{O}_X$-isomorfismo $\tau:\mathcal{L}\xrightarrow{\sim}\mathcal{L}'$ tal que $\varphi'=\tau\circ\varphi$.
+\end{proposition}
+
+\begin{proof}
+Partamos primeiro de um $Y$-morfismo $r:X\to\mathbf{P}(\mathcal{E})$, formemos $\mathcal{L}_r$ e $\varphi_r$ \sref{II.4.2.1-fr}, e depois $r'=r_{\mathcal{L}_r,\varphi_r}$;
+resulta imediatamente de \sref{II.4.2.1-fr} e \sref{II.3.7.2-fr} que os morfismos $r$ e $r'$ são idênticos (tomando como gerador de $\mathcal{L}_r$ o elemento $(f/1)\otimes1$ para definir os homomorfismos $v_n$ de \sref{II.3.7.2-fr}).
+Reciprocamente, partamos de um par $(\mathcal{L},\varphi)$ e formemos
+\oldpage[II]{74}
+$r''=r_{\mathcal{L},\varphi}$, e depois $\mathcal{L}_{r''}$ e $\varphi_{r''}$;
+mostremos que existe um isomorfismo canônico $\tau:\mathcal{L}_{r''}\xrightarrow{\sim}\mathcal{L}$ tal que $\varphi=\tau\circ\varphi_{r''}$;
+para defini-lo, pode-se restringir ao caso em que $Y=\operatorname{Spec}(A)$ e $X=\operatorname{Spec}(B)$ sejam afins e, com as notações de \sref{II.4.2.1-fr} e \sref{II.3.7.2-fr}, fazer corresponder a cada elemento $(x/1)\otimes1$ de $L_{r''}$ (com $x\in E$) o elemento $v_1(x)c$ de $L$.
+Verifica-se imediatamente que $\tau$ não depende do gerador escolhido $c$ de $L$;
+como $v_1$ é sobrejetivo por hipótese, para provar que $\tau$ é um isomorfismo basta ver que, se $x/1=0$ em $(S(1))_{(f)}$, então $v_1(x)/1=0$ em $B_g$;
+mas a primeira relação significa que $f^nx=0$ em $\mathbf{S}_{n+1}(E)$ para algum $n$, e daí se deduz que $v_{n+1}(f^nx)=g^nv_1(x)=0$ em $B$, donde a conclusão.
+Enfim, é imediato que, para dois pares equivalentes $(\mathcal{L},\varphi)$ e $(\mathcal{L}',\varphi')$, tem-se $r_{\mathcal{L},\varphi}=r_{\mathcal{L}',\varphi'}$.
+\end{proof}
+
+Em particular, para $X=Y$:
+\begin{theorem}[4.2.4]
+\label{II.4.2.4-fr}
+O conjunto das seções sobre $Y$ de $\mathbf{P}(\mathcal{E})$ está em correspondência biunívoca canônica com o conjunto dos sub-$\mathcal{O}_Y$-módulos quase-coerentes $\mathcal{F}$ de $\mathcal{E}$ tais que $\mathcal{E}/\mathcal{F}$ seja invertível.
+\end{theorem}
+
+Observe-se que essa propriedade corresponde à definição clássica do ``espaço projetivo'' como conjunto dos hiperplanos de um espaço vetorial (o caso clássico corresponde a $Y=\operatorname{Spec}(K)$, onde $K$ é um corpo, e $\mathcal{E}=\widetilde{E}$, sendo $E$ um $K$-espaço vetorial de dimensão finita; os $\mathcal{F}$ que possuem a propriedade enunciada em \sref{II.4.2.4-fr} correspondem então aos hiperplanos de $E$, e sabe-se, por outro lado, que as seções sobre $Y$ de $\mathbf{P}(\mathcal{E})$ são então os \emph{pontos de $\mathbf{P}(\mathcal{E})$ racionais sobre} $K$ \sref[I]{I.3.4.5-fr}).
+
+\begin{remark}[4.2.5]
+\label{II.4.2.5-fr}
+Como há uma correspondência biunívoca canônica entre os $Y$-morfismos de $X$ em $P$ e seus morfismos gráficos, que são seções sobre $X$ de $P\times_YX$ \sref[I]{I.3.3.14-fr}, vê-se que, reciprocamente, \sref{II.4.2.3-fr} pode ser deduzida de \sref{II.4.2.4-fr}.
+Denotemos por $\operatorname{Hyp}_Y(X,\mathcal{E})$ o conjunto dos sub-$\mathcal{O}_X$-módulos quase-coerentes $\mathcal{F}$ de $\mathcal{E}\otimes_Y\mathcal{O}_X=q^*(\mathcal{E})$ tais que $q^*(\mathcal{E})/\mathcal{F}$ seja um $\mathcal{O}_X$-módulo invertível.
+Se $g:X'\to X$ é um $Y$-morfismo, resulta da exatidão à direita de $g^*$ que
+$g^*(q^*(\mathcal{E})/\mathcal{F})=g^*(q^*(\mathcal{E}))/g^*(\mathcal{F})$,
+de modo que este último feixe é invertível. Por conseguinte, $\operatorname{Hyp}_Y(X,\mathcal{E})$ é um \emph{funtor contravariante} na categoria dos $Y$-pré-esquemas.
+Pode-se então interpretar o teorema \sref{II.4.2.4-fr} como definindo um \emph{isomorfismo canônico} entre os funtores $\operatorname{Hom}_Y(X,\mathbf{P}(\mathcal{E}))$ e $\operatorname{Hyp}_Y(X,\mathcal{E})$, ambos contravariantes em $X$ variável na categoria dos $Y$-pré-esquemas.
+Isso fornece também uma caracterização do fibrado projetivo $P=\mathbf{P}(\mathcal{E})$ pela seguinte \emph{propriedade universal}, mais próxima da intuição geométrica que as construções dos §§\EGAHyperref[section:II.2-fr]{2}--\EGAHyperref[section:II.3-fr]{3}:
+para todo morfismo $q:X\to Y$ e todo $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ que seja um quociente de $\mathcal{E}\otimes_{\mathcal{O}_Y}\mathcal{O}_X$, existe um único $Y$-morfismo $r:X\to P$ tal que $\mathcal{L}=r^*(\mathcal{O}_P(1))$.
+
+Ver-se-á mais adiante como se podem definir, da mesma maneira, entre outros, os esquemas ``grassmannianos''.
+\end{remark}
+
+\begin{corollary}[4.2.6]
+\label{II.4.2.6-fr}
+Suponhamos que todo $\mathcal{O}_Y$-módulo invertível seja trivial \sref[I]{I.2.4.8-fr}.
+Seja $V$ o grupo $\operatorname{Hom}_{\mathcal{O}_Y}(\mathcal{E},\mathcal{O}_Y)$, considerado como módulo sobre o anel $A=\Gamma(Y,\mathcal{O}_Y)$, e seja $V^*$ o subconjunto de $V$ formado pelos homomorfismos sobrejetivos.
+Então o conjunto das seções sobre $Y$ de $\mathbf{P}(\mathcal{E})$ identifica-se canonicamente com $V^*/A^*$, onde $A^*$ é o grupo das unidades de $A$.
+
+\NotaEdicao{A revisão $\mathrm{Err}_{\mathrm{III}},17$ manda retirar ``geométrico'' nas expressões sobre os pontos a valores em $K$ e a fibra racional sobre $K$. A identificação com o espaço projetivo associado ao dual refere-se a um corpo $K$ arbitrário, não necessariamente algebricamente fechado. \EGALink{errata:L2B:17}{Ver a entrada da lista.}}
+\end{corollary}
+\oldpage[II]{75}
+Em particular:
+\begin{enumerate}
+  \item O corolário \sref{II.4.2.6-fr} aplica-se sempre que $Y$ é um \emph{esquema local} \sref[I]{I.2.4.8-fr}.
+    Sejam $Y$ um pré-esquema qualquer, $y$ um ponto de $Y$ e $Y'=\operatorname{Spec}(\boldsymbol{k}(y))$;
+    a fibra $p^{-1}(y)$ de $\mathbf{P}(\mathcal{E})$ identifica-se, em virtude de \sref{II.4.1.3.1-fr}, com $\mathbf{P}(\mathcal{E}^y)$, onde $\mathcal{E}^y=\mathcal{E}_y\otimes_{\mathcal{O}_y}\boldsymbol{k}(y)
+  =\mathcal{E}_y/\mathfrak{m}_y\mathcal{E}_y$ é considerado como espaço vetorial sobre $\boldsymbol{k}(y)$.
+    Mais geralmente, se $K$ é uma extensão de $\boldsymbol{k}(y)$, $p^{-1}(y)\otimes_{\boldsymbol{k}(y)}K$ identifica-se com $\mathbf{P}(\mathcal{E}^y\otimes_{\boldsymbol{k}(y)}K)$.
+    O corolário \sref{II.4.2.6-fr} mostra, portanto, que o conjunto dos \emph{pontos geométricos de $\mathbf{P}(\mathcal{E})$ a valores na extensão $K$ de $\boldsymbol{k}(y)$} \sref[I]{I.3.4.5-fr}, que se pode ainda chamar de \emph{fibra geométrica racional sobre} $K$ de $\mathbf{P}(\mathcal{E})$ \emph{acima do ponto $y$}, identifica-se com o \emph{espaço projetivo} associado ao \emph{dual} do $K$-espaço vetorial $\mathcal{E}^y\otimes_{\boldsymbol{k}(y)}K$.
+  \item Suponhamos que $Y$ seja afim de anel $A$ e, além disso, que todo $\mathcal{O}_Y$-módulo invertível seja trivial;
+    tomemos ainda $\mathcal{E}=\mathcal{O}_Y^n$;
+    então, em \sref{II.4.2.6-fr}, $V$ identifica-se com $A^n$ \sref[I]{I.1.3.8-fr}, e $V^*$, com o conjunto dos sistemas $(f_i)_{1\leq i\leq n}$ de elementos de $A$ que geram o ideal $A$;
+    dois desses sistemas definem a mesma $Y$-seção de $\mathbf{P}_Y^{n-1}=\mathbf{P}_A^{n-1}$, em outras palavras, \emph{o mesmo ponto de $\mathbf{P}_A^{n-1}$ a valores em $A$}, se, e somente se, um se deduz do outro por multiplicação por um elemento invertível de $A$.
+\end{enumerate}
+
+Essas propriedades justificam a terminologia de «fibrado projetivo» para $\mathbf{P}(\mathcal{E})$.
+Observa-se que a definição assim obtida de «espaço projetivo» é, de fato, \emph{dual} da definição clássica;
+isso nos é imposto pela necessidade de poder definir $\mathbf{P}(\mathcal{E})$ para um $\mathcal{O}_Y$-módulo quase-coerente \emph{qualquer} $\mathcal{E}$, não necessariamente localmente livre.
+
+\begin{remark}[4.2.7]
+\label{II.4.2.7-fr}
+Veremos, no Capítulo~V, que, se $Y$ é não vazio, localmente noetheriano e conexo, e se $\mathcal{E}$ é localmente livre de posto pelo menos $2$, então, pondo $P=\mathbf{P}(\mathcal{E})$, todo $\mathcal{O}_P$-módulo invertível $\mathcal{L}$ é isomorfo a um $\mathcal{O}_P$-módulo da forma $\mathcal{L}'\otimes_{\mathcal{O}_Y}\mathcal{O}_P(m)$, onde $\mathcal{L}'$ é um $\mathcal{O}_Y$-módulo invertível, bem determinado a menos de isomorfismo, e $m$ é um inteiro bem determinado.
+Em outras palavras, $\mathrm{H}^1(P,\mathcal{O}_P^*)$ é isomorfo a $\mathbf{Z}\times\mathrm{H}^1(Y,\mathcal{O}_Y^*)$ \sref[0]{0.5.4.7-fr}.
+Veremos também (\sref[III]{III.2.1.15-fr}, levando em conta \sref[0]{0.5.4.10-fr}) que $p_*(\mathcal{L})=0$ se $m<0$, e que $p_*(\mathcal{L})$ é isomorfo a $\mathcal{L}'\otimes_{\mathcal{O}_Y}
+(\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E}))_m$ se $m\geq0$.
+Se $\mathcal{F}$ é um $\mathcal{O}_Y$-módulo quase-coerente, todo $Y$-morfismo $\mathbf{P}(\mathcal{E})\to\mathbf{P}(\mathcal{F})$ é, portanto, determinado pela escolha de um $\mathcal{O}_Y$-módulo invertível $\mathcal{L}'$, de um inteiro $m\geq0$ e de um $\mathcal{O}_Y$-homomorfismo $\psi:\mathcal{F}\to\mathcal{L}'\otimes_{\mathcal{O}_Y}
+(\mathbf{S}_{\mathcal{O}_Y}(\mathcal{E}))_m$ tal que o homomorfismo correspondente $\psi^\sharp$ de $\mathcal{O}_{\mathbf{P}(\mathcal{E})}$-módulos seja sobrejetivo.
+Veremos também que, se o $Y$-morfismo considerado é um isomorfismo, então $m=1$ e $\mathcal{F}$ é isomorfo a $\mathcal{E}\otimes_{\mathcal{O}_Y}\mathcal{L}'$ (recíproca de \sref{II.4.1.4-fr}).
+Isso permitirá determinar o feixe dos germes de automorfismos de $\mathbf{P}(\mathcal{E})$ como quociente do feixe de grupos $\mathcal{A}ut(\mathcal{E})$ (localmente isomorfo a $\mathbf{GL}(n,\mathcal{O}_Y)$ se $\mathcal{E}$ é de posto $n$) por $\mathcal{O}_Y^*$.
+
+\NotaEdicao{A lista~2A substitui a remissão (III,\EGALink{III.2.1.14}{2.1.14}) por (III,\EGALink{III.2.1.13}{2.1.13}), que dá a anulação da cohomologia nos graus indicados. O corpo francês corrente fornece a remissão mais abrangente \EGALink{III.2.1.15-fr}{(III,2.1.15)}: ela exprime o resultado para o fibrado projetivo e identifica a imagem direta graduada com a álgebra simétrica. Conserva-se essa remissão corrente, registrando a diferença em relação à lista. \EGALink{errata:L2A:30}{Ver a entrada da lista.}}
+\end{remark}
+
+\begin{env}[4.2.8]
+\label{II.4.2.8-fr}
+Conservando a notação de \sref{II.4.2.1-fr}, seja $u:X'\to X$ um morfismo;
+se o $Y$-morfismo $r:X\to P$ corresponde ao homomorfismo $\varphi:q^*(\mathcal{E})\to\mathcal{L}$, o $Y$-morfismo $r\circ u$ corresponde a $u^*(\varphi):u^*(q^*(\mathcal{E}))\to u^*(\mathcal{L})$, como resulta imediatamente das definições.
+\end{env}
+
+\begin{env}[4.2.9]
+\label{II.4.2.9-fr}
+Sejam $\mathcal{E}$ e $\mathcal{F}$ dois $\mathcal{O}_Y$-módulos quase-coerentes, $v:\mathcal{E}\to\mathcal{F}$ um homomorfismo sobrejetivo e $j=\mathbf{P}(v)$ a imersão fechada correspondente $\mathbf{P}(\mathcal{F})\to\mathbf{P}(\mathcal{E})$ \sref{II.4.1.2-fr}.
+Se o $Y$-morfismo $r:X\to\mathbf{P}(\mathcal{F})$ corresponde ao homomorfismo $\varphi:q^*(\mathcal{F})\to\mathcal{L}$, então o
+\oldpage[II]{76}
+$Y$-morfismo $j\circ r$ corresponde a $q^*(\mathcal{E})\xrightarrow{q^*(v)}q^*(\mathcal{F})
+\xrightarrow{\varphi}\mathcal{L}$;
+isso resulta ainda da definição dada em \sref{II.4.2.1-fr}.
+\end{env}
+
+\begin{env}[4.2.10]
+\label{II.4.2.10-fr}
+Seja $\psi:Y'\to Y$ um morfismo, e ponhamos $\mathcal{E}'=\psi^*(\mathcal{E})$.
+Se o $Y$-morfismo $r:X\to P$ corresponde ao homomorfismo $\varphi:q^*(\mathcal{E})\to\mathcal{L}$, então o $Y'$-morfismo
+\[
+  r_{(Y')}:X_{(Y')}\longrightarrow P'=\mathbf{P}(\mathcal{E}')
+\]
+corresponde a $\varphi_{(Y')}:q_{(Y')}^*(\mathcal{E}')=
+  q^*(\mathcal{E})\otimes_Y\mathcal{O}_{Y'}\to
+\mathcal{L}\otimes_Y\mathcal{O}_{Y'}$.
+Com efeito, em virtude de \sref{II.4.1.3.1-fr}, tem-se o diagrama comutativo
+\[
+  \xymatrix{
+    Y' \ar[d]
+    & P'=P_{(Y')} \ar[l]_{p_{(Y')}} \ar[d]^{u}
+    & X_{(Y')} \ar[l]_{r_{(Y')}} \ar[d]^{v}
+    \\Y
+    & P \ar[l]^{p}
+    & X \ar[l]^{r}
+  }
+\]
+
+Por \sref{II.4.1.3.2-fr}, tem-se
+\[
+  (r_{(Y')})^*(\mathcal{O}_{P'}(1))
+  =(r_{(Y')})^*(u^*(\mathcal{O}_P(1)))
+  =v^*(r^*(\mathcal{O}_P(1)))
+  =v^*(\mathcal{L})=\mathcal{L}\otimes_Y\mathcal{O}_{Y'}~;
+\]
+por outro lado, $u^*(\alpha_1^\sharp)$ não é senão o homomorfismo canônico $\alpha_1^\sharp:(p_{(Y')})^*(\mathcal{E}')\to\mathcal{O}_{P'}(1)$;
+isso se vê explicitando os homomorfismos canônicos $\alpha_1^\sharp$ em $P$ e $P'$ como em \sref{II.4.1.6-fr}.
+Daí nossa afirmação.
+\end{env}
+
+\subsection{O morfismo de Segre}
+\label{subsection:II.4.3-fr}
+
+\begin{env}[4.3.1]
+\label{II.4.3.1-fr}
+Sejam $Y$ um pré-esquema, $\mathcal{E}$ e $\mathcal{F}$ dois $\mathcal{O}_Y$-módulos quase-coerentes;
+ponhamos $P_1=\mathbf{P}(\mathcal{E})$ e $P_2=\mathbf{P}(\mathcal{F})$, e designemos por $p_1:P_1\to Y$ e $p_2:P_2\to Y$ os morfismos estruturais.
+Seja $Q=P_1\times_YP_2$, e sejam $q_1:Q\to P_1$ e $q_2:Q\to P_2$ as projeções canônicas;
+o $\mathcal{O}_Q$-módulo $\mathcal{L}=\mathcal{O}_{P_1}(1)\otimes_Y\mathcal{O}_{P_2}(1)
+=q_1^*(\mathcal{O}_{P_1}(1))\otimes_{\mathcal{O}_Q}
+q_2^*(\mathcal{O}_{P_2}(1))$ é invertível como produto tensorial de dois $\mathcal{O}_Q$-módulos invertíveis \sref[0]{0.5.4.4-fr}.
+Por outro lado, se $r=p_1\circ q_1=p_2\circ q_2$ é o morfismo estrutural $Q\to Y$, tem-se $r^*(\mathcal{E}\otimes_{\mathcal{O}_Y}\mathcal{F})
+=q_1^*(p_1^*(\mathcal{E}))\otimes_{\mathcal{O}_Q}
+q_2^*(p_2^*(\mathcal{F}))$ \sref[0]{0.4.3.3-fr};
+os homomorfismos canônicos sobrejetivos \sref{II.4.1.5.1-fr}, $p_1^*(\mathcal{E})\to\mathcal{O}_{P_1}(1)$ e $p_2^*(\mathcal{F})\to\mathcal{O}_{P_2}(1)$, dão, portanto, por produto tensorial, um homomorfismo canônico
+\[
+\label{II.4.3.1.1-fr}
+  s:r^*(\mathcal{E}\otimes_{\mathcal{O}_Y}\mathcal{F})\longrightarrow
+  \mathcal{L}
+\tag{4.3.1.1}
+\]
+evidentemente sobrejetivo;
+dele deduz-se, portanto, por \sref{II.4.2.2-fr}, um morfismo canônico, chamado \emph{morfismo de Segre}:
+\[
+\label{II.4.3.1.2-fr}
+  \varsigma:\mathbf{P}(\mathcal{E})\times_Y\mathbf{P}(\mathcal{F})
+  \longrightarrow
+  \mathbf{P}(\mathcal{E}\otimes_{\mathcal{O}_Y}\mathcal{F}).
+\tag{4.3.1.2}
+\]
+
+Explicitemos o morfismo $\varsigma$ quando $Y=\operatorname{Spec}(A)$ é afim, $\mathcal{E}=\widetilde{E}$ e $\mathcal{F}=\widetilde{F}$, sendo $E$ e $F$ dois $A$-módulos, donde $\mathcal{E}\otimes_{\mathcal{O}_Y}\mathcal{F}=(E\otimes_A F)\supertilde$ \sref[I]{I.1.3.12-fr};
+ponhamos $R=\mathbf{S}_A(E)$, $S=\mathbf{S}_A(F)$ e $T=\mathbf{S}_A(E\otimes_A F)$;
+sejam $f\in E$, $g\in F$, e consideremos o aberto afim
+\[
+  D_+(f)\times_YD_+(g)=\operatorname{Spec}(B)
+\]
+\oldpage[II]{77}
+de $Q$, onde $B=R_{(f)}\otimes_AS_{(g)}$;
+a restrição de $\mathcal{L}$ a esse aberto afim é $\widetilde{L}$, onde
+\[
+  L=(R(1))_{(f)}\otimes_A(S(1))_{(g)}
+\]
+e o elemento $c=(f/1)\otimes(g/1)$ é um gerador de $L$ considerado como $B$-módulo livre \sref{II.2.5.7-fr}.
+O homomorfismo \sref{II.4.3.1.1-fr} corresponde ao homomorfismo
+\[
+  (x\otimes y)\otimes b\to b((x/1)\otimes(y/1))
+\]
+de $(E\otimes_A F)\otimes_AB$ em $L$.
+Com a notação de \sref{II.3.7.2-fr}, tem-se, portanto, $v_1(x\otimes y)=(x/f)\otimes(y/g)$;
+a restrição de $\varsigma$ a $D_+(f)\times_YD_+(g)$ é um morfismo desse esquema afim em $D_+(f\otimes g)$, correspondente ao homomorfismo de anéis $\omega:T_{(f\otimes g)}\to R_{(f)}\otimes_AS_{(g)}$ tal que
+\[
+\label{II.4.3.1.3-fr}
+  \omega((x\otimes y)/(f\otimes g))=(x/f)\otimes(y/g)
+\tag{4.3.1.3}
+\]
+para $x\in E$ e $y\in F$.
+\end{env}
+
+\begin{env}[4.3.2]
+\label{II.4.3.2-fr}
+Resulta de \sref{II.4.2.3-fr} que se tem um isomorfismo canônico
+\[
+\label{II.4.3.2.1-fr}
+  \tau:\varsigma^*(\mathcal{O}_P(1))\xrightarrow{\sim}
+  \mathcal{O}_{P_1}(1)\otimes_Y\mathcal{O}_{P_2}(1)
+\tag{4.3.2.1}
+\]
+onde se pôs $P=\mathbf{P}(\mathcal{E}\otimes_{\mathcal{O}_Y}\mathcal{F})$.
+Mostremos que, para $x\in\Gamma(Y,\mathcal{E})$ e $y\in\Gamma(Y,\mathcal{F})$, tem-se
+\[
+\label{II.4.3.2.2-fr}
+  \tau(\alpha_1(x\otimes y))=\alpha_1(x)\otimes\alpha_1(y).
+\tag{4.3.2.2}
+\]
+
+Com efeito, fica-se reduzido ao caso em que $Y$ é afim, e tem-se então, com a notação de \sref{II.4.3.1-fr} e de \sref{II.2.6.2-fr}, $\alpha_1^{f\otimes g}(x\otimes y)=(x\otimes y)/1$ em $(T(1))_{(f\otimes g)}$, $\alpha_1^f(x)=x/1$ em $(R(1))_{(f)}$ e $\alpha_1^g(y)=y/1$ em $(S(1))_{(g)}$.
+A definição de $\tau$ dada em \sref{II.4.2.3-fr} e o cálculo de $v_1$ feito em \sref{II.4.3.1-fr} provam então imediatamente \sref{II.4.3.2.2-fr}.
+Daí se deduz a fórmula
+\[
+\label{II.4.3.2.3-fr}
+  \varsigma^{-1}(P_{x\otimes y})=(P_1)_x\times_Y(P_2)_y
+\tag{4.3.2.3}
+\]
+com a notação de \sref{II.3.1.4-fr}.
+Com efeito, levando em conta \sref{II.3.3.3-fr}, a fórmula \sref{II.4.3.2.2-fr} reduz-se (voltando ao caso afim, com o auxílio de \sref[I]{I.3.2.7-fr} e \sref[I]{I.3.2.3-fr}) a provar o lema seguinte:
+
+\begin{lemma}[4.3.2.4]
+\label{II.4.3.2.4-fr}
+Sejam $B$ e $B'$ duas $A$-álgebras, e sejam $Y=\operatorname{Spec}(A)$, $Z=\operatorname{Spec}(B)$ e $Z'=\operatorname{Spec}(B')$;
+quaisquer que sejam $t\in B$ e $t'\in B'$, tem-se $D(t\otimes t')=D(t)\times_YD(t')$.
+\end{lemma}
+
+\begin{proof}
+Com efeito, se $p:Z\times_YZ'\to Z$ e $p':Z\times_YZ'\to Z'$ são as projeções canônicas, resulta de \sref[I]{I.1.2.2.2-fr} que $p^{-1}(D(t))=D(t\otimes1)$ e $p'^{-1}(D(t'))=D(1\otimes t')$;
+a conclusão resulta de \sref[I]{I.3.2.7-fr} e \sref[I]{I.1.1.9.1-fr}, pois $(t\otimes1)(1\otimes t')=t\otimes t'$.
+\end{proof}
+\end{env}
+
+\begin{proposition}[4.3.3]
+\label{II.4.3.3-fr}
+O morfismo de Segre é uma imersão fechada.
+\end{proposition}
+
+\begin{proof}
+Sendo a questão local sobre $Y$, fica-se reduzido ao caso em que $Y$ é afim.
+Com a notação de \sref{II.4.3.1-fr} e \sref{II.4.3.2-fr}, os $D_+(f\otimes g)$ formam então uma base da topologia de $P$, pois os $f\otimes g$ geram $T$ quando $f$ percorre $E$ e $g$ percorre $F$.
+Por outro lado, tem-se, em virtude de \sref{II.4.3.2.3-fr}, $\varsigma^{-1}(D_+(f\otimes g))=D_+(f)\times_YD_+(g)$.
+Basta, portanto, por \sref[I]{I.4.2.4-fr}, provar que a restrição de $\varsigma$ a $D_+(f)\times_YD_+(g)$ é uma imersão fechada em $D_+(f\otimes g)$.
+Ora, com a mesma notação, a fórmula \sref{II.4.3.1.3-fr} mostra que $\omega$ é \emph{sobrejetivo}, o que termina a demonstração.
+\end{proof}
+
+\begin{env}[4.3.4]
+\label{II.4.3.4-fr}
+O morfismo de Segre é \emph{funtorial} em $\mathcal{E}$ e $\mathcal{F}$, quando se restringem os
+\oldpage[II]{78}
+homomorfismos de $\mathcal{O}_Y$-módulos quase-coerentes aos homomorfismos \emph{sobrejetivos}.
+Com efeito, é preciso mostrar que, se $\mathcal{E}\to\mathcal{E}'$ é um $\mathcal{O}_Y$-homomorfismo sobrejetivo, o diagrama
+\[
+  \xymatrix{
+    \mathbf{P}(\mathcal{E}')\times\mathbf{P}(\mathcal{F})
+      \ar[r]^{j\times1} \ar[d]_{\varsigma}
+    & \mathbf{P}(\mathcal{E})\times\mathbf{P}(\mathcal{F})
+      \ar[d]^{\varsigma}
+    \\\mathbf{P}(\mathcal{E}'\otimes\mathcal{F}) \ar[r]
+    & \mathbf{P}(\mathcal{E}\otimes\mathcal{F})
+  }
+\]
+é comutativo, denotando $j$ a imersão fechada canônica $\mathbf{P}(\mathcal{E}')\to\mathbf{P}(\mathcal{E})$.
+Ponhamos $P_1'=\mathbf{P}(\mathcal{E}')$ e conservemos, de resto, a notação de \sref{II.4.3.1-fr};
+$j\times1$ é uma imersão fechada \sref[I]{I.4.3.1-fr} e tem-se, a menos de isomorfismos,
+\[
+  (j\times1)^*(\mathcal{O}_{P_1}(1)\otimes\mathcal{O}_{P_2}(1))
+  =j^*(\mathcal{O}_{P_1}(1))\otimes\mathcal{O}_{P_2}(1)
+  =\mathcal{O}_{P_1'}(1)\otimes\mathcal{O}_{P_2}(1)
+\]
+em virtude de \sref{II.4.1.2.1-fr} e de \sref[I]{I.9.1.5-fr};
+nossa afirmação resulta, portanto, de \sref{II.4.2.8-fr} e \sref{II.4.2.9-fr}.
+\end{env}
+
+\begin{env}[4.3.5]
+\label{II.4.3.5-fr}
+Com a notação de \sref{II.4.3.1-fr}, seja $\psi:Y'\to Y$ um morfismo, e ponhamos $\mathcal{E}'=\psi^*(\mathcal{E})$ e $\mathcal{F}'=\psi^*(\mathcal{F})$;
+então o morfismo de Segre $\mathbf{P}(\mathcal{E}')\times\mathbf{P}(\mathcal{F}')
+\to\mathbf{P}(\mathcal{E}'\otimes\mathcal{F}')$ identifica-se com $\varsigma_{(Y')}$.
+Com efeito, conservando a notação de \sref{II.4.3.1-fr}, ponhamos, além disso, $P_1'=\mathbf{P}(\mathcal{E}')$ e $P_2'=\mathbf{P}(\mathcal{F}')$;
+sabe-se por \sref{II.4.1.3.1-fr} que $P_i'$ se identifica com $(P_i)_{(Y')}$ ($i=1,2$), de modo que o morfismo estrutural $P_1'\times P_2'\to Y'$ se identifica com $r_{(Y')}$.
+Por outro lado, $\mathcal{E}'\otimes\mathcal{F}'$ identifica-se com $\psi^*(\mathcal{E}\otimes\mathcal{F})$, portanto $\mathbf{P}(\mathcal{E}'\otimes\mathcal{F}')$ identifica-se com $(\mathbf{P}(\mathcal{E}\otimes\mathcal{F}))_{(Y')}$ \sref{II.4.1.3.1-fr}.
+Finalmente, $\mathcal{O}_{P_1'}(1)\otimes_{Y'}\mathcal{O}_{P_2'}(1)=\mathcal{L}'$ identifica-se com $\mathcal{L}\otimes_Y\mathcal{O}_{Y'}$, em virtude de \sref{II.4.1.3.2-fr} e de \sref[I]{I.9.1.11-fr}.
+O homomorfismo canônico $(r_{(Y')})^*(\mathcal{E}'\otimes\mathcal{F}')\to\mathcal{L}'$ identifica-se então com $s_{(Y')}$, e nossa afirmação resulta de \sref{II.4.2.10-fr}.
+\end{env}
+
+\begin{remark}[4.3.6]
+\label{II.4.3.6-fr}
+O pré-esquema \emph{soma} de $\mathbf{P}(\mathcal{E})$ e $\mathbf{P}(\mathcal{F})$ é igualmente canonicamente isomorfo a um \emph{subpré-esquema fechado de} $\mathbf{P}(\mathcal{E}\oplus\mathcal{F})$.
+Com efeito, os homomorfismos sobrejetivos $\mathcal{E}\oplus\mathcal{F}\to\mathcal{E}$ e $\mathcal{E}\oplus\mathcal{F}\to\mathcal{F}$ correspondem a imersões fechadas $\mathbf{P}(\mathcal{E})\to\mathbf{P}(\mathcal{E}\oplus\mathcal{F})$ e $\mathbf{P}(\mathcal{F})\to\mathbf{P}(\mathcal{E}\oplus\mathcal{F})$;
+tudo se reduz a ver que os espaços subjacentes dos subpré-esquemas fechados de $\mathbf{P}(\mathcal{E}\oplus\mathcal{F})$ assim obtidos não têm ponto em comum.
+Sendo a questão local sobre $Y$, pode-se adotar a notação de \sref{II.4.3.1-fr};
+ora, $\mathbf{S}_n(E)$ e $\mathbf{S}_n(F)$ identificam-se com submódulos de $\mathbf{S}_n(E\oplus F)$ cuja interseção se reduz a $0$;
+e, se $\mathfrak{p}$ é um ideal primo graduado de $\mathbf{S}(E)$ tal que $\mathfrak{p}\cap\mathbf{S}_n(E)\neq\mathbf{S}_n(E)$ para todo $n\geq0$, corresponde-lhe em $\mathbf{S}(E\oplus F)$ um ideal primo graduado cuja interseção com $\mathbf{S}_n(E)$ é $\mathfrak{p}\cap\mathbf{S}_n(E)$, mas que \emph{contém} $\mathbf{S}_+(F)$, como se vê imediatamente;
+dois pontos de $\operatorname{Proj}(\mathbf{S}(E))$ e $\operatorname{Proj}(\mathbf{S}(F))$, respectivamente, não podem, portanto, ter a mesma imagem em $\operatorname{Proj}(\mathbf{S}(E\oplus F))$.
+\end{remark}
+
+\subsection{Imersões nos fibrados projetivos; feixes muito amplos}
+\label{subsection:II.4.4-fr}
+
+\begin{proposition}[4.4.1]
+\label{II.4.4.1-fr}
+Sejam $Y$ um esquema quase-compacto, ou um pré-esquema cujo espaço subjacente é noetheriano, $q:X\to Y$ um morfismo \emph{de tipo finito} e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível.
+\begin{enumerate}
+  \item[\rm{(i)}] Sejam $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente em graus positivos e $\psi:q^*(\mathcal{S})\to\bigoplus_{n\geq0}\mathcal{L}^{\otimes n}$ um homomorfismo de álgebras graduadas.
+    Para que $r_{\mathcal{L},\psi}$ esteja definido em toda parte e seja uma imersão, é necessário e
+\oldpage[II]{79}
+suficiente que existam um inteiro $n>0$ e um $\mathcal{O}_Y$-submódulo quase-coerente \emph{de tipo finito} $\mathcal{E}$ de $\mathcal{S}_n$ tais que o homomorfismo $\psi'=\psi_n\circ q^*(j):q^*(\mathcal{E})
+  \to\mathcal{L}^{\otimes n}=\mathcal{L}'$ (sendo $j$ a injeção $\mathcal{E}\to\mathcal{S}_n$) seja sobrejetivo e que o morfismo $r_{\mathcal{L}',\psi'}:X\to\mathbf{P}(\mathcal{E})$ seja uma imersão.
+  \item[\rm{(ii)}] Sejam $\mathcal{F}$ um $\mathcal{O}_Y$-módulo quase-coerente e $\varphi:q^*(\mathcal{F})\to\mathcal{L}$ um homomorfismo sobrejetivo.
+    Para que o morfismo $r_{\mathcal{L},\varphi}$ seja uma imersão $X\to\mathbf{P}(\mathcal{F})$, é necessário e suficiente que exista um $\mathcal{O}_Y$-submódulo quase-coerente \emph{de tipo finito} $\mathcal{E}$ de $\mathcal{F}$ tal que o homomorfismo $\varphi'=\varphi\circ q^*(j):q^*(\mathcal{E})\to\mathcal{L}$ (onde $j:\mathcal{E}\to\mathcal{F}$ é a injeção canônica) seja sobrejetivo e que $r_{\mathcal{L},\varphi'}:X\to\mathbf{P}(\mathcal{E})$ seja uma imersão.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\medskip\noindent
+\begin{enumerate}
+  \item[\rm{(i)}] O fato de $r_{\mathcal{L},\psi}$ estar definido em toda parte e ser uma imersão equivale, por \sref{II.3.8.5-fr}, à existência de $n>0$ e de $\mathcal{E}$ tais que, se $\mathcal{S}'$ é a subálgebra de $\mathcal{S}$ gerada por $\mathcal{E}$, o homomorfismo $q^*(\mathcal{E})\to\mathcal{L}^{\otimes n}$ seja sobrejetivo e que $r_{\mathcal{L},\psi'}:X\to\operatorname{Proj}(\mathcal{S}')$ esteja definido em toda parte e seja uma imersão.
+    Tem-se, por outro lado, um homomorfismo canônico sobrejetivo $\mathbf{S}(\mathcal{E})\to\mathcal{S}'$, ao qual corresponde uma imersão fechada $\operatorname{Proj}(\mathcal{S}')\to\mathbf{P}(\mathcal{E})$ \sref{II.3.6.2-fr};
+    daí a conclusão.
+  \item[\rm{(ii)}] Como $\mathcal{F}$ é limite indutivo de seus submódulos quase-coerentes de tipo finito $\mathcal{E}_\lambda$ \sref[I]{I.9.4.9-fr}, $\mathbf{S}(\mathcal{F})$ é limite indutivo dos $\mathbf{S}(\mathcal{E}_\lambda)$;
+    a conclusão resulta então de \sref{II.3.8.4-fr}, observando que, na demonstração de \sref{II.3.8.4-fr}, podem-se tomar todos os $n_i$ iguais a $1$:
+    com efeito (supondo $Y$ afim), se $r=r_{\mathcal{L},\varphi}$ é uma imersão, $r(X)$ é um subespaço quase-compacto de $\mathbf{P}(\mathcal{F})$ que se pode recobrir por um número finito de abertos de $\mathbf{P}(\mathcal{F})$ da forma $D_+(f)$, com $f\in F$, tais que $D_+(f)\cap r(X)$ seja fechado.
+\end{enumerate}
+\end{proof}
+
+\begin{definition}[4.4.2]
+\label{II.4.4.2-fr}
+Sejam $Y$ um pré-esquema e $q:X\to Y$ um morfismo.
+Diz-se que um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ é \emph{muito amplo} para $q$ \textup{(ou} muito amplo para $Y$\textup{, ou simplesmente} muito amplo\textup{, se daí não resultar confusão)} se existem um $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{E}$ e uma $Y$-imersão $i$ de $X$ em $P=\mathbf{P}(\mathcal{E})$ tais que $\mathcal{L}$ seja isomorfo a $i^*(\mathcal{O}_P(1))$.
+\end{definition}
+
+É equivalente \sref{II.4.2.3-fr} dizer que existem um $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{E}$ e um homomorfismo \emph{sobrejetivo} $\varphi:q^*(\mathcal{E})\to\mathcal{L}$ tais que $r_{\mathcal{L},\varphi}:X\to\mathbf{P}(\mathcal{E})$ seja uma \emph{imersão}.
+
+Observa-se que a existência de um $\mathcal{O}_X$-módulo muito amplo relativamente a $Y$ implica que $q$ é \emph{separado} (\sref{II.3.1.3-fr} e \sref[I]{I.5.5.1-fr}[(i) e (ii)]).
+
+\begin{corollary}[4.4.3]
+\label{II.4.4.3-fr}
+Suponhamos que existam uma $\mathcal{O}_Y$-álgebra graduada quase-coerente $\mathcal{S}$ gerada por $\mathcal{S}_1$ e uma $Y$-imersão $i:X\to P=\operatorname{Proj}(\mathcal{S})$ tal que $\mathcal{L}$ seja isomorfo a $i^*(\mathcal{O}_P(1))$;
+então $\mathcal{L}$ é muito amplo relativamente a $q$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, se $\mathcal{F}=\mathcal{S}_1$, o homomorfismo canônico $\mathbf{S}(\mathcal{F})\to\mathcal{S}$ é sobrejetivo; portanto, compondo a imersão fechada correspondente $\operatorname{Proj}(\mathcal{S})\to\mathbf{P}(\mathcal{F})$ \sref{II.3.6.2-fr} e a imersão $i$, obtém-se uma imersão $j:X\to\mathbf{P}(\mathcal{F})=P'$ tal que $\mathcal{L}$ é isomorfo a $j^*(\mathcal{O}_{P'}(1))$ \sref{II.3.6.3-fr}.
+\end{proof}
+
+\begin{proposition}[4.4.4]
+\label{II.4.4.4-fr}
+Sejam $q:X\to Y$ um morfismo quase-compacto e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível.
+As propriedades seguintes são equivalentes:
+\begin{enumerate}
+  \item[\rm{(a)}] $\mathcal{L}$ é muito amplo relativamente a $q$.
+  \item[\rm{(b)}] $q_*(\mathcal{L})$ é quase-coerente, o homomorfismo canônico $\sigma:q^*(q_*(\mathcal{L}))\to\mathcal{L}$ é sobrejetivo, e o morfismo $r_{\mathcal{L},\sigma}:X\to\mathbf{P}(q_*(\mathcal{L}))$ é uma imersão.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Como $q$ é quase-compacto, sabe-se que $q_*(\mathcal{L})$ é quase-coerente se $q$ é separado \sref[I]{I.9.2.2-fr}.
+\oldpage[II]{80}
+Sabe-se, por \sref{II.3.4.7-fr}, que a existência de um homomorfismo sobrejetivo $\varphi:q^*(\mathcal{E})\to\mathcal{L}$ (sendo $\mathcal{E}$ um $\mathcal{O}_Y$-módulo quase-coerente) implica que $\sigma$ é sobrejetivo;
+além disso, à fatoração $q^*(\mathcal{E})\to q^*(q_*(\mathcal{L}))\xrightarrow{\sigma}\mathcal{L}$ de $\varphi$ corresponde canonicamente uma fatoração
+\[
+  q^*(\mathbf{S}(\mathcal{E}))
+    \longrightarrow q^*(\mathbf{S}(q_*(\mathcal{L})))
+    \longrightarrow\bigoplus_{n\geq0}\mathcal{L}^{\otimes n}
+\]
+portanto, por \sref{II.3.8.3-fr}, a hipótese de que $r_{\mathcal{L},\varphi}$ seja uma imersão implica que o mesmo vale para $j=r_{\mathcal{L},\sigma}$;
+além disso, por \sref{II.4.2.4-fr}, $\mathcal{L}$ é isomorfo a $j^*(\mathcal{O}_{P'}(1))$, pondo $P'=\mathbf{P}(q_*(\mathcal{L}))$.
+Vê-se, pois, que \textit{(a)} e \textit{(b)} são equivalentes.
+\end{proof}
+
+\begin{corollary}[4.4.5]
+\label{II.4.4.5-fr}
+Suponhamos que $q$ seja quase-compacto.
+Para que $\mathcal{L}$ seja muito amplo relativamente a $Y$, é necessário e suficiente que exista uma cobertura aberta $(U_\alpha)$ de $Y$ tal que $\mathcal{L}|q^{-1}(U_\alpha)$ seja muito amplo relativamente a $U_\alpha$, para todo $\alpha$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, a condição~\textit{(b)} de \sref{II.4.4.4-fr} é local sobre $Y$.
+\end{proof}
+
+\begin{proposition}[4.4.6]
+\label{II.4.4.6-fr}
+Sejam $Y$ um esquema quase-compacto, ou um pré-esquema cujo espaço subjacente seja noetheriano, $q:X\to Y$ um morfismo \emph{de tipo finito}, e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível.
+Então as condições~\textup{(a)} e~\textup{(b)} de \sref{II.4.4.4-fr} são equivalentes às seguintes:
+\begin{enumerate}
+  \item[\rm{(a')}] Existe um $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{E}$ \emph{de tipo finito} e um homomorfismo sobrejetivo $\varphi:q^*(\mathcal{E})\to\mathcal{L}$ tal que $r_{\mathcal{L},\varphi}$ seja uma imersão.
+  \item[\rm{(b')}] Existe um $\mathcal{O}_Y$-submódulo quase-coerente $\mathcal{E}$ de $q_*(\mathcal{L})$, \emph{de tipo finito}, que possui as propriedades enunciadas em~\textup{(a')}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+É claro que \textit{(a')} ou \textit{(b')} implica \textit{(a)};
+por outro lado, \textit{(a)} implica \textit{(a')} em virtude de \sref{II.4.4.1-fr}, e, do mesmo modo, \textit{(b)} implica \textit{(b')}.
+\end{proof}
+
+\begin{corollary}[4.4.7]
+\label{II.4.4.7-fr}
+Suponhamos que $Y$ seja um esquema quase-compacto ou um pré-esquema noetheriano.
+Se $\mathcal{L}$ é muito amplo para $q$, existe uma $\mathcal{O}_Y$-álgebra graduada quase-coerente $\mathcal{S}$ tal que $\mathcal{S}_1$ seja de tipo finito e gere $\mathcal{S}$, e uma $Y$-imersão \emph{aberta dominante} $i:X\to P=\operatorname{Proj}(\mathcal{S})$ tal que $\mathcal{L}$ seja isomorfo a $i^*(\mathcal{O}_P(1))$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, verifica-se a condição~\textit{(b')} de \sref{II.4.4.6-fr};
+o morfismo estrutural $p:\mathbf{P}(\mathcal{E})=P'\to Y$ é então separado e de tipo finito \sref{II.3.1.3-fr}, de modo que $P'$ é um esquema quase-compacto (resp. um pré-esquema noetheriano) se $Y$ é um esquema quase-compacto (resp. um pré-esquema noetheriano).
+Seja $Z$ o fecho (\EGAHyperref[I.9.5.10-fr]{I, 9.5.10}) do subpré-esquema $X'$ de $P'$ associado à imersão $j=r_{\mathcal{L},\varphi}$ de $X$ em $P'$;
+é claro que $j$ se fatora em a injeção canônica $Z\to P'$ e em uma imersão aberta dominante $i:X\to Z$.
+Mas $Z$ identifica-se com um pré-esquema $\operatorname{Proj}(\mathcal{S})$, onde $\mathcal{S}$ é uma $\mathcal{O}_Y$-álgebra graduada, quociente de $\mathbf{S}(\mathcal{E})$ por um feixe graduado quase-coerente de ideais \sref{II.3.6.2-fr}, e é claro que $\mathcal{S}_1$ é de tipo finito e gera $\mathcal{S}$;
+além disso, $\mathcal{O}_Z(1)$ é a imagem inversa de $\mathcal{O}_{P'}(1)$ pela injeção canônica \sref{II.3.6.3-fr}, logo $\mathcal{L}=i^*(\mathcal{O}_Z(1))$.
+\end{proof}
+
+\begin{proposition}[4.4.8]
+\label{II.4.4.8-fr}
+Sejam $q:X\to Y$ um morfismo, $\mathcal{L}$ um $\mathcal{O}_X$-módulo muito amplo relativamente a $q$, e $\mathcal{L}'$ um $\mathcal{O}_X$-módulo invertível, tais que exista um $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{E}'$ e um homomorfismo sobrejetivo $q^*(\mathcal{E}')\to\mathcal{L}'$.
+Então $\mathcal{L}\otimes_{\mathcal{O}_X}\mathcal{L}'$ é muito amplo relativamente a $q$.
+\end{proposition}
+
+\begin{proof}
+A hipótese implica a existência de um $Y$-morfismo $r':X\to P'=\mathbf{P}(\mathcal{E}')$ tal que $\mathcal{L}'=r'^*(\mathcal{O}_{P'}(1))$ \sref{II.4.2.1-fr}.
+Existe, por hipótese, um $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{E}$ e uma
+\oldpage[II]{81}
+$Y$-imersão $r:X\to P=\mathbf{P}(\mathcal{E})$ tal que $\mathcal{L}=r^*(\mathcal{O}_P(1))$.
+Ponhamos $Q=\mathbf{P}(\mathcal{E}\otimes\mathcal{E}')$ e consideremos o morfismo de Segre $\varsigma:P\times_YP'\to Q$ \sref{II.4.3.1-fr}.
+Como $r$ é uma imersão, o mesmo vale para $(r,r')_Y:X\to P\times_YP'$ \sref[I]{I.5.3.14-fr};
+mas, como $\varsigma$ é uma imersão \sref{II.4.3.3-fr}, o mesmo vale para $r'':X\xrightarrow{(r,r')}P\times_YP'\xrightarrow{\varsigma}Q$.
+Por outro lado, por \sref{II.4.3.2.1-fr}, $\varsigma^*(\mathcal{O}_Q(1))$ é isomorfo a $\mathcal{O}_P(1)\otimes_Y\mathcal{O}_{P'}(1)$; logo, por \sref[I]{I.9.1.4-fr}, $r''^*(\mathcal{O}_Q(1))$ é isomorfo a $\mathcal{L}\otimes\mathcal{L}'$, o que demonstra a proposição.
+\end{proof}
+
+\begin{corollary}[4.4.9]
+\label{II.4.4.9-fr}
+Seja $q:X\to Y$ um morfismo.
+\begin{enumerate}
+  \item[\rm{(i)}] Seja $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível, e $\mathcal{K}$ um $\mathcal{O}_Y$-módulo invertível.
+  Para que $\mathcal{L}$ seja muito amplo relativamente a $q$, é necessário e suficiente que $\mathcal{L}\otimes q^*(\mathcal{K})$ o seja.
+  \item[\rm{(ii)}] Se $\mathcal{L}$ e $\mathcal{L}'$ são dois $\mathcal{O}_X$-módulos muito amplos relativamente a $q$, o mesmo vale para $\mathcal{L}\otimes\mathcal{L}'$;
+  em particular, $\mathcal{L}^{\otimes n}$ é muito amplo relativamente a $q$ para todo $n>0$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+A afirmação~(ii) é consequência imediata de \sref{II.4.4.8-fr}, assim como a necessidade da condição~(i);
+por outro lado, se $\mathcal{L}\otimes q^*(\mathcal{K})$ é muito amplo, o mesmo vale para $(\mathcal{L}\otimes q^*(\mathcal{K}))\otimes q^*(\mathcal{K}^{-1})$ em virtude do que precede, e este último $\mathcal{O}_X$-módulo é isomorfo a $\mathcal{L}$ (\sref[0]{0.5.4.3-fr} e \sref[0]{0.5.4.5-fr}).
+\end{proof}
+
+\begin{proposition}[4.4.10]
+\label{II.4.4.10-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[\rm{(i)}] Para todo pré-esquema $Y$, todo $\mathcal{O}_Y$-módulo invertível $\mathcal{L}$ é muito amplo relativamente ao morfismo identidade $1_Y$.
+  \item[\rm{(i \emph{bis})}] Sejam $f:X\to Y$ um morfismo e $j:X'\to X$ uma imersão.
+  Se $\mathcal{L}$ é um $\mathcal{O}_X$-módulo muito amplo relativamente a $f$, então $j^*(\mathcal{L})$ é muito amplo relativamente a $f\circ j$.
+  \item[\rm{(ii)}] Sejam $Z$ um pré-esquema quase-compacto, $f:X\to Y$ um morfismo de tipo finito, $g:Y\to Z$ um morfismo quase-compacto, $\mathcal{L}$ um $\mathcal{O}_X$-módulo muito amplo relativamente a $f$, e $\mathcal{K}$ um $\mathcal{O}_Y$-módulo muito amplo relativamente a $g$.
+  Então existe um inteiro $n_0>0$ tal que $\mathcal{L}\otimes f^*(\mathcal{K}^{\otimes n})$ seja muito amplo relativamente a $g\circ f$ para todo $n\geq n_0$.
+  \item[\rm{(iii)}] Sejam $f:X\to Y$ e $g:Y'\to Y$ dois morfismos, e ponhamos $X'=X_{(Y')}$.
+  Se $\mathcal{L}$ é um $\mathcal{O}_X$-módulo muito amplo relativamente a $f$, então $\mathcal{L}'=\mathcal{L}\otimes_Y\mathcal{O}_{Y'}$ é um $\mathcal{O}_{X'}$-módulo muito amplo relativamente a $f_{(Y')}$.
+  \item[\rm{(iv)}] Sejam $f_i:X_i\to Y_i$ ($i=1,2$) dois $S$-morfismos.
+  Se $\mathcal{L}_i$ é um $\mathcal{O}_{X_i}$-módulo muito amplo relativamente a $f_i$ ($i=1,2$), então $\mathcal{L}_1\otimes_S\mathcal{L}_2$ é muito amplo relativamente a $f_1\times_Sf_2$.
+  \item[\rm{(v)}] Sejam $f:X\to Y$ e $g:Y\to Z$ dois morfismos.
+  Se um $\mathcal{O}_X$-módulo $\mathcal{L}$ é muito amplo relativamente a $g\circ f$, então $\mathcal{L}$ é muito amplo relativamente a $f$.
+  \item[\rm{(vi)}] Sejam $f:X\to Y$ um morfismo e $j$ a injeção canônica $X_{\mathrm{red}}\to X$.
+  Se $\mathcal{L}$ é um $\mathcal{O}_X$-Módulo muito amplo relativamente a $f$, então $j^*(\mathcal{L})$ é muito amplo relativamente a $f_{\mathrm{red}}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A propriedade~(i~\emph{bis}) decorre imediatamente da definição \sref{II.4.4.2-fr}, e é imediato que (vi) se deduz formalmente de (i~\emph{bis}) e de (v) por um raciocínio calcado no da demonstração de \sref[I]{I.5.5.12-fr}, que deixamos ao leitor.
+Para demonstrar (v), consideremos, como em \sref[I]{I.5.5.12-fr}, a fatoração $X\xrightarrow{\Gamma_f}X\times_ZY\xrightarrow{p_2}Y$, observando que $p_2=(g\circ f)\times1_Y$.
+Resulta da hipótese e de (i) e (iv) que $\mathcal{L}\otimes_{\mathcal{O}_Z}\mathcal{O}_Y$ é muito amplo para $p_2$;
+por outro lado, $\mathcal{L}=\Gamma_f^*(\mathcal{L}\otimes_{\mathcal{O}_Z}\mathcal{O}_Y)$ \sref[I]{I.9.1.4-fr}, e $\Gamma_f$ é uma imersão \sref[I]{I.5.3.11-fr};
+pode-se, pois, aplicar (i~\emph{bis}).
+\oldpage[II]{82}
+Para demonstrar (i), aplica-se a definição \sref{II.4.4.2-fr} com $\mathcal{E}=\mathcal{L}$, observando que, então, $\mathbf{P}(\mathcal{E})$ se identifica com $Y$ \sref{II.4.1.4-fr}.
+
+Demonstremos (iii).
+Existe um $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{E}$ e uma $Y$-imersão $i:X\to\mathbf{P}(\mathcal{E})=P$ tal que $\mathcal{L}=i^*(\mathcal{O}_P(1))$;
+então, se se puser $\mathcal{E}'=g^*(\mathcal{E})$, $\mathcal{E}'$ é um $\mathcal{O}_{Y'}$-módulo quase-coerente, e tem-se $P'=\mathbf{P}(\mathcal{E}')=P_{(Y')}$ \sref{II.4.1.3.1-fr}; $i_{(Y')}$ é uma imersão de $X_{(Y')}$ em $P'$ \sref[I]{I.4.3.2-fr}, e $\mathcal{L}'$ é isomorfo a $(i_{(Y')})^*(\mathcal{O}_{P'}(1))$ \sref{II.4.2.10-fr}.
+
+Para demonstrar (iv), observemos que existe, por hipótese, uma $Y_i$-imersão $r_i:X_i\to P_i=\mathbf{P}(\mathcal{E}_i)$, onde $\mathcal{E}_i$ é um $\mathcal{O}_{Y_i}$-módulo quase-coerente, e $\mathcal{L}_i=r_i^*(\mathcal{O}_{P_i}(1))$ ($i=1,2$);
+$r_1\times_Sr_2$ é uma $S$-imersão de $X_1\times_SX_2$ em $P_1\times_SP_2$ \sref[I]{I.4.3.1-fr}, e a imagem inversa de $\mathcal{O}_{P_1}(1)\otimes_S\mathcal{O}_{P_2}(1)$ por essa imersão é $\mathcal{L}_1\otimes_S\mathcal{L}_2$.
+Por outro lado, ponhamos $T=Y_1\times_SY_2$, e sejam $p_1,p_2$ as projeções respectivas de $T$ em $Y_1,Y_2$.
+Se se puser $P_i'=\mathbf{P}(p_i^*(\mathcal{E}_i))$ ($i=1,2$), tem-se, por \sref{II.4.1.3.1-fr}, $P_i'=P_i\times_{Y_i}T$, de onde
+\[
+  P_1'\times_TP_2'
+  =(P_1\times_{Y_1}T)\times_T(P_2\times_{Y_2}T)
+  =P_1\times_{Y_1}(T\times_{Y_2}P_2)
+  =P_1\times_{Y_1}(Y_1\times_SP_2)
+  =P_1\times_SP_2
+\]
+salvo isomorfismo canônico.
+Do mesmo modo, tem-se $\mathcal{O}_{P_i'}(1)=\mathcal{O}_{P_i}(1)\otimes_{Y_i}\mathcal{O}_T$ \sref{II.4.1.3.2-fr}, e um cálculo análogo (baseado, em particular, em \sref[I]{I.9.1.9.1-fr} e \sref[I]{I.9.1.2-fr}) mostra que, na identificação precedente, $\mathcal{O}_{P_1'}(1)\otimes_T\mathcal{O}_{P_2'}(1)$ se identifica com $\mathcal{O}_{P_1}(1)\otimes_S\mathcal{O}_{P_2}(1)$.
+Pode-se, pois, considerar $r_1\times_Sr_2$ como uma $T$-imersão de $X_1\times_SX_2$ em $P_1'\times_TP_2'$, sendo a imagem inversa de $\mathcal{O}_{P_1'}(1)\otimes_T\mathcal{O}_{P_2'}(1)$ por essa imersão igual a $\mathcal{L}_1\otimes_S\mathcal{L}_2$.
+Termina-se então o raciocínio como em \sref{II.4.4.8-fr}, utilizando o morfismo de Segre.
+
+Resta demonstrar (ii).
+Pode-se primeiro restringir ao caso em que $Z$ é um esquema afim, pois, em geral, existe uma cobertura finita $(U_i)$ de $Z$ por abertos afins;
+se a proposição estiver demonstrada para $\mathcal{K}|g^{-1}(U_i)$, $\mathcal{L}|f^{-1}(g^{-1}(U_i))$ e um inteiro $n_i$, bastará tomar para $n_0$ o maior dos $n_i$ a fim de demonstrar a proposição para $\mathcal{K}$ e $\mathcal{L}$ \sref{II.4.4.5-fr}.
+A hipótese implica que $f$ e $g$ são morfismos separados, logo $X$ e $Y$ são \emph{esquemas} quase-compactos.
+
+Existe uma imersão $r:X\to P=\mathbf{P}(\mathcal{E})$, onde $\mathcal{E}$ é um $\mathcal{O}_Y$-módulo quase-coerente \emph{de tipo finito}, e $\mathcal{L}=r^*(\mathcal{O}_P(1))$, em virtude de \sref{II.4.4.6-fr}.
+Veremos que existe um $\mathcal{O}_P$-módulo $\mathcal{M}$ \emph{muito amplo} relativamente ao morfismo composto $P\xrightarrow{h}Y\xrightarrow{g}Z$, tal que $\mathcal{O}_P(1)$ seja isomorfo a $\mathcal{M}\otimes_Y\mathcal{K}^{\otimes(-m)}$ para algum inteiro $m$.
+Para $n\geq m+1$, $\mathcal{O}_P(1)\otimes_Y\mathcal{K}^{\otimes n}$ será, portanto, muito amplo para $Z$ em virtude da hipótese e de (iv) aplicado aos morfismos $h:P\to Y$ e $1_Y$;
+como $r$ é uma imersão e $\mathcal{L}\otimes f^*(\mathcal{K}^{\otimes n})
+=r^*(\mathcal{O}_P(1)\otimes_Y\mathcal{K}^{\otimes n})$, a conclusão resultará de (i~\emph{bis}).
+Para estabelecer nossa afirmação sobre $\mathcal{O}_P(1)$, utilizaremos o lema seguinte:
+
+\begin{lemma}[4.4.10.1]
+\label{II.4.4.10.1-fr}
+Sejam $Z$ um esquema quase-compacto, ou um pré-esquema cujo espaço subjacente seja noetheriano, $g:Y\to Z$ um morfismo quase-compacto, $\mathcal{K}$ um $\mathcal{O}_Y$-módulo invertível muito amplo para $g$, e $\mathcal{E}$ um $\mathcal{O}_Y$-módulo quase-coerente de tipo finito.
+Existe então um inteiro $m_0$ tal que, para todo $m\geq m_0$, $\mathcal{E}$ seja isomorfo a um quociente de um $\mathcal{O}_Y$-módulo da forma $g^*(\mathcal{F})\otimes\mathcal{K}^{\otimes(-m)}$, onde $\mathcal{F}$ é um $\mathcal{O}_Z$-módulo quase-coerente de tipo finito (dependente de $m$).
+\end{lemma}
+
+Esse lema será demonstrado em \sref{II.4.5.10.1-fr};
+o leitor poderá verificar que \sref{II.4.4.10-fr} não é utilizado em parte alguma de \sref{subsection:II.4.5-fr}.
+\oldpage[II]{83}
+Admitido esse lema, existe uma imersão fechada $j_1$ de $P$ em
+\[
+  P_1=\mathbf{P}(g^*(\mathcal{F})\otimes\mathcal{K}^{\otimes(-m)})
+\]
+tal que $\mathcal{O}_P(1)$ seja isomorfo a $j_1^*(\mathcal{O}_{P_1}(1))$ \sref{II.4.1.2-fr}.
+Por outro lado, existe um isomorfismo de $P_1$ sobre $P_2=\mathbf{P}(g^*(\mathcal{F}))$ que identifica $\mathcal{O}_{P_1}(1)$ com $\mathcal{O}_{P_2}(1)\otimes_Y\mathcal{K}^{\otimes(-m)}$ \sref{II.4.1.4-fr};
+tem-se, portanto, uma imersão fechada $j_2:P\to P_2$ tal que $\mathcal{O}_P(1)$ seja isomorfo a $j_2^*(\mathcal{O}_{P_2}(1))\otimes_Y\mathcal{K}^{\otimes(-m)}$.
+Finalmente, $P_2$ identifica-se com $P_3\times_ZY$, onde $P_3=\mathbf{P}(\mathcal{F})$, e $\mathcal{O}_{P_2}(1)$ com $\mathcal{O}_{P_3}(1)\otimes_Z\mathcal{O}_Y$ \sref{II.4.1.3-fr}.
+Por definição, $\mathcal{O}_{P_3}(1)$ é muito amplo para $Z$;
+como o mesmo vale para $\mathcal{K}$, conclui-se de (iv) que $\mathcal{O}_{P_2}(1)\otimes_Y\mathcal{K}$ é muito amplo para $Z$;
+o mesmo vale para $\mathcal{M}=j_2^*(\mathcal{O}_{P_2}(1)\otimes_Y\mathcal{K})$ em virtude de (i~\emph{bis}), e $\mathcal{O}_P(1)$ é isomorfo a $\mathcal{M}\otimes_Y\mathcal{K}^{\otimes(-m-1)}$, o que termina a demonstração.
+\end{proof}
+
+\begin{proposition}[4.4.11]
+\label{II.4.4.11-fr}
+Sejam $f:X\to Y$ e $f':X'\to Y$ dois morfismos, $X''$ o pré-esquema soma $X\amalg X'$, e $f''$ o morfismo $X''\to Y$ que coincide com $f$ \textup{(resp. $f'$)} em $X$ \textup{(resp. $X'$)}.
+Seja $\mathcal{L}$ \textup{(resp. $\mathcal{L}'$)} um $\mathcal{O}_X$-módulo \textup{(resp.} um $\mathcal{O}_{X'}$-módulo) invertível, e seja $\mathcal{L}''$ o $\mathcal{O}_{X''}$-módulo invertível que coincide com $\mathcal{L}$ em $X$ e com $\mathcal{L}'$ em $X'$.
+Para que $\mathcal{L}''$ seja muito amplo relativamente a $f''$, é necessário e suficiente que $\mathcal{L}$ seja muito amplo relativamente a $f$ e que $\mathcal{L}'$ seja muito amplo relativamente a $f'$.
+\end{proposition}
+
+\begin{proof}
+Fica-se reduzido imediatamente ao caso em que $Y$ é afim.
+Se $\mathcal{L}''$ é muito amplo, o mesmo vale para $\mathcal{L}$ e $\mathcal{L}'$ em virtude de \sref{II.4.4.10-fr}[(i~\emph{bis})].
+Reciprocamente, se $\mathcal{L}$ e $\mathcal{L}'$ são muito amplos, resulta imediatamente da definição \sref{II.4.4.2-fr} e de \sref{II.4.3.6-fr} que $\mathcal{L}''$ é muito amplo.
+\end{proof}
+
+\subsection{Feixes amplos}
+\label{subsection:II.4.5-fr}
+
+\begin{env}[4.5.1]
+\label{II.4.5.1-fr}
+Dados um pré-esquema $X$ e um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$, poremos, para todo $\mathcal{O}_X$-módulo $\mathcal{F}$ (quando não for possível nenhuma confusão acerca de $\mathcal{L}$), $\mathcal{F}(n)=\mathcal{F}\otimes_{\mathcal{O}_X}\mathcal{L}^{\otimes n}$ ($n\in\mathbf{Z}$);
+poremos, por outro lado, $S=\bigoplus_{n\geq0}\Gamma(X,\mathcal{L}^{\otimes n})$ (subanel graduado do anel $\Gamma_*(\mathcal{L})$ definido em \sref[0]{0.5.4.6-fr}).
+Se se considerar $X$ como um $\mathbf{Z}$-pré-esquema e se designar por $p$ o morfismo estrutural $X\to\operatorname{Spec}(\mathbf{Z})$, há uma correspondência biunívoca entre os homomorfismos $p^*(\widetilde{S})\longrightarrow\bigoplus_{n\geq0}\mathcal{L}^{\otimes n}$ de $\mathcal{O}_X$-álgebras graduadas e os endomorfismos do anel graduado $S$ \sref[I]{I.2.2.5-fr};
+o homomorfismo $\varepsilon:p^*(\widetilde{S})\longrightarrow\bigoplus_{n\geq0}\mathcal{L}^{\otimes n}$ que corresponde assim ao automorfismo \emph{identidade} de $S$ será dito \emph{canônico}.
+A ele corresponde \sref{II.3.7.1-fr} um morfismo $G(\varepsilon)\to\operatorname{Proj}(S)$, que também será dito \emph{canônico}.
+\end{env}
+
+\begin{theorem}[4.5.2]
+\label{II.4.5.2-fr}
+Sejam $X$ um esquema quase-compacto ou um pré-esquema cujo espaço subjacente seja noetheriano, $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível, e $S$ o anel graduado $\bigoplus_{n\geq0}\Gamma(X,\mathcal{L}^{\otimes n})$.
+As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\rm{(a)}] Quando $f$ percorre o conjunto dos elementos homogêneos de $S_+$, os $X_f$ formam uma base da topologia de $X$.
+  \item[\rm{(a')}] Quando $f$ percorre o conjunto dos elementos homogêneos de $S_+$, aqueles $X_f$ que são afins formam uma cobertura de $X$.
+  \item[\rm{(b)}] O morfismo canônico $G(\varepsilon)\to\operatorname{Proj}(S)$ \sref{II.4.5.1-fr} está definido em toda parte e é uma imersão aberta dominante.
+\oldpage[II]{84}
+  \item[\rm{(b')}] O morfismo canônico $G(\varepsilon)\to\operatorname{Proj}(S)$ está definido em toda parte e é um homeomorfismo do espaço subjacente a $X$ sobre um subespaço de $\operatorname{Proj}(S)$.
+  \item[\rm{(c)}] Para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$, se se designar por $\mathcal{F}_n$ o $\mathcal{O}_X$-submódulo de $\mathcal{F}(n)$ gerado pelas seções de $\mathcal{F}(n)$ sobre $X$, então $\mathcal{F}$ é a soma dos $\mathcal{O}_X$-submódulos $\mathcal{F}_n(-n)$, para os inteiros $n>0$.
+  \item[\rm{(c')}] A propriedade~\rm{\textup{(c)}} verifica-se para todo feixe quase-coerente de ideais de $\mathcal{O}_X$.
+\end{enumerate}
+
+Além disso, se $(f_\alpha)$ é uma família de elementos homogêneos de $S_+$ tal que os $X_{f_\alpha}$ sejam afins, então a restrição a $\bigcup_\alpha X_{f_\alpha}$ do morfismo canônico $X\to\operatorname{Proj}(S)$ é um isomorfismo de $\bigcup_\alpha X_{f_\alpha}$ sobre $\bigcup_\alpha(\operatorname{Proj}(S))_{f_\alpha}$.
+\end{theorem}
+
+\begin{proof}
+É claro que \textit{(b)} implica \textit{(b')}, e \textit{(b')} implica \textit{(a)} em virtude da fórmula \sref{II.3.7.3.1-fr} (levando em conta que $\varepsilon^\flat$ é a identidade).
+A condição~\textit{(a)} implica \textit{(a')}, pois todo $x\in X$ possui uma vizinhança afim $U$ tal que $\mathcal{L}|U$ seja isomorfo a $\mathcal{O}_X|U$;
+se $f\in\Gamma(X,\mathcal{L}^{\otimes n})$ é tal que $x\in X_f\subset U$, então $X_f$ é também o conjunto dos $x'\in U$ tais que $(f|U)(x')\neq0$, sendo, portanto, um aberto afim \sref[I]{I.1.3.6-fr}.
+Para demonstrar que \textit{(a')} implica \textit{(b)}, basta demonstrar a última afirmação do enunciado e verificar, além disso, que, se $X=\bigcup_\alpha X_{f_\alpha}$, a condição~(iv) de \sref{II.3.8.2-fr} é satisfeita.
+Este último ponto resulta imediatamente de \sref[I]{I.9.3.1-fr}[(i)].
+Quanto à última afirmação de \sref{II.4.5.2-fr}, como $X_{f_\alpha}$ é a imagem inversa de $(\operatorname{Proj}(S))_{f_\alpha}$ por $G(\varepsilon)\to\operatorname{Proj}(S)$, basta aplicar \sref[I]{I.9.3.2-fr}.
+Logo \textit{(a)}, \textit{(a')}, \textit{(b)} e \textit{(b')} são equivalentes.
+
+Para mostrar que \textit{(a')} implica \textit{(c)}, observemos que, se $X_f$ é afim (com $f\in S_k$), então $\mathcal{F}|X_f$ é gerado por suas seções sobre $X_f$ \sref[I]{I.1.3.9-fr};
+por outro lado, por \sref[I]{I.9.3.1-fr}[(ii)], tal seção $s$ é da forma $(t|X_f)\otimes(f|X_f)^{-m}$, onde $t\in\Gamma(X,\mathcal{F}(km))$;
+por definição, $t$ é também uma seção de $\mathcal{F}_{km}$, logo $s$ é de fato uma seção de $\mathcal{F}_{km}(-km)$ sobre $X_f$, o que demonstra \textit{(c)}.
+É claro que \textit{(c)} implica \textit{(c')}, e resta demonstrar que \textit{(c')} implica \textit{(a)}.
+Ora, seja $U$ uma vizinhança aberta de $x\in X$, e seja $\mathcal{J}$ um feixe quase-coerente de ideais de $\mathcal{O}_X$ que define um subpré-esquema fechado de $X$ cujo espaço subjacente seja $X\setmin U$ \sref[I]{I.5.2.1-fr}.
+A hipótese~\textit{(c')} implica que existe um inteiro $n>0$ e uma seção $f$ de $\mathcal{J}(n)$ sobre $X$ tal que $f(x)\neq0$.
+Mas tem-se evidentemente $f\in S_n$ e $x\in X_f\subset U$, o que demonstra \textit{(a)}.
+\end{proof}
+
+Quando $X$ é um pré-esquema cujo espaço subjacente é noetheriano, as condições equivalentes de \sref{II.4.5.2-fr} implicam que $X$ é um \emph{esquema}, pois é isomorfo a um subpré-esquema do esquema $P=\operatorname{Proj}(S)$, em virtude de \sref{II.4.5.2-fr}[\textit{(b)}].
+
+\begin{definition}[4.5.3]
+\label{II.4.5.3-fr}
+Diz-se que um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ é \emph{amplo} se $X$ é um esquema quase-compacto e se as condições equivalentes de \sref{II.4.5.2-fr} são verificadas.
+\end{definition}
+
+Resulta evidentemente do critério~\textit{(a)} de \sref{II.4.5.2-fr} que, se $\mathcal{L}$ é um $\mathcal{O}_X$-módulo amplo, então, para todo aberto quase-compacto $U$ de $X$, $\mathcal{L}|U$ é um $(\mathcal{O}_X|U)$-módulo amplo.
+
+Resulta da demonstração de \sref{II.4.5.2-fr} que os $X_f$ \emph{afins} já formam uma \emph{base} da topologia de $X$.
+Além disso:
+
+\begin{corollary}[4.5.4]
+\label{II.4.5.4-fr}
+Seja $\mathcal{L}$ um $\mathcal{O}_X$-módulo amplo.
+Para todo subespaço finito $Z$ de $X$ e toda vizinhança $U$ de $Z$, existem um inteiro $n$ e um $f\in\Gamma(X,\mathcal{L}^{\otimes n})$ tais que $X_f$ seja uma vizinhança afim de $Z$ contida em $U$.
+\end{corollary}
+
+\begin{proof}
+\oldpage[II]{85}
+Em virtude de \sref{II.4.5.2-fr}[\textit{(b)}], pode-se limitar a demonstrar que, para todo subconjunto finito $Z'$ de $\operatorname{Proj}(S)$ e toda vizinhança aberta $U$ de $Z'$, existe um elemento homogêneo $f\in S_+$ tal que $Z'\subset(\operatorname{Proj}(S))_f\subset U$ \sref{II.2.4.1-fr}.
+Ora, por definição, o conjunto fechado $Y$, complementar de $U$ em $\operatorname{Proj}(S)$, é da forma $V_+(\mathfrak{J})$, onde $\mathfrak{J}$ é um ideal graduado de $S$ que não contém $S_+$ \sref{II.2.3.2-fr};
+por outro lado, os pontos de $Z'$ são, por definição, ideais primos graduados $\mathfrak{p}_i$ de $S_+$ que não contêm $\mathfrak{J}$ \sref{II.2.3.1-fr}.
+Existe, portanto, um elemento $f\in\mathfrak{J}$ que não pertence a nenhum dos $\mathfrak{p}_i$ (Bourbaki, \emph{Alg. comm.}, cap.~II, \S1, n.º~1, prop.~2), e, como os $\mathfrak{p}_i$ são graduados, o raciocínio feito \emph{loc. cit.} mostra que se pode até mesmo tomar $f$ homogêneo;
+esse elemento satisfaz então o que se queria.
+\end{proof}
+
+\begin{proposition}[4.5.5]
+\label{II.4.5.5-fr}
+Suponhamos que $X$ seja um esquema quase-compacto, ou um pré-esquema cujo espaço subjacente seja noetheriano.
+As condições~\textup{(a)} a \textup{(c')} de \sref{II.4.5.2-fr} são também equivalentes às seguintes:
+\begin{enumerate}
+  \item[\rm{(d)}] Para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$ de tipo finito, existe um inteiro $n_0$ tal que, para todo $n\geq n_0$, $\mathcal{F}(n)$ seja gerado por suas seções sobre $X$.
+  \item[\rm{(d')}] Para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$ de tipo finito, existem inteiros $n>0$ e $k>0$ tais que $\mathcal{F}$ seja isomorfo a um quociente do $\mathcal{O}_X$-módulo $\mathcal{L}^{\otimes(-n)}\otimes\mathcal{O}_X^k$.
+  \item[\rm{(d'')}] A propriedade~\textup{(d')} verifica-se para todo feixe quase-coerente de ideais de $\mathcal{O}_X$ de tipo finito.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Como $X$ é quase-compacto, se um $\mathcal{O}_X$-módulo quase-coerente de tipo finito $\mathcal{F}$ é tal que $\mathcal{F}(n)$ (que é de tipo finito) é gerado por suas seções sobre $X$, então $\mathcal{F}(n)$ é gerado por um número \emph{finito} dessas seções \sref[0]{0.5.2.3-fr};
+logo \textit{(d)} implica \textit{(d')}, e é claro que \textit{(d')} implica \textit{(d'')}.
+Como todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{G}$ é limite indutivo de seus sub-$\mathcal{O}_X$-módulos de tipo finito \sref[I]{I.9.4.9-fr}, para verificar a condição~\textit{(c')} de \sref{II.4.5.2-fr}, basta verificá-la para um feixe quase-coerente de ideais de $\mathcal{O}_X$ que seja de tipo finito, e \textit{(d'')} implica, portanto, \textit{(c')}.
+Resta ver que, se $\mathcal{L}$ é amplo, a propriedade~\textit{(d)} é verificada.
+Consideremos uma cobertura finita de $X$ pelos $X_{f_i}$ ($f_i\in S_{n_i}$), que se podem supor afins;
+substituindo os $f_i$ por potências convenientes (o que não altera os $X_{f_i}$), pode-se supor que todos os $n_i$ sejam iguais a um mesmo inteiro $m$.
+O feixe $\mathcal{F}|X_{f_i}$, sendo de tipo finito por hipótese, é gerado por um número finito de suas seções $h_{ij}$ sobre $X_{f_i}$ \sref[I]{I.1.3.13-fr};
+existe, portanto, um inteiro $k_0$ tal que a seção $h_{ij}\otimes f_i^{\otimes k_0}$ se estenda a uma seção de $\mathcal{F}(k_0m)$ sobre $X$ para todo par $(i,j)$ \sref[I]{I.9.3.1-fr}.
+\emph{A fortiori}, os $h_{ij}\otimes f_i^{\otimes k}$ estendem-se a seções de $\mathcal{F}(km)$ sobre $X$ para todo $k\geq k_0$ e, para esses valores de $k$, $\mathcal{F}(km)$ é, portanto, gerado por suas seções sobre $X$.
+Para todo $p$ tal que $0<p<m$, $\mathcal{F}(p)$ também é de tipo finito; logo existe um inteiro $k_p$ tal que $\mathcal{F}(p)(km)=\mathcal{F}(p+km)$ seja gerado por suas seções sobre $X$ para todo $k\geq k_p$.
+Tomando $n_0$ maior do que todos os $k_pm$, conclui-se que $\mathcal{F}(n)$ é gerado por suas seções sobre $X$ para todo $n\geq n_0$, pois tal $n$ se escreve $n=km+p$, com $k\geq k_p$ e $0\leq p<m$.
+\end{proof}
+
+\begin{proposition}[4.5.6]
+\label{II.4.5.6-fr}
+Sejam $X$ um esquema quase-compacto e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível.
+\begin{enumerate}
+  \item[\rm{(i)}] Seja $n$ um inteiro $>0$. Para que $\mathcal{L}$ seja amplo, é necessário e suficiente que $\mathcal{L}^{\otimes n}$ seja amplo.
+  \item[\rm{(ii)}] Seja $\mathcal{L}'$ um $\mathcal{O}_X$-módulo invertível tal que, para todo $x\in X$, exista um inteiro $n>0$
+\oldpage[II]{86}
+    e uma seção $s'$ de $\mathcal{L}'^{\otimes n}$ sobre $X$ tais que $s'(x)\neq0$.
+    Então, se $\mathcal{L}$ é amplo, $\mathcal{L}\otimes\mathcal{L}'$ também é amplo.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A propriedade~(i) é consequência evidente do critério~\textit{(a)} de \sref{II.4.5.2-fr}, pois $X_{f^{\otimes n}}=X_f$.
+Por outro lado, se $\mathcal{L}$ é amplo, então, para todo $x\in X$ e toda vizinhança $U$ de $x$, existem $m>0$ e $f\in\Gamma(X,\mathcal{L}^{\otimes m})$ tais que $x\in X_f\subset U$ \sref{II.4.5.2-fr}[\textit{(a)}];
+se $f'\in\Gamma(X,\mathcal{L}'^{\otimes n})$ é tal que $f'(x)\neq0$, então $s(x)\neq0$ para $s=f^{\otimes n}\otimes f'^{\otimes m}\in
+\Gamma(X,(\mathcal{L}\otimes\mathcal{L}')^{\otimes mn})$; logo $x\in X_s\subset X_f\subset U$, o que demonstra que $\mathcal{L}\otimes\mathcal{L}'$ é amplo \sref{II.4.5.2-fr}[\textit{(a)}].
+\end{proof}
+
+\begin{corollary}[4.5.7]
+\label{II.4.5.7-fr}
+O produto tensorial de dois $\mathcal{O}_X$-módulos amplos é amplo.
+\end{corollary}
+
+\begin{corollary}[4.5.8]
+\label{II.4.5.8-fr}
+Sejam $\mathcal{L}$ um $\mathcal{O}_X$-módulo amplo e $\mathcal{L}'$ um $\mathcal{O}_X$-módulo invertível;
+existe então um inteiro $n_0>0$ tal que $\mathcal{L}^{\otimes n}\otimes\mathcal{L}'$ seja amplo e gerado por suas seções sobre $X$ para $n\geq n_0$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, resulta de \sref{II.4.5.5-fr} que existe um inteiro $m_0$ tal que $\mathcal{L}^{\otimes m}\otimes\mathcal{L}'$ seja gerado por suas seções sobre $X$ para todo $m\geq m_0$;
+em virtude de \sref{II.4.5.6-fr}, pode-se, portanto, tomar $n_0=m_0+1$.
+\end{proof}
+
+\begin{remark}[4.5.9]
+\label{II.4.5.9-fr}
+Seja $P=\mathrm{H}^1(X,\mathcal{O}_X^*)$ o grupo das classes de $\mathcal{O}_X$-módulos invertíveis \sref[0]{0.5.4.7-fr}, e seja $P^+$ o subconjunto de $P$ formado pelas classes de feixes amplos.
+Suponhamos que $P^+$ seja \emph{não vazio}.
+Resulta então de \sref{II.4.5.7-fr} e \sref{II.4.5.8-fr} que
+\[
+  P^++P^+\subset P^+
+  \qquad\text{e}\qquad
+  P^+-P^+=P
+\]
+Em outras palavras, $P^+\cup\{0\}$ é o conjunto dos elementos \emph{positivos} de $P$ para uma estrutura de \emph{pré-ordem} sobre $P$ compatível com sua estrutura de grupo, e que é até mesmo \emph{arquimediana}, em virtude de \sref{II.4.5.8-fr}.
+É por isso que às vezes se diz ``feixe positivo'' em vez de feixe amplo, e ``feixe negativo'' para o inverso de um feixe amplo (mas não adotaremos essa terminologia).
+\end{remark}
+
+\begin{proposition}[4.5.10]
+\label{II.4.5.10-fr}
+Sejam $Y$ um esquema afim, $q:X\to Y$ um morfismo separado quase-compacto e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível.
+\begin{enumerate}
+  \item[\rm{(i)}] Se $\mathcal{L}$ é muito amplo relativamente a $q$, então $\mathcal{L}$ é amplo.
+  \item[\rm{(ii)}] Suponhamos, além disso, que o morfismo $q$ seja \emph{de tipo finito}.
+    Para que $\mathcal{L}$ seja amplo, é necessário e suficiente que possua uma das seguintes propriedades equivalentes:
+    \begin{enumerate}
+      \item[\rm{(e)}] Existe $n_0>0$ tal que, para todo inteiro $n\geq n_0$, $\mathcal{L}^{\otimes n}$ seja muito amplo relativamente a $q$.
+      \item[\rm{(e')}] Existe $n>0$ tal que $\mathcal{L}^{\otimes n}$ seja muito amplo relativamente a $q$.
+    \end{enumerate}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A primeira afirmação resulta da definição \sref{II.4.4.2-fr} de um $\mathcal{O}_X$-módulo muito amplo:
+se $A$ é o anel de $Y$, existem um $A$-módulo $E$ e um homomorfismo sobrejetivo
+\[
+  \psi:q^*((\mathbf{S}(E))^{\sim})\longrightarrow
+  \bigoplus_{n\geq0}\mathcal{L}^{\otimes n}
+\]
+tais que $i=r_{\mathcal{L},\psi}$ seja uma imersão definida em toda parte $X\to P=\mathbf{P}(\widetilde{E})$ e $\mathcal{L}=i^*(\mathcal{O}_P(1))$;
+como os $D_+(f)$, para $f$ homogêneo em $(\mathbf{S}(E))_+$, formam uma base da topologia de $P$, e como $i^{-1}(D_+(f))=X_{\psi^\flat(f)}$ por \sref{II.3.7.3.1-fr}, vê-se que a condição~\textit{(a)} de \sref{II.4.5.2-fr} é verificada, e, portanto, $\mathcal{L}$ é amplo.
+
+Demonstremos agora que, se $q$ é de tipo finito e $\mathcal{L}$ é amplo, então a condição~\textit{(e)} é verificada.
+Em primeiro lugar, resulta do critério~\textit{(b)} de \sref{II.4.5.2-fr} e de \sref{II.4.4.1-fr}[(i)] que existe
+\oldpage[II]{87}
+um inteiro $k_0>0$ tal que $\mathcal{L}^{\otimes k_0}$ seja muito amplo relativamente a $q$.
+Por outro lado, em virtude de \sref{II.4.5.5-fr}, existe um inteiro $m_0$ tal que, para todo $m\geq m_0$, $\mathcal{L}^{\otimes m}$ seja gerado por suas seções sobre $X$.
+Ponhamos $n_0=k_0+m_0$;
+se $n\geq n_0$, pode-se escrever $n=k_0+m$, com $m\geq m_0$, donde $\mathcal{L}^{\otimes n}
+=\mathcal{L}^{\otimes k_0}\otimes\mathcal{L}^{\otimes m}$.
+Como $\mathcal{L}^{\otimes m}$ é gerado por suas seções sobre $X$, resulta de \sref{II.4.4.8-fr} e \sref{II.3.4.7-fr} que $\mathcal{L}^{\otimes n}$ é muito amplo relativamente a $q$.
+Por fim, é claro que \textit{(e)} implica \textit{(e')}, e \textit{(e')} implica que $\mathcal{L}$ é amplo em virtude de (i) e de \sref{II.4.5.6-fr}[(i)].
+
+  \begin{env}[4.5.10.1]
+  \label{II.4.5.10.1-fr}
+  \emph{Demonstração do lema} \sref{II.4.4.10.1-fr}. ---
+  Ponhamos $\mathcal{E}(n)=\mathcal{E}\otimes\mathcal{K}^{\otimes n}$;
+  como $g$ é separado \sref{II.4.4.2-fr}, o raciocínio de \sref{II.3.4.8-fr} aplica-se e reduz a afirmação a demonstrar que o homomorfismo canônico $g^*(g_*(\mathcal{E}(n)))\to\mathcal{E}(n)$ seja sobrejetivo para todo $n$ suficientemente grande.
+  Além disso, como $Z$ é quase-compacto, o raciocínio de \sref{II.3.4.6-fr} reduz a questão a demonstrar a afirmação quando $Z$ é afim.
+  Ora, $\mathcal{K}$ é então amplo em virtude de \sref{II.4.5.10-fr}[(i)], e a conclusão resulta de \sref{II.4.5.5-fr}[\textit{(d')}].
+  \end{env}
+\end{proof}
+
+\begin{corollary}[4.5.11]
+\label{II.4.5.11-fr}
+Sejam $Y$ um esquema afim, $q:X\to Y$ um morfismo separado de tipo finito, $\mathcal{L}$ um $\mathcal{O}_X$-módulo amplo e $\mathcal{L}'$ um $\mathcal{O}_X$-módulo invertível.
+Existe um inteiro $n_0$ tal que, para todo $n\geq n_0$, $\mathcal{L}^{\otimes n}\otimes\mathcal{L}'$ seja muito amplo relativamente a $q$.
+\end{corollary}
+
+\begin{proof}
+Existe $m_0$ tal que, para $m\geq m_0$, $\mathcal{L}^{\otimes m}\otimes\mathcal{L}'$ seja gerado por suas seções sobre $X$ \sref{II.4.5.8-fr};
+existe também $k_0$ tal que $\mathcal{L}^{\otimes k}$ seja muito amplo relativamente a $q$ para $k\geq k_0$.
+Então $\mathcal{L}^{\otimes(k+m_0)}\otimes\mathcal{L}'$ é muito amplo se $k\geq k_0$ (\sref{II.4.4.8-fr} e \sref{II.3.4.7-fr}).
+\end{proof}
+
+\begin{remark}[4.5.12]
+\label{II.4.5.12-fr}
+Ignora-se se a hipótese de que um $\mathcal{O}_X$-módulo $\mathcal{L}$ seja tal que $\mathcal{L}^{\otimes n}$ seja muito amplo (relativamente a $q$) implica a mesma conclusão para $\mathcal{L}^{\otimes(n+1)}$.
+\end{remark}
+
+\begin{proposition}[4.5.13]
+\label{II.4.5.13-fr}
+Sejam $X$ um pré-esquema quase-compacto, $Z$ um subpré-esquema fechado de $X$ definido por um feixe quase-coerente \emph{nilpotente} $\mathcal{J}$ de ideais de $\mathcal{O}_X$, e $j$ a injeção canônica $Z\to X$.
+Para que um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ seja amplo, é necessário e suficiente que $\mathcal{L}'=j^*(\mathcal{L})$ seja um $\mathcal{O}_Z$-módulo amplo.
+\end{proposition}
+
+\begin{proof}
+A condição é \emph{necessária}.
+Com efeito, para toda seção $f$ de $\mathcal{L}^{\otimes n}$ sobre $X$, seja $f'$ sua imagem canônica $f\otimes1$, que é uma seção de $\mathcal{L}'^{\otimes n}=\mathcal{L}^{\otimes n}
+\otimes_{\mathcal{O}_X}(\mathcal{O}_X/\mathcal{J})$ sobre o espaço $Z$ (que é idêntico a $X$);
+é claro que $X_f=Z_{f'}$, e, portanto, o critério~\textit{(a)} de \sref{II.4.5.2-fr} mostra que $\mathcal{L}'$ é amplo.
+
+Para ver que a condição é \emph{suficiente}, observemos primeiro que se pode reduzir ao caso em que $\mathcal{J}^2=0$, considerando a sequência (finita) de pré-esquemas $X_k=(X,\mathcal{O}_X/\mathcal{J}^{k+1})$, cada um dos quais é um subpré-esquema fechado do seguinte, definido por um feixe de ideais de quadrado nulo.
+Além disso, $X$ é um esquema, pois $X_{\mathrm{red}}$ o é por hipótese (\sref{II.4.5.3-fr} e \sref[I]{I.5.5.1-fr}).
+O critério~\textit{(a)} de \sref{II.4.5.2-fr} mostra que bastará demonstrar o
+  \begin{lemma}[4.5.13.1]
+  \label{II.4.5.13.1-fr}
+  Sob as hipóteses de \sref{II.4.5.13-fr}, suponhamos, além disso, que $\mathcal{J}$ seja de quadrado nulo;
+  sendo $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível, seja $g$ uma seção de $\mathcal{L}'^{\otimes n}$ sobre $Z$ tal que $Z_g$ seja afim.
+  Então existe um inteiro $m>0$ tal que $g^{\otimes m}$ seja a imagem canônica de uma seção $f$ de $\mathcal{L}^{\otimes nm}$ sobre $X$.
+  \end{lemma}
+
+  Tem-se a sequência exata de $\mathcal{O}_X$-módulos
+  \[
+  0\longrightarrow\mathcal{J}(n)\longrightarrow
+  \mathcal{O}_X(n)=\mathcal{L}^{\otimes n}\longrightarrow
+  \mathcal{O}_Z(n)=\mathcal{L}'^{\otimes n}\longrightarrow0
+\]
+\oldpage[II]{88}
+  pois $\mathcal{F}(n)$ é um funtor exato em $\mathcal{F}$;
+  daí a sequência exata de cohomologia
+  \[
+  0\longrightarrow\Gamma(X,\mathcal{J}(n))\longrightarrow
+  \Gamma(X,\mathcal{L}^{\otimes n})\longrightarrow
+  \Gamma(X,\mathcal{L}'^{\otimes n})\xrightarrow{\partial}
+  \mathrm{H}^1(X,\mathcal{J}(n))
+\]
+  que associa, em particular, a $g$ um elemento $\partial g\in\mathrm{H}^1(X,\mathcal{J}(n))$.
+  Observemos que, como $\mathcal{J}^2=0$, $\mathcal{J}$ pode ser considerado um $\mathcal{O}_Z$-módulo quase-coerente e, para todo $k$, $\mathcal{L}'^{\otimes k}\otimes_{\mathcal{O}_Z}\mathcal{J}(n)
+=\mathcal{J}(n+k)$;
+  para toda seção $s\in\Gamma(X,\mathcal{L}'^{\otimes k})$, a multiplicação tensorial por $s$ é, portanto, um homomorfismo $\mathcal{J}(n)\to\mathcal{J}(n+k)$ de $\mathcal{O}_Z$-módulos, que induz um homomorfismo $\mathrm{H}^i(X,\mathcal{J}(n))\xrightarrow{s}
+\mathrm{H}^i(X,\mathcal{J}(n+k))$ de grupos de cohomologia.
+
+  Isso posto, veremos que
+  \begin{equation}
+\label{II.4.5.13.2-fr}
+  g^{\otimes m}\otimes\partial g=0
+\tag{4.5.13.2}
+\end{equation}
+  para $m>0$ suficientemente grande.
+  Com efeito, $Z_g$ é um \emph{aberto afim} de $Z$, e, portanto, $\mathrm{H}^1(Z_g,\mathcal{J}(n))=0$ quando $\mathcal{J}(n)$ é considerado um $\mathcal{O}_Z$-\emph{módulo} \sref[I]{I.5.1.9.2-fr}.
+  Em particular, se se puser $g'=g|Z_g$ e se considerar sua imagem pela aplicação $\partial:\Gamma(Z_g,\mathcal{L}'^{\otimes n})\to
+\mathrm{H}^1(Z_g,\mathcal{J}(n))$, ter-se-á $\partial g'=0$.
+  Para explicitar essa relação, observemos que, em dimensão~$1$, a cohomologia de um feixe de grupos abelianos coincide com sua cohomologia de \v{C}ech (G, II, 5.9);
+  para calcular $\partial g$, deve-se, portanto, considerar uma cobertura aberta $(U_\alpha)$ suficientemente fino de $X$, que se pode supor \emph{finito} e formado por abertos afins, tomar, para cada $\alpha$, uma seção $g_\alpha\in\Gamma(U_\alpha,\mathcal{L}^{\otimes n})$ cuja imagem canônica em $\Gamma(U_\alpha,\mathcal{L}'^{\otimes n})$ seja $g|U_\alpha$, e considerar a classe do cociclo $(g_{\alpha|\beta}-g_{\beta|\alpha})$, onde $g_{\alpha|\beta}$ denota a restrição de $g_\alpha$ a $U_\alpha\cap U_\beta$ (esse cociclo toma valores em $\mathcal{J}(n)$).
+  Pode-se, além disso, supor que $\partial g'$ seja calculado da mesma maneira, por meio da cobertura formada pelos $U_\alpha\cap Z_g$ e das restrições $g_\alpha|(U_\alpha\cap Z_g)$ (substituindo, se necessário, $(U_\alpha)$ por uma cobertura mais fina);
+  a relação $\partial g'=0$ implica então que existe, para cada $\alpha$, uma seção $h_\alpha\in\Gamma(U_\alpha\cap Z_g,\mathcal{J}(n))$ tal que $(g_{\alpha|\beta}-g_{\beta|\alpha})
+|(U_\alpha\cap U_\beta\cap Z_g)
+=h_{\alpha|\beta}-h_{\beta|\alpha}$, onde $h_{\alpha|\beta}$ denota a restrição de $h_\alpha$ a $U_\alpha\cap U_\beta\cap Z_g$ (G, II, 5.11).
+  Existe então um inteiro $m>0$ tal que $g^{\otimes m}\otimes h_\alpha$ seja a restrição a $U_\alpha\cap Z_g$ de uma seção $t_\alpha\in\Gamma(U_\alpha,\mathcal{J}(n+nm))$ para todo $\alpha$ \sref[I]{I.9.3.1-fr};
+  tem-se, portanto, $g^{\otimes m}\otimes(g_{\alpha|\beta}-g_{\beta|\alpha})
+=t_{\alpha|\beta}-t_{\beta|\alpha}$ para todo par de índices, o que demonstra \sref{II.4.5.13.2-fr}.
+
+  Observemos, por outro lado, que, se $s\in\Gamma(X,\mathcal{O}_Z(p))$ e $t\in\Gamma(X,\mathcal{O}_Z(q))$, tem-se, no grupo $\mathrm{H}^1(X,\mathcal{J}(p+q))$,
+  \begin{equation}
+\label{II.4.5.13.3-fr}
+  \partial(s\otimes t)=(\partial s)\otimes t+s\otimes(\partial t).
+\tag{4.5.13.3}
+\end{equation}
+
+  Com efeito, podem-se novamente calcular os dois membros considerando uma cobertura aberta $(U_\alpha)$ de $X$ e, para cada $\alpha$, uma seção $s_\alpha\in\Gamma(U_\alpha,\mathcal{O}_X(p))$ (resp. $t_\alpha\in\Gamma(U_\alpha,\mathcal{O}_X(q))$) cuja imagem canônica em $\Gamma(U_\alpha,\mathcal{O}_Z(p))$ (resp. $\Gamma(U_\alpha,\mathcal{O}_Z(q))$) seja $s|U_\alpha$ (resp. $t|U_\alpha$);
+  a relação~\sref{II.4.5.13.3-fr} resulta então das relações
+  \[
+  (s_{\alpha|\beta}\otimes t_{\alpha|\beta})
+  -(s_{\beta|\alpha}\otimes t_{\beta|\alpha})
+  =(s_{\alpha|\beta}-s_{\beta|\alpha})\otimes t_{\alpha|\beta}
+  +s_{\beta|\alpha}\otimes(t_{\alpha|\beta}-t_{\beta|\alpha})
+\]
+  com as mesmas notações acima.
+  Por indução sobre $k$, tem-se, portanto,
+  \begin{equation}
+\label{II.4.5.13.4-fr}
+  \partial(g^{\otimes k})=(kg^{\otimes(k-1)})\otimes(\partial g)
+\tag{4.5.13.4}
+\end{equation}
+
+\oldpage[II]{89}
+  e conclui-se de \sref{II.4.5.13.2-fr} e \sref{II.4.5.13.4-fr} que $\partial(g^{\otimes(m+1)})=0$;
+  portanto, $g^{\otimes(m+1)}$ é a imagem canônica de uma seção $f$ de $\mathcal{L}^{\otimes n(m+1)}$ sobre $X$, o que conclui a demonstração de \sref{II.4.5.13-fr}.
+\end{proof}
+
+\begin{corollary}[4.5.14]
+\label{II.4.5.14-fr}
+Sejam $X$ um esquema noetheriano e $j$ a injeção canônica $X_{\mathrm{red}}\to X$.
+Para que um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ seja amplo, é necessário e suficiente que $j^*(\mathcal{L})$ seja um $\mathcal{O}_{X_{\mathrm{red}}}$-módulo amplo.
+\end{corollary}
+
+
+Isso resulta de \sref[I]{I.6.1.6-fr}.
+
+
+
+\subsection{Feixes relativamente amplos}
+\label{II.4.6-fr}
+
+\begin{definition}[4.6.1]
+\label{II.4.6.1-fr}
+Sejam $f:X\to Y$ um morfismo quase-compacto e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível.
+Diz-se que $\mathcal{L}$ é amplo relativamente a $f$, ou relativamente a $Y$, ou $f$-amplo, ou $Y$-amplo \textup{(ou até simplesmente \emph{amplo}, se não puder resultar nenhuma confusão com a noção definida em \sref{II.4.5.3-fr})} se existir uma cobertura $(U_\alpha)$ de $Y$ formado por abertos afins tal que, pondo $X_\alpha=f^{-1}(U_\alpha)$, $\mathcal{L}|X_\alpha$ seja um $\mathcal{O}_{X_\alpha}$-módulo amplo para todo $\alpha$.
+\end{definition}
+
+A existência de um $\mathcal{O}_X$-módulo $f$-amplo implica necessariamente que $f$ é \emph{separado} (\sref{II.4.5.3-fr} e \sref[I]{I.5.5.5-fr}).
+
+\begin{proposition}[4.6.2]
+\label{II.4.6.2-fr}
+Sejam $f:X\to Y$ um morfismo quase-compacto e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível.
+Se $\mathcal{L}$ é muito amplo relativamente a $f$, então é amplo relativamente a $f$.
+\end{proposition}
+
+
+Isso resulta do caráter local (sobre $Y$) da noção de feixe muito amplo \sref{II.4.4.5-fr}, da definição \sref{II.4.6.1-fr} e do critério~\sref{II.4.5.10-fr}[(i)].
+
+
+\begin{proposition}[4.6.3]
+\label{II.4.6.3-fr}
+Sejam $f:X\to Y$ um morfismo quase-compacto, $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível e $\mathcal{S}$ a $\mathcal{O}_Y$-álgebra graduada $\bigoplus_{n\geq0}f_*(\mathcal{L}^{\otimes n})$.
+As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\rm{(a)}] $\mathcal{L}$ é $f$-amplo.
+  \item[\rm{(b)}] $\mathcal{S}$ é quase-coerente, e o homomorfismo canônico $\sigma:f^*(\mathcal{S})\to
+  \bigoplus_{n\geq0}\mathcal{L}^{\otimes n}$ \sref[0]{0.4.4.3-fr} é tal que o $Y$-morfismo $r_{\mathcal{L},\sigma}:G(\sigma)\to\operatorname{Proj}(\mathcal{S})=P$ esteja definido em toda parte e seja uma imersão aberta dominante.
+  \item[\rm{(b')}] O morfismo $f$ é separado, e o $Y$-morfismo $r_{\mathcal{L},\sigma}$ está definido em toda parte e é um homeomorfismo do espaço subjacente a $X$ sobre um subespaço de $\operatorname{Proj}(\mathcal{S})$.
+\end{enumerate}
+
+Além disso, quando essas condições são satisfeitas, para todo $n\in\mathbf{Z}$, o homomorfismo canônico
+\begin{equation}
+\label{II.4.6.3.1-fr}
+  r_{\mathcal{L},\sigma}^*(\mathcal{O}_P(n))
+  \longrightarrow\mathcal{L}^{\otimes n}
+\tag{4.6.3.1}
+\end{equation}
+definido em \sref{II.3.7.9.1-fr} é um isomorfismo.
+
+Por fim, para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$, se se puser $\mathcal{M}=\bigoplus_{n\geq0}f_*(\mathcal{F}\otimes
+\mathcal{L}^{\otimes n})$, o homomorfismo canônico
+\begin{equation}
+\label{II.4.6.3.2-fr}
+  r_{\mathcal{L},\sigma}^*(\widetilde{\mathcal{M}})
+  \longrightarrow\mathcal{F}
+\tag{4.6.3.2}
+\end{equation}
+definido em \sref{II.3.7.9.2-fr} é um isomorfismo.
+\end{proposition}
+
+
+Observou-se que \textit{(a)} implica que $f$ é separado e, portanto, que $\mathcal{S}$ é quase-coerente \sref[I]{I.9.2.2-fr}[\textit{(a)}].
+Como o fato de $r_{\mathcal{L},\sigma}$ ser uma imersão definida em toda parte é de caráter local sobre $Y$, para demonstrar que \textit{(a)} implica \textit{(b)}, pode-se supor que $Y$ seja afim e $\mathcal{L}$ amplo;
+\oldpage[II]{90}
+a afirmação resulta então de \sref{II.4.5.2-fr}[\textit{(b)}].
+É claro que \textit{(b)} implica \textit{(b')};
+finalmente, para demonstrar que \textit{(b')} implica \textit{(a)}, basta considerar uma cobertura de $Y$ por abertos afins $U_\alpha$ e aplicar o critério~\sref{II.4.5.2-fr}[\textit{(b')}] a cada feixe $\mathcal{L}|f^{-1}(U_\alpha)$.
+
+Para as duas últimas afirmações, utiliza-se o fato de que $\sigma^\flat$ é aqui a identidade e a explicitação dos homomorfismos \sref{II.3.7.9.1-fr} e \sref{II.3.7.9.2-fr};
+resulta imediatamente que \sref{II.4.6.3.1-fr} é um isomorfismo.
+Quanto a \sref{II.4.6.3.2-fr}, pode-se reduzir ao caso em que $Y$ é afim, portanto $\mathcal{L}$ é amplo;
+é claro que o homomorfismo \sref{II.4.6.3.2-fr} é injetivo, e o critério~\sref{II.4.5.2-fr}[\textit{(c)}] mostra que ele é sobrejetivo, de onde a conclusão.
+
+
+\begin{corollary}[4.6.4]
+\label{II.4.6.4-fr}
+Seja $(U_\alpha)$ uma cobertura aberta de $Y$.
+Para que $\mathcal{L}$ seja amplo relativamente a $Y$, é necessário e suficiente que $\mathcal{L}|f^{-1}(U_\alpha)$ seja amplo relativamente a $U_\alpha$ para todo $\alpha$.
+\end{corollary}
+
+
+Com efeito, a condição~\textit{(b)} é local sobre $Y$.
+
+
+\begin{corollary}[4.6.5]
+\label{II.4.6.5-fr}
+Seja $\mathcal{K}$ um $\mathcal{O}_Y$-módulo invertível.
+Para que $\mathcal{L}$ seja $Y$-amplo, é necessário e suficiente que $\mathcal{L}\otimes f^*(\mathcal{K})$ o seja.
+\end{corollary}
+
+
+É uma consequência evidente de \sref{II.4.6.4-fr}, tomando os $U_\alpha$ tais que $\mathcal{K}|U_\alpha$ seja isomorfo a $\mathcal{O}_Y|U_\alpha$ para todo $\alpha$.
+
+
+\begin{corollary}[4.6.6]
+\label{II.4.6.6-fr}
+Suponhamos que $Y$ seja afim;
+para que $\mathcal{L}$ seja $Y$-amplo, é necessário e suficiente que $\mathcal{L}$ seja amplo.
+\end{corollary}
+
+
+É uma consequência imediata da definição \sref{II.4.6.1-fr} e dos critérios \sref{II.4.6.3-fr}[\textit{(b)}] e \sref{II.4.5.2-fr}[\textit{(b)}], pois aqui $\operatorname{Proj}(\mathcal{S})
+=\operatorname{Proj}(\Gamma(Y,\mathcal{S}))$ por definição.
+
+
+\begin{corollary}[4.6.7]
+\label{II.4.6.7-fr}
+Seja $f:X\to Y$ um morfismo quase-compacto.
+Suponhamos que existam um $\mathcal{O}_Y$-módulo quase-coerente $\mathcal{E}$ e um $Y$-morfismo $g:X\to P=\mathbf{P}(\mathcal{E})$ que seja um homeomorfismo do espaço subjacente a $X$ sobre um subespaço de $P$;
+então $\mathcal{L}=g^*(\mathcal{O}_P(1))$ é $Y$-amplo.
+\end{corollary}
+
+
+Pode-se supor que $Y$ seja afim;
+o corolário resulta então do critério~\sref{II.4.5.2-fr}[\textit{(a)}], da fórmula~\sref{II.3.7.3.1-fr} e de \sref{II.4.2.3-fr}.
+
+
+\begin{proposition}[4.6.8]
+\label{II.4.6.8-fr}
+Sejam $X$ um esquema quase-compacto ou um pré-esquema cujo espaço subjacente seja noetheriano, e $f:X\to Y$ um morfismo separado quase-compacto.
+Para que um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ seja $f$-amplo, é necessário e suficiente que uma das condições equivalentes seguintes seja verificada:
+\begin{enumerate}
+  \item[\rm{(c)}] Para todo $\mathcal{O}_X$-módulo quase-coerente $\mathcal{F}$ de tipo finito, existe um inteiro $n_0>0$ tal que, para todo $n\geq n_0$, o homomorfismo canônico $\sigma:f^*(f_*(\mathcal{F}\otimes\mathcal{L}^{\otimes n}))\to
+  \mathcal{F}\otimes\mathcal{L}^{\otimes n}$ seja sobrejetivo.
+  \item[\rm{(c')}] Para todo feixe quase-coerente $\mathcal{J}$ de ideais de $\mathcal{O}_X$ de tipo finito, existe um inteiro $n>0$ tal que o homomorfismo canônico $\sigma:f^*(f_*(\mathcal{J}\otimes\mathcal{L}^{\otimes n}))\to
+  \mathcal{J}\otimes\mathcal{L}^{\otimes n}$ seja sobrejetivo.
+\end{enumerate}
+\end{proposition}
+
+
+Como $X$ é quase-compacto, $f(X)$ também o é, e existe, portanto, uma cobertura finita $(U_i)$ de $f(X)$ por abertos afins de $Y$.
+Para demonstrar a condição~\textit{(c)} quando $\mathcal{L}$ é $f$-amplo, podem-se substituir $Y$ pelos $U_i$ e $X$ pelos $f^{-1}(U_i)$, pois, se se obtiver para cada $i$ um inteiro $n_i$ tal que \textit{(c)} seja verificada (para $U_i$, $f^{-1}(U_i)$ e $\mathcal{L}|f^{-1}(U_i)$) desde que $n\geq n_i$, bastará tomar como $n_0$ o maior dos $n_i$ para obter \textit{(c)} para $Y$, $X$ e $\mathcal{L}$.
+Ora, quando $Y$ é afim, a condição~\textit{(c)} resulta de \sref{II.4.5.5-fr}[\textit{(d)}], levando em conta \sref{II.4.6.6-fr}.
+É trivial que \textit{(c)} implica \textit{(c')}.
+Finalmente, para demonstrar que \textit{(c')} implica que $\mathcal{L}$ é $f$-amplo, pode-se novamente limitar ao caso em que $Y$ é afim:
+com efeito, todo feixe quase-coerente $\mathcal{J}_i$ de ideais de $\mathcal{O}_X|f^{-1}(U_i)$ de tipo finito é a restrição de um feixe quase-coerente de ideais de $\mathcal{O}_X$ de tipo finito \sref[I]{I.9.4.7-fr}, e a hipótese~\textit{(c')} implica que
+\oldpage[II]{91}
+$\mathcal{J}_i\otimes(\mathcal{L}^{\otimes n}|f^{-1}(U_i))$ seja gerado por suas seções (levando em conta \sref[I]{I.9.2.2-fr} e \sref{II.3.4.7-fr});
+basta, portanto, aplicar o critério~\sref{II.4.5.5-fr}[\textit{(d'')}].
+
+
+\begin{proposition}[4.6.9]
+\label{II.4.6.9-fr}
+Sejam $f:X\to Y$ um morfismo quase-compacto e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível.
+\begin{enumerate}
+  \item[\rm{(i)}] Seja $n$ um inteiro $>0$.
+    Para que $\mathcal{L}$ seja $f$-amplo, é necessário e suficiente que $\mathcal{L}^{\otimes n}$ seja $f$-amplo.
+  \item[\rm{(ii)}] Seja $\mathcal{L}'$ um $\mathcal{O}_X$-módulo invertível, e suponhamos que exista um inteiro $n>0$ tal que o homomorfismo canônico $\sigma:f^*(f_*(\mathcal{L}'^{\otimes n}))\to
+  \mathcal{L}'^{\otimes n}$ seja sobrejetivo.
+    Então, se $\mathcal{L}$ é $f$-amplo, o mesmo vale para $\mathcal{L}\otimes\mathcal{L}'$.
+\end{enumerate}
+\end{proposition}
+
+
+Fica-se reduzido imediatamente ao caso em que $Y$ é afim, e a proposição é então uma consequência imediata de \sref{II.4.5.6-fr}.
+
+
+\begin{corollary}[4.6.10]
+\label{II.4.6.10-fr}
+O produto tensorial de dois $\mathcal{O}_X$-módulos $f$-amplos é $f$-amplo.
+\end{corollary}
+
+\begin{proposition}[4.6.11]
+\label{II.4.6.11-fr}
+Sejam $Y$ um pré-esquema quase-compacto, $f:X\to Y$ um morfismo de tipo finito e $\mathcal{L}$ um $\mathcal{O}_X$-módulo invertível.
+Para que $\mathcal{L}$ seja $f$-amplo, é necessário e suficiente que possua uma das propriedades equivalentes seguintes:
+\begin{enumerate}
+  \item[\rm{(d)}] Existe $n_0>0$ tal que, para todo inteiro $n\geq n_0$, $\mathcal{L}^{\otimes n}$ seja muito amplo relativamente a $f$.
+  \item[\rm{(d')}] Existe $n>0$ tal que $\mathcal{L}^{\otimes n}$ seja muito amplo relativamente a $f$.
+\end{enumerate}
+\end{proposition}
+
+
+Se $\mathcal{L}$ é amplo relativamente a $f$, existe uma cobertura \emph{finita} $(U_i)$ de $Y$ por abertos afins tal que os $\mathcal{L}|f^{-1}(U_i)$ sejam amplos.
+Conclui-se então de \sref{II.4.5.10-fr} que existe um inteiro $n_0$ tal que $\mathcal{L}^{\otimes n}|f^{-1}(U_i)$ seja muito amplo relativamente a $f^{-1}(U_i)\to U_i$ para todo $n\geq n_0$ e todo $i$, e, portanto, $\mathcal{L}^{\otimes n}$ seja muito amplo relativamente a $f$ \sref{II.4.4.5-fr}.
+Reciprocamente, \textit{(d')} implica já que $\mathcal{L}^{\otimes n}$ é $f$-amplo \sref{II.4.6.2-fr}, e, portanto, o mesmo vale para $\mathcal{L}$ \sref{II.4.6.9-fr}[(i)].
+
+
+\begin{corollary}[4.6.12]
+\label{II.4.6.12-fr}
+Sejam $Y$ um pré-esquema quase-compacto, $f:X\to Y$ um morfismo de tipo finito, e $\mathcal{L}$ e $\mathcal{L}'$ dois $\mathcal{O}_X$-módulos invertíveis.
+Se $\mathcal{L}$ é $f$-amplo, existe $n_0$ tal que $\mathcal{L}^{\otimes n}\otimes\mathcal{L}'$ seja muito amplo relativamente a $f$ para todo $n\geq n_0$.
+\end{corollary}
+
+
+Raciocina-se como em \sref{II.4.6.11-fr}, utilizando uma cobertura aberta afim finito de $Y$ e \sref{II.4.5.11-fr}.
+
+
+\begin{proposition}[4.6.13]
+\label{II.4.6.13-fr}
+\begin{enumerate}
+  \item[\rm{(i)}] Para todo pré-esquema $Y$, todo $\mathcal{O}_Y$-módulo invertível $\mathcal{L}$ é amplo relativamente ao morfismo identidade $1_Y$.
+  \item[\rm{(i \emph{bis})}] Sejam $f:X\to Y$ um morfismo quase-compacto e $j:X'\to X$ um morfismo quase-compacto que seja um homeomorfismo do espaço subjacente a $X'$ sobre um subespaço de $X$.
+    Se $\mathcal{L}$ é um $\mathcal{O}_X$-módulo amplo relativamente a $f$, então $j^*(\mathcal{L})$ é amplo relativamente a $f\circ j$.
+  \item[\rm{(ii)}] Sejam $Z$ um pré-esquema quase-compacto, $f:X\to Y$ e $g:Y\to Z$ dois morfismos quase-compactos, $\mathcal{L}$ um $\mathcal{O}_X$-módulo amplo relativamente a $f$, e $\mathcal{K}$ um $\mathcal{O}_Y$-módulo amplo relativamente a $g$.
+    Então existe um inteiro $n_0>0$ tal que $\mathcal{L}\otimes f^*(\mathcal{K}^{\otimes n})$ seja amplo relativamente a $g\circ f$ para todo $n\geq n_0$.
+  \item[\rm{(iii)}] Sejam $f:X\to Y$ um morfismo quase-compacto e $g:Y'\to Y$ um morfismo, e ponhamos $X'=X_{(Y')}$.
+    Se $\mathcal{L}$ é um $\mathcal{O}_X$-módulo amplo relativamente a $f$, então $\mathcal{L}'=\mathcal{L}\otimes_Y\mathcal{O}_{Y'}$ é um $\mathcal{O}_{X'}$-módulo amplo relativamente a $f_{(Y')}$.
+  \item[\rm{(iv)}] Sejam $f_i:X_i\to Y_i$ ($i=1,2$) dois $S$-morfismos quase-compactos.
+    Se $\mathcal{L}_i$ é um $\mathcal{O}_{X_i}$-módulo amplo relativamente a $f_i$ ($i=1,2$), então $\mathcal{L}_1\otimes_S\mathcal{L}_2$ é amplo relativamente a $f_1\times_S f_2$.
+  \item[\rm{(v)}] Sejam $f:X\to Y$ e $g:Y\to Z$ dois morfismos tais que $g\circ f$ seja quase-compacto.
+    Se um
+\oldpage[II]{92}
+    $\mathcal{O}_X$-módulo $\mathcal{L}$ é amplo relativamente a $g\circ f$, e se $g$ é separado ou o espaço subjacente a $X$ é localmente noetheriano, então $\mathcal{L}$ é amplo relativamente a $f$.
+  \item[\rm{(vi)}] Sejam $f:X\to Y$ um morfismo quase-compacto e $j$ a injeção canônica $X_{\mathrm{red}}\to X$.
+    Se $\mathcal{L}$ é um $\mathcal{O}_X$-módulo amplo relativamente a $f$, então $j^*(\mathcal{L})$ é amplo relativamente a $f_{\mathrm{red}}$.
+\end{enumerate}
+
+\NotaEdicao{$\mathrm{Err}_{\mathrm{III}},18$ completa a prova de (v). Por (\EGALink{II.4.6.4}{4.6.4}), pode-se tomar $Y$ afim, e $f$ é quase-compacto por (I,\EGALink{I.6.6.4}{6.6.4}). Se $g$ é separado, $\Gamma_f$ é uma imersão fechada, logo quase-compacta. Se $X$ é localmente noetheriano, a quase-compacidade de $f$ torna $X$ quase-compacto, portanto noetheriano; aplica-se novamente (I,\EGALink{I.6.6.4}{6.6.4}) ao gráfico. Assim se justifica a hipótese de quase-compacidade necessária para usar (i bis). \EGALink{errata:L2B:18}{Ver a entrada da lista.}}
+\end{proposition}
+
+
+Observemos, antes de tudo, que (v) e (vi) se deduzem de (i), (i~\emph{bis}) e (iv) pelo mesmo raciocínio que em \sref{II.4.4.10-fr}, utilizando \sref{II.4.6.4-fr} em vez de \sref{II.4.4.5-fr};
+deixamos ao leitor o detalhe do raciocínio.
+A afirmação~(i) é consequência trivial de \sref{II.4.4.10-fr}[(i)] e de \sref{II.4.6.2-fr}.
+Para demonstrar (i~\emph{bis}), (iii) e (iv), utilizaremos o lema seguinte:
+  \begin{lemma}[4.6.13.1]
+  \label{II.4.6.13.1-fr}
+  \begin{enumerate}
+    \item[\rm{(i)}] Sejam $u:Z\to S$ um morfismo, $\mathcal{L}$ um $\mathcal{O}_S$-módulo invertível, $s$ uma seção de $\mathcal{L}$ sobre $S$, e $s'$ a seção de $u^*(\mathcal{L})=\mathcal{L}'$ sobre $Z$ que lhe corresponde canonicamente.
+      Então $Z_{s'}=u^{-1}(S_s)$.
+    \item[\rm{(ii)}] Sejam $Z$ e $Z'$ dois $S$-pré-esquemas, $p$ e $p'$ as projeções de $T=Z\times_S Z'$, $\mathcal{L}$ \textup{(resp. $\mathcal{L}'$)} um $\mathcal{O}_Z$-módulo invertível \textup{(resp.} um $\mathcal{O}_{Z'}$-módulo invertível), $t$ \textup{(resp. $t'$)} uma seção de $\mathcal{L}$ \textup{(resp. $\mathcal{L}'$)} sobre $Z$ \textup{(resp. $Z'$)}, e $s$ \textup{(resp. $s'$)} a seção de $p^*(\mathcal{L})$ \textup{(resp. $p'^*(\mathcal{L}')$)} sobre $Z\times_S Z'$ que lhe corresponde.
+      Então $T_{s\otimes s'}=Z_t\times_S Z'_{t'}$.
+  \end{enumerate}
+  \end{lemma}
+
+  
+  Resulta das definições que se pode reduzir ao caso em que todos os pré-esquemas considerados são afins.
+  Além disso, em (i), pode-se supor que $\mathcal{L}=\mathcal{O}_S$;
+  a afirmação~(i) resulta então imediatamente de \sref[I]{I.1.2.2.2-fr}.
+  Do mesmo modo, em (ii), pode-se limitar ao caso em que $\mathcal{L}=\mathcal{O}_Z$ e $\mathcal{L}'=\mathcal{O}_{Z'}$, e então a afirmação se reduz ao lema~\sref{II.4.3.2.4-fr}.
+  
+
+Demonstremos agora (i~\emph{bis}).
+Pode-se supor que $Y$ seja afim \sref{II.4.6.4-fr}, portanto $\mathcal{L}$ é amplo \sref{II.4.6.6-fr};
+quando $s$ percorre a união dos conjuntos $\Gamma(X,\mathcal{L}^{\otimes n})$ ($n>0$), os $X_s$ formam uma base da topologia de $X$ \sref{II.4.5.2-fr}[\textit{(a)}], e, portanto, por hipótese, os $j^{-1}(X_s)$ formam uma base da topologia de $X'$;
+conclui-se então, pelo lema~\sref{II.4.6.13.1-fr}[(i)] e por \sref{II.4.5.2-fr}[\textit{(a)}], que $j^*(\mathcal{L})$ é amplo.
+
+Demonstremos em seguida (iii).
+Pode-se novamente supor que $Y$ e $Y'$ sejam afins \sref{II.4.6.4-fr}, de onde resulta que a projeção $h:X'\to X$ é afim \sref{II.1.5.5-fr}.
+Como $\mathcal{L}$ é amplo \sref{II.4.6.6-fr}, quando $s$ percorre o conjunto das seções dos $\mathcal{L}^{\otimes n}$ ($n>0$) sobre $X$ tais que $X_s$ seja afim, os $X_s$ recobrem $X$ \sref{II.4.5.2-fr}[\textit{(a')}], e, portanto, os $h^{-1}(X_s)$ são afins \sref{II.1.2.5-fr} e recobrem $X'$;
+resulta novamente do lema~\sref{II.4.6.13.1-fr}[(i)] e de \sref{II.4.5.2-fr}[\textit{(a')}] que $\mathcal{L}'$ é amplo, sendo o morfismo $f_{(Y')}$ quase-compacto \sref[I]{I.6.6.4-fr}[(iii)].
+
+Para demonstrar (iv), observemos primeiro que $f_1\times_S f_2$ é quase-compacto \sref[I]{I.6.6.4-fr}[(iv)].
+Pode-se, além disso, supor que $S$, $Y_1$ e $Y_2$ sejam afins (\sref{II.4.6.4-fr} e \sref[I]{I.3.2.7-fr}), portanto $\mathcal{L}_i$ é amplo ($i=1,2$) \sref{II.4.6.6-fr}.
+Os abertos $(X_1)_{s_1}\times_S(X_2)_{s_2}$ formam uma cobertura de $X_1\times_S X_2$, quando $s_i$ percorre as seções de $\mathcal{L}_i^{\otimes n_i}$ tais que $(X_i)_{s_i}$ seja afim \sref{II.4.5.2-fr}[\textit{(a')}].
+Além disso, substituindo $s_1$ e $s_2$ por potências convenientes, o que não altera os $(X_i)_{s_i}$, pode-se sempre supor que $n_1=n_2$.
+Deduz-se então de \sref{II.4.6.13.1-fr}[(ii)] e de \sref{II.4.5.2-fr}[\textit{(a')}] que $\mathcal{L}_1\otimes_S\mathcal{L}_2$ é amplo, de onde a afirmação, pois $Y_1\times_S Y_2$ é afim \sref{II.4.6.6-fr}.
+
+Resta demonstrar (ii).
+Pelo mesmo raciocínio que em \sref{II.4.4.10-fr}, mas utilizando aqui \sref{II.4.6.4-fr}, pode-se limitar ao caso em que $Z$ é afim.
+Como $\mathcal{K}$ é então amplo e $Y$ é quase-compacto, existe um número finito de seções $s_i\in\Gamma(Y,\mathcal{K}^{\otimes k_i})$ tais que os $Y_{s_i}$
+\oldpage[II]{93}
+sejam \emph{afins} e recubram $Y$ \sref{II.4.5.2-fr}[\textit{(a')}];
+substituindo os $s_i$ por potências convenientes, pode-se, além disso, supor que todos os $k_i$ sejam iguais a um mesmo inteiro $k$.
+Sejam $s'_i$ as seções de $f^*(\mathcal{K}^{\otimes k})$ sobre $X$ que correspondem canonicamente aos $s_i$, de modo que os $X_{s'_i}=f^{-1}(Y_{s_i})$ \sref{II.4.6.13.1-fr}[(i)] recubram $X$.
+Como $\mathcal{L}|X_{s'_i}$ é amplo (\sref{II.4.6.4-fr} e \sref{II.4.6.6-fr}), existe, para cada $i$, um número finito de seções $t_{ij}\in\Gamma(X,\mathcal{L}^{\otimes n_{ij}})$ tais que os $X_{t_{ij}}$ sejam afins, estejam contidos em $X_{s'_i}$ e recubram $X_{s'_i}$ \sref{II.4.5.2-fr}[\textit{(a')}];
+pode-se, além disso, supor que todos os $n_{ij}$ sejam iguais a um mesmo número $n$.
+Nessas condições, $X$ é separado e quase-compacto, de modo que existem um inteiro $m>0$ e, para todo $(i,j)$, uma seção
+\[
+  u_{ij}\in\Gamma(X,\mathcal{L}^{\otimes n}\otimes_X
+  f^*(\mathcal{K}^{\otimes mk}))
+\]
+tal que $t_{ij}\otimes s_i'^{\otimes m}$ seja a restrição a $X_{s'_i}$ de $u_{ij}$ \sref[I]{I.9.3.1-fr};
+além disso, $X_{u_{ij}}=X_{t_{ij}}$, logo os $X_{u_{ij}}$ são afins e recobrem $X$.
+Pode-se, além disso, supor que $m$ seja da forma $nr$;
+se se puser $n_0=rk$, vê-se então por \sref{II.4.5.2-fr}[\textit{(a')}] que $\mathcal{L}\otimes_{\mathcal{O}_X}f^*(\mathcal{K}^{\otimes n_0})$ é amplo.
+Além disso, existe $h_0>0$ tal que $\mathcal{K}^{\otimes h}$ seja gerado por suas seções sobre $Y$ desde que $h\geq h_0$ \sref{II.4.5.5-fr};
+\emph{a fortiori}, $f^*(\mathcal{K}^{\otimes h})$ é gerado por suas seções sobre $X$ para $h\geq h_0$, pela definição das imagens inversas (\sref[0]{0.3.7.1-fr} e \sref{II.4.4.1-fr}).
+Conclui-se que $\mathcal{L}\otimes f^*(\mathcal{K}^{\otimes n_0+h})$ é amplo desde que $h\geq h_0$ \sref{II.4.5.6-fr}, o que termina a demonstração.
+
+
+\begin{remark}[4.6.14]
+\label{II.4.6.14-fr}
+Nas condições de (ii), não se deve crer que $\mathcal{L}\otimes f^*(\mathcal{K})$ seja amplo para $g\circ f$;
+com efeito, como $\mathcal{L}\otimes f^*(\mathcal{K}^{-1})$ também é amplo para $f$ \sref{II.4.6.5-fr}, concluir-se-ia que $\mathcal{L}$ seria amplo para $g\circ f$;
+tomando, em particular, como $g$ o morfismo identidade, \emph{todo} $\mathcal{O}_X$-módulo invertível seria amplo para $f$, o que não ocorre em geral (ver \sref{II.5.1.6-fr}, \sref{II.5.3.4-fr}[(i)] e \sref{II.5.3.1-fr}).
+\end{remark}
+
+\begin{proposition}[4.6.15]
+\label{II.4.6.15-fr}
+Sejam $f:X\to Y$ um morfismo quase-compacto, $\mathcal{J}$ um feixe quase-coerente de ideais de $\mathcal{O}_X$, localmente nilpotente, $Z$ o subpré-esquema fechado de $X$ definido por $\mathcal{J}$, e $j:Z\to X$ a injeção canônica.
+Para que um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ seja amplo para $f$, é necessário e suficiente que $j^*(\mathcal{L})$ seja amplo para $f\circ j$.
+\end{proposition}
+
+
+Com efeito, como a questão é local sobre $Y$ \sref{II.4.6.4-fr}, pode-se supor que $Y$ seja afim;
+como $X$ é então quase-compacto, pode-se supor que $\mathcal{J}$ seja nilpotente.
+Levando em conta \sref{II.4.6.6-fr}, a proposição não é então outra coisa senão \sref{II.4.5.13-fr}.
+
+
+\begin{corollary}[4.6.16]
+\label{II.4.6.16-fr}
+Sejam $X$ um pré-esquema localmente noetheriano e $f:X\to Y$ um morfismo quase-compacto.
+Para que um $\mathcal{O}_X$-módulo invertível $\mathcal{L}$ seja amplo para $f$, é necessário e suficiente que sua imagem inversa $\mathcal{L}'$ pela injeção canônica $X_{\mathrm{red}}\to X$ seja ampla para $f_{\mathrm{red}}$.
+\end{corollary}
+
+
+Já se viu que a condição é necessária \sref{II.4.6.13-fr}[(vi)];
+reciprocamente, se ela é verificada, pode-se limitar, para provar que $\mathcal{L}$ é amplo para $f$, ao caso em que $Y$ é afim \sref{II.4.6.4-fr};
+então $Y_{\mathrm{red}}$ também é afim, portanto $\mathcal{L}'$ é amplo \sref{II.4.6.6-fr}, e o mesmo vale para $\mathcal{L}$ em virtude de \sref{II.4.5.13-fr}, pois $X$ é então noetheriano e $X_{\mathrm{red}}$ é um subpré-esquema fechado de $X$ definido por um feixe quase-coerente nilpotente de ideais \sref[I]{I.6.1.6-fr}.
+
+
+\begin{proposition}[4.6.17]
+\label{II.4.6.17-fr}
+Sendo as notações e hipóteses as de \sref{II.4.4.11-fr}, para que $\mathcal{L}''$ seja amplo relativamente a $f''$, é necessário e suficiente que $\mathcal{L}$ seja amplo relativamente a $f$ e $\mathcal{L}'$ seja amplo relativamente a $f'$.
+\end{proposition}
+\oldpage[II]{94}
+
+A necessidade da condição resulta de \sref{II.4.6.13-fr}[(i~\emph{bis})].
+Para ver que a condição é suficiente, pode-se limitar ao caso em que $Y$ é afim, e então o fato de que $\mathcal{L}''$ é amplo resulta do critério~\sref{II.4.5.2-fr}[\textit{(a)}] aplicado a $\mathcal{L}$, $\mathcal{L}'$ e $\mathcal{L}''$, observando que uma seção de $\mathcal{L}$ sobre $X$ se prolonga (por $0$) a uma seção de $\mathcal{L}''$ sobre $X''$.
+
+
+\begin{proposition}[4.6.18]
+\label{II.4.6.18-fr}
+Sejam $Y$ um pré-esquema quase-compacto, $\mathcal{S}$ uma $\mathcal{O}_Y$-álgebra graduada quase-coerente de tipo finito, $X=\operatorname{Proj}(\mathcal{S})$, e $f:X\to Y$ o morfismo estrutural.
+Então $f$ é de tipo finito, e existe um inteiro $d>0$ tal que $\mathcal{O}_X(d)$ seja invertível e $f$-amplo.
+\end{proposition}
+
+
+Em virtude de \sref{II.3.1.10-fr}, existe um inteiro $d>0$ tal que $\mathcal{S}^{(d)}$ seja gerada por $\mathcal{S}_d$.
+Sabe-se que, no isomorfismo canônico entre $X$ e $X^{(d)}=\operatorname{Proj}(\mathcal{S}^{(d)})$, $\mathcal{O}_X(d)$ identifica-se com $\mathcal{O}_{X^{(d)}}(1)$ \sref{II.3.2.9-fr}[(ii)].
+Vê-se, portanto, que se fica reduzido ao caso em que $\mathcal{S}$ é gerada por $\mathcal{S}_1$;
+a proposição resulta então de \sref{II.4.4.3-fr} e \sref{II.4.6.2-fr} (levando em conta que $f$ é um morfismo de tipo finito \sref{II.3.4.1-fr}).
+
+
+
+%
+
+
+%

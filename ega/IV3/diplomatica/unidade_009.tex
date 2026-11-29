@@ -1,0 +1,759 @@
+\section{Estudo das fibras de um morfismo universalmente aberto}
+\label{section:IV.15-fr}
+
+\subsection{Multiplicidades das fibras de um morfismo universalmente aberto.}
+\label{subsection:IV.15.1-fr}
+
+\begin{proposition}[15.1.1]
+\label{IV.15.1.1-fr}
+Sejam $Y$ um pré-esquema irredutível localmente noetheriano, de ponto genérico $\eta$, $f:X\to Y$ um morfismo localmente de tipo finito, $y$ um ponto de $Y$ e $\mathcal F$ um $\mathcal O_X$-módulo coerente; põe-se $\mathcal F_y=\mathcal F\otimes_{\mathcal O_Y}\boldsymbol{k}(y)$ \textup{(feixe de módulos sobre a fibra $f^{-1}(y)$)}.
+Seja $z$ o ponto genérico de uma componente irredutível de $\operatorname{Supp}(\mathcal F_y)$, e sejam $X_i$ ($1\leqslant i\leqslant n$) aqueles subpré-esquemas fechados reduzidos de $X$ cujo espaço subjacente é uma componente irredutível de $\operatorname{Supp}(\mathcal F)$ que contém $z$ e para os quais a restrição $X_i\to Y$ de $f$ é um morfismo universalmente aberto no ponto $z$; seja $z_i$ o ponto genérico de $X_i$ ($1\leqslant i\leqslant n$).
+Se $\lambda_x(\mathcal F_y)$ (\textup{resp.} $\lambda_t(\mathcal F_\eta)$) denota o comprimento geométrico de $\mathcal F_y$ em um ponto $x\in f^{-1}(y)$ (\textup{resp.} o de $\mathcal F_\eta$ em um ponto $t\in f^{-1}(\eta)$) \textup{\sref{IV.4.7.5}}, tem-se
+\[
+\tag{15.1.1.1}
+\label{IV.15.1.1.1-fr}
+  \lambda_z(\mathcal F_y)\geqslant
+  \sum_{i=1}^{n}\lambda_{z_i}(\mathcal F_\eta).
+\]
+Se, além disso, o anel $\mathcal O_y$ é regular, tem-se
+\[
+\tag{15.1.1.2}
+\label{IV.15.1.1.2-fr}
+  \operatorname{long}((\mathcal F_y)_z)\geqslant
+  \sum_{i=1}^{n}\operatorname{long}((\mathcal F_\eta)_{z_i}).
+\]
+\end{proposition}
+
+\oldpage[IV-3]{224}
+\begin{proof}
+Como as fibras $f^{-1}(y')$ de $f$ (para todo $y'\in Y$) não se alteram quando se substitui $f$ por $f_{\mathrm{red}}$, pode-se supor que $X$ e $Y$ são reduzidos \sref{IV.2.4.3}[(vi)]; portanto, $Y$ é íntegro. Por-se-á $K=\boldsymbol{k}(\eta)$. Pode-se ainda substituir $f$ pela restrição $\operatorname{Supp}(\mathcal F)\to Y$ de $f$ ao subpré-esquema fechado reduzido de $X$ cujo espaço subjacente é $\operatorname{Supp}(\mathcal F)$, restringindo-nos assim ao caso $X=\operatorname{Supp}(\mathcal F)$. Por fim, se $y=\eta$, há uma única componente irredutível $X_i$ de $X$ que contém $z$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.2.1.8}{2.1.8}), e $z_i=z$; as desigualdades (\EGALink{IV.15.1.1.1}{15.1.1.1}) e (\EGALink{IV.15.1.1.2}{15.1.1.2}) são então triviais, sem hipótese alguma sobre $f$. Pode-se, pois, restringir ao caso $y\ne\eta$. Nesse caso, a hipótese e (\EGALink{IV.1.10.3}{1.10.3}) mostram que os $z_i$ pertencem a $f^{-1}(\eta)$; portanto, os membros direitos de (\EGALink{IV.15.1.1.1}{15.1.1.1}) e (\EGALink{IV.15.1.1.2}{15.1.1.2}) estão definidos.
+
+Seja $Z_i$ o subpré-esquema fechado reduzido de $f^{-1}(\eta)$ cujo espaço subjacente é $X_i\cap f^{-1}(\eta)$. Sabe-se por (\EGALink{IV.4.6.6}{4.6.6}) que existe uma extensão finita radicial $K'$ de $K$ tal que, para todo $i$, o $K'$-pré-esquema $(Z_i\otimes_K K')_{\mathrm{red}}$ é geometricamente reduzido sobre $K'$. Além disso, a projeção $f^{-1}(\eta)\otimes_K K'\to f^{-1}(\eta)$ é finita, dominante e radicial (\textbf{I}, \EGALink{I.3.5.7}{3.5.7}), sendo, portanto, um homeomorfismo (\EGALink{IV.2.4.5}{2.4.5}). Se $z_i'$ é o único ponto de $f^{-1}(\eta)\otimes_K K'$ situado sobre $z_i$, resulta de (\EGALink{IV.4.7.9}{4.7.9}) e (\EGALink{IV.4.7.5}{4.7.5}) que
+\[
+\tag{15.1.1.3}
+\label{IV.15.1.1.3-fr}
+  \lambda_{z_i}(\mathcal F_\eta)
+  =\lambda_{z_i'}(\mathcal F_\eta\otimes_K K')
+  =\operatorname{long}((\mathcal F_\eta\otimes_K K')_{z_i'}).
+\]
+
+Seja $V$ um anel de valoração discreta, com corpo de frações $K'$, que domina $\mathcal O_y$ (\textbf{II}, \EGALink{II.7.1.7}{7.1.7}); ponhamos $Y'=\operatorname{Spec}(V)$, $X'=X\times_Y Y'$, $\mathcal F'=\mathcal F\otimes_Y Y'$ e $f'=f_{(Y')}:X'\to Y'$. Se $g:Y'\to Y$ é o morfismo estrutural, $\eta'$ é o ponto genérico de $Y'$ e $y'$ seu ponto fechado, tem-se $g(y')=y$ e $g(\eta')=\eta$. Como o morfismo $\operatorname{Spec}(\boldsymbol{k}(y'))\to
+\operatorname{Spec}(\boldsymbol{k}(y))$ é fielmente plano, a projeção $g':f'^{-1}(y')\to f^{-1}(y)$ também o é (\EGALink{IV.2.2.13}{2.2.13}); por (\EGALink{IV.2.3.4}{2.3.4}), há, portanto, um ponto genérico $z'$ de uma componente irredutível de $f'^{-1}(y')$ tal que $g'(z')=z$. Por construção, $\boldsymbol{k}(\eta')=K'$, de modo que $f'^{-1}(\eta')=f^{-1}(\eta)\otimes_K K'$. Por outro lado, se se puser $X_i'=X_i\times_Y Y'$, a restrição $X_i'\to Y'$ de $f'$ é universalmente aberta no ponto $z'$; logo, por (\EGALink{IV.1.10.3}{1.10.3}), existe um ponto $z_i''\in f'^{-1}(\eta')$ que é uma generalização de $z'$, e pode-se evidentemente supor que $z_i''$ é o ponto genérico de uma componente irredutível de $X_i'\cap f'^{-1}(\eta')$. Como a projeção de $X_i'\cap f'^{-1}(\eta')$ em $f^{-1}(\eta)$ é $Z_i$, tem-se $z_i''=z_i'$. Em virtude de (\EGALink{IV.4.7.9}{4.7.9}) e (\EGALink{IV.4.7.5}{4.7.5}), tem-se
+\[
+\tag{15.1.1.4}
+\label{IV.15.1.1.4-fr}
+  \lambda_z(\mathcal F_y)=\lambda_{z'}(\mathcal F'_{y'})
+  \geqslant\operatorname{long}((\mathcal F'_{y'})_{z'})
+\]
+e dessa desigualdade e de (\EGALink{IV.15.1.1.3}{15.1.1.3}) resulta que, para demonstrar (\EGALink{IV.15.1.1.1}{15.1.1.1}), basta provar
+\[
+\tag{15.1.1.5}
+\label{IV.15.1.1.5-fr}
+  \operatorname{long}((\mathcal F'_{y'})_{z'})\geqslant
+  \sum_{i=1}^{n}\operatorname{long}((\mathcal F'_{\eta'})_{z_i'}).
+\]
+
+Consideremos agora a segunda desigualdade, (\EGALink{IV.15.1.1.2}{15.1.1.2}); utilizaremos o seguinte lema:
+
+\begin{lemma}[15.1.1.6]
+\label{IV.15.1.1.6-fr}
+Sejam $A$ um anel local regular que não é um corpo, $K$ seu corpo de frações e $k$ seu corpo residual. Existe um anel de valoração discreta $V$ que domina $A$, tem $K$ como corpo de frações e cujo corpo residual é uma extensão puramente transcendente de $k$.
+\end{lemma}
+
+Ponhamos $S=\operatorname{Spec}(A)$ e consideremos o $S$-esquema $P$ obtido pela explosão do ponto fechado $s$ de $S$ (\textbf{II}, \EGALink{II.8.1.3}{8.1.3}). Se $\mathfrak m$ é o ideal maximal de $A$, tem-se, portanto, por definição
+\oldpage[IV-3]{225}
+$P=\operatorname{Proj}(B)$, onde $B$ é a $A$-álgebra graduada $\bigoplus_{n\geqslant0}\mathfrak m^n$. Se $h:P\to S$ é o morfismo estrutural, a fibra $h^{-1}(s)$ é isomorfa a $\operatorname{Proj}(B\otimes_A k)$ (\textbf{II}, \EGALink{II.2.8.10}{2.8.10}), e, por definição, $B\otimes_A k$ é a $k$-álgebra graduada $\bigoplus_{n\geqslant0}\mathfrak m^n/\mathfrak m^{n+1}$. Como $A$ é regular, essa álgebra é isomorfa a uma \emph{álgebra de polinômios} $k[t_1,\ldots,t_e]$, com $t_i$ indeterminadas ($\mathbf{0}$, \EGALink{0.17.1.1}{17.1.1}); consequentemente, $h^{-1}(s)$ é isomorfa a $\mathbf P_k^{e-1}$.
+
+Seja $\zeta$ o ponto genérico de $h^{-1}(s)$. Se $t_i'$ ($1\leqslant i\leqslant e$) são os elementos de $\mathfrak m$ cujas classes módulo $\mathfrak m^2$ são os $t_i$, então $B_{(t_e')}$ é o anel de uma vizinhança aberta afim de $\zeta$ em $P$, e $\boldsymbol{k}(\zeta)=k(t_1,\ldots,t_{e-1})$. Por outro lado, como $A$ é integralmente fechado, verifica-se facilmente que $B$ também o é (Bourbaki, \emph{Alg. comm.}, cap.~V, \S~1, n\textsuperscript{o}~8, cor.~1 da prop.~21). Logo $B_{(t_e')}$ também é integralmente fechado e, por conseguinte, o mesmo vale para o anel local $\mathcal O_{P,\zeta}$. Finalmente, como $A=\mathcal O_s$ é regular e, portanto, um anel universalmente catenário (\EGALink{IV.5.6.4}{5.6.4}), tem-se, por (\EGALink{IV.5.6.5}{5.6.5}),
+$\dim(\mathcal O_{P,\zeta})=\dim(\mathcal O_s)\setmin(e\setmin 1)$, pois $h$ é um morfismo birracional, $\dim(h^{-1}(s))=e\setmin 1$ e o anel local da fibra $h^{-1}(s)$ em seu ponto genérico $\zeta$ tem dimensão $0$. Mas $\dim(\mathcal O_s)=e$; portanto $\dim(\mathcal O_{P,\zeta})=1$, e $\mathcal O_{P,\zeta}=V$ é um anel de valoração discreta, por ser noetheriano, de dimensão $1$ e integralmente fechado (\textbf{II}, \EGALink{II.7.1.6}{7.1.6}). Esse anel satisfaz, evidentemente, o que se pedia.
+
+Estabelecido o lema, pode-se retomar o raciocínio empregado para (\EGALink{IV.15.1.1.1}{15.1.1.1}) com $Y'=\operatorname{Spec}(V)$. Desta vez, $\boldsymbol{k}(y')$ é uma extensão \emph{separável} de $\boldsymbol{k}(y)$; logo, por (\EGALink{IV.4.7.9}{4.7.9}), tem-se $\operatorname{long}((\mathcal F_y)_z)=
+\operatorname{long}((\mathcal F'_{y'})_{z'})$. Como, além disso, $f'^{-1}(\eta')=f^{-1}(\eta)$ e $\mathcal F'_{\eta'}=\mathcal F_\eta$, resta novamente demonstrar (\EGALink{IV.15.1.1.5}{15.1.1.5}). Ora, se $t$ é um uniformizante de $\mathcal O_{y'}$, então $f'^{-1}(y')$ é o subpré-esquema fechado de $X'$ definido pelo Ideal $t\mathcal O_{X'}$, e $\mathcal F'_{y'}=\mathcal F'/t\mathcal F'$. Por outro lado, verifica-se imediatamente (\textbf{I}, \EGALink{I.9.1.12}{9.1.12}) que $(\mathcal F'_{\eta'})_{z'}=\mathcal F'_{z_i'}$; assim, a desigualdade (\EGALink{IV.15.1.1.5}{15.1.1.5}) a demonstrar é precisamente um caso particular de (\EGALink{IV.3.4.1.1}{3.4.1.1}).
+\end{proof}
+
+\begin{corollary}[15.1.2]
+\label{IV.15.1.2-fr}
+Nas hipóteses de \textup{(\EGALink{IV.15.1.1}{15.1.1})}, suponhamos ainda que $\lambda_z(\mathcal F_y)=1$ \textup{(resp.} que $\mathcal O_y$ seja regular e $\operatorname{long}((\mathcal F_y)_z)=1$\textup{)}. Então existe no máximo uma componente irredutível $X_i$ de $\operatorname{Supp}(\mathcal F)$ que contém $z$ e para a qual a restrição $X_i\to Y$ de $f$ é universalmente aberta no ponto $z$. Além disso, se $z_i$ é o ponto genérico dessa componente, tem-se $\lambda_{z_i}(\mathcal F_\eta)=1$ \textup{(resp. $\operatorname{long}((\mathcal F_\eta)_{z_i})=1$)}.
+\end{corollary}
+
+Isso decorre imediatamente de (\EGALink{IV.15.1.1}{15.1.1}), pois, pela definição de $X_i$, tem-se necessariamente $(\mathcal F_\eta)_{z_i}\ne0$ (\textbf{I}, \EGALink{I.9.1.13}{9.1.13}).
+
+\begin{corollary}[15.1.3]
+\label{IV.15.1.3-fr}
+Sejam $Y$ um pré-esquema irredutível localmente noetheriano, de ponto genérico $\eta$, $f:X\to Y$ um morfismo localmente de tipo finito, $\mathcal F$ um $\mathcal O_X$-módulo coerente de suporte $X$, $x$ um ponto de $X$ e $y=f(x)$. Supõe-se que: $1^\circ$ $x$ pertence a uma única componente irredutível $Z$ de $f^{-1}(y)$; $2^\circ$ $\mathcal F_y=\mathcal F\otimes_{\mathcal O_Y}\boldsymbol{k}(y)$ é geometricamente reduzido sobre $\boldsymbol{k}(y)$, isto é, se $z$ é o ponto genérico de $Z$, $\lambda_z(\mathcal F_y)=1$ \textup{(resp.} $\mathcal O_y$ é regular e $\operatorname{long}((\mathcal F_y)_z)=1$\textup{)}. Então existe no máximo uma componente irredutível $X'$ de $X$ que contém $x$ tal que $\dim_x(X'\cap f^{-1}(y))=\dim_x(f^{-1}(y))$ e tal que a restrição $X'\to Y$ de $f$ é universalmente aberta nos pontos genéricos das componentes irredutíveis de $X'\cap f^{-1}(y)$ que contêm $x$. Além disso, se tal componente $X'$ existe e $z'$ é seu ponto genérico, tem-se $\lambda_{z'}(\mathcal F_\eta)=1$ \textup{(resp. $\operatorname{long}((\mathcal F_\eta)_{z'})=1$)}.
+\end{corollary}
+
+\oldpage[IV-3]{226}
+Com efeito, uma componente irredutível $X'$ de $X$ que contém $x$ e satisfaz $\dim_x(X'\cap f^{-1}(y))=\dim_x(f^{-1}(y))$ contém necessariamente $Z$, pois uma componente irredutível de $X'\cap f^{-1}(y)$ que contém $x$ deve ter a mesma dimensão que a única componente irredutível $Z$ de $f^{-1}(y)$ que contém $x$. Pode-se então aplicar (\EGALink{IV.15.1.2}{15.1.2}) a $z$.
+
+\begin{remarks}[15.1.4]
+\label{IV.15.1.4-fr}
+\begin{enumerate}[label=(\roman*)]
+  \item No enunciado de (\EGALink{IV.15.1.1}{15.1.1}), não se pode substituir “universalmente aberto” por “equidimensional”, como mostra o exemplo (\EGALink{IV.14.4.10}{14.4.10}, (ii)) em que se toma $\mathcal F=\mathcal O_X$. As fibras de $f$ são então esquemas artinianos reduzidos; portanto, com a notação introduzida \emph{loc. cit.}, tem-se $\lambda_{x'}(\mathcal F_y)=1$. Há, porém, duas componentes irredutíveis $X_1$ e $X_2$ de $X$ que contêm $x'$, de modo que o membro direito de (\EGALink{IV.15.1.1.1}{15.1.1.1}) é igual a $2$, embora a restrição de $f$ a cada uma das componentes $X_1$ e $X_2$ seja um morfismo equidimensional em todo ponto. O mesmo exemplo também mostra que, em (\EGALink{IV.15.1.2}{15.1.2}) e (\EGALink{IV.15.1.3}{15.1.3}), não se pode substituir a hipótese “universalmente aberto” por “equidimensional”.
+  \item É plausível que, para a validade da desigualdade (\EGALink{IV.15.1.1.2}{15.1.1.2}), não se possa suprimir a hipótese de que $\mathcal O_y$ seja \emph{regular}.
+\end{enumerate}
+\end{remarks}
+
+\subsection{Planicidade dos morfismos universalmente abertos com fibras geometricamente reduzidas.}
+\label{subsection:IV.15.2-fr}
+
+\begin{env}[15.2.1]
+\label{IV.15.2.1-fr}
+Viu-se em (\EGALink{IV.2.4.6}{2.4.6}) que um morfismo \emph{plano} e localmente de apresentação finita é \emph{universalmente aberto}. Há uma recíproca parcial desse resultado sob hipóteses adicionais:
+\end{env}
+
+\begin{theorem}[15.2.2]
+\label{IV.15.2.2-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo localmente de tipo finito, $\mathcal F$ um $\mathcal O_X$-módulo coerente, $x$ um ponto de $X$ e $y=f(x)$. Supõem-se satisfeitas as seguintes condições:
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item $\operatorname{Supp}(\mathcal F)=X$.
+  \item $f$ é universalmente aberto nos pontos genéricos das componentes irredutíveis de $f^{-1}(y)$ que contêm $x$.
+  \item $\mathcal F_y=\mathcal F\otimes_{\mathcal O_Y}\boldsymbol{k}(y)$ é geometricamente reduzido no ponto $x$ \textup{(\EGALink{IV.4.6.22}{4.6.22})}.
+  \item O anel $\mathcal O_y$ é reduzido.
+\end{enumerate}
+
+Então $\mathcal F$ é $f$-plano no ponto $x$.
+\end{theorem}
+
+\begin{proof}
+\label{IV.15.2.2-proof}
+Como $\mathcal O_y$ é \emph{reduzido} e noetheriano, aplicaremos o critério de valoração de planicidade (\EGALink{IV.11.8.1}{11.8.1}). Consideremos, portanto, um homomorfismo local $\mathcal O_y\to A'$, onde $A'$ é um anel de valoração discreta; ponhamos $Y'=\operatorname{Spec}(A')$, $X'=X\times_Y Y'$ e $f'=f_{(Y')}:X'\to Y'$, e seja $x'$ um ponto de $X'$ cujas projeções em $X$ e $Y'$ são, respectivamente, $x$ e o ponto fechado $y'$ de $Y'$. Se se puser $\mathcal F'=\mathcal F\otimes_Y Y'$, tem-se $\operatorname{Supp}(\mathcal F')=X'$ por (\textbf{I}, \EGALink{I.9.1.13}{9.1.13}). Todo ponto genérico $z'$ de uma componente irredutível de $f'^{-1}(y')$ que contém $x'$ se projeta em $f^{-1}(y)$ sobre um ponto genérico $z$ de uma componente irredutível de $f^{-1}(y)$ que contém $x$, em virtude de (\EGALink{IV.4.2.6}{4.2.6}); logo, $f'$ é universalmente aberto no ponto $z'$. Por fim, decorre de (\EGALink{IV.4.7.11}{4.7.11}) que $\mathcal F'_{y'}$ é geometricamente reduzido no ponto $x'$. Vê-se, assim, que basta demonstrar o seguinte lema.
+
+\oldpage[IV-3]{227}
+\begin{lemma}[15.2.2.1]
+\label{IV.15.2.2.1-fr}
+Sejam $Y=\operatorname{Spec}(A)$ o espectro de um anel de valoração discreta, $y$ seu ponto fechado, $f:X\to Y$ um morfismo localmente de tipo finito, $x$ um ponto de $f^{-1}(y)$ e $\mathcal F$ um $\mathcal O_X$-módulo coerente. Supõem-se satisfeitas as seguintes condições:
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item $\operatorname{Supp}(\mathcal F)=X$.
+  \item $f$ é aberto nos pontos genéricos das componentes irredutíveis de $f^{-1}(y)$ que contêm $x$.
+  \item $\mathcal F_y=\mathcal F\otimes_{\mathcal O_y}\boldsymbol{k}(y)$ é reduzido no ponto $x$ \textup{(\EGALink{IV.3.2.2}{3.2.2})}.
+\end{enumerate}
+
+Então $\mathcal F$ é $f$-plano no ponto $x$.
+\end{lemma}
+
+Denotemos, com efeito, por $t$ um uniformizante de $A$; ponhamos $B=\mathcal O_x$ e $\mathcal F_x=M$. A condição (i) implica $\operatorname{Supp}(M)=\operatorname{Spec}(B)$ (\textbf{I}, \EGALink{I.9.1.13}{9.1.13}). Pela condição (ii) e por (\EGALink{IV.14.3.2}{14.3.2}), toda componente irredutível de $X$ que contém $x$ domina $Y$; em outras palavras, a imagem inversa em $A$ de cada ideal primo minimal $\mathfrak p_i$ de $B$ é $0$, o que também significa que $t\notin\mathfrak p_i$ para todo $i$. Finalmente, (iii) significa que $M/tM$ é um $(B/tB)$-módulo \emph{reduzido} (\EGALink{IV.3.2.2}{3.2.2}). Trata-se de mostrar que, nessas condições, $M$ é um $A$-módulo \emph{livre de torção} ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.3.4}{6.3.4}). Para isso, evidentemente basta mostrar que $t$ é um elemento $M$-\emph{regular}; mas isso decorre de (\EGALink{IV.3.4.6.1}{3.4.6.1}).
+\end{proof}
+
+\begin{corollary}[15.2.3]
+\label{IV.15.2.3-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo localmente de tipo finito, $x$ um ponto de $X$ e $y=f(x)$. Supõem-se satisfeitas as seguintes condições:
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item $f$ é universalmente aberto nos pontos genéricos das componentes irredutíveis de $f^{-1}(y)$ que contêm $x$.
+  \item $f^{-1}(y)$ é geometricamente reduzido (sobre $\boldsymbol{k}(y)$) no ponto $x$ \textup{(\EGALink{IV.4.6.9}{4.6.9})}.
+  \item O anel $\mathcal O_y$ é reduzido.
+\end{enumerate}
+
+Nessas condições, $f$ é plano no ponto $x$.
+\end{corollary}
+
+Basta aplicar (\EGALink{IV.15.2.2}{15.2.2}) a $\mathcal F=\mathcal O_X$ (\EGALink{IV.4.6.22}{4.6.22}).
+
+\begin{remarks}[15.2.4]
+\label{IV.15.2.4-fr}
+\begin{enumerate}[label=(\roman*)]
+  \item As três primeiras condições de (\EGALink{IV.15.2.2}{15.2.2}) não se alteram quando se substitui $f$ por $f_{\mathrm{red}}$; mas, se $\mathfrak N$ é o nilradical de um anel local noetheriano $A$, então $A/\mathfrak N$ é plano sobre $A/\mathfrak N$, mas não sobre o próprio $A$ quando $\mathfrak N\ne0$ (Bourbaki, \emph{Alg. comm.}, cap.~II, \S~3, n\textsuperscript{o}~2, cor.~2 da prop.~5). Vê-se, portanto, que não se pode suprimir a condição (iv) em (\EGALink{IV.15.2.2}{15.2.2}).
+
+  \item Decorre de (\EGALink{IV.2.4.6}{2.4.6}) que, se a conclusão de (\EGALink{IV.15.2.2}{15.2.2}) e a hipótese (i) são verdadeiras, $f$ é universalmente aberto em uma vizinhança de $x$ e, em particular, nos pontos genéricos das componentes irredutíveis de $f^{-1}(y)$ que contêm $x$. Mesmo quando (i), (iii) e (iv) se verificam, não se pode substituir (ii) pela hipótese mais fraca de que $f$ seja universalmente aberto \emph{no ponto $x$} apenas. É o que mostra o exemplo (\EGALink{IV.14.1.3}{14.1.3}, (i)), no qual $f$ é evidentemente universalmente aberto em todo ponto de $X_2$ e, portanto, no ponto $x$, interseção de $X_1$ e $X_2$; as condições (ii) e (iii) de (\EGALink{IV.15.2.3}{15.2.3}) também se verificam nesse exemplo. Contudo, $\mathcal O_x$ não é um $\mathcal O_y$-módulo livre de torção: $\mathcal O_y$ identifica-se com um subanel de $\mathcal O_x$ que contém divisores de $0$ em $\mathcal O_x$. Logo, $f$ não é plano no ponto $x$.
+
+  \item Em (\EGALink{IV.15.2.3}{15.2.3}), a conclusão já não é necessariamente válida quando se substitui a hipótese (ii) pela hipótese mais fraca de que $f^{-1}(y)$, considerado como $\boldsymbol{k}(y)$-pré-esquema, \emph{não tenha ciclos primos associados imersos}. Um exemplo se obtém tomando para $Y$ uma curva com uma cúspide $y$, por exemplo $Y=\operatorname{Spec}(K[S,T]/(S^3\setmin T^2))$, onde $K$ é um corpo algebricamente fechado, e para $X$ sua \emph{normalização} (\textbf{II}, \EGALink{II.6.3.8}{6.3.8}). Se $s$ e $t$ são as classes de $S$ e $T$ em $A=K[S,T]/(S^3\setmin T^2)$, verifica-se imediatamente que $X=\operatorname{Spec}(B)$, onde $B=K[s,t,u]$ e $u$ sendo o elemento $t/s$ do corpo de frações de $A$; como $s=u^2$ e $t=u^3$, tem-se também $B=K[u]$, isomorfo ao anel de polinômios em uma indeterminada sobre $K$. O único ponto $x$ de $X$ sobre o ponto $y$ correspondente ao ideal maximal $(s)+(t)$ corresponde ao ideal maximal $(u)$; mas, como a classe $\bar u$ de $u$ em $\mathcal O_x/\mathfrak m_y\mathcal O_x$ satisfaz $\bar u^2=0$, a fibra $f^{-1}(y)$ não é um $\boldsymbol{k}(y)$-pré-esquema reduzido. Aqui, $f$ é finito, sobrejetivo e radicial e, portanto, um homeomorfismo universal (\EGALink{IV.2.4.5}{2.4.5}), mas não é plano no ponto $x$: se $\mathcal O_x$ fosse um $\mathcal O_y$-módulo plano, seria um $\mathcal O_y$-módulo
+  \oldpage[IV-3]{228}
+  livre de posto $1$, gerado pelo elemento $1$ de $\mathcal O_x$ (Bourbaki, \emph{Alg. comm.}, cap.~II, \S~3, n\textsuperscript{o}~2, prop.~5), o que é absurdo.
+
+  \item Mostremos, por fim, que em (\EGALink{IV.15.2.2}{15.2.2}) ou (\EGALink{IV.15.2.3}{15.2.3}) não se pode substituir “geometricamente reduzido” por “reduzido”. Para isso, construiremos dois anéis $A$ e $A'$ com as seguintes propriedades:
+  \begin{enumerate}[label=\arabic*)]
+    \item $A$ é um anel local noetheriano, de ideal maximal $\mathfrak m$, um anel íntegro, completo, de dimensão $1$ e geometricamente unirramificado.
+    \item $A'$ é o fecho integral de $A$, uma $A$-álgebra finita cujo ideal maximal é $\mathfrak mA'$ e cujo corpo residual $k'$ é uma extensão radicial finita não trivial do corpo residual $k=A/\mathfrak m$ de $A$.
+  \end{enumerate}
+
+  Pode-se então tomar $Y=\operatorname{Spec}(A)$, $X=\operatorname{Spec}(A')$, $\mathcal F=\mathcal O_X$, sendo $y$ e $x$ os pontos fechados de $Y$ e $X$, respectivamente. As hipóteses (i) e (iv) de (\EGALink{IV.15.2.2}{15.2.2}) verificam-se trivialmente; como $A$ tem dimensão $1$, $f:X\to Y$ é radicial, finito e sobrejetivo, logo um homeomorfismo universal (\EGALink{IV.2.4.5}{2.4.5}), o que prova a hipótese (i) de (\EGALink{IV.15.2.3}{15.2.3}). Além disso, $f^{-1}(y)$ é reduzido. Contudo, $f$ não é plano no ponto $x$: se $A'$ fosse um $A$-módulo plano, seria um $A$-módulo livre de posto $1$, pois tem o mesmo corpo de frações de $A$, gerado pelo elemento $1$ de $A$ (Bourbaki, \emph{Alg. comm.}, cap.~II, \S~3, n\textsuperscript{o}~2, prop.~5), o que é absurdo.
+
+  Para construir $A$ e $A'$, partamos de um corpo imperfeito $k$ de característica $p>0$. Seja $K_0=k((T))$ o corpo das séries formais sobre $k$, $A_0$ o anel de valoração para $K_0$ associado à valoração discreta dada pela \emph{ordem} dessas séries; o corpo residual de $A_0$ é $k$. Seja $\alpha$ um elemento de $k$ que não é uma potência $p$-ésima e ponhamos $k'=k(\alpha^{1/p})$. Então $K=k'((T))$ é uma extensão radicial finita de $K_0$, e $A'=A_0\otimes_k k'$ é o anel de valoração discreta de $K$ associado à ordem das séries formais sobre $K$. Se $\mathfrak m'$ é o ideal maximal de $A'$, as condições 1) e 2) são satisfeitas tomando-se $A=A_0+\mathfrak m'$. Com efeito, como $A_0$ é noetheriano e $A'$ é um $A_0$-módulo de tipo finito, $A$ é uma $A_0$-álgebra finita e, portanto, um anel noetheriano. Como $A'$ é finito sobre $A$, $\mathfrak m'$ é o único ideal maximal de $A$, que é portanto um anel local completo, evidentemente de dimensão $1$ por ser finito sobre $A_0$, e geometricamente unirramificado, pois $A'$ é integralmente fechado e tem o mesmo corpo de frações $K$ de $A$.
+
+  \item A demonstração de (\EGALink{IV.15.2.2}{15.2.2}) mostra, contudo, que se pode enfraquecer a condição (iii), substituindo “geometricamente reduzido” por “reduzido”, quando se pode aplicar o critério de valoração de planicidade (\EGALink{IV.11.8.1}{11.8.1}) usando apenas anéis de valoração discreta $A'$ cujo corpo residual $k'$ é \emph{separável} sobre $\boldsymbol{k}(y)$. Com efeito, se $x'$ e $z'$ têm os mesmos significados de (\EGALink{IV.15.2.2}{15.2.2}), as multiplicidades radiciais $\mu_i(\boldsymbol{k}(z')\mid k')$ e $\mu_i(\boldsymbol{k}(z)\mid\boldsymbol{k}(y))$ são iguais, por (\EGALink{IV.4.7.3}{4.7.3}); portanto, por (\EGALink{IV.4.7.9}{4.7.9}), $\operatorname{long}((\mathcal F_y)_z)$ e $\operatorname{long}((\mathcal F'_{y'})_{z'})$ são iguais, e reduz-se ainda ao caso em que $Y$ é o espectro de um anel de valoração discreta e $y$ seu ponto fechado. Por exemplo, obtém-se esse resultado mais forte quando $\mathcal O_y$ é \emph{unirramificado} e dominado por um anel de valoração discreta cujo corpo residual é uma extensão \emph{separável} de $\boldsymbol{k}(y)$, em virtude de (11.6.4). Esse é o caso, em particular, quando $\mathcal O_y$ é um anel \emph{regular}, por (\EGALink{IV.15.1.1.6}{15.1.1.6}). Mas, como Hironaka nos assinalou, há anéis locais \emph{integralmente fechados} noetherianos, de dimensão $2$, provenientes de esquemas algébricos sobre corpos imperfeitos, que não satisfazem a condição precedente.
+\end{enumerate}
+\end{remarks}
+
+\subsection{Aplicações: critérios de redução e irredutibilidade.}
+\label{subsection:IV.15.3-fr}
+
+\begin{proposition}[15.3.1]
+\label{IV.15.3.1-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo localmente de tipo finito, $\mathcal F$ um $\mathcal O_X$-módulo coerente, $x$ um ponto de $X$ e $y=f(x)$.
+Suponhamos satisfeitas as condições \textup{(i), (ii)} e \textup{(iii)} de \textup{(\EGALink{IV.15.2.2}{15.2.2})}. Então:
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item Existe uma vizinhança $U$ de $x$ em $X$ tal que $f|U$ é universalmente aberto e, para todo $x'\in U$, $\mathcal F_{f(x')}$ é geometricamente reduzido sobre $\boldsymbol{k}(f(x'))$ no ponto $x'$.
+  \item Se, além disso, $Y$ é reduzido no ponto $y$, existe uma vizinhança $U_1\subset U$ de $x$ tal que $\mathcal F|U_1$ é $f$-plano e reduzido.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\label{IV.15.3.1-proof}
+Levando em conta (\textbf{I}, \EGALink{I.5.1.8}{5.1.8}), (\EGALink{IV.4.2.7}{4.2.7}) e (\EGALink{IV.4.7.11}{4.7.11}), nem as hipóteses nem a conclusão (i) do enunciado se alteram quando se substitui $Y$ por $Y_{\mathrm{red}}$ e $X$ por $X\times_Y Y_{\mathrm{red}}$; pode-se, portanto, supor que $Y$ seja \emph{reduzido}. Resulta então de (\EGALink{IV.15.2.2}{15.2.2}) que $\mathcal F$ é $f$-\emph{plano} no ponto $x$ e, por (\EGALink{IV.11.1.1}{11.1.1}), também em uma vizinhança de $x$; \emph{a fortiori}, $f$ é universalmente aberto nessa vizinhança (\EGALink{IV.2.4.6}{2.4.6}). O fato de que $\mathcal F_{f(x')}$ seja então geometricamente reduzido no ponto $x'$
+\oldpage[IV-3]{229}
+para todos os pontos de uma vizinhança de $x$ decorre de (\EGALink{IV.12.1.1}{12.1.1}, (vii)). A afirmação (ii) decorre do que precede e de (\EGALink{IV.3.3.4}{3.3.4}).
+\end{proof}
+
+\begin{proposition}[15.3.2]
+\label{IV.15.3.2-fr}
+Mantendo-se as notações de \textup{(\EGALink{IV.15.3.1}{15.3.1})}, suponhamos satisfeitas as condições \textup{(i), (ii), (iii)} de \textup{(\EGALink{IV.15.2.2}{15.2.2})} e, além disso, que $f^{-1}(y)$ seja equidimensional no ponto $x$. Então $f$ é equidimensional no ponto $x$.
+\end{proposition}
+
+\begin{proof}
+\label{IV.15.3.2-proof}
+Tem-se, para todo $y'\in Y$, $\operatorname{Supp}(\mathcal F_{y'})=f^{-1}(y')$. Por hipótese, $\mathcal F_y$ é reduzido (e, portanto, satisfaz $(S_1)$) e equidimensional no ponto $x$. Em virtude de (\EGALink{IV.12.1.1}{12.1.1}, (ii)), pode-se, pois, supor que $\mathcal F_{f(x')}$ seja equidimensional e de dimensão constante $e=\dim_x(f^{-1}(y))$ no ponto $x'$ para todos os $x'\in U$; isso significa que $f^{-1}(f(x'))$ é equidimensional e de dimensão $e$ no ponto $x'$. Como, além disso, $\mathcal F|U$ é $f$-plano, resulta de (\EGALink{IV.2.3.4}{2.3.4}) e (\EGALink{IV.13.3.1}{13.3.1}, $a$) que $f$ é equidimensional no ponto $x$.
+\end{proof}
+
+\begin{corollary}[15.3.3]
+\label{IV.15.3.3-fr}
+Mantendo-se as notações de \textup{(\EGALink{IV.15.3.1}{15.3.1})}, suponhamos satisfeitas as seguintes condições:
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item $\operatorname{Supp}(\mathcal F)=X$.
+  \item $f$ é universalmente aberto nos pontos genéricos das componentes irredutíveis de $f^{-1}(y)$ que contêm $x$.
+  \item $\mathcal F_y$ é geometricamente pontualmente íntegro sobre $\boldsymbol{k}(y)$ no ponto $x$ \textup{(\EGALink{IV.4.6.22}{4.6.22})}.
+  \item $Y$ é geometricamente unirramificado no ponto $y$.
+\end{enumerate}
+
+Então $x$ pertence a uma única componente irredutível de $X$.
+
+Se, além disso, $Y$ é íntegro no ponto $y$ e $\mathcal F=\mathcal O_X$, então $X$ é íntegro no ponto $x$ e $f$ é plano no ponto $x$.
+\end{corollary}
+
+\begin{proof}
+\label{IV.15.3.3-proof}
+Observemos primeiro que (i) e (iii) implicam que $x$ pertence a uma única componente irredutível $Z$ de $f^{-1}(y)$. Resulta, portanto, de (\EGALink{IV.14.4.7}{14.4.7}) e (\EGALink{IV.15.3.2}{15.3.2}) que, para toda componente irredutível $X_i$ de $X$ que contém $x$ (e, portanto, $Z$), a restrição $f_i$ de $f$ a $X_i$ é equidimensional no ponto $x$ e universalmente aberta no ponto genérico de $Z$. A primeira afirmação do enunciado decorre então de (\EGALink{IV.15.1.3}{15.1.3}), e a segunda de (\EGALink{IV.15.3.1}{15.3.1}).
+\end{proof}
+
+\begin{remarks}[15.3.4]
+\label{IV.15.3.4-fr}
+\begin{enumerate}[label=(\roman*)]
+  \item O exemplo (\EGALink{IV.14.4.10}{14.4.10}, (ii)) mostra que, em (\EGALink{IV.15.3.3}{15.3.3}), não se pode suprimir a hipótese de que $Y$ seja geometricamente unirramificado no ponto $y$.
+  \item A observação (\EGALink{IV.15.2.4}{15.2.4}, (vi)) mostra que a conclusão de (\EGALink{IV.15.3.3}{15.3.3}) permanece válida sob as seguintes hipóteses: $\mathcal O_y$ é \emph{regular}, $\operatorname{Supp}(\mathcal F)=X$ e $\mathcal F_y$ é \emph{íntegro no ponto} $x$. Ignoramos se, nesse enunciado, se pode substituir a hipótese de que $\mathcal O_y$ seja regular pela de que seja geometricamente unirramificado, ou mesmo íntegro e integralmente fechado.
+\end{enumerate}
+\end{remarks}
+
+\subsection{Complementos sobre os morfismos de Cohen--Macaulay.}
+\label{subsection:IV.15.4-fr}
+
+\begin{proposition}[15.4.1]
+\label{IV.15.4.1-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo localmente de tipo finito, $\mathcal F$ um $\mathcal O_X$-módulo coerente tal que $\operatorname{Supp}(\mathcal F)=X$, $x$ um ponto de $X$ e $y=f(x)$. Para todo $z\in X$, seja $X_{f(z)}=f^{-1}(f(z))$ e $\mathcal F_{f(z)}=\mathcal F\otimes_{\mathcal O_{f(z)}}\boldsymbol{k}(f(z))$. Suponhamos que $\mathcal F$ seja $f$-plano no ponto $x$ e que $\mathcal F_y$ seja um $\mathcal O_{X_y}$-módulo de Cohen--Macaulay no ponto $x$. Então $f$ é equidimensional no ponto $x$.
+\end{proposition}
+
+\oldpage[IV-3]{230}
+Com efeito ((\EGALink{IV.11.1.1}{11.1.1}) e (\EGALink{IV.12.1.1}{12.1.1}, (vi))), existe uma vizinhança $U$ de $x$ tal que $\mathcal F|U$ é $f$-plano e, para todo $x'\in U$, $\mathcal F_{f(x')}$ é um $\mathcal O_{X_{f(x')}}$-módulo de Cohen--Macaulay no ponto $x'$; esta última propriedade implica que $\mathcal F_{f(x')}$ é equidimensional no ponto $x'$ e que $x'$ não pertence a nenhum ciclo primo associado imerso de $\mathcal F_{f(x')}$ ($\mathbf{0}$, \EGALink{0.16.5.4}{16.5.4}). Além disso, em virtude de (\EGALink{IV.12.1.1}{12.1.1}, (ii)), pode-se supor que as dimensões das componentes irredutíveis de $\operatorname{Supp}(\mathcal F_{f(x')}|(U\cap X_{f(x')}))$ tenham um (mesmo) valor independente de $x'$. Como $\operatorname{Supp}(\mathcal F_{f(x')})=X_{f(x')}$ por hipótese, resulta de (\EGALink{IV.2.3.4}{2.3.4}) e (\EGALink{IV.13.3.1}{13.3.1}, $a$)) que $f$ é equidimensional no ponto $x$.
+
+\begin{proposition}[15.4.2]
+\EGAReaderTarget{ega4.c04.prop.15-4-2}{IV.15.4.2-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo localmente de tipo finito, $\mathcal F$ um $\mathcal O_X$-módulo coerente tal que $\operatorname{Supp}(\mathcal F)=X$, $x$ um ponto de $X$ e $y=f(x)$. Supõe-se que $\mathcal O_y$ seja regular e que $\mathcal F$ seja um $\mathcal O_X$-módulo de Cohen--Macaulay no ponto $x$. Então \textup{(com as notações de (\EGALink{IV.15.4.1}{15.4.1}))} as seguintes condições são equivalentes:
+\begin{enumerate}[label=\emph{\alph*})]
+  \item $\mathcal F$ é $f$-plano no ponto $x$ e $\mathcal F_y$ é um $\mathcal O_{X_y}$-módulo de Cohen--Macaulay no ponto $x$.
+  \item $\mathcal F$ é $f$-plano no ponto $x$.
+  \item $f$ é universalmente aberto em uma vizinhança de $x$.
+  \item $f$ é aberto nos pontos genéricos das componentes irredutíveis de $X_y$ que contêm $x$.
+  \item $\dim(\mathcal F_x)=\dim(\mathcal O_y)+\dim((\mathcal F_y)_x)$.
+  \item[\emph{e}$'$)] $\dim(\mathcal O_{X,x})=\dim(\mathcal O_y)+
+  \dim(\mathcal O_{X,x}\otimes_{\mathcal O_y}\boldsymbol{k}(y))$.
+\end{enumerate}
+\end{proposition}
+
+Como $\operatorname{Supp}(\mathcal F)=X$, as condições $e)$ e $e')$ são equivalentes por definição (\EGALink{IV.5.1.12}{5.1.12}). A condição $a)$ implica trivialmente $b)$; $b)$ implica que $\mathcal F$ é $f$-plano nos pontos de uma vizinhança de $x$ (\EGALink{IV.11.1.1}{11.1.1}), logo $b)$ implica $c)$ (\EGALink{IV.2.4.6}{2.4.6}); $c)$ implica trivialmente $d)$, e $d)$ implica $e')$ por (\EGALink{IV.14.2.1}{14.2.1}). Por fim, como $\mathcal O_y$ é regular e $\mathcal F_x$ é um $\mathcal O_{X,x}$-módulo de Cohen--Macaulay, resulta de (\EGALink{IV.6.1.4}{6.1.4}) que $e)$ implica $a)$.
+
+\begin{proposition}[15.4.3]
+\label{IV.15.4.3-fr}
+Sejam $f:X\to Y$ um morfismo localmente de apresentação finita, $\mathcal F$ um $\mathcal O_X$-módulo de apresentação finita tal que $\operatorname{Supp}(\mathcal F)=X$, $x$ um ponto de $X$ e $y=f(x)$. Então \textup{(com as notações de (\EGALink{IV.15.4.1}{15.4.1}))} as seguintes condições são equivalentes:
+\begin{enumerate}[label=\emph{\alph*})]
+  \item $\mathcal F$ é $f$-plano no ponto $x$ e $\mathcal F_y$ é um $\mathcal O_{X_y}$-módulo de Cohen--Macaulay no ponto $x$.
+  \item Existe uma vizinhança aberta $U$ de $x$ em $X$ e um $Y$-morfismo quase-finito $g:U\to Y'=Y[T_1,\ldots,T_n]$, com os $T_i$ indeterminados, tais que $\mathcal F|U$ é $g$-plano no ponto $x$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\label{IV.15.4.3-proof}
+Mostremos primeiro que $b)$ implica $a)$. Ponhamos $h:Y'\to Y$; o $\boldsymbol{k}(y)$-pré-esquema $Y_y'=h^{-1}(y)$ é \emph{regular} ($\mathbf{0}$, \EGALink{0.17.3.7}{17.3.7}). Sejam $A$ o anel local desse pré-esquema no ponto $y'=g(x)$, $k$ seu corpo residual e $B$ o anel local de $X_y$ no ponto $x$; ponhamos também $(\mathcal F_y)_x=M$, que é um $B$-módulo de tipo finito. A hipótese de que $g$ é quase-finito implica que $g_y:X_y\to Y_y'$ também o é (\textbf{II}, \EGALink{II.6.2.4}{6.2.4}); portanto, $M\otimes_A k$ é um $(B\otimes_A k)$-módulo de comprimento finito (\textbf{II}, \EGALink{II.6.2.2}{6.2.2}). Como $M$ é um $A$-módulo plano por hipótese e $A$ é um anel de Cohen--Macaulay, $M$ é um $B$-módulo de Cohen--Macaulay (\EGALink{IV.6.3.3}{6.3.3}). A planicidade de $\mathcal F$ em relação a $f$ no ponto $x$ decorre de sua planicidade em relação a $g$ e da planicidade de $h$ (\EGALink{IV.2.1.6}{2.1.6}).
+
+Mostremos agora que $a)$ implica $b)$. Como a questão é local em $X$ e $Y$, pode-se supor $X$ e $Y$ afins; usando (\EGALink{IV.8.9.1}{8.9.1}) e (\EGALink{IV.11.2.7}{11.2.7}), reduz-se ao caso em que $X$ e $Y$ são noetherianos, levando em conta (\EGALink{IV.6.7.1}{6.7.1}). A hipótese implica que $f$ é
+\oldpage[IV-3]{231}
+equidimensional no ponto $x$ (\EGALink{IV.15.4.1}{15.4.1}), donde existe um morfismo quase-finito $g:U\to Y'$ tal que toda componente irredutível de $U$ domine $Y'$ (\EGALink{IV.13.3.1}{13.3.1}, $b$)) e tal que $g_y:U_y\to Y_y'$ seja finito e sobrejetivo (\EGALink{IV.13.3.1.1}{13.3.1.1}). Por outro lado, para provar que $\mathcal F|U$ é $g$-plano no ponto $x$, basta, como $h:Y'\to Y$ é plano, mostrar pelo critério de planicidade por fibras (\EGALink{IV.11.3.10}{11.3.10}) que $\mathcal F_y$ é $g_y$-plano no ponto $x$. Mas, por hipótese, $\mathcal F_y$ é um $\mathcal O_{X_y}$-módulo de Cohen--Macaulay no ponto $x$, e $Y_y'$ é um pré-esquema \emph{regular}; além disso, como $g_y$ é finito e sobrejetivo, satisfaz a condição $e')$ de (\EGALink{IV.15.4.2}{15.4.2}) em virtude de (\EGALink{IV.5.6.10}{5.6.10}). Para concluir, basta então aplicar (\EGALink{IV.15.4.2}{15.4.2}) a $g_y$ e $\mathcal F_y$.
+\end{proof}
+
+%
+
+%
+\subsection{Posto separável das fibras de um morfismo quase-finito e universalmente aberto. Aplicação às componentes conexas geométricas das fibras de um morfismo próprio.}
+\label{subsection:IV.15.5-fr}
+
+\begin{proposition}[15.5.1]
+\label{IV.15.5.1-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano e $f:X\to Y$ um morfismo separado e quase-finito. Para todo $z\in Y$, seja $n(z)$ o número geométrico de pontos de $f^{-1}(z)$ \textup{(ou} posto separável \textup{de} $f^{-1}(z)$ \textup{sobre} $\boldsymbol{k}(z)$\textup{; cf. \textbf{I}, \EGALink{I.6.4.8}{6.4.8})}. Valem as seguintes propriedades:
+\begin{enumerate}[label=\emph{(\roman*)}]
+  \item A função $z\leadsto n(z)$ é semicontínua inferiormente em todo ponto $y\in Y$ tal que $f$ seja universalmente aberto nos pontos de $f^{-1}(y)$.
+  \item Seja $y$ um ponto de $Y$ tal que $f$ seja universalmente aberto nos pontos de $f^{-1}(y)$; se a função $z\leadsto n(z)$ é constante em uma vizinhança de $y$, então $f$ é próprio no ponto $y$ \textup{(\EGALink{IV.15.7.1}{15.7.1})}.
+  \item Supõe-se que $f$ seja universalmente aberto e que todo ponto de $Y$ seja geometricamente unirramificado; então, se a função $z\leadsto n(z)$ é localmente constante em $Y$, as componentes irredutíveis de $X$ são duas a duas disjuntas.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Observemos que, como $f$ é quase-finito, o número $n(z)$ é o número geométrico de componentes conexas de $f^{-1}(z)$; sabe-se que a função $z\leadsto n(z)$ é localmente construtível (\EGALink{IV.9.7.9}{9.7.9}); levando em conta ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.9.3.4}{9.3.4}), reduz-se a provar o
+
+\begin{corollary}[15.5.2]
+\EGAReaderTarget{ega4.c04.cor.15-5-2}{IV.15.5.2-fr}
+Sob as hipóteses gerais de \textup{(\EGALink{IV.15.5.1}{15.5.1})}, seja $y$ um ponto de $Y$ tal que $f$ seja universalmente aberto nos pontos de $f^{-1}(y)$. Então, se $y'$ é uma generalização de $y$, tem-se
+\begin{equation}
+\tag{15.5.2.1}
+\label{IV.15.5.2.1-fr}
+  n(y)\leqslant n(y').
+\end{equation}
+\end{corollary}
+
+Para toda mudança de base $g:Z\to Y$, $f_{(Z)}:X_{(Z)}\to Z$ é separado, quase-finito e universalmente aberto nos pontos de $X_{(Z)}$ que se projetam em $f^{-1}(y)$; além disso, se $z,z'$ são dois pontos de $Z$ tais que $g(z)=y$, $g(z')=y'$ e $z'$ seja generalização de $z$, tem-se $n(z)=n(y)$ e $n(z')=n(y')$ (\textbf{I}, \EGALink{I.6.4.12}{6.4.12}); basta, portanto, demonstrar (\EGALink{IV.15.5.2.1}{15.5.2.1}) para \emph{um} $g$ conveniente. Pode-se evidentemente supor $y\ne y'$. Utilizaremos o lema seguinte:
+
+\begin{lemma}[15.5.2.2]
+\label{IV.15.5.2.2-fr}
+Sob as hipóteses gerais de \textup{(\EGALink{IV.15.5.1}{15.5.1})}, se $y$ é um ponto de $Y$ e $y'$ uma generalização de $y$ distinta de $y$, existe um espectro de anel de valoração discreta $Z$, de ponto fechado $z$ e de ponto genérico $z'$, e um morfismo $g:Z\to Y$ tais que~: \textup{1\textsuperscript{\textdegree}} $g(z)=y$, $g(z')=y'$~; \textup{2\textsuperscript{\textdegree}} se se puser $f'=f_{(Z)}$, $n(y)$ é o número de pontos de $f'^{-1}(z)$ e $n(y')$ é o número de pontos de $f'^{-1}(z')$.
+\end{lemma}
+
+Com efeito, existe um anel de valoração discreta $A_1$ e um morfismo $g_1$ de $Z_1=\operatorname{Spec}(A_1)$ em $Y$ tais que se $z_1$ e $z'_1$ são o ponto fechado e o ponto genérico de $Z_1$,
+\oldpage[IV-3]{232}
+se tenha $g_1(z_1)=y$ e $g_1(z'_1)=y'$ (\textbf{II}, \EGALink{II.7.1.9}{7.1.9}); pode-se, portanto, supor desde já que $Y$ é espectro de um anel de valoração discreta $A$, $y$ seu ponto fechado e $y'$ seu ponto genérico. Para todo $x\in f^{-1}(y)$, $\boldsymbol{k}(x)$ é, por hipótese, uma extensão finita de $\boldsymbol{k}(y)$ (\textbf{II}, \EGALink{II.6.2.2}{6.2.2}); deduz-se de (\EGALink{IV.4.5.11}{4.5.11}) que existe uma extensão algébrica \emph{finita} $k$ de $\boldsymbol{k}(y)$ tal que o \emph{número de pontos} de $f^{-1}(y)\otimes_{\mathbf{k}(y)}k$ é igual a $n(y)$. Como existe um anel de valoração discreta $A_2$ que domina $A$ e cujo corpo residual é finito sobre $\boldsymbol{k}(y)$ e contém $k$ (\textbf{II}, \EGALink{II.7.1.2}{7.1.2}), pode-se, em segundo lugar, supor que $n(y)$ é o número de pontos de $f^{-1}(y)$. Por fim, o mesmo raciocínio mostra que existe uma extensão \emph{finita} $K$ de $\boldsymbol{k}(y')$ tal que o número de pontos de $f^{-1}(y')\otimes_{\mathbf{k}(y')}K$ é igual a $n(y')$; se $w$ é uma valoração de $\boldsymbol{k}(y')$ associada a $A$, existe uma valoração discreta de $K$ que prolonga $w$, e o anel $A_3$ dessa valoração domina $A$, tem $K$ como corpo de frações e satisfaz as condições do lema.
+
+Pode-se, portanto, supor doravante que $Y$ é o espectro de um anel de valoração discreta, $y$ seu ponto fechado, $y'$ seu ponto genérico, e que $n(y)$ e $n(y')$ são os números de pontos de $f^{-1}(y)$ e $f^{-1}(y')$, de modo que, para todo $x\in f^{-1}(y)$ (resp.\ todo $x'\in f^{-1}(y')$), tem-se $\boldsymbol{k}(x)=\boldsymbol{k}(y)$ (resp.\ $\boldsymbol{k}(x')=\boldsymbol{k}(y')$).
+
+Denotemos então por $X_i$ os subpré-esquemas reduzidos de $X$ cujos espaços subjacentes são as componentes irredutíveis de $X$ ($1\leqslant i\leqslant m$). Em virtude de (\EGALink{IV.1.10.4}{1.10.4}), a restrição $X_i\to Y$ de $f$ a cada $X_i$ é um morfismo \emph{dominante} e, como $f^{-1}(y')$ é discreto, cada interseção $X_i\cap f^{-1}(y')$ se reduz ao ponto genérico de $X_i$, donde (denotando por $n_i(z)$ o número geométrico de pontos de $X_i\cap f^{-1}(z)$ para todo $z\in Y$), $n_i(y')=1$ para todo $i$, e $n(y')=\sum_{i=1}^{m}n_i(y')=m$. Por outro lado, $f^{-1}(y)$ é a união dos $X_i\cap f^{-1}(y)$, donde
+\begin{equation}
+\tag{15.5.2.3}
+\label{IV.15.5.2.3-fr}
+  n(y)\leqslant\sum_{i=1}^{m}n_i(y),
+\end{equation}
+e para provar (\EGALink{IV.15.5.2.1}{15.5.2.1}), basta estabelecer que $n_i(y)\leqslant 1$ para todo $i$. Em outras palavras, pode-se supor $X$ \emph{íntegro}, e o morfismo $f$ \emph{birracional}. Mas então, para todo $x\in f^{-1}(y)$, tem-se $\mathcal O_y\subset\mathcal O_x\subset K$, onde $K=\boldsymbol{k}(y')$ é o corpo de frações de $\mathcal O_y$. Como $\mathcal O_y$ é um anel de valoração e $\mathcal O_x$ domina $\mathcal O_y$, tem-se necessariamente $\mathcal O_y=\mathcal O_x$ (\textbf{II}, \EGALink{II.7.1.1}{7.1.1}). Existe então uma $Y$-seção $h:Y\to X$ tal que $h(y)=x$ (\textbf{I}, \EGALink{I.2.4.4}{2.4.4}); como $Y$ é reduzido e $X$ é separado sobre $Y$, tal seção é \emph{única} (\textbf{I}, \EGALink{I.7.2.2}{7.2.2}), logo o conjunto $f^{-1}(y)$ contém um único ponto, o que conclui a prova de (i).
+
+(ii) Como no início de (i), reduz-se a mostrar que, se os dois membros de (\EGALink{IV.15.5.2.1}{15.5.2.1}) são iguais para \emph{toda} generalização $y'$ de $y$, $f$ é próprio no ponto $y$. Graças ao critério local de morfismos próprios (\EGALink{IV.15.7.5}{15.7.5}) e às observações iniciais, pode-se ainda supor que $Y=\operatorname{Spec}(A)$ é o espectro de um anel de valoração discreta $A$, $y$ seu ponto fechado e $y'$ seu ponto genérico; trata-se então de mostrar que $f$ é próprio.
+
+Utilizemos (\EGALink{IV.15.5.2.2}{15.5.2.2}) e observemos que, se $A'$ é um anel de valoração discreta que domina $A$, $A'$ é um $A$-módulo sem torção; portanto, o morfismo $\operatorname{Spec}(A')\to\operatorname{Spec}(A)$ é fielmente plano e quase-compacto, e dizer que $f$ é próprio equivale a dizer que o morfismo deduzido de $f$ pela mudança de base $\operatorname{Spec}(A')\to\operatorname{Spec}(A)$ é
+\oldpage[IV-3]{233}
+próprio (\EGALink{IV.2.7.1}{2.7.1}, (vii)); pode-se, portanto, supor que $n(y)$ e $n(y')$ são os números de pontos das fibras $f^{-1}(y)$ e $f'^{-1}(y')$, respectivamente. Com as notações de (i), tem-se então, por (\EGALink{IV.15.5.2.3}{15.5.2.3}) e (\EGALink{IV.15.5.2.1}{15.5.2.1}),
+\begin{equation}
+\tag{15.5.2.4}
+\label{IV.15.5.2.4-fr}
+  n(y)\leqslant\sum_i n_i(y)\leqslant\sum_i n_i(y')=n(y')
+\end{equation}
+e para que os membros extremos sejam iguais, é necessário que $n_i(y)=n_i(y')=1$ para todo $i$. Como se viu em (i), se $n_i(y)=1$ para todo $i$, $X_i\cap f^{-1}(y)$ não é vazio e a restrição $X_i\to Y$ de $f$ é um isomorfismo; como os $X_i$ são subpré-esquemas fechados de $X$, isso implica que $f$ é próprio (\textbf{II}, \EGALink{II.5.4.5}{5.4.5}).
+
+(iii) Pode-se limitar ao caso em que $Y$ é afim e reduzido e, como $Y$ é, por hipótese, localmente íntegro (\textbf{I}, \EGALink{I.5.1.4}{5.1.4}), pode-se supor $Y$ íntegro e a função $y\leadsto n(y)$ constante em $Y$. Sejam ainda $X_i$ ($1\leqslant i\leqslant m$) as componentes irredutíveis de $X$. Resulta de (\EGALink{IV.1.10.4}{1.10.4}) que, se $y'$ é o ponto genérico de $Y$, cada $X_i\cap f^{-1}(y')$ se reduz a um único ponto; como a restrição $f_i:X_i\to Y$ de $f$ é um morfismo quase-finito e dominante e todo ponto de $Y$ é geometricamente unirramificado, resulta do critério de Chevalley (\EGALink{IV.14.4.4}{14.4.4}) que $f_i$ é \emph{universalmente aberto}. Se $y$ é então um ponto qualquer de $Y$, tem-se $n_i(y)\leqslant n_i(y')$; por outro lado, como os $X_i\cap f^{-1}(y)$ são dois a dois disjuntos, $\sum_i n_i(y')=n(y')$; valem, portanto, novamente as relações (\EGALink{IV.15.5.2.4}{15.5.2.4}). Mas, por hipótese, os membros extremos são iguais, logo $n(y)=\sum_i n_i(y)$, o que implica que os $X_i\cap f^{-1}(y)$ são dois a dois disjuntos e conclui a demonstração.
+\end{proof}
+
+Combinando essa proposição com o teorema de conexão de Zariski e suas consequências (\textbf{III}, \EGALink{III.4.3}{4.3}), obtêm-se os resultados seguintes, que completam (\textbf{III}, \EGALink{III.4.3.7}{4.3.7} e \EGALink{III.4.3.10}{4.3.10}):
+
+\begin{proposition}[15.5.3]
+\label{IV.15.5.3-fr}
+Sejam $Y$ um pré-esquema irredutível localmente noetheriano e $f:X\to Y$ um morfismo próprio; para todo $y\in Y$, seja $n(y)$ o número geométrico de componentes conexas \textup{(\EGALink{IV.4.5.2}{4.5.2})} de $f^{-1}(y)$. Supõe-se que a restrição de $f$ a toda componente irredutível de $X$ seja um morfismo dominante em $Y$. Então, se $y_0$ é um ponto geometricamente unirramificado de $Y$, a função $y\leadsto n(y)$ é semicontínua inferiormente no ponto $y_0$.
+\end{proposition}
+
+\begin{proof}
+Consideremos a fatoração de Stein $f=g\circ f'$ de $f$ (\textbf{III}, \EGALink{III.4.3.3}{4.3.3}), onde $g:Y'\to Y$ é um morfismo finito e $f':X\to Y$ um morfismo sobrejetivo cujas fibras são geometricamente conexas (\textbf{III}, \EGALink{III.4.3.4}{4.3.4}). Como $f'$ é sobrejetivo, a imagem inversa por $f'$ de toda componente irredutível de $Y'$ contém ao menos uma componente irredutível de $X$; portanto, cada componente irredutível de $Y'$ domina $Y$. Pode-se, assim, aplicar o critério de Chevalley (\EGALink{IV.14.4.4}{14.4.4}) às restrições de $g$ a cada uma dessas componentes irredutíveis, e conclui-se que $g$ é \emph{universalmente aberto em todo ponto de} $g^{-1}(y_0)$. A conclusão resulta então de (\EGALink{IV.15.5.2}{15.5.2}) e do fato de que o número geométrico de componentes conexas de $f^{-1}(y)$ é igual ao número geométrico de pontos de $g^{-1}(y)$ (\textbf{III}, \EGALink{III.4.3.4}{4.3.4}).
+\end{proof}
+
+\begin{corollary}[15.5.4]
+\label{IV.15.5.4-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano e $f:X\to Y$ um morfismo próprio; seja $y$ um ponto de $Y$ tal que $f$ seja universalmente aberto nos pontos de $f^{-1}(y)$;
+\oldpage[IV-3]{234}
+então, com as notações de \textup{(\EGALink{IV.15.5.3}{15.5.3})}, a função $z\leadsto n(z)$ é semicontínua inferiormente no ponto $y$.
+\end{corollary}
+
+\begin{proof}
+Com as notações de (\EGALink{IV.15.5.3}{15.5.3}), observemos que, na fatoração de Stein $f=g\circ f'$, $f'$ é sobrejetivo; como $f$ é universalmente aberto nos pontos de $f^{-1}(y)$, $g$ é universalmente aberto nos pontos de $g^{-1}(y)$ (\EGALink{IV.14.3.4}{14.3.4}, (i)); basta, portanto, aplicar a $g$ a proposição (\EGALink{IV.15.5.1}{15.5.1}, (i)), levando em conta (\textbf{III}, \EGALink{III.4.3.4}{4.3.4}).
+\end{proof}
+
+\begin{remarks}[15.5.5]
+\label{IV.15.5.5-fr}
+\begin{enumerate}[label=\emph{(\roman*)}]
+  \item Mesmo que $Y$ seja íntegro e normal, $X$ íntegro, e $f$ finito e sobrejetivo (portanto universalmente aberto pelo critério de Chevalley (\EGALink{IV.14.4.4}{14.4.4})), a função $y\leadsto n(y)$ não é necessariamente localmente constante. Tem-se um exemplo tomando $Y=\operatorname{Spec}(k[T])$, onde $k$ é algebricamente fechado, e $X=\operatorname{Spec}(A)$, onde $A=k[S,T]/(S^2+T^2\setmin 1)$; nos pontos $y',y''$ de $Y$ correspondentes aos ideais maximais $(T\setmin 1)$ e $(T+1)$, tem-se $n(y')=n(y'')=1$, mas $n(y)=2$ em todos os outros pontos de $Y$. Dar-se-á abaixo uma condição suplementar que assegura que $y\leadsto n(y)$ seja localmente constante (\EGALink{IV.15.5.7}{15.5.7}).
+  \item O exemplo (\EGALink{IV.14.4.10}{14.4.10}, (ii)) mostra que, em (\EGALink{IV.15.5.1}{15.5.1}, (iii)), não se pode suprimir a hipótese de que os pontos de $Y$ sejam geometricamente unirramificados.
+  \item O exemplo (\EGALink{IV.11.7.5}{11.7.5}) mostra que a conclusão de (\EGALink{IV.15.5.1}{15.5.1}, (i)) deixa de valer se se supõe apenas que o morfismo $f$ seja \emph{aberto} (mesmo que, como ocorre no exemplo citado, $f$ seja finito e sobrejetivo).
+  \item Por fim, em (\EGALink{IV.15.5.1}{15.5.1}), não se pode dispensar a hipótese de que o morfismo $f$ seja \emph{separado}, como mostra o exemplo em que $X$ é a reta afim na qual se ``duplicou um ponto'' (\textbf{I}, \EGALink{I.5.5.11}{5.5.11}) e $Y$ é a reta afim: aqui $f$ é um isomorfismo local (portanto é plano) e é quase-finito, mas $z\leadsto n(z)$ não é semicontínua inferiormente.
+\end{enumerate}
+\end{remarks}
+
+\begin{lemma}[15.5.6]
+\label{IV.15.5.6-fr}
+Seja $Y$ o espectro de um anel de valoração discreta, $a$ seu ponto fechado e $b$ seu ponto genérico. Seja $f:X\to Y$ um morfismo localmente de tipo finito e aberto. Suponhamos que $X$ seja conexo e que a fibra $f^{-1}(a)$ seja um pré-esquema reduzido. Então $f^{-1}(b)$ é conexo.
+\end{lemma}
+
+\begin{proof}
+Utilizaremos o seguinte lema puramente topológico (caso particular de um resultado mais geral do cap.\ III, 3.\textsuperscript{a} parte):
+\begin{lemma}[15.5.6.1]
+\label{IV.15.5.6.1-fr}
+Seja $X$ um espaço localmente noetheriano no qual toda parte fechada irredutível admite um ponto genérico. Seja $Z$ uma parte fechada de interior vazio de $X$ com a seguinte propriedade: para todo $x\in Z$, se se denota por $T_x$ o conjunto das generalizações de $x$ em $X$, então $T_x\setmin\{x\}$ é conexo. Nessas condições, se $X$ é conexo, $X\setmin Z$ é conexo.
+\end{lemma}
+
+\begin{proof}
+Demos uma demonstração independente. Raciocinando por absurdo, suponhamos que o aberto $U=X\setmin Z$, denso em $X$, seja a união de dois abertos não vazios sem ponto comum, $U'$, $U''$, e denotemos por $X'$ e $X''$ os fechos em $X$ de $U'$ e $U''$. Como $X=\overline{U}=X'\cup X''$ e $X$ é conexo, tem-se $X'\cap X''\ne\varnothing$, e é claro que $X'\cap X''\subset Z$. Seja $x$ um ponto genérico de uma componente irredutível de $X'\cap X''$. Como $X$ é localmente noetheriano, existe uma vizinhança aberta $V$ de $x$ em $X$ tal que $V\cap U'$ e $V\cap U''$ têm apenas um número finito de componentes irredutíveis; como $x$ é aderente a $U'$ e a $U''$, ele pertence necessariamente ao fecho de uma componente irredutível $Z'$ de $V\cap U'$ e ao fecho de uma componente irredutível $Z''$ de $V\cap U''$. Mas $\overline{Z'}$ (resp.\ $\overline{Z''}$) é fechado e irredutível em $X$, logo admite um ponto genérico $z'$ (resp.\ $z''$), e tem-se necessariamente $z'\in U'$ e $z''\in U''$. Isso prova que as interseções de $T_x\setmin\{x\}$ com $U'$ e $U''$ não são vazias. Mas, por definição, $(X'\cap X'')\cap(T_x\setmin\{x\})=\varnothing$; portanto, as interseções de $X'$ e de $X''$ com $T_x\setmin\{x\}$ são dois fechados não vazios disjuntos em $T_x\setmin\{x\}$, cuja união é $T_x\setmin\{x\}$; ora, isso contradiz a hipótese de que $T_x\setmin\{x\}$ seja conexo. C.Q.D.
+\end{proof}
+\oldpage[IV-3]{235}
+Para provar (\EGALink{IV.15.5.6}{15.5.6}), aplicaremos o lema (\EGALink{IV.15.5.6.1}{15.5.6.1}) a $X$ e à sua parte fechada $Z=f^{-1}(a)$, que tem interior vazio porque $f$ é aberto. Observemos que a hipótese, levando em conta (\EGALink{IV.15.2.2.1}{15.2.2.1}), implica que $f$ é \emph{plano} nos pontos de $f^{-1}(a)$. Para tal ponto $x$, $\mathcal O_x$ é, portanto, um $\mathcal O_a$-módulo sem torção ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.3.4}{6.3.4}) e, em particular, se $t$ é um uniformizante de $\mathcal O_a$, $t$ é $\mathcal O_x$-regular. Além disso, $\mathcal O_x/t\mathcal O_x$ é reduzido por hipótese; se tem profundidade $0$, é, portanto, um corpo ($\mathbf{0}$, \EGALink{0.16.4.7}{16.4.7}), e, como $t\mathcal O_x$ é então o ideal maximal de $\mathcal O_x$, $\mathcal O_x$ é um anel de valoração discreta ($\mathbf{0}$, \EGALink{0.17.1.4}{17.1.4}); logo $\operatorname{Spec}(\mathcal O_x)\setmin\{x\}$ se reduz a um ponto e, \emph{a fortiori}, é conexo. Se, ao contrário, $\operatorname{prof}(\mathcal O_x/t\mathcal O_x)\geqslant 1$, tem-se $\operatorname{prof}(\mathcal O_x)\geqslant 2$, pois $t$ é $\mathcal O_x$-regular ($\mathbf{0}$, \EGALink{0.16.4.6}{16.4.6}); resulta então do teorema de Hartshorne (\EGALink{IV.5.10.7}{5.10.7}) que $\operatorname{Spec}(\mathcal O_x)\setmin\{x\}$ é conexo, o que conclui a demonstração.
+\end{proof}
+
+\begin{proposition}[15.5.7]
+\label{IV.15.5.7-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano e $f:X\to Y$ um morfismo próprio. Para todo $z\in Y$, seja $n(z)$ o número geométrico de componentes conexas de $f^{-1}(z)$. Seja $y$ um ponto de $Y$ tal que $f$ seja universalmente aberto nos pontos de $f^{-1}(y)$ e $f^{-1}(y)$ seja geometricamente reduzido sobre $\boldsymbol{k}(y)$ \textup{(\EGALink{IV.4.6.2}{4.6.2})}. Então a função $z\leadsto n(z)$ é constante em uma vizinhança de $y$.
+\end{proposition}
+
+\begin{proof}
+Já se sabe (\EGALink{IV.15.5.4}{15.5.4}) que, sob as condições do enunciado, $z\leadsto n(z)$ é semicontínua inferiormente no ponto $y$; tudo se reduz a verificar que ela também é semicontínua superiormente e, pelo mesmo raciocínio do início da demonstração de (\EGALink{IV.15.5.1}{15.5.1}, (i)), basta mostrar que, se $y'$ é uma generalização de $y$, tem-se
+\begin{equation}
+\tag{15.5.7.1}
+\label{IV.15.5.7.1-fr}
+  n(y')\leqslant n(y).
+\end{equation}
+
+Utilizando o raciocínio do início da demonstração de (\EGALink{IV.15.5.2}{15.5.2}) e o lema (\EGALink{IV.15.5.2.2}{15.5.2.2}), aplicado ao morfismo finito $g$ da fatoração de Stein $f=g\circ f'$ de $f$ (lembrando que o número geométrico de pontos de $g^{-1}(y)$ é igual ao de componentes conexas de $f^{-1}(y)$ ($\mathbf{III}$, \EGALink{III.4.3.4}{4.3.4})), reduz-se ao caso em que $n(y)$ e $n(y')$ são, respectivamente, os números de componentes conexas de $f^{-1}(y)$ e $f^{-1}(y')$, e em que $Y$ é o espectro de um anel de valoração discreta, $y$ o ponto fechado e $y'$ o ponto genérico de $Y$. Pode-se ainda substituir $X$ por qualquer uma de suas componentes conexas, sendo estas abertas e fechadas em $X$ e próprias sobre $Y$. Suponhamos, portanto, $X$ conexo; a hipótese de que $f$ é aberto nos pontos de $f^{-1}(y)$ implica que, se $f^{-1}(y)\ne\varnothing$, tem-se também $f^{-1}(y')\ne\varnothing$ (\EGALink{IV.1.10.3}{1.10.3}); a hipótese de que $f$ é fechado implica que, se $f^{-1}(y')\ne\varnothing$, tem-se também $f^{-1}(y)\ne 0$ (\textbf{II}, \EGALink{II.7.2.1}{7.2.1}). Portanto, se $X\ne\varnothing$ (o que se pode evidentemente supor, pois a proposição é trivial no caso contrário), $f^{-1}(y)$ e $f^{-1}(y')$ são ambos não vazios. Além disso, a hipótese implica que o pré-esquema $f^{-1}(y)$ é \emph{reduzido} (\EGALink{IV.4.6.1}{4.6.1}); como $f$ é aberto nos pontos de $f^{-1}(y)$, o lema (\EGALink{IV.15.5.6}{15.5.6}) implica que $f^{-1}(y')$ é conexo, isto é, $n(y')=1$. Como $f^{-1}(y)$ não é vazio, isso prova (\EGALink{IV.15.5.7.1}{15.5.7.1}).
+\end{proof}
+
+\begin{remark}[15.5.8]
+\label{IV.15.5.8-fr}
+A relação (\EGALink{IV.15.5.7.1}{15.5.7.1}) deixa de ser necessariamente válida se não se supõe $f$ próprio, mesmo que ele satisfaça as outras hipóteses de (\EGALink{IV.15.5.7}{15.5.7}). Com as notações de (\EGALink{IV.15.5.5}{15.5.5}, (i)), basta, para verificá-lo, considerar a restrição de $f$ a $X\setmin\{x'\}$, onde $x'$ é um dos dois pontos de $X$ acima de um ponto $y$ distinto de $y'$ e $y''$; tem-se então $n(y)=1$, ao passo que, se $\eta$ é o ponto genérico de $Y$, $n(\eta)=2$.
+\end{remark}
+
+\oldpage[IV-3]{236}
+\begin{proposition}[15.5.9]
+\label{IV.15.5.9-fr}
+Seja $f:X\to Y$ um morfismo plano e localmente de apresentação finita; para todo $y\in Y$, seja $n(y)$ o número geométrico de componentes conexas de $f^{-1}(y)$.
+\begin{enumerate}[label=\emph{(\roman*)}]
+  \item Se $f$ é separado e quase-finito, a função $y\leadsto n(y)$ \textup{(então igual ao número geométrico de pontos de $f^{-1}(y)$)} é semicontínua inferiormente em $Y$; se ela é constante em uma vizinhança de $y_0$, $f$ é próprio no ponto $y_0$.
+  \item Se $f$ é próprio, a função $y\leadsto n(y)$ é semicontínua inferiormente em $Y$; se, além disso, $f^{-1}(y_0)$ é geometricamente reduzido sobre $\boldsymbol{k}(y_0)$, $n(y)$ é constante em uma vizinhança de $y_0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Em todos os casos, as questões são locais em $Y$, de modo que se pode supor $Y$ afim e $f$ de apresentação finita; utilizando (\EGALink{IV.8.9.1}{8.9.1}), (\EGALink{IV.8.10.5}{8.10.5}) e (\EGALink{IV.11.2.7}{11.2.7}), reduz-se ao caso em que $Y$ é noetheriano (utilizando ainda (\EGALink{IV.8.2.11}{8.2.11}) para a segunda afirmação de (i)). Como, além disso, $f$ é então universalmente aberto (\EGALink{IV.2.4.6}{2.4.6}), basta aplicar (\EGALink{IV.15.5.1}{15.5.1}), (\EGALink{IV.15.5.4}{15.5.4}) e (\EGALink{IV.15.5.7}{15.5.7}) para concluir.
+\end{proof}
+
+\begin{remark}[15.5.10]
+\label{IV.15.5.10-fr}
+Note-se que se obteve assim outra demonstração de (\EGALink{IV.12.2.4}{12.2.4}, (vi)). Reciprocamente, pode-se deduzir (\EGALink{IV.15.5.7}{15.5.7}) de (\EGALink{IV.12.2.4}{12.2.4}, (vi)): com efeito, pode-se limitar ao caso em que $Y$ é reduzido (substituindo $f$ por $f_{\mathrm{red}}$), e resulta então das hipóteses de (\EGALink{IV.15.5.7}{15.5.7}) e de (\EGALink{IV.15.2.3}{15.2.3}) que $f$ é plano em uma vizinhança aberta de $f^{-1}(y)$; como, além disso, $f$ é próprio, pode-se supor que essa vizinhança seja da forma $f^{-1}(U)$, onde $U$ é uma vizinhança aberta de $y$ em $Y$. Conclui-se então por (\EGALink{IV.12.2.4}{12.2.4}, (vi)). A demonstração de (\EGALink{IV.15.5.7}{15.5.7}) dada acima tem a vantagem de evidenciar o resultado (\EGALink{IV.15.5.6}{15.5.6}), que tem interesse independente.
+\end{remark}
+
+%
+
+%
+\subsection{Componentes conexas das fibras ao longo de uma seção.}
+\label{subsection:IV.15.6-fr}
+
+\begin{proposition}[15.6.1]
+\label{IV.15.6.1-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo localmente de tipo finito, $g:Y\to X$ uma $Y$-seção de $X$ \textup{(\textbf{I}, \EGALink{I.2.5.5}{2.5.5})}. Para todo $y\in Y$, denotemos por $X_y^0$ a componente conexa de $f^{-1}(y)$ que contém o ponto $g(y)$. Sejam $y$ um ponto de $Y$ e $v'$ uma generalização de $y$ em $Y$. Então:
+\begin{enumerate}[label=\emph{(\roman*)}]
+  \item Se existe uma componente irredutível $Z$ de $X_{y'}^0$, de dimensão igual a $\dim(X_{y'}^0)$ e que contém $g(y')$ \textup{(o que ocorrerá se $X_{y'}^0$ for \emph{irredutível})}, tem-se
+\begin{equation}
+\tag{15.6.1.1}
+\label{IV.15.6.1.1-fr}
+  \dim(X_y^0)\geqslant\dim(X_{y'}^0).
+\end{equation}
+  \item Se, além disso, $X_y^0$ é irredutível e os dois membros de \textup{(\EGALink{IV.15.6.1.1}{15.6.1.1})} são iguais, então $X_y^0\subset\overline{X_{y'}^0}$ (fecho em $X$).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Seja $\overline Z$ o fecho de $Z$ em $X$; como $y$ é aderente a $y'$ e $g$ é contínua, tem-se $g(y)\in\overline Z$. Como $Z=\overline Z\cap f^{-1}(y')$, resulta do teorema de semicontinuidade de Chevalley (\EGALink{IV.13.1.3}{13.1.3}), aplicado à restrição de $f$ ao subpré-esquema fechado reduzido de $X$ que tem $\overline Z$ como espaço subjacente, que
+$\dim_{g(y)}(\overline Z\cap f^{-1}(y))\geqslant\dim(Z)$~;
+mas as componentes irredutíveis de $\overline Z\cap f^{-1}(y)$ que contêm $g(y)$ estão evidentemente contidas em $X_y^0$, donde, \emph{a fortiori}, a desigualdade (\EGALink{IV.15.6.1.1}{15.6.1.1}).
+
+(ii) O raciocínio de (i) mostra ainda que, se os dois membros de (\EGALink{IV.15.6.1.1}{15.6.1.1}) são iguais, tem-se necessariamente
+$\dim_{g(y)}(\overline Z\cap f^{-1}(y))=\dim_{g(y)}(X_y^0)$~;
+se $X_y^0$ é irredutível, isso implica $\overline Z\cap f^{-1}(y)=X_y^0$, de modo que $X_y^0$ está contido em $\overline Z$ e, \emph{a fortiori}, em $\overline{X_{y'}^0}$.
+\end{proof}
+
+\oldpage[IV-3]{237}
+\begin{corollary}[15.6.2]
+\EGAReaderTarget{ega4.c04.cor.15-6-2}{IV.15.6.2-fr}
+Com as notações de \textup{(\EGALink{IV.15.6.1}{15.6.1})}, suponhamos, além disso, que, para todo $y\in Y$, $X_y^0$ seja irredutível. Então a função $z\leadsto\dim(X_z^0)$ é semicontínua superiormente em $Y$. Se, além disso, essa função é constante em uma vizinhança de um ponto $y\in Y$, então se tem $X_y^0\subset\overline{X_{y'}^0}$ para toda generalização $y'$ de $y$.
+\end{corollary}
+
+\begin{proof}
+Seja $y$ um ponto de $Y$, e seja $U$ uma vizinhança aberta afim de $g(y)$ em $X$; existe então uma vizinhança aberta $V$ de $y$ em $Y$ tal que $g(V)\subset U$ e, para todo $z\in V$, $U\cap X_z^0$ é denso em $X_z^0$, de modo que $\dim(X_z^0)=\dim(U\cap X_z^0)$ (\EGALink{IV.4.1.1.3}{4.1.1.3}). Substituindo $X$ por $U$, pode-se, portanto, supor que $f$ é um morfismo de tipo finito. Sabe-se então (\EGALink{IV.9.7.10}{9.7.10}) que a função $z\leadsto\dim(X_z^0)$ é localmente construtível, e as afirmações do corolário resultam, portanto, de (\EGALink{IV.15.6.1}{15.6.1}) e de ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.9.3.4}{9.3.4}).
+\end{proof}
+
+\begin{proposition}[15.6.3]
+\label{IV.15.6.3-fr}
+Com as notações de \textup{(\EGALink{IV.15.6.1}{15.6.1})}, suponhamos que, para todo $y\in Y$, $X_y^0$ seja geometricamente irredutível \textup{(\EGALink{IV.4.5.2}{4.5.2})}. Então, para todo $y\in Y$ tal que a função $z\leadsto\dim(X_z^0)$ seja constante em uma vizinhança de $y$, $f$ é universalmente aberto nos pontos de $X_y^0$.
+\end{proposition}
+
+\begin{proof}
+Apliquemos o critério (\EGALink{IV.14.3.7}{14.3.7}). Seja, pois, $h:Y'\to Y$ um morfismo, sendo $Y'$ o espectro de um anel de valoração discreta, cujo ponto fechado e cujo ponto genérico denotaremos, respectivamente, por $t$, $t'$, e suponhamos que $h(t)=y$, de modo que $y'=h(t')$ é uma generalização de $y$. Ponhamos $X'=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$, $g'=g_{(Y')}:Y'\to X'$. Com as mesmas notações de (\EGALink{IV.15.6.1}{15.6.1}), a hipótese feita sobre os $X_z^0$ implica que
+$X_t^{\prime 0}=X_y^0\otimes_{\mathbf{k}(y)}\boldsymbol{k}(t)$ e
+$X_{t'}^{\prime 0}=X_{y'}^0\otimes_{\mathbf{k}(y')}\boldsymbol{k}(t')$,
+e que $X_t^{\prime 0}$ e $X_{t'}^{\prime 0}$ são irredutíveis (\EGALink{IV.4.4.1}{4.4.1}); como $\dim(X_y^0)=\dim(X_t^{\prime 0})$ e $\dim(X_{y'}^0)=\dim(X_{t'}^{\prime 0})$ (\EGALink{IV.4.1.4}{4.1.4}), vê-se que se reduz a provar a proposição para $f'$ e $X_t^{\prime 0}$; em outras palavras, pode-se limitar ao caso em que $Y$ é o espectro de um anel de valoração discreta, $y$ seu ponto fechado e $y'$ seu ponto genérico; se $x'$ é o ponto genérico de $X_{y'}^0$, resulta então de (\EGALink{IV.15.6.2}{15.6.2}) que todo ponto de $X_y^0$ é uma especialização de $x'$, donde a conclusão.
+\end{proof}
+
+\begin{proposition}[15.6.4]
+\label{IV.15.6.4-fr}
+Sob as hipóteses gerais de \textup{(\EGALink{IV.15.6.1}{15.6.1})}, seja $X^0$ a união dos $X_y^0$ quando $y$ percorre $Y$. Se $y\in Y$ é tal que $X_y^0$ seja geometricamente reduzido sobre $\boldsymbol{k}(y)$ \textup{(\EGALink{IV.4.6.2}{4.6.2})} e se $f$ é universalmente aberto em todo ponto de $X_y^0$, então $X^0$ é uma vizinhança de $X_y^0$ em $X$. Em particular, se $f$ é universalmente aberto e se, para todo $y\in Y$, $X_y^0$ é geometricamente reduzido sobre $\boldsymbol{k}(y)$, $X^0$ é aberto em $X$.
+\end{proposition}
+
+\begin{proof}
+Mostremos primeiro que se pode reduzir ao caso em que $f$ é um morfismo \emph{de tipo finito}. Seja $x$ um ponto de $X_y^0$; resulta de (\EGALink{IV.5.10.8.1}{5.10.8.1}) (com $\mathfrak F=\{\varnothing\}$) que existe uma sequência finita $(Z_i)_{0\leqslant i\leqslant n}$ de componentes irredutíveis de $f^{-1}(y)$ tal que $g(y)\in Z_0$, $x\in Z_n$ e $Z_i\cap Z_{i+1}\ne\varnothing$ para $0\leqslant i\leqslant n\setmin 1$; sendo os $Z_i$ irredutíveis, existe uma sequência finita $(U_i)$ ($1\leqslant i\leqslant n$) de abertos afins em $f^{-1}(y)$ tais que $g(y)\in U_1$, $x\in U_n$, sendo $U_i$ uma vizinhança afim de um ponto $x_i$ de $Z_i\cap Z_{i-1}$ para $1\leqslant i\leqslant n$. Para cada $i$, existe um aberto quase-compacto $W_i$ em $X$ tal que $U_i=f^{-1}(y)\cap W_i$; seja $W$ o aberto quase-compacto de $X$ que é a união dos $W_i$. Como $g$ é contínua, existe uma vizinhança aberta afim $V$ de $y$ em $Y$ tal que $g(V)\subset W$; se $X'=W\cap g^{-1}(V)$, a restrição de $f$ a $X'$ é de tipo finito; além disso, se, para todo $z\in V$, $X_z^{\prime 0}$ é a componente conexa de $X'\cap f^{-1}(z)$ que contém $g(z)$, tem-se $X_z^{\prime 0}\subset X_z^0$, e $x$ pertence a $X_y^{\prime 0}$. Com efeito, cada um dos $U_i$ contém os dois conjuntos irredutíveis $U_i\cap Z_{i-1}$ e $U_i\cap Z_i$, que se intersectam, e os conjuntos irredutíveis $U_i\cap Z_{i-1}$ e $U_{i-1}\cap Z_{i-1}$
+\oldpage[IV-3]{238}
+se intersectam para $2\leqslant i\leqslant n$; a união dos $U_i\cap Z_{i-1}$ e dos $U_i\cap Z_i$ para $1\leqslant i\leqslant n$ é, portanto, conexa e contém $x$ e $g(y)$. Como $f|X'$ é universalmente aberto nos pontos de $X_y^{\prime 0}$, isso termina a demonstração de nossa afirmação, pois, se a proposição estiver provada quando $f$ é de tipo finito, a união $X^{\prime 0}$ dos $X_z^{\prime 0}$ para $z\in V$ será uma vizinhança de $x$, e o mesmo valerá para $X^0$.
+
+Suponhamos, portanto, $f$ de tipo finito. Então $X^0$ é localmente construtível (\EGALink{IV.9.7.12}{9.7.12}); basta, por conseguinte, mostrar que $X^0$ contém toda generalização $x'$ de $x$ ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.9.2.5}{9.2.5}). Ponhamos $y'=f(x')$; existem um anel de valoração discreta $A$ e um morfismo $u$ de $Y'=\operatorname{Spec}(A)$ em $X$ tais que, se $z$ é o ponto fechado e $z'$ o ponto genérico de $Y'$, se tenha $u(z)=x$ e $u(z')=x'$ (\textbf{II}, \EGALink{II.7.1.9}{7.1.9}); se $h=f\circ u$, tem-se, pois, $h(z)=y$ e $h(z')=y'$. Ponhamos $X'=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$, que é um morfismo de tipo finito universalmente aberto nos pontos de $f'^{-1}(z)$, e $g'=g_{(Y')}$, que é uma $Y'$-seção de $X'$. Se $p_y:f'^{-1}(z)\to f^{-1}(y)$ (resp.\ $p_{y'}:f'^{-1}(z')\to f^{-1}(y')$) é a projeção canônica, $p_y^{-1}(X_y^0)$ (resp.\ $p_{y'}^{-1}(X_{y'}^0)$) é a componente conexa de $f'^{-1}(z)$ (resp.\ $f'^{-1}(z')$) que contém $g'(z)$ (resp.\ $g'(z')$), pois os $X_t^0$ são geometricamente conexos (\EGALink{IV.4.5.13}{4.5.13}), e basta aplicar (\EGALink{IV.4.4.1}{4.4.1}). Além disso, o morfismo $u$ corresponde a uma $Y'$-seção $v$ de $X'$ tal que $p_y(v(y))=x$, $p_{y'}(v(y'))=x'$, de modo que $v(y')$ é uma generalização de $v(y)$, e bastará, portanto, provar que $v(y')$ pertence a $p_{y'}^{-1}(X_{y'}^0)$. Por fim, é claro que $p_y^{-1}(X_y^0)$ é geometricamente reduzido sobre $\boldsymbol{k}(z)$.
+
+Em outras palavras, reduz-se ao caso em que $Y$ é o espectro de um anel de valoração discreta, $y$ seu ponto fechado e $y'$ seu ponto genérico. Como $f^{-1}(y)\setmin X_y^0$ é então fechado \emph{em} $X$, pode-se, substituindo $X$ pelo aberto $X\setmin(f^{-1}(y)\setmin X_y^0)$, supor que $X_y^0=f^{-1}(y)$; do mesmo modo, pode-se substituir $X$ pelo aberto que é a componente conexa de $X$ que contém $g(Y)$, sendo que essa componente conexa contém evidentemente $X^0$; em outras palavras, pode-se supor $X$ \emph{conexo}. A proposição estará então estabelecida se se mostrar que $X^0=X$, ou ainda que $X_{y'}$ é conexo; mas $f^{-1}(y')$ é geometricamente reduzido sobre $\boldsymbol{k}(y')$ e, \emph{a fortiori reduzido}; como, além disso, $f$ é \emph{aberto} nos pontos de $f^{-1}(y)$, pode-se aplicar o lema (\EGALink{IV.15.5.6}{15.5.6}), donde a conclusão.
+\end{proof}
+
+\begin{corollary}[15.6.5]
+\label{IV.15.6.5-fr}
+Sejam $f:X\to Y$ um morfismo plano de apresentação finita e $g$ uma $Y$-seção de $X$; para todo $y\in Y$, seja $X_y^0$ a componente conexa de $f^{-1}(y)$ que contém $g(y)$, e seja $X^0$ a união dos $X_y^0$ quando $y$ percorre $Y$. Então, para todo $y\in Y$ tal que $X_y^0$ seja geometricamente reduzido sobre $\boldsymbol{k}(y)$, $X^0$ é uma vizinhança de $X_y^0$ em $X$. Em particular, se $f$ é reduzido \textup{(\EGALink{IV.6.8.1}{6.8.1})}, $X^0$ é aberto em $X$.
+\end{corollary}
+
+\begin{proof}
+Sendo a questão local em $Y$, pode-se supor $Y=\operatorname{Spec}(A)$ afim. Existem, portanto, um subanel noetheriano $A_0$ e um morfismo plano de tipo finito $f_0:X_0\to Y_0=\operatorname{Spec}(A_0)$ tais que $X=X_0\times_{Y_0}Y$ e $f=(f_0)_{(Y)}$ ((\EGALink{IV.8.9.1}{8.9.1}) e (\EGALink{IV.11.2.7}{11.2.7})); além disso, pode-se supor que existe uma $Y_0$-seção $g_0$ de $X_0$ tal que $g=(g_0)_{(Y)}$ (\EGALink{IV.8.8.2}{8.8.2}). Para todo $y\in Y$, seja $y_0$ sua projeção em $Y_0$; resulta de (\EGALink{IV.4.5.13}{4.5.13}) que $(X_0)_{y_0}^0$ é geometricamente conexo; portanto, se $p:f^{-1}(y)\to f_0^{-1}(y_0)$ é a projeção canônica, tem-se $X_y^0=p^{-1}((X_0)_{y_0}^0)$ (\EGALink{IV.4.4.1}{4.4.1}); além disso, a hipótese de que $X_y^0$ seja geometricamente reduzido sobre $\boldsymbol{k}(y)$ implica que $(X_0)_{y_0}^0$ é geometricamente reduzido sobre $\boldsymbol{k}(y_0)$ (\EGALink{IV.4.6.10}{4.6.10}). Reduz-se assim ao caso em que se supõe
+\oldpage[IV-3]{239}
+além disso $Y$ \emph{noetheriano}; como $f$ é universalmente aberto (\EGALink{IV.11.1.1}{11.1.1}), basta então aplicar (\EGALink{IV.15.6.4}{15.6.4}).
+\end{proof}
+
+\begin{proposition}[15.6.6]
+\EGAReaderTarget{ega4.c04.prop.15-6-6}{IV.15.6.6-fr}
+Seja $f:X\to Y$ um morfismo tal que $Y$ seja localmente noetheriano e $f$ localmente de tipo finito, \textup{ou} que $f$ seja de apresentação finita. Seja $g$ uma $Y$-seção de $X$; para todo $y\in Y$, seja $X_y^0$ a componente conexa de $f^{-1}(y)$ que contém $g(y)$; por fim, seja $X^0$ a união dos $X_y^0$ quando $y$ percorre $Y$.
+
+Suponhamos que, para todo $y\in Y$, $X_y^0$ seja geometricamente irredutível. Então:
+\begin{enumerate}[label=\emph{(\roman*)}]
+  \item A função $y\leadsto\dim(X_y^0)$ é semicontínua superiormente em $Y$.
+  \item Sejam $x_0\in X^0$, $y_0=f(x_0)$. Se a função $y\leadsto\dim(X_y^0)$ é constante em uma vizinhança de $y_0$, existe uma vizinhança aberta $U$ de $y_0$ tal que $f$ seja universalmente aberto nos pontos de $X^0\cap f^{-1}(U)$. Se, além disso, $Y$ é reduzido e $f^{-1}(y_0)$ é geometricamente reduzido sobre $\boldsymbol{k}(y_0)$ no ponto $x_0$, $f$ é plano no ponto $x_0$.
+  \item Reciprocamente, suponhamos que $f$ seja universalmente aberto no ponto genérico de $X_{y_0}^0$ e, além disso, que \textup{uma} das seguintes condições seja satisfeita:
+  \begin{enumerate}
+    \item[$\alpha$)] A fibra $f^{-1}(y_0)$ é geometricamente reduzida sobre $\boldsymbol{k}(y_0)$ no ponto $g(y_0)$ e o anel $\mathcal O_{Y,y_0}$ é noetheriano.
+    \item[$\beta$)] Para todo ponto genérico $y'$ de uma componente irredutível de $Y$ que contém $y_0$, tem-se $\dim(f^{-1}(y'))=\dim(X_{y'}^0)$.
+  \end{enumerate}
+  Então a função $y\leadsto\dim(X_y^0)$ é constante em uma vizinhança de $y_0$.
+  \item O conjunto $W$ dos pontos $x\in X^0$ tais que a função $y\leadsto\dim(X_y^0)$ seja constante em uma vizinhança de $f(x)$ e que $X_{f(x)}^0$ seja geometricamente reduzido sobre $\boldsymbol{k}(f(x))$ é aberto em $X$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Sendo as questões locais em $Y$, pode-se supor que $Y=\operatorname{Spec}(A)$ é afim. Quando $f$ é de apresentação finita, existem, portanto, um subanel noetheriano $A_1$ de $A$ e um morfismo de tipo finito $f_1:X_1\to Y_1=\operatorname{Spec}(A_1)$ tais que $X=X_1\times_{Y_1}Y$ e $f=(f_1)_{(Y)}$ (\EGALink{IV.8.9.1}{8.9.1}); além disso, pode-se supor que existe uma $Y_1$-seção $g_1$ de $X_1$ tal que $g=(g_1)_{(Y)}$ (\EGALink{IV.8.8.2}{8.8.2}). Para todo $y\in Y$, seja $y_1$ sua projeção em $Y_1$; resulta de (\EGALink{IV.4.5.13}{4.5.13}) que $(X_1)_{y_1}^0$ é geometricamente conexo; portanto, se $p:f^{-1}(y)\to f_1^{-1}(y_1)$ é a projeção canônica, tem-se $X_y^0=p^{-1}((X_1)_{y_1}^0)$ (\EGALink{IV.4.4.1}{4.4.1}). Observemos, por outro lado, que se pode, em virtude de (\EGALink{IV.9.7.11}{9.7.11}) e (\EGALink{IV.9.7.12}{9.7.12}), aplicar (\EGALink{IV.9.3.3}{9.3.3}) à propriedade de ser geometricamente irredutível; pode-se, portanto, supor $A_1$ escolhido de modo que $(X_1)_{y_1}^0$ seja geometricamente irredutível para todo $y_1\in Y_1$. Tem-se $\dim(X_y^0)=\dim((X_1)_{y_1}^0)$ (\EGALink{IV.4.1.4}{4.1.4}) e, aplicando novamente (\EGALink{IV.9.3.3}{9.3.3}) à propriedade de ter uma dimensão dada (e usando (\EGALink{IV.9.5.5}{9.5.5}) e (\EGALink{IV.9.7.12}{9.7.12})), pode-se supor (restringindo, se necessário, $Y$ a uma vizinhança de $y_0$) que, se $\dim(X_y^0)$ é constante em $Y$, então $\dim((X_1)_{y_1}^0)$ é constante em $Y_1$. Se $Y$ é reduzido, o mesmo vale para $Y_1$, pois $A_1\subset A$; por outro lado, se $f^{-1}(y_0)$ é geometricamente reduzido no ponto $x_0$, $f_1^{-1}(y_{01})$ o é no ponto $x_{01}$ (sendo $x_{01}$ e $y_{01}$ as projeções respectivas em $X_1$ e $Y_1$ de $x_0$ e $y_0$) (\EGALink{IV.4.6.10}{4.6.10}).
+
+Essas observações mostram que, para demonstrar (i) e (ii), pode-se limitar ao caso em que $Y$ é noetheriano e $f$ localmente de tipo finito. Mas, nesse caso, a afirmação (i) resulta de (\EGALink{IV.15.6.2}{15.6.2}), e a primeira afirmação de (ii), de (\EGALink{IV.15.6.3}{15.6.3}). Por outro lado, se $Y$ é reduzido e $f^{-1}(y_0)$ é geometricamente reduzido sobre $\boldsymbol{k}(y_0)$ no ponto $x_0$ (supondo sempre $Y$
+\oldpage[IV-3]{240}
+noetheriano), como $X_y^0$ é a \emph{única} componente irredutível de $f^{-1}(y)$ que contém $x$, deduz-se de (\EGALink{IV.15.6.3}{15.6.3}) e (\EGALink{IV.15.2.3}{15.2.3}) que, se $\dim(X_y^0)$ é constante em uma vizinhança de $y_0$, $f$ é plano no ponto $x_0$.
+
+Para provar (iii), observemos primeiro que o conjunto $X^0$ é localmente construtível em $X$ (\EGALink{IV.9.7.12}{9.7.12}); portanto, por (\EGALink{IV.9.5.5}{9.5.5}), o conjunto $E$ dos $y\in Y$ tais que $\dim(X_y^0)=\dim(X_{y_0}^0)$ é localmente construtível em $Y$. Apliquemos então (\EGALink{IV.1.10.1}{1.10.1}) a $E$: basta provar (levando em conta (i)) que $\dim(X_{y'}^0)=\dim(X_{y_0}^0)$ para o ponto genérico $y'$ de uma componente irredutível de $Y$ que contém $y_0$; isso já permite supor que $Y=\operatorname{Spec}(\mathcal O_{Y,y_0})$.
+
+Se se está no caso $\alpha$), reduz-se imediatamente, em virtude de (\textbf{II}, \EGALink{II.7.1.9}{7.1.9}), e usando (\EGALink{IV.4.5.13}{4.5.13}) e (\EGALink{IV.4.4.1}{4.4.1}) como em (\EGALink{IV.15.6.4}{15.6.4}), ao caso em que $Y$ é o espectro de um anel de valoração discreta, $y_0$ seu ponto fechado e $y'$ seu ponto genérico. Mas então as hipóteses implicam, em virtude de (\EGALink{IV.15.2.2.1}{15.2.2.1}), que $f$ é \emph{plano} no ponto $g(y_0)$ e, portanto, também em uma vizinhança $V$ desse ponto em $X$ (\EGALink{IV.11.1.1}{11.1.1}). Para demonstrar nossa afirmação, pode-se substituir $X$ por $V$, pois $V\cap X_{y'}^0$ não é vazio em virtude de (\EGALink{IV.2.3.4}{2.3.4}); logo, é um aberto denso em toda parte em $X_{y'}^0$ e tem, por conseguinte, a mesma dimensão (\EGALink{IV.4.1.1.3}{4.1.1.3}); além disso, como $X_{y'}^0$ também é a componente conexa de $f^{-1}(y')$ que contém $g(y')$, pode-se supor $V$ escolhido de modo que $V$ não encontre nenhuma outra componente irredutível de $f^{-1}(y_0)$ nem de $f^{-1}(y')$; em outras palavras, pode-se supor que $X^0=X$; mas então a conclusão resulta de (\EGALink{IV.12.1.1}{12.1.1}, (i)), pois, por hipótese, $X_{y_0}^0$ é íntegro.
+
+Suponhamos agora que se esteja no caso $\beta$). Apliquemos desta vez (\textbf{II}, \EGALink{II.7.1.4}{7.1.4}) da mesma maneira que (\textbf{II}, \EGALink{II.7.1.9}{7.1.9}) no caso $\alpha$): reduz-se então ao caso em que $Y$ é o espectro de um anel de valoração (não necessariamente discreta), $y_0$ seu ponto fechado e $y'$ seu ponto genérico. Em virtude de (\EGALink{IV.14.3.13}{14.3.13}), existe uma componente irredutível $Z$ de $X$ que contém $X_{y_0}^0$ e domina $Y$, e tal que $\dim(Z\cap f^{-1}(y'))=\dim(X_{y_0}^0)$; mas a hipótese $\beta$) e o fato de que $\dim(Z\cap f^{-1}(y'))\leqslant\dim(f^{-1}(y'))$ mostram que $\dim(X_{y_0}^0)\leqslant\dim(X_{y'}^0)$ donde $\dim(X_{y_0}^0)=\dim(X_{y'}^0)$ em virtude de (i).
+
+Resta provar (iv). Observemos primeiro que os conjuntos considerados não mudam quando se substitui $f$ por $f_{(Y_{\mathrm{red}})}:X\times_Y Y_{\mathrm{red}}\to Y_{\mathrm{red}}$, sendo a projeção $X\times_Y Y_{\mathrm{red}}\to X$ um homeomorfismo. Em outras palavras, pode-se supor $Y$ reduzido, e então resulta de (ii) que $f$ é \emph{plano} nos pontos de $W$. Consideremos um ponto $x_0$ de $W$ e provemos que $W$ é uma vizinhança de $x_0$; procedendo como no início da demonstração, e usando também (\EGALink{IV.11.2.7}{11.2.7}), pode-se, além disso, supor $Y$ \emph{noetheriano}; resulta então de (ii) e de (\EGALink{IV.15.6.4}{15.6.4}) que $X^0$ é uma vizinhança de $x_0$ em $X$, e de (\EGALink{IV.12.1.1}{12.1.1}, (vii)) que $W$ também é uma vizinhança de $x_0$ em $X$.
+\end{proof}
+
+\begin{corollary}[15.6.7]
+\label{IV.15.6.7-fr}
+Suponhamos satisfeitas as condições preliminares de \textup{(\EGALink{IV.15.6.6}{15.6.6})} sobre $f$, e suponhamos, além disso, que, para todo $y\in Y$, $X_y^0$ seja geometricamente íntegro sobre $\boldsymbol{k}(y)$. Então as seguintes condições são equivalentes:
+\begin{enumerate}[label=\emph{\alph*)}]
+  \item A função $y\leadsto\dim(X_y^0)$ é localmente constante em $Y$.
+  \item O morfismo $f_{(Y_{\mathrm{red}})}:X\times_Y Y_{\mathrm{red}}\to Y_{\mathrm{red}}$ deduzido de $f$ por mudança de base é plano nos pontos de $X^0$.
+\end{enumerate}
+\oldpage[IV-3]{241}
+Além disso, essas condições implicam que $X^0$ é aberto em $X$. Por fim, quando $Y$ é localmente noetheriano, a) e b) também são equivalentes a
+\begin{enumerate}
+  \item[\rm b$'$)] $f$ é universalmente aberto nos pontos de $X^0$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+O fato de que \emph{a)} implica \emph{b)} resulta de (\EGALink{IV.15.6.6}{15.6.6}, (ii)), assim como o fato de que $X^0$ é então aberto em $X$. Se \emph{b)} é satisfeita, pode-se limitar ao caso em que $Y$ é reduzido e $f$ plano; então, reduz-se, como no início de (\EGALink{IV.15.6.6}{15.6.6}), e usando, além disso, (\EGALink{IV.11.2.7}{11.2.7}), ao caso em que $Y$ é noetheriano, caso em que a conclusão resulta de (\EGALink{IV.15.6.6}{15.6.6}, (iii), caso $\alpha$)). A equivalência de \emph{b)} e \emph{b$'$)} já foi provada quando $Y$ é localmente noetheriano (\EGALink{IV.15.2.2.1}{15.2.2.1}), levando em conta que o morfismo $X\times_Y Y_{\mathrm{red}}\to X$ é um homeomorfismo universal.
+\end{proof}
+
+\begin{proposition}[15.6.8]
+\label{IV.15.6.8-fr}
+Sejam $f:X\to Y$ um morfismo separado de apresentação finita e $g$ uma $Y$-seção de $X$; para todo $y\in Y$, seja $X_y^0$ a componente conexa de $f^{-1}(y)$ que contém $g(y)$, e seja $X^0$ a união dos $X_y^0$ quando $y$ percorre $Y$. Então, se $y\in Y$ é tal que $X_y^0$ seja próprio sobre $\boldsymbol{k}(y)$, $X^0$ é próprio sobre $Y$ no ponto $y$ \textup{(isto é, (\EGALink{IV.15.7.1}{15.7.1}), existe uma vizinhança aberta $U$ de $y$ em $Y$ tal que $X^0\cap f^{-1}(U)$ seja fechado em $f^{-1}(U)$ e próprio sobre $U$)}.
+\end{proposition}
+
+\begin{proof}
+Procedendo como no início de (\EGALink{IV.15.6.6}{15.6.6}) (onde se utiliza (\EGALink{IV.8.10.5}{8.10.5}, (v), e onde se substitui (\EGALink{IV.9.7.11}{9.7.11}) por (\EGALink{IV.9.6.7}{9.6.7})), reduz-se ao caso em que $Y$ é noetheriano e $f$ de tipo finito. Sabe-se então (\EGALink{IV.9.7.12}{9.7.12}) que $X^0$ é localmente construtível em $X$; por outro lado, os $X_z^0$ são geometricamente conexos (para todo $z\in Y$) em virtude de (\EGALink{IV.4.5.13}{4.5.13}); por fim, como $g(Y)\subset X^0$, $X^0$ é universalmente submersivo sobre $Y$ (\EGALink{IV.15.7.8}{15.7.8}). Basta então aplicar a $X^0$ o critério (\EGALink{IV.15.7.9}{15.7.9}).
+\end{proof}
+
+\begin{corollary}[15.6.9]
+\label{IV.15.6.9-fr}
+Seja $f:X\to Y$ um morfismo separado tal que $Y$ seja localmente noetheriano e $f$ localmente de tipo finito, \textup{ou} que $f$ seja de apresentação finita. Seja $g$ uma $Y$-seção de $X$ e, para todo $y\in Y$, seja $X_y^0$ a componente conexa de $f^{-1}(y)$ que contém $g(y)$. Seja $y$ um ponto de $Y$ tal que $X_y^0$ seja próprio sobre $\boldsymbol{k}(y)$. Então, para toda generalização $y'$ de $y$, tem-se $\dim(X_y^0)\geqslant\dim(X_{y'}^0)$.
+\end{corollary}
+
+\begin{proof}
+Suponhamos primeiro $f$ de apresentação finita; então, substituindo, se necessário, $Y$ por uma vizinhança de $y$, pode-se supor que $f|X^0$ é \emph{próprio} (\EGALink{IV.15.6.8}{15.6.8}), e basta aplicar (\EGALink{IV.13.1.5}{13.1.5}) a essa restrição. Se $Y$ é localmente noetheriano e $f$ localmente de tipo finito, $X$ é localmente noetheriano; além disso, a hipótese de que $X_y^0$ seja próprio sobre $\boldsymbol{k}(y)$ implica que $X_y^0$ é noetheriano; existe, portanto, um aberto noetheriano $V\subset X$ que contém $X_y^0$; por conseguinte, existe uma vizinhança aberta $W$ de $y$ em $Y$ tal que $g(W)\subset V$. Além disso, se $z$ é um ponto maximal de $X_{y'}^0$, pode-se supor que $z\in V$. A restrição de $f$ a $V\cap f^{-1}(W)$ é então um morfismo de tipo finito, e $g|W$ uma $W$-seção; aplicando a esse morfismo o resultado já obtido, vê-se que, se $Z$ é a componente irredutível de $X_{y'}^0$ de ponto genérico $z$, tem-se $\dim(Z)\leqslant\dim(X_y^0)$. Como $z$ é um ponto maximal qualquer de $X_{y'}^0$, tem-se de fato $\dim(X_{y'}^0)\leqslant\dim(X_y^0)$.
+\end{proof}
+
+\begin{remarks}[15.6.10]
+\EGAReaderTarget{ega4.c04.item.15-6-10}{IV.15.6.10-fr}
+(i) A hipótese suplementar sobre a existência de uma componente irredutível de $X_{y'}^0$ que contém $g(y')$ e tem dimensão igual a $\dim(X_{y'}^0)$, feita em (\EGALink{IV.15.6.1}{15.6.1}), não é supérflua, como mostra o exemplo seguinte. Sejam $A$ um anel de valoração discreta, $\pi$ um uniformizante de $A$, $K$ o corpo de frações de $A$, $k$ seu corpo residual. Tomemos $Y=\operatorname{Spec}(A)$, e denotemos por $y$ e $y'$ o ponto fechado e o ponto genérico de $Y$. Consideremos os dois $Y$-esquemas seguintes: $X_1=\operatorname{Spec}(A[t])$, $X_2=\operatorname{Spec}(K[u,v])$, onde $t,u,v$ são indeterminadas (note-se que a projeção de $X_2$ em $Y$ é, portanto, $\{y'\}$). No anel $A[t]$, o ideal principal $(\pi t\setmin 1)$ é \emph{maximal} e corresponde, portanto, a um ponto \emph{fechado} $x_1$ de $X_1$, que se projeta no \emph{ponto genérico} $y'$ de $Y$ e é tal que $\boldsymbol{k}(x_1)=K$.
+\oldpage[IV-3]{242}
+Consideremos, por outro lado, o ponto fechado $x_2$ de $X_2$ que corresponde ao ideal maximal $\left(u\setmin\frac{1}{\pi}\right)+(v)$ de $K[u,v]$; tem-se também $\boldsymbol{k}(x_2)=K$. Como se verá no cap.~V, pode-se, portanto, \emph{colar} $X_1$ e $X_2$ ao longo dos dois subpré-esquemas fechados $Z_1$, $Z_2$ de $X_1$, $X_2$ que têm, respectivamente, $\{x_1\}$ e $\{x_2\}$ como espaços subjacentes, segundo o único $Y$-isomorfismo de $Z_1$ sobre $Z_2$. Denotemos por $X$ o $Y$-pré-esquema assim obtido, e por $x$ o ponto de $X$ que é a imagem de $x_1$ e $x_2$. A ``seção nula'' $g$ de $X_1$ (\textbf{II}, \EGALink{II.1.7.9}{1.7.9}) ainda é então uma $Y$-seção de $X$; $f^{-1}(y)$ é igual a $(X_1)_y$, enquanto $f^{-1}(y')$ tem duas componentes irredutíveis, respectivamente isomorfas a $(X_1)_{y'}^0$ e $(X_2)_{y'}^0$, que têm um único ponto comum $x$ e dimensões respectivas 1 e 2. Veja-se, contudo, a prop.~(\EGALink{IV.15.6.9}{15.6.9}).
+
+(ii) Consideremos o morfismo $f$ definido em (\EGALink{IV.12.2.3}{12.2.3}, (ii)), que é próprio e plano; além disso, a restrição de $f$ a $X_1\cap f_0^{-1}(Y)$ é um isomorfismo, de modo que o morfismo inverso $g:Y\to X$ é uma $Y$-seção de $X$. Tem-se então $\dim(X_{y_0})=1$, enquanto $\dim(X_y^0)=0$ para $y\ne y_0$, embora $X_y^0$ seja geometricamente irredutível para todo $y\in Y$ (mas $X_{y_0}^0$ não é reduzido); vê-se, portanto, que, em (\EGALink{IV.15.6.6}{15.6.6}, (iii)), não se pode suprimir as hipóteses $\alpha$) e $\beta$). Além disso, $X^0$ não é uma vizinhança de $X_{y_0}^{0}$, o que prova que, em (\EGALink{IV.15.6.4}{15.6.4}), não se pode dispensar a hipótese de que $X^y$ seja reduzido.
+
+(iii) No cap.~VI, aplicaremos os resultados precedentes aos $Y$-\emph{pré-esquemas em grupos} localmente de tipo finito sobre um pré-esquema localmente noetheriano $Y$. Se $G$ é um tal pré-esquema, existe uma $Y$-seção canônica $g$, a ``seção unidade'', e mostra-se que $G_y$ é sempre geometricamente irredutível e que se tem $\dim(G_y^0)=\dim(G_y)$, pondo $G_y=f^{-1}(y)$. Resultará, portanto, de (\EGALink{IV.15.6.2}{15.6.2}) e (\EGALink{IV.15.6.3}{15.6.3}) que a função $z\leadsto\dim(G_z)$ é semicontínua superiormente e que, se ela é constante na vizinhança de um ponto $y$, $f$ é universalmente aberto nos pontos de $G_y^0$. Se, além disso, $G_y$ é geometricamente reduzido sobre $\boldsymbol{k}(y)$ em um de seus pontos, mostra-se que $G_y$ é \emph{suave} (\EGALink{IV.6.8.1}{6.8.1}) sobre $\boldsymbol{k}(y)$ em \emph{todos} os seus pontos; resultará então de (\EGALink{IV.15.6.6}{15.6.6}) que, se, além disso, $\mathcal O_y$ é reduzido, então $f$ é \emph{suave} em todos os pontos de $G_y^0$ (mas não necessariamente em todos os pontos de $G_y$). Esses resultados se aplicarão, por exemplo, na teoria dos esquemas de Picard, onde disporemos de um teorema geral que assegura que, sob certas condições, a função $z\leadsto\dim(G_z)$ é localmente constante. Observemos que é em vista de aplicações dessa natureza que enunciados como (\EGALink{IV.15.6.1}{15.6.1}) são dados para os morfismos \emph{localmente} de tipo finito, e não apenas para os morfismos de tipo finito.
+
+Note-se também que, no caso de um $Y$-pré-esquema em grupos $G$, a hipótese $\beta$) de (\EGALink{IV.15.6.6}{15.6.6}) é sempre satisfeita.
+\end{remarks}
+
+%
+
+%
+\subsection{Apêndice: critérios valuativos de propriedade local.}
+\label{subsection:IV.15.7-fr}
+
+Este número dá complementos ao critério de valoração de propriedade demonstrado em (\textbf{II}, \EGALink{II.7.3.10}{7.3.10}); ele é independente do restante do \S~15.
+
+\begin{definition}[15.7.1]
+\label{IV.15.7.1-fr}
+Sejam $f:X\to Y$ um morfismo de pré-esquemas, $y$ um ponto de $Y$. Diz-se que $f$ é \textup{próprio no ponto} $y$ se existe uma vizinhança aberta $U$ de $y$ em $Y$ tal que a restrição $f^{-1}(U)\to U$ de $f$ seja um morfismo próprio. Diz-se que uma parte $Z$ de $X$ é própria sobre $Y$ no ponto $y$ se existe uma vizinhança aberta $U$ de $y$ tal que $Z\cap f^{-1}(U)$ seja fechada em $f^{-1}(U)$ e própria sobre $U$ \textup{(\textbf{II}, \EGALink{II.5.4.10}{5.4.10})} \textup{(o que equivale a dizer que, para todo subpré-esquema fechado de $X$ que tenha $Z$ como espaço subjacente, a restrição $Z\to Y$ de $f$ a $Z$ é \emph{própria no ponto $y$})}.
+\end{definition}
+
+Seja $g:Y'\to Y$ um morfismo qualquer; ponhamos $X'=X\times_Y Y'$, $f'=f_{(Y')}$ e, se $p:X'\to X$ é a projeção canônica, $Z'=p^{-1}(Z)$. Então, se $Z$ é própria sobre $Y$ no ponto $y$, $Z'$ é própria sobre $Y'$ em todo ponto $y'$ acima de $y$ (\textbf{II}, \EGALink{II.5.4.2}{5.4.2}).
+
+\begin{proposition}[15.7.2]
+\label{IV.15.7.2-fr}
+Sejam $Y$ um pré-esquema íntegro localmente noetheriano, $X$ um pré-esquema íntegro, $f:X\to Y$ um morfismo separado, dominante e de tipo finito, $y$ um ponto de $Y$. As condições seguintes são equivalentes:
+\begin{enumerate}[label=\emph{\alph*)}]
+  \item $f$ é próprio no ponto $y$.
+  \item Se $Y_1=\operatorname{Spec}(\mathcal O_y)$, $X_1=X\times_Y Y_1$, o morfismo $f_1=f_{(Y_1)}:X_1\to Y_1$ é próprio.
+  \item Todo anel de valoração discreta que tenha $R(X)$ como corpo de frações e domine $\mathcal O$ domina um anel local $\mathcal O_x$ de $X$ \textup{(caso em que se tem necessariamente $f(x)=y$)}.
+\end{enumerate}
+\end{proposition}
+
+\oldpage[IV-3]{243}
+\begin{proof}
+O fato de que \emph{a)} implica \emph{b)} resulta de (\textbf{II}, \EGALink{II.5.4.2}{5.4.2}), e a implicação \emph{b)} $\Rightarrow$ \emph{c)} resulta de (\textbf{II}, \EGALink{II.7.3.10}{7.3.10}). Resta, portanto, mostrar que \emph{c)} acarreta \emph{a)}. Sendo a questão local sobre $Y$, pode-se supor $Y$ afim, logo noetheriano. Em virtude do lema de Chow (\textbf{II}, \EGALink{II.5.6.1}{5.6.1}), existem um pré-esquema íntegro $X'$, um morfismo projetivo $p:P\to Y$, uma imersão aberta dominante $j:X'\to P$ e um morfismo projetivo e birracional (logo sobrejetivo) $g:X'\to X$ tais que o diagrama
+\[
+\xymatrix{
+P\ar[d]_-{p} & X'\ar[l]_-{j}\ar[d]^-{g}\\
+Y & X\ar[l]
+}
+\]
+seja comutativo. Como $X'$ é íntegro e $j$ dominante, $P$ é irredutível, e pode-se, substituindo $p$ por $p_{\mathrm{red}}$, supor $P$ íntegro (\textbf{I}, \EGALink{I.5.2.2}{5.2.2} e \textbf{II}, \EGALink{II.5.5.5}{5.5.5}, (vi)). Tudo se reduz a provar que existe uma vizinhança aberta $U$ de $y$ tal que $p^{-1}(U)\subset j(X')$, pois então a restrição de $j$ a
+$j^{-1}(p^{-1}(U))=g^{-1}(f^{-1}(U))=V$
+será um isomorfismo sobre $p^{-1}(U)$, logo a restrição $V\to U$ de $f\circ g$ será própria e, como a restrição $V\to f^{-1}(U)$ de $g$ é sobrejetiva, a restrição $f^{-1}(U)\to U$ será própria (\textbf{II}, \EGALink{II.5.4.3}{5.4.3}). Como $T=P\setmin j(X')$ é fechado em $P$, $p(T)$ é fechado em $Y$, e basta mostrar que $y\notin p(T)$, ou ainda que todo $z'\in P$ tal que $p(z')=y$ \emph{pertence a} $j(X')$. Ora, o corpo das frações racionais $R(P)$ é igual a $R(X')$, logo a $R(X)$ por construção; como se pode limitar ao caso em que $z'$ não é o ponto genérico de $P$, existe um anel de valoração discreta $A$ que tem $R(X)$ como corpo de frações e domina $\mathcal O_{z'}$ (\textbf{II}, \EGALink{II.7.1.7}{7.1.7}); como $p(z')=y$, $A$ domina também $\mathcal O_y$, logo, por hipótese, existe um $x\in X$ tal que $f(x)=y$ e que $A$ domine $\mathcal O_x$. Como $g$ é próprio, existe $x'\in X'$ tal que $g(x')=x$ e que $A$ domine $\mathcal O_{x'}$ (\textbf{II}, \EGALink{II.7.3.10}{7.3.10}); logo $z'$ e $j(x')$ são dois pontos de $P$ cujos anéis locais $\mathcal O_z$ e $\mathcal O_{j(x')}=\mathcal O_{x'}$ são aparentados (\textbf{I}, \EGALink{I.8.1.4}{8.1.4}); como $P$ é um esquema, isso acarreta $z'=j(x')$ (\textbf{I}, \EGALink{I.8.2.2}{8.2.2}), o que conclui a demonstração.
+\end{proof}
+
+\begin{remark}[15.7.3]
+\label{IV.15.7.3-fr}
+Pode-se, em (\EGALink{IV.15.7.2}{15.7.2}), suprimir a hipótese de que $Y$ é localmente noetheriano, substituindo, na condição \emph{c)}, os anéis de valoração discreta por anéis de valoração quaisquer; a demonstração permanece então inalterada, levando em conta (\textbf{II}, \EGALink{II.7.3.10}{7.3.10}).
+\end{remark}
+
+\begin{corollary}[15.7.4]
+\label{IV.15.7.4-fr}
+Sejam $Y$ um pré-esquema noetheriano, $f:X\to Y$ um morfismo separado de tipo finito, $Z$ uma parte de $X$ tal que os pontos maximais de seu fecho $\overline Z$ pertençam a $Z$ \textup{(o que ocorre quando $Z$ é \emph{finita}, ou quando $Z$ é \emph{construtível} ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.9.2.2}{9.2.2}))}. Seja $y$ um ponto de $Y$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\rm a)] O conjunto $\overline Z$ é próprio sobre $Y$ no ponto $y$.
+  \item[\rm b)] Se $Y_1=\operatorname{Spec}(\mathcal O_y)$, $X_1=X\times_Y Y_1$, e se $g_1:X_1\to X$ é a projeção canônica e $Z_1=g_1^{-1}(Z)$, o fecho $\overline Z_1$ de $Z_1$ em $X_1$ é próprio sobre $Y_1$.
+  \item[\rm c)] Para todo esquema $Y'=\operatorname{Spec}(A')$, onde $A'$ é um anel de valoração discreta, e todo morfismo $g:Y'\to Y$ tal que a imagem $g(y')$ do ponto fechado $y'$ de $Y'$ seja $y$, tem-se a seguinte propriedade: pondo $X'=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$, $g'=g_{(X)}:X'\to X$, $Z'=g'^{-1}(Z)$, e designando por $\eta'$
+\oldpage[IV-3]{244}
+o ponto genérico de $Y'$, então, para todo ponto $x'\in Z'\cap f'^{-1}(\eta')$ racional sobre $\boldsymbol{k}(\eta')$, existe uma $Y'$-seção de $X'$ que contém $x'$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+O fato de que \emph{a)} acarreta \emph{b)} resulta de que $\overline Z_1\subset g_1^{-1}(\overline Z)$ e de que $g_1^{-1}(\overline Z)$ é próprio sobre $Y_1$ (\EGALink{IV.15.7.1}{15.7.1}). O fato de que \emph{b)} acarreta \emph{c)} resulta de (\textbf{II}, \EGALink{II.7.3.3}{7.3.3}). Resta, portanto, ver que \emph{c)} implica \emph{a)}. Basta evidentemente provar que toda componente irredutível de $\overline Z$ é própria sobre $Y$ no ponto $y$, e a hipótese permite, portanto, limitar-se ao caso em que $Z$ se reduz a um só ponto $z$. Pode-se evidentemente também, levando em conta (\textbf{I}, \EGALink{I.5.2.2}{5.2.2}) e (\textbf{II}, \EGALink{II.5.4.6}{5.4.6}), supor que $X$ e $Y$ são reduzidos, e depois (pela definição de uma parte própria (\textbf{II}, \EGALink{II.5.4.10}{5.4.10})) supor que $\overline Z=X=\overline{\{z\}}$ e (aplicando ainda (\textbf{I}, \EGALink{I.5.2.2}{5.2.2})) que $f$ é dominante, logo $X$ e $Y$ íntegros e noetherianos; deve-se então provar que $f$ é próprio no ponto $y$ de $Y$. Mostremos, para isso, que $f$ verifica a condição \emph{c)} de (\EGALink{IV.15.7.2}{15.7.2}). Seja $A'$ um anel de valoração discreta que tem $R(X)=\boldsymbol{k}(z)$ como corpo de frações e domina $\mathcal O_y$; com as notações de \emph{c)}, tem-se, portanto, $g(y')=y$, e $g(\eta')$ é o ponto genérico $\eta=f(z)$ de $Y$. Como, por definição, $\boldsymbol{k}(\eta')=\boldsymbol{k}(z)$, existe um $\boldsymbol{k}(\eta)$-morfismo $\operatorname{Spec}(\boldsymbol{k}(\eta'))\to\operatorname{Spec}(\boldsymbol{k}(z))$ que transforma $\eta'$ em $z$, logo uma $\boldsymbol{k}(\eta')$-seção de $f'^{-1}(\eta')$ (\textbf{I}, \EGALink{I.3.3.14}{3.3.14}); se $z'$ é a imagem de $\eta'$ por essa seção, $z'$ é, portanto, racional sobre $\boldsymbol{k}(\eta')$ e $g'(z')=z$. Conclui-se, pois, da hipótese \emph{c)} que existe uma $Y'$-seção $h'$ de $X'$ tal que $h'(\eta')=z'$; seja $h=g'\circ h':Y'\to X$ o $Y$-morfismo correspondente, e seja $x=h(y')$; é claro que $f(x)=y$ e que $A'=\mathcal O_{y'}$ domina $\mathcal O_x$, o que conclui a demonstração.
+\end{proof}
+
+\begin{corollary}[15.7.5]
+\label{IV.15.7.5-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo separado de tipo finito, $y$ um ponto de $Y$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\rm a)] $f$ é próprio no ponto $y$.
+  \item[\rm b)] Se $Y_1=\operatorname{Spec}(\mathcal O_y)$, $X_1=X\times_Y Y_1$, o morfismo $f_1=f_{(Y_1)}:X_1\to Y_1$ é próprio.
+  \item[\rm c)] Para todo esquema $Y'=\operatorname{Spec}(A')$, onde $A'$ é um anel de valoração discreta, e todo morfismo $g:Y'\to Y$ tal que a imagem $g(y')$ do ponto fechado $y'$ de $Y'$ seja $y$, tem-se a seguinte propriedade: pondo $X'=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$ e designando por $\eta'$ o ponto genérico de $Y'$, então, para todo $x'\in f'^{-1}(\eta')$ racional sobre $\boldsymbol{k}(\eta')$, existe uma $Y'$-seção de $X'$ que contém $x'$.
+\end{enumerate}
+\end{corollary}
+
+\begin{corollary}[15.7.6]
+\label{IV.15.7.6-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo de tipo finito. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\rm a)] Existem um morfismo próprio $g:X\to Z$ e uma imersão $h:Z\to Y$ tais que $f=h\circ g$.
+  \item[\rm b)] O subespaço $f(X)$ é localmente fechado em $Y$ e, se $Z'$ é o subpré-esquema de $Y$ imagem fechada de $X$ por $f$ \textup{(\textbf{I}, \EGALink{I.9.5.3}{9.5.3} e \EGALink{I.9.5.1}{9.5.1})} e $Z''$ o pré-esquema induzido por $Z'$ sobre o aberto $f(X)$ de $Z'$, de modo que $f$ se fatora de maneira única como $f=j\circ g$ (onde $j:Z''\to Y$ é a injeção canônica), então $g:X\to Z''$ é próprio.
+  \item[\rm c)] Para todo $y\in f(X)$, $f$ é próprio no ponto $y$.
+  \item[\rm d)] Para todo esquema $Y'=\operatorname{Spec}(A')$, onde $A'$ é um anel de valoração discreta, e todo morfismo $g:Y'\to Y$ tal que $g(Y')\subset f(X)$, toda $Y'$-seção racional \textup{(\textbf{I}, \EGALink{I.7.1.2}{7.1.2})} de $X'=X\times_Y Y'$ se prolonga de maneira única a uma $Y'$-seção de $X'$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+É claro que \emph{b)} acarreta \emph{a)}. Para ver que \emph{a)} acarreta \emph{c)}, observemos primeiro que \emph{a)} acarreta que $h(Z)$ é localmente fechado em $Y$ e $g(X)$ fechado em $Z$, logo $f(X)$ é localmente fechado em $Y$; para todo $y\in f(X)$ existe, por conseguinte, uma vizinhança aberta $U$
+\oldpage[IV-3]{245}
+de $y$ em $Y$ tal que $f(X)\cap U$ seja fechado em $U$; então a restrição $h^{-1}(U)\to U$ de $h$ é uma imersão fechada, e a restrição $f^{-1}(U)=g^{-1}(h^{-1}(U))\to h^{-1}(U)$ de $g$ é própria, logo a restrição $f^{-1}(U)\to U$ de $f$ é própria (\textbf{II}, \EGALink{II.5.4.2}{5.4.2}). Para ver que \emph{c)} acarreta \emph{b)}, notemos primeiro que, para todo $y\in f(X)$, existe, em virtude de \emph{c)}, uma vizinhança aberta $U$ de $y$ em $Y$ tal que $f(X)\cap U$ seja fechado em $U$, logo $f(X)$ é localmente fechado e, por conseguinte, aberto em seu fecho. Como este último é o espaço subjacente a $Z'$, e $f$ se fatora como $f=j_0\circ g_0$, onde $j_0:Z'\to Y$ é a injeção canônica e $g_0$ é um morfismo de $X$ em $Z'$, o fato de que $g_0(X)=Z''$ (que é aberto em $Z'$) acarreta a fatoração do enunciado de \emph{b)}; o fato de que $g$ é próprio resulta então do caráter local (sobre $Z''$) dessa propriedade e de (\textbf{II}, \EGALink{II.5.4.3}{5.4.3}). É claro que \emph{c)} implica \emph{d)} em virtude de (\EGALink{IV.15.7.5}{15.7.5}), resultando a unicidade do prolongamento de uma $Y'$-seção racional da hipótese de que $f$ é separado (\textbf{I}, \EGALink{I.7.2.2}{7.2.2}). Provemos enfim que \emph{d)} acarreta \emph{c)}; em primeiro lugar, resulta de \emph{d)}, levando em conta (\textbf{II}, \EGALink{II.7.2.3}{7.2.3} e \EGALink{II.7.2.4}{7.2.4}), que $f$ é separado; pode-se então aplicar o critério (\EGALink{IV.15.7.5}{15.7.5}, \emph{c)}), que mostra que $f$ é próprio em todo ponto de $f(X)$.
+\end{proof}
+
+\begin{remarks}[15.7.7]
+\label{IV.15.7.7-fr}
+(i) Em (\EGALink{IV.15.7.4}{15.7.4}, \emph{c)}), (\EGALink{IV.15.7.5}{15.7.5}, \emph{c)}) e (\EGALink{IV.15.7.6}{15.7.6}, \emph{d)}), pode-se restringir ao caso em que o anel de valoração discreta $A'$ é \emph{completo} e tem corpo residual \emph{algebricamente fechado}. Com efeito, na demonstração de (\EGALink{IV.15.7.4}{15.7.4}), se se considera um anel de valoração discreta completo $A''$ que domina $A'$ e tem corpo residual algebricamente fechado ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.10.3.1}{10.3.1}), a hipótese \emph{c)} é então verificada para $Y''=\operatorname{Spec}(A'')$, $X''=X\times_Y Y''$ e $f''=f_{(Y'')}$; mas $X''=X'\times_{Y'}Y''$, e resulta então da observação (\textbf{II}, \EGALink{II.7.3.9}{7.3.9}, (i)) que $f'$ é próprio; por conseguinte, $Y'$, $X'$ e $f'$ verificam também a hipótese \emph{c)} (\textbf{II}, \EGALink{II.7.3.8}{7.3.8}).
+
+(ii) Levando em conta (\textbf{II}, \EGALink{II.7.3.8}{7.3.8}), a condição \emph{c)} de (\EGALink{IV.15.7.5}{15.7.5}) pode ser substituída pela condição de que $f'$ seja \emph{próprio}.
+\end{remarks}
+
+\begin{env}[15.7.8]
+\label{IV.15.7.8-fr}
+Diz-se que um morfismo de pré-esquemas $f:X\to Y$ é \emph{submersivo} se é sobrejetivo e se a topologia de $Y$ é igual ao quociente da topologia de $X$ pela relação de equivalência definida por $f$. Diz-se que $f$ é \emph{universalmente submersivo} se, para toda mudança de base $Y'\to Y$, o morfismo $f'=f_{(Y')}:X\times_Y Y'\to Y'$ é submersivo. Todo morfismo sobrejetivo \emph{universalmente aberto}, ou \emph{universalmente fechado}, ou \emph{fielmente plano e quase-compacto} é universalmente submersivo (\EGALink{IV.2.3.12}{2.3.12}). Dado um morfismo $f:X\to Y$, diz-se que um subconjunto $Z$ de $X$ é \emph{submersivo sobre $f(Z)$} se a topologia do subespaço $f(Z)$ de $Y$ é quociente da topologia do subespaço $Z$ de $X$ pela relação de equivalência definida por $f|Z$. Diz-se que $Z$ é \emph{universalmente submersivo sobre $f(Z)$} se, para toda mudança de base $g:Y'\to Y$, a imagem inversa $Z'=p^{-1}(Z)$ de $Z$ pela projeção $p:X\times_Y Y'\to Y'$ é um conjunto submersivo sobre $f'(Z')=g^{-1}(f(Z))$. Note-se que, se o morfismo $f$ admite uma $Y$-\emph{seção} $h:Y\to X$, todo conjunto $Z$ \emph{que contém} $h(Y)$ é \emph{universalmente submersivo sobre $Y$}.
+\end{env}
+
+\begin{proposition}[15.7.9]
+\label{IV.15.7.9-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $y$ um ponto de $Y$, $f:X\to Y$ um morfismo separado de tipo finito. Seja $Z$ uma parte localmente construtível de $X$ com as seguintes propriedades:
+\begin{enumerate}
+  \item[\rm (i)] Para toda generalização $y'$ de $y$, $Z_{y'}=Z\cap f^{-1}(y')$ é uma componente conexa de $f^{-1}(y')$ e é geometricamente conexa sobre $\boldsymbol{k}(y')$ \textup{(\EGALink{IV.4.5.2}{4.5.2})}.
+\oldpage[IV-3]{246}
+  \item[\rm (ii)] $Z_y$ é própria sobre $\operatorname{Spec}(\boldsymbol{k}(y))$.
+  \item[\rm (iii)] $Z$ é universalmente submersiva sobre $f(Z)$ \textup{(\EGALink{IV.15.7.8}{15.7.8})}.
+\end{enumerate}
+Então $Z$ é própria sobre $Y$ no ponto $y$ (em outras palavras \textup{(\EGALink{IV.15.7.1}{15.7.1})}, existe uma vizinhança aberta $U$ de $y$ tal que $Z\cap f^{-1}(U)$ seja fechada em $f^{-1}(U)$ e própria sobre $U$).
+\end{proposition}
+
+\begin{proof}
+Utilizando o método de (\EGALink{IV.8.1.2}{8.1.2}, \emph{a)}) e (\EGALink{IV.8.10.5}{8.10.5}, (xii)), reduz-se a provar que, quando $Y=\operatorname{Spec}(A)$ é o espectro de um anel \emph{local} noetheriano, as hipóteses (i), (ii) e (iii) acarretam que $Z$ é \emph{própria} sobre $Y$.
+
+Notemos primeiro que, se $A'$ é um anel local noetheriano, $\varphi:A\to A'$ um homomorfismo local, $Y'=\operatorname{Spec}(A')$ e $g:Y'\to Y$ o morfismo correspondente a $\varphi$, a imagem inversa $Z'$ de $Z$ pela projeção canônica $p:X\times_Y Y'\to X$ tem, relativamente a $Y'$, as propriedades (i), (ii), (iii) do enunciado, levando em conta (\EGALink{IV.1.8.2}{1.8.2}); utilizando (\EGALink{IV.2.7.1}{2.7.1}, (vii)), é, portanto, a mesma coisa demonstrar que $Z'$ é própria sobre $Y'$, contanto que $A'$ seja um $A$-módulo \emph{fielmente plano}. Vamos utilizar esta observação tomando $A'=\widehat A$ ($\mathbf{0}_{\mathrm{I}}$, \EGALink{0.7.3.5}{7.3.5}); em outras palavras, podemos limitar-nos ao caso em que $A$ é \emph{completo}. Como $Z_y$ é uma componente conexa de $f^{-1}(y)$, própria sobre $\boldsymbol{k}(y)$, resulta de (\textbf{III}, \EGALink{III.5.5.2}{5.5.2}) que $X$ é \emph{soma} de dois subpré-esquemas $X_0$, $X_1$ induzidos sobre partes abertas e fechadas de $X$, tais que $X_0$ seja \emph{próprio} sobre $Y$ e que $X_0\cap f^{-1}(y)=Z_y$. Ponhamos $Z_0=X_0\cap Z$, $Z_1=X_1\cap Z$, de modo que esses conjuntos formam uma partição de $Z$ em duas partes abertas e fechadas em $Z$. Como os $Z_{y'}$ são conexos, tem-se necessariamente $Z_{y'}\subset Z_0$ ou $Z_{y'}\subset Z_1$, logo $f(Z_0)\cap f(Z_1)=\varnothing$. Mas, como $Z_0$ e $Z_1$ são saturados para a relação de equivalência definida por $f|Z$, resulta de (iii) que $f(Z_0)$ e $f(Z_1)$ são abertos em $f(Z)$. Mas $f(Z_0)$ contém $y$, e toda vizinhança de $y$ em $Y$ é igual a $Y$, logo $f(Z_0)=f(Z)$ e, por conseguinte, $f(Z_1)=\varnothing$, logo $Z_1=\varnothing$ e $Z\subset X_0$.
+
+Pode-se, portanto, doravante supor além disso que $f$ é \emph{próprio}, e resta provar que $Z$ é fechada em $X$. Em outras palavras, bastará provar que uma parte \emph{construtível} $Z$ de um pré-esquema $X$ \emph{próprio} sobre $Y$ que satisfaz \emph{apenas as duas condições} (i) \emph{e} (iii) é \emph{fechada} em $X$. Em virtude de ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.9.2.5}{9.2.5}), basta, portanto, provar que, para todo $x'\in Z$ e toda especialização $x$ de $x'$ em $X$, tem-se $x\in Z$. Sejam $A_1$ um anel de valoração discreta \emph{completo}, $u$ um morfismo de $Y_1=\operatorname{Spec}(A_1)$ em $X$ tal que, se $y_1$ e $y_1'$ são o ponto fechado e o ponto genérico de $Y_1$, se tenha $u(y_1)=x$, $u(y_1')=x'$ (\textbf{II}, \EGALink{II.7.1.7}{7.1.7}); ponhamos $g=f\circ u:Y_1\to Y$ e $X_1=X\times_Y Y_1$; existe uma $Y_1$-seção $u_1:Y_1\to X_1$ de $f_1=f_{(Y_1)}$ tal que $u=p\circ u_1$, onde $p:X_1\to X$ é a projeção canônica. Se $x_1=u_1(y_1)$, $x_1'=u_1(y_1')$, tem-se, portanto, $p(x_1)=x$ e $p(x_1')=x'$, e $x_1$ é uma especialização de $x_1'$. Além disso, tem-se $x_1'\in Z_1=p^{-1}(Z)$; como observamos que as condições (i) e (iii) são estáveis por \emph{toda} mudança de base, assim como a propriedade de ser construtível, vê-se que se reduz à seguinte situação: $Y$ é o espectro de um anel de valoração discreta completo, $X$ é próprio sobre $Y$, $f(x)=y$ é o ponto fechado de $Y$, $y'=f(x')$ seu ponto genérico, existe uma $Y$-seção $h$ de $X$ tal que $h(y)=x$, $h(y')=x'$ e, enfim, tem-se $x'\in Z$; deve-se provar que $x\in Z$. Ora, $Z_y$ é uma componente conexa de $f^{-1}(y)$, \emph{própria} sobre $\operatorname{Spec}(\boldsymbol{k}(y))$, visto que $X$ é próprio sobre $Y$. Aplicando novamente (\textbf{III}, \EGALink{III.5.5.2}{5.5.2}), vê-se, como acima, que há uma parte aberta e fechada $X'$ de $X$ tal que $X'\cap f^{-1}(y)=Z_y$; como $Z_y$ é conexa,
+\oldpage[IV-3]{247}
+pode-se supor $X'$ conexa (substituindo, se necessário, $X'$ por aquela de suas componentes conexas que contém $Z_y$). Mas então o mesmo raciocínio do início prova que se tem necessariamente $Z\subset X'$; como $h(Y)$ é conexo e contém $x'$, ele está necessariamente contido em $X'$, logo $x=h(y)\in X'\cap f^{-1}(y)=Z_y$. C.Q.D.
+\end{proof}
+
+\begin{corollary}[15.7.10]
+\label{IV.15.7.10-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo separado de tipo finito, universalmente submersivo \textup{(\EGALink{IV.15.7.8}{15.7.8})} e tal que todas as fibras $X_y=f^{-1}(y)$ sejam geometricamente conexas. Então, se $y\in Y$ é tal que $X_y$ seja próprio sobre $\boldsymbol{k}(y)$, $f$ é próprio no ponto $y$.
+\end{corollary}
+
+\begin{proof}
+Levando em conta (\EGALink{IV.15.7.5}{15.7.5}), reduz-se ao caso em que $Y=\operatorname{Spec}(\mathcal O_y)$, visto que as hipóteses são estáveis por mudança de base. Mas, nesse caso, basta aplicar (\EGALink{IV.15.7.9}{15.7.9}) a $Z=X$.
+\end{proof}
+
+\begin{corollary}[15.7.11]
+\label{IV.15.7.11-fr}
+Seja $f:X\to Y$ um morfismo separado de apresentação finita; suponhamos que exista um morfismo sobrejetivo de apresentação finita $g:Y'\to Y$, que seja além disso próprio \textup{ou} plano, e tal que, pondo $X'=X\times_Y Y'$, exista uma $Y'$-seção de $X'$ (ou ainda um $Y$-morfismo $Y'\to X$ \textup{(\textbf{I}, \EGALink{I.3.3.14}{3.3.14})}). Suponhamos, enfim, que as fibras $X_{\boldsymbol{y}}=f^{-1}(y)$ sejam geometricamente conexas. Então o conjunto $U$ dos $y\in Y$ tais que $X_y$ seja próprio sobre $\boldsymbol{k}(y)$ é aberto em $Y$, e a restrição $f^{-1}(U)\to U$ de $f$ é própria.
+\end{corollary}
+
+\begin{proof}
+Sendo a questão local sobre $Y$, pode-se supor $Y=\operatorname{Spec}(A)$ afim. Aplicando (\EGALink{IV.8.9.1}{8.9.1}) a $f$ e a $g$, vê-se que existem um subanel noetheriano $A_0$ de $A$ e dois morfismos de tipo finito $f_0:X_0\to Y_0=\operatorname{Spec}(A_0)$, $g_0:Y_0'\to Y_0$ tais que $X=X_0\times_{Y_0}Y$, $Y'=Y_0'\times_{Y_0}Y$, $f=(f_0)_{(Y)}$ e $g=(g_0)_{(Y)}$; além disso, utilizando (\EGALink{IV.8.10.5}{8.10.5}, (v), (vi) e (xii)) e (\EGALink{IV.11.2.7}{11.2.7}), pode-se supor $f_0$ separado, $g_0$ sobrejetivo e próprio (resp. plano) se $g$ é próprio (resp. plano); utilizando (\EGALink{IV.8.8.2}{8.8.2}), pode-se ainda supor que existe uma $Y_0'$-seção de $X_0$. Por outro lado, utilizando (\EGALink{IV.9.7.7}{9.7.7}), pode-se aplicar (\EGALink{IV.9.3.3}{9.3.3}) à propriedade de ser geometricamente conexo, e pode-se, portanto, supor $A_0$ escolhido de modo que os $f_0^{-1}(y_0)$ sejam geometricamente conexos para todo $y_0\in Y_0$. Enfim, utilizando (\EGALink{IV.2.7.1}{2.7.1}, (vii)), é a mesma coisa dizer que $f^{-1}(y)$ é próprio sobre $\boldsymbol{k}(y)$ ou que $f_0^{-1}(y_0)$ é próprio sobre $\boldsymbol{k}(y_0)$, onde $y_0$ é a projeção de $y$ em $Y_0$. Essas observações mostram que se reduz a demonstrar o corolário quando $Y$ é \emph{noetheriano}. Notemos agora o
+
+\begin{lemma}[15.7.11.1]
+\label{IV.15.7.11.1-fr}
+Sejam $f:X\to Y$ um morfismo, $g:Y'\to Y$ um morfismo sobrejetivo, que é além disso próprio \textup{ou} plano e quase-compacto. Ponhamos $X'=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$. Então, se $f'$ é submersivo \textup{(resp.} universalmente submersivo\textup{)}, o mesmo ocorre com $f$.
+\end{lemma}
+
+\begin{proof}
+Pode-se limitar ao caso em que $f'$ é submersivo. Com efeito, suponhamos o lema provado nesse caso e mostremos que, se $f'$ é universalmente submersivo, $f$ também o é. Seja, pois, $Y_1\to Y$ um morfismo qualquer, e ponhamos $Y_1'=Y'\times_Y Y_1$; se $X_1'=X'\times_{Y'}Y_1'$ e $f_1'=(f')_{(Y_1)}:X_1'\to Y_1'$, $f_1'$ é submersivo por hipótese; além disso, o morfismo $g_1:Y_1'\to Y_1$ é sobrejetivo, e próprio (resp. plano e quase-compacto) se $g$ o é. Logo, pondo $X_1=X\times_Y Y_1$, $f_1=f_{(Y_1)}$, resulta da hipótese e do fato de que $X_1'=X_1\times_{Y_1}Y_1'$ que $f_1$ é submersivo, logo $f$ é universalmente submersivo. Suponhamos, pois, somente que $f'$ seja submersivo. É claro, antes de tudo, que $f$ é sobrejetivo. Seja $E$ uma parte de $Y$ tal que $f^{-1}(E)$ seja fechada em $X$; então, se $p:X'\to X$ é a projeção canônica,
+\oldpage[IV-3]{248}
+$p^{-1}(f^{-1}(E))=f'^{-1}(g^{-1}(E))$ é fechada em $X'$, logo, como $f'$ é submersivo, $g^{-1}(E)$ é fechada em $Y'$; mas, como $g$ é também universalmente submersivo (\EGALink{IV.15.7.8}{15.7.8}), $\mathbf{E}$ é fechada em $Y$, o que prova o lema.
+\end{proof}
+
+Isto posto, como existe por hipótese uma $Y'$-seção de $X'$, $f'$ é universalmente submersivo (\EGALink{IV.15.7.8}{15.7.8}), logo o mesmo ocorre com $f$, segundo o lema (\EGALink{IV.15.7.11.1}{15.7.11.1}). Basta então aplicar (\EGALink{IV.15.7.10}{15.7.10}), observando que o conjunto dos $y\in Y$ tais que $f$ seja próprio em $y$ é, por definição, aberto em $Y$.
+\end{proof}
+
+\begin{center}
+\emph{(Continua.)}
+\end{center}
+
+%
+
+%
+\clearpage
+\oldpage[IV-3]{249}
+\phantomsection
+\addcontentsline{toc}{section}{Bibliografia (continuação)}

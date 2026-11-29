@@ -1,0 +1,3567 @@
+\section{Relações entre um anel local noetheriano e seu completamento. Anéis excelentes}
+\label{section:IV.7-fr}
+
+O presente parágrafo é sobretudo dedicado à exposição de certas propriedades
+de anéis noetherianos, geralmente estáveis por passagem a uma álgebra de tipo
+finito ou por localização, que são verdadeiras para os anéis que se encontram
+mais frequentemente (álgebras de tipo finito sobre $\mathbb Z$, ou sobre um corpo, ou sobre
+um anel local noetheriano completo), sem o serem para todos os anéis
+noetherianos. Uma primeira série de propriedades, ligadas à teoria da
+dimensão, e em particular à condição das cadeias, é o objeto dos
+n\textsuperscript{os} 1 e
+2; todas as propriedades consideradas são verdadeiras para os quocientes de anéis
+noetherianos regulares e suas demonstrações nesse caso são em sua maioria
+fáceis e bem conhecidas [30]; assim, para esses anéis, os desenvolvimentos dos
+\S\S~1 e 2 não têm interesse.
+
+Já não ocorre o mesmo com as propriedades estudadas nos
+n\textsuperscript{os} 3, 4 e 5 (que não dependem dos
+n\textsuperscript{os} 1 e 2); suas demonstrações, mesmo no caso das
+localizações de álgebras de tipo finito sobre um corpo ou sobre $\mathbb Z$ (em que são
+devidas em sua maioria a Zariski e a Nagata), são na maioria das vezes
+delicadas; exemplos clássicos são, por exemplo, as equivalências
+$A$ normal $\Longleftrightarrow \widehat A$ normal, e $A$ reduzido
+$\Longleftrightarrow \widehat A$ reduzido. Desenvolvemos um método
+sistemático para formular e provar tais propriedades, com o auxílio das
+propriedades das \emph{fibras} do morfismo canônico
+$\operatorname{Spec}(\widehat A)\to\operatorname{Spec}(A)$, e utilizando
+as noções e os resultados expostos no § 6; o êxito desse método repousa em
+última análise nas excelentes propriedades dos \emph{anéis locais
+completos} e
+daqueles que deles se deduzem por localização ou passagem a uma álgebra de tipo
+finito. A esse respeito, o teorema de Nagata (\EGALink{IV.6.12.7}{6.12.7}), que diz que, para tal
+anel, o lugar singular em $\operatorname{Spec}(A)$ é fechado, desempenha um papel
+crucial; o mesmo ocorre (no que diz respeito às propriedades de permanência)
+com o critério de regularidade (\textbf{0}, \EGALink{0.22.3.4}{22.3.4}), de natureza mais técnica.
+
+Finalmente, nos n\textsuperscript{os} 6 e 7, aplicamos os resultados
+obtidos ao estudo da
+finitude do fecho integral dos anéis íntegros noetherianos.
+
+O leitor observará que os resultados mais delicados do § 7 serão utilizados
+relativamente pouco na continuação do capítulo IV, e mesmo nos capítulos
+posteriores.
+
+\oldpage[IV-2]{183}
+\subsection{Equidimensionalidade formal e anéis formalmente catenários.}
+\label{subsection:IV.7.1-fr}
+
+\begin{definition}[7.1.1]
+\label{IV.2.s7.1.1-fr}
+Diz-se que um anel local noetheriano $A$ é formalmente
+equidimensional se seu completamento $\widehat A$ é equidimensional \textup{(\textbf{0},
+\EGALink{0.16.1.4}{16.1.4})}.
+\end{definition}
+
+\begin{proposition}[7.1.2]
+\label{IV.2.s7.1.2-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak p_i$ \textup{(}$1\leqslant i\leqslant
+n$\textup{)} seus ideais primos minimais. Para que $A$ seja formalmente
+equidimensional, é necessário e suficiente que os $A/\mathfrak p_i$ o sejam e
+que $A$ seja equidimensional \textup{(em outras palavras, que os $A/\mathfrak p_i$ tenham
+a mesma dimensão)}.
+\end{proposition}
+
+\begin{proof}
+Com efeito, isso resulta do fato de que, para todo ideal primo $\mathfrak p'$ de
+$\widehat A$, $\mathfrak p'\cap A$ contém um dos $\mathfrak p_i$, logo
+$\mathfrak p'$ contém um dos $\mathfrak p_i\widehat A$, e
+$\widehat A/\mathfrak p_i\widehat A=(A/\mathfrak p_i)\otimes_A\widehat A$
+é o completamento do anel local $A/\mathfrak p_i$ (\textbf{0}$_{\mathrm I}$,
+\EGALink{0.7.3.3}{7.3.3}), portanto tem a mesma dimensão. Toda cadeia maximal de ideais primos de
+$\widehat A$ identifica-se, portanto, canonicamente com uma cadeia maximal de ideais
+primos de um dos $\widehat A/\mathfrak p_i\widehat A$, e reciprocamente,
+de onde imediatamente a conclusão.
+\end{proof}
+
+\begin{proposition}[7.1.3]
+\label{IV.2.s7.1.3-fr}
+Sejam $A$, $A'$ dois anéis locais noetherianos, $\mathfrak m$ o ideal
+maximal de $A$, $\varphi:A\to A'$ um homomorfismo local; supõe-se que $A'$
+é um $A$-módulo plano, e que $A'$ é equidimensional e catenário. Então:
+\begin{enumerate}
+\item[\textup{(i)}] $A$ é equidimensional e catenário.
+\item[\textup{(ii)}] Suponhamos, além disso, que $\mathfrak mA'$ seja um ideal de definição de
+$A'$. Então, se $\mathfrak a$ é um ideal de $A$, para que
+$A'/\mathfrak aA'$ seja equidimensional, é necessário e suficiente que
+$A/\mathfrak aA$ o seja. Em particular, para todo ideal primo
+$\mathfrak p$ de $A$, $A'/\mathfrak pA'$ é equidimensional.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Provemos primeiro a segunda afirmação de (ii). Ponhamos
+$X=\operatorname{Spec}(A)$, $X'=\operatorname{Spec}(A')$,
+$Y=V(\mathfrak p)=\operatorname{Spec}(A/\mathfrak p)$,
+$Y'=V(\mathfrak pA')=\operatorname{Spec}(A'/\mathfrak pA')$; se
+$f:X'\to X$ é o morfismo correspondente a $\varphi$, $Y'$ é também o
+subpré-esquema fechado $f^{-1}(Y)$ de $X'$. Como $\mathfrak mA'$ é um ideal
+de definição de $A'$, tem-se
+\begin{equation}
+\dim(X)=\dim(X')
+\tag{7.1.3.1}
+\label{IV.2.eq.7.1.3.1-fr}
+\end{equation}
+em virtude de (\EGALink{IV.6.1.3}{6.1.3}); do mesmo modo, $\mathfrak mA'/\mathfrak pA'$ é um ideal de
+definição de $A'/\mathfrak pA'$ e $Y'$ é plano sobre $Y$ (\EGALink{IV.2.1.4}{2.1.4}), logo
+(\EGALink{IV.6.1.3}{6.1.3})
+\begin{equation}
+\dim(Y)=\dim(Y').
+\tag{7.1.3.2}
+\label{IV.2.eq.7.1.3.2-fr}
+\end{equation}
+
+Sejam $y$ o ponto genérico de $Y$, $Y'_i$ ($1\leqslant i\leqslant r$) as
+componentes irredutíveis de $Y'$, $y'_i$ o ponto genérico de $Y'_i$
+($1\leqslant i\leqslant r$); tem-se $f(y'_i)=y$ para todo $i$ (\EGALink{IV.2.3.4}{2.3.4}).
+Por outro lado, $y'_i$ é ponto maximal da fibra $f^{-1}(y)$ (\textbf{0}$_{\mathrm
+I}$, \EGALink{0.2.1.8}{2.1.8}), logo
+$\mathscr O_{X',y'_i}\otimes_{\mathscr O_{X,y}}\boldsymbol{k}(y)=
+\mathscr O_{X',y'_i}/\mathfrak m_y\mathscr O_{X',y'_i}$ é de dimensão
+0, em outras palavras, $\mathfrak m_y\mathscr O_{X',y'_i}$ é um ideal de
+definição de $\mathscr O_{X',y'_i}$; pode-se novamente aplicar (\EGALink{IV.6.1.3}{6.1.3}),
+que dá
+\begin{equation}
+\dim(\mathscr O_{X',y'_i})=\dim(\mathscr O_{X,y})
+\tag{7.1.3.3}
+\label{IV.2.eq.7.1.3.3-fr}
+\end{equation}
+isto é (\EGALink{IV.5.1.2}{5.1.2}),
+\begin{equation}
+\operatorname{codim}(Y'_i,X')=\operatorname{codim}(Y,X)
+\tag{7.1.3.4}
+\label{IV.2.eq.7.1.3.4-fr}
+\end{equation}
+para todo $i$. Como $A'$ é equidimensional e catenário, tem-se, em virtude
+de (\textbf{0}, \EGALink{0.14.3.5}{14.3.5}),
+\begin{equation}
+\dim(X')=\dim(Y'_i)+\operatorname{codim}(Y'_i,X')
+\tag{7.1.3.5}
+\label{IV.2.eq.7.1.3.5-fr}
+\end{equation}
+\oldpage[IV-2]{184}
+para todo $i$; em virtude de (\EGALink{IV.7.1.3.1}{7.1.3.1}), (\EGALink{IV.7.1.3.2}{7.1.3.2}) e (\EGALink{IV.7.1.3.4}{7.1.3.4}) e da
+desigualdade $\dim(Y'_i)\leqslant\dim(Y')$, deduz-se
+\begin{equation}
+\dim(X)\leqslant\dim(Y)+\operatorname{codim}(Y,X)
+\tag{7.1.3.6}
+\label{IV.2.eq.7.1.3.6-fr}
+\end{equation}
+portanto os dois membros dessa desigualdade são iguais por (\textbf{0}, \EGALink{0.14.2.2.2}{14.2.2.2});
+além disso, essa igualdade implica
+\begin{equation}
+\dim(Y'_i)=\dim(Y')=\dim(Y)
+\tag{7.1.3.7}
+\label{IV.2.eq.7.1.3.7-fr}
+\end{equation}
+para todo $i$, o que prova a segunda afirmação de (ii).
+
+Demonstremos agora a primeira afirmação de (ii). Sejam $\mathfrak p_j$
+($1\leqslant j\leqslant n$) os ideais primos de $A$ minimais entre aqueles
+que contêm $\mathfrak a$, e sejam $\mathfrak p'_{jh}$ os ideais
+primos de $A'$ minimais entre aqueles que contêm $\mathfrak p_jA'$
+($1\leqslant h\leqslant m_j$); sabe-se então (\EGALink{IV.2.3.4}{2.3.4}) que os
+$\mathfrak p'_{jh}$ ($1\leqslant j\leqslant n$, $1\leqslant h\leqslant
+m_j$ para todo $j$) são também os ideais primos de $A'$ minimais entre
+aqueles que contêm $\mathfrak aA'$. Pelo que se viu acima, para
+todo $j$, as dimensões dos anéis $A'/\mathfrak p'_{jh}$
+($1\leqslant h\leqslant m_j$) são todas iguais e são, portanto, iguais a
+$\dim(A'/\mathfrak p_jA')$, ela própria igual a $\dim(A/\mathfrak p_j)$ por
+(\EGALink{IV.7.1.3.2}{7.1.3.2}). Dizer que $A'/\mathfrak aA'$ é equidimensional significa, portanto,
+que as dimensões dos $A/\mathfrak p_j$ são todas iguais, isto é,
+que $A/\mathfrak a$ é equidimensional.
+
+Provemos finalmente (i). Seja $\mathfrak r'$ um ideal primo de $A'$ minimal
+entre aqueles que contêm $\mathfrak mA'$, e seja $A''=A'_{\mathfrak r'}$;
+como $A''$ é um $A'$-módulo plano, é também um $A$-módulo plano; além
+disso, $A''$ é equidimensional e catenário (\textbf{0}, \EGALink{0.16.1.4}{16.1.4}), e
+$\mathfrak mA''$ é um ideal de definição de $A''$. Pode-se, portanto,
+limitar ao caso em que $\mathfrak mA'$ é um ideal de definição de $A'$. Se
+então $\mathfrak p$ e $\mathfrak q\subset\mathfrak p$ são dois ideais
+primos de $A$, pode-se aplicar (ii) a $A/\mathfrak q$ e a
+$A'/\mathfrak qA'$, que é equidimensional e plano sobre
+$A/\mathfrak q$; se $Z=\operatorname{Spec}(A/\mathfrak q)$ e
+$Y=\operatorname{Spec}(A/\mathfrak p)$, tem-se, portanto,
+$\dim(Z)=\dim(Y)+\operatorname{codim}(Y,Z)$; além disso, pode-se aplicar
+(\EGALink{IV.7.1.3.6}{7.1.3.6}), que mostra que
+$\operatorname{codim}(Y,X)=\dim X\setmin\dim Y$; como $X$ é
+equicodimensional, essas relações mostram que é biequidimensional em
+virtude de (\textbf{0}, \EGALink{0.14.3.3}{14.3.3}).
+\end{proof}
+
+\begin{corollary}[7.1.4]
+\label{IV.2.s7.1.4-fr}
+Seja $A$ um anel local noetheriano formalmente equidimensional. Então:
+\begin{enumerate}
+\item[\textup{(i)}] $A$ é equidimensional e catenário \textup{(em outras palavras,}
+biequidimensional\textup{)}.
+\item[\textup{(ii)}] Seja $\mathfrak a$ um ideal de $A$; para que $A/\mathfrak a$ seja
+equidimensional, é necessário e suficiente que $A/\mathfrak a$ seja formalmente
+equidimensional. Em particular, para todo ideal primo $\mathfrak p$ de
+$A$, $A/\mathfrak p$ é formalmente equidimensional.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Se $\mathfrak m$ é o ideal maximal de $A$, $\mathfrak m\widehat A$ é
+ideal de definição de $\widehat A$. Por hipótese, $\widehat A$ é
+equidimensional, e sabe-se por outro lado que é catenário (\EGALink{IV.5.6.4}{5.6.4}); basta
+então aplicar (\EGALink{IV.7.1.3}{7.1.3}) a $A'=\widehat A$.
+\end{proof}
+
+\begin{corollary}[7.1.5]
+\label{IV.2.s7.1.5-fr}
+Seja $A$ um anel local noetheriano tal que exista um $A$-módulo de tipo
+finito $M$ que seja um $A$-módulo de Cohen-Macaulay e para o qual
+$\operatorname{Supp}(M)=\operatorname{Spec}(A)$ \textup{(o que ocorrerá, por
+exemplo, se $A$ for um anel de Cohen-Macaulay)}. Então $A$ é formalmente
+equidimensional, logo \textup{(\EGALink{IV.7.1.4}{7.1.4})}, para que um anel quociente $B$ de $A$ seja
+formalmente equidimensional, é necessário e suficiente que seja
+equidimensional.
+\end{corollary}
+
+\begin{proof}
+\oldpage[IV-2]{185}
+Com efeito, $\widehat M=M\otimes_A\widehat A$ é um $\widehat A$-módulo de
+Cohen-Macaulay (\textbf{0}, \EGALink{0.16.5.2}{16.5.2}), de suporte igual a
+$\operatorname{Spec}(\widehat A)$; por conseguinte (\textbf{0}, \EGALink{0.16.5.4}{16.5.4}), $\widehat A$ é
+equidimensional.
+\end{proof}
+
+\begin{remark}[7.1.6]
+\label{IV.2.s7.1.6-fr}
+Viu-se (\EGALink{IV.6.3.8}{6.3.8}) que, sob as hipóteses de (\EGALink{IV.7.1.5}{7.1.5}), para todo anel quociente
+$B$ de $A$, as fibras do morfismo canônico
+$\operatorname{Spec}(\widehat B)\to\operatorname{Spec}(B)$ são esquemas
+de Cohen-Macaulay; por conseguinte ((\EGALink{IV.6.4.3}{6.4.3}) e (\EGALink{IV.5.7.5}{5.7.5})), \emph{para que $B$ não tenha
+ideais primos associados imersos, é necessário e suficiente que o mesmo ocorra
+com $\widehat B$}.
+\end{remark}
+
+\begin{lemma}[7.1.7]
+\label{IV.2.s7.1.7-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak p_i$
+($1\leqslant i\leqslant r$) seus ideais primos minimais. Suponhamos que
+cada um dos anéis $A/\mathfrak p_i$ seja formalmente equidimensional.
+Então, para todo ideal primo $\mathfrak q$ de $A$ e todo $i$ tal que
+$\mathfrak p_i\subset\mathfrak q$, o anel
+$A_{\mathfrak q}/\mathfrak p_iA_{\mathfrak q}$ é formalmente
+equidimensional.
+\end{lemma}
+
+\begin{proof}
+Como $A_{\mathfrak q}/\mathfrak p_iA_{\mathfrak q}$ é o anel local de
+$A/\mathfrak p_i$ no ideal primo $\mathfrak q/\mathfrak p_i$, pode-se
+limitar ao caso em que $A$ é íntegro e formalmente equidimensional. Ponhamos
+$A'=\widehat A$, e seja $\mathfrak q'$ um dos ideais primos de $A'$
+minimais entre aqueles que contêm $\mathfrak qA'$; se se põe
+$B=A_{\mathfrak q}$, $B'=A'_{\mathfrak q'}$ é um $B$-módulo plano
+(\textbf{0}$_{\mathrm I}$, \EGALink{0.6.3.2}{6.3.2}). Ponhamos $C=\widehat B$, $C'=\widehat{B}'$; como
+$B'$ é um $B$-módulo plano, sabe-se que $C'$ é um $C$-módulo plano
+(Bourbaki, \emph{Alg. comm.}, cap. III, § 5, n\textsuperscript{o} 4,
+prop. 4). Como $A'$ é catenário (\EGALink{IV.5.6.4}{5.6.4}) e equidimensional por
+hipótese, o mesmo ocorre com $B'=A'_{\mathfrak q'}$ (\textbf{0}, \EGALink{0.16.1.4}{16.1.4}); além
+disso, como $A'$ é isomorfo a um quociente de anel regular em virtude do
+teorema de Cohen (\textbf{0}, \EGALink{0.19.8.8}{19.8.8}), o mesmo ocorre com $B'$ (\textbf{0}, \EGALink{0.17.3.9}{17.3.9});
+conclui-se, portanto, de (\EGALink{IV.7.1.5}{7.1.5}) que $C'$ é equidimensional. Por outro lado, $C'$ é
+catenário (\EGALink{IV.5.6.4}{5.6.4}), logo $C$ é equidimensional em virtude de (\EGALink{IV.7.1.3}{7.1.3}, (i)).
+\end{proof}
+
+\begin{theorem}[7.1.8]
+\label{IV.2.s7.1.8-fr}
+Seja $A$ um anel local noetheriano. As condições seguintes são
+equivalentes:
+\begin{enumerate}
+\item[\textup{a)}] Todo anel quociente íntegro de $A$ é formalmente equidimensional.
+\item[\textup{b)}] Os anéis quocientes de $A$ por seus ideais primos minimais são
+formalmente equidimensionais.
+\item[\textup{c)}] Todo anel local $B$ que é uma $A$-álgebra essencialmente de tipo
+finito \textup{(\EGALink{IV.1.3.8}{1.3.8})} e que é equidimensional é formalmente
+equidimensional.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+É trivial que \emph{c)} implica \emph{a)} e que \emph{a)} implica \emph{b)}. Por outro lado,
+como todo ideal primo de $A$ contém um ideal primo minimal de $A$,
+\emph{b)} implica \emph{a)} em virtude de (\EGALink{IV.7.1.4}{7.1.4}, (ii)). Resta ver que \emph{a)} implica
+\emph{c)}.
+
+Basta provar que os quocientes de $B$ por seus ideais primos
+minimais são formalmente equidimensionais (\EGALink{IV.7.1.2}{7.1.2}); como todo anel
+quociente de $B$ ainda é uma $A$-álgebra essencialmente de tipo finito
+(\EGALink{IV.1.3.9}{1.3.9}), pode-se em primeiro lugar supor $B$ \emph{íntegro}. Se
+$\mathfrak q$ é
+a imagem inversa em $A$ do ideal maximal de $B$, sabe-se que $B$ é
+também uma $A_{\mathfrak q}$-álgebra essencialmente de tipo finito (\EGALink{IV.1.3.10}{1.3.10}),
+e resulta de \emph{a)} e de (\EGALink{IV.7.1.7}{7.1.7}) que todo anel quociente íntegro de
+$A_{\mathfrak q}$ é formalmente equidimensional; pode-se, portanto, supor
+que o homomorfismo $A\to B$ é um homomorfismo \emph{local}. O núcleo
+$\mathfrak r$ desse homomorfismo é então um ideal primo de $A$, e em
+virtude de \emph{a)}, todo anel quociente íntegro de $A/\mathfrak r$ é
+formalmente equidimensional; como $B$ é uma
+$(A/\mathfrak r)$-álgebra essencialmente de tipo finito, vê-se que se pode
+também supor
+\oldpage[IV-2]{186}
+que $A$ é \emph{íntegro} e é um subanel de $B$. Sabe-se (\EGALink{IV.1.3.11}{1.3.11})
+que $B$
+é quociente de um anel local da forma $C_{\mathfrak p}$, em que
+$C=A[T_1,\ldots,T_n]$ é uma álgebra de polinômios e $\mathfrak p$ um
+ideal primo de $C$ acima do ideal maximal $\mathfrak m$ de $A$. Em
+virtude de (\EGALink{IV.7.1.7}{7.1.7}), basta provar que $C_{\mathfrak p}$ é
+formalmente equidimensional, em outras palavras, pode-se limitar ao caso em que
+$B=C_{\mathfrak p}$.
+
+Ponhamos $A'=\widehat A$, e
+$C'=A'[T_1,\ldots,T_n]=C\otimes_AA'$; há um único ideal primo
+$\mathfrak p'$ de $C'$ acima de $\mathfrak p$, portanto acima do
+ideal maximal $\mathfrak mA'$ de $A'$; ponhamos $B'=C'_{\mathfrak p'}$;
+o homomorfismo $B\to B'$ é local e faz de $B'$ um $B$-módulo plano.
+Sabe-se então que $\widehat{B}'$ é um $\widehat B$-módulo plano (Bourbaki,
+\emph{Alg. comm.}, cap. III, § 5, n\textsuperscript{o} 4, prop. 4); como
+$\widehat{B}'$ é catenário (\EGALink{IV.5.6.4}{5.6.4}), bastará provar que
+$\widehat{B}'$ é \emph{equidimensional} para deduzir que $\widehat B$ também o é
+(\EGALink{IV.7.1.3}{7.1.3}, (i)), o que concluirá a demonstração.
+
+Ora, $A'$ é quociente de um anel regular pelo teorema de Cohen (\textbf{0},
+\EGALink{0.19.8.8}{19.8.8}), logo o mesmo ocorre com $B'$ (\textbf{0}, \EGALink{0.17.3.9}{17.3.9}); em virtude de (\EGALink{IV.7.1.5}{7.1.5}),
+para mostrar que $B'$ é formalmente equidimensional, basta
+provar que $B'$ é \emph{equidimensional}; e, para isso, basta mostrar
+que $C'$ é equidimensional, pois $C'$ é quociente de anel regular,
+logo catenário (\EGALink{IV.5.6.4}{5.6.4}). Ora, os ideais primos minimais de $C'$ são os
+ideais $\mathfrak q'C'$, em que $\mathfrak q'$ percorre os ideais primos
+minimais de $A'$ (\EGALink{IV.5.5.3}{5.5.3}), e tem-se
+$C'/\mathfrak q'C'=(A'/\mathfrak q')[T_1,\ldots,T_n]$. Como $A'$ é
+equidimensional por hipótese (pois $A$ é íntegro), o mesmo ocorre, portanto,
+com $C'$ por (\EGALink{IV.5.5.4}{5.5.4}). C.Q.D.
+\end{proof}
+
+\begin{definition}[7.1.9]
+\label{IV.2.s7.1.9-fr}
+Quando as condições equivalentes de \textup{(\EGALink{IV.7.1.8}{7.1.8})} são verificadas, diz-se que
+$A$ é um anel formalmente catenário.
+\end{definition}
+
+Para um anel local noetheriano, equivale, portanto, dizer que é
+formalmente equidimensional ou formalmente catenário e
+equidimensional, em virtude de (\EGALink{IV.7.1.2}{7.1.2}).
+
+\begin{proposition}[7.1.10]
+\label{IV.2.s7.1.10-fr}
+Todo anel local $A$ quociente de um anel local de Cohen-Macaulay é
+formalmente catenário.
+\end{proposition}
+
+\begin{proof}
+Isso resulta imediatamente de (\EGALink{IV.7.1.8}{7.1.8}) e de (\EGALink{IV.7.1.5}{7.1.5}) aplicado aos anéis
+quocientes íntegros de $A$.
+\end{proof}
+
+\begin{proposition}[7.1.11]
+\label{IV.2.s7.1.11-fr}
+\begin{enumerate}
+\item[\textup{(i)}] Um anel local noetheriano formalmente catenário é universalmente
+catenário.
+\item[\textup{(ii)}] Se $A$ é um anel local noetheriano formalmente catenário, todo
+anel local $B$ que é uma $A$-álgebra essencialmente de tipo finito é
+formalmente catenário.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A afirmação (ii) resulta imediatamente da condição \emph{c)} de (\EGALink{IV.7.1.8}{7.1.8}) e do fato
+de que, se um anel local $C$ é uma $B$-álgebra essencialmente de tipo
+finito, $C$ é também uma $A$-álgebra essencialmente de tipo finito (\EGALink{IV.1.3.9}{1.3.9}).
+Para provar (i), observemos primeiro que, em virtude da condição \emph{b)} de (\EGALink{IV.7.1.8}{7.1.8}),
+um anel local noetheriano formalmente catenário $A$ é catenário,
+pois os quocientes de $A$ por seus ideais primos minimais o são
+(\EGALink{IV.7.1.4}{7.1.4}). Se agora $E$ é uma $A$-álgebra de tipo finito, resulta do
+que precede e de (ii) que todo anel local de $E$ em um ideal primo
+é catenário, logo que $E$ é catenário. Portanto $A$ é universalmente
+catenário.
+\end{proof}
+
+\oldpage[IV-2]{187}
+
+\begin{remarks}[7.1.12]
+\label{IV.2.s7.1.12-fr}
+\begin{enumerate}
+\item[(i)] Ignora-se se, reciprocamente, um anel local noetheriano
+universalmente catenário é sempre formalmente catenário.
+\item[(ii)] Um anel local noetheriano $A$ \emph{de dimensão} 1 é necessariamente
+equidimensional, pois seu ideal maximal não pode ser minimal (uma vez que nesse
+caso $A$ seria de dimensão 0). Como $\dim(\widehat A)=1$, isso mostra que
+$A$ é até mesmo \emph{formalmente equidimensional}, e \emph{a fortiori}
+formalmente catenário (logo \emph{universalmente catenário}). Por outro lado,
+o anel local de dimensão 2 definido em (\EGALink{IV.5.6.11}{5.6.11}), que é catenário mas
+não universalmente catenário, é \emph{a fortiori} não formalmente
+catenário.
+\end{enumerate}
+\end{remarks}
+
+\begin{corollary}[7.1.13]
+\label{IV.2.s7.1.13-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano irredutível de dimensão \textup{1},
+$X$ um pré-esquema irredutível, $f:X\to Y$ um morfismo dominante de tipo
+finito, $\xi$, $\eta$ os pontos genéricos de $X$ e $Y$ respectivamente.
+Então, para todo $y\in f(X)$, as dimensões das componentes irredutíveis
+de $f^{-1}(y)$ são todas iguais a
+$\deg.\operatorname{tr}_{\mathbf{k}(\eta)}\boldsymbol{k}(\xi)$.
+\end{corollary}
+
+\begin{proof}
+Por hipótese, $f^{-1}(\eta)$ é irredutível de ponto genérico $\xi$ e
+de dimensão $\deg.\operatorname{tr}_{\mathbf{k}(\eta)}\boldsymbol{k}(\xi)$ (\EGALink{IV.5.2.1}{5.2.1}). Como $Y$
+é irredutível e de dimensão 1, tem-se $\dim(\mathscr O_y)=1$ para todo
+$y\neq\eta$, e $\mathscr O_y$ é universalmente catenário em virtude de
+(\EGALink{IV.7.1.12}{7.1.12}, (ii)). Se $y\in f(X)$ e se $z$ é um ponto genérico de uma
+componente irredutível $Z$ de $f^{-1}(y)$, tem-se, portanto, por (\EGALink{IV.5.6.5}{5.6.5}),
+\[
+\dim(Z)=1+\dim(f^{-1}(\eta))\setmin\dim(\mathscr O_{X,z}).
+\]
+Mas tem-se $\dim(\mathscr O_{X,z})\leqslant\dim(\mathscr O_y)$ (\textbf{0},
+\EGALink{0.16.3.9}{16.3.9}), e, por outro lado, como $z$ não é o ponto genérico de $X$,
+$\dim(\mathscr O_{X,z})>0$; logo $\dim(\mathscr O_{X,z})=1$ e
+$\dim(Z)=\dim(f^{-1}(\eta))$.
+\end{proof}
+
+
+%
+%
+\subsection{Anéis estritamente formalmente catenários.}
+\label{subsection:IV.7.2-fr}
+
+\begin{env}[7.2.1]
+\label{IV.2.s7.2.1-fr}
+\emph{Notações.} --- Para um anel \emph{íntegro noetheriano} $A$, denotaremos por
+$A^{(1)}$ a interseção dos anéis locais $A_{\mathfrak p}$, em que
+$\mathfrak p$ percorre o conjunto dos ideais primos de $A$ \emph{de altura} 1
+(\EGALink{IV.5.10.17}{5.10.17}). Se $A$ é um anel \emph{local} noetheriano íntegro, denotaremos por
+$A^{(\omega)}$ a interseção dos $A_{\mathfrak p}$ em que, desta vez,
+$\mathfrak p$ percorre o conjunto de todos os ideais primos de $A$
+\emph{distintos do ideal maximal}.
+
+Diremos que um anel local noetheriano $A$ é \emph{estritamente
+equidimensional} se, para todo ideal primo
+$\mathfrak p\in\operatorname{Ass}(A)$, tem-se
+$\dim(A/\mathfrak p)=\dim(A)$; equivale dizer que $A$ é
+\emph{equidimensional} e \emph{sem ideais primos associados imersos}.
+\end{env}
+
+\begin{example}[7.2.1.1]
+\label{IV.2.s7.2.1.1-fr}
+Seja $A$ um anel local noetheriano \emph{de dimensão} 1. Então as
+condições seguintes são equivalentes:
+\begin{enumerate}
+\item[\emph{a)}] $A$ não tem ideais primos associados imersos.
+\item[\emph{a$'$)}] $\widehat A$ não tem ideais primos associados imersos.
+\item[\emph{b)}] $A$ é estritamente equidimensional.
+\item[\emph{b$'$)}] $\widehat A$ é estritamente equidimensional.
+\item[\emph{c)}] $A$ é um anel de Cohen-Macaulay.
+\end{enumerate}
+\end{example}
+
+Com efeito, \emph{a)} significa que o ideal maximal $\mathfrak m$ de $A$ não é
+associado a $A$, logo os ideais primos associados a $A$ são os ideais
+minimais de $A$, todos distintos de $\mathfrak m$, e
+\oldpage[IV-2]{188}
+para tal ideal $\mathfrak p$, tem-se necessariamente
+$\dim(A/\mathfrak p)=1$; logo \emph{a)} implica \emph{b)}. Inversamente, \emph{b)} implica que
+todo ideal primo $\mathfrak p\in\operatorname{Ass}(A)$ é distinto de
+$\mathfrak m$, portanto minimal, e por conseguinte \emph{b)} implica \emph{a)}. Já se sabe que
+\emph{a)} e \emph{c)} são equivalentes para um anel local de dimensão 1 (\EGALink{IV.5.7.8}{5.7.8}).
+Como equivale dizer que $A$ é um anel de Cohen-Macaulay ou
+que $\widehat A$ é um anel de Cohen-Macaulay (\textbf{0}, \EGALink{0.16.5.2}{16.5.2}), e que se
+tem $\dim(\widehat A)=1$, vê-se finalmente que \emph{a$'$)} e \emph{b$'$)} são equivalentes a
+\emph{c)}.
+
+\begin{proposition}[7.2.2]
+\label{IV.2.s7.2.2-fr}
+Seja $A$ um anel local noetheriano íntegro; ponhamos $A'=\widehat A$,
+$X=\operatorname{Spec}(A)$, $X'=\operatorname{Spec}(A')$ e designemos por
+$f:X'\to X$ o morfismo canônico. Sejam $a$ o ponto fechado de $X$,
+$j:X\setmin\{a\}\to X$ a injeção canônica. Sejam $\mathscr F$ um
+$\mathscr O_X$-Módulo coerente,
+$\mathscr F'=f^*(\mathscr F)=\mathscr F\otimes_{\mathscr O_X}\mathscr O_{X'}$;
+então as condições seguintes são equivalentes:
+\begin{enumerate}
+\item[\textup{a)}] O $\mathscr O_X$-Módulo
+$j_*(\mathscr F|X\setmin\{a\})$ é coerente.
+\item[\textup{b)}] Para todo $x'\in\operatorname{Ass}(\mathscr F')$, tem-se
+$\dim(\overline{\{x'\}})\geqslant2$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Seja, com efeito, $a'$ o ponto fechado de $X'$, que é o único ponto da
+fibra $f^{-1}(a)$, e seja $j':X'\setmin\{a'\}\to X'$ a injeção canônica.
+Como o morfismo $f$ é fielmente plano e quase-compacto, é
+equivalente dizer que $j_*(\mathscr F|X\setmin\{a\})$ é coerente ou que
+$j'_*(\mathscr F'|X'\setmin\{a'\})$ é coerente (\EGALink{IV.5.9.5}{5.9.5}). Por outro lado, como
+$A'$ é isomorfo ao quociente de um anel local regular pelo teorema de
+Cohen (\textbf{0}, \EGALink{0.19.8.8}{19.8.8}), resulta de (\EGALink{IV.5.11.4}{5.11.4}) que a condição \emph{b)} do enunciado
+equivale ao fato de que $j'_*(\mathscr F'|X'\setmin\{a'\})$ é coerente. Daí a
+proposição.
+
+Em vez de aplicar (\EGALink{IV.5.11.4}{5.11.4}) utilizando o teorema de Cohen, o que (por
+(\EGALink{IV.5.11.2}{5.11.2})) recorre implicitamente aos resultados cohomológicos do cap.
+III, pode-se também utilizar o fato de que $A'$ é universalmente catenário
+(\EGALink{IV.5.6.4}{5.6.4}) e universalmente japonês em virtude de (\EGALink{IV.7.6.5}{7.6.5}) (a demonstração
+desse último resultado não utiliza (\EGALink{IV.7.2.2}{7.2.2})).
+\end{proof}
+
+\begin{proposition}[7.2.3]
+\label{IV.2.s7.2.3-fr}
+Seja $A$ um anel local noetheriano íntegro. Sendo as notações as de
+\textup{(\EGALink{IV.7.2.2}{7.2.2})}, as condições seguintes são equivalentes:
+\begin{enumerate}
+\item[\textup{a)}] $A^{(1)}$ é uma $A$-álgebra finita.
+\item[\textup{b)}] Para toda parte fechada $T$ de $X$ de codimensão $\geqslant2$,
+se se designa por $i:X\setmin T\to X$ a injeção canônica,
+$i_*(\mathscr O_{X-T})$ é um $\mathscr O_X$-Módulo coerente.
+\item[\textup{c)}] Para todo $x'\in\operatorname{Ass}(\mathscr O_{X'})$ e toda
+parte fechada $T$ de $X$ de codimensão $\geqslant2$, tem-se
+$\operatorname{codim}(f^{-1}(T)\cap\overline{\{x'\}},
+\overline{\{x'\}})\geqslant2$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Ponhamos $Z=Z^{(2)}(X)$ (\EGALink{IV.5.10.13}{5.10.13}) e $Z'=f^{-1}(Z)$, que são partes
+estáveis por especialização; as condições \emph{a)} e \emph{b)} equivalem
+respectivamente às propriedades seguintes:
+$a_1)$ $\mathscr H^0_{X/Z}(\mathscr O_X)$ é coerente;
+$b_1)$ $\mathscr H^0_{X/T}(\mathscr O_X)$ é coerente para toda parte
+fechada $T$ de $X$ de codimensão $\geqslant2$.
+Levando em conta (\EGALink{IV.5.9.5}{5.9.5}), essas duas últimas propriedades equivalem
+respectivamente a:
+$a'_1)$ $\mathscr H^0_{X'/Z'}(\mathscr O_{X'})$ é coerente;
+$b'_1)$ pondo $T'=f^{-1}(T)$,
+$\mathscr H^0_{X'/T'}(\mathscr O_{X'})$ é coerente para toda parte
+fechada $T$ de $X$ de codimensão $\geqslant2$.
+Ora, todo ponto de $\operatorname{Ass}(\mathscr O_{X'})$ projeta-se em
+$X$ no ponto genérico de $X$, pois $f$ é um morfismo plano
+(\EGALink{IV.3.3.2}{3.3.2}); como, por definição, esse ponto não pertence a $Z$, vê-se que
+$\operatorname{Ass}(\mathscr O_{X'})$ não encontra $Z'$;
+a equivalência de $a'_1)$ e $b'_1)$ resulta, portanto, de (\EGALink{IV.5.11.5}{5.11.5}), pois $A'$
+é isomorfo a um quociente de anel regular em virtude do teorema de Cohen
+(\textbf{0}, \EGALink{0.19.8.8}{19.8.8}) (ou ainda
+\oldpage[IV-2]{189}
+porque $A'$ é universalmente japonês (\EGALink{IV.7.6.5}{7.6.5})). Por essa razão,
+as condições $b'_1)$ e \emph{c)} são também equivalentes em virtude de (\EGALink{IV.5.11.4}{5.11.4}).
+\end{proof}
+
+\begin{proposition}[7.2.4]
+\label{IV.2.s7.2.4-fr}
+Seja $A$ um anel local noetheriano e ponhamos
+$X=\operatorname{Spec}(A)$. As condições seguintes são equivalentes:
+\begin{enumerate}
+\item[\textup{a)}] Para todo anel quociente íntegro $B$ de $A$, o anel $B^{(1)}$
+é uma $B$-álgebra finita.
+\item[\textup{b)}] Para todo $\mathscr O_X$-Módulo coerente $\mathscr F$ e toda
+parte $Z$, estável por especialização, e tal que, para todo
+$x\in\operatorname{Ass}(\mathscr F)\cap(X\setmin Z)$, se tenha
+$\operatorname{codim}(\overline{\{x\}}\cap Z,\overline{\{x\}})\geqslant2$,
+o $\mathscr O_X$-Módulo $\mathscr H^0_{X/Z}(\mathscr F)$ é coerente.
+\item[\textup{c)}] Para toda parte fechada $T$ de $X$ e todo
+$\mathscr O_U$-Módulo coerente $\mathscr G$ (em que $U=X\setmin T$) tal que, para todo
+$x\in\operatorname{Ass}(\mathscr G)$, se tenha
+$\operatorname{codim}(\overline{\{x\}}\cap T,\overline{\{x\}})\geqslant2$,
+$i_*(\mathscr G)$ (em que $i:U\to X$ é a injeção canônica) é um
+$\mathscr O_X$-Módulo coerente.
+\item[\textup{d)}] Para todo anel quociente íntegro $B$ de $A$, e todo ideal
+$\mathfrak J$ de altura $\geqslant2$ em $B$, o anel
+$\displaystyle\bigcap_{\mathfrak p\not\supset\mathfrak J}B_{\mathfrak p}$
+é uma $B$-álgebra finita.
+\item[\textup{e)}] Para todo anel quociente íntegro $B$ de $A$ e todo anel local
+$C=B_{\mathfrak q}$ em um ideal primo $\mathfrak q$ de $B$, tal que
+$\dim(C)\geqslant2$, o anel $C^{(\omega)}$ é uma $C$-álgebra finita \textup{(ou,
+o que equivale,} se $Y=\operatorname{Spec}(C)$ e se $U$ é o
+complementar em $Y$ do ponto fechado de $C$ e $j:U\to Y$ a injeção
+canônica, $j_*(\mathscr O_U)$ é um $\mathscr O_Y$-Módulo coerente).
+\item[\textup{f)}] Para todo anel quociente íntegro $B$ de $A$, todo anel local
+$C=B_{\mathfrak q}$ em um ideal primo $\mathfrak q$ de $B$, tal que
+$\dim(C)\geqslant2$, e para todo ideal
+$\mathfrak r\in\operatorname{Ass}(\widehat C)$, tem-se
+$\dim(\widehat C/\mathfrak r)\geqslant2$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Já se sabe (\EGALink{IV.5.11.6}{5.11.6}) que \emph{a)} e \emph{b)} são equivalentes, assim como \emph{c)} e \emph{d)},
+e que \emph{a)} implica \emph{d)}. A equivalência de \emph{a)} e \emph{d)} no caso atual resulta
+de (\EGALink{IV.7.2.3}{7.2.3}) aplicado a um anel quociente íntegro $B$ de $A$, sendo a condição
+\emph{d)} uma formulação equivalente da condição (\EGALink{IV.7.2.3}{7.2.3}, \emph{b)}) em virtude
+de (\EGALink{IV.5.9.3.1}{5.9.3.1}). A equivalência de \emph{e)} e \emph{f)} é uma consequência de (\EGALink{IV.7.2.2}{7.2.2})
+aplicado ao próprio $\mathscr O_Y$-Módulo coerente $\mathscr O_Y$. Já se
+observou (\EGALink{IV.5.11.7}{5.11.7}, (ii)) que, se $A$ verifica \emph{a)}, o mesmo ocorre com
+toda $A$-álgebra finita e todo anel de frações de $A$. A condição
+\emph{a)} para $A$ implica, portanto (com as notações de \emph{e)}), que o anel $C$
+verifica \emph{a)}, logo também \emph{c)}; mas, como $C$ é íntegro e $\dim(C)\geqslant
+2$, pode-se aplicar a $C$ a condição \emph{c)} tomando para $T$ o ponto
+fechado de $Y=\operatorname{Spec}(C)$; isso prova que \emph{a)} implica \emph{e)}. Resta
+provar que \emph{e)} implica \emph{a)}; pode-se evidentemente limitar ao caso em que $A$
+é íntegro e $B=A$, e trata-se então de mostrar que a condição \emph{e)}
+implica a condição (\EGALink{IV.7.2.3}{7.2.3}, \emph{c)}). Com as notações de (\EGALink{IV.7.2.3}{7.2.3}, \emph{c)}),
+consideremos, portanto, um ponto
+$y'\in f^{-1}(T)\cap\overline{\{x'\}}$, e ponhamos $y=f(y')$ e
+$C=\mathscr O_{X,y}$; como $y\in T$, tem-se por hipótese
+$\dim(C)\geqslant2$, e por conseguinte (com as notações de \emph{e)}),
+$j_*(\mathscr O_U)$ é um $\mathscr O_Y$-Módulo coerente. Ora, ponhamos
+$Y'=X'\times_XY$; sendo plano o morfismo $f:X'\to X$, o mesmo ocorre com
+$g=f_{(Y)}:Y'\to Y$. Aliás, o espaço subjacente a $Y'$ identifica-se com
+$f^{-1}(Y)$ (\textbf{I}, \EGALink{I.3.6.5}{3.6.5}), e como $A$ é íntegro e $f$ plano,
+$\operatorname{Ass}(\mathscr O_{X'})$ está contido na fibra do ponto
+genérico de $X$ (\EGALink{IV.3.3.2}{3.3.2}); estando este último contido em $Y$, tem-se
+$x'\in Y'$. Seja $U'=g^{-1}(U)$, e seja $j'$ a injeção canônica
+$U'\to Y'$; como $j_*(\mathscr O_U)$ é um $\mathscr O_Y$-Módulo
+coerente e $g$ é plano, resulta de (\EGALink{IV.5.9.4}{5.9.4}) que
+$j'_*(\mathscr O_{U'})$ é um $\mathscr O_{Y'}$-Módulo coerente. Ora, tem-se
+$x'\in\operatorname{Ass}(\mathscr O_{U'})$, logo se conclui de (\EGALink{IV.5.10.10}{5.10.10})
+que se tem, em $Y'$,
+\oldpage[IV-2]{190}
+$\operatorname{codim}(\overline{\{y'\}}\cap\overline{\{x'\}},
+\overline{\{x'\}})\geqslant2$.
+Como $y'$ é arbitrário em
+$f^{-1}(T)\cap\overline{\{x'\}}$, tem-se de fato
+$\operatorname{codim}(f^{-1}(T)\cap\overline{\{x'\}},
+\overline{\{x'\}})\geqslant2$ em $X'$. C.Q.D.
+\end{proof}
+
+\begin{theorem}[7.2.5]
+\label{IV.2.s7.2.5-fr}
+Seja $A$ um anel local noetheriano. As condições seguintes são
+equivalentes:
+\begin{enumerate}
+\item[\textup{a)}] Para todo anel quociente íntegro $B$ de $A$, o completamento
+$\widehat B$ é estritamente equidimensional \textup{(\EGALink{IV.7.2.1}{7.2.1})}.
+\item[\textup{b)}] $A$ é formalmente catenário \textup{(\EGALink{IV.7.1.9}{7.1.9})} e as fibras do morfismo
+canônico $\operatorname{Spec}(\widehat A)\to\operatorname{Spec}(A)$
+verificam $(\mathrm S_1)$ \textup{(em outras palavras,} não têm ciclo primo associado
+imerso\textup{)}.
+\item[\textup{c)}] $A$ é universalmente catenário \textup{(\EGALink{IV.5.6.2}{5.6.2})} e, para todo anel
+quociente íntegro $B$ de $A$, o anel $B^{(1)}$ é uma $B$-álgebra finita
+\textup{(cf. (\EGALink{IV.7.2.4}{7.2.4}))}.
+\item[\textup{d)}] $A$ é universalmente catenário e, para todo anel quociente
+íntegro $B$ de $A$ e todo anel local $C=B_{\mathfrak q}$ em um ideal
+primo $\mathfrak q$ de $B$, tal que $\dim(C)\geqslant2$, o anel
+$C^{(\omega)}$ é uma $C$-álgebra finita.
+\item[\textup{e)}] $A$ é universalmente catenário e, para todo anel quociente
+íntegro $B$ de $A$ e todo anel local $C=B_{\mathfrak q}$ em um ideal
+primo $\mathfrak q$ de $B$, tal que $\dim(C)\geqslant2$, o anel completado
+$\widehat C$ é tal que $\operatorname{Spec}(\widehat C)$ não tem
+ciclo primo associado de dimensão 1.
+\end{enumerate}
+
+Além disso, quando essas condições são satisfeitas, então, para todo anel
+quociente $B$ de $A$ que é estritamente equidimensional, o completamento
+$\widehat B$ é estritamente equidimensional.
+\end{theorem}
+
+\begin{proof}
+A equivalência de \emph{c)}, \emph{d)} e \emph{e)} foi demonstrada em (\EGALink{IV.7.2.4}{7.2.4}). Para mostrar
+que \emph{a)} e \emph{b)} são equivalentes, recordemos (\EGALink{IV.7.1.9}{7.1.9}) que dizer que $A$ é
+formalmente catenário significa que, para todo anel quociente íntegro $B$
+de $A$, $\widehat B$ é equidimensional. Por outro lado, toda fibra do
+morfismo $\operatorname{Spec}(\widehat A)\to\operatorname{Spec}(A)$ em um
+ponto $x\in\operatorname{Spec}(A)$ é a fibra do morfismo
+$\operatorname{Spec}(\widehat B)\to\operatorname{Spec}(B)$ no ponto
+genérico $x$ de $\operatorname{Spec}(B)$, em que
+$B=A/\mathfrak j_x$; dizer que essa fibra não tem ciclo primo associado
+imerso equivale a dizer que $\widehat B$ não tem ideais primos associados
+imersos, em virtude de (\EGALink{IV.3.3.3}{3.3.3}); isso prova a equivalência de \emph{a)} e \emph{b)}. O
+mesmo raciocínio mostra que, se \emph{a)} é verificada, então, para todo anel
+quociente $B$ de $A$ que não tem ideais primos associados imersos, o
+completamento $\widehat B$ também não tem ideais primos associados imersos;
+por outro lado, a hipótese de que $A$ é formalmente catenário implica que,
+se $B$ é equidimensional, o mesmo ocorre com $\widehat B$ (\EGALink{IV.7.1.8}{7.1.8});
+isso estabelece a última afirmação do teorema.
+
+Mostremos agora que \emph{a)} implica \emph{c)}. A condição \emph{a)} implica que $A$
+é universalmente catenário (\EGALink{IV.7.1.11}{7.1.11}); mostremos, por outro lado, que, para todo
+anel quociente íntegro $B$ de $A$, $B^{(1)}$ é então uma $B$-álgebra
+finita. Levando em conta (\EGALink{IV.7.2.3}{7.2.3}) aplicado a $B$, trata-se de mostrar que, se
+$X=\operatorname{Spec}(B)$, se $T$ é uma parte fechada de $X$, de
+codimensão $\geqslant2$, $X'=\operatorname{Spec}(\widehat B)$, e
+$g:X'\to X$ o morfismo canônico, então se tem, para todo
+$x'\in\operatorname{Ass}(\mathscr O_{X'})$,
+$\operatorname{codim}(g^{-1}(T)\cap\overline{\{x'\}},
+\overline{\{x'\}})\geqslant2$.
+Mas, por hipótese, $X'$ não tem ciclo primo associado imerso, logo
+$\inf(\operatorname{codim}(g^{-1}(T)\cap\overline{\{x'\}},
+\overline{\{x'\}}))$, quando $x'$ percorre
+$\operatorname{Ass}(\mathscr O_{X'})$, não é outra coisa que
+$\operatorname{codim}(g^{-1}(T),X')$.
+Ora, como $g$ é um morfismo fielmente plano, tem-se (\EGALink{IV.6.1.4}{6.1.4})
+\[
+\operatorname{codim}(g^{-1}(T),X')=\operatorname{codim}(T,X)\geqslant2.
+\]
+
+\oldpage[IV-2]{191}
+
+Resta provar que \emph{c)} implica \emph{a)}. Raciocinemos por indução sobre
+$n=\dim(A)$, sendo o teorema trivial para $n=0$; pode-se, além disso,
+limitar ao caso em que $A=B$ é \emph{íntegro}. Procedamos em duas etapas, sendo $n$
+$\geqslant1$.
+
+\medskip\noindent
+I) \emph{Suponhamos primeiro que $A$ verifica $(\mathrm S_2)$.} --- Ponhamos
+$X=\operatorname{Spec}(A)$, $A'=\widehat A$,
+$X'=\operatorname{Spec}(A')$ e seja $u:X'\to X$ o morfismo canônico;
+trata-se de mostrar que, para todo elemento
+$x'\in\operatorname{Ass}(\mathscr O_{X'})$, tem-se
+$\dim(\overline{\{x'\}})=n$. Seja $f\neq0$ um elemento do ideal maximal
+de $A$, e ponhamos $C=A/fA$; sabe-se (\EGALink{IV.5.7.6}{5.7.6}) que $A/fA$ verifica
+$(\mathrm S_1)$; além disso, como os ideais primos de $A$ minimais entre
+aqueles que contêm $f$ são de altura 1 em virtude do Hauptidealsatz, e
+$C$ é catenário, $C=A/fA$ é \emph{estritamente equidimensional} e
+$\dim(C)=n\setmin 1$. Tem-se
+$\widehat C=C\otimes_AA'=A'/fA'$, e $f$ é $A'$-regular por planicidade
+(\textbf{0}$_{\mathrm I}$, \EGALink{0.6.3.4}{6.3.4}); se se põe
+$Y'=V(fA')=\operatorname{Spec}(\widehat C)$, então, para todo ponto maximal
+$y'$ de $Y'\cap\overline{\{x'\}}$, tem-se
+$y'\in\operatorname{Ass}(\mathscr O_{Y'})$ em virtude de (\EGALink{IV.3.4.3}{3.4.3}); por outro
+lado, tem-se $y'\neq x'$, pois $u(x')$ é o ponto genérico de $X$ (\EGALink{IV.3.3.2}{3.3.2})
+e tem-se $u(y')\in V(fA)$. Conclui-se (\EGALink{IV.5.1.8}{5.1.8}) que
+\begin{equation}
+\dim(\overline{\{y'\}})=\dim(\overline{\{x'\}})\setmin 1.
+\tag{7.2.5.1}
+\label{IV.2.eq.7.2.5.1-fr}
+\end{equation}
+
+Mas o anel quociente $C=A/fA$ verifica também a hipótese \emph{c)} do enunciado
+(\EGALink{IV.5.6.1}{5.6.1} e \EGALink{IV.5.11.7}{5.11.7}, (ii)); em virtude da hipótese de indução, tem-se
+$\dim(\overline{\{y'\}})=\dim(C)=n\setmin 1$; a conclusão
+$\dim(\overline{\{x'\}})=n$ resulta, portanto, nesse caso, de (\EGALink{IV.7.2.5.1}{7.2.5.1}).
+
+\medskip\noindent
+II) \emph{Caso geral.} --- Como, por hipótese, o anel $A^{(1)}$ é uma
+$A$-álgebra \emph{finita}, ele verifica $(\mathrm S_2)$ em virtude de (\EGALink{IV.5.10.17}{5.10.17}, (i));
+o mesmo ocorre com cada um de seus anéis locais
+$(A^{(1)})_{\mathfrak n}$ em um ideal maximal $\mathfrak n$ e, além disso,
+como $A$ é universalmente catenário, os anéis
+$(A^{(1)})_{\mathfrak n}$ (em número finito) são todos \emph{de dimensão}
+$n$ (\EGALink{IV.5.6.10}{5.6.10}); além disso, esses anéis verificam a hipótese \emph{c)} do enunciado
+(\EGALink{IV.5.6.1}{5.6.1} e \EGALink{IV.5.11.7}{5.11.7}, (ii)). Sabe-se que o completamento de $A^{(1)}$, igual a
+$\widehat A\otimes_AA^{(1)}$, é produto direto dos completamentos dos anéis
+locais $(A^{(1)})_{\mathfrak n}$. Ponhamos
+$X_1=\operatorname{Spec}(A^{(1)})$,
+$X'_1=\operatorname{Spec}((A^{(1)})^{\widehat{\,}})=X'\times_XX_1$; para todo
+$x'_1\in\operatorname{Ass}(\mathscr O_{X'_1})$, resulta do que
+precede e do caso I) que se tem $\dim(\overline{\{x'_1\}})=n$. Seja
+$u_1=u_{(X_1)}:X'_1\to X_1$ o morfismo canônico; como $A$ e $A^{(1)}$
+têm o mesmo corpo de frações, a imagem inversa do ponto genérico $x$ de
+$X$ pela projeção $X_1\to X$ reduz-se ao ponto genérico $x_1$ de
+$X_1$, a imagem inversa pela projeção $X'_1\to X'$ da fibra
+$u^{-1}(x)$ é a fibra $u_1^{-1}(x_1)$ e essa projeção induz um
+isomorfismo do pré-esquema $u_1^{-1}(x_1)$ sobre $u^{-1}(x)$. Assim, os
+pontos de $\operatorname{Ass}(\mathscr O_{X'})$ (resp.
+$\operatorname{Ass}(\mathscr O_{X'_1})$) são os pontos genéricos dos
+ciclos primos associados a $u^{-1}(x)$ (resp. $u_1^{-1}(x_1)$) (\EGALink{IV.3.3.1}{3.3.1}).
+Para todo $x'\in\operatorname{Ass}(\mathscr O_{X'})$, há, portanto, um
+$x'_1\in\operatorname{Ass}(\mathscr O_{X'_1})$ acima de $x'$, e, se
+$Z'$ (resp. $Z'_1$) é o subpré-esquema fechado reduzido de $X'$ (resp.
+$X'_1$) que tem $\overline{\{x'\}}$ (resp. $\overline{\{x'_1\}}$) por
+espaço subjacente, a projeção $Z'_1\to Z'$ é um morfismo finito e
+sobrejetivo; conclui-se (\EGALink{IV.5.4.2}{5.4.2}) que
+$\dim(\overline{\{x'\}})=\dim(\overline{\{x'_1\}})=n$. C.Q.D.
+\end{proof}
+
+\begin{definition}[7.2.6]
+\label{IV.2.s7.2.6-fr}
+Quando um anel local noetheriano $A$ verifica as condições equivalentes de
+\textup{(\EGALink{IV.7.2.5}{7.2.5})}, diz-se que é estritamente formalmente catenário.
+\end{definition}
+
+\oldpage[IV-2]{192}
+
+\begin{corollary}[7.2.7]
+\label{IV.2.s7.2.7-fr}
+Seja $A$ um anel local noetheriano tal que exista um $A$-módulo $M$ de
+tipo finito que seja um $A$-módulo de Cohen-Macaulay e para o qual
+$\operatorname{Supp}(M)=\operatorname{Spec}(A)$; então $A$ é estritamente
+formalmente catenário.
+\end{corollary}
+
+\begin{proof}
+Com efeito, $A$ é formalmente catenário (\EGALink{IV.7.1.5}{7.1.5} e \EGALink{IV.7.1.9}{7.1.9}), e, por outro lado,
+as fibras do morfismo canônico
+$\operatorname{Spec}(\widehat A)\to\operatorname{Spec}(A)$ são
+pré-esquemas de Cohen-Macaulay (\EGALink{IV.6.3.8}{6.3.8}), logo \emph{a fortiori} verificam
+$(\mathrm S_1)$.
+\end{proof}
+
+\begin{corollary}[7.2.8]
+\label{IV.2.s7.2.8-fr}
+Se $A$ é um anel local noetheriano estritamente formalmente catenário,
+todo anel local $B$ que é uma $A$-álgebra essencialmente de tipo finito
+é estritamente formalmente catenário.
+\end{corollary}
+
+\begin{proof}
+Com efeito, $B$ é formalmente catenário (\EGALink{IV.7.1.11}{7.1.11}) e resulta de
+(\EGALink{IV.7.4.4}{7.4.4})\footnote{O cor. (\EGALink{IV.7.2.8}{7.2.8}) não é utilizado para demonstrar (\EGALink{IV.7.4.4}{7.4.4}).}
+que as fibras de
+$\operatorname{Spec}(\widehat B)\to\operatorname{Spec}(B)$ verificam
+$(\mathrm S_1)$, de onde a conclusão.
+\end{proof}
+
+\begin{corollary}[7.2.9]
+\EGAReaderTarget{ega4.c04.cor.7-2-9}{IV.2.s7.2.9-fr}
+Todo anel local noetheriano de dimensão 1 é estritamente formalmente
+catenário.
+\end{corollary}
+
+\begin{proof}
+Com efeito, todo anel quociente \emph{íntegro} $B$ de tal anel $A$ é de
+dimensão 0 ou 1, logo seu completamento é estritamente equidimensional
+(\EGALink{IV.7.2.1.1}{7.2.1.1}).
+\end{proof}
+
+\begin{remarks}[7.2.10]
+\label{IV.2.s7.2.10-fr}
+\begin{enumerate}
+\item[(i)] Resulta de (\EGALink{IV.7.2.7}{7.2.7}) e (\EGALink{IV.7.2.8}{7.2.8}) que todo anel quociente de um
+anel local de Cohen-Macaulay é estritamente formalmente catenário.
+
+Um anel local noetheriano de dimensão 2 que verifica $(\mathrm S_2)$ é
+estritamente formalmente catenário, pois é um anel de
+Cohen-Macaulay. Recordemos, por outro lado, que há anéis locais
+noetherianos íntegros de dimensão 2 que não são universalmente
+catenários, nem \emph{a fortiori} estritamente formalmente catenários
+(\EGALink{IV.5.6.11}{5.6.11}).
+\item[(ii)] Ignora-se se um anel formalmente catenário (\EGALink{IV.7.1.9}{7.1.9}) é
+estritamente formalmente catenário; isso se deve a não se saber se,
+para um anel local noetheriano íntegro $B$, $\widehat B$ não tem ideais
+primos associados imersos (\EGALink{IV.6.4.3}{6.4.3}). Ignoramos igualmente se, nas
+condições equivalentes \emph{c)}, \emph{d)}, \emph{e)} de (\EGALink{IV.7.2.5}{7.2.5}), pode-se substituir
+a hipótese de que $A$ é universalmente catenário pela hipótese de que $A$
+é catenário; pode-se mostrar que assim ocorre quando $A$ é henseliano
+(\EGALink{IV.18.9.6}{18.9.6}).
+\end{enumerate}
+\end{remarks}
+
+
+%
+%
+\subsection{Fibras formais dos anéis locais noetherianos.}
+\label{subsection:IV.7.3-fr}
+
+\begin{env}[7.3.1]
+\label{IV.2.s7.3.1-fr}
+Vamos considerar neste número e nos dois seguintes propriedades
+$\boldsymbol P(Z,k)$ da forma seguinte:
+\begin{quote}
+« $Z$ é um pré-esquema localmente noetheriano sobre um corpo $k$,
+
+e, para todo $z\in Z$, tem-se $\boldsymbol Q(\mathscr O_z,k)$ »
+\end{quote}
+em que $\boldsymbol Q(A,k)$ é uma propriedade de um anel local noetheriano $A$
+que é uma $k$-álgebra; supõe-se que, se $k'$ é um corpo isomorfo a
+$k$, e se $A'$ é um anel local noetheriano que é uma $k'$-álgebra
+di-isomorfa a $A$, as propriedades $\boldsymbol Q(A,k)$ e
+$\boldsymbol Q(A',k')$ são equivalentes.
+\end{env}
+
+\oldpage[IV-2]{193}
+
+Se $X$, $Y$ são dois pré-esquemas localmente noetherianos, diremos que um
+morfismo $f:X\to Y$ é um \emph{$\boldsymbol P$-morfismo} se:
+\begin{enumerate}
+\item[1\textsuperscript{o}] $f$ é \emph{plano};
+\item[2\textsuperscript{o}] para todo $y\in Y$, a propriedade
+$\boldsymbol P(f^{-1}(y),\boldsymbol{k}(y))$ é verdadeira.
+\end{enumerate}
+
+\begin{lemma}[7.3.2]
+\label{IV.2.s7.3.2-fr}
+Sejam $X$, $Y$ dois pré-esquemas localmente noetherianos,
+$f:X\to Y$ um morfismo. As propriedades seguintes são equivalentes:
+\begin{enumerate}
+\item[\emph{a)}] $f$ é um $\boldsymbol P$-morfismo.
+\item[\emph{b)}] Para todo $x\in X$, se se põe $y=f(x)$, então $\mathscr O_x$ é
+um $\mathscr O_y$-módulo plano e a propriedade
+$\boldsymbol Q(\mathscr O_x\otimes_{\mathscr O_y}\boldsymbol{k}(y),\boldsymbol{k}(y))$ é verdadeira.
+\item[\emph{c)}] Para todo $x\in X$, se se põe $y=f(x)$, o morfismo
+$\operatorname{Spec}(\mathscr O_x)\to\operatorname{Spec}(\mathscr O_y)$
+correspondente ao homomorfismo $\mathscr O_y\to\mathscr O_x$ é um
+$\boldsymbol P$-morfismo.
+\item[\emph{c$'$)}] Para todo ponto fechado $x\in X$, o morfismo
+$\operatorname{Spec}(\mathscr O_x)\to\operatorname{Spec}(\mathscr O_y)$
+é um $\boldsymbol P$-morfismo.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+A equivalência de \emph{a)} e \emph{b)} resulta, com efeito, das definições; o mesmo
+ocorre com a equivalência de \emph{b)} e \emph{c)}, levando em conta (\textbf{I}, \EGALink{I.2.4.2}{2.4.2}); finalmente,
+a equivalência de \emph{b)} e \emph{c$'$)} resulta de que, para todo $x\in X$,
+$\overline{\{x\}}$ contém um ponto fechado (\EGALink{IV.5.1.11}{5.1.11}).
+\end{proof}
+
+\begin{corollary}[7.3.3]
+\label{IV.2.s7.3.3-fr}
+Sejam $A$, $B$ dois anéis noetherianos, $\varphi:A\to B$ um homomorfismo
+tal que o morfismo correspondente
+$\operatorname{Spec}(B)\to\operatorname{Spec}(A)$ seja um
+$\boldsymbol P$-morfismo. Então, para toda parte multiplicativa $S$ de
+$A$, o morfismo
+$\operatorname{Spec}(S^{-1}B)\to\operatorname{Spec}(S^{-1}A)$ é um
+$\boldsymbol P$-morfismo.
+\end{corollary}
+
+\begin{proof}
+Isso resulta imediatamente de (\EGALink{IV.7.3.2}{7.3.2}) e de (\textbf{I}, \EGALink{I.1.6.2}{1.6.2}).
+\end{proof}
+
+\begin{env}[7.3.4]
+\label{IV.2.s7.3.4-fr}
+Suporemos sempre no que segue que a propriedade
+$\boldsymbol Q$ é tal que as três condições seguintes sejam
+verificadas:
+\begin{enumerate}
+\item[$(\mathrm P_{\mathrm I})$] \emph{(transitividade).} --- Se
+$f:X\to Y$ é um morfismo regular (\EGALink{IV.6.8.1}{6.8.1}) e $g:Y\to Z$ um
+$\boldsymbol P$-morfismo, então $g\circ f$ é um
+$\boldsymbol P$-morfismo.
+\item[$(\mathrm P_{\mathrm{II}})$] \emph{(descida).} --- Se
+$f:X\to Y$ e $g:Y\to Z$ são morfismos de pré-esquemas localmente
+noetherianos tais que $f$ seja fielmente plano e $g\circ f$ seja um
+$\boldsymbol P$-morfismo, então $g$ é um $\boldsymbol P$-morfismo.
+\item[$(\mathrm P_{\mathrm{III}})$.] --- Para todo corpo $k$, a propriedade
+$\boldsymbol P(\operatorname{Spec}(k),k)$ é verdadeira.
+\end{enumerate}
+\end{env}
+
+\begin{remarks}[7.3.5]
+\label{IV.2.s7.3.5-fr}
+\begin{enumerate}
+\item[(i)] As condições $(\mathrm P_{\mathrm I})$ e
+$(\mathrm P_{\mathrm{III}})$ implicam que \emph{todo morfismo regular
+é um $\boldsymbol P$-morfismo}.
+\item[(ii)] Observemos que as hipóteses de $(\mathrm P_{\mathrm I})$
+(resp. $(\mathrm P_{\mathrm{II}})$) implicam que $h=g\circ f$ (resp.
+$g$) é plano (\EGALink{IV.2.2.13}{2.2.13}); as hipóteses de $(\mathrm P_{\mathrm I})$ ou de
+$(\mathrm P_{\mathrm{II}})$ implicam, por outro lado, que, para todo
+$z\in Z$, $f_z:h^{-1}(z)\to g^{-1}(z)$ é plano (\EGALink{IV.2.1.4}{2.1.4}); como, para todo
+$y\in g^{-1}(z)$, $f_z^{-1}(y)$ é isomorfo a $f^{-1}(y)$ (\textbf{I}, \EGALink{I.3.6.4}{3.6.4}),
+isso mostra que, para verificar as condições
+$(\mathrm P_{\mathrm I})$ e $(\mathrm P_{\mathrm{II}})$, basta fazê-lo
+somente quando $Z$ é o \emph{espectro de um corpo}.
+\item[(iii)] Em certos casos, a propriedade $\boldsymbol Q$ será tal que a
+condição seguinte seja verificada:
+\begin{enumerate}
+\item[$(\mathrm P'_{\mathrm I})$.] --- Se $f:X\to Y$ e $g:Y\to Z$ são
+dois $\boldsymbol P$-morfismos, então $g\circ f$ é um
+$\boldsymbol P$-morfismo.
+\end{enumerate}
+\end{enumerate}
+\end{remarks}
+
+\oldpage[IV-2]{194}
+
+\begin{env}[7.3.6]
+\label{IV.2.s7.3.6-fr}
+Diremos que a propriedade $\boldsymbol P$ é \emph{geométrica} se
+satisfaz (além de $(\mathrm P_{\mathrm I})$,
+$(\mathrm P_{\mathrm{II}})$ e $(\mathrm P_{\mathrm{III}})$) à
+condição:
+\begin{enumerate}
+\item[$(\mathrm P_{\mathrm{IV}})$] \emph{(extensão de tipo finito do corpo
+de base).} --- Se $\boldsymbol P(Z,k)$ é verdadeira, então, para toda
+extensão $k'$ de tipo finito de $k$,
+$\boldsymbol P(Z\otimes_k k',k')$ é verdadeira.
+\end{enumerate}
+\end{env}
+
+\begin{lemma}[7.3.7]
+\label{IV.2.s7.3.7-fr}
+Sejam $f:X\to Y$ um $\boldsymbol P$-morfismo de pré-esquemas localmente
+noetherianos, $g:Y'\to Y$ um morfismo localmente de tipo finito. Então, se
+$\boldsymbol P$ verifica a condição $(\mathrm P_{\mathrm{IV}})$, o
+morfismo $f'=f_{(Y')}:X\times_Y Y'\to Y'$ é um
+$\boldsymbol P$-morfismo.
+\end{lemma}
+
+\begin{proof}
+Com efeito, para todo $y'\in Y'$, se se põe $y=g(y')$, $\boldsymbol{k}(y')$ é uma
+extensão de tipo finito de $\boldsymbol{k}(y)$ (\textbf{I}, \EGALink{I.6.4.11}{6.4.11}) e
+$f'^{-1}(y')=f^{-1}(y)\otimes_{\mathbf{k}(y)}\boldsymbol{k}(y')$ (\textbf{I}, \EGALink{I.3.6.4}{3.6.4}); basta, portanto,
+aplicar $(\mathrm P_{\mathrm{IV}})$.
+\end{proof}
+
+\begin{examples}[7.3.8]
+\label{IV.2.s7.3.8-fr}
+As propriedades $\boldsymbol P(Z,k)$ seguintes
+verificam as condições $(\mathrm P_{\mathrm I})$,
+$(\mathrm P_{\mathrm{II}})$ e $(\mathrm P_{\mathrm{III}})$:
+\begin{enumerate}
+\item[(i)] (também denotada por $(\mathrm i_n)$) $Z$ é de coprofundidade
+$\leqslant n$.
+\item[(ii)] $Z$ é um pré-esquema de Cohen-Macaulay.
+\item[(iii)] (também denotada por $(\mathrm{iii}_n)$) $Z$ verifica $(\mathrm S_n)$.
+\item[(iv)] $Z$ é regular.
+\item[(v)] (também denotada por $(\mathrm v_n)$) $Z$ verifica $(\mathrm R_n)$.
+\item[(vi)] $Z$ é reduzido.
+\item[(vii)] $Z$ é normal.
+\end{enumerate}
+
+Para as propriedades (ii) a (vii), isso resulta de (\EGALink{IV.6.6.1}{6.6.1}), que, de fato,
+demonstra a condição mais forte $(\mathrm P'_{\mathrm I})$. Para (i), a
+propriedade $(\mathrm P_{\mathrm{II}})$ resulta de (\EGALink{IV.6.6.2}{6.6.2}); a propriedade
+$(\mathrm P_{\mathrm I})$ resulta, pelo mesmo raciocínio que em
+(\EGALink{IV.6.6.1}{6.6.1}, (i)), de (\EGALink{IV.6.3.2}{6.3.2}) e do fato de que um pré-esquema regular é de
+coprofundidade 0.
+
+Além disso, resulta de (\EGALink{IV.6.7.1}{6.7.1}) que as propriedades (i), (ii) e (iii) são
+\emph{geométricas}; em virtude de (\EGALink{IV.6.7.8}{6.7.8}), o mesmo ocorre com as seguintes:
+\begin{enumerate}
+\item[(iv$'$)] $Z$ é geometricamente regular.
+\item[(v$'$)] (também denotada por $(\mathrm v'_n)$) $Z$ possui a propriedade
+$(\mathrm R_n)$ geométrica.
+\item[(vi$'$)] $Z$ é geometricamente reduzido.
+\item[(vii$'$)] $Z$ é geometricamente normal.
+\end{enumerate}
+\end{examples}
+
+\begin{remarks}[7.3.9]
+\label{IV.2.s7.3.9-fr}
+\begin{enumerate}
+\item[(i)] Cada uma das propriedades (iv$'$), $(\mathrm v'_n)$, (vi$'$),
+(vii$'$) implica respectivamente a propriedade correspondente (iv),
+$(\mathrm v_n)$, (vi), (vii). A propriedade (iv) implica todas as
+propriedades de (i) a (vii), e a propriedade (iv$'$) implica todas as
+propriedades enumeradas em (\EGALink{IV.7.3.8}{7.3.8}). Recordemos também que $(\mathrm i_0)$ é
+equivalente a (ii); a conjunção de $(\mathrm{iii}_1)$ e de
+$(\mathrm v_0)$ (resp. de $(\mathrm{iii}_1)$ e de
+$(\mathrm v'_0)$) equivale a (vi) (resp. (vi$'$)) (\EGALink{IV.5.8.5}{5.8.5}); finalmente, a
+conjunção de $(\mathrm{iii}_2)$ e $(\mathrm v_1)$ (resp. de
+$(\mathrm{iii}_2)$ e $(\mathrm v'_1)$) equivale a (vii) (resp.
+(vii$'$)) (\EGALink{IV.5.8.6}{5.8.6}).
+\item[(ii)] Em todos os exemplos de (\EGALink{IV.7.3.8}{7.3.8}), a propriedade
+$\boldsymbol Q(\mathscr O_z,k)$ que serve para definir $\boldsymbol P$ é
+tal que, para toda \emph{generalização} $z'$ de $z$ em $Z$,
+$\boldsymbol Q(\mathscr O_z,k)$ \emph{implica}
+$\boldsymbol Q(\mathscr O_{z'},k)$: em virtude de (\EGALink{IV.2.3.4}{2.3.4}), basta
+verificá-lo para as propriedades (i) a (vii) (e mesmo (i) a (v) pela
+observação (\EGALink{IV.7.3.9}{7.3.9}, (i)): ora, isso está incluído na definição para (iii) e
+(v) (\EGALink{IV.5.7.2}{5.7.2} e \EGALink{IV.5.8.2}{5.8.2}), resulta de (6.3.9) para (i), e finalmente de
+(\textbf{0}, \EGALink{0.16.5.10}{16.5.10} e \EGALink{0.17.3.2}{17.3.2}) para (ii) e (iv).
+\end{enumerate}
+\end{remarks}
+
+\oldpage[IV-2]{195}
+
+\begin{env}[7.3.10]
+\label{IV.2.s7.3.10-fr}
+Diremos que uma propriedade $\boldsymbol P(Z,k)$ é do \emph{primeiro
+tipo} se a propriedade $\boldsymbol Q(A,k)$ que serve para definir
+$\boldsymbol P$ é uma propriedade $\boldsymbol R(A)$ \emph{que não faz
+intervir $k$} e é verdadeira quando $A$ é um \emph{corpo}; diremos
+que $\boldsymbol P(Z,k)$ é do \emph{segundo tipo} se a propriedade
+$\boldsymbol Q(A,k)$ é da forma
+\begin{quote}
+« Para toda extensão $k'$ de tipo finito de $k$ e todo ponto $z'$ de
+$\operatorname{Spec}(A\otimes_k k')$ acima do ponto fechado de
+$\operatorname{Spec}(A)$, tem-se $\boldsymbol R(\mathscr O_{z'})$ »
+\end{quote}
+supondo-se ainda que $\boldsymbol R(A)$ é verdadeira quando $A$ é um corpo.
+É claro que, nos exemplos de (\EGALink{IV.7.3.8}{7.3.8}), as propriedades (i) a (vii)
+são do primeiro tipo, as propriedades (iv$'$) a (vii$'$) do segundo tipo.
+
+Assim, se se retomam os raciocínios de (\EGALink{IV.6.6.1}{6.6.1}) e (\EGALink{IV.6.8.3}{6.8.3}),
+constata-se que, quando $\boldsymbol P$ é do primeiro ou do segundo tipo para
+uma propriedade $\boldsymbol R(A)$, \emph{as condições
+$(\mathrm P_{\mathrm I})$ e $(\mathrm P_{\mathrm{II}})$ são
+consequências das condições seguintes sobre $\boldsymbol R$}:
+
+$(\mathrm R_{\mathrm I})$ Sejam $X$, $Y$ dois pré-esquemas localmente
+noetherianos, $f:X\to Y$ um morfismo \emph{regular}; então, para todo
+$x\in X$, a propriedade $\boldsymbol R(\mathscr O_{f(x)})$ implica a
+propriedade $\boldsymbol R(\mathscr O_x)$.
+
+$(\mathrm R_{\mathrm{II}})$ Seja $\varphi:A\to B$ um homomorfismo local
+de anéis locais noetherianos que faz de $B$ um $A$-módulo \emph{plano};
+então $\boldsymbol R(B)$ implica $\boldsymbol R(A)$.
+
+Além disso, a propriedade $(\mathrm P_{\mathrm{III}})$ resulta de que
+$\boldsymbol R(k)$ é verdadeira por hipótese para todo corpo $k$; finalmente,
+quando $\boldsymbol P$ é do segundo tipo, a condição
+$(\mathrm P_{\mathrm{IV}})$ é consequência da definição de
+$\boldsymbol P$ e da transitividade das extensões de tipo finito.
+\end{env}
+
+\begin{remark}[7.3.11]
+\label{IV.2.s7.3.11-fr}
+Deixamos ao leitor o cuidado de formular a propriedade $\boldsymbol R$
+correspondente a cada um dos exemplos de (\EGALink{IV.7.3.8}{7.3.8}), e de verificar as
+condições $(\mathrm R_{\mathrm I})$ e $(\mathrm R_{\mathrm{II}})$ em
+cada um dos casos, com o auxílio dos resultados do \S\,6. De fato, salvo para
+o exemplo (i) de (\EGALink{IV.7.3.8}{7.3.8}), a propriedade $\boldsymbol R$ verifica nos
+outros casos a condição seguinte:
+\begin{enumerate}
+\item[$(\mathrm R'_{\mathrm I})$] Sejam $X$, $Y$ dois pré-esquemas
+localmente noetherianos, $f:X\to Y$ um $\boldsymbol P$-\emph{morfismo} (para a
+propriedade $\boldsymbol P$ do primeiro ou do segundo tipo definida por
+$\boldsymbol R$); então, para todo $x\in X$, a propriedade
+$\boldsymbol R(\mathscr O_{f(x)})$ implica a propriedade
+$\boldsymbol R(\mathscr O_x)$.
+\end{enumerate}
+
+Os raciocínios de (\EGALink{IV.6.6.1}{6.6.1}) e (\EGALink{IV.6.8.3}{6.8.3}) provam que, se
+$\boldsymbol R$ verifica as condições $(\mathrm R'_{\mathrm I})$ e
+$(\mathrm R_{\mathrm{II}})$, então $\boldsymbol P$ verifica as condições
+$(\mathrm P'_{\mathrm I})$ (\EGALink{IV.7.3.5}{7.3.5}, (iii)) e
+$(\mathrm P_{\mathrm{II}})$.
+\end{remark}
+
+\begin{proposition}[7.3.12]
+\label{IV.2.s7.3.12-fr}
+Seja $\boldsymbol P$ uma propriedade do primeiro ou do segundo tipo definida a
+partir de uma propriedade $\boldsymbol R$ que verifica as condições
+$(\mathrm R_{\mathrm I})$ e $(\mathrm R_{\mathrm{II}})$ \textup{(resp.}
+$(\mathrm R'_{\mathrm I})$ e $(\mathrm R_{\mathrm{II}})$). Se, para todo
+pré-esquema localmente noetheriano $X$, $U_{\mathbf{R}}(X)$ designa
+o conjunto dos $x\in X$ tais que $\boldsymbol R(\mathscr O_x)$ é verdadeira,
+então, para todo morfismo regular \textup{(resp.} todo
+$\boldsymbol P$-morfismo) $f:X\to Y$ de pré-esquemas localmente
+noetherianos, tem-se
+\begin{equation}
+U_{\mathbf{R}}(X)=f^{-1}(U_{\mathbf{R}}(Y)).
+\tag{7.3.12.1}
+\label{IV.2.eq.7.3.12.1-fr}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+É uma consequência imediata das definições.
+\end{proof}
+
+\begin{env}[7.3.13]
+\label{IV.2.s7.3.13-fr}
+Dado um anel semilocal noetheriano $A$, chamaremos
+\emph{fibras formais} de $A$ as fibras do morfismo canônico
+$f:\operatorname{Spec}(\widehat A)\to\operatorname{Spec}(A)$; para todo
+ideal primo $\mathfrak p$ de $A$, a fibra formal em $\mathfrak p$ é,
+portanto, o esquema
+$\operatorname{Spec}(\widehat A\otimes_A \boldsymbol{k}(\mathfrak p))$; como o
+completamento do anel semilocal $A/\mathfrak p$ é
+$\widehat A/\mathfrak p\widehat A=(A/\mathfrak p)\otimes_A\widehat A$, vê-se
+que a fibra formal de $A$ em $\mathfrak p$ é também \emph{a
+fibra formal de $A/\mathfrak p$ no ponto genérico \textup{(0)} de
+$\operatorname{Spec}(A/\mathfrak p)$}.
+\end{env}
+
+\oldpage[IV-2]{196}
+
+Sendo a propriedade $\boldsymbol P$ definida como em (\EGALink{IV.7.3.1}{7.3.1}), diremos
+que \emph{as fibras formais de $A$ têm a propriedade $\boldsymbol P$},
+ou que $A$ é um \emph{$\boldsymbol P$-anel}, se, para todo
+$x\in\operatorname{Spec}(A)$,
+$\boldsymbol P(f^{-1}(x),\boldsymbol{k}(x))$ é verdadeira. Como $f$ é \emph{plano},
+equivale dizer que $f$ é um $\boldsymbol P$-\emph{morfismo}.
+
+\begin{proposition}[7.3.14]
+\label{IV.2.s7.3.14-fr}
+Sejam $A$ um anel semilocal noetheriano,
+$\mathfrak m_i$ $(1\leqslant i\leqslant r)$ seus ideais maximais, e ponhamos
+$A_i=A_{\mathfrak m_i}$; para que $A$ seja um $\boldsymbol P$-anel, é
+necessário e suficiente que cada um dos $A_i$ o seja.
+\end{proposition}
+
+\begin{proof}
+Com efeito, $\widehat A$ é produto direto dos $\widehat A_i$, logo a
+fibra formal de $A$ em um ponto $x\in\operatorname{Spec}(A)$ é a
+\emph{soma} das fibras formais em $x$ daqueles $A_i$ tais que
+$x\in\operatorname{Spec}(A_i)$.
+\end{proof}
+
+\begin{proposition}[7.3.15]
+\label{IV.2.s7.3.15-fr}
+Seja $A$ um anel semilocal noetheriano.
+\begin{enumerate}
+\item[\textup{(i)}] Se $A$ é um $\boldsymbol P$-anel, todo anel quociente de $A$
+é um $\boldsymbol P$-anel.
+\item[\textup{(ii)}] Se, além disso, $\boldsymbol P$ satisfaz à condição
+$(\mathrm P_{\mathrm{IV}})$ \textup{(\EGALink{IV.7.3.6}{7.3.6})}, então toda $A$-álgebra finita é um
+$\boldsymbol P$-anel.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Para todo ideal $\mathfrak a$ de $A$,
+$\widehat A\otimes_A(A/\mathfrak a)$ é o completamento de
+$A/\mathfrak a$, e as fibras formais de $A/\mathfrak a$ são, portanto, as
+fibras formais de $A$ nos pontos de $V(\mathfrak a)$, de onde (i). Por outro
+lado, se $B$ é uma $A$-álgebra finita, portanto um anel semilocal, tem-se
+$\widehat B=B\otimes_A\widehat A$, e (ii) resulta, portanto, de (\EGALink{IV.7.3.7}{7.3.7}).
+\end{proof}
+
+\begin{proposition}[7.3.16]
+\label{IV.2.s7.3.16-fr}
+Supõe-se que a propriedade $\boldsymbol P$ é do primeiro \textup{(resp.} do
+segundo) tipo, definida a partir de uma propriedade $\boldsymbol R$ \textup{(\EGALink{IV.7.3.10}{7.3.10})}.
+Quando $\boldsymbol P$ é do segundo tipo, supõe-se, além disso, que a
+relação
+\begin{quote}
+« para toda extensão \textup{finita} $k'$ de $k$, e todo
+$z'\in Z\otimes_k k'$, $\boldsymbol R(\mathscr O_{z'})$ é verdadeira »
+\end{quote}
+implica $\boldsymbol P(Z,k)$ \textup{(o que se verifica para os exemplos
+(iv$'$) a (vii$'$) de (\EGALink{IV.7.3.8}{7.3.8}), em virtude de (\EGALink{IV.6.7.7}{6.7.7}) e (\EGALink{IV.4.6.1}{4.6.1}))}.
+
+Seja $A$ um anel semilocal noetheriano. Se a propriedade
+$\boldsymbol R$ verifica as condições $(\mathrm R_{\mathrm I})$ e
+$(\mathrm R_{\mathrm{II}})$, as propriedades seguintes são equivalentes:
+\begin{enumerate}
+\item[\emph{a)}] $A$ é um $\boldsymbol P$-anel.
+\item[\emph{b)}] Para todo anel quociente íntegro $B$ de $A$ \textup{(resp.} toda
+$A$-álgebra finita íntegra $B$) e todo ideal primo $\mathfrak q$ de
+$\widehat B$ cuja imagem inversa em $B$ é 0,
+$\boldsymbol R(\widehat B_{\mathfrak q})$ é verdadeira.
+\end{enumerate}
+
+Se, além disso, $\boldsymbol R$ satisfaz à condição
+$(\mathrm R'_{\mathrm I})$, as propriedades \textup{a)} e \textup{b)} são também
+equivalentes a:
+\begin{enumerate}
+\item[\emph{c)}] Para todo anel quociente $B$ de $A$ \textup{(resp.} toda $A$-álgebra finita
+$B$), se se põe $Y=\operatorname{Spec}(B)$,
+$Y'=\operatorname{Spec}(\widehat B)$, e se $g:Y'\to Y$ é o morfismo
+canônico, tem-se (com as notações de \textup{(\EGALink{IV.7.3.12}{7.3.12})})
+\begin{equation}
+U_{\mathbf{R}}(Y')=g^{-1}(U_{\mathbf{R}}(Y)).
+\tag{7.3.16.1}
+\label{IV.2.eq.7.3.16.1-fr}
+\end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A equivalência de \emph{a)} e \emph{b)} é imediata quando $\boldsymbol P$ é do
+primeiro tipo: com efeito, para todo ideal primo $\mathfrak p$ de $A$,
+viu-se que a fibra formal de $B=A/\mathfrak p$ no ponto genérico (0) de
+$\operatorname{Spec}(B)$ não é outra coisa que a fibra formal de $A$ no
+ponto $\mathfrak p\in\operatorname{Spec}(A)$ (\EGALink{IV.7.3.13}{7.3.13}).
+
+Quando $\boldsymbol P$ é do segundo tipo, a equivalência de \emph{a)} e \emph{b)}
+resulta do lema mais geral seguinte:
+\end{proof}
+
+\begin{lemma}[7.3.16.2]
+\label{IV.2.s7.3.16.2-fr}
+Sejam $A$, $A'$ dois anéis, $\varphi:A\to A'$ um homomorfismo,
+$f:\operatorname{Spec}(A')\to\operatorname{Spec}(A)$ o morfismo
+correspondente. Para que, para todo $x\in\operatorname{Spec}(A)$, toda
+\oldpage[IV-2]{197}
+extensão finita $k$ de $\boldsymbol{k}(x)$ e todo ponto $z$ de
+$f^{-1}(x)\otimes_{\mathbf{k}(x)}k=Z$, a propriedade
+$\boldsymbol R(\mathscr O_{Z,z})$ seja verdadeira, é necessário e suficiente que a
+condição seguinte seja satisfeita: para toda $A$-álgebra íntegra finita
+$B$, se
+$g:\operatorname{Spec}(A'\otimes_A B)\to\operatorname{Spec}(B)$ é o
+morfismo deduzido de $f$ por extensão a $B$ do anel de base, e se
+$T=g^{-1}(\xi)$ é a fibra do ponto genérico $\xi$ de
+$\operatorname{Spec}(B)$, então, para todo $t\in T$,
+$\boldsymbol R(\mathscr O_{T,t})$ é verdadeira.
+\end{lemma}
+
+\begin{proof}
+A condição é trivialmente necessária, pois, se $x$ é o ponto de
+$\operatorname{Spec}(A)$ acima do qual está $\xi$, $\boldsymbol{k}(\xi)$ é uma
+extensão finita de $\boldsymbol{k}(x)$. Inversamente, consideremos um ponto qualquer
+$x\in\operatorname{Spec}(A)$ e seja $k$ uma extensão finita de $\boldsymbol{k}(x)$.
+Se se põe $\mathfrak p=\mathfrak j_x$, $\boldsymbol{k}(x)$ é o corpo de
+frações de $A/\mathfrak p$, e há uma base de $k$ sobre $\boldsymbol{k}(x)$ formada
+de elementos inteiros sobre $A/\mathfrak p$; se $B$ é o subanel de $k$
+gerado por esses elementos, $B$ é uma $A$-álgebra íntegra finita e $k$
+é o corpo $\boldsymbol{k}(\xi)$ no ponto genérico $\xi$ de
+$\operatorname{Spec}(B)$; como $x$ é a imagem de $\xi$ em
+$\operatorname{Spec}(A)$, a fibra $g^{-1}(\xi)$ não é outra coisa que
+$f^{-1}(x)\otimes_{\mathbf{k}(x)}k$, o que conclui a demonstração do lema.
+\end{proof}
+
+\begin{proof}
+O fato de que \emph{a)} implica \emph{c)} é uma consequência imediata de (\EGALink{IV.7.3.15}{7.3.15}) e
+(\EGALink{IV.7.3.12}{7.3.12}). Por outro lado, se se especializa \emph{c)} ao caso em que $B$ é íntegro, e
+se $y$ designa o ponto genérico de $Y=\operatorname{Spec}(B)$, tem-se
+$\mathscr O_{Y,y}=\boldsymbol{k}(y)$, logo $y\in U_{\mathbf{R}}(Y)$, pois
+$\boldsymbol R(k)$ é verdadeira para todo corpo $k$; exprimindo que todo
+ponto $y'\in g^{-1}(y)$ pertence a $U_{\mathbf{R}}(Y')$, obtém-se
+o enunciado \emph{b)}, logo \emph{c)} implica \emph{b)}. C.Q.D.
+\end{proof}
+
+\begin{proposition}[7.3.17]
+\label{IV.2.s7.3.17-fr}
+Suponhamos que a propriedade $\boldsymbol R$ verifica as condições
+$(\mathrm R'_{\mathrm I})$ e $(\mathrm R_{\mathrm{II}})$ e que
+$\boldsymbol P$ é a propriedade do primeiro \textup{(resp.} do segundo) tipo
+definida a partir de $\boldsymbol R$ \textup{(\EGALink{IV.7.3.10}{7.3.10})}. Então, se $A$ é um
+$\boldsymbol P$-anel, as propriedades $\boldsymbol R(A)$ e
+$\boldsymbol R(\widehat A)$ são equivalentes.
+\end{proposition}
+
+\begin{proof}
+Isso resulta de (\EGALink{IV.7.3.12.1}{7.3.12.1}) aplicado a
+$Y=\operatorname{Spec}(A)$ e $X=\operatorname{Spec}(\widehat A)$.
+\end{proof}
+
+\begin{proposition}[7.3.18]
+\label{IV.2.s7.3.18-fr}
+Suponhamos que $\boldsymbol P$ é uma propriedade do primeiro \textup{(resp.} do
+segundo) tipo definida a partir de uma propriedade $\boldsymbol R$ que verifica
+as condições $(\mathrm R'_{\mathrm I})$ e
+$(\mathrm R_{\mathrm{II}})$, assim como a condição seguinte:
+
+$(\mathrm R_{\mathrm{III}})$ Para todo anel local noetheriano \textup{completo}
+$C$, se se põe $Z=\operatorname{Spec}(C)$, o conjunto
+$U_{\mathbf{R}}(Z)$ \textup{(\EGALink{IV.7.3.12}{7.3.12})} é aberto em $Z$.
+
+Então, se $A$ é um $\boldsymbol P$-anel e se se põe
+$X=\operatorname{Spec}(A)$, o conjunto $U_{\mathbf{R}}(X)$ é aberto
+em $X$.
+\end{proposition}
+
+\begin{proof}
+Com efeito, se $X'=\operatorname{Spec}(\widehat A)$ e se $f:X'\to X$ é
+o morfismo canônico, tem-se
+$U_{\mathbf{R}}(X')=f^{-1}(U_{\mathbf{R}}(X))$ (\EGALink{IV.7.3.12}{7.3.12}). Como $f$
+é fielmente plano e quase-compacto e, por hipótese,
+$U_{\mathbf{R}}(X')$ é aberto em $X'$, a conclusão decorre de
+(\EGALink{IV.2.3.12}{2.3.12}).
+\end{proof}
+
+\begin{remarks}[7.3.19]
+\EGAReaderTarget{ega4.c04.statement.7-3-19}{IV.2.s7.3.19-fr}
+\begin{enumerate}
+\item[\textup{(i)}] A propriedade $\boldsymbol R$ que serve para definir $\boldsymbol P$
+verifica a condição $(\mathrm R_{\mathrm{III}})$ em todos os exemplos
+enumerados em (\EGALink{IV.7.3.8}{7.3.8}). Para (i), (ii) e (iii), isso resulta de (\EGALink{IV.6.11.2}{6.11.2})
+e do teorema de Cohen (\textbf{0}, \EGALink{0.19.8.8}{19.8.8}); quando $\boldsymbol P$ é uma das
+propriedades (iv), (iv$'$), (v), (v$'$), isso decorre de (\EGALink{IV.6.12.7}{6.12.7}) e
+(\EGALink{IV.6.12.9}{6.12.9}), e, quando $\boldsymbol P$ é uma das propriedades (vii),
+(vii$'$), de (\EGALink{IV.6.12.7}{6.12.7}) e (\EGALink{IV.6.13.4}{6.13.4}); finalmente, para (vi) e (vi$'$),
+a afirmação de (\EGALink{IV.7.3.18}{7.3.18}) é trivial, sendo verdadeira para todo pré-esquema
+localmente noetheriano.
+
+\oldpage[IV-2]{198}
+
+\item[\textup{(ii)}] Já assinalamos (\EGALink{IV.6.4.3}{6.4.3}) que, quando $\boldsymbol P$ é
+uma das propriedades (ii) ou $(\mathrm{iii}_1)$ de (\EGALink{IV.7.3.8}{7.3.8}), ignoramos
+se todo anel local noetheriano é um $\boldsymbol P$-anel; recordemos,
+contudo, que, quando $A$ é um anel \emph{quociente de um anel de
+Cohen-Macaulay}, as fibras formais de $A$ são \emph{esquemas de
+Cohen-Macaulay} (\EGALink{IV.6.3.8}{6.3.8}).
+\item[\textup{(iii)}] O caso mais interessante da noção de $\boldsymbol P$-anel
+é aquele que corresponde à propriedade mais forte (iv$'$) de
+(\EGALink{IV.7.3.8}{7.3.8}), isto é, os anéis cujas \emph{fibras formais são
+geometricamente regulares}. Os corpos, e mais geralmente os anéis
+locais noetherianos \emph{completos}, verificam trivialmente essa
+propriedade.
+\item[\textup{(iv)}] Seja $A$ um anel local noetheriano de \emph{dimensão 1};
+$\operatorname{Spec}(A)$ é então formado do ponto fechado $a$,
+correspondente ao ideal maximal $\mathfrak m$, e dos pontos maximais
+$b_i$ $(1\leqslant i\leqslant r)$ correspondentes aos ideais primos
+minimais de $A$. Tem-se $\dim(\widehat A)=1$ e o ideal maximal de
+$\widehat A$ é $\mathfrak m\widehat A$; a fibra formal de $A$ no
+ponto $a$ é, portanto, $\operatorname{Spec}(k)$, em que $k=A/\mathfrak m$ é o
+corpo residual de $A$; a fibra formal em cada um dos $b_i$ é o
+espectro de um anel artiniano cujos corpos residuais são os corpos
+residuais $L_{ij}$ de $\operatorname{Spec}(\widehat A)$ nos pontos
+maximais $b_{ij}$ acima de $b_i$. Como um anel artiniano é um
+anel de Cohen-Macaulay, vê-se que $A$ é um
+$\boldsymbol P$-anel quando $\boldsymbol P$ é a propriedade (ii) de
+(\EGALink{IV.7.3.8}{7.3.8}). Além disso, como um anel artiniano reduzido é uma soma direta
+de corpos, as propriedades seguintes são equivalentes (\EGALink{IV.6.7.7}{6.7.7}):
+\begin{enumerate}
+\item[\emph{a)}] as fibras formais de $A$ são geometricamente reduzidas;
+\item[\emph{b)}] as fibras formais de $A$ são geometricamente normais;
+\item[\emph{c)}] as fibras formais de $A$ são geometricamente regulares;
+\end{enumerate}
+além disso, quando $A$ é \emph{reduzido}, elas são também equivalentes a:
+\begin{enumerate}
+\item[\emph{d)}] $\widehat A$ é reduzido e $L_{ij}$ é uma extensão separável de
+$K_i$ para todo par $(i,j)$ (\EGALink{IV.4.6.1}{4.6.1}).
+\end{enumerate}
+
+Em particular, se $A$ é um \emph{anel de valoração discreta}, $K$
+seu corpo de frações, e se $\widehat K$ é o completamento de $K$ para
+uma valoração correspondente a $A$ (corpo de frações de $\widehat A$),
+para que as fibras formais de $A$ sejam geometricamente regulares,
+é necessário e suficiente que $\widehat K$ seja uma \emph{extensão separável
+de} $K$. Isso sempre ocorre quando $K$ é \emph{de característica}
+0.
+\end{enumerate}
+\end{remarks}
+
+
+%
+%
+\subsection{Permanência das propriedades das fibras formais.}
+\label{subsection:IV.7.4-fr}
+
+\begin{env}[7.4.1]
+\label{IV.2.s7.4.1-fr}
+Em toda a continuação deste número, supomos que a propriedade
+$\boldsymbol P$ é da forma definida em (\EGALink{IV.7.3.1}{7.3.1}), e \emph{verifica
+as condições $(\mathrm P_{\mathrm I})$, $(\mathrm P_{\mathrm{II}})$ e
+$(\mathrm P_{\mathrm{III}})$} de (\EGALink{IV.7.3.4}{7.3.4}). Além disso, supomos que a
+propriedade $\boldsymbol Q$ que serve para definir $\boldsymbol P$ é tal
+que, para toda \emph{generalização} $z'$ de $z$ em $Z$,
+$\boldsymbol Q(\mathscr O_z,k)$ \emph{implica}
+$\boldsymbol Q(\mathscr O_{z'},k)$.
+\end{env}
+
+\begin{lemma}[7.4.2]
+\label{IV.2.s7.4.2-fr}
+Sejam $A$, $A'$ anéis locais noetherianos,
+$\varphi:A\to A'$ um homomorfismo local tal que
+$f={}^a\varphi:\operatorname{Spec}(A')\to\operatorname{Spec}(A)$ seja um
+$\boldsymbol P$-morfismo. Então, se as fibras formais de $A'$ são
+geometricamente regulares, $A$ é um $\boldsymbol P$-anel.
+\end{lemma}
+
+\oldpage[IV-2]{199}
+
+\begin{proof}
+Consideremos o homomorfismo completado
+$\widehat\varphi:\widehat A\to\widehat{A}'$ e o morfismo correspondente
+$\widehat f={}^a\widehat\varphi$; tem-se o diagrama comutativo
+\[
+\begin{tikzpicture}[>=latex]
+\node (tl) at (0,1.5) {$\operatorname{Spec}(\widehat A)$};
+\node (tr) at (4,1.5) {$\operatorname{Spec}(\widehat{A}')$};
+\node (bl) at (0,0) {$\operatorname{Spec}(A)$};
+\node (br) at (4,0) {$\operatorname{Spec}(A')$};
+\draw[->] (tr) -- node[above] {$\widehat f$} (tl);
+\draw[->] (tl) -- node[left] {$g$} (bl);
+\draw[->] (tr) -- node[right] {$g'$} (br);
+\draw[->] (br) -- node[below] {$f$} (bl);
+\end{tikzpicture}
+\]
+em que $g$ e $g'$ são os morfismos canônicos. Como, por hipótese, $f$ é
+um $\boldsymbol P$-morfismo e $g'$ um morfismo regular, resulta de
+$(\mathrm P_{\mathrm I})$ que $f\circ g'=g\circ\widehat f$ é um
+$\boldsymbol P$-morfismo. Por outro lado, a hipótese de que $f$ é um
+$\boldsymbol P$-morfismo implica que $f$ é plano, logo o mesmo ocorre
+com $\widehat f$ (Bourbaki, \emph{Alg. comm.}, cap. III, \S~5,
+n\textsuperscript{o}~4, cor. da prop. 3), que é, aliás, um
+homomorfismo local, portanto fielmente plano (\textbf{0}$_{\mathrm I}$, \EGALink{0.6.6.2}{6.6.2});
+resulta então de $(\mathrm P_{\mathrm{II}})$ que $g$ é um
+$\boldsymbol P$-morfismo.
+\end{proof}
+
+\begin{corollary}[7.4.3]
+\label{IV.2.s7.4.3-fr}
+\begin{enumerate}
+\item[\emph{(i)}] Sejam $A$ um $\boldsymbol P$-anel local noetheriano,
+$A'=\widehat A$ seu completamento. Suponhamos que, para todo ideal primo
+$\mathfrak p'$ de $A'$, as fibras formais de $A'_{\mathfrak p'}$ sejam
+geometricamente regulares; então, para todo ideal primo $\mathfrak p$ de
+$A$, $A_{\mathfrak p}$ é um $\boldsymbol P$-anel.
+\item[\emph{(ii)}] Suponhamos que $\boldsymbol P$ verifica a condição
+$(\mathrm P_{\mathrm{IV}})$ \textup{(\EGALink{IV.7.3.6}{7.3.6})}. Sejam $A$ um $\boldsymbol P$-anel
+local noetheriano, $B$ uma $A$-álgebra local essencialmente de tipo finito,
+e tal que o homomorfismo $A\to B$ seja local. Ponhamos $A'=\widehat A$,
+e seja $\mathfrak n'$ o único ideal primo de
+$B'=B\otimes_A A'$ acima do ideal maximal de $B$ e do ideal
+maximal de $A'$. Se as fibras formais de $B'_{\mathfrak n'}$ são
+geometricamente regulares, então $B$ é um $\boldsymbol P$-anel.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\begin{enumerate}
+\item[(i)] Como, por hipótese,
+$\operatorname{Spec}(A')\to\operatorname{Spec}(A)$ é um
+$\boldsymbol P$-morfismo, o mesmo ocorre com
+$\operatorname{Spec}(A'_{\mathfrak p'})\to
+\operatorname{Spec}(A_{\mathfrak p})$ em virtude de (\EGALink{IV.7.3.2}{7.3.2}, \emph{b)}), para todo
+ideal primo $\mathfrak p$ de $A$ e todo ideal primo $\mathfrak p'$ de
+$A'$ acima de $\mathfrak p$. Basta então aplicar o lema
+(\EGALink{IV.7.4.2}{7.4.2}) a esse morfismo, observando que o morfismo
+$\operatorname{Spec}(A')\to\operatorname{Spec}(A)$ é sobrejetivo.
+\item[(ii)] Em virtude de (\EGALink{IV.7.4.2}{7.4.2}), basta provar que o morfismo
+$\operatorname{Spec}(B'_{\mathfrak n'})\to\operatorname{Spec}(B)$ é um
+$\boldsymbol P$-morfismo. Ora, tem-se $B=C_{\mathfrak n}$, em que $C$ é uma
+$A$-álgebra de tipo finito e $\mathfrak n$ um ideal primo de $C$ acima
+do ideal maximal de $A$. Se se põe $C'=C\otimes_A A'$, resulta das
+hipóteses e de (\EGALink{IV.7.3.7}{7.3.7}) que
+$\operatorname{Spec}(C')\to\operatorname{Spec}(C)$ é um
+$\boldsymbol P$-morfismo; como $B'_{\mathfrak n'}$ é um anel local em
+um ideal primo de $C'$ acima de $\mathfrak n$, a conclusão resulta
+de (\EGALink{IV.7.3.2}{7.3.2}, \emph{b)}).
+\end{enumerate}
+\end{proof}
+
+\begin{theorem}[7.4.4]
+\label{IV.2.s7.4.4-fr}
+Sendo as hipóteses sobre $\boldsymbol P$ as de \textup{(\EGALink{IV.7.4.1}{7.4.1})}, seja $A$ um
+$\boldsymbol P$-anel local noetheriano.
+\begin{enumerate}
+\item[\emph{(i)}] Para todo ideal primo $\mathfrak p$ de $A$,
+$A_{\mathfrak p}$ é um $\boldsymbol P$-anel.
+\item[\emph{(ii)}] Suponhamos, além disso, que $\boldsymbol P$ verifica a condição
+$(\mathrm P_{\mathrm{IV}})$. Então todo anel local que é uma
+$A$-álgebra essencialmente de tipo finito é um $\boldsymbol P$-anel.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\begin{enumerate}
+\item[(i)] Aplicando (\EGALink{IV.7.4.3}{7.4.3}, (i)), tudo se reduz a ver que, para todo
+ideal primo $\mathfrak p'$ de $A'=\widehat A$,
+$A'_{\mathfrak p'}$ tem suas fibras formais geometricamente regulares. Ora,
+isso foi demonstrado em (\textbf{0}, \EGALink{0.22.3.3}{22.3.3} e \EGALink{0.22.5.8}{22.5.8}).
+
+\oldpage[IV-2]{200}
+
+\item[(ii)] Seja $B$ uma $A$-álgebra essencialmente de tipo finito que
+seja um anel local; se $\mathfrak p$ é o ideal primo de $A$ acima
+do qual está o ideal maximal de $B$, $B$ é também uma
+$A_{\mathfrak p}$-álgebra essencialmente de tipo finito (\EGALink{IV.1.3.8}{1.3.8}); em virtude de
+(i), pode-se, portanto, supor que $\mathfrak p$ é o ideal maximal $\mathfrak m$
+de $A$. Tem-se, portanto, $B=C_{\mathfrak q}$, em que $C$ é uma $A$-álgebra de tipo
+finito, $\mathfrak q$ um ideal primo de $C$ acima de $\mathfrak m$; seja
+$\mathfrak n\supset\mathfrak q$ um ideal maximal de $C$ (necessariamente
+acima de $\mathfrak m$); se se põe $k=A/\mathfrak m$,
+$C/\mathfrak mC$ é uma $k$-álgebra de tipo finito, logo o corpo residual
+$k'$ de $C$ no ideal maximal $\mathfrak n$ é \emph{finito} sobre $k$ (\textbf{I}, \EGALink{I.6.4.2}{6.4.2});
+em virtude de (i), bastará provar que $C_{\mathfrak n}$ é um
+$\boldsymbol P$-anel, pois $C_{\mathfrak q}$ é um anel local em um
+ideal primo de $C_{\mathfrak n}$. Fica-se assim reduzido a demonstrar o
+\end{enumerate}
+\end{proof}
+
+\begin{lemma}[7.4.4.1]
+\label{IV.2.s7.4.4.1-fr}
+Sejam $A$ um $\boldsymbol P$-anel local noetheriano, $k$ seu corpo
+residual, $C$ uma $A$-álgebra de tipo finito, $B$ um anel local em um ideal
+primo $\mathfrak n$ de $C$, tal que: 1\textsuperscript{o}
+o homomorfismo $A\to B$ seja local; 2\textsuperscript{o} o corpo residual
+$k'$ de $B$ seja uma extensão finita de $k$. Se $\boldsymbol P$ satisfaz a
+$(\mathrm P_{\mathrm{IV}})$, $B$ é um $\boldsymbol P$-anel.
+\end{lemma}
+
+\begin{proof}
+Seja $(x_i)_{1\leqslant i\leqslant m}$ um sistema de geradores da
+$A$-álgebra $C$; mostremos primeiro que se pode raciocinar por indução sobre
+$m$. Seja $C'$ a subálgebra de $C$ gerada por
+$x_1,\ldots,x_{m-1}$, e seja $\mathfrak n'=\mathfrak n\cap C'$.
+O homomorfismo $A\to C_{\mathfrak n}$ fatora-se em
+$A\to C'_{\mathfrak n'}\to C_{\mathfrak n}$ e é claro que
+$A\to C'_{\mathfrak n'}$ e $C'_{\mathfrak n'}\to C_{\mathfrak n}$ são
+homomorfismos locais; se $k''$ é o corpo residual de
+$C'_{\mathfrak n'}$, $k\to k'$ fatora-se do mesmo modo em
+$k\to k''\to k'$, logo $k''$ é extensão finita de $k$ e $k'$ extensão
+finita de $k''$. A hipótese de indução implica que
+$C'_{\mathfrak n'}$ é um $\boldsymbol P$-anel; além disso, se
+$S'=C'\setmin\mathfrak n'$, $C_{\mathfrak n}$ é um anel local de
+$S'^{-1}C$; como $C=C'[x_m]$, tem-se
+$S'^{-1}C=C'_{\mathfrak n'}[x_m/1]$ e a hipótese de indução mostra
+ainda que $C_{\mathfrak n}$ é um $\boldsymbol P$-anel. Fica-se assim
+reduzido ao caso em que $C$ é uma $A$-álgebra gerada por \emph{um único}
+elemento $t$.
+
+Apliquemos (\EGALink{IV.7.4.3}{7.4.3}, (ii)); pondo $A'=\widehat A$,
+$B'=B\otimes_A A'$ é um anel local de $C\otimes_A A'$ em um ideal
+primo acima de $\mathfrak n$; como $A$ e $A'$ têm o mesmo corpo
+residual $k$, o corpo residual de $C\otimes_A A'$ nesse ideal primo é
+igual a $k'$. Aliás, $C\otimes_A A'$ é uma $A'$-álgebra gerada por
+um único elemento. Resulta, portanto, de (\EGALink{IV.7.4.3}{7.4.3}, (ii)) que se pode limitar a
+demonstrar (\EGALink{IV.7.4.4.1}{7.4.4.1}) quando $\boldsymbol P$ é a propriedade (iv$'$) de
+(\EGALink{IV.7.3.8}{7.3.8}), $A$ é \emph{completo} e $C$ gerada por um único elemento
+$t$.
+
+Para mostrar que as fibras formais de $B=C_{\mathfrak n}$ são então
+geometricamente regulares, apliquemos o critério (\EGALink{IV.7.3.16}{7.3.16}, \emph{b)}). Seja $B_1$
+uma $B$-álgebra finita \emph{íntegra}, portanto gerada por um número finito
+de elementos inteiros sobre $B$. Multiplicando esses elementos por um elemento de
+$S=C\setmin\mathfrak n$, pode-se supor que são inteiros sobre $C$, e pode-se,
+portanto, escrever $B_1=S^{-1}C_1$, em que $C_1$ é uma sub-$C$-álgebra de $B_1$
+gerada por um número finito de elementos inteiros sobre $C$, portanto uma
+$C$-álgebra \emph{finita e íntegra}. Por outro lado, $B_1$ é um anel
+semilocal, e todo anel local $B_2$ de $B_1$ em um ideal maximal é um
+anel local de $C_1$ em um ideal primo, tal que $A\to B_2$ é um
+homomorfismo local; além disso, o corpo residual de $B_2$ é uma extensão
+finita de $k'$, portanto de $k$. Vê-se, portanto (levando em conta (\EGALink{IV.7.3.14}{7.3.14}) e (i)),
+que se está reduzido à questão seguinte: seja $C$ um anel noetheriano
+\emph{íntegro}, que contém um subanel $C_0$ que é uma $A$-álgebra
+gerada por um único elemento $t$ e tal que $C$ seja uma $C_0$-álgebra
+\emph{finita}; se $\mathfrak n$ é um ideal maximal de $C$
+\oldpage[IV-2]{201}
+acima do ideal maximal de $A$, e $B=C_{\mathfrak n}$, trata-se de
+mostrar que, para todo ideal primo $\mathfrak q$ de $\widehat B$, cuja
+imagem inversa em $B$ é 0, o anel
+$\widehat B_{\mathfrak q}$ é \emph{regular}. Pode-se, aliás, substituir
+$A$ por sua imagem em $C$, que é um anel local completo (como quociente
+de $A$) e íntegro. A conclusão a provar é então consequência do lema
+seguinte, aparentemente mais geral:
+\end{proof}
+
+\begin{lemma}[7.4.4.2]
+\label{IV.2.s7.4.4.2-fr}
+Sejam $A$ um anel local noetheriano íntegro e completo, $k$ seu corpo
+residual, $C$ um anel íntegro que contém $A$, tal que exista $t\in C$
+para o qual $C$ seja uma $A[t]$-álgebra finita. Seja $\mathfrak n$ um ideal
+maximal de $C$ acima do ideal maximal $\mathfrak m$ de $A$; ponhamos
+$B=C_{\mathfrak n}$, $X=\operatorname{Spec}(B)$,
+$B'=\widehat B$, $X'=\operatorname{Spec}(\widehat B)$; se
+$U=\operatorname{Reg}(X)$, $U'=\operatorname{Reg}(X')$, e se
+$f:X'\to X$ é o morfismo canônico, tem-se então
+$f^{-1}(U)\subset U'$.
+\end{lemma}
+
+\begin{proof}
+A afirmação a demonstrar para obter (\EGALink{IV.7.4.4.1}{7.4.4.1}) será deduzida desse lema
+observando que, sendo $B$ íntegro, o ponto genérico de $X$ pertence
+a $U$.
+
+Observe-se que, como $C$ é uma $A$-álgebra de tipo finito, e $\mathfrak n$
+um ideal maximal de $C$, o corpo residual $k'$ de
+$C_{\mathfrak n}=B$ (portanto também de $B'$) é uma extensão \emph{finita} de $k$
+(\textbf{I}, \EGALink{I.6.4.11}{6.4.11} e \EGALink{I.6.4.2}{6.4.2}).
+
+Se se põe $Y=\operatorname{Spec}(C)$, resulta de (\EGALink{IV.6.12.8}{6.12.8}) que
+$\operatorname{Reg}(Y)$ é \emph{aberto} em $Y$; como os anéis locais de
+$X$ são anéis locais de $Y$ (\textbf{I}, \EGALink{I.2.4.2}{2.4.2}), tem-se
+$U=X\cap\operatorname{Reg}(Y)$, logo $U$ é \emph{aberto} em $X$; por outro lado,
+(\EGALink{IV.6.12.7}{6.12.7}) $U'$ é aberto em $X'$, logo $S'=X'\setmin U'$ é fechado; por conseguinte,
+$S'\cap f^{-1}(U)$ é \emph{localmente fechado} em $X'$, e tudo se reduz a
+provar que esse conjunto é \emph{vazio}. Sabe-se (\EGALink{IV.5.1.10}{5.1.10}) que, no caso
+contrário, existiria em $S'\cap f^{-1}(U)$ um ideal primo
+$\mathfrak p'$ tal que $\dim(B'/\mathfrak p')\leqslant1$. Observemos primeiro
+que $\mathfrak p'$ não pode ser o ideal maximal $\mathfrak mB'$ de $B'$, em
+que $\mathfrak m$ é o ideal maximal de $B$. Com efeito, isso significaria que
+$B=B_{\mathfrak m}$ seria regular, portanto também $B'=\widehat B$ (\textbf{0},
+\EGALink{0.17.1.5}{17.1.5}), e ter-se-ia, por conseguinte, $\mathfrak mB'\in U'$, contrariamente à
+hipótese. Deve-se, portanto, ter $\dim(B'/\mathfrak p')=1$. Ponhamos
+$\mathfrak p=B\cap\mathfrak p'$; por hipótese, $B_{\mathfrak p}$ é
+regular, mas $B'_{\mathfrak p'}$ não o é; como
+$B'_{\mathfrak p'}$ é um $B_{\mathfrak p}$-módulo plano, resulta de
+(\EGALink{IV.6.5.2}{6.5.2}) que a fibra $Z$ de $f$ no ponto $\mathfrak p$ \emph{não é regular
+no ponto} $\mathfrak p'$. Mostremos que \emph{se pode reduzir ao caso em que}
+$\mathfrak p=0$. Com efeito, no caso geral, se se põe
+$\mathfrak q=\mathfrak p\cap C$, $\mathfrak r=\mathfrak p\cap A$,
+$C/\mathfrak q$ é uma $(A/\mathfrak r)[\bar t]$-álgebra finita (em que
+$\bar t$ é a classe de $t$ mod. $\mathfrak q$); como
+$\mathfrak p=\mathfrak qB$, $B/\mathfrak p$ é igual a
+$(C/\mathfrak q)_{\mathfrak n/\mathfrak q}$, e
+$\mathfrak n/\mathfrak q$ é um ideal maximal de $C/\mathfrak q$
+acima do ideal maximal $\mathfrak m/\mathfrak r$ de
+$A/\mathfrak r$; vê-se, portanto, que as hipóteses de (\EGALink{IV.7.4.4.2}{7.4.4.2}) ainda são
+satisfeitas por $A/\mathfrak r$, $C/\mathfrak q$ e $B/\mathfrak p$, e, como
+o completamento de $B/\mathfrak p$ é $B'/\mathfrak pB'$, isso prova nossa
+afirmação. Suponhamos, portanto, $\mathfrak p=0$, de modo que $Z$ é a fibra
+genérica e o homomorfismo $B\to B'/\mathfrak p'$ é \emph{injetivo}.
+Ponhamos $V=B'/\mathfrak p'$, e distingamos dois casos:
+
+I) \emph{$V$ é uma $A$-álgebra finita.} --- Como $B\subset V$, $B$ é
+\emph{a fortiori} uma $A$-álgebra finita, e, como $A$ é completo, o mesmo
+ocorre com $B$ (Bourbaki, \emph{Alg. comm.}, cap. IV, \S~2,
+n\textsuperscript{o}~5, cor. 3 da prop. 9), de onde $B'=B$,
+$\mathfrak p'=0$, logo $B'_{\mathfrak p'}$ é um corpo, e por conseguinte um
+anel regular, contrariamente à hipótese.
+
+II) \emph{$V$ não é uma $A$-álgebra finita.} --- Como o anel local
+$A$ é \emph{completo}, isso implica que $V$ não é uma $A$-álgebra
+\emph{quase-finita} ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.4.1}{7.4.1} e \EGALink{0.7.4.2}{7.4.2}); mas, por hipótese, o corpo
+residual $k'$ de $V$ é extensão \emph{finita} do corpo residual $k$ de $A$,
+\oldpage[IV-2]{202}
+logo ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.4.4}{7.4.4}) o ideal $\mathfrak mV$ \emph{não é um ideal de
+definição de} $V$. Como $V$ é um anel local íntegro noetheriano de
+dimensão 1, 0 é o único ideal de $V$ que não é um ideal de
+definição, logo $\mathfrak mV=0$. Mas tem-se $A\subset V$ e $V$ é
+íntegro, de onde $\mathfrak m=0$ e $A=k$ é um \emph{corpo}. Deduz-se, antes
+de tudo, $\dim(C)\leqslant1$ (\textbf{0}, \EGALink{0.16.1.5}{16.1.5}); mas, como $\dim(V)=1$, as
+relações
+$\dim(V)\leqslant\dim(B')=\dim(B)\leqslant\dim(C)$
+mostram que isso implica
+$\dim(C)=\dim(B)=\dim(B')=\dim(B'/\mathfrak p')=1$, e, por conseguinte,
+$\mathfrak p'$ é necessariamente um \emph{ideal primo minimal} de $B'$. Chegaremos,
+portanto, ainda a uma contradição se provarmos que
+$B'_{\mathfrak p'}$ é um \emph{corpo}, ou ainda que o anel $B'$ é reduzido.
+Ora, como $C$ é uma $k$-álgebra de tipo finito, o fecho integral $C_1$
+de $C$ é uma $C$-álgebra \emph{finita} (Bourbaki, \emph{Alg. comm.}, cap. V,
+\S~3, n\textsuperscript{o}~2, teorema 2); se se põe
+$S=C\setmin\mathfrak n$, $B_1=S^{-1}C_1$ é o fecho integral de $B$, logo
+$B_1$ é uma $B$-álgebra \emph{finita}, e por conseguinte um anel semilocal
+noetheriano, íntegro e integralmente fechado e de dimensão 1 (\textbf{0}, \EGALink{0.16.1.5}{16.1.5}); se
+$\mathfrak m_j$ $(1\leqslant j\leqslant h)$ são seus ideais maximais, os
+$(B_1)_{\mathfrak m_j}$ são, portanto, anéis de valoração discreta (\textbf{II},
+\EGALink{II.7.1.6}{7.1.6}), e o completamento $B'_1$ de $B_1$ é o produto direto dos anéis de
+valoração discreta completamentos dos $(B_1)_{\mathfrak m_j}$ (Bourbaki,
+\emph{Alg. comm.}, cap. III, \S~2, n\textsuperscript{o}~13, prop. 18);
+$B'_1$ é, portanto, reduzido, e, como o completamento $B'$ de $B$ é um
+subanel de $B'_1$ (Bourbaki, \emph{Alg. comm.}, cap. IV, \S~2,
+n\textsuperscript{o}~5, cor. 3 da prop. 9), é também um anel reduzido.
+C.Q.D.
+\end{proof}
+
+\begin{corollary}[7.4.5]
+\label{IV.2.s7.4.5-fr}
+Suponhamos que a propriedade $\boldsymbol P$ satisfaz às condições
+$(\mathrm P_{\mathrm I})$, $(\mathrm P_{\mathrm{II}})$,
+$(\mathrm P_{\mathrm{III}})$. Seja $A$ um anel noetheriano. As condições
+seguintes são equivalentes:
+\begin{enumerate}
+\item[\emph{a)}] Para todo ideal primo $\mathfrak p$ de $A$,
+$A_{\mathfrak p}$ é um $\boldsymbol P$-anel.
+\item[\emph{b)}] Para todo ideal maximal $\mathfrak m$ de $A$,
+$A_{\mathfrak m}$ é um $\boldsymbol P$-anel.
+\end{enumerate}
+Se, além disso, $\boldsymbol P$ satisfaz a $(\mathrm P_{\mathrm{IV}})$, as
+propriedades \textup{a)} e \textup{b)} são também equivalentes a:
+\begin{enumerate}
+\item[\emph{c)}] Para toda $A$-álgebra de tipo finito $B$ e todo ideal
+primo $\mathfrak q$ de $B$, $B_{\mathfrak q}$ é um
+$\boldsymbol P$-anel.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+A equivalência de \emph{a)} e \emph{b)} resulta de (\EGALink{IV.7.4.4}{7.4.4}, (i)), e a de \emph{a)} e \emph{c)} de
+(\EGALink{IV.7.4.4}{7.4.4}, (ii)).
+
+Quando a condição \emph{a)} de (\EGALink{IV.7.4.5}{7.4.5}) é satisfeita, diz-se que $A$ é um
+$\boldsymbol P$-\emph{anel}; para os anéis semilocais noetherianos, essa
+definição coincide com a de (\EGALink{IV.7.3.13}{7.3.13}), quando as condições
+$(\mathrm P_{\mathrm I})$, $(\mathrm P_{\mathrm{II}})$ e
+$(\mathrm P_{\mathrm{III}})$ são satisfeitas. O anel $\mathbf Z$ é um
+$\boldsymbol P$-anel (\EGALink{IV.7.3.19}{7.3.19}, (iv)); todo anel local completo é um
+$\boldsymbol P$-anel.
+\end{proof}
+
+\begin{proposition}[7.4.6]
+\label{IV.2.s7.4.6-fr}
+Suponhamos que a propriedade $\boldsymbol P$ satisfaz às condições
+$(\mathrm P_{\mathrm I})$, $(\mathrm P_{\mathrm{II}})$ e
+$(\mathrm P_{\mathrm{III}})$. Sejam $A$ um anel noetheriano,
+$\mathfrak J$ um ideal de $A$, $\widehat A$ o completamento separado de $A$ para
+a topologia $\mathfrak J$-pré-ádica. Então, se $A$ é um
+$\boldsymbol P$-anel (\EGALink{IV.7.4.5}{7.4.5}), o morfismo canônico
+$\operatorname{Spec}(\widehat A)\to\operatorname{Spec}(A)$ é um
+$\boldsymbol P$-morfismo.
+\end{proposition}
+
+\begin{proof}
+Utilizando (\EGALink{IV.7.3.2}{7.3.2}, \emph{c$'$)}), basta provar que, para todo ideal
+maximal $\mathfrak n$ de $\widehat A$, de imagem inversa $\mathfrak m$
+em $A$, o morfismo
+$\operatorname{Spec}((\widehat A)_{\mathfrak n})\to
+\operatorname{Spec}(A_{\mathfrak m})$ é um $\boldsymbol P$-morfismo.
+Sabe-se (Bourbaki, \emph{Alg. comm.}, cap. III, \S~3,
+n\textsuperscript{o}~4, prop. 8) que o homomorfismo canônico
+$A_{\mathfrak m}\to(\widehat A)_{\mathfrak n}$ é injetivo, que a
+topologia $\mathfrak mA_{\mathfrak m}$-pré-ádica sobre $A_{\mathfrak m}$ é
+induzida pela topologia
+$\mathfrak n(\widehat A)_{\mathfrak n}$-pré-ádica e que
+$A_{\mathfrak m}$ é denso em $(\widehat A)_{\mathfrak n}$ para essa
+topologia, de modo que o completamento de $A_{\mathfrak m}$ para a topologia
+$\mathfrak mA_{\mathfrak m}$-pré-ádica identifica-se com o de
+$(\widehat A)_{\mathfrak n}$ para a topologia
+$\mathfrak n(\widehat A)_{\mathfrak n}$-pré-ádica. Tem-se, portanto, dois morfismos
+\[
+\operatorname{Spec}((A_{\mathfrak m})^{\widehat{\,}})
+\xrightarrow{f}\operatorname{Spec}((\widehat A)_{\mathfrak n})
+\xrightarrow{g}\operatorname{Spec}(A_{\mathfrak m})
+\]
+\oldpage[IV-2]{203}
+tais que $f$ é fielmente plano; como, por hipótese, $g\circ f$ é um
+$\boldsymbol P$-morfismo, o mesmo ocorre com $g$ em virtude de
+$(\mathrm P_{\mathrm{II}})$.
+\end{proof}
+
+\begin{corollary}[7.4.7]
+\label{IV.2.s7.4.7-fr}
+Suponhamos que $\boldsymbol P$ verifica as condições
+$(\mathrm P_{\mathrm I})$, $(\mathrm P'_{\mathrm I})$,
+$(\mathrm P_{\mathrm{II}})$, $(\mathrm P_{\mathrm{III}})$ e
+$(\mathrm P_{\mathrm{IV}})$. Então, se $A$ é um
+$\boldsymbol P$-anel (\EGALink{IV.7.4.5}{7.4.5}), o morfismo canônico
+$\operatorname{Spec}(A[[T_1,\ldots,T_r]])\to\operatorname{Spec}(A)$ é um
+$\boldsymbol P$-morfismo. Em particular, se, além disso, $A$ é íntegro, $K$
+seu corpo de frações, e se $\mathfrak p$ é um ideal primo de
+$B=A[[T_1,\ldots,T_r]]$ tal que $\mathfrak p\cap A=0$, então a propriedade
+$\boldsymbol P(B_{\mathfrak p},K)$ é verdadeira.
+\end{corollary}
+
+\begin{proof}
+Com efeito, o morfismo canônico
+$\operatorname{Spec}(B)\to\operatorname{Spec}(A)$ fatora-se em
+\[
+\operatorname{Spec}(A[[T_1,\ldots,T_r]])
+\xrightarrow{f}\operatorname{Spec}(A[T_1,\ldots,T_r])
+\xrightarrow{g}\operatorname{Spec}(A).
+\]
+É claro que o morfismo $g$ é regular (\textbf{0}, \EGALink{0.17.3.7}{17.3.7}); em virtude de
+(\EGALink{IV.7.4.5}{7.4.5}), $A[T_1,\ldots,T_r]$ é um $\boldsymbol P$-anel, logo resulta
+de (\EGALink{IV.7.4.6}{7.4.6}) que $f$ é um $\boldsymbol P$-morfismo; como $g$ é regular,
+portanto é também um $\boldsymbol P$-morfismo (\EGALink{IV.7.3.5}{7.3.5}, (i)), o mesmo ocorre
+com $g\circ f$ em virtude de $(\mathrm P'_{\mathrm I})$.
+
+Observe-se que a conclusão ainda é válida se, em vez de supor que
+$\boldsymbol P$ verifica $(\mathrm P'_{\mathrm I})$ e que todo morfismo
+regular é um $\boldsymbol P$-morfismo, se supõe somente que um
+morfismo composto $g\circ f$ é um $\boldsymbol P$-morfismo quando $g$
+é regular e $f$ um $\boldsymbol P$-morfismo (condição de certo modo simétrica
+de $(\mathrm P'_{\mathrm I})$).
+\end{proof}
+
+\begin{remark}[7.4.8]
+\label{IV.2.s7.4.8-fr}
+Os resultados precedentes colocam os problemas seguintes:
+\begin{enumerate}
+\item[A)] Seja $A$ um anel de Zariski \emph{completo}, e seja
+$\mathfrak J$ um ideal de definição de $A$; se o anel $A/\mathfrak J$
+é um $\boldsymbol P$-anel, o mesmo ocorre com $A$? Disso resultaria
+que, para todo $\boldsymbol P$-anel noetheriano $A$ e todo ideal
+$\mathfrak J$ de $A$, o completamento separado $\widehat A$ para a topologia
+$\mathfrak J$-pré-ádica seria também um $\boldsymbol P$-anel.
+\item[B)] Seja $k$ um corpo valorado completo não discreto; chama-se
+ainda anel das \emph{séries formais restritas}
+$k\{T_1,\ldots,T_n\}$ o subanel do anel de séries formais
+$k[[T_1,\ldots,T_n]]$ formado pelas séries cujos coeficientes \emph{tendem
+para} 0. Tal anel é um $\boldsymbol P$-anel?
+\item[C)] Se $A$ é um $\boldsymbol P$-anel linearmente
+topologizado, $S$ uma parte multiplicativa de $A$, os anéis
+$A\{S^{-1}\}$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.6.1}{7.6.1}) e $A_{\{S\}}$
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.6.15}{7.6.15}) são $\boldsymbol P$-anéis?
+\end{enumerate}\NotaEdicao{A Lista~3 informa que R.~Kiehl resolveu afirmativamente a questão~B, no trabalho \emph{Ausgezeichnete Ringe der nichtarchimedischen analytischen Geometrie}, anunciado ali para \emph{Inventiones Mathematicae}. Esta é a notícia histórica do adendo, sem atualização bibliográfica externa nesta tarefa. Ver \EGALink{errata3-B25}{Lista~3, B, 25}.}
+\end{remark}
+
+
+%
+%
+\subsection{\texorpdfstring{Um critério para os $\boldsymbol P$-morfismos.}{Um critério para os P-morfismos}}
+\label{subsection:IV.7.5-fr}
+
+\begin{env}[7.5.0]
+\label{IV.2.s7.5.0-fr}
+Este número não será utilizado na continuação do capítulo IV, e pode, portanto, ser
+omitido em uma primeira leitura. Veremos, aliás, adiante (\EGALink{IV.7.9.8}{7.9.8}) que os
+resultados do presente número podem ser consideravelmente melhorados quando se
+dispõe da « resolução das singularidades ».
+
+Na continuação deste número, consideraremos uma propriedade
+$\boldsymbol R(A)$, e designaremos por $\boldsymbol P(Z,k)$ a propriedade
+seguinte:
+\begin{quote}
+« $Z$ é um pré-esquema localmente noetheriano sobre um corpo $k$, e, para toda
+extensão \emph{finita} $k'$ de $k$, se se põe $Z'=Z\otimes_k k'$, a propriedade
+$\boldsymbol R(\mathscr O_{Z',z'})$ é verdadeira para todo $z'\in Z'$. »
+\end{quote}
+\end{env}
+
+\begin{theorem}[7.5.1]
+\label{IV.2.s7.5.1-fr}
+Sejam $A$, $B$ dois anéis locais noetherianos \textup{completos}, $\mathfrak m$
+o ideal maximal de $A$, $k=A/\mathfrak m$ seu corpo residual,
+$\varphi:A\to B$ um homomorfismo local tal que:
+\begin{enumerate}
+\item[\emph{(i)}] O corpo residual de $B$ é uma extensão finita de $k$.
+\item[\emph{(ii)}] $B$ é um $A$-módulo plano.
+\end{enumerate}
+Seja, por outro lado, $\boldsymbol R(C)$ uma propriedade que verifica a condição
+$(\mathrm R_{\mathrm{III}})$ (\EGALink{IV.7.3.18}{7.3.18}) e a condição seguinte:
+\begin{quote}
+$(\mathrm R_{\mathrm{IV}})$ Para todo anel local $C$ em um ideal primo
+de um anel local noetheriano completo e todo elemento $C$-regular $t$ no
+ideal maximal de $C$, a propriedade $\boldsymbol R(C/tC)$ implica
+$\boldsymbol R(C)$.
+\end{quote}
+
+\oldpage[IV-2]{204}
+
+Assim, seja $f={}^a\varphi:\operatorname{Spec}(B)\to
+\operatorname{Spec}(A)$, e suponhamos que a propriedade
+$\boldsymbol P(\operatorname{Spec}(B\otimes_A k),k)$ seja verdadeira. Então, para
+todo $x\in\operatorname{Spec}(A)$, a propriedade
+$\boldsymbol P(f^{-1}(x),\boldsymbol{k}(x))$ é verdadeira.
+\end{theorem}
+
+\begin{proof}
+Em outras palavras, a propriedade $\boldsymbol P$ para \emph{a fibra do ponto fechado} de
+$\operatorname{Spec}(A)$ implica essa mesma propriedade para \emph{todas as
+fibras} do morfismo $f$ (isto é, $f$ é um
+$\boldsymbol P$-\emph{morfismo} (\EGALink{IV.7.3.1}{7.3.1})).
+
+Procederemos em várias etapas:
+
+I) \emph{Redução ao estudo dos anéis locais da fibra genérica.} ---
+Apliquemos o lema (\EGALink{IV.7.3.16.2}{7.3.16.2}): basta ver que, para toda
+$A$-álgebra \emph{finita} e \emph{íntegra} $A'$, de corpo de frações $K'$, se se
+põe $B'=B\otimes_A A'$, todos os anéis locais de
+$\operatorname{Spec}(B'\otimes_{A'}K')$ verificam a propriedade
+$\boldsymbol R$. O anel $A'$ (resp. $B'$) é semilocal completo (sendo $B'$
+uma $B$-álgebra finita), portanto produto de anéis locais completos; como
+$A'$ é suposto íntegro, é \emph{local}; todo ideal maximal $\mathfrak n'$ de
+$B'$ está acima do ideal maximal $\mathfrak n$ de $B$, portanto acima
+de $\mathfrak m$, e por conseguinte sua imagem inversa em $A'$ é o ideal
+maximal $\mathfrak m'$ de $A'$. Como todo anel local de
+$\operatorname{Spec}(B'\otimes_{A'}K')$ é um anel local de
+$\operatorname{Spec}(B')$, portanto de um dos
+$\operatorname{Spec}(B'_{\mathfrak n'})$ (acima do ponto genérico de
+$A'$), vê-se que bastará provar que os anéis locais de
+$\operatorname{Spec}(B'_{\mathfrak n'}\otimes_{A'}K')$
+possuem a propriedade $\boldsymbol R$. Ora, $A'$ e
+$B'_{\mathfrak n'}$ são anéis locais noetherianos completos; o corpo
+residual de $B'_{\mathfrak n'}$ é extensão finita do de $B$, portanto
+também de $k$, e \emph{a fortiori} do corpo residual $k'$ de $A'$; essa
+observação e (\EGALink{IV.2.1.4}{2.1.4}) mostram que $A'$ e $B'_{\mathfrak n'}$ verificam as
+condições (i) e (ii) do enunciado. Por outro lado, se $k''$ é uma extensão
+finita de $k'$, $k''$ é também extensão finita de $k$, e os anéis locais
+de
+$\operatorname{Spec}(B'_{\mathfrak n'}\otimes_{A'}k'')$
+são também anéis locais de $\operatorname{Spec}(B\otimes_A k'')$;
+logo a hipótese de que
+$\boldsymbol P(\operatorname{Spec}(B\otimes_A k),k)$ é verdadeira implica que
+$\boldsymbol P(\operatorname{Spec}(B'_{\mathfrak n'}\otimes_{A'}k'),k')$
+é verdadeira.
+
+Fica-se assim reduzido ao caso em que $A$ é, além disso, suposto \emph{íntegro}, de corpo de
+frações $K$, e a provar que \emph{os anéis locais de}
+$\operatorname{Spec}(B\otimes_A K)$ \emph{possuem a propriedade}
+$\boldsymbol R$.
+
+II) \emph{Caso em que $\dim(A)=1$.} --- Seja $A'$ o fecho integral de $A$;
+sabe-se (\textbf{0}, \EGALink{0.23.1.6}{23.1.6}) que $A'$ é uma $A$-álgebra \emph{finita} e um anel \emph{local}
+completo; se se põe $B'=B\otimes_A A'$, tem-se
+$B\otimes_A K=B'\otimes_{A'}K$. O mesmo raciocínio que em I) mostra
+que basta, para todo ideal maximal $\mathfrak n'$ de $B'$, provar que
+os anéis locais de
+$B'_{\mathfrak n'}\otimes_{A'}K$ verificam $\boldsymbol R$; além disso, esse
+raciocínio mostra também que $A'$ e $B'_{\mathfrak n'}$ verificam as
+hipóteses (i) e (ii) do enunciado e que
+$\boldsymbol P(\operatorname{Spec}(B'_{\mathfrak n'}\otimes_{A'}k'),k')$
+é verdadeira (sendo $k'$ o corpo residual de $A'$). Além disso, como
+$\dim(A')=1$ (\textbf{0}, \EGALink{0.16.1.5}{16.1.5}) e $A'$ é íntegro e integralmente fechado,
+é um \emph{anel de valoração discreta completo}. Pode-se, portanto, limitar ao
+caso em que $A$ já é um anel de valoração discreta completo; se então $u$
+é um uniformizante de $A$, o fato de que $u$ é $A$-regular e $B$
+é um $A$-módulo plano implica que $t=\varphi(u)$ é um elemento
+$B$-regular, que pertence ao ideal maximal de $B$. A hipótese de que
+$\boldsymbol P(\operatorname{Spec}(B\otimes_A k),k)$ é verdadeira implica em
+particular que $\boldsymbol R(B/tB)$ é verdadeira; em virtude de
+$(\mathrm R_{\mathrm{IV}})$, $\boldsymbol R(B)$ é, portanto, verdadeira. Em outras
+palavras, $U_{\mathbf R}(\operatorname{Spec}(B))$ contém o ponto fechado de
+$\operatorname{Spec}(B)$. Mas, como
+$U_{\mathbf R}(\operatorname{Spec}(B))$ é aberto em virtude de
+$(\mathrm R_{\mathrm{III}})$ e $\operatorname{Spec}(B)$ é o único
+conjunto aberto de $\operatorname{Spec}(B)$ que contém o ponto fechado, todos
+os anéis locais de $\operatorname{Spec}(B)$ possuem a propriedade
+$\boldsymbol R$, e em particular os de
+$\operatorname{Spec}(B\otimes_A K)$.
+
+III) \emph{Caso geral.} --- O caso $\dim(A)=0$ é trivial, pois então
+$A=k$; pode-se, portanto, limitar ao caso em que $\dim(A)\geqslant1$. Sabe-se
+(\EGALink{IV.6.12.7}{6.12.7}) que $\operatorname{Spec}(A)$ contém um aberto não vazio $V$ todos os pontos do qual
+são regulares; como $\dim(A)\geqslant1$, a interseção
+$V'$ de $V$ e do complementar do ponto fechado de
+$\operatorname{Spec}(A)$ é um aberto não vazio, que contém, portanto, o ponto
+genérico de $\operatorname{Spec}(A)$. Se provarmos que
+$f^{-1}(V')\subset U_{\mathbf R}(\operatorname{Spec}(B))$,
+a proposição estará demonstrada \emph{a fortiori}. Em outras palavras, basta
+ver que o conjunto $Z$, interseção de $f^{-1}(V')$ e do complementar
+de $U_{\mathbf R}(\operatorname{Spec}(B))$, é \emph{vazio}. Raciocinemos por
+absurdo: como, em virtude de $(\mathrm R_{\mathrm{III}})$,
+$U_{\mathbf R}(\operatorname{Spec}(B))$ é aberto em
+$\operatorname{Spec}(B)$, $Z$ é localmente fechado em
+$\operatorname{Spec}(B)$; se não fosse vazio, conteria um ponto
+$x$ tal que $\dim(\overline{\{x\}})\leqslant1$ (\EGALink{IV.5.1.10}{5.1.10}); como
+$f(x)\in V'$ é distinto do ponto fechado de $\operatorname{Spec}(A)$, $x$
+é distinto do ponto fechado de $\operatorname{Spec}(B)$, em outras palavras,
+$\dim(\overline{\{x\}})=1$. Vamos provar que isso é impossível,
+em outras palavras, que, se $\dim(\overline{\{x\}})=1$ e $f(x)\in V'$, então se tem
+$\boldsymbol R(\mathscr O_x)$. Em outros termos, trata-se de ver que,
+se $\mathfrak q$ é um ideal primo de $B$ tal que
+$\dim(B/\mathfrak q)=1$ e se $\mathfrak p=\varphi^{-1}(\mathfrak q)$ é
+distinto de $\mathfrak m$ e tal que $A_{\mathfrak p}$ é \emph{regular}, então
+tem-se $\boldsymbol R(B_{\mathfrak q})$. Como
+$\mathfrak p\ne\mathfrak m$, $\mathfrak m(B/\mathfrak q)$ não se reduz
+a 0, logo é um ideal de definição do anel local íntegro
+$B/\mathfrak q$ de dimensão 1; por outro lado, em virtude de (i), o corpo
+residual de $B/\mathfrak q$ é uma extensão finita do corpo residual $k$
+de $A/\mathfrak p$, logo $B/\mathfrak q$ é uma
+$(A/\mathfrak p)$-álgebra \emph{quase-finita} ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.4.4}{7.4.4}). Mas
+$A/\mathfrak p$ é completo e $B/\mathfrak q$ é separado para a topologia
+$\mathfrak m$-pré-ádica (que é idêntica à sua topologia de anel local);
+logo ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.4.1}{7.4.1}), $B/\mathfrak q$ é uma
+$(A/\mathfrak p)$-álgebra \emph{finita}. Além disso, por definição,
+o homomorfismo $A/\mathfrak p\to B/\mathfrak q$ é injetivo, logo (\textbf{0},
+\EGALink{0.16.1.5}{16.1.5}) tem-se
+$\dim(A/\mathfrak p)=\dim(B/\mathfrak q)=1$.
+Pode-se então aplicar aos anéis $A/\mathfrak p$ e
+$B/\mathfrak pB$ o resultado de II), pois os corpos residuais desses anéis
+locais são respectivamente os de $A$ e de $B$, e $B/\mathfrak pB$ é
+um $(A/\mathfrak p)$-módulo plano; além disso, tem-se
+$(B/\mathfrak pB)\otimes_{A/\mathfrak p}k=B\otimes_A k=B/\mathfrak mB$.
+Por conseguinte, os anéis locais de
+$\operatorname{Spec}((B/\mathfrak pB)
+\otimes_{A/\mathfrak p}\boldsymbol{k}(\mathfrak p))$
+verificam $\boldsymbol R$. Ora, $B_{\mathfrak q}/\mathfrak pB_{\mathfrak q}$
+é um dos anéis locais de
+$\operatorname{Spec}((B/\mathfrak pB)
+\otimes_{A/\mathfrak p}\boldsymbol{k}(\mathfrak p))$. Além disso,
+$B_{\mathfrak q}$ é um $A_{\mathfrak p}$-módulo plano, e
+$A_{\mathfrak p}$ é \emph{regular}. Ora, tem-se o lema seguinte:
+
+\oldpage[IV-2]{205}
+
+\begin{lemma}[7.5.1.1]
+\label{IV.2.s7.5.1.1-fr}
+Seja $\boldsymbol{C}$ uma subcategoria plena da categoria dos anéis
+locais noetherianos, tal que todo anel quociente de um anel de
+$\boldsymbol{C}$ ainda pertença a $\boldsymbol{C}$. Seja $\boldsymbol R(C)$ uma
+propriedade tal que, se $C\in\boldsymbol{C}$ e se $t$ é um elemento regular do
+ideal maximal de $C$ tal que $\boldsymbol R(C/tC)$ é verdadeira, então
+$\boldsymbol R(C)$ é verdadeira.
+
+Assim, sejam $C$ um anel local regular, $k$ seu corpo residual,
+$D$ um anel local que pertence a $\boldsymbol{C}$,
+$\varphi:C\to D$ um homomorfismo local que faz de $D$ um $C$-módulo plano.
+Então, se $\boldsymbol R(D\otimes_C k)$ é verdadeira, o mesmo ocorre com
+$\boldsymbol R(D)$.
+\end{lemma}
+
+\begin{proof}
+Raciocinemos por indução sobre $n=\dim(C)$, sendo o lema verdadeiro por hipótese
+se $n=0$, pois então $C=k$. Seja $t$ um elemento do ideal maximal
+$\mathfrak m$ de $C$ que não pertence a $\mathfrak m^2$; sabe-se então que
+$C/tC$ é regular e que $\dim(C/tC)=n-1$ ((\textbf{0}, \EGALink{0.17.1.8}{17.1.8}) e (\textbf{0}, \EGALink{0.16.3.4}{16.3.4})).
+Como $(D/tD)\otimes_{C/tC}k=D\otimes_C k$, e $D/tD\in\boldsymbol{C}$, a hipótese de indução mostra que
+$\boldsymbol R(D/tD)$ é verdadeira; além disso, $t$ é $C$-regular, logo também
+$D$-regular por planicidade (\textbf{0}$_{\mathrm I}$, \EGALink{0.6.3.4}{6.3.4}); a hipótese feita sobre
+$\boldsymbol R$ mostra, portanto, que $\boldsymbol R(D)$ é verdadeira.
+\end{proof}
+
+Para terminar a demonstração de (\EGALink{IV.7.5.1}{7.5.1}), basta aqui aplicar o
+lema (\EGALink{IV.7.5.1.1}{7.5.1.1}) tomando para $\boldsymbol{C}$ a categoria dos anéis locais
+dos espectros de anéis locais completos, levando em conta a hipótese
+$(\mathrm R_{\mathrm{IV}})$, e tomando para $C$ o anel
+$A_{\mathfrak p}$, para $D$ o anel $B_{\mathfrak q}$.
+\end{proof}
+
+\begin{corollary}[7.5.2]
+\label{IV.2.s7.5.2-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak m$ o ideal maximal de $A$,
+$k=A/\mathfrak m$ seu corpo residual, $B$ um anel local noetheriano,
+$\varphi:A\to B$ um homomorfismo local tal que:
+\begin{enumerate}
+\item[\emph{(i)}] O corpo residual de $B$ é uma extensão finita de $k$.
+\item[\emph{(ii)}] $B$ é um $A$-módulo plano.
+\end{enumerate}
+
+Seja, por outro lado, $\boldsymbol R(C)$ uma propriedade que verifica as condições
+$(\mathrm R_{\mathrm{II}})$ \textup{(\EGALink{IV.7.3.10}{7.3.10})}, $(\mathrm R_{\mathrm{III}})$
+\textup{(\EGALink{IV.7.3.18}{7.3.18})} e $(\mathrm R_{\mathrm{IV}})$ \textup{(\EGALink{IV.7.5.1}{7.5.1})}.
+
+Finalmente, seja
+$\boldsymbol R'(C)$ uma propriedade que verifica a condição seguinte:
+\begin{quote}
+$(\mathrm R_{\mathrm V})$ Se $C$, $D$ são dois anéis locais noetherianos,
+$\psi:C\to D$ um homomorfismo local tal que
+\[
+g={}^a\psi:\operatorname{Spec}(D)\to\operatorname{Spec}(C)
+\]
+seja um $\boldsymbol P$-morfismo, então a propriedade
+$\boldsymbol R'(C)$ implica $\boldsymbol R(D)$.
+\end{quote}
+
+Suponhamos que o morfismo canônico
+$\operatorname{Spec}(\widehat A)\to\operatorname{Spec}(A)$ seja um
+$\boldsymbol P'$-morfismo, em que $\boldsymbol P'$ se define a partir de
+$\boldsymbol R'$ como $\boldsymbol P$ a partir de $\boldsymbol R$ em
+\textup{(\EGALink{IV.7.5.0}{7.5.0})}.
+
+Assim, seja
+$f={}^a\varphi:\operatorname{Spec}(B)\to\operatorname{Spec}(A)$, e
+suponhamos que a propriedade
+$\boldsymbol P(\operatorname{Spec}(\widehat B
+\otimes_{\widehat A}k),k)$
+seja verdadeira. Então, para todo $x\in\operatorname{Spec}(A)$, a propriedade
+$\boldsymbol P(f^{-1}(x),\boldsymbol{k}(x))$ é verdadeira \textup{(em outras palavras,} $f$ \textup{é um}
+$\boldsymbol P$-morfismo).
+\end{corollary}
+
+\begin{proof}
+Procedamos ainda em duas etapas:
+
+I) \emph{Redução ao estudo dos anéis locais da fibra genérica.} ---
+Apliquemos ainda o lema (\EGALink{IV.7.3.16.2}{7.3.16.2}); a única diferença em relação ao
+raciocínio de I) em (\EGALink{IV.7.5.1}{7.5.1}) é que aqui o anel $A'$ é apenas um
+anel \emph{semilocal} íntegro, mas não necessariamente local; todo ideal maximal
+$\mathfrak n'$ de $B'$ está então acima de um ideal maximal $\mathfrak m'$
+de $A'$; como todo anel local de
+$\operatorname{Spec}(B'\otimes_{A'}K')$ é um anel local de
+$\operatorname{Spec}(B')$, portanto de um dos
+$\operatorname{Spec}(B'_{\mathfrak n'})$ (acima do ponto genérico de
+$\operatorname{Spec}(A'_{\mathfrak m'}))$, fica-se reduzido a provar que os
+anéis locais de
+$\operatorname{Spec}(B'_{\mathfrak n'}
+\otimes_{A'_{\mathfrak m'}}K')$
+possuem a propriedade $\boldsymbol R$. Ora, a definição de
+$\boldsymbol P'$ implica que, se $\boldsymbol P'(Z,k)$ é verdadeira, o mesmo ocorre
+com $\boldsymbol P'(Z\otimes_k k',k')$ para toda extensão finita
+$k'$ de $k$; o mesmo raciocínio que em (\EGALink{IV.7.3.7}{7.3.7}) prova que as fibras
+formais de $A'_{\mathfrak m'}$ possuem a propriedade $\boldsymbol P'$.
+Vê-se como na parte I) da demonstração de (\EGALink{IV.7.5.1}{7.5.1}) que
+$A'_{\mathfrak m'}$ e $B'_{\mathfrak n'}$ verificam as condições (i) e
+(ii) de (\EGALink{IV.7.5.2}{7.5.2}); por outro lado, se $k'$ é o corpo residual de
+$A'_{\mathfrak m'}$, a propriedade
+$\boldsymbol P(\operatorname{Spec}(\widehat{B}'_{\mathfrak n'}
+\otimes_{\widehat{A}'_{\mathfrak m'}}k'),k')$
+é verdadeira: com efeito, o completamento de $A'_{\mathfrak m'}$ é um dos
+anéis locais componentes de
+$\widehat{A}'=\widehat A\otimes_A A'$ e o completamento de
+$B'_{\mathfrak n'}$ um dos anéis locais componentes de
+$\widehat{B}'=\widehat B\otimes_B B'
+=\widehat B\otimes_A A'
+=\widehat B\otimes_{\widehat A}\widehat{A}'$;
+o raciocínio de I), em (\EGALink{IV.7.5.1}{7.5.1}), prova, portanto, nossa afirmação.
+
+Pode-se, portanto, limitar ao caso em que $A$ é, além disso, suposto \emph{íntegro}, e a
+provar que, se $K$ é o corpo de frações de $A$, \emph{os anéis locais de}
+$\operatorname{Spec}(B\otimes_A K)$ \emph{possuem a propriedade}
+$\boldsymbol R$.
+
+II) \emph{Redução ao caso em que $A$ e $B$ são completos.} --- Sejam $\xi$
+o ponto genérico de $\operatorname{Spec}(A)$, $y$ um ponto qualquer de
+$f^{-1}(\xi)$; trata-se de provar que
+$\boldsymbol R(\mathscr O_y)$ é verdadeira; levando em conta a condição
+$(\mathrm R_{\mathrm{II}})$, bastará ver que existe em
+$\operatorname{Spec}(\widehat B)$ um ponto $z$ acima de $y$ e tal que
+$\boldsymbol R(\mathscr O_z)$ é verdadeira. Ora, resulta da hipótese
+feita sobre $\operatorname{Spec}(\widehat B\otimes_{\widehat A}k)$ e de
+(\EGALink{IV.7.5.1}{7.5.1}) que o morfismo
+${}^a\widehat\varphi:\operatorname{Spec}(\widehat B)
+\to\operatorname{Spec}(\widehat A)$
+é um $\boldsymbol P$-morfismo. Por outro lado, para todo ponto
+$z\in\operatorname{Spec}(\widehat B)$ acima de $y$ (existem tais pontos,
+pois $\widehat B$ é um $B$-módulo fielmente plano), a imagem $x$ de $z$
+em $\operatorname{Spec}(\widehat A)$ pertence à fibra
+$h^{-1}(\xi)$ para o morfismo canônico
+$h:\operatorname{Spec}(\widehat A)\to\operatorname{Spec}(A)$; em virtude da
+hipótese feita sobre $A$, a propriedade
+$\boldsymbol R'(\mathscr O_x)$ é verdadeira; logo, em virtude de
+$(\mathrm R_{\mathrm V})$, $\boldsymbol R(\mathscr O_z)$ é verdadeira.
+C.Q.D.
+\end{proof}
+
+\begin{examples}[7.5.3]
+\label{IV.2.s7.5.3-fr}
+Consideremos as propriedades $\boldsymbol R(C)$ seguintes (sendo $C$ um \emph{anel
+local noetheriano}):
+\begin{enumerate}
+\item[(i)] (também denotada por $(\mathrm i_n)$) $\operatorname{coprof}(C)\leq n$.
+\oldpage[IV-2]{206}
+\item[(ii)] (também denotada por $(\mathrm{ii}_n)$) $C$ verifica $(\mathrm S_n)$.
+\item[(iii)] $C$ é um anel de Cohen-Macaulay.
+\item[(iv)] $C$ é um anel regular.
+\item[(v)] (também denotada por $(\mathrm v_n)$) $C$ é íntegro, integralmente
+fechado e verifica $(\mathrm R_n)$.
+\item[(vi)] $C$ é íntegro e integralmente fechado.
+\item[(vii)] $C$ é íntegro.
+\item[(viii)] $C$ é reduzido.
+\end{enumerate}
+
+Todas essas propriedades verificam $(\mathrm R_{\mathrm{III}})$, como se viu
+em (\EGALink{IV.7.3.19}{7.3.19}, (i)). Verificam também $(\mathrm R_{\mathrm{IV}})$: para
+(i), isso resulta de (\textbf{0}, \EGALink{0.16.4.10}{16.4.10}, (ii)), e, para (ii) e (iii), resulta de
+(\EGALink{IV.5.12.4}{5.12.4}) e do fato de que um anel local noetheriano completo é catenário
+(\EGALink{IV.5.6.4}{5.6.4}); para (iv), é um caso particular de (\textbf{0}, \EGALink{0.17.1.8}{17.1.8}); para (vii), isso
+decorre de (\EGALink{IV.3.4.5}{3.4.5}) e, para (viii), de (\EGALink{IV.3.4.6}{3.4.6}); para (vi), resulta de
+(\EGALink{IV.5.12.7}{5.12.7}) e de que um anel local noetheriano completo é catenário (\EGALink{IV.5.6.4}{5.6.4});
+finalmente, para (v), resulta do que precede e de (\EGALink{IV.5.12.5}{5.12.5}).
+
+Pode-se, portanto, aplicar o teorema (\EGALink{IV.7.5.1}{7.5.1}) quando $\boldsymbol R$ é qualquer
+uma das propriedades acima. Por outro lado, já se observou (\EGALink{IV.7.3.11}{7.3.11})
+que as propriedades (i) a (viii) verificam $(\mathrm R_{\mathrm{II}})$ (salvo
+para (vii), em que a verificação de $(\mathrm R_{\mathrm{II}})$ é consequência
+de (\EGALink{IV.2.1.14}{2.1.14})). No que diz respeito a $(\mathrm R_{\mathrm V})$, observe-se que, se
+nela se faz $\boldsymbol R'=\boldsymbol R$, a condição
+$(\mathrm R_{\mathrm V})$ reduz-se à condição
+$(\mathrm R'_{\mathrm I})$ de (\EGALink{IV.7.3.11}{7.3.11}), e observou-se que as propriedades (ii) a
+(vi), assim como (viii), verificam $(\mathrm R'_{\mathrm I})$ (\EGALink{IV.7.3.11}{7.3.11}); para a
+propriedade (i), pode-se tomar para $\boldsymbol R'$ a propriedade de ser um
+anel de Cohen-Macaulay, em virtude de (\EGALink{IV.6.3.2}{6.3.2}). Finalmente, para a propriedade (vii),
+a condição $(\mathrm R'_{\mathrm I})$ já não é verificada (nem, aliás,
+$(\mathrm R_{\mathrm I})$), como mostra o exemplo de (\EGALink{IV.6.15.11}{6.15.11}, (ii)) ou de
+(\EGALink{IV.6.5.5}{6.5.5}, (ii)). Por outro lado, $(\mathrm R_{\mathrm V})$ é então verdadeira quando
+se toma para $\boldsymbol R'$ a propriedade de ser \emph{regular}: basta, com
+efeito, aplicar o lema (\EGALink{IV.7.5.1.1}{7.5.1.1}) tomando para $\boldsymbol{C}$ a categoria
+de todos os anéis locais noetherianos, e para $\boldsymbol R(C)$ a propriedade
+de ser íntegro; isso é possível em virtude de (\EGALink{IV.3.4.5}{3.4.5}).
+
+Vê-se assim, em particular, que, quando $\boldsymbol R$ é qualquer uma
+das propriedades (i) a (viii), a conclusão do corolário (\EGALink{IV.7.5.2}{7.5.2}) é aplicável
+quando se supõe que \emph{as fibras formais de} $A$ \emph{são geometricamente
+regulares} (cf. (\EGALink{IV.7.8.2}{7.8.2})).
+\end{examples}
+
+\begin{remarks}[7.5.4]
+\EGAReaderTarget{ega4.c04.item.7-5-4}{IV.2.s7.5.4-fr}
+\begin{enumerate}
+\item[(i)] Seria interessante saber se o teorema (\EGALink{IV.7.5.1}{7.5.1})
+subsiste sem a hipótese de finitude (i) sobre o corpo residual de $B$. A
+resposta é afirmativa quando o corpo residual $k$ de $A$ é de
+característica 0, como se vê utilizando os resultados de Hironaka sobre
+a resolução das singularidades (cf. (\EGALink{IV.7.9.8}{7.9.8})). Assinalemos o caso particular
+seguinte da questão levantada aqui: sejam $A$ e $B$ dois anéis
+noetherianos completos, $k$ o corpo residual de $A$,
+$\varphi:A\to B$ um homomorfismo local que faz de $B$ uma $A$-álgebra
+\emph{formalmente suave} (\textbf{0}, \EGALink{0.19.3.1}{19.3.1}) (o que equivale a dizer que $B$ é um
+$A$-módulo plano e que $B\otimes_A k$ é geometricamente regular sobre $k$
+(\textbf{0}, \EGALink{0.19.7.1}{19.7.1})). Então as fibras do morfismo
+${}^a\varphi:\operatorname{Spec}(B)\to\operatorname{Spec}(A)$ são
+geometricamente regulares? Assim ocorre quando o corpo residual $k'$ de
+$B$ é uma extensão \emph{finita} de $k$, por (\EGALink{IV.7.5.1}{7.5.1}); pode-se demonstrar que a
+resposta ainda é afirmativa quando $k'$ é uma extensão \emph{de tipo finito} de
+$k$. Ignoramos a resposta quando $B\otimes_A k$ é um corpo igual ao
+\emph{fecho separável} de $k$.
+
+\item[(ii)] Poder-se-ia enunciar um resultado análogo a (\EGALink{IV.7.5.1}{7.5.1}) relativo
+a um $A$-módulo $M$, um $B$-módulo $N$, ambos de tipo finito, acerca das
+propriedades de
+$(M\otimes_A N)_y\otimes_{\mathscr O_x}\boldsymbol{k}(y)$,
+em que $y$ percorre $\operatorname{Spec}(B)$ e $x=f(y)$, que decorrem de propriedades
+do mesmo tipo de $M_x$ e $N_y$.
+
+\item[(iii)] Quando a propriedade $\boldsymbol R$ verifica as condições
+$(\mathrm R'_{\mathrm I})$, $(\mathrm R_{\mathrm{II}})$,
+$(\mathrm R_{\mathrm{III}})$ e $(\mathrm R_{\mathrm{IV}})$ e as
+hipóteses (i) e (ii) de (\EGALink{IV.7.5.2}{7.5.2}) são satisfeitas, então, das propriedades
+$\boldsymbol R(A)$ e
+$\boldsymbol P(\operatorname{Spec}(\widehat B
+\otimes_{\widehat A}k),k)$
+deduz-se $\boldsymbol R(B)$. É o caso, como se viu (\EGALink{IV.7.5.3}{7.5.3}), das
+propriedades dadas como exemplos em (\EGALink{IV.7.5.3}{7.5.3}), salvo (i) e (vii). No que
+concerne a (vii), é, contudo, plausível que a resposta à questão
+seguinte seja afirmativa: seja $\varphi:A\to B$ um homomorfismo local
+de anéis locais noetherianos, que faz de $B$ um $A$-módulo \emph{plano}. Suponhamos que
+$A$ seja \emph{completo}, \emph{íntegro} e \emph{geometricamente unirramificado} e que a fibra
+$\operatorname{Spec}(B\otimes_A k)$ (em que $k$ é o corpo residual de $A$) seja
+\emph{geometricamente localmente íntegra}; então é verdade que $B$ é \emph{íntegro}?
+Pode-se demonstrá-lo quando $k$ é de característica 0, utilizando a
+resolução das singularidades de Hironaka (\EGALink{IV.7.9.8}{7.9.8}); pode-se mostrar também que a
+resposta é afirmativa quando $B$ é uma $A$-álgebra essencialmente de
+tipo finito (\EGALink{IV.1.3.8}{1.3.8}) (cf. (\EGALink{IV.11.3.10}{11.3.10}) e (\EGALink{IV.11.3.11}{11.3.11})) ou quando
+$\operatorname{Spec}(B\otimes_A k)$ é \emph{geometricamente normal} (pois resulta
+então de (\EGALink{IV.7.5.3}{7.5.3}) que o morfismo
+$\operatorname{Spec}(B)\to\operatorname{Spec}(A)$ é normal, logo se conclui
+por (\EGALink{IV.6.15.10}{6.15.10})). Mas, mesmo supondo que o corpo residual de $B$ é igual
+ao de $A$ e que $B$ também é completo, ignoramos se a resposta é
+afirmativa no caso geral.
+
+\item[(iv)] Consideremos a propriedade $\boldsymbol R(C)$: « $C$ é
+reduzido, equidimensional e verifica $(\mathrm R_n)$ »; ela verifica
+$(\mathrm R_{\mathrm{IV}})$, em virtude de (\EGALink{IV.5.12.5}{5.12.5}), mas ignora-se, por outro lado, se
+verifica $(\mathrm R'_{\mathrm I})$, $(\mathrm R_{\mathrm{II}})$ ou
+$(\mathrm R_{\mathrm{III}})$, provindo as dificuldades da verificação da
+equidimensionalidade.
+\end{enumerate}
+\end{remarks}
+
+\oldpage[IV-2]{207}
+
+Na continuação deste número, vamos aplicar (\EGALink{IV.7.5.1}{7.5.1}) ao estudo dos
+\emph{produtos tensoriais completados} $A\widehat\otimes_k B$ de anéis locais
+noetherianos que são álgebras sobre um corpo $k$.
+
+\begin{lemma}[7.5.5]
+\label{IV.2.s7.5.5-fr}
+Sejam $k$ um corpo, $A$, $B$ dois anéis locais noetherianos completos
+que contêm $k$, sendo o corpo residual de $A$ uma extensão finita de $k$. Seja
+$C$ o produto tensorial completado $A\widehat\otimes_k B$
+\textup{(\textbf{0}$_{\mathrm I}$, \EGALink{0.7.7.5}{7.7.5})}. Então:
+\begin{enumerate}
+\item[\emph{(i)}] $C$ é um anel semilocal noetheriano completo.
+\item[\emph{(ii)}] $C$ é um $A$-módulo plano e um $B$-módulo plano.
+\item[\emph{(iii)}] Se $\mathfrak m$ é o ideal maximal de $A$,
+$\mathfrak mC$ está contido no radical de $C$, e $C/\mathfrak mC$ é
+isomorfo a $(A/\mathfrak m)\otimes_k B$.
+\item[\emph{(iv)}] Os corpos residuais dos componentes locais de $C$ são
+extensões finitas do corpo residual de $B$.
+\end{enumerate}
+\end{lemma}
+
+As propriedades (i), (iii) e a primeira afirmação de (ii) são casos
+particulares de (\textbf{0}, \EGALink{0.19.7.1.2}{19.7.1.2}). Para provar que $C$ é um $B$-módulo plano,
+observemos que, para todo $h>0$,
+$C/\mathfrak m^hC=(A/\mathfrak m^h)\otimes_k B$
+é um $B$-módulo plano, pois $k$ é um corpo; basta, portanto, aplicar
+(\textbf{0}$_{\mathrm{III}}$, \EGALink{0.10.2.6}{10.2.6}) a cada um dos componentes locais de $C$ (dos quais $C$
+é o produto direto). Finalmente, se $\mathfrak n$ é o ideal maximal de $B$, os
+corpos residuais dos componentes locais de $C$ são também os dos componentes
+locais do anel artiniano
+$(A/\mathfrak m)\otimes_k(B/\mathfrak n)$, que, por hipótese, são
+extensões finitas de $B/\mathfrak n$.
+
+\begin{proposition}[7.5.6]
+\label{IV.2.s7.5.6-fr}
+Sejam $k$ um corpo, $A$, $B$ dois anéis locais noetherianos completos
+que contêm $k$, e cujos corpos residuais são extensões finitas de $k$.
+Seja, por outro lado, $\boldsymbol R$ uma propriedade que verifica as condições
+$(\mathrm R'_{\mathrm I})$, $(\mathrm R_{\mathrm{III}})$ e
+$(\mathrm R_{\mathrm{IV}})$ \textup{(sendo a propriedade $\boldsymbol P$ definida a
+partir de $\boldsymbol R$ por (\EGALink{IV.7.5.0}{7.5.0}))}. Suponhamos que $\boldsymbol R(A)$ seja
+verdadeira, assim como $\boldsymbol P(\operatorname{Spec}(B),k)$ \textup{(o que significa que,
+para toda extensão finita $k'$ de $k$ e para cada um dos anéis locais
+completos $B'_i$ cujo produto direto é $B\otimes_k k'$,
+$\boldsymbol R(B'_i)$ é verdadeira)}. Então, para cada um dos anéis locais completos
+$C_j$ dos quais $A\widehat\otimes_k B$ é o produto direto,
+$\boldsymbol R(C_j)$ é verdadeira.
+\end{proposition}
+
+\begin{proof}
+Resulta de (\EGALink{IV.7.5.5}{7.5.5}, (iii)) que cada um dos homomorfismos $A\to C_j$ é local
+e de (\EGALink{IV.7.5.5}{7.5.5}, (ii)) que cada um dos $C_j$ é um $A$-módulo plano; finalmente, por
+(\EGALink{IV.7.5.5}{7.5.5}, (iv)), os corpos residuais dos $C_j$ são extensões finitas de
+$A/\mathfrak m$. Por outro lado, a propriedade
+$\boldsymbol P(\operatorname{Spec}(C\otimes_A(A/\mathfrak m)),A/\mathfrak m)$
+é verdadeira, pois $C/\mathfrak mC=(A/\mathfrak m)\otimes_kB$, e a afirmação
+resulta da definição de $\boldsymbol P$ e da hipótese de que
+$A/\mathfrak m$ é uma extensão \emph{finita} de $k$. Todas as condições de
+(\EGALink{IV.7.5.1}{7.5.1}) são, portanto, verificadas para os homomorfismos locais $A\to C_j$ e os
+morfismos correspondentes
+$\operatorname{Spec}(C_j)\to\operatorname{Spec}(A)$ são, portanto,
+$\boldsymbol P$-\emph{morfismos}; a conclusão resulta então de
+$(\mathrm R'_{\mathrm I})$ e da hipótese de que $\boldsymbol R(A)$ é verdadeira.
+\end{proof}
+
+\begin{corollary}[7.5.7]
+\label{IV.2.s7.5.7-fr}
+(Chevalley). --- Sejam $k$ um corpo perfeito \textup{(resp.} algebricamente fechado), $A$,
+$B$ dois anéis locais noetherianos completos que contêm $k$ e cujos corpos
+residuais são extensões finitas de $k$. Então, se $A$ e $B$ são reduzidos
+\textup{(resp.} íntegros), o produto tensorial completado $A\widehat\otimes_k B$ é
+reduzido \textup{(resp.} íntegro).
+\end{corollary}
+
+\begin{proof}
+I) Suponhamos $k$ perfeito, $A$ e $B$ reduzidos; sejam $A_i$ (resp. $B_j$) os
+quocientes de $A$ (resp. $B$) por seus ideais primos minimais
+($1\leq i\leq r$, $1\leq j\leq s$), que são completos; a hipótese implica
+que $A$ (resp. $B$) se identifica com um subanel do produto direto dos $A_i$
+(resp. $B_j$); sendo os produtos tensoriais tomados sobre um corpo,
+$A\otimes_kB$ identifica-se com um subanel do produto direto dos
+$A_i\otimes_kB_j$, e verifica-se imediatamente que a topologia produto tensorial
+de $A\otimes_kB$ é induzida pelo produto das topologias dos
+$A_i\otimes_kB_j$. Resulta disso que $A\widehat\otimes_kB$ se identifica com um
+subanel do produto direto dos $A_i\widehat\otimes_kB_j$, e fica-se, portanto,
+reduzido ao caso em que $A$ e $B$ são \emph{íntegros}. Sejam então $A'$ e $B'$ os
+fechos integrais de $A$ e $B$ respectivamente; sabe-se, pelo teorema de
+finitude de Nagata (\textbf{0}, \EGALink{0.23.1.6}{23.1.6}), que $A'$ (resp. $B'$) é um $A$-módulo (resp.
+$B$-módulo) de tipo finito e um anel local completo. Além disso,
+$A\widehat\otimes_kB$ identifica-se com um subanel de
+$A'\widehat\otimes_kB'$: com efeito, bastará provar que
+$A\widehat\otimes_kB$ se identifica com um subanel de
+$A'\widehat\otimes_kB$, e este último com um subanel de
+$A'\widehat\otimes_kB'$. Isso resulta do lema seguinte:
+
+\begin{lemma}[7.5.7.1]
+\label{IV.2.s7.5.7.1-fr}
+Sejam $A$, $B$ dois anéis locais noetherianos completos que contêm um corpo
+$k$ e cujos corpos residuais são extensões finitas de $k$. Seja
+$\mathfrak m$ o ideal maximal de $A$. Para todo $A$-módulo $M$ de tipo finito
+(munido da topologia $\mathfrak m$-ádica), o produto tensorial completado
+$M\widehat\otimes_kB$ \textup{(\textbf{0}$_{\mathrm I}$, \EGALink{0.7.7.1}{7.7.1})} identifica-se canonicamente com
+$M\otimes_A(A\widehat\otimes_kB)$.
+\end{lemma}
+
+\begin{proof}
+Com efeito, tem-se um isomorfismo canônico
+$M\otimes_kB\xrightarrow{\sim}M\otimes_A(A\otimes_kB)$, logo um homomorfismo
+canônico composto
+\[
+\varphi:M\otimes_kB\xrightarrow{\sim}M\otimes_A(A\otimes_kB)
+\longrightarrow M\otimes_A(A\widehat\otimes_kB)
+\]
+e é imediato que esse homomorfismo é contínuo para as topologias
+produtos tensoriais; além disso, $M\otimes_A(A\widehat\otimes_kB)$ é separado e
+completo ((\EGALink{IV.7.5.5}{7.5.5}) e (\textbf{0}$_{\mathrm I}$, \EGALink{0.7.7.8}{7.7.8})), logo se tem também, por completamento,
+um homomorfismo contínuo
+\[
+\widehat\varphi:M\widehat\otimes_kB\longrightarrow
+M\otimes_A(A\widehat\otimes_kB)
+\]
+
+\oldpage[IV-2]{208}
+
+É imediato que esse homomorfismo é bijetivo quando $M$ é livre de
+tipo finito; como se tem uma sequência exata $L'\to L\to M\to0$, em que $L$ e $L'$ são
+$A$-módulos livres de tipo finito, deduz-se um diagrama comutativo
+\[
+\xymatrix{
+L'\widehat\otimes_kB \ar[r] \ar[d] &
+L\widehat\otimes_kB \ar[r] \ar[d] &
+M\widehat\otimes_kB \ar[r] \ar[d] & 0 \\
+L'\otimes_A(A\widehat\otimes_kB) \ar[r] &
+L\otimes_A(A\widehat\otimes_kB) \ar[r] &
+M\otimes_A(A\widehat\otimes_kB) \ar[r] & 0
+}
+\]
+em que as linhas são exatas (a primeira em virtude da definição do produto
+tensorial completado e de (\textbf{0}$_{\mathrm{III}}$, \EGALink{0.13.2.2}{13.2.2})); sendo as duas primeiras
+setas verticais bijeções, o mesmo ocorre com a terceira.
+\end{proof}
+
+O fato de que $A\widehat\otimes_kB$ se identifica com um subanel de
+$A'\otimes_A(A\widehat\otimes_kB)$ resulta então de que $A$ é um
+subanel de $A'$ e de que $A\widehat\otimes_kB$ é um $A$-módulo plano
+(\EGALink{IV.7.5.5}{7.5.5}). Pode-se assim supor, além disso, que $A$ e $B$ são \emph{integralmente
+fechados}; como, além disso, $k$ é suposto \emph{perfeito}, $\operatorname{Spec}(A)$ e
+$\operatorname{Spec}(B)$ são \emph{geometricamente normais} sobre $k$ em virtude de
+(\EGALink{IV.6.7.7}{6.7.7}, \emph{b)}); pode-se então aplicar (\EGALink{IV.7.5.6}{7.5.6}) tomando para
+$\boldsymbol R$ a propriedade (vi) de (\EGALink{IV.7.5.3}{7.5.3}).
+
+II) Suponhamos $k$ algebricamente fechado, $A$ e $B$ íntegros. O raciocínio de
+I) reduz ainda ao caso em que $A$ e $B$ são \emph{integralmente fechados}; resulta então
+de (\EGALink{IV.7.5.6}{7.5.6}) que $\operatorname{Spec}(A\widehat\otimes_kB)$ é \emph{normal}, logo
+$A\widehat\otimes_kB$ é produto direto de anéis locais completos
+integralmente fechados, e tudo se reduz a ver que $A\widehat\otimes_kB$ é um
+anel \emph{local}; basta, para isso, verificar que, se $\mathfrak m$ e
+$\mathfrak n$ são os ideais maximais de $A$ e $B$,
+$(A/\mathfrak m)\otimes_k(B/\mathfrak n)$ é um anel local (ver a
+demonstração de (\textbf{0}, \EGALink{0.19.7.1.2}{19.7.1.2})); mas, como $A/\mathfrak m$ e
+$B/\mathfrak n$ são extensões finitas de $k$, são idênticas a
+$k$, de onde a conclusão.
+\end{proof}
+
+\begin{remark}[7.5.8]
+\label{IV.2.s7.5.8-fr}
+Seria interessante determinar se, em (\EGALink{IV.7.5.7}{7.5.7}), pode-se substituir
+a hipótese de que $k$ é perfeito ou algebricamente fechado pela hipótese de que
+$\operatorname{Spec}(A)$ ou $\operatorname{Spec}(B)$ é \emph{geometricamente
+íntegro} sobre $k$, ou pelo menos pela hipótese de que $A$ (por exemplo) é
+íntegro e contém um subanel $A_0$ isomorfo a um anel de séries
+formais $k[[T_1,\ldots,T_n]]$, tal que o corpo de frações $K$ de $A$ é
+\emph{separável} sobre o corpo de frações $K_0$ de $A_0$ (pode-se mostrar que essa
+condição implica que $A$ é geometricamente íntegro sobre $k$, e que as
+duas propriedades são equivalentes quando $[k:k^p]$ é finito (sendo $p$
+o expoente característico de $k$)). Do mesmo modo, seria desejável desenvolver
+variantes de (\EGALink{IV.7.5.6}{7.5.6}) e (\EGALink{IV.7.5.7}{7.5.7}) em que se enfraqueceria a hipótese de finitude
+dos corpos residuais de $A$ e $B$, supondo, por exemplo, que apenas um deles
+é extensão finita de $k$, sendo o outro qualquer.
+\end{remark}
+
+
+%
+%
+\subsection{Aplicações: I. Anéis japoneses locais.}
+\label{IV.2.ss7.6-fr}
+
+\begin{proposition}[7.6.1]
+\label{IV.2.s7.6.1-fr}
+Seja $A$ um anel local noetheriano reduzido cujas fibras formais são
+geometricamente normais. Então o completamento $\widehat A$ é reduzido, o
+fecho integral $A'$ de $A$ em seu anel total de frações é uma
+$A$-álgebra finita (portanto um anel noetheriano semilocal) e seu completamento
+$\widehat{A}'$ é isomorfo ao fecho integral de $\widehat A$ em seu
+anel total de frações.
+\end{proposition}
+
+\begin{proof}
+As fibras formais de $A$ são \emph{a fortiori} geometricamente reduzidas, logo
+a hipótese de que $A$ é reduzido implica que o mesmo ocorre com $\widehat A$,
+em virtude de (\EGALink{IV.7.3.17}{7.3.17}). Sejam $\mathfrak p_i$ ($1\leq i\leq n$) os ideais
+primos minimais de $A$, e seja $B_i=A/\mathfrak p_i$; as fibras formais
+dos anéis locais $B_i$ são então também geometricamente normais (\EGALink{IV.7.3.15}{7.3.15}),
+logo os $\widehat B_i$ são também reduzidos e resulta de (\textbf{0}, \EGALink{0.23.1.7}{23.1.7}, (i))
+que o fecho integral $B'_i$ de $B_i$ em seu corpo de frações é um
+$B_i$-módulo de tipo finito, portanto um $A$-módulo de tipo finito; como $A'$ é
+produto direto dos $B'_i$ (\textbf{II}, \EGALink{II.6.3.8}{6.3.8}), vê-se que $A'$ é um $A$-módulo de
+tipo finito. Sejam $\mathfrak m_j$ ($1\leq j\leq r$) os ideais maximais do
+anel semilocal $A'$; sabe-se que o completamento $\widehat{A}'$ de $A'$
+se identifica com o produto direto dos completamentos
+$\widehat{A}'_{\mathfrak m_j}$ dos $A'_{\mathfrak m_j}$ (Bourbaki,
+\oldpage[IV-2]{209}
+\emph{Alg. comm.}, cap. III, § 2, n\textsuperscript{o} 13, cor. da prop. 19).
+Ora, resulta da hipótese e de (\EGALink{IV.7.3.15}{7.3.15}) que as fibras formais dos
+$A'_{\mathfrak m_j}$ são geometricamente normais; como
+$\operatorname{Spec}(A')$ é normal por definição, o mesmo ocorre com os
+$\operatorname{Spec}(A'_{\mathfrak m_j})$, e deduz-se, portanto, de (\EGALink{IV.7.3.17}{7.3.17}) que
+$\operatorname{Spec}(\widehat{A}'_{\mathfrak m_j})$ é normal para todo $j$,
+logo também $\operatorname{Spec}(\widehat{A}')$. Por outro lado (Bourbaki,
+\emph{Alg. comm.}, cap. IV, § 2, n\textsuperscript{o} 5, cor. 3 da prop. 9
+e cap. III, § 3, n\textsuperscript{o} 4, teorema 3), $\widehat{A}'$ identifica-se
+com $A'\otimes_A\widehat A$, pois $A'$ é um $A$-módulo de tipo finito; como
+$A'$ contém $A$ e está contido no anel total de frações $R$ de $A$,
+e $\widehat A$ é um $A$-módulo plano, $\widehat{A}'$ contém
+$\widehat A$ e está contido em $R'=R\otimes_A\widehat A$; finalmente, como
+$\widehat A$ é um $A$-módulo plano, todo elemento regular de $A$ é também
+$\widehat A$-regular (\textbf{0}$_{\mathrm I}$, \EGALink{0.6.3.4}{6.3.4}); logo $R'$ identifica-se
+canonicamente com um subanel do anel total de frações $R''$ de
+$\widehat A$ (Bourbaki, \emph{Alg. comm.}, cap. II, § 2,
+n\textsuperscript{o} 1, \emph{Observação} 7). Como
+$\operatorname{Spec}(\widehat{A}')$ é normal e $\widehat{A}'$ é um
+$\widehat A$-módulo de tipo finito, $\widehat{A}'$ é de fato o fecho
+integral de $\widehat A$ em $R''$.
+\end{proof}
+
+\begin{corollary}[7.6.2]
+\label{IV.2.s7.6.2-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.7.6.1}{7.6.1})}, há uma correspondência biunívoca canônica
+entre o conjunto dos ideais maximais $\mathfrak m_j$ de $A'$ \textup{(em outras palavras,
+o conjunto dos pontos de $\operatorname{Spec}(A')$ acima do ponto fechado de
+$A$)} e o conjunto dos ideais primos minimais $\mathfrak q_j$ de
+$\widehat A$ \textup{(em outras palavras, o conjunto dos pontos maximais de
+$\operatorname{Spec}(\widehat A)$)}; nessa correspondência, o completamento
+$\widehat{A}'_{\mathfrak m_j}$ de $A'_{\mathfrak m_j}$ é isomorfo ao
+fecho integral de $\widehat A/\mathfrak q_j$.
+\end{corollary}
+
+\begin{proof}
+Sabe-se, com efeito, que o fecho integral de $\widehat A$ em seu anel
+total de frações é produto direto dos fechos integrais dos
+$\widehat A/\mathfrak q_j$, que são anéis locais completos (\textbf{0}, \EGALink{0.23.1.6}{23.1.6}).
+\end{proof}
+
+\begin{corollary}[7.6.3]
+\label{IV.2.s7.6.3-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.7.6.1}{7.6.1})}, para que $\widehat A$ seja íntegro, é necessário e
+suficiente que $A$ seja unirramificado; para que $\widehat A$ seja geometricamente
+unirramificado, é necessário e suficiente que $A$ o seja.
+\end{corollary}
+
+\begin{proof}
+É um caso particular de (\EGALink{IV.7.6.2}{7.6.2}).
+\end{proof}
+
+\begin{theorem}[7.6.4]
+\EGAReaderTarget{ega4.c04.thm.7-6-4}{IV.2.s7.6.4-fr}
+(Zariski-Nagata). --- Seja $A$ um anel semilocal noetheriano. As condições
+seguintes são equivalentes:
+\begin{enumerate}
+\item[\emph{a)}] Para toda $A$-álgebra finita reduzida $C$, o completamento
+$\widehat C$ é um anel reduzido.
+\item[\emph{a$'$)}] Para todo anel quociente íntegro $B$ de $A$, de corpo de
+frações $K$, o completamento $\widehat B$ é reduzido, e os corpos componentes
+$L_i$ do anel total de frações de $\widehat B$ são extensões
+separáveis de $K$.
+\item[\emph{a$''$)}] As fibras formais de $A$ são geometricamente reduzidas
+\textup{(em outras palavras, para todo anel quociente íntegro $B$ de $A$, de corpo de
+frações $K$, a $K$-álgebra $\widehat B\otimes_BK$ é separável (\EGALink{IV.4.6.2}{4.6.2}))}.
+\item[\emph{b)}] Todo anel quociente íntegro $B$ de $A$ é um anel
+japonês.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Para mostrar que \emph{a)} implica \emph{a$'$)}, basta verificar que os $L_i$ são
+extensões separáveis de $K$, ou ainda (\EGALink{IV.4.6.1}{4.6.1}) que, para toda extensão
+finita $K'$ de $K$, o anel $\widehat B\otimes_BK'$ é reduzido; ora, $K'$ é
+gerado por um número finito de elementos inteiros sobre $B$, e estes últimos
+geram uma sub-$B$-álgebra finita $B'$ de $K'$, da qual $K'$ é corpo de
+frações. Tem-se $\widehat{B}'=\widehat B\otimes_BB'$
+((\textbf{0}$_{\mathrm I}$, \EGALink{0.7.3.3}{7.3.3}) e Bourbaki, \emph{Alg. comm.}, cap. IV, § 2,
+n\textsuperscript{o} 5, cor. 3 da
+\oldpage[IV-2]{210}
+prop. 9), logo
+$\widehat B\otimes_BK'=\widehat{B}'\otimes_{B'}K'$ por associatividade do produto
+tensorial; mas $B'$ é uma $A$-álgebra íntegra finita, logo $\widehat{B}'$ é
+um anel reduzido em virtude de $a)$, e, como $\widehat{B}'$ é um $B'$-módulo
+plano, os elementos $\neq0$ de $B'$ são $\widehat{B}'$-regulares, o que
+implica que $\widehat{B}'\otimes_{B'}K'$ se identifica com um subanel do
+anel total de frações de $\widehat{B}'$, e \emph{a fortiori} é reduzido.
+
+Para ver que $a')$ implica $a'')$, consideremos um ponto qualquer $x$ de
+$X=\operatorname{Spec}(A)$, e seja $Y$ o subesquema fechado íntegro de $X$
+que tem $\overline{\{x\}}$ por espaço subjacente; tem-se
+$Y=\operatorname{Spec}(B)$, em que $B$ é um anel quociente íntegro de $A$, e
+$\operatorname{Spec}(\widehat B)=Y\times_X\operatorname{Spec}(\widehat A)$,
+de modo que a fibra formal de $A$ no ponto $x$ é a mesma que a de
+$B$, ou ainda é igual a $\operatorname{Spec}(\widehat B\otimes_BK)$. Como
+os anéis locais de $\operatorname{Spec}(\widehat B\otimes_BK)$ são os de
+$\operatorname{Spec}(\widehat B)$ nos pontos da fibra de $x$, a hipótese
+implica que $\widehat B\otimes_BK$ é reduzido, e as condições de $a')$
+implicam, portanto, que $\widehat B\otimes_BK$ é uma $K$-álgebra separável
+(\EGALink{IV.4.6.1}{4.6.1}).
+
+A condição $a'')$ implica $a)$, pois resulta de (\EGALink{IV.7.3.15}{7.3.15}) que as fibras
+formais de $C$ são então geometricamente reduzidas, e, se $C$ é reduzido,
+o mesmo ocorre, portanto, com $\widehat C$ (caso particular de (\EGALink{IV.7.3.17}{7.3.17})).
+
+O fato de que $a')$ implica $b)$ é um caso particular de (\textbf{0}, \EGALink{0.23.1.7}{23.1.7}). Resta,
+portanto, provar que $b)$ implica $a)$. Observemos que, se $C$ é uma $A$-álgebra
+finita, para todo ideal primo $\mathfrak q$ de $C$, a imagem inversa
+$\mathfrak p$ de $\mathfrak q$ em $A$ é um ideal primo e
+$C/\mathfrak q$ é uma $(A/\mathfrak p)$-álgebra finita, logo a hipótese $b)$
+implica que todo anel quociente íntegro de $C$ é um anel japonês. Fica-se
+assim reduzido a provar que, sob a hipótese $b)$, \emph{o completamento de todo quociente
+íntegro de $A$ é reduzido}. Raciocinemos por indução sobre $n=\dim(A)$,
+sendo a afirmação trivial para $n=0$; substituindo $A$ pelos quocientes de
+$A$ por seus ideais primos minimais $\mathfrak p_i$, pode-se limitar ao caso
+em que $A$ é íntegro (sendo todo quociente íntegro de $A$ quociente de um dos
+$A/\mathfrak p_i$). Para todo ideal primo $\mathfrak p\neq0$, a hipótese de
+indução já mostra que o completamento de $A/\mathfrak p$ é reduzido, e
+basta, portanto, provar que $\widehat A$ é reduzido. Além disso, o fecho
+integral $A'$ de $A$ é por hipótese um $A$-módulo de tipo finito, portanto um
+anel semilocal noetheriano e $\widehat A$ identifica-se com um subanel de
+$\widehat{A}'$ ((\textbf{0}$_{\mathrm I}$, \EGALink{0.7.3.3}{7.3.3}) e Bourbaki, \emph{Alg. comm.}, cap.
+IV, § 2, n\textsuperscript{o} 5, cor. 3 da prop. 9); bastará, portanto,
+provar que $\widehat{A}'$ é reduzido; viu-se acima que a hipótese $b)$
+é também verificada por $A'$, que, por outro lado, é também de dimensão $n$
+(\textbf{0}, \EGALink{0.16.1.5}{16.1.5}); pode-se, portanto, limitar ao caso em que $A$ é \emph{integralmente fechado}. Seja
+$t\neq0$ um elemento do radical de $A$, e sejam $\mathfrak q_j$
+($1\leq j\leq n$) os ideais primos minimais entre aqueles que contêm $tA$; tem-se
+as propriedades seguintes:
+\begin{enumerate}
+\item[(i)] $t$ é regular.
+\item[(ii)] $A/tA$ não tem ideais primos associados imersos.
+\item[(iii)] Os $A_{\mathfrak q_j}$ são anéis de valoração
+discreta.
+\item[(iv)] Os completamentos dos $A/\mathfrak q_j$ são reduzidos.
+\end{enumerate}
+
+Com efeito, (i) é trivial, pois $A$ é íntegro e $t\neq0$. Como $A$ é
+integralmente fechado, $A/tA$ verifica $(\mathrm S_1)$, isto é (\EGALink{IV.5.7.7}{5.7.7}), não
+tem ideais primos associados imersos (Bourbaki, \emph{Alg. comm.}, cap. VII,
+§ 1, n\textsuperscript{o} 4, prop. 8). Ainda porque $A$ é
+integralmente
+\oldpage[IV-2]{211}
+fechado, os $A_{\mathfrak q_j}$ o são e sabe-se (\emph{loc. cit.}) que esses
+anéis são de dimensão 1, portanto são anéis de valoração discreta,
+de onde (iii). Finalmente, (iv) provém da hipótese de indução. A demonstração
+estará concluída se provarmos o
+
+\begin{lemma}[7.6.4.1]
+\label{IV.2.s7.6.4.1-fr}
+(Zariski). --- Sejam $A$ um anel semilocal noetheriano, $t$ um elemento de
+seu radical que verifica as condições \textup{(i)} a \textup{(iv)} precedentes; então
+$\widehat A$ é reduzido.
+\end{lemma}
+
+\begin{proof}
+Ponhamos, para simplificar, $A'=\widehat A$, e consideremos $t$ como um elemento de
+$A'$; tem-se $A'/tA'=(A/tA)\otimes_AA'$, e, como $A'$ é um $A$-módulo plano,
+resulta de (\EGALink{IV.3.3.1}{3.3.1}) que os ideais primos de $A'$ associados ao $A'$-módulo
+$A'/tA'$ são os ideais primos $\mathfrak q'_{jh}$ tais que
+$\mathfrak q'_{jh}$ está acima de $\mathfrak q_j$ e é associado ao
+$k_j$-módulo $(A'/tA')\otimes_Ak_j$, em que $k_j$ é o corpo de frações de
+$A/\mathfrak q_j$. Ora,
+$\operatorname{Spec}((A'/tA')\otimes_Ak_j)$ é a fibra formal de $A$ no
+ponto $\mathfrak q_j$, ou também a de $A/\mathfrak q_j$ no ponto
+$\mathfrak q_j$ (ponto genérico de
+$\operatorname{Spec}(A/\mathfrak q_j)$). Como, em virtude de (iv), o completamento
+$A'/\mathfrak q_jA'$ de $A/\mathfrak q_j$ é reduzido, o mesmo ocorre com a
+fibra formal de $A/\mathfrak q_j$ no ponto genérico de
+$\operatorname{Spec}(A/\mathfrak q_j)$; essa fibra formal não tem, portanto,
+ciclo primo associado imerso e seus anéis locais nos pontos genéricos
+$\mathfrak q'_{jh}$ de suas componentes irredutíveis são corpos (\EGALink{IV.3.2.1}{3.2.1}).
+Vê-se, portanto, por (\EGALink{IV.3.3.3}{3.3.3}) e pela hipótese (ii), que $A'/tA'$ não tem ideais
+primos associados imersos, e, por outro lado, que
+$\mathfrak q_jA'_{\mathfrak q'_{jh}}$ é o ideal maximal de
+$A'_{\mathfrak q'_{jh}}$ para todo $h$; como $A_{\mathfrak q_j}$ é um
+anel de valoração discreta, seu ideal maximal
+$\mathfrak q_jA_{\mathfrak q_j}$ é principal, logo o ideal maximal do
+anel local noetheriano $A'_{\mathfrak q'_{jh}}$ é principal, o que
+implica que esse anel é um anel de valoração discreta (Bourbaki,
+\emph{Alg. comm.}, cap. VI, § 3, n\textsuperscript{o} 6, prop. 9). Acabamos
+assim de verificar as hipóteses (i) a (iv) para \emph{o anel semilocal completo} $A'$.
+Basta, portanto, mostrar que, se $A$ é \emph{completo} e verifica as hipóteses (i)
+a (iii) (sendo (iv) automaticamente verificada nesse caso), então $A$ é reduzido. Ora,
+as hipóteses (i) e (ii) implicam que, se
+$\varphi:A\longrightarrow\prod_{j=1}^nA_{\mathfrak q_j}$
+é o homomorfismo canônico, tem-se
+$t^mA=\varphi^{-1}(\varphi(t^mA))$ (\EGALink{IV.3.4.9}{3.4.9}); como a imagem canônica de $tA$
+no anel de valoração discreta $A_{\mathfrak q_j}$ é uma potência
+$\mathfrak q_j^hA_{\mathfrak q_j}$ do ideal maximal, vê-se que sobre $A$ a
+topologia $(tA)$-pré-ádica é a imagem inversa por $\varphi$ da topologia
+produto sobre $\prod_{j=1}^nA_{\mathfrak q_j}$. Ora, como $t$ pertence ao
+radical de $A$, a topologia $(tA)$-pré-ádica é separada, logo $\varphi$ é
+\emph{injetivo}. Mas, em virtude da hipótese (iii), os $A_{\mathfrak q_j}$ são
+íntegros, logo $\prod_{j=1}^nA_{\mathfrak q_j}$ é reduzido, e \emph{a fortiori} o
+mesmo ocorre com $A$. C.Q.D.
+\end{proof}
+\end{proof}
+
+\begin{corollary}[7.6.5]
+\label{IV.2.s7.6.5-fr}
+Seja $A$ um anel semilocal noetheriano que verifica as condições equivalentes
+de \textup{(\EGALink{IV.7.6.4}{7.6.4})}; toda $A$-álgebra semilocal essencialmente de tipo finito verifica
+também as condições de \textup{(\EGALink{IV.7.6.4}{7.6.4})}.
+\end{corollary}
+
+\begin{proof}
+A condição $a'')$ de (\EGALink{IV.7.6.4}{7.6.4}) significa, com efeito, que $A$ é um
+$\boldsymbol P$-\emph{anel}, em que $\boldsymbol P(Z,k)$ é a propriedade « $Z$ é
+geometricamente reduzido sobre $k$ »; o corolário é, portanto, consequência do
+teorema geral (\EGALink{IV.7.4.4}{7.4.4}).
+\end{proof}
+
+\begin{corollary}[7.6.6]
+\label{IV.2.s7.6.6-fr}
+Sejam $A$ um anel semilocal noetheriano íntegro de dimensão 1, $K$ seu
+corpo de frações. Para que $A$ seja um anel japonês, é necessário e suficiente
+que o completamento $\widehat A$
+\oldpage[IV-2]{212}
+de $A$ seja reduzido e que, se $\mathfrak q_j$ \textup{(}$1\leq j\leq n$\textup{)} são os
+ideais primos minimais de $\widehat A$, os corpos de frações dos anéis
+íntegros $\widehat A/\mathfrak q_j$ sejam extensões separáveis de $K$.
+\end{corollary}
+
+\begin{proof}
+Os quocientes íntegros de $A$ são, com efeito, o próprio $A$ e corpos, logo a
+condição $b)$ de (\EGALink{IV.7.6.4}{7.6.4}) equivale à hipótese de que $A$ é um anel
+japonês, e a hipótese $a')$ às condições do enunciado sobre $\widehat A$,
+de onde a conclusão.
+\end{proof}
+
+\begin{remarks}[7.6.7]
+\label{IV.2.s7.6.7-fr}
+\begin{enumerate}
+\item[(i)] As condições equivalentes de (\EGALink{IV.7.6.6}{7.6.6}) significam ainda que
+as fibras formais de $A$ são \emph{geometricamente regulares} (\EGALink{IV.7.3.19}{7.3.19}, (iv)). Já
+se observou (\emph{loc. cit.}) que essa condição é verificada quando $A$
+é um \emph{anel de valoração discreta cujo corpo de frações é de
+característica} 0.
+
+\item[(ii)] O mesmo raciocínio que na primeira parte da
+demonstração de (\EGALink{IV.7.6.4}{7.6.4}) mostra que, para um anel semilocal noetheriano $A$,
+as duas condições seguintes são equivalentes:
+\begin{enumerate}
+\item[a)] \emph{Para todo anel quociente íntegro $B$ de $A$, o completamento
+$\widehat B$ é reduzido.}
+\item[a$'$)] \emph{As fibras formais de $A$ são reduzidas.}
+\end{enumerate}
+
+Levando em conta (\textbf{0}, \EGALink{0.23.1.7}{23.1.7}, (i)), essas duas condições implicam a seguinte:
+\begin{enumerate}
+\item[b)] \emph{Para todo anel quociente íntegro $B$ de $A$, o fecho
+integral de $B$ é uma $B$-álgebra finita.}
+\end{enumerate}
+
+Quando $A$ é um anel \emph{universalmente catenário}, pode-se provar que a
+condição $b)$ implica inversamente $a)$; não teremos de utilizar esse
+resultado.
+\end{enumerate}
+\end{remarks}
+
+
+%
+%
+\subsection{Aplicações: II. Anéis universalmente japoneses.}
+\label{IV.2.ss7.7-fr}
+
+\begin{env}[7.7.1]
+\label{IV.2.s7.7.1-fr}
+Recordemos (\textbf{0}, \EGALink{0.23.1.1}{23.1.1}) que se chama anel \emph{universalmente japonês} um
+anel $A$ tal que toda $A$-álgebra \emph{íntegra de tipo finito} seja um anel
+japonês. Equivale dizer que, para toda $A$-álgebra íntegra \emph{de tipo
+finito} $B$, o fecho integral de $B$ é uma $B$-álgebra \emph{finita}.
+\end{env}
+
+\begin{theorem}[7.7.2]
+\EGAReaderTarget{ega4.c04.thm.7-7-2}{IV.2.s7.7.2-fr}
+(Nagata). --- Seja $A$ um anel noetheriano. As condições seguintes são
+equivalentes:
+\begin{enumerate}
+\item[\emph{a)}] $A$ é um anel universalmente japonês.
+\item[\emph{b)}] Todo anel quociente íntegro de $A$ é um anel japonês.
+\item[\emph{c)}] Para todo ideal maximal $\mathfrak m$ de $A$, todo anel
+quociente íntegro de $A_{\mathfrak m}$ é um anel japonês, e, para todo
+anel quociente íntegro $B$ de $A$, de corpo de frações $K$, toda
+extensão radicial finita $K'$ de $K$ e toda sub-$B$-álgebra finita $B'$ de
+$K'$, de corpo de frações $K'$, existe $f'\neq0$ em $B'$ tal que
+$B'_{f'}$ seja integralmente fechado \textup{(cf. (\EGALink{IV.6.13.7}{6.13.7}))}.
+\end{enumerate}
+
+Além disso, se $A$ verifica essas condições, o mesmo ocorre com todo anel de
+frações $S^{-1}A$ de $A$ e toda $A$-álgebra de tipo finito.
+\end{theorem}
+
+\begin{proof}
+Mostremos primeiro que $b)$ implica $c)$; todo anel quociente íntegro de
+$A_{\mathfrak m}$ é um anel de frações de um anel quociente íntegro de
+$A$, portanto um anel japonês (\textbf{0}, \EGALink{0.23.1.1}{23.1.1}). Por outro lado, todo quociente $B$ de
+$A$ por um de seus ideais primos é um anel japonês, logo o mesmo ocorre
+com $B'$ (\textbf{0}, \EGALink{0.23.1.1}{23.1.1}). Deduz-se que o conjunto
+$\operatorname{Nor}(\operatorname{Spec}(B'))$ é aberto (\EGALink{IV.6.13.3}{6.13.3}), logo
+contém um conjunto aberto não vazio
+$D(f')=\operatorname{Spec}(B'_{f'})$.
+
+\oldpage[IV-2]{213}
+
+Mostremos em segundo lugar que, se $A$ verifica $c)$, o mesmo ocorre com toda
+$A$-álgebra de tipo finito $B$. Em primeiro lugar, para todo ideal primo
+$\mathfrak q$ de $B$, $B_{\mathfrak q}$ é anel local em um ideal primo
+de $S^{-1}B$, em que $S=A\setmin\mathfrak p$, sendo $\mathfrak p$ a imagem inversa de
+$\mathfrak q$ em $A$; como, por hipótese, todo anel quociente íntegro de
+$A_{\mathfrak p}$ é um anel japonês, o mesmo ocorre com todo anel
+quociente íntegro de $B_{\mathfrak q}$, pois $S^{-1}B$ é uma
+$A_{\mathfrak p}$-álgebra de tipo finito (\EGALink{IV.7.6.5}{7.6.5}). Por outro lado, se $C$ é um
+quociente íntegro de $B$, de corpo de frações $K$, $K'$ uma extensão
+radicial finita de $K$ e $C'$ uma sub-$C$-álgebra finita de $K'$, de corpo
+de frações $K'$, $C'$ é uma $A$-álgebra íntegra de tipo finito, e, em virtude
+de (\EGALink{IV.6.13.7}{6.13.7}), a hipótese $c)$ sobre $A$ implica que o espectro de $C'$ contém
+uma parte aberta não vazia todos os pontos da qual são normais; em outras palavras,
+há um $g'\neq0$ em $C'$ tal que $C'_{g'}$ é integralmente fechado, o que
+prova nossa afirmação.
+
+Esse resultado mostra que, para provar a equivalência de $a)$, $b)$ e $c)$,
+basta mostrar que $c)$ implica $b)$, e mesmo provar que, para todo
+anel quociente íntegro $B$ de $A$, de corpo de frações $K$, o fecho
+integral $B'$ é um $B$-módulo de tipo finito. Ora, a condição $c)$ implica
+que existe $f\neq0$ em $B$ tal que $B_f$ é integralmente fechado, e assim
+verificamos para $B$ a condição (i) de (\EGALink{IV.6.13.6}{6.13.6}). Por outro lado, a condição
+(ii) de (\EGALink{IV.6.13.6}{6.13.6}) também é verificada por $B$; com efeito, para todo ideal maximal
+$\mathfrak q$ de $B$, $B_{\mathfrak q}$ é quociente de um anel local
+$A_{\mathfrak p}$, em que $\mathfrak p$ é maximal em $A$; como
+todo quociente íntegro de $A_{\mathfrak p}$ é por hipótese um anel japonês, o mesmo ocorre com
+$B_{\mathfrak q}$; além disso, para todo ideal primo $\mathfrak r$ de $B$,
+$B_{\mathfrak r}$ é anel de frações de um $B_{\mathfrak q}$, em que
+$\mathfrak q$ é um ideal maximal de $B$, logo é ainda um anel japonês,
+o que prova nossa afirmação.
+
+Viu-se, além disso, acima que, se $A$ verifica as condições equivalentes
+$a)$, $b)$, $c)$, o mesmo ocorre com toda $A$-álgebra de tipo finito. Por outro
+lado, se $A$ verifica $b)$, o mesmo ocorre com todo anel de frações
+$S^{-1}A$, pois todo quociente íntegro de $S^{-1}A$ é da forma
+$S^{-1}A/S^{-1}\mathfrak p$, em que $\mathfrak p$ é um ideal primo de $A$, e,
+como $A/\mathfrak p$ é por hipótese um anel japonês, o mesmo ocorre
+com $S^{-1}(A/\mathfrak p)$ (\textbf{0}, \EGALink{0.23.1.1}{23.1.1}). Isso conclui a prova da última
+afirmação do enunciado.
+\end{proof}
+
+\begin{corollary}[7.7.3]
+\label{IV.2.s7.7.3-fr}
+Seja $A$ um anel noetheriano que verifica as condições seguintes:
+\begin{enumerate}
+\item[\emph{(i)}] Para todo ideal maximal $\mathfrak m$ de $A$, as fibras
+formais de $A_{\mathfrak m}$ são geometricamente reduzidas.
+\item[\emph{(ii)}] As condições equivalentes de \textup{(\EGALink{IV.6.12.4}{6.12.4})} são verificadas.
+\end{enumerate}
+
+Então $A$ é universalmente japonês.
+\end{corollary}
+
+\begin{proof}
+Com efeito, resulta então de (\EGALink{IV.7.6.4}{7.6.4}) que todo anel quociente íntegro de
+$A_{\mathfrak m}$ é um anel japonês; de onde a conclusão, em virtude de
+(\EGALink{IV.7.7.2}{7.7.2}).
+\end{proof}
+
+\begin{corollary}[7.7.4]
+\label{IV.2.s7.7.4-fr}
+Um anel de Dedekind cujo corpo de frações é de característica 0 (em
+particular $\mathbf Z$) é um anel universalmente japonês. Um anel
+local noetheriano cujas fibras formais são geometricamente reduzidas (em
+particular um anel local noetheriano completo) é universalmente japonês.
+\end{corollary}
+
+\begin{proof}
+A primeira afirmação resulta de (\EGALink{IV.7.7.3}{7.7.3}), (\EGALink{IV.7.6.7}{7.6.7}, (i)) e (\EGALink{IV.6.12.6}{6.12.6}). A segunda
+resulta de (\EGALink{IV.7.6.4}{7.6.4}) e (\EGALink{IV.7.7.2}{7.7.2}).
+\end{proof}
+
+\oldpage[IV-2]{214}
+
+%
+%
+\subsection{Anéis excelentes.}
+\label{IV.2.ss7.8-fr}
+
+\begin{env}[7.8.1]
+\label{IV.2.s7.8.1-fr}
+Os números precedentes deste parágrafo (assim como (\EGALink{IV.6.11}{6.11}), (\EGALink{IV.6.12}{6.12}) e (\EGALink{IV.6.13}{6.13}))
+foram dedicados ao estudo de problemas que se encontram frequentemente na
+utilização dos anéis e dos pré-esquemas \emph{noetherianos}, e que podem ser
+agrupados nos tipos seguintes:
+
+A) Para um anel \emph{local} noetheriano $A$, as propriedades de $A$
+« transmitem-se » a seu \emph{completamento} $\widehat A$? Por exemplo, se
+$A$ é reduzido (resp. íntegro, resp. íntegro e integralmente fechado), o mesmo
+ocorre com $\widehat A$? A maioria dessas questões está ligada às propriedades
+locais das \emph{fibras formais} de $A$ (recordemos que são as fibras do
+morfismo canônico
+$\operatorname{Spec}(\widehat A)\to\operatorname{Spec}(A)$). Uma exceção é
+formada pelas propriedades ligadas à noção de dimensão, por exemplo a
+propriedade de ser equidimensional; são então a \emph{condição das cadeias}
+e seus diversos refinamentos que desempenham o papel essencial.
+
+B) Para um pré-esquema localmente noetheriano $X$ (em particular para um esquema
+afim $\operatorname{Spec}(A)$), o conjunto dos $x\in X$ em que o anel local
+$\mathcal O_x$ possui certa propriedade (por exemplo, ser integralmente
+fechado, ou de Cohen-Macaulay, ou regular) é \emph{aberto}?
+
+C) Para um anel \emph{íntegro} $A$, o fecho integral de $A$ em uma
+extensão finita de seu corpo de frações é um $A$-módulo \emph{de tipo
+finito}? Naturalmente, essa questão pode ser traduzida para os pré-esquemas
+noetherianos (\textbf{II}, \EGALink{II.6.3}{6.3}).
+
+Os problemas de tipo B) ou C) podem também ser colocados para anéis
+\emph{locais}, mas em geral não basta que sejam resolvidos
+afirmativamente para todo anel local $A_{\mathfrak p}$ de um anel $A$ para
+que o sejam para $A$ (cf. (\EGALink{IV.6.13.6}{6.13.6})).
+
+Sublinhemos, além disso, que, no estudo desses problemas, nos preocupamos
+sistematicamente em saber se a resposta afirmativa a um deles
+é \emph{estável} para as duas operações mais importantes da Álgebra
+comutativa: a localização e a passagem a uma álgebra de tipo finito.
+
+Os resultados obtidos no estudo desses problemas levam a destacar a
+definição de uma classe de anéis noetherianos cujo comportamento a esse respeito
+é o melhor possível:
+\end{env}
+
+\begin{definition}[7.8.2]
+\EGAReaderTarget{ega4.c04.def.7-8-2}{IV.2.s7.8.2-fr}
+Diz-se que um anel $A$ é \textup{excelente} se é noetheriano e
+verifica as condições seguintes:
+\begin{enumerate}
+\item[\emph{(i)}] $A$ é universalmente catenário \textup{(ou, o que equivale
+(\EGALink{IV.5.6.3}{5.6.3}, (i)),} para todo ideal primo $\mathfrak p$ de $A$,
+$A_{\mathfrak p}$ é universalmente catenário).
+\item[\emph{(ii)}] Para todo ideal primo $\mathfrak p$ de $A$, as fibras
+formais de $A_{\mathfrak p}$ são geometricamente regulares.
+\item[\emph{(iii)}] Para todo anel quociente íntegro $B$ de $A$ e toda
+extensão finita radicial $K'$ do corpo de frações $K$ de $B$, existe
+uma sub-$B$-álgebra finita $B'$ de $K'$, que contém $B$, tem $K'$ por corpo
+de frações, e é tal que o conjunto dos pontos regulares de
+$\operatorname{Spec}(B')$ contém um aberto não vazio.
+\end{enumerate}
+
+\upshape
+Com essa terminologia, o essencial dos resultados do \S~7 e de uma parte do
+\S~6 resume-se então como segue:
+\end{definition}
+
+\begin{scholium}[7.8.3]
+\EGAReaderTarget{ega4.c04.statement.7-8-3}{IV.2.s7.8.3-fr}
+\textup{(i)} Nas condições \textup{(i)} e \textup{(ii)} da definição \textup{(\EGALink{IV.7.8.2}{7.8.2})}, pode-se limitar
+aos ideais $\mathfrak p$ maximais em $A$. Para que um anel \textup{local} noetheriano
+seja excelente, é necessário e
+\oldpage[IV-2]{215}
+suficiente que seja universalmente catenário e que suas fibras formais
+sejam geometricamente regulares.
+
+\textup{(ii)} Se $A$ é um anel excelente, o mesmo ocorre com todo anel de
+frações $S^{-1}A$ e toda $A$-álgebra de tipo finito.
+
+\textup{(iii)} Um anel local completo (em particular um corpo) é excelente. Um
+anel de Dedekind cujo corpo de frações é de característica $0$ (em
+particular $\mathbf Z$) é excelente.
+
+\textup{(iv)} Sejam $A$ um anel excelente, $X=\operatorname{Spec}(A)$; o conjunto
+$\operatorname{Reg}(X)$ \textup{(resp.} $\operatorname{Nor}(X)$,
+$\mathrm U_{\mathrm R_n}(X)$) dos pontos em que $X$ é regular \textup{(resp.} normal,
+\textup{resp.} verifica $(\mathrm R_n)$) é aberto em $X$. Para todo
+$\mathcal O_X$-Módulo coerente $\mathcal F$, o conjunto
+$\mathrm U_{\mathrm C_n}(\mathcal F)$ \textup{(resp.}
+$\mathrm U_{\mathrm S_n}(\mathcal F)$, $\operatorname{CM}(\mathcal F)$) dos
+$x\in X$ em que $\operatorname{coprof}(\mathcal F_x)\leq n$ \textup{(resp.} dos pontos em que
+$\mathcal F$ verifica $(\mathrm S_n)$, \textup{resp.} dos pontos em que $\mathcal F_x$ é um
+$\mathcal O_x$-Módulo de Cohen-Macaulay) é aberto em $X$.
+
+\textup{(v)} Sejam $A$ um anel excelente, $\mathfrak J$ um ideal de $A$,
+$\widehat A$ o completamento separado de $A$ para a topologia $\mathfrak J$-pré-ádica.
+Então o morfismo canônico
+$f:\operatorname{Spec}(\widehat A)\to\operatorname{Spec}(A)$ é regular
+\textup{(em outras palavras,} plano \textup{e de fibras} geometricamente regulares). Se se põe
+$X=\operatorname{Spec}(A)$, $X'=\operatorname{Spec}(\widehat A)$, tem-se (com
+as notações de \textup{(iv)} e pondo
+$\mathcal F'=\mathcal F\otimes_{\mathcal O_X}\mathcal O_{X'}$),
+\begin{env}[7.8.3.1]
+\label{IV.2.s7.8.3.1-fr}
+\begin{align*}
+\operatorname{Reg}(X')&=f^{-1}(\operatorname{Reg}(X)),&
+\operatorname{Nor}(X')&=f^{-1}(\operatorname{Nor}(X)),&
+\mathrm U_{\mathrm R_n}(X')&=f^{-1}(\mathrm U_{\mathrm R_n}(X)),\\
+\mathrm U_{\mathrm C_n}(\mathcal F')&=f^{-1}(\mathrm U_{\mathrm C_n}(\mathcal F)),&
+\mathrm U_{\mathrm S_n}(\mathcal F')&=f^{-1}(\mathrm U_{\mathrm S_n}(\mathcal F)),&
+\operatorname{CM}(\mathcal F')&=f^{-1}(\operatorname{CM}(\mathcal F))
+\end{align*}
+\end{env}
+
+Em particular, se $\mathfrak J$ está contido no radical de $A$ \textup{(por
+exemplo, se $A$ é local e $\mathfrak J$ seu ideal maximal)}, para que $A$ seja
+regular \textup{(resp.} normal, \textup{resp.} reduzido, \textup{resp.} verifique $(\mathrm R_n)$, \textup{resp.} seja
+de coprofundidade $\leq n$, \textup{resp.} verifique $(\mathrm S_n)$, \textup{resp.} seja um anel
+de Cohen-Macaulay), é necessário e suficiente que o mesmo ocorra com $\widehat A$;
+em particular, para que $A$ não tenha ideais primos associados imersos, é
+necessário e suficiente que o mesmo ocorra com $\widehat A$.
+
+\textup{(vi)} Um anel excelente $A$ é universalmente japonês; em particular, se
+$A$ é íntegro, seu fecho integral em toda extensão finita de seu corpo
+de frações é uma $A$-álgebra finita.
+
+\textup{(vii)} Seja $A$ um anel \textup{local} excelente reduzido. Então o completamento $\widehat A$
+é reduzido, o fecho integral $A'$ de $A$ em seu anel total de
+frações é uma $A$-álgebra finita \textup{(portanto um anel} semilocal), e o fecho
+integral de $\widehat A$ em seu anel total de frações é isomorfo ao
+completamento $\widehat{A}'$ de $A'$. Além disso, há uma correspondência biunívoca
+canônica entre o conjunto dos pontos maximais de
+$\operatorname{Spec}(\widehat A)$ \textup{(em outras palavras, o conjunto dos ideais primos}
+minimais \textup{de $\widehat A$)} e o conjunto dos pontos fechados de
+$\operatorname{Spec}(A')$ \textup{(em outras palavras, o conjunto dos ideais} maximais \textup{de
+$A'$)}. Para que o anel local $A$ seja unirramificado, é necessário e suficiente que
+$\widehat A$ seja íntegro; para que $A$ seja geometricamente unirramificado, é necessário
+e suficiente que $\widehat A$ o seja.
+
+\textup{(viii)} Se $A$ é um anel excelente íntegro, o fecho integral de $A$ é
+a interseção dos fechos integrais dos anéis $A_{\mathfrak p}$, em que
+$\mathfrak p$ percorre o conjunto dos ideais primos de $A$ de altura $1$.
+
+\textup{(ix)} Sejam $A$ um anel excelente, $X=\operatorname{Spec}(A)$, $Z$ uma parte
+fechada de $X$, $U=X\setmin Z$, $i:U\to X$ a injeção canônica, $\mathcal F$ um
+$\mathcal O_U$-Módulo coerente. Para que o $\mathcal O_X$-Módulo
+$i_*(\mathcal F)$ seja coerente, é necessário e suficiente que, para todo
+$x\in\operatorname{Ass}(\mathcal F)$, se tenha
+$\operatorname{codim}(\overline{\{x\}}\cap Z,\overline{\{x\}})\geq2$. Em
+particular, se $A$ é íntegro e $\mathcal F$ não nulo e livre de torção, para que
+$i_*(\mathcal F)$ seja coerente, é necessário e suficiente que
+$\operatorname{codim}(Z,X)\geq2$.
+
+\oldpage[IV-2]{216}
+
+\textup{(x)} Seja $A$ um anel local excelente. Para todo anel quociente íntegro $B$
+de $A$, $\widehat B$ é equidimensional. Para que $A$ seja equidimensional,
+é necessário e suficiente que $\widehat A$ o seja.
+\end{scholium}
+
+\begin{proof}
+A maioria desses resultados já foi demonstrada.
+
+(i) A primeira afirmação resulta de (\EGALink{IV.5.6.3}{5.6.3}, (i)) e (\EGALink{IV.7.4.4}{7.4.4}, (i)); a segunda,
+de (\EGALink{IV.7.4.4}{7.4.4}), (\EGALink{IV.7.3.18}{7.3.18}), (\EGALink{IV.6.12.7}{6.12.7}) e (\EGALink{IV.6.12.4}{6.12.4}).
+
+A afirmação (ii) resulta de (\EGALink{IV.5.6.1}{5.6.1}), (\EGALink{IV.5.6.3}{5.6.3}, (i)), (\EGALink{IV.7.4.4}{7.4.4}) e (\EGALink{IV.6.12.4}{6.12.4}).
+
+(iii) A primeira afirmação foi vista em (\EGALink{IV.5.6.4}{5.6.4}) e (\EGALink{IV.7.4.4}{7.4.4}), levando em conta
+(i). A segunda foi vista em (\EGALink{IV.5.6.4}{5.6.4}) e (\EGALink{IV.7.3.19}{7.3.19}, (iv)), levando em conta (i).
+
+A afirmação (iv) resulta de (\EGALink{IV.6.12.4}{6.12.4}), (\EGALink{IV.6.13.5}{6.13.5}), (\EGALink{IV.6.12.9}{6.12.9}) e (\EGALink{IV.6.11.8}{6.11.8}) (levando
+em conta (ii)).
+
+A primeira afirmação de (v) é consequência de (\EGALink{IV.7.4.6}{7.4.6}); as relações
+(\EGALink{IV.7.8.3.1}{7.8.3.1}) decorrem dela, levando em conta respectivamente (\EGALink{IV.6.5.1}{6.5.1}), (\EGALink{IV.6.5.4}{6.5.4}),
+(\EGALink{IV.6.5.3}{6.5.3}), (\EGALink{IV.6.3.5}{6.3.5}) e (\EGALink{IV.6.4.2}{6.4.2}). A última afirmação de (v) é o caso
+particular correspondente à propriedade $(\mathrm S_n)$ para $n=1$ (\EGALink{IV.5.7.5}{5.7.5}).
+
+A afirmação (vi) resulta de (\EGALink{IV.7.7.3}{7.7.3}), e a afirmação (vii) de (\EGALink{IV.7.6.1}{7.6.1}), (\EGALink{IV.7.6.2}{7.6.2})
+e (\EGALink{IV.7.6.3}{7.6.3}). Para provar (viii), observemos que o anel $A^{(1)}$, interseção
+dos $A_{\mathfrak p}$ para todos os ideais primos $\mathfrak p$ de altura
+$1$ de $A$, é uma $A$-álgebra \emph{finita}, como resulta de (vi), de (\EGALink{IV.7.8.2}{7.8.2},
+(i)) e de (\EGALink{IV.5.11.2}{5.11.2}). Como o fecho integral $A'$ de $A$ é uma $A$-álgebra
+finita, os ideais primos de altura $1$ de $A'$ são exatamente aqueles que estão
+acima dos ideais primos de altura $1$ de $A$ (\EGALink{IV.5.10.17}{5.10.17}, (iv)); a
+conclusão resulta, portanto, de (\textbf{0}, \EGALink{0.23.2.9}{23.2.9}).
+
+A primeira afirmação de (ix) é consequência de (vi) e de (\EGALink{IV.5.11.4}{5.11.4}); a
+segunda é um caso particular dela, se se observa que, quando $\mathcal F$ é
+não nulo e livre de torção, $\operatorname{Ass}(\mathcal F)$ reduz-se ao ponto genérico de
+$\operatorname{Spec}(A)$. Finalmente, para provar (x), basta observar que $B$
+é um anel local excelente por (ii); como $B$ é universalmente catenário
+e universalmente japonês em virtude de (vi), o anel $B^{(1)}$ é uma
+$B$-álgebra finita (\EGALink{IV.5.11.2}{5.11.2}), o que mostra que $A$ é estritamente formalmente
+catenário por (\EGALink{IV.7.2.5}{7.2.5}, $c)$) e conclui a demonstração de (x).
+\end{proof}
+
+\begin{remarks}[7.8.4]
+\EGAReaderTarget{ega4.c04.item.7-8-4}{IV.2.s7.8.4-fr}
+\upshape
+(i) Se se consideram os anéis noetherianos $A$ que verificam somente as
+condições (ii) e (iii) da definição (\EGALink{IV.7.8.2}{7.8.2}), verifica-se por inspeção
+das demonstrações precedentes que as afirmações (ii), (iii), (iv), (v), (vi)
+e (vii) de (\EGALink{IV.7.8.3}{7.8.3}) ainda são válidas, substituindo « excelente » por
+« que verifica (\EGALink{IV.7.8.2}{7.8.2}, (ii) e (iii)) ».
+
+(ii) O anel local catenário $A$ construído em (\EGALink{IV.5.6.11}{5.6.11}) verifica as
+condições (ii) e (iii) (mas não a condição (i)) da definição (\EGALink{IV.7.8.2}{7.8.2}).
+Com efeito, a fibra formal no ideal maximal $\mathfrak n C_{\mathfrak n}$ de
+$A$ é trivialmente geometricamente regular, e a nos outros ideais
+primos $\mathfrak p$ de $A$ coincide com a do anel $E$ nesses ideais
+primos; ora, $E$ é uma $V$-álgebra de tipo finito e $V$ é um anel de
+valoração discreta, que é, por conseguinte, um anel excelente se se toma o
+corpo $k_0$ de característica $0$ (\EGALink{IV.7.8.3}{7.8.3}, (ii)); por conseguinte, $E$ é um anel
+excelente (\EGALink{IV.7.8.3}{7.8.3}, (ii)) e isso prova, portanto, que $A$ verifica a condição (\EGALink{IV.7.8.2}{7.8.2},
+(ii)). Por outro lado, o complementar do ponto fechado em
+$\operatorname{Spec}(A)$ é isomorfo a um aberto de $\operatorname{Spec}(E)$,
+do qual um aberto afim é o espectro de um anel
+\oldpage[IV-2]{217}
+excelente, logo verifica a condição (\EGALink{IV.6.12.4}{6.12.4}, $a)$) em virtude de (\EGALink{IV.7.8.3}{7.8.3}, (iv));
+isso prova que o próprio $A$ verifica a condição de (\EGALink{IV.6.12.4}{6.12.4}, $a)$), logo também
+(\EGALink{IV.6.12.4}{6.12.4}, $c)$), que não é outra coisa que a condição (\EGALink{IV.7.8.2}{7.8.2}, (iii)). Contudo, $A$
+não satisfaz à condição (\EGALink{IV.7.8.2}{7.8.2}, (i)), pois vimos (\EGALink{IV.5.6.11}{5.6.11})
+que não é universalmente catenário.
+
+(iii) Pode-se substituir a condição (i) da definição (\EGALink{IV.7.8.2}{7.8.2}) pela
+seguinte (aparentemente mais fraca, levando em conta (\EGALink{IV.5.6.10}{5.6.10})):
+
+(i$'$) \emph{Para todo ideal primo minimal} $\mathfrak p_i$ \emph{de} $A$
+$(1\leq i\leq r)$, \emph{seja} $A'_i$ \emph{o fecho integral do anel
+íntegro} $A_i=A/\mathfrak p_i$; \emph{então, para todo ideal maximal}
+$\mathfrak m'$ \emph{de} $A'_i$, \emph{tem-se, designando por} $\mathfrak m$
+\emph{a imagem inversa de} $\mathfrak m'$ \emph{em} $A$,
+\begin{env}[7.8.4.1]
+\label{IV.2.s7.8.4.1-fr}
+\[
+\dim(A_{\mathfrak m})=\dim((A'_i)_{\mathfrak m'}).
+\]
+\end{env}
+
+Com efeito, viu-se (Observação (i)) que, sob apenas as hipóteses (ii) e (iii)
+de (\EGALink{IV.7.8.2}{7.8.2}), os análogos das propriedades (ii), (v), (vi) e (vii) de
+(\EGALink{IV.7.8.3}{7.8.3}) são válidos. Deduz-se, portanto, primeiro de (vi) e (ii) que os $A'_i$
+verificam (\EGALink{IV.7.8.2}{7.8.2}, (ii) e (iii)); resulta então de (v) que os completamentos
+$((A'_i)_{\mathfrak m'})^{\widehat{\,}}$ são íntegros (e integralmente fechados). Seja
+agora $\mathfrak m$ um ideal maximal qualquer de $A$; para todo $i$ tal
+que $\mathfrak p_i\subset\mathfrak m$, o fecho integral de
+$A_{\mathfrak m}/\mathfrak p_iA_{\mathfrak m}$ é uma
+$(A_{\mathfrak m}/\mathfrak p_iA_{\mathfrak m})$-álgebra finita por (vi), portanto
+semilocal, e seus componentes locais são da forma
+$(A'_i)_{\mathfrak m'}$, em que $\mathfrak m'$ é um ideal primo
+(necessariamente maximal) de $A'_i$ acima de
+$\mathfrak m/\mathfrak p_i$; resulta então de (vii), do que precede e de
+(\EGALink{IV.7.8.4.1}{7.8.4.1}) que os quocientes do completamento
+$(A_{\mathfrak m}/\mathfrak p_iA_{\mathfrak m})^{\widehat{\,}}$ por seus ideais
+primos minimais têm todos a mesma dimensão igual a $\dim(A_{\mathfrak m})$. Por
+conseguinte (\EGALink{IV.7.1.9}{7.1.9} e \EGALink{IV.7.1.8}{7.1.8}, $b)$), $A_{\mathfrak m}$ é formalmente catenário, e
+\emph{a fortiori} (\EGALink{IV.7.1.11}{7.1.11}) universalmente catenário; o mesmo ocorre, portanto, com
+$A_{\mathfrak p}$ para todo ideal primo $\mathfrak p$ de $A$ (\EGALink{IV.5.6.3}{5.6.3}, (i)),
+logo também com $A$.
+
+Em particular, se $A$ é normal, ou mais geralmente se $A_{\mathfrak m}$
+é unirramificado para todo ideal maximal $\mathfrak m$ de $A$, a condição
+(i$'$) é sempre satisfeita, pois $\mathfrak m$ só pode conter um único
+ideal primo $\mathfrak p_i$ (\textbf{0}, \EGALink{0.16.1.5}{16.1.5}); pode-se, nesse caso, omitir (i) na
+definição (\EGALink{IV.7.8.2}{7.8.2}). Mais particularmente, se $A$ é um anel noetheriano
+\emph{local unirramificado}, é excelente se e somente se suas fibras
+formais são geometricamente regulares.
+
+(iv) Recordemos que um anel quociente de um anel local de Cohen-Macaulay (e
+\emph{a fortiori} um anel quociente de um anel local regular) verifica também
+as propriedades (\EGALink{IV.7.8.3}{7.8.3}, (ix) e (x)) em virtude de (\EGALink{IV.7.2.7}{7.2.7}); mas o interesse dos
+quocientes de anéis regulares reside sobretudo em suas propriedades
+cohomológicas (cap. III, 3\textsuperscript{a} Parte).
+
+(v) Veremos adiante (\S~18) que, se $k$ é um corpo valorado completo não
+discreto, o anel $k\{\!\{T_1,\ldots,T_n\}\!\}$ das \emph{séries de potências
+convergentes} (em uma vizinhança de $0$ em $k^n$) é um \emph{anel
+excelente}.\NotaEdicao{No item~(v), a Lista~3 substitui a promessa de uma demonstração no \S~18 pela atribuição a R.~Kiehl, no artigo indicado no item~25 da mesma lista. Ver \EGALink{errata3-B26}{Lista~3, B, 26}.}\NotaEdicao{A Lista~3 acrescenta o item~(vi): para um anel local noetheriano íntegro $A$ de dimensão~1, a excelência equivale a as fibras formais serem geometricamente reduzidas e também a $A$ ser universalmente japonês. O adendo explicita o critério mediante $\widehat A$ e os corpos de seu anel total de frações, bem como sua especialização aos anéis de valoração discreta. Na frase desse caso particular, a lista corrente tem $\widehat A$, onde a diplomática repete $A$. Ver \EGALink{errata3-B27}{Lista~3, B, 27}.}
+\end{remarks}
+
+\begin{env}[7.8.5]
+\label{IV.2.s7.8.5-fr}
+Diz-se que um pré-esquema localmente noetheriano $X$ é \emph{excelente} se, para
+uma cobertura $(U_\alpha)$ de $X$ formada de abertos afins, cada um dos anéis
+$A_\alpha$ dos $U_\alpha$ é \emph{excelente}; essa propriedade é então verdadeira para
+\emph{toda} cobertura $(U_\alpha)$ de $X$ formada de abertos afins.
+\end{env}
+
+\begin{proposition}[7.8.6]
+\EGAReaderTarget{ega4.c04.prop.7-8-6}{IV.2.s7.8.6-fr}
+Seja $X$ um pré-esquema excelente.
+\begin{enumerate}
+\item[\emph{(i)}] Se $f:X'\to X$ é um morfismo localmente de tipo finito, $X'$ é
+excelente.
+
+\oldpage[IV-2]{218}
+
+\item[\emph{(ii)}] Se $X$ é reduzido, seu normalizado $X'$ \textup{(\textbf{II}, \EGALink{II.6.3.8}{6.3.8})} é finito
+sobre $X$.
+\item[\emph{(iii)}] Os conjuntos $\operatorname{Reg}(X)$, $\operatorname{Nor}(X)$,
+$\mathrm U_{\mathrm R_n}(X)$ são abertos em $X$, assim como
+$\mathrm U_{\mathrm C_n}(\mathcal F)$, $\mathrm U_{\mathrm S_n}(\mathcal F)$
+e $\operatorname{CM}(\mathcal F)$ para todo $\mathcal O_X$-Módulo coerente
+$\mathcal F$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Isso resulta imediatamente de (\EGALink{IV.7.8.3}{7.8.3}, (ii), (vi) e (iv)). Observemos também que (\EGALink{IV.7.8.3}{7.8.3},
+(ix)) é válido sem modificação do enunciado quando $X$ é um pré-esquema
+excelente.
+\end{proof}
+
+
+%
+%
+\subsection{Anéis excelentes e resolução das singularidades.}\EGAAddedLabel{editorial.IV.7.9}
+\label{subsection:IV.2.7.9-fr}
+
+\begin{env}[7.9.1]
+\label{IV.2.s7.9.1-fr}
+Dado um pré-esquema \emph{localmente noetheriano reduzido} $X$, chama-se
+\emph{morfismo resolvente} para $X$ um morfismo $f:X'\to X$ tal que $X'$ seja
+\emph{regular} e $f$ seja \emph{próprio} e \emph{birracional}. Quando
+existe tal morfismo, diz-se que se pode \emph{resolver as singularidades de}
+$X$ (ou, mais simplesmente, que se pode \emph{resolver} $X$). Por exemplo, se
+$A$ é um \emph{anel japonês de dimensão} $1$, pode-se resolver
+$X=\operatorname{Spec}(A)$, pois o morfismo $X'\to X$ (em que $X'$ é o
+\emph{normalizado} de $X$) é finito (portanto próprio) e birracional, e os
+anéis locais de $X'$ são anéis integralmente fechados de dimensão no máximo $1$,
+portanto corpos ou anéis de valoração discreta, e por conseguinte são regulares.
+\end{env}
+
+\begin{env}[7.9.2]
+\label{IV.2.s7.9.2-fr}
+É claro que, se se pode resolver $X$, pode-se também resolver todo
+pré-esquema induzido sobre um \emph{aberto} de $X$ e todo pré-esquema local
+$\operatorname{Spec}(\mathcal O_x)$ de $X$ (\textbf{II}, \EGALink{II.5.4.2}{5.4.2}). Por outro lado,
+se se pode resolver $X$, é claro que existe em $X$ um aberto
+\emph{denso em toda parte} contido em $\operatorname{Reg}(X)$. Essas observações
+mostram imediatamente que, se, para todo subpré-esquema \emph{fechado íntegro} $Y$ de
+$X$ e todo $Y$-pré-esquema $Y'$ \emph{íntegro, finito} e \emph{radicial} sobre
+$Y$, pode-se resolver $Y'$, então os abertos afins de $X$ verificam
+\emph{a condição} (iii) \emph{de} (\EGALink{IV.7.8.2}{7.8.2}).
+
+Por outro lado, para os esquemas locais, tem-se a proposição seguinte:
+\end{env}
+
+\begin{proposition}[7.9.3]
+\label{IV.2.s7.9.3-fr}
+Seja $A$ um anel local noetheriano reduzido, e suponhamos que se pode
+resolver $\operatorname{Spec}(A)$. Então as fibras do morfismo canônico
+$\operatorname{Spec}(\widehat A)\to\operatorname{Spec}(A)$ nos pontos maximais
+de $\operatorname{Spec}(A)$ são regulares.
+\end{proposition}
+
+\begin{proof}
+Ponhamos $X=\operatorname{Spec}(A)$, $X'=\operatorname{Spec}(\widehat A)$, e
+seja $g:X'\to X$ o morfismo canônico. Seja $f:Y\to X$ um morfismo
+resolvente; ponhamos $Y'=X'\times_XY$, e sejam $f':Y'\to X'$ e $g':Y'\to Y$
+as projeções canônicas, de modo que se tem um diagrama comutativo
+\[
+\xymatrix{
+X'\ar[d]_g & Y'\ar[l]_{f'}\ar[d]^{g'}\\
+X & Y\ar[l]^f
+}
+\]
+
+Bastará provar que o pré-esquema $Y'$ é \emph{regular}: com efeito,
+como $f$ é birracional e de tipo finito, há um aberto $U$ denso em toda parte
+em $X$ tal que a restrição $f^{-1}(U)\to U$ de $f$ é um isomorfismo
+e $f^{-1}(U)$ é denso em toda parte em $Y$ (\textbf{I}, \EGALink{I.6.5.5}{6.5.5}); os
+pré-esquemas induzidos respectivamente sobre o aberto $g^{-1}(U)$ de $X'$ e o aberto
+$g'^{-1}(f^{-1}(U))$ de $Y'$ são, portanto, isomorfos; isso prova que
+$g^{-1}(U)$ é regular, e \emph{a fortiori} o mesmo ocorre com as fibras de
+$g$ nos pontos maximais de $X$, que estão contidos em $U$.
+
+\oldpage[IV-2]{219}
+
+Observemos que o morfismo $f'$ é próprio (\textbf{II}, \EGALink{II.5.4.2}{5.4.2}), e em
+particular de tipo finito, logo $Y'$ é noetheriano, pois o mesmo ocorre com
+$X'$. Seja $a'$ o ponto fechado de $X'$; para ver que $Y'$ é regular,
+bastará provar que \emph{para todo} $y'\in f'^{-1}(a')$, \emph{o anel
+local $\mathcal O_{Y',y'}$ é regular}. Com efeito, ter-se-á então
+$f'^{-1}(a')\subset\operatorname{Reg}(Y')$. Mas, como $X'$ é o espectro
+de um anel local completo e $f'$ é de tipo finito,
+$\operatorname{Reg}(Y')$ é \emph{aberto} em $Y'$ (\EGALink{IV.6.12.8}{6.12.8}), e, como o
+morfismo $f'$ é \emph{fechado} e
+$f'^{-1}(a')\subset\operatorname{Reg}(Y')$, existe uma vizinhança $V'$ de
+$a'$ em $X'$ tal que $f'^{-1}(V')\subset\operatorname{Reg}(Y')$. Como
+$\widehat A$ é um anel local, tem-se necessariamente $V'=X'$, logo
+$\operatorname{Reg}(Y')=Y'$ e a proposição estará demonstrada.
+
+Ora, se $a$ é o ponto fechado de $X$, tem-se $g^{-1}(a)=\{a'\}$ e os corpos
+residuais $\boldsymbol{k}(a)$ e $\boldsymbol{k}(a')$ são isomorfos; logo
+$g'^{-1}(f^{-1}(a))=f'^{-1}(a')$ e a restrição
+$f'^{-1}(a')\to f^{-1}(a)$ de $g'$ é um \emph{isomorfismo} dessas duas
+fibras. Seja $y=g'(y')$ e ponhamos $B=\mathcal O_{Y,y}$; se
+$\mathfrak n=\mathfrak m_y$ é o ideal maximal de $B$, o que precede mostra
+que existe no anel (noetheriano) $B'=B\otimes_A\widehat A$ um único
+ideal maximal $\mathfrak n'$ acima de $\mathfrak n$ e que se tem
+$\mathcal O_{Y',y'}=B'_{\mathfrak n'}$. Para mostrar que o anel local
+$B'_{\mathfrak n'}$ é regular, basta estabelecer que seu \emph{completamento}
+(\textbf{0}, \EGALink{0.17.1.5}{17.1.5}) o é; ora, por hipótese, $B$ é regular, logo o mesmo ocorre
+com seu completamento $\widehat B$. A conclusão resultará, por conseguinte, do lema
+seguinte:
+
+\begin{lemma}[7.9.3.1]
+\label{IV.2.s7.9.3.1-fr}
+Sejam $A$, $B$ dois anéis locais noetherianos,
+$\rho:A\to B$ um homomorfismo local tal que o anel
+$B'=B\otimes_A\widehat A$ seja noetheriano. Então, para todo ideal maximal
+$\mathfrak n'$ de $B'$ acima do ideal maximal $\mathfrak n$ de $B$ e
+do ideal maximal de $\widehat A$, os completamentos de $B$ e de
+$B'_{\mathfrak n'}$ são isomorfos.
+\end{lemma}
+
+\begin{proof}
+Seja $\mathfrak m$ o ideal maximal de $A$ e ponhamos
+$B''=B'_{\mathfrak n'}$. Para todo inteiro $h>0$, tem-se
+$B'/\mathfrak m^hB'=B\otimes_A(\widehat A/\mathfrak m^h\widehat A)$; mas
+$\widehat A/\mathfrak m^h\widehat A$ é isomorfo a
+$A/\mathfrak m^h$, logo $B'/\mathfrak m^hB'$ é isomorfo a
+$B/\mathfrak m^hB$, e, em particular, é um anel local cujo ideal
+maximal é $\mathfrak n'/\mathfrak m^hB'$; por conseguinte,
+$B''/\mathfrak m^hB''$, isomorfo a
+$(B'/\mathfrak m^hB')_{\mathfrak n'}$, é $B$-isomorfo a
+$B'/\mathfrak m^hB'$, e finalmente a $B/\mathfrak m^hB$; em particular,
+o ideal maximal de $B''$ é igual a $\mathfrak nB''$, e
+$B''/\mathfrak n^hB''$ é isomorfo a $B/\mathfrak n^h$ pelo que
+precede. Como
+$\widehat{B}''=\varprojlim_h(B''/\mathfrak n^hB'')$, o lema está demonstrado,
+assim como (\EGALink{IV.7.9.3}{7.9.3}).
+\end{proof}
+\end{proof}
+
+\begin{corollary}[7.9.4]
+\label{IV.2.s7.9.4-fr}
+Seja $A$ um anel local noetheriano.
+\begin{enumerate}
+\item[\emph{(i)}] Se, para todo anel quociente íntegro $B$ de $A$, pode-se
+resolver $\operatorname{Spec}(B)$, então as fibras formais de $A$ são
+regulares.
+\item[\emph{(ii)}] Suponhamos que, para todo anel quociente íntegro $B$ de
+$A$, e todo anel íntegro $B'$ que contém $B$, que é uma $B$-álgebra finita
+e cujo corpo de frações é radicial sobre o de $B$, pode-se
+resolver $\operatorname{Spec}(B')$; então as fibras formais de $A$ são
+geometricamente regulares.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Sendo toda fibra formal de $A$ fibra formal de um anel quociente íntegro
+de $A$ no ponto genérico de seu espectro, é claro que (i) é consequência
+imediata de (\EGALink{IV.7.9.3}{7.9.3}), e (ii) resulta de (i) e de (\EGALink{IV.6.7.7}{6.7.7}).
+\end{proof}
+
+\begin{proposition}[7.9.5]
+\label{IV.2.s7.9.5-fr}
+Seja $X$ um pré-esquema localmente noetheriano, tal que, para todo pré-esquema $Y$
+íntegro e finito sobre $X$, pode-se resolver $Y$. Então os anéis dos abertos
+afins de $X$ verificam as condições \textup{(ii)} e \textup{(iii)} de \textup{(\EGALink{IV.7.8.2}{7.8.2})}; se, além disso,
+$X$ é universalmente catenário \textup{(\EGALink{IV.5.6.3}{5.6.3}) (e}
+\oldpage[IV-2]{220}
+\textup{em particular se $X$ é \emph{localmente imersível em um pré-esquema
+regular} (\EGALink{IV.5.6.4}{5.6.4}))}, $X$ é um pré-esquema excelente \textup{(\EGALink{IV.7.8.5}{7.8.5})}.
+\end{proposition}
+
+\begin{proof}
+Isso resulta imediatamente de (\EGALink{IV.7.9.4}{7.9.4}) e (\EGALink{IV.7.9.2}{7.9.2}).
+\end{proof}
+
+\begin{remark}[7.9.6]
+\label{IV.2.s7.9.6-fr}
+É possível que a recíproca de (\EGALink{IV.7.9.5}{7.9.5}) seja verdadeira, isto é, que
+a hipótese de que $X$ é reduzido e os anéis dos abertos afins de $X$
+verificam as condições (ii) e (iii) de (\EGALink{IV.7.8.2}{7.8.2}) implique a possibilidade de
+resolver $X$ (e por conseguinte também a possibilidade de resolver todo pré-esquema
+reduzido localmente de tipo finito sobre $X$, em virtude de (\EGALink{IV.7.4.4}{7.4.4}) e (\EGALink{IV.6.12.4}{6.12.4})).
+Isso é verdade, em todo caso, quando se limita aos pré-esquemas \emph{noetherianos} reduzidos
+cujos corpos residuais são de \emph{característica} $0$, como mostram
+os resultados recentes de Hironaka [35] (este último enuncia seus resultados sob
+hipóteses demasiado restritivas, sendo seus raciocínios de fato válidos
+sob apenas as hipóteses (ii) e (iii) de (\EGALink{IV.7.8.2}{7.8.2}) para os anéis dos
+abertos afins de $X$, juntamente com o fato de que os corpos residuais são de
+característica $0$). Ao contrário, para o caso geral, até aqui só se sabe
+resolver os esquemas algébricos de dimensão $2$ sobre um corpo perfeito
+[36]. Dada a importância que a resolução das singularidades está adquirindo
+no estudo topológico dos esquemas (em particular no que diz respeito
+às suas propriedades homológicas e homotópicas), isso confere um interesse
+particular à categoria dos anéis excelentes ou dos pré-esquemas
+excelentes.
+
+Pode-se também observar, a esse respeito, que a parte menos delicada dos
+raciocínios de Hironaka \emph{(loc. cit.)} mostra que, independentemente de qualquer
+hipótese sobre as características dos corpos residuais, e utilizando
+unicamente as propriedades (ii) e (iii) de (\EGALink{IV.7.8.2}{7.8.2}) para os anéis locais
+de um pré-esquema $X$, o problema da resolução das singularidades de $X$ se
+reduz ao caso em que $X=\operatorname{Spec}(A)$, sendo $A$ um anel local
+noetheriano íntegro e \emph{completo}. Por conseguinte, se resultados
+posteriores viessem a refutar a conjectura apresentada acima, e
+levassem, portanto, a formular condições mais restritivas sobre os
+anéis locais de $X$, isso dificilmente poderia ocorrer senão por intermédio de
+condições restritivas impostas a anéis locais completos (provavelmente
+condições relativas a seus corpos residuais, talvez a condição
+$[k:k^p]<+\infty$ (sendo $p$ o expoente característico de $k$)).
+\end{remark}
+
+\begin{env}[7.9.7]
+\label{IV.2.s7.9.7-fr}
+Consideremos, por um lado, uma subcategoria plena $\boldsymbol{C}$ da categoria
+dos pré-esquemas localmente noetherianos, por outro lado, uma propriedade
+$\boldsymbol R(A)$, submetidas às condições seguintes:
+
+$1^\circ$ Para todo $X\in\boldsymbol{C}$, todo pré-esquema localmente de tipo finito
+sobre $X$ pertence a $\boldsymbol{C}$. Para todo anel noetheriano $A$ tal que
+$\operatorname{Spec}(A)\in\boldsymbol{C}$ e toda parte multiplicativa $S$ de
+$A$, tem-se $\operatorname{Spec}(S^{-1}A)\in\boldsymbol{C}$.
+
+$2^\circ$ Para todo $X\in\boldsymbol{C}$, o conjunto
+$U_{\mathbf{R}}(X)$ dos $x\in X$ tais que
+$\boldsymbol R(\mathcal O_{X,x})$ é verdadeira é aberto em $X$.
+
+$3^\circ$ Para todo anel local noetheriano $A$ tal que
+$\operatorname{Spec}(A)\in\boldsymbol{C}$ e todo elemento regular $t$ do ideal
+maximal de $A$, $\boldsymbol R(A/tA)$ implica $\boldsymbol R(A)$.
+
+Designemos então, como em (\EGALink{IV.7.5.0}{7.5.0}), por $\boldsymbol P(Z,k)$, para um corpo $k$
+e um $k$-pré-esquema $Z\in\boldsymbol{C}$, a propriedade seguinte:
+
+\oldpage[IV-2]{221}
+
+« Para toda extensão \emph{finita} $k'$ de $k$, todos os anéis locais de
+$Z\otimes_k k'$ verificam a propriedade $\boldsymbol R$. »
+
+Suporemos ainda que $\boldsymbol R$ verifica a condição seguinte:
+
+$4^\circ$ Se $\boldsymbol P(Z,k)$ é verdadeira, então, para toda extensão
+\emph{de tipo finito} $k''$ de $k$, todos os anéis locais de
+$Z\otimes_k k''$ verificam a propriedade $\boldsymbol R$.
+
+Observe-se que essas condições são verificadas quando se toma para
+$\boldsymbol{C}$ a categoria dos pré-esquemas \emph{excelentes} e para
+$\boldsymbol R$ uma das propriedades (i) a (viii) de (\EGALink{IV.7.5.3}{7.5.3}); para a condição
+$1^\circ$, isso resulta de (\EGALink{IV.7.8.3}{7.8.3}, (ii)), e, para as condições $2^\circ$ e
+$3^\circ$, dos raciocínios de (\EGALink{IV.7.5.3}{7.5.3}), levando em conta que todo anel
+excelente é catenário. Finalmente, quanto à condição $4^\circ$, ela resulta,
+para (i), (ii) e (iii), de (\EGALink{IV.6.7.1}{6.7.1}); para (iv), (v), (vi), de (\EGALink{IV.6.7.7}{6.7.7}), e, para
+(viii), de (\EGALink{IV.4.6.1}{4.6.1}); no que diz respeito à propriedade (vii) de (\EGALink{IV.7.5.3}{7.5.3}), a
+propriedade correspondente $\boldsymbol P(Z,k)$ implica que $Z$ é localmente
+íntegro (sendo localmente noetheriano) e que cada um dos subpré-esquemas
+íntegros dos quais $Z$ é soma é geometricamente íntegro, em virtude de (\EGALink{IV.4.5.9}{4.5.9})
+e (\EGALink{IV.4.6.1}{4.6.1}); conclui-se ainda a propriedade $4^\circ$ acima nesse caso.
+
+Com essas notações e hipóteses:
+\end{env}
+
+\begin{proposition}[7.9.8]
+\label{IV.2.s7.9.8-fr}
+Sejam $A$ um anel local noetheriano, $k$ seu corpo residual, $B$ um anel
+local noetheriano tal que $\operatorname{Spec}(B)\in\boldsymbol{C}$,
+$\varphi:A\to B$ um homomorfismo local que faz de $B$ um $A$-módulo plano;
+ponhamos $Y=\operatorname{Spec}(A)$, $X=\operatorname{Spec}(B)$ e seja
+$f:X\to Y$ o morfismo correspondente a $\varphi$. Supõe-se que:
+
+$1^\circ$ a propriedade $\boldsymbol P(B\otimes_A k,k)$ é verdadeira;
+
+$2^\circ$ para todo morfismo finito $Y_1\to Y$, pode-se resolver
+$(Y_1)_{\mathrm{red}}$.
+
+Então, para todo $y\in Y$, a propriedade
+$\boldsymbol P(f^{-1}(y),\boldsymbol{k}(y))$ é verdadeira.
+\end{proposition}
+
+\begin{proof}
+Observemos que a condição $2^\circ$ de (\EGALink{IV.7.9.8}{7.9.8}) ainda é verificada quando se
+substitui $Y$ pelo espectro de um anel local em um ideal maximal de uma
+$A$-álgebra finita $A'$ (\EGALink{IV.7.9.2}{7.9.2}); por outro lado, em virtude da condição
+$1^\circ$ de (\EGALink{IV.7.9.7}{7.9.7}), o espectro de um anel de frações de
+$B\otimes_AA'$ também pertence a $\boldsymbol{C}$. O lema (\EGALink{IV.7.3.16.2}{7.3.16.2}) mostra
+então (como na parte I) do raciocínio de (\EGALink{IV.7.5.2}{7.5.2})) que basta
+provar que, se $Y$ é íntegro e $y$ é o ponto genérico de $Y$, os
+anéis locais da fibra $f^{-1}(y)$ verificam $\boldsymbol R$.
+
+Assim, existe por hipótese um pré-esquema \emph{regular} $Y'$ e um morfismo
+próprio e birracional $g:Y'\to Y$; como $Y'$ é noetheriano e localmente
+íntegro, a hipótese de que $g$ é birracional implica que $Y'$ é íntegro;
+seja $X'=X\times_YY'$, de modo que se tem um diagrama comutativo
+
+\begin{env}[7.9.8.1]
+\label{IV.2.s7.9.8.1-fr}
+\[
+\xymatrix{
+X\ar[d]_f & X'\ar[l]_{g'}\ar[d]^{f'}\\
+Y & Y'\ar[l]^g
+}
+\]
+\end{env}
+
+em que $f'$ e $g'$ são as projeções canônicas. Levando em conta a condição
+$2^\circ$ de (\EGALink{IV.7.9.7}{7.9.7}), o mesmo raciocínio que no início de (\EGALink{IV.7.9.3}{7.9.3}) mostra
+que basta provar
+\oldpage[IV-2]{222}
+que se tem $U_{\mathbf{R}}(X')=X'$, depois, designando por $a$ o ponto
+fechado de $X$, que $g'^{-1}(a)\subset U_{\mathbf{R}}(X')$. Ora, seja
+$x'\in g'^{-1}(a)$, e ponhamos $z'=f'(x')$, de modo que $b=g(z')$ é o
+ponto fechado de $Y$. Tem-se, portanto, $f'^{-1}(z')=f^{-1}(b)\otimes_k \boldsymbol{k}(z')$,
+e, como $\boldsymbol{k}(z')$ é uma extensão \emph{de tipo finito} de $k$ (pois $g$ é
+próprio, portanto de tipo finito), a hipótese de que $\boldsymbol P(f^{-1}(b),k)$ é
+verdadeira implica, em virtude da condição $4^\circ$ de (\EGALink{IV.7.9.7}{7.9.7}), que o mesmo ocorre
+com $\boldsymbol P(f'^{-1}(z'),\boldsymbol{k}(z'))$. Mas, como
+$\mathcal O_{z'}$ é um anel regular e
+$\operatorname{Spec}(\mathcal O_{x'})\in\boldsymbol{C}$ em virtude da
+condição $1^\circ$ de (\EGALink{IV.7.9.7}{7.9.7}), o lema (\EGALink{IV.7.5.1.1}{7.5.1.1}) prova que
+$\boldsymbol R(\mathcal O_{X',x'})$ é verdadeira, o que conclui a demonstração.
+\end{proof}
+
+\begin{corollary}[7.9.9]
+\label{IV.2.s7.9.9-fr}
+Sejam $A$, $B$ dois anéis locais noetherianos, $\varphi:A\to B$ um
+homomorfismo local, que faz de $B$ um $A$-módulo plano. Suponhamos que $A$ seja
+íntegro e geometricamente unirramificado, e que, para toda $A$-álgebra finita
+íntegra $A'$, se possa resolver $\operatorname{Spec}(A')$ \textup{(o que ocorrerá, por
+exemplo, se as fibras formais de $A$ forem geometricamente regulares
+e o corpo residual de $A$ de característica $0$, em razão dos resultados de
+Hironaka [35])}. Seja $k$ o corpo residual de $A$ e suponhamos que
+$\operatorname{Spec}(B\otimes_Ak)$ seja geometricamente pontualmente íntegro
+\textup{(\EGALink{IV.4.6.9}{4.6.9})}. Então $B$ é íntegro.
+\end{corollary}
+
+\begin{proof}
+Vamos aplicar (\EGALink{IV.7.9.8}{7.9.8}) tomando para $\boldsymbol{C}$ a categoria de
+todos os pré-esquemas localmente noetherianos, para $\boldsymbol R$ a propriedade
+de ser íntegro; os raciocínios de (\EGALink{IV.7.5.3}{7.5.3}) e (\EGALink{IV.7.9.7}{7.9.7}) mostram que as
+condições $1^\circ$, $2^\circ$, $3^\circ$ e $4^\circ$ de (\EGALink{IV.7.9.7}{7.9.7}) são
+satisfeitas nesse caso. A hipótese sobre $B\otimes_Ak$ e a proposição
+(\EGALink{IV.7.9.8}{7.9.8}) mostram, portanto (com as notações de (\EGALink{IV.7.9.8}{7.9.8})), que as fibras
+$f^{-1}(y)$ são geometricamente pontualmente íntegras para $y\in Y$;
+\emph{a fortiori}, as $f^{-1}(y)$ para $y\in Y$ são pré-esquemas reduzidos,
+e, como $A$ é íntegro (e \emph{a fortiori} reduzido), já se vê que $B$
+é \emph{reduzido} (\EGALink{IV.3.3.5}{3.3.5}). Resta provar que $X=\operatorname{Spec}(B)$ é
+\emph{irredutível}. Ora, a demonstração de (\EGALink{IV.7.9.8}{7.9.8}) prova que $X'$ é localmente
+íntegro (sendo localmente noetheriano). Como o morfismo $g':X'\to X$ é
+sobrejetivo, basta, portanto, ver que $X'$ é irredutível, ou (pois $X'$
+é localmente íntegro) que $X'$ é \emph{conexo}. Mas, para isso, basta
+provar que a fibra $g'^{-1}(a)$ é \emph{conexa}. Com efeito, se esse ponto está
+estabelecido, $X'$ não pode ser soma de dois pré-esquemas abertos não vazios $X'_1$,
+$X'_2$, pois ter-se-ia então, por exemplo,
+$g'^{-1}(a)\cap X'_2=\varnothing$; mas, sendo a restrição $X'_2\to X$ de $g'$
+própria (pois $X'_2$ é um subpré-esquema fechado de $X'$),
+$g'(X'_2)$ seria uma parte fechada não vazia de $X$ que não contém o ponto
+fechado $a$, o que é absurdo.
+Ora, tem-se
+$g'^{-1}(a)=g^{-1}(b)\otimes_k \boldsymbol{k}(a)$; mas $g:Y'\to Y$ é próprio e
+birracional, logo, na fatoração de Stein
+$Y'\xrightarrow{v}Y''\xrightarrow{u}Y$ do morfismo $g$ (\textbf{III}, \EGALink{III.4.3.3}{4.3.3}),
+o morfismo finito $u$ é também birracional e por conseguinte $Y''$ é íntegro.
+Como $A$ é suposto geometricamente unirramificado, resulta então de
+(\textbf{III}, \EGALink{III.4.3.4}{4.3.4}) que $g^{-1}(b)$ é \emph{geometricamente conexo}, o que
+conclui a demonstração.
+\end{proof}
+
+\begin{remarks}[7.9.10]
+\label{IV.2.s7.9.10-fr}
+(i) Mostraremos adiante (\EGALink{IV.18.8.11}{18.8.11}) que, para que um anel local $B$ reduzido
+seja geometricamente unirramificado, é necessário e suficiente que, para todo morfismo
+étale $h:X'\to X=\operatorname{Spec}(B)$ e todo ponto $x'\in X'$ acima
+do ponto fechado de $X$, $\mathcal O_{X',x'}$ seja íntegro. Deduz-se que, se,
+em (\EGALink{IV.7.9.9}{7.9.9}), se supõe que
+$\operatorname{Spec}(B\otimes_Ak)$ seja não somente geometricamente pontualmente
+íntegro, mas geometricamente unirramificado, então se pode concluir que $B$ é
+\emph{geometricamente unirramificado}.
+
+\oldpage[IV-2]{223}
+
+(ii) Sejam $X$, $Y$ dois pré-esquemas excelentes, $f:X\to Y$ um morfismo
+plano, e suponhamos que, para todo morfismo finito $Y_1\to Y$, se possa resolver
+$(Y_1)_{\mathrm{red}}$. Resulta de (\EGALink{IV.7.9.8}{7.9.8}), tomando para
+$\boldsymbol R$ a propriedade de ser \emph{regular}, que o conjunto $U$ dos pontos
+$x\in X$ tais que a fibra no ponto $f(x)$ do morfismo
+\[
+\operatorname{Spec}(\mathcal O_x\otimes_{\mathcal O_{f(x)}}\boldsymbol{k}(f(x)))
+\longrightarrow\operatorname{Spec}(\boldsymbol{k}(f(x)))
+\]
+é \emph{geometricamente regular}, é \emph{estável por generalização}. Ignoramos se
+esse conjunto é \emph{aberto} (ou, o que equivale (\textbf{0}$_{\mathrm{III}}$,
+\EGALink{0.9.2.5}{9.2.5}), se é \emph{construtível}) mesmo no caso particular em que $Y$ é o
+espectro de $\mathbf Z$ ou de um anel de polinômios em uma indeterminada $k[T]$
+sobre um corpo $k$, e em que, por conseguinte, a condição de « resolubilidade » imposta a
+$Y$ é trivialmente satisfeita.
+\end{remarks}
+
+\begin{center}
+\emph{(Continua.)}
+\end{center}
+
+
+%
+%
+\clearpage
+\oldpage[IV-2]{224}
+\phantomsection
+\addcontentsline{toc}{section}{Bibliografia (continuação)}

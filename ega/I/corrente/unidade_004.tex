@@ -1,0 +1,216 @@
+\section{Espaços irredutíveis. Espaços noetherianos}
+\label{section:0.2-fr}
+
+\subsection{Espaços irredutíveis}
+\label{subsection:0.2.1-fr}
+
+\begin{env}[2.1.1]
+\label{0.2.1.1-fr}
+Diz-se que um espaço topológico $X$ é \emph{irredutível} se não é vazio
+e não é a união de dois subespaços fechados distintos de $X$. Isso
+equivale a dizer que $X\neq\varnothing$ e que a interseção de dois
+abertos não vazios de $X$ (e, portanto, de um número finito deles) não é
+vazia, ou que todo aberto não vazio é denso em todo o espaço, ou que toda parte
+fechada $\neq X$ tem \emph{interior vazio}, ou, por fim, que todo aberto de $X$ é
+\emph{conexo}.
+\end{env}
+
+\begin{env}[2.1.2]
+\label{0.2.1.2-fr}
+Para que um subespaço $Y$ de um espaço topológico $X$ seja irredutível, é
+necessário e suficiente que seu fecho $\overline Y$ seja irredutível. Em
+particular, todo subespaço que é o fecho $\overline{\{x\}}$ de um
+subespaço reduzido a um ponto é irredutível; exprimiremos a relação
+$y\in\overline{\{x\}}$ (equivalente a
+$\overline{\{y\}}\subset\overline{\{x\}}$) dizendo que $y$ é
+\emph{uma especialização de $x$}, ou que $x$ é \emph{uma generalização de $y$}.
+Quando existe em um espaço irredutível $X$ um ponto $x$ tal que
+$X=\overline{\{x\}}$, diremos que $x$ é um \emph{ponto genérico} de $X$.
+Todo aberto não vazio de $X$ contém então $x$, e todo subespaço que contém
+$x$ admite $x$ como ponto genérico.
+\end{env}
+
+\begin{env}[2.1.3]
+\label{0.2.1.3-fr}
+Lembremos que se chama \emph{espaço de Kolmogoroff} um espaço topológico $X$
+que satisfaz o seguinte axioma de separação:
+
+\smallskip
+\noindent
+\textup{(T$_0$)} Se $x\neq y$ são dois pontos quaisquer de $X$, existe
+um conjunto aberto que contém um dos pontos $x$, $y$, mas não o outro.
+
+Se um espaço de Kolmogoroff irredutível admite um ponto genérico, admite
+\emph{um só}, pois todo aberto não vazio contém todo ponto
+genérico.
+
+Lembremos que um espaço topológico $X$ é dito \emph{quase-compacto} se de toda
+cobertura aberta de $X$ se pode extrair uma subcobertura finita de $X$ (ou,
+o que é equivalente, se toda família filtrante decrescente de conjuntos
+fechados não vazios tem uma interseção não vazia). Se $X$ é um espaço
+quase-compacto, toda parte fechada não vazia $A$ de $X$ contém um conjunto
+fechado não vazio \emph{minimal} $M$, pois o conjunto das partes fechadas não vazias
+de $A$ é indutivo para a relação $\supset$; se, além disso, $X$ é um espaço
+de Kolmogoroff, $M$ se reduz necessariamente a um único ponto (ou, como se
+diz por abuso de linguagem, é um \emph{ponto fechado}).
+\end{env}
+
+\begin{env}[2.1.4]
+\label{0.2.1.4-fr}
+Em um espaço irredutível $X$, todo subespaço aberto não vazio $U$ é
+irredutível, e, se $X$ admite um ponto genérico $x$, $x$ é também ponto
+genérico de $U$.
+
+Seja $(U_\alpha)$ uma cobertura (com conjunto de índices não vazio) de um
+espaço topológico $X$, formada por abertos não vazios; para que $X$ seja
+irredutível, é necessário e suficiente que $U_\alpha$ seja irredutível para todo
+$\alpha$, e que $U_\alpha\cap U_\beta\neq\varnothing$ quaisquer que sejam
+$\alpha$, $\beta$. A condição é evidentemente necessária; para ver que
+é suficiente, basta provar que, se $V$ é um aberto não vazio de $X$,
+$V\cap U_\alpha$ não é vazio para todo $\alpha$, pois então $V\cap U_\alpha$
+é denso em $U_\alpha$ para todo $\alpha$, e, portanto, $V$ é denso em
+$X$. Ora, existe ao menos um índice $\gamma$ tal que
+$V\cap U_\gamma\neq\varnothing$; logo, $V\cap U_\gamma$ é denso em
+$U_\gamma$, e, como, para todo $\alpha$,
+$U_\alpha\cap U_\gamma\neq\varnothing$, também se tem
+$V\cap U_\alpha\cap U_\gamma\neq\varnothing$.
+\end{env}
+
+%
+
+
+%
+%
+%
+\oldpage[0\textsubscript{I}]{22}
+
+\begin{env}[2.1.5]
+\label{0.2.1.5-fr}
+Sejam $X$ um espaço irredutível e $f$ uma aplicação contínua de $X$ em um
+espaço topológico $Y$. Então $f(X)$ é irredutível e, se $x$ é um ponto
+genérico de $X$, $f(x)$ é um ponto genérico de $f(X)$ e, portanto, também de
+$\overline{f(X)}$. Em particular, se além disso $Y$ é irredutível e tem um único
+ponto genérico $y$, para que $f(X)$ seja denso em todo o espaço, é necessário e suficiente
+que $f(x)=y$.
+\end{env}
+
+\begin{env}[2.1.6]
+\label{0.2.1.6-fr}
+Todo subespaço irredutível de um espaço topológico $X$ está contido em um
+subespaço irredutível \emph{maximal}, que é necessariamente fechado. Os
+subespaços irredutíveis maximais de $X$ são chamados \emph{componentes
+irredutíveis} de $X$. Se $Z_1$, $Z_2$ são duas componentes irredutíveis
+distintas do espaço $X$, $Z_1\cap Z_2$ é um conjunto fechado \emph{de interior vazio}
+em cada um dos subespaços $Z_1$, $Z_2$; em particular, se uma componente
+irredutível de $X$ admite um ponto genérico (\EGALink{0.2.1.2}{2.1.2}), tal ponto não pode
+pertencer a nenhuma outra componente irredutível. Se $X$ tem apenas um número
+\emph{finito} de componentes irredutíveis $Z_i$ ($1\leq i\leq n$) e se, para
+cada $i$, se põe
+\[
+  U_i=Z_i\cap\complement\Bigl(\bigcup_{j\neq i}Z_j\Bigr),
+\]
+os $U_i$ são abertos, irredutíveis, dois a dois disjuntos e sua
+união é densa em $X$.
+
+Seja $U$ uma parte aberta de um espaço topológico $X$. Se $Z$ é uma parte
+irredutível de $X$ que encontra $U$, $Z\cap U$ é aberto e denso em $Z$,
+logo irredutível; reciprocamente, para toda parte fechada irredutível $Y$ de
+$U$, o fecho $\overline Y$ de $Y$ em $X$ é irredutível e
+$\overline Y\cap U=Y$. Conclui-se que há uma \emph{correspondência
+bijetiva} entre as componentes irredutíveis de $U$ e as componentes
+irredutíveis de $X$ que encontram $U$.
+
+\NotaEdicao{A leitura da lista~1 fornecida manda substituir a expressão inteira $Z_i\cap\complement(\bigcup_{j\ne i}Z_j)$ por $\bigcup_{j\ne i}Z_j$. Essa instrução não pode ser aplicada literalmente: se $X$ é irredutível e não vazio, há uma única componente, e a segunda expressão é vazia, contrariando a densidade da união dos $U_i$. Mantém-se a fórmula do corpo francês fornecido. A discrepância registrada é entre as transcrições recebidas; não se afirma novo cotejo com o impresso histórico. \EGALink{errata:L1:02}{Ver a entrada da lista.}}
+\end{env}
+
+\begin{env}[2.1.7]
+\label{0.2.1.7-fr}
+Se um espaço topológico $X$ é a união de um número \emph{finito} de
+subespaços irredutíveis fechados $Y_i$, as componentes irredutíveis de $X$
+são os elementos maximais do conjunto dos $Y_i$, pois, se $Z$ é uma parte
+fechada irredutível de $X$, $Z$ é a união dos $Z\cap Y_i$, de onde se deduz
+imediatamente que $Z$ deve estar contido em um dos $Y_i$. Seja $Y$ um subespaço
+de um espaço topológico $X$ e suponhamos que $Y$ tenha apenas um número finito de
+componentes irredutíveis $Y_i$ ($1\leq i\leq n$); então os fechos
+$\overline{Y}_i$ em $X$ são as componentes irredutíveis de $\overline Y$.
+\end{env}
+
+\begin{env}[2.1.8]
+\label{0.2.1.8-fr}
+Seja $Y$ um espaço irredutível que admite um único ponto genérico $y$. Sejam
+$X$ um espaço topológico e $f$ uma aplicação contínua de $X$ em $Y$.
+Então, para toda componente irredutível $Z$ de $X$ que encontra $f^{-1}(y)$,
+$f(Z)$ é denso em $Y$. A recíproca não é necessariamente verdadeira;
+contudo, se $Z$ admite um ponto genérico $z$ e se $f(Z)$ é denso em
+$Y$, tem-se necessariamente $f(z)=y$ (\EGALink{0.2.1.5}{2.1.5}); além disso, $Z\cap f^{-1}(y)$ é
+então o fecho de $\{z\}$ em $f^{-1}(y)$ e, portanto, é irredutível e,
+como toda parte irredutível de $f^{-1}(y)$ que contém $z$ está
+necessariamente contida em $Z$ (\EGALink{0.2.1.6}{2.1.6}), $z$ é ponto genérico de
+$Z\cap f^{-1}(y)$. Como toda componente irredutível de $f^{-1}(y)$ está
+contida em uma componente irredutível de $X$, vê-se que, se toda
+componente irredutível $Z$ de $X$ que encontra $f^{-1}(y)$ admite um ponto
+genérico, há uma \emph{correspondência bijetiva} entre o conjunto
+dessas componentes e o conjunto das componentes irredutíveis
+$Z\cap f^{-1}(y)$ de $f^{-1}(y)$, sendo os pontos genéricos de $Z$
+idênticos aos de $Z\cap f^{-1}(y)$.
+\end{env}
+
+%
+
+
+%
+%
+%
+\oldpage[0\textsubscript{I}]{23}
+
+\subsection{Espaços noetherianos}
+\label{subsection:0.2.2-fr}
+
+\begin{env}[2.2.1]
+\label{0.2.2.1-fr}
+Diz-se que um espaço topológico $X$ é \emph{noetheriano} se o conjunto dos
+abertos de $X$ satisfaz a condição \emph{maximal}, ou, o que é equivalente,
+se o conjunto dos fechados de $X$ satisfaz a condição \emph{minimal}. Diz-se
+que $X$ é \emph{localmente noetheriano} se todo $x\in X$ admite uma
+vizinhança que é um subespaço noetheriano.
+\end{env}
+
+\begin{env}[2.2.2]
+\label{0.2.2.2-fr}
+Seja $E$ um conjunto ordenado que satisfaz a condição \emph{minimal} e seja
+$\boldsymbol{P}$ uma propriedade dos elementos de $E$ sujeita à seguinte condição: se
+$a\in E$ é tal que, para todo $x<a$, $\boldsymbol{P}(x)$ é verdadeira, então $\boldsymbol{P}(a)$ é
+verdadeira. Nessas condições, \emph{$\boldsymbol{P}(x)$ é verdadeira para todo $x\in E$}
+(«princípio de indução noetheriana»). De fato, seja $F$ o conjunto dos
+$x\in E$ para os quais $\boldsymbol{P}(x)$ é falsa; se $F$ fosse não vazio, teria um
+elemento minimal $a$ e, como então $\boldsymbol{P}(x)$ é verdadeira para todo $x<a$, $\boldsymbol{P}(a)$
+também seria verdadeira, o que é contraditório.
+
+Aplicaremos esse princípio, em particular, quando $E$ for um \emph{conjunto
+de partes fechadas de um espaço noetheriano}.
+\end{env}
+
+\begin{env}[2.2.3]
+\label{0.2.2.3-fr}
+Todo subespaço de um espaço noetheriano é noetheriano. Reciprocamente, todo
+espaço topológico que é união finita de subespaços noetherianos é noetheriano.
+\end{env}
+
+\begin{env}[2.2.4]
+\label{0.2.2.4-fr}
+Todo espaço noetheriano é quase-compacto; reciprocamente, todo espaço topológico
+no qual todo aberto é quase-compacto é noetheriano.
+\end{env}
+
+\begin{env}[2.2.5]
+\label{0.2.2.5-fr}
+Um espaço noetheriano tem apenas um número \emph{finito} de componentes
+irredutíveis, como se vê por indução noetheriana.
+\end{env}
+
+%
+
+
+%
+%
+%

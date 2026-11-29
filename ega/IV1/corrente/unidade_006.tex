@@ -1,0 +1,1308 @@
+\section{Complementos sobre as extensões de álgebras}
+\label{section:0.18-fr}
+
+Este parágrafo reúne certo número de construções funtoriais sobre os anéis,
+que serão utilizadas repetidamente nos \S\S~19 e 20~; ele não contém nenhum
+resultado não trivial.
+
+\subsection{Imagens inversas de anéis aumentados.}
+\label{subsection:0.18.1-fr}
+
+\begin{env}[18.1.1]
+\label{0.18.1.1-fr}
+Dado um anel $A$ (não necessariamente comutativo), a categoria dos
+\emph{$A$-anéis} tem como objetos os pares $(B,\rho)$ formados por um anel
+$B$ e um homomorfismo de anéis $\rho:A\to B$, e como morfismos (também
+chamados \emph{$A$-homomorfismos}) os homomorfismos de anéis $u:B\to C$
+tais que, se $\rho:A\to B$ e $\sigma:A\to C$ são os homomorfismos (ditos
+\emph{estruturais}) que definem a estrutura de $A$-anel sobre $B$ e $C$,
+respectivamente, o diagrama
+\begin{equation}
+\label{0.18.1.1.1-fr}
+\tag{18.1.1.1}
+  \xymatrix{
+    B\ar[rr]^u & & C\\
+    & A\ar[lu]^\rho\ar[ru]_\sigma
+  }
+\end{equation}
+seja comutativo. O \emph{núcleo} $\mathfrak{J}$ de $u$ é um ideal bilateral
+que é um $A$-\emph{bimódulo} (por meio de $\rho$).
+
+Se $f:A'\to A$ é um homomorfismo de anéis, para todo $A$-anel
+$(B,\rho)$, $(B,\rho\circ f)$ é um $A'$-anel, e, se $u:B\to C$ é um
+$A$-homomorfismo do $A$-anel $(B,\rho)$
+\oldpage[0\textsubscript{IV-1}]{52}
+no $A$-anel $(C,\sigma)$, então é também um $A'$-homomorfismo do
+$A'$-anel $(B,\rho\circ f)$ no $A'$-anel $(C,\sigma\circ f)$~; define-se
+assim um funtor canônico da categoria dos $A$-anéis para a dos
+$A'$-anéis.
+\end{env}
+
+\begin{env}[18.1.2]
+\label{0.18.1.2-fr}
+Sejam $B$, $E$, $F$ três $A$-anéis, $f:E\to B$, $g:F\to B$ dois
+$A$-homomorfismos. Recordemos que se chama \emph{produto fibrado} de $E$ e
+$F$ sobre $B$ (para os $A$-homomorfismos $f$ e $g$), e se denota por
+$E\times_BF$, o subanel $G$ do anel produto $E\times F$, formado pelos pares
+$(x,y)$ tais que $f(x)=g(y)$~; as restrições $p_1:G\to E$, $p_2:G\to F$
+das projeções $\operatorname{pr}_1$ e $\operatorname{pr}_2$ a $G$ continuam
+sendo chamadas \emph{projeções canônicas}~; a estrutura de $A$-anel de $G$
+é definida pelo homomorfismo
+$\alpha\to(\rho(\alpha),\sigma(\alpha))$ (em que $\rho:A\to E$ e
+$\sigma:A\to F$ são os homomorfismos estruturais), que efetivamente leva
+$A$ em $G$ em virtude de (\EGALink{0.18.1.1}{18.1.1}). A propriedade característica de
+$E\times_BF$ é que, para todo par de $A$-homomorfismos $u:C\to E$,
+$v:C\to F$ tais que $f\circ u=g\circ v$, existe um único
+$A$-homomorfismo $w:C\to G$ tal que $u=p_1\circ w$, $v=p_2\circ w$.
+Também se pode dizer que $E\times_BF$ é o \emph{limite projetivo} do sistema
+projetivo formado por $B$, $E$, $F$ e pelos $A$-homomorfismos $f$, $g$, na
+categoria dos $A$-anéis ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.8.1.9}{8.1.9}).
+\end{env}
+
+\begin{env}[18.1.3]
+\label{0.18.1.3-fr}
+Seja $\mathfrak{J}$ o ideal bilateral de $E$, núcleo de $f$~; é imediato que
+o núcleo $\mathfrak{J}'$ de $p_2:G\to F$ é o ideal formado pelos elementos
+$(x,0)$ em que $x\in\mathfrak{J}$~; a restrição
+$i_1:\mathfrak{J}'\to\mathfrak{J}$ de $p_1$ é, portanto, um
+\emph{isomorfismo} de anel \emph{sem unidade}, e também um isomorfismo de
+$A$-bimódulos. Do mesmo modo, se $\mathfrak{K}$ é o núcleo de $g$, o núcleo
+$\mathfrak{K}'$ de $p_1:G\to E$ é o ideal dos elementos $(0,y)$ em que
+$y\in\mathfrak{K}$, e a restrição
+$i_2:\mathfrak{K}'\to\mathfrak{K}$ de $p_2$ é um isomorfismo (no mesmo
+sentido). Por fim, é claro que o núcleo do $A$-homomorfismo
+$q=f\circ p_1=g\circ p_2$ de $E\times_BF$ em $B$ é
+$\mathfrak{J}\times\mathfrak{K}=\mathfrak{J}'\oplus\mathfrak{K}'$, de modo
+que se tem o diagrama comutativo
+\begin{equation}
+\label{0.18.1.3.1-fr}
+\tag{18.1.3.1}
+  \xymatrix@C=2.2pc@R=1.8pc{
+    0\ar[dr] & & 0\ar[d] & 0\ar[d]\\
+    & \mathfrak{J}'\oplus\mathfrak{K}'\ar[r]\ar[d]\ar[dr]
+      & \mathfrak{K}'\ar[r]^{\overset{i_2}{\sim}}\ar[d]_j
+      & \mathfrak{K}\ar[d]\\
+    0\ar[r] & \mathfrak{J}'\ar[r]\ar[d]_{i_1}^{\wr}
+      & G\ar[r]^{p_2}\ar[d]_{p_1}\ar[dr]_q & F\ar[d]^g\\
+    0\ar[r] & \mathfrak{J}\ar[r] & E\ar[r]_f & B
+  }
+\end{equation}
+
+As definições e os resultados de (\EGALink{0.18.1.2}{18.1.2}) e (\EGALink{0.18.1.3}{18.1.3}) estendem-se imediatamente
+ao produto fibrado de uma \emph{família} arbitrária
+$(E_\lambda)_{\lambda\in I}$ de $A$-anéis, definido por uma família de
+$A$-homomorfismos $f_\lambda:E_\lambda\to B$. Deixamos ao leitor a formulação
+desses resultados.
+\end{env}
+
+\begin{env}[18.1.4]
+\label{0.18.1.4-fr}
+De acordo com a terminologia de (M, VIII), chamaremos de
+\emph{$A$-anel aumentado sobre $B$} um $A$-anel $E$ munido de um
+$A$-homomorfismo \emph{sobrejetivo} (dito \emph{aumentação} de $E$),
+$f:E\to B$~; o núcleo $\mathfrak{J}$ de $f$ é chamado de
+\emph{ideal de aumentação}. Diz-se que o $A$-anel aumentado $E$ é
+\emph{trivial} se existe um $A$-\emph{homomorfismo de} $A$-\emph{anéis} $s:B\to E$
+que é \emph{inverso à direita} da aumentação $f:E\to B$ (isto é,
+$f\circ s=1_B$). A sequência exata de $A$-\emph{bimódulos}
+\[
+  0\longrightarrow\mathfrak{J}\longrightarrow E
+  \xrightarrow{f}B\longrightarrow0
+\]
+\oldpage[0\textsubscript{IV-1}]{53}
+é então \emph{cindida}~; isto é, pode-se identificar o $A$-bimódulo
+$E$ com $B\times\mathfrak{J}$, e a multiplicação em $E$ é então dada
+por
+\[
+  (b,z)(b',z')=(bb',bz'+zb'+zz'),
+\]
+sendo $\mathfrak{J}$ considerado como $B$-bimódulo por meio de $s:B\to E$.
+\end{env}
+
+\begin{env}[18.1.5]
+\label{0.18.1.5-fr}
+Com as notações de (\EGALink{0.18.1.2}{18.1.2}), suponhamos que o $A$-homomorfismo $f$ seja
+\emph{sobrejetivo}, isto é, faça de $E$ um $A$-anel \emph{aumentado sobre
+$B$}. Então é claro que $p_2:G\to F$ é também \emph{sobrejetivo},
+isto é, define sobre $G$ uma estrutura de $A$-anel \emph{aumentado sobre
+$F$}, que se chama a \emph{imagem inversa} por $g:F\to B$ do anel
+aumentado $E$.
+\end{env}
+
+\begin{proposition}[18.1.6]
+\label{0.18.1.6-fr}
+Para que a imagem inversa $G=E\times_BF$ por $g:F\to B$ do $A$-anel
+aumentado $E$ seja um $A$-anel aumentado trivial, é necessário e suficiente que
+exista um $A$-homomorfismo $u:F\to E$ que torne comutativo o diagrama
+\[
+  \xymatrix{
+    & F\ar[ld]_u\ar[d]^g\\
+    E\ar[r]_f & B
+  }
+\]
+\end{proposition}
+
+\begin{proof}
+A condição é evidentemente necessária, tomando $u=p_1\circ s$, onde
+$s:F\to G$ é um $A$-homomorfismo inverso à direita de $p_2$. Reciprocamente,
+se existe um $A$-homomorfismo $u$ que satisfaz a condição do enunciado,
+a existência do inverso à direita $s$ de $p_2$ decorre da propriedade
+universal do produto fibrado (\EGALink{0.18.1.2}{18.1.2}) aplicada aos $A$-homomorfismos
+$u:F\to E$ e $1_F:F\to F$.
+
+Este resultado implica, em particular, que, se $E$ é um anel aumentado
+\emph{trivial}, o mesmo vale para todas as suas imagens inversas.
+\end{proof}
+
+\begin{env}[18.1.7]
+\label{0.18.1.7-fr}
+Retomemos a situação descrita em (\EGALink{0.18.1.2}{18.1.2}) e (\EGALink{0.18.1.3}{18.1.3})~; evidentemente,
+$\mathfrak{K}$ possui uma estrutura de $G$-\emph{bimódulo}, proveniente de sua
+estrutura de $F$-bimódulo e do homomorfismo de anéis $p_2:G\to F$. Como
+$i_2$ é bijetivo, tem-se ainda uma \emph{injeção}
+$\theta=j\circ i_2^{-1}:\mathfrak{K}\to G$, que é um \emph{homomorfismo de}
+$G$-\emph{bimódulos}. Veremos, reciprocamente, que, quando se supõe além disso
+que $f$ e $g$ são \emph{sobrejetivos}, isto é, que $E$ e $F$ são
+$A$-anéis \emph{aumentados} sobre $B$, o dado de tal homomorfismo
+$\theta$ permite reconstruir o anel aumentado $E$ (sobre $B$) a partir do
+anel aumentado $G$ (sobre $F$).
+
+Mais precisamente, consideremos um $A$-anel $F$ aumentado sobre $B$ e um
+$A$-anel $G$ aumentado sobre $F$, sendo os ideais de aumentação denotados
+$\mathfrak{K}$ e $\mathfrak{J}'$, respectivamente~:
+\begin{equation}
+\label{0.18.1.7.1-fr}
+\tag{18.1.7.1}
+  \xymatrix@C=2pc@R=1.5pc{
+    & & & 0\ar[d] & \\
+    & & & \mathfrak{K}\ar[ld]_\theta\ar[d] & \\
+    0\ar[r] & \mathfrak{J}'\ar[r] & G\ar[r]_h & F\ar[r]\ar[d]^g & 0\\
+    & & & B\ar[d] & \\
+    & & & 0 &
+  }
+\end{equation}
+
+\oldpage[0\textsubscript{IV-1}]{54}
+O homomorfismo $h$ define sobre todos os ideais de $F$ (e, em particular,
+sobre $\mathfrak{K}$) uma estrutura de $G$-\emph{bimódulo}. Seja
+$\theta:\mathfrak{K}\to G$ um homomorfismo de $G$-\emph{bimódulos} que torne
+comutativo o diagrama (\EGALink{0.18.1.7.1}{18.1.7.1})~; isto implica que $\theta$ é
+\emph{injetivo} e que $\mathfrak{J}'\cap\theta(\mathfrak{K})=0$~; como
+$\theta(\mathfrak{K})$ é um ideal bilateral de $G$, e
+$h(\theta(\mathfrak{K}))=\mathfrak{K}$, o homomorfismo composto
+$g\circ h:G\to B$ se fatora como
+$G\xrightarrow{q}G/\theta(\mathfrak{K})\xrightarrow{f}B$, onde $f$ é
+sobrejetivo~; além disso, a imagem $\mathfrak{J}$ de $\mathfrak{J}'$ em
+$E=G/\theta(\mathfrak{K})$ é o núcleo de $f$ (sendo o de $g\circ h$
+$\mathfrak{J}'\oplus\theta(\mathfrak{K})$), e a restrição a
+$\mathfrak{J}'$ do homomorfismo canônico $q:G\to E$ é injetiva. Pode-se,
+portanto, formar o \emph{produto fibrado} $G'=E\times_BF$, e, como os dois
+$A$-homomorfismos $q:G\to E$ e $h:G\to F$ são tais que
+$f\circ q=g\circ h$, eles definem um único $A$-homomorfismo $u:G'\to G$
+pela propriedade universal de $G'$ (\EGALink{0.18.1.2}{18.1.2})~; veremos que $u$ é
+\emph{bijetivo}. Basta prová-lo quando $u$ é considerado como homomorfismo de
+$A$-bimódulos~; mas então se observará que $u$ é compatível com as filtrações
+finitas sobre $G'$ e $G$ formadas respectivamente por $G'$ e
+$\mathfrak{J}''=\operatorname{Ker}(G'\to F)$, e por $G$ e
+$\mathfrak{J}'$~; além disso, viu-se em (\EGALink{0.18.1.3}{18.1.3}) que
+$\operatorname{gr}_0u:F\to F$ é a identidade e que
+$\operatorname{gr}_1u:\mathfrak{J}''\to\mathfrak{J}'$ é bijetivo, logo o
+próprio $u$ é bijetivo (Bourbaki, \emph{Alg. comm.}, cap.~III, \S~2,
+n\textsuperscript{o}~8, cor.~3 do teorema~1).
+\end{env}
+
+\subsection{Extensões de um anel por um bimódulo.}
+\label{subsection:0.18.2-fr}
+
+\begin{env}[18.2.1]
+\label{0.18.2.1-fr}
+Sejam $E$ um $A$-anel aumentado sobre $B$, $f:E\to B$ a aumentação e
+$\mathfrak{J}=\operatorname{Ker}(f)$ o ideal de aumentação. Se
+$\mathfrak{J}^2=0$, então $\mathfrak{J}$ não é apenas um $E$-bimódulo, mas
+também um $B$-\emph{bimódulo}, pois $B$ é isomorfo a
+$E/\mathfrak{J}$~; mais precisamente, todo $b\in B$ é da forma $f(x)$
+com $x\in E$, e, se $z,z'$ pertencem a $\mathfrak{J}$, tem-se
+$(x+z)z'=xz'$ (resp. $z'(x+z)=z'x$), de modo que o valor de $xz'$ (resp.
+$z'x$) não depende do elemento $x\in f^{-1}(b)$ e pode ser escrito $bz'$
+(resp. $z'b$), o que define a estrutura de $B$-bimódulo considerada.
+Reciprocamente, se $\mathfrak{J}$ está munido de uma estrutura de $B$-bimódulo tal
+que $xz'=f(x)z'$ e $z'x=z'f(x)$ para $x\in E$ e
+$z'\in\mathfrak{J}$, fica claro que $\mathfrak{J}^2=0$.
+\end{env}
+
+\begin{env}[18.2.2]
+\label{0.18.2.2-fr}
+Chama-se \emph{$A$-extensão de um $A$-anel $B$ por um $B$-bimódulo $L$}
+uma \emph{sequência exata} de homomorfismos de $A$-bimódulos
+\[
+  0\longrightarrow L\xrightarrow{j}E\xrightarrow{f}B\longrightarrow0
+\]
+em que $E$ é um $A$-anel, $f$ um $A$-homomorfismo de anéis e, para
+$x\in E$ e $z\in L$, tem-se
+\[
+  j(f(x)z)=xj(z),\qquad j(zf(x))=j(z)x
+\]
+do que decorre, por (\EGALink{0.18.2.1}{18.2.1}), que $j(L)$ é um ideal bilateral de quadrado nulo de $E$.
+Por abuso de linguagem, dir-se-á também que $E$ é uma extensão de $B$ por $L$.
+Diz-se que duas $A$-extensões $E$, $E'$ de $B$ por $L$ são
+\emph{$A$-equivalentes} se existe um isomorfismo de $A$-anéis
+$u:E\xrightarrow{\sim}E'$ (também chamado \emph{$A$-equivalência de
+$A$-extensões}) que torna comutativo o diagrama
+\begin{equation}
+\label{0.18.2.2.1-fr}
+\tag{18.2.2.1}
+  \xymatrix@C=2.1pc@R=1.2pc{
+    & & E\ar[dr]\ar[dd]_u^{\wr} & & \\
+    0\ar[r] & L\ar[ur]\ar[dr] & & B\ar[r] & 0\\
+    & & E'\ar[ur] & &
+  }
+\end{equation}
+\end{env}
+
+\oldpage[0\textsubscript{IV-1}]{55}
+
+\begin{env}[18.2.3]
+\label{0.18.2.3-fr}
+Diz-se que uma $A$-extensão $E$ de $B$ por um $B$-bimódulo $L$ é
+\emph{$A$-trivial} se $E$ é um $A$-anel aumentado (sobre $B$) trivial
+(\EGALink{0.18.1.4}{18.1.4}). Define-se no $A$-bimódulo produto $B\times L$ uma estrutura de
+$A$-anel pondo $(x,s)(y,t)=(xy,xt+sy)$, como se verifica imediatamente,
+e é imediato que as aplicações canônicas $j:L\to B\times L$ e
+$f:B\times L\to B$ definem uma $A$-extensão de $B$ por $L$ que é
+$A$-\emph{trivial}, sendo a aplicação canônica $g:B\to B\times L$ um
+$A$-homomorfismo inverso à direita de $f$. Diz-se que essa extensão é
+a \emph{extensão trivial padrão} de $B$ por $L$ e denota-se por $D_B(L)$; é
+imediato que toda $A$-extensão $A$-trivial de $B$ por $L$ é
+$A$-\emph{equivalente} a $D_B(L)$.
+
+Observe-se que toda extensão do próprio $A$-anel $A$ por um $A$-bimódulo
+é necessariamente $A$-trivial.
+\end{env}
+
+\begin{env}[18.2.4]
+\label{0.18.2.4-fr}
+Dadas duas $A$-extensões
+$L\xrightarrow{j}E\xrightarrow{f}B$,
+$L'\xrightarrow{j'}E'\xrightarrow{f'}B'$, um \emph{morfismo} da primeira
+na segunda é, por definição, uma terna de homomorfismos de
+$A$-bimódulos $(u,v,w)$ tal que o diagrama
+\begin{equation}
+\label{0.18.2.4.1-fr}
+\tag{18.2.4.1}
+  \xymatrix{
+    0\ar[r] & L\ar[r]^j\ar[d]_w & E\ar[r]^f\ar[d]_u
+      & B\ar[r]\ar[d]_v & 0\\
+    0\ar[r] & L'\ar[r]_{j'} & E'\ar[r]_{f'} & B'\ar[r] & 0
+  }
+\end{equation}
+seja comutativo, sendo $u$ e $v$ $A$-homomorfismos de \emph{anéis} e
+$w$ tal que $w(bz)=v(b)w(z)$ e $w(zb)=w(z)v(b)$ para $z\in L$ e
+$b\in B$ (em outros termos, o par $(v,w)$ constitui um
+\emph{di-homomorfismo} do $B$-bimódulo $L$ no $B'$-bimódulo $L'$); é
+claro que, se $(u',v',w')$ é um morfismo de
+$L'\to E'\to B'$ em uma $A$-extensão $L''\to E''\to B''$,
+$(u'\circ u,v'\circ v,w'\circ w)$ ainda é um morfismo, o que justifica a
+terminologia.
+
+A consideração dos dois quadrados comutativos do diagrama (\EGALink{0.18.2.4.1}{18.2.4.1}) nos
+conduzirá a duas operações sobre as extensões de $A$-anéis.
+\end{env}
+
+\begin{env}[18.2.5]
+\label{0.18.2.5-fr}
+Em primeiro lugar, consideremos uma $A$-extensão $E'$ de $B'$ por $L'$
+\[
+  0\longrightarrow L'\xrightarrow{j'}E'\xrightarrow{f'}B'\longrightarrow0
+\]
+e um $A$-homomorfismo de anéis $v:B\to B'$, e seja
+$F=E'\times_{B'}B$ a \emph{imagem inversa} por $v$ do $A$-anel aumentado
+$E'$ (\EGALink{0.18.1.5}{18.1.5}), de modo que se tem um diagrama comutativo
+\[
+  \xymatrix{
+    0\ar[r] & L_0\ar[r]\ar[d]_{i\wr} & F\ar[r]^{p_2}\ar[d]_{p_1}
+      & B\ar[r]\ar[d]^v & 0\\
+    0\ar[r] & L'\ar[r]_{j'} & E'\ar[r]_{f'} & B'\ar[r] & 0
+  }
+\]
+cujas linhas são exatas, sendo $p_1$ e $p_2$ os homomorfismos
+canônicos~; viu-se (\EGALink{0.18.1.3}{18.1.3}) que $i$ é \emph{bijetivo} e resulta também da
+definição (\EGALink{0.18.1.2}{18.1.2}) que $L_0^2=0$, de modo que se pode considerar que $F$
+\emph{é uma} $A$-\emph{extensão de} $B$ \emph{por} $L'$, chamada \emph{imagem
+inversa} por $v$ da extensão $E'$ de $B'$ por $L'$ (sendo $L'$
+naturalmente considerado como $B$-bimódulo por meio do homomorfismo
+de anéis $v$). A funtorialidade
+\oldpage[0\textsubscript{IV-1}]{56}
+do produto fibrado com respeito a cada um dos fatores mostra, além disso, que, se
+se tem um morfismo de duas extensões de $B'$
+\[
+  \xymatrix{
+    0\ar[r] & L'_1\ar[r]\ar[d]_h & E'_1\ar[r]\ar[d]_g
+      & B'\ar[r]\ar[d]^{1_{B'}} & 0\\
+    0\ar[r] & L'_2\ar[r] & E'_2\ar[r] & B'\ar[r] & 0
+  }
+\]
+dele se deduz um morfismo \emph{imagem inversa} por $v$
+\[
+  \xymatrix{
+    0\ar[r] & L'_1\ar[r]\ar[d]_h & E'_1\times_{B'}B\ar[r]
+      \ar[d]_{g\times_{B'}1_B} & B\ar[r]\ar[d]^{1_B}_{\wr} & 0\\
+    0\ar[r] & L'_2\ar[r] & E'_2\times_{B'}B\ar[r] & B\ar[r] & 0
+  }
+\]
+Em particular, se $E'_1$ e $E'_2$ são $A$-extensões
+$A$-equivalentes de $B'$ por $L'$, suas imagens inversas por $v$ são
+$A$-extensões $A$-equivalentes de $B$ por $L'$.
+
+A definição do produto fibrado mostra que, quando se tem um morfismo
+(\EGALink{0.18.2.4.1}{18.2.4.1}) de $A$-extensões, ele se \emph{fatora} através da imagem
+inversa de $E'$ por $v$~; mais precisamente, existe um único
+$A$-homomorfismo $u_0:E\to F=E'\times_{B'}B$ que torna comutativo o
+diagrama
+\[
+  \xymatrix{
+    0\ar[r] & L\ar[r]^j\ar[d]_{w_0} & E\ar[r]^f\ar[d]_{u_0}
+      & B\ar[r]\ar[d]^{1_B} & 0\\
+    0\ar[r] & L_0\ar[r]\ar[d]_{i\wr} & F\ar[r]^{p_2}\ar[d]_{p_1}
+      & B\ar[r]\ar[d]^v & 0\\
+    0\ar[r] & L'\ar[r]_{j'} & E'\ar[r]_{f'} & B'\ar[r] & 0
+  }
+\]
+onde $w_0$ é a restrição de $u_0$ a $L$ e
+$p_1\circ u_0=u$, $i\circ w_0=w$.
+\end{env}
+
+\begin{env}[18.2.6]
+\label{0.18.2.6-fr}
+Estudemos em particular as imagens inversas de extensões por
+$A$-homomorfismos \emph{sobrejetivos}. Consideremos um $A$-homomorfismo
+sobrejetivo $v:B\to B'$, uma $A$-extensão $F$ de $B$ por um $B$-bimódulo $L$,
+e o ideal bilateral $\mathfrak{K}$ de $B$, núcleo de $v$ (que pode ser
+considerado como $F$-bimódulo por meio da aumentação $F\to B$)~; viu-se em
+(\EGALink{0.18.1.7}{18.1.7}) que todo homomorfismo de $F$-bimódulos
+$\theta:\mathfrak{K}\to F$ que torna comutativo o diagrama
+\[
+  \xymatrix{
+    & \mathfrak{K}\ar[ld]_\theta\ar[d]\\
+    F\ar[r] & B
+  }
+\]
+determina uma extensão $E'$ de $B'=B/\mathfrak{K}$ por $L$ cuja imagem
+inversa por $v:B\to B'$ é equivalente a $F$, e toda $A$-extensão
+$E'$ de $B'$ por $L$ que possua esta última propriedade é obtida desse modo
+(a menos de uma $A$-equivalência). Além disso, para que dois homomorfismos
+$\theta_1,\theta_2$ de $F$-bimódulos de $\mathfrak{K}$ em $F$ deem duas
+$A$-extensões $A$-\emph{equivalentes} de $B'$ por $L$, é necessário e suficiente que
+exista uma $A$-\emph{equivalência} $u$ da $A$-extensão $F$ sobre si mesma tal que
+\oldpage[0\textsubscript{IV-1}]{57}
+$\theta_2=u\circ\theta_1$~; isso resulta imediatamente do que se viu em
+(\EGALink{0.18.2.5}{18.2.5}) e da definição da bijeção canônica de $F$ sobre o produto
+fibrado $E'\times_{B'}B$ (\EGALink{0.18.1.7}{18.1.7}).
+\end{env}
+
+\begin{env}[18.2.7]
+\label{0.18.2.7-fr}
+Consideremos agora o quadrado da esquerda de (\EGALink{0.18.2.4.1}{18.2.4.1}) e recordemos primeiro
+a noção de \emph{soma amalgamada} na categoria dos $A$-bimódulos:
+dados três $A$-bimódulos $X$, $Y$, $Z$ e dois $A$-homomorfismos
+$f:X\to Y$, $g:X\to Z$, a soma amalgamada $Y\oplus_XZ$ é o \emph{limite
+indutivo} do sistema indutivo formado por $X$, $Y$, $Z$ e pelos
+$A$-homomorfismos $f$, $g$ na categoria dos $A$-bimódulos
+($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.8.1.11}{8.1.11}). Define-se esse $A$-bimódulo como o quociente do
+produto $Y\times Z$ pelo sub-$A$-bimódulo $M$, imagem de $X$ pelo
+homomorfismo $x\leadsto(f(x),\setmin g(x))$. Sua propriedade característica é que,
+para todo par de homomorfismos de $A$-bimódulos $u:Y\to T$, $v:Z\to T$
+tais que $u\circ f=v\circ g$, existe um único homomorfismo
+$w:Y\oplus_XZ\to T$ tal que $u=w\circ j_1$ e $v=w\circ j_2$, em que
+$j_1:Y\to Y\oplus_XZ$ e $j_2:Z\to Y\oplus_XZ$ são as aplicações
+canônicas.
+\end{env}
+
+\begin{env}[18.2.8]
+\label{0.18.2.8-fr}
+Consideremos agora uma $A$-extensão $E$ de $B$ por um $B$-bimódulo
+$L$~:
+\[
+  0\longrightarrow L\xrightarrow{j}E\xrightarrow{f}B\longrightarrow0
+\]
+e seja, por outro lado, $w:L\to L'$ um homomorfismo de $B$-\emph{bimódulos}. Seja
+$H$ o $A$-bimódulo soma amalgamada $E\oplus_LL'$~; mostremos como se pode
+munir esse $A$-bimódulo de uma estrutura de $A$-\emph{anel} e definir uma
+$A$-\emph{extensão}
+\[
+  0\longrightarrow L'\longrightarrow H\longrightarrow B\longrightarrow0.
+\]
+
+Para isso, observemos que $L'$ está munido de uma estrutura de
+$E$-\emph{bimódulo} por meio do homomorfismo de aumentação $E\to B$~; pode-se,
+portanto, formar a $A$-extensão trivial padrão $G=D_E(L')$ (\EGALink{0.18.2.3}{18.2.3}).
+Consideremos então a aplicação $\theta:z\leadsto(j(z),\setmin w(z))$ de $L$ em $G$~;
+ela é um homomorfismo de $G$-\emph{bimódulos} (considerando-se $L$ como
+$G$-bimódulo por meio do homomorfismo canônico $p:G\to E$). Com efeito,
+para $(x,z')\in G$ e $z\in L$, tem-se
+$(j(z),\setmin w(z))(x,z')=(j(z)x,j(z)z'\setmin w(z)x)$~; ora,
+$j(z)z'=f(j(z))z'=0$ pela definição da estrutura de $E$-bimódulo sobre $L'$,
+e $j(z)x=j(zf(x))$ e $w(z)x=w(zf(x))$~; verifica-se do mesmo modo que $\theta$ é um homomorfismo de
+$G$-módulos à esquerda. Pode-se então aplicar ao diagrama comutativo
+\[
+  \xymatrix@C=2pc@R=1.4pc{
+    & & & 0\ar[d] & \\
+    & & & L\ar[ld]_\theta\ar[d]^j & \\
+    0\ar[r] & L'\ar[r] & G\ar[r]_p & E\ar[r]\ar[d]^f & 0\\
+    & & & B\ar[d] & \\
+    & & & 0 &
+  }
+\]
+o resultado de (\EGALink{0.18.1.7}{18.1.7}). Como $H=G/\theta(L)$ por definição, nossa afirmação
+é uma consequência imediata de (\EGALink{0.18.1.7}{18.1.7}).
+
+\oldpage[0\textsubscript{IV-1}]{58}
+
+Diz-se que a $A$-extensão $H$ de $B$ por $L'$ é \emph{deduzida de $E$ por
+meio do homomorfismo} $w:L\to L'$. O caráter funtorial da soma amalgamada em
+cada um dos somandos mostra, além disso, que, se se tem um morfismo de
+extensões
+\[
+  \xymatrix{
+    0\ar[r] & L\ar[r]\ar[d]_{1_L}^{\wr}
+      & E_1\ar[r]\ar[d]_g & B_1\ar[r]\ar[d]_h & 0\\
+    0\ar[r] & L\ar[r] & E_2\ar[r] & B_2\ar[r] & 0
+  }
+\]
+dele se deduz canonicamente um morfismo de extensões
+\[
+  \xymatrix{
+    0\ar[r] & L'\ar[r]\ar[d]_{1_{L'}}^{\wr}
+      & E_1\oplus_LL'\ar[r]\ar[d]_{g\oplus_L1_{L'}}
+      & B_1\ar[r]\ar[d]_h & 0\\
+    0\ar[r] & L'\ar[r] & E_2\oplus_LL'\ar[r] & B_2\ar[r] & 0
+  }
+\]
+Em particular, se $E_1$ e $E_2$ são $A$-extensões $A$-equivalentes de
+$B$ por $L$, as extensões de $B$ por $L'$ que delas se deduzem por meio de
+$w$ são $A$-equivalentes.
+
+Quando se tem um morfismo (\EGALink{0.18.2.4.1}{18.2.4.1}) de $A$-extensões, ele se
+\emph{fatora} através da $A$-extensão $H$ de $B$ por $L'$ deduzida de $E$ por
+meio do homomorfismo $w:L\to L'$ (considerando-se $L'$ como $B$-bimódulo por
+meio do homomorfismo $v:B\to B'$)~: com efeito, a definição da soma amalgamada
+mostra que existe um único $A$-homomorfismo $u_0:H\to E'$ de $A$-bimódulos
+que torna comutativo o diagrama
+\[
+  \xymatrix{
+    0\ar[r] & L\ar[r]^j\ar[d]_{w_0} & E\ar[r]^f\ar[d]^{j_1}
+      & B\ar[r]\ar[d]^{1_B}_{\wr} & 0\\
+    0\ar[r] & L'_0\ar[r]_{j_2}\ar[d]_{j_0\wr}
+      & H\ar[r]_{f_0}\ar[d]^{u_0} & B\ar[r]\ar[d]^v & 0\\
+    0\ar[r] & L'\ar[r]_{j'} & E'\ar[r]_{f'} & B'\ar[r] & 0
+  }
+\]
+com $u=u_0\circ j_1$, $w=j_0\circ w_0$, sendo $j_1$ e $j_2$ os
+homomorfismos canônicos~; verifica-se imediatamente que $u_0$ é também um
+homomorfismo de anéis.
+
+Notemos, por fim, as propriedades funtoriais relativas às extensões triviais~:
+\end{env}
+
+\begin{proposition}[18.2.9]
+\label{0.18.2.9-fr}
+Sejam $B$, $B'$ dois $A$-anéis, $L$ um $B$-bimódulo, $L'$ um
+$B'$-bimódulo, $v:B\to B'$ um $A$-homomorfismo de anéis, $w:L\to L'$ um
+homomorfismo de $A$-bimódulos tal que $(v,w)$ seja um di-homomorfismo de
+bimódulos. Então existe um único $A$-homomorfismo de anéis
+$u:D_B(L)\to D_{B'}(L')$ que torna comutativos os diagramas
+\[
+  \xymatrix@C=2.2pc@R=1.6pc{
+    D_B(L)\ar[r]^u & D_{B'}(L') & & D_B(L)\ar[r]^u & D_{B'}(L')\\
+    B\ar[u]\ar[r]_v & B'\ar[u] & & L\ar[u]\ar[r]_w & L'\ar[u]
+  }
+\]
+onde as setas verticais são as injeções canônicas.
+\end{proposition}
+
+\oldpage[0\textsubscript{IV-1}]{59}
+
+\begin{proof}
+Com efeito, $u$ só pode ser a aplicação
+$(x,s)\leadsto(v(x),w(s))$, e resta verificar que ela é um
+$A$-homomorfismo de anéis, o que resulta trivialmente da definição
+(\EGALink{0.18.2.3}{18.2.3}). Observe-se que $u$ também torna comutativo o diagrama
+\[
+  \xymatrix@C=2.2pc@R=1.5pc{
+    D_B(L)\ar[r]^u\ar[d] & D_{B'}(L')\ar[d]\\
+    B\ar[r]_v & B'
+  }
+\]
+onde, desta vez, as setas verticais são as aumentações.
+\end{proof}
+
+\begin{proposition}[18.2.10]
+\label{0.18.2.10-fr}
+Sejam $B$ um $A$-anel, $L$ um $B$-bimódulo e $E$ uma $A$-extensão de $B$
+por $L$. Define-se uma aplicação bijetiva do conjunto $G$ dos
+homomorfismos de $B$-anéis de $B$ em $E$ \textup{(isto é, o conjunto dos
+$A$-homomorfismos inversos à direita da aumentação $E\to B$)} sobre o
+conjunto $G'$ das $A$-equivalências de $D_B(L)$ sobre $E$, fazendo
+corresponder a cada $g\in G$ a $A$-equivalência
+$g':(x,s)\leadsto g(x)+s$; a aplicação inversa faz corresponder a cada
+$g'\in G'$ o $B$-homomorfismo $x\leadsto g'(x,0)$.
+\end{proposition}
+
+\begin{proof}
+Isto resulta imediatamente das definições.
+\end{proof}
+
+\subsection{O grupo das classes de $A$-extensões.}
+\label{subsection:0.18.3-fr}
+
+\begin{env}[18.3.1]
+\label{0.18.3.1-fr}
+Consideremos fixados um $A$-anel $B$ e um $B$-bimódulo $L$; então a relação
+«$E$ e $E'$ são $A$-equivalentes» entre as $A$-extensões $E$, $E'$ de $B$
+por $L$ é uma relação de equivalência, e para essa relação pode-se falar do
+\emph{conjunto} das classes de $A$-extensões $A$-equivalentes de $B$ por $L$.
+Para vê-lo, basta observar que, se para cada $x\in B$, $c_x$ é um elemento de
+$E$ cuja imagem em $B$ é $x$, todo $z\in E$ se escreve de uma única maneira
+sob a forma $c_x+t$, onde $t\in L$, e pode-se escrever
+$c_{x+y}=c_x+c_y+\varphi(x,y)$,
+$c_{xy}=c_xc_y+\psi(x,y)$, onde $\varphi(x,y)$ e $\psi(x,y)$ são elementos de $L$, devendo as aplicações
+$\varphi$ e $\psi$ de $B\times B$ em $L$ satisfazer condições que exprimem
+que $E$ é um $A$-anel; é desnecessário explicitar aqui essas condições. Toda
+$A$-extensão de $B$ por $L$ é, portanto, $A$-equivalente a uma $A$-extensão
+cujo conjunto subjacente é $B\times L$, de onde se obtém imediatamente a
+conclusão.
+\end{env}
+
+\begin{env}[18.3.2]
+\label{0.18.3.2-fr}
+Fixado o $A$-anel $B$, designemos provisoriamente por $T(L)$ o conjunto das
+classes de $A$-extensões de $B$ por $L$. Para todo $B$-homomorfismo
+$w:L\to L'$ de $B$-bimódulos, define-se canonicamente uma aplicação
+$T(w):T(L)\to T(L')$, fazendo corresponder à classe de uma $A$-extensão $E$
+de $B$ por $L$ a classe da $A$-extensão $E\oplus_LL'$ deduzida de $w$, em virtude de (\EGALink{0.18.2.8}{18.2.8}). Se $w':L'\to L''$ é um segundo homomorfismo de
+$B$-bimódulos, tem-se ainda
+\begin{equation}
+\label{0.18.3.2.1-fr}
+\tag{18.3.2.1}
+  T(w'\circ w)=T(w')\circ T(w).
+\end{equation}
+De fato, sabe-se que existe um isomorfismo canônico de $A$-bimódulos
+\[
+  E\oplus_LL''\xrightarrow{\sim}(E\oplus_LL')\oplus_{L'}L''
+\]
+em virtude das propriedades gerais dos limites indutivos (cf., por exemplo,
+(\textbf{I}, \EGALink{I.3.3.9}{3.3.9})), e é imediato verificar que se trata de fato de uma
+$A$-equivalência de $A$-extensões, donde se obtém
+
+\oldpage[0\textsubscript{IV-1}]{60}
+
+a relação (\EGALink{0.18.3.2.1}{18.3.2.1}). Se $\boldsymbol{C}_B$ designa a categoria dos
+$B$-bimódulos, vê-se que se definiu assim um \emph{funtor covariante}
+$T:\boldsymbol{C}_B\to\boldsymbol{\mathit{Ens}}$.
+\end{env}
+
+\begin{env}[18.3.3]
+\label{0.18.3.3-fr}
+Consideremos agora uma família $(L_\alpha)_{\alpha\in I}$ de $B$-bimódulos e
+seu produto $L=\prod_{\alpha\in I}L_\alpha$; as projeções
+$\operatorname{pr}_\alpha:L\to L_\alpha$ definem aplicações
+\[
+  T(\operatorname{pr}_\alpha):T(L)\to T(L_\alpha),
+\]
+de onde se obtém uma aplicação canônica
+\begin{equation}
+\label{0.18.3.3.1-fr}
+\tag{18.3.3.1}
+  \prod_\alpha T(\operatorname{pr}_\alpha):T(L)
+  \longrightarrow\prod_{\alpha\in I}T(L_\alpha).
+\end{equation}
+Veremos que esta aplicação é \emph{bijetiva}. Com efeito, para todo
+$\alpha\in I$, seja $E_\alpha$ uma $A$-extensão de $B$ por $L_\alpha$, e seja
+$F$ o \emph{produto fibrado} dos $E_\alpha$ sobre $B$ (\EGALink{0.18.1.3}{18.1.3}); é imediato
+que $F$ é uma $A$-extensão de $B$ por $L=\prod_{\alpha\in I}L_\alpha$ e que,
+se se substitui cada $E_\alpha$ por uma $A$-extensão $A$-equivalente
+$E'_\alpha$, o produto fibrado $F'$ dos $E'_\alpha$ sobre $B$ é
+$A$-equivalente a $F$. Definiu-se assim uma aplicação
+$\prod_{\alpha\in I}T(L_\alpha)\to T(L)$, e é claro que esta aplicação é a
+recíproca de (\EGALink{0.18.3.3.1}{18.3.3.1}), donde a afirmação. Identificar-se-á canonicamente
+$T(L)$ com $\prod_{\alpha\in I}T(L_\alpha)$ pela aplicação (\EGALink{0.18.3.3.1}{18.3.3.1}).
+Verifica-se ainda imediatamente que, se $(L'_\alpha)_{\alpha\in I}$ é uma
+segunda família de $B$-bimódulos e, para cada $\alpha$,
+$w_\alpha:L_\alpha\to L'_\alpha$ é um homomorfismo de $B$-bimódulos, então,
+pondo $w=\prod_\alpha w_\alpha:L\to L'=\prod_{\alpha\in I}L'_\alpha$,
+$T(w)$ se identifica com $\prod_{\alpha\in I}T(w_\alpha)$ ao se fazer a
+identificação precedente.
+\end{env}
+
+\begin{env}[18.3.4]
+\label{0.18.3.4-fr}
+Posto isso, para um $B$-bimódulo $L$, a adição é um homomorfismo
+$s:L\times L\to L$ de $B$-\emph{bimódulos}, e o mesmo vale para a simetria
+$t:L\to L$ da lei aditiva de $L$. Daí se deduz uma lei de composição
+\[
+  T(s):T(L)\times T(L)\longrightarrow T(L)
+\]
+em $T(L)$, em virtude de (\EGALink{0.18.3.3}{18.3.3}), e essa lei é uma lei de \emph{grupo
+abeliano} cuja simetria é $T(t)$, como resulta da definição de um objeto em
+grupos por meio de diagramas comutativos
+($\mathbf 0_{\mathrm{III}}$, \EGALink{0.8.2.5}{8.2.5} e \EGALink{0.8.2.6}{8.2.6}). Denotaremos por
+$\operatorname{Exan}_A(B,L)$ o grupo abeliano assim definido e diremos que é
+o \emph{grupo das classes de $A$-extensões de $B$ por $L$}.
+\end{env}
+
+\begin{env}[18.3.5]
+\label{0.18.3.5-fr}
+Denotemos por $\boldsymbol{K}$ a categoria cujos objetos são as ternas
+$(A,B,L)$, em que $A$ é um anel, $B$ é um $A$-anel e $L$ é um $B$-bimódulo;
+os \emph{morfismos} dessa categoria são as ternas $(u,v,w)$, em que
+$u:A'\to A$ e $v:B'\to B$ são dois homomorfismos de anéis que tornam
+comutativo o quadrado da esquerda do diagrama
+\[
+  \xymatrix@C=2pc@R=1.5pc{
+    A\ar[r] & B & L\ar[d]^w\\
+    A'\ar[u]^u\ar[r] & B'\ar[u]_v & L'
+  }
+\]
+em que as setas horizontais são os homomorfismos estruturais; por fim,
+$w:L\to L'$ é um homomorfismo de grupos abelianos tal que
+$w(v(b')z)=b'w(z)$ e
+
+\oldpage[0\textsubscript{IV-1}]{61}
+
+$w(zv(b'))=w(z)b'$ para quaisquer $z\in L$ e $b'\in B'$ (em outros termos,
+$w$ é um homomorfismo de $B'$-bimódulos quando se dota $L$ da estrutura de
+$B'$-bimódulo definida por $v$). A composição dos morfismos é definida por
+$(u',v',w')\circ(u,v,w)=(u\circ u',v\circ v',w'\circ w)$, o que se verifica
+imediatamente. Propomo-nos mostrar que
+\begin{equation}
+\label{0.18.3.5.1-fr}
+\tag{18.3.5.1}
+  (A,B,L)\leadsto\operatorname{Exan}_A(B,L)
+\end{equation}
+é um \emph{funtor covariante} da categoria $\boldsymbol{K}$ para a categoria
+$\boldsymbol{Ab}$ dos grupos abelianos. Trata-se, portanto, para toda terna
+$(u,v,w)$ como acima, de definir um homomorfismo de grupos abelianos
+\[
+  (u,v,w)_*:\operatorname{Exan}_A(B,L)
+  \longrightarrow\operatorname{Exan}_{A'}(B',L').
+\]
+
+Em virtude da definição dos morfismos em $\boldsymbol{K}$, pode-se escrever
+\[
+  (u,v,w)=(1_{A'},1_{B'},w)\circ(1_{A'},v,1_L)
+  \circ(u,1_B,1_L)
+\]
+em que, no primeiro fator, $L$ é dotado de sua estrutura de $B'$-bimódulo
+definida por $v$; definiremos, portanto, primeiro $(u,v,w)_*$ quando dois dos
+homomorfismos $u$, $v$, $w$ forem iguais à identidade.
+\end{env}
+
+\begin{env}[18.3.6]
+\label{0.18.3.6-fr}
+Tomaremos primeiro para $(1_A,1_B,w)_*$ a aplicação
+\begin{equation}
+\label{0.18.3.6.1-fr}
+\tag{18.3.6.1}
+  w_*:\operatorname{Exan}_A(B,L)\longrightarrow
+  \operatorname{Exan}_A(B,L')
+\end{equation}
+denotada por $T(w)$ em (\EGALink{0.18.3.2}{18.3.2})~; é imediato verificar que se trata de um
+homomorfismo de grupos, pois essa propriedade se exprime pela comutatividade
+de diagramas que são imagens por $T$ de diagramas análogos para $L$ e $L'$.
+
+A aplicação $(1_A,v,1_L)_*$ é a aplicação
+\begin{equation}
+\label{0.18.3.6.2-fr}
+\tag{18.3.6.2}
+  v^*:\operatorname{Exan}_A(B,L)\longrightarrow
+  \operatorname{Exan}_A(B',L)
+\end{equation}
+definida do seguinte modo: se $E$ é uma $A$-extensão de $B$ por $L$, viu-se
+que $E\times_BB'$ é uma $A$-extensão de $B'$ por $L$ (\EGALink{0.18.2.5}{18.2.5}) e que, se
+se substitui $E$ por uma $A$-extensão $A$-equivalente $E'$,
+$E'\times_BB'$ é $A$-equivalente a $E\times_BB'$~; a imagem por $v^*$ da
+classe de $E$ é a classe de $E\times_BB'$. Verifica-se imediatamente que, se
+$w:L\to L'$ é um homomorfismo de $B$-\emph{bimódulos}, o diagrama
+\begin{equation}
+\label{0.18.3.6.3-fr}
+\tag{18.3.6.3}
+  \xymatrix@C=3pc@R=2.4pc{
+    \operatorname{Exan}_A(B,L)\ar[r]^{v^*}\ar[d]_{w_*}
+      & \operatorname{Exan}_A(B',L)\ar[d]^{w_*}\\
+    \operatorname{Exan}_A(B,L')\ar[r]_{v^*}
+      & \operatorname{Exan}_A(B',L')
+  }
+\end{equation}
+é comutativo, considerando-se $L$ e $L'$ como $B'$-bimódulos por meio de
+$v$ na coluna da direita. Substituindo $L$ e $L'$, respectivamente, por
+$L\times L$ e $L$, e $w$ pela adição $s$ em $L$, conclui-se que $v^*$ é de
+fato um \emph{homomorfismo de grupos}.
+
+\oldpage[0\textsubscript{IV-1}]{62}
+
+Finalmente, a aplicação $(u,1_B,1_L)_*$ é a aplicação
+\begin{equation}
+\label{0.18.3.6.4-fr}
+\tag{18.3.6.4}
+  u^*:\operatorname{Exan}_A(B,L)\longrightarrow
+  \operatorname{Exan}_{A'}(B,L)
+\end{equation}
+obtida fazendo corresponder a uma $A$-extensão $E$ de $B$ por $L$ o anel $E$
+considerado como $A'$-\emph{anel} por meio de $u$ (\EGALink{0.18.1.1}{18.1.1}), que é evidentemente
+uma $A'$-extensão de $B$ por $L$, sendo $B$ também considerado como $A'$-anel
+por meio de $u$~; é claro que uma $A$-equivalência é também uma
+$A'$-equivalência, donde a aplicação (\EGALink{0.18.3.6.4}{18.3.6.4}), que, para todo homomorfismo
+$w:L\to L'$ de $B$-bimódulos, torna ainda comutativo o diagrama
+\begin{equation}
+\label{0.18.3.6.5-fr}
+\tag{18.3.6.5}
+  \xymatrix@C=3pc@R=2.4pc{
+    \operatorname{Exan}_A(B,L)\ar[r]^{u^*}\ar[d]_{w_*}
+      & \operatorname{Exan}_{A'}(B,L)\ar[d]^{w_*}\\
+    \operatorname{Exan}_A(B,L')\ar[r]_{u^*}
+      & \operatorname{Exan}_{A'}(B,L')
+  }
+\end{equation}
+de onde se conclui, como acima, que $u^*$ é um homomorfismo de grupos.
+
+Posto isso, define-se
+$(u,v,w)_*=(1_{A'},1_{B'},w)_*\circ(1_{A'},v,1_L)_*
+\circ(u,1_B,1_L)_*$ e verifica-se facilmente, em razão da comutatividade
+dos diagramas (\EGALink{0.18.3.6.3}{18.3.6.3}) e (\EGALink{0.18.3.6.5}{18.3.6.5}), que
+$(u\circ u',v\circ v',w'\circ w)_*=(u',v',w')_*\circ(u,v,w)_*$,
+o que termina de provar que (\EGALink{0.18.3.5.1}{18.3.5.1}) é um funtor.
+
+A existência do homomorfismo de grupos (\EGALink{0.18.3.6.1}{18.3.6.1}) mostra, em particular, que,
+se $E$ é uma $A$-extensão \emph{trivial} de $B$ por $L$, a extensão
+$E\oplus_LL'$ de $B$ por $L'$ definida em (\EGALink{0.18.2.8}{18.2.8}) também é trivial, o que,
+aliás, se verifica diretamente sem dificuldade.
+
+Por outro lado, para todo elemento $z$ do \emph{centro} $Z$ de $B$, a homotetia
+$h_z:y\leadsto yz=zy$ é um endomorfismo do $B$-bimódulo $L$, logo $(h_z)_*$ é
+um endomorfismo do grupo abeliano $\operatorname{Exan}_A(B,L)$ e, pela
+funtorialidade, esses endomorfismos definem em $\operatorname{Exan}_A(B,L)$
+uma estrutura canônica de $Z$-\emph{módulo}.
+\end{env}
+
+\begin{env}[18.3.7]
+\label{0.18.3.7-fr}
+Sejam $A$, $A'$ dois anéis, $u:A'\to A$ um homomorfismo, $B$ um
+$A$-anel e $L$ um $B$-bimódulo. O \emph{núcleo} do homomorfismo de grupos
+\[
+  u^*:\operatorname{Exan}_A(B,L)\longrightarrow
+  \operatorname{Exan}_{A'}(B,L)
+\]
+é constituído, por definição, pelas classes de $A$-extensões de $B$ por $L$
+que são $A'$-\emph{triviais} quando consideradas como $A'$-extensões por
+meio de $u$. Denota-se esse núcleo por
+$\operatorname{Exan}_{A/A'}(B,L)$ quando isso não causa confusão.
+
+Se $\Lambda$ é um anel e se se tem um diagrama comutativo de
+$\Lambda$-\emph{homomorfismos} de $\Lambda$-anéis
+\begin{equation}
+\label{0.18.3.7.1-fr}
+\tag{18.3.7.1}
+  \xymatrix@C=2pc@R=1.5pc{
+    B'\ar[r] & B\\
+    A'\ar[u]\ar[r] & A\ar[u]
+  }
+\end{equation}
+
+\oldpage[0\textsubscript{IV-1}]{63}
+
+dele se deduzem canonicamente homomorfismos
+\begin{equation}
+\label{0.18.3.7.2-fr}
+\tag{18.3.7.2}
+  \operatorname{Exan}_{A/\Lambda}(B,L)\longrightarrow
+  \operatorname{Exan}_{A'/\Lambda}(B,L)\longrightarrow
+  \operatorname{Exan}_{A'/\Lambda}(B',L)
+\end{equation}
+que provêm da comutatividade do diagrama
+\[
+  \xymatrix@C=2.8pc@R=2.3pc{
+    \operatorname{Exan}_A(B,L)\ar[r]\ar[d]
+      & \operatorname{Exan}_{A'}(B,L)\ar[r]\ar[d]
+      & \operatorname{Exan}_{A'}(B',L)\ar[d]\\
+    \operatorname{Exan}_{\Lambda}(B,L)\ar[r]
+      & \operatorname{Exan}_{\Lambda}(B,L)\ar[r]
+      & \operatorname{Exan}_{\Lambda}(B',L)
+  }
+\]
+em que as setas são deduzidas das de (\EGALink{0.18.3.7.1}{18.3.7.1}) por funtorialidade.
+\end{env}
+
+\begin{proposition}[18.3.8]
+\label{0.18.3.8-fr}
+Sejam $B$ um anel, $\mathfrak J$ um ideal bilateral de $B$ e
+$C=B/\mathfrak J$ o anel quociente~; $\mathfrak J/\mathfrak J^2$ é então
+canonicamente munido de uma estrutura de $C$-bimódulo. Para todo $C$-bimódulo
+$L$, seja $\operatorname{Hom}_C(\mathfrak J/\mathfrak J^2,L)$ o grupo
+aditivo dos homomorfismos de $C$-bimódulos de $\mathfrak J/\mathfrak J^2$
+em $L$. Define-se então um \textup{isomorfismo} canônico de grupos abelianos
+\begin{equation}
+\label{0.18.3.8.1-fr}
+\tag{18.3.8.1}
+  \eta_L:\operatorname{Hom}_C(\mathfrak J/\mathfrak J^2,L)
+  \xrightarrow{\sim}\operatorname{Exan}_B(C,L)
+\end{equation}
+fazendo corresponder a cada $C$-homomorfismo
+$w:\mathfrak J/\mathfrak J^2\to L$ \textup{(que é \emph{a fortiori} um
+$B$-homomorfismo)} a classe da extensão
+$(B/\mathfrak J^2)\oplus_{(\mathfrak J/\mathfrak J^2)}L$ deduzida da
+extensão $B/\mathfrak J^2$ de $C$ por $\mathfrak J/\mathfrak J^2$ por meio
+de $w$~; o isomorfismo inverso faz corresponder à classe de uma
+$B$-extensão $E$ de $C$ por $L$ o homomorfismo $w$ tal que o composto
+$\mathfrak J\to\mathfrak J/\mathfrak J^2\xrightarrow{w}L$ seja a restrição
+a $\mathfrak J$ do homomorfismo estrutural $B\to E$.
+\end{proposition}
+
+\begin{proof}
+Seja $F=B/\mathfrak J^2$, que é uma $B$-extensão de $C$ por
+$\mathfrak J/\mathfrak J^2$. Para toda $B$-extensão
+$0\to L\xrightarrow{j}E\xrightarrow{p}C\to0$
+de $C$ por $L$, o homomorfismo estrutural $f:B\to E$ é tal que o composto
+$B\xrightarrow{f}E\xrightarrow{p}C$ é o homomorfismo canônico
+$B\to B/\mathfrak J=C$. Como a imagem de $\mathfrak J$ por $p\circ f$ é
+nula, $f(\mathfrak J)$ está contida no núcleo de $p$, isto é,
+$j(L)$, e, como $j(L)$ tem quadrado nulo, tem-se $f(\mathfrak J^2)=0$~; portanto,
+$f$ se fatora como
+$B\to B/\mathfrak J^2=F\xrightarrow{u}E$ e, se $w$ é a restrição de
+$u$ a $\mathfrak J/\mathfrak J^2$, tem-se um diagrama comutativo
+\[
+  \xymatrix@C=2pc@R=1.5pc{
+    0\ar[r] & \mathfrak J/\mathfrak J^2\ar[r]\ar[d]_w
+      & F\ar[r]^g\ar[d]_u
+      & C\ar[r]\ar[d]^{1_C}_{\wr} & 0\\
+    0\ar[r] & L\ar[r]_j & E\ar[r]_p & C\ar[r] & 0
+  }
+\]
+
+em outras palavras, $(u,1_C,w)$ é um morfismo de extensões (\EGALink{0.18.2.4}{18.2.4}). Dele se
+deduz um morfismo de extensões
+\[
+  \xymatrix@C=2pc@R=1.5pc{
+    0\ar[r] & L\ar[r]\ar[d]_{1_L}^{\wr}
+      & E'\ar[r]\ar[d]^{u'}
+      & C\ar[r]\ar[d]^{1_C}_{\wr} & 0\\
+    0\ar[r] & L\ar[r] & E\ar[r] & C\ar[r] & 0
+  }
+\]
+
+\oldpage[0\textsubscript{IV-1}]{64}
+
+onde $E'=F\oplus_{(\mathfrak J/\mathfrak J^2)}L$ (\EGALink{0.18.2.8}{18.2.8})~; trata-se de
+provar que $u'$ é uma $B$-\emph{equivalência}, o que estabelecerá que $\eta_L$
+é bijetivo. Em virtude da construção feita em (\EGALink{0.18.2.8}{18.2.8}), tudo se reduz a
+provar (levando em conta (\EGALink{0.18.1.7}{18.1.7})) que a imagem inversa $G$ da extensão
+$E$ de $C$ pelo homomorfismo canônico $g:F\to C$ é $F$-\emph{trivial}, o que
+é evidente, pois $g$ se fatora como
+$F\xrightarrow{u}E\xrightarrow{p}C$ (\EGALink{0.18.1.6}{18.1.6}).
+
+Resta ver que $\eta_L$ é um homomorfismo de \emph{grupos}~; ora, para
+todo $B$-homomorfismo $h:L\to L'$, é imediato que o diagrama
+\[
+  \xymatrix@C=3pc@R=2.4pc{
+    \operatorname{Hom}_C(\mathfrak J/\mathfrak J^2,L)
+      \ar[r]^{\overset{\eta_L}{\sim}}\ar[d]_{\operatorname{Hom}(1,h)}
+      & \operatorname{Exan}_B(C,L)\ar[d]^{h_*}\\
+    \operatorname{Hom}_C(\mathfrak J/\mathfrak J^2,L')
+      \ar[r]_{\eta_{L'}}^{\sim}
+      & \operatorname{Exan}_B(C,L')
+  }
+\]
+é comutativo. Basta aplicar esta observação ao homomorfismo
+$L\times L\to L$ que define a adição para concluir.
+\end{proof}
+
+\subsection{Extensões de álgebras.}
+\label{subsection:0.18.4-fr}
+
+\begin{env}[18.4.1]
+\label{0.18.4.1-fr}
+Seja $A$ um anel \emph{comutativo}. A categoria das $A$-\emph{álgebras} é,
+então, uma subcategoria plena da categoria dos $A$-anéis, caracterizada pelo
+fato de os homomorfismos estruturais $\rho:A\to B$ serem \emph{centrais}.
+
+Se $B$ é uma $A$-álgebra e $L$ um $B$-bimódulo, é imediato que a
+$A$-extensão trivial padrão $D_B(L)$ é uma $A$-álgebra. Do mesmo modo, na
+construção de (\EGALink{0.18.2.5}{18.2.5}) (resp. de (\EGALink{0.18.2.8}{18.2.8})), se $B$, $B'$ e $E'$
+(resp. $B$ e $E$) são $A$-álgebras, o mesmo vale para
+$E'\times_{B'}B$ (resp. para $E\oplus_LL'$). Por fim, é claro que,
+se $B$ é uma $A$-álgebra e $E$ uma $A$-extensão de $B$ por um $B$-bimódulo
+$L$ que é uma $A$-álgebra, toda $A$-extensão de $B$ por $L$
+$A$-\emph{equivalente} a $E$ também é uma $A$-álgebra. Deduz-se, então,
+imediatamente da definição (\EGALink{0.18.3.4}{18.3.4}) que as classes de $A$-extensões
+equivalentes de $B$ por $L$ que são $A$-\emph{álgebras} formam um
+\emph{subgrupo}, denotado por $\operatorname{Exal}_A(B,L)$, de
+$\operatorname{Exan}_A(B,L)$. Seja $\boldsymbol{K}'$ a subcategoria plena da
+categoria $\boldsymbol{K}$ definida em (\EGALink{0.18.3.5}{18.3.5}), cujos objetos $(A,B,L)$ são tais
+que $A$ é comutativo e $B$ é uma $A$-álgebra. Portanto, o que precede mostra
+que
+\[
+  (A,B,L)\leadsto\operatorname{Exal}_A(B,L)
+\]
+é um \emph{funtor covariante} de $\boldsymbol{K}'$ para $\boldsymbol{Ab}$. Os
+resultados de (\EGALink{0.18.3.7}{18.3.7}) permanecem válidos quando se substitui, em toda
+parte, $\operatorname{Exan}$ por $\operatorname{Exal}$.
+\end{env}
+
+\begin{env}[18.4.2]
+\label{0.18.4.2-fr}
+Suponhamos ainda que o anel $A$ seja comutativo. As observações de (\EGALink{0.18.4.1}{18.4.1})
+continuam válidas quando se substitui «~álgebra~» por «~álgebra comutativa~»
+e «~bimódulo~» por «~módulo~». Se $B$ é uma $A$-álgebra comutativa e $L$ um
+$B$-módulo,
+
+\oldpage[0\textsubscript{IV-1}]{65}
+
+as classes de $A$-extensões equivalentes de $B$ por $L$ que são
+$A$-\emph{álgebras comutativas} (ou, o que é equivalente,
+$A$-\emph{anéis comutativos}) formam um \emph{subgrupo} de
+$\operatorname{Exal}_A(B,L)$, denotado por $\operatorname{Exalcom}_A(B,L)$. Se
+$\boldsymbol{K}''$ é a subcategoria plena de $\boldsymbol{K}'$ formada pelas ternas
+$(A,B,L)$ em que $A$ e $B$ são comutativos e $L$ é um $B$-módulo,
+\[
+  (A,B,L)\leadsto\operatorname{Exalcom}_A(B,L)
+\]
+é ainda um \emph{funtor covariante} de $\boldsymbol{K}''$ para $\boldsymbol{Ab}$. Pode-se
+também, em (\EGALink{0.18.3.7}{18.3.7}), substituir em toda parte $\operatorname{Exan}$ por
+$\operatorname{Exalcom}$. Por fim, se em (\EGALink{0.18.3.8}{18.3.8}) se supõe que $B$ é um
+anel \emph{comutativo} e que $L$ é um $C$-\emph{módulo}, o mesmo raciocínio
+fornece um isomorfismo canônico
+\begin{equation}
+\label{0.18.4.2.1-fr}
+\tag{18.4.2.1}
+  \operatorname{Hom}_C(\mathfrak J/\mathfrak J^2,L)
+  \xrightarrow{\sim}\operatorname{Exalcom}_B(C,L)
+\end{equation}
+em que o primeiro membro é o grupo dos homomorfismos de $C$-\emph{módulos}.
+\end{env}
+
+\begin{env}[18.4.3]
+\label{0.18.4.3-fr}
+Seja $A$ um anel comutativo. Um caso importante de extensões de
+$A$-álgebras é formado pelas $A$-álgebras $E$ que são extensões de uma
+$A$-álgebra $B$ por um $B$-bimódulo $L$ e para as quais $E$, como
+$A$-\emph{módulo}, é uma extensão \emph{trivial} do $A$-módulo $B$ pelo
+$A$-módulo $L$; em outras palavras, a sequência exata de $A$-\emph{módulos}
+$0\to L\to E\to B\to0$ é \emph{cindida}. Diz-se então que $E$ é uma
+\emph{extensão de Hochschild} de $B$ por $L$. Isso sempre ocorre quando $B$
+é um $A$-módulo \emph{projetivo}, em particular quando $A$ é um
+\emph{corpo} comutativo. Como $A$-módulo, pode-se identificar $E$ com
+$B\times L$, sendo a multiplicação em $E$ dada por
+$(x,s)(y,t)=(xy,xt+sy+f(x,y))$, com $f(x,y)\in L$. Se se escreve que essa
+multiplicação define em $B\times L$ uma estrutura de $A$-álgebra, obtém-se
+(M, XIV, 2) que $f$ deve ser uma aplicação $A$-\emph{bilinear} de
+$B\times B$ em $L$, tal que
+\begin{equation}
+\label{0.18.4.3.1-fr}
+\tag{18.4.3.1}
+  f(xy,z)+f(x,y)z=xf(y,z)+f(x,yz)
+\end{equation}
+ou seja, $f$ é um $2$-\emph{cociclo} sobre $B$ com valores em $L$, no sentido
+de Hochschild; para que a extensão $E$ seja $A$-trivial, é necessário e
+suficiente que se tenha
+\begin{equation}
+\label{0.18.4.3.2-fr}
+\tag{18.4.3.2}
+  f(x,y)=xg(y)\setmin g(xy)+g(x)y
+\end{equation}
+em que $g$ é uma aplicação $A$-\emph{linear} de $B$ em $L$; dito de outro
+modo, $f$ deve ser um $2$-\emph{cobordo} no sentido de Hochschild. Deduz-se
+imediatamente que as classes de extensões de Hochschild de $B$ por $L$ formam
+um subgrupo de $\operatorname{Exal}_A(B,L)$, isomorfo ao \emph{grupo de
+cohomologia} de Hochschild $\mathrm H_A^2(B,L)$.
+
+Se $B$ é uma $A$-álgebra \emph{comutativa} e $L$ um $B$-módulo, as extensões
+de Hochschild \emph{comutativas} de $B$ por $L$ correspondem aos $2$-cociclos
+\emph{simétricos}, isto é, aqueles para os quais $f(y,x)=f(x,y)$. As classes
+de extensões de Hochschild comutativas de $B$ por $L$ formam, portanto, um
+subgrupo de $\operatorname{Exalcom}_A(B,L)$, isomorfo ao subgrupo de
+$\mathrm H_A^2(B,L)$ que é a imagem do grupo dos $2$-cociclos simétricos,
+que denotaremos por $\mathrm H_A^2(B,L)^s$.
+\end{env}
+
+\begin{env}[18.4.4]
+\label{0.18.4.4-fr}
+Limitemo-nos ao caso em que $A$ e $B$ são \emph{comutativos} e $L$ é um
+$B$-módulo, e recordemos nesse caso a definição equivalente dos grupos de
+Hochschild $\mathrm H_A^i(B,L)$ (M, IX, 6). Considera-se um complexo
+$P_\bullet=(P_n)_{n\geqslant0}$ de $B$-módulos, em que
+$P_n=B^{\otimes(n+1)}=B\otimes_A B\otimes_A\ldots\otimes_A B$
+($n+1$ vezes), sendo a estrutura de $B$-módulo definida
+
+\oldpage[0\textsubscript{IV-1}]{66}
+
+por
+$x(y_1\otimes y_2\otimes\ldots\otimes y_{n+1})=(xy_1)\otimes y_2\otimes\ldots\otimes y_{n+1}$~;
+o diferencial, de grau $\setmin 1$, $d_n:P_n\to P_{n-1}$, é
+definido por
+\begin{align*}
+  d_n(x_1\otimes x_2\otimes\ldots\otimes x_{n+1})
+    &=(x_1x_2)\otimes x_3\otimes\ldots\otimes x_{n+1}
+      \setmin x_1\otimes(x_2x_3)\otimes\ldots\otimes x_{n+1}+\ldots\\
+    &\quad+(\setmin 1)^{n-1}x_1\otimes x_2\otimes\ldots\otimes x_{n-1}
+      \otimes(x_nx_{n+1})
+      +(\setmin 1)^n(x_{n+1}x_1)\otimes x_2\otimes\ldots\otimes x_n
+\end{align*}
+que é, de fato, $B$-linear, pois $B$ é comutativo.
+
+Um $2$-cociclo desse complexo com valores em $L$ é uma aplicação
+$B$-linear $h$ de $B\otimes B\otimes B$ em $L$ tal que
+$h(d_3(x\otimes y\otimes z\otimes t))=0$; mas, como
+$h(x\otimes y\otimes z)=xh(1\otimes y\otimes z)$, o cociclo $h$ é determinado
+pela aplicação $A$-bilinear
+$(y,z)\leadsto f(y,z)=h(1\otimes y\otimes z)$ de $B\times B$ em $L$ e,
+escrevendo a condição precedente para $h$, recupera-se para $f$ a
+condição (\EGALink{0.18.4.3.1}{18.4.3.1}). Do mesmo modo, um $2$-cobordo será uma aplicação da forma
+$x\otimes y\otimes z\leadsto h'(d_2(x\otimes y\otimes z))$, em que
+$h':B\otimes_A B\to L$ é linear, e aqui também $h'$ é determinado pela
+aplicação $A$-linear $g:y\leadsto h'(1\otimes y)$ de $B$ em $L$;
+obtém-se então
+$h'(d_2(1\otimes x\otimes y))=xg(y)\setmin g(xy)+yg(x)$, o que reproduz (\EGALink{0.18.4.3.2}{18.4.3.2}).
+Procede-se da mesma maneira para todo $i$, e vê-se assim que
+\begin{equation}
+\label{0.18.4.4.1-fr}
+\tag{18.4.4.1}
+  \mathrm H_A^i(B,L)=\mathrm H^i(\operatorname{Hom}_B(P_\bullet,L)).
+\end{equation}
+\end{env}
+
+\begin{env}[18.4.5]
+\label{0.18.4.5-fr}
+Nas condições de (\EGALink{0.18.4.4}{18.4.4}), pode-se interpretar da mesma maneira o grupo
+$\mathrm H_A^2(B,L)^s$ (\EGALink{0.18.4.3}{18.4.3}). Para isso, modifiquemos o complexo
+$P_\bullet$ no grau $3$, considerando um novo complexo
+\[
+  P'_\bullet:P'_3\xrightarrow{d'_3}P_2
+  \xrightarrow{d_2}P_1\,;
+\]
+tomaremos
+$P'_3=P_3\oplus(B\otimes_A B\otimes_A B)$, com $d'_3$
+coincidindo com $d_3$ em $P_3$ e sendo dado em
+$B\otimes_A B\otimes_A B$ por
+\[
+  d'_3(x\otimes y\otimes z)=x\otimes y\otimes z\setmin x\otimes z\otimes y.
+\]
+
+A relação $d_2d'_3=0$ decorre da comutatividade de $B$. Com as notações
+introduzidas acima, um $2$-cociclo de $P'_\bullet$ corresponde agora
+a uma aplicação $A$-bilinear $f:B\times B\to L$ que é \emph{simétrica} e
+satisfaz (\EGALink{0.18.4.3.1}{18.4.3.1}); portanto,
+$\mathrm H_A^2(B,L)^s=\mathrm H^2(\operatorname{Hom}_B(P'_\bullet,L))$.
+\end{env}
+
+\begin{env}[18.4.6]
+\label{0.18.4.6-fr}
+No caso particular em que se considera um \emph{corpo} comutativo $k$ e uma
+\emph{extensão} $K$ de $k$, tem-se $\operatorname{Ext}_K^1(M,L)=0$ para
+quaisquer $K$-espaços vetoriais $L$ e $M$; por conseguinte (M, VI, 3.3 $a$)),
+há um isomorfismo canônico
+\begin{equation}
+\label{0.18.4.6.1-fr}
+\tag{18.4.6.1}
+  \mathrm H_k^i(K,L)\xrightarrow{\sim}
+  \operatorname{Hom}_K(\mathrm H_i(P_\bullet),L)
+\end{equation}
+e, do mesmo modo,
+\begin{equation}
+\label{0.18.4.6.2-fr}
+\tag{18.4.6.2}
+  \mathrm H_k^2(K,L)^s\xrightarrow{\sim}
+  \operatorname{Hom}_K(\mathrm H_2(P'_\bullet),L).
+\end{equation}
+\end{env}
+
+\subsection{Caso dos anéis topológicos.}
+\label{subsection:0.18.5-fr}
+
+\begin{env}[18.5.1]
+\label{0.18.5.1-fr}
+Sejam $A$ e $B$ dois anéis \emph{topológicos} cujas topologias são
+\emph{lineares}, $\rho:A\to B$ um homomorfismo contínuo, $L$ um
+$B$-bimódulo topológico, e suponhamos que exista um ideal bilateral
+\emph{aberto} $\mathfrak K_0$ de $B$ tal que
+$\mathfrak K_0.L=L.\mathfrak K_0=0$, de modo que $L$ possa ser
+
+\oldpage[0\textsubscript{IV-1}]{67}
+
+considerado um $(B/\mathfrak K)$-bimódulo para todo ideal aberto
+$\mathfrak K\subset\mathfrak K_0$. Sejam então
+$\mathfrak K\subset\mathfrak K_0$ um ideal bilateral aberto de $B$ e
+$\mathfrak J$ um ideal bilateral aberto de $A$ tal que
+$\rho(\mathfrak J)\subset\mathfrak K$, de modo que $B/\mathfrak K$ possa ser
+considerado um $(A/\mathfrak J)$-anel discreto. A observação anterior mostra
+que o grupo $\operatorname{Exan}_{A/\mathfrak J}(B/\mathfrak K,L)$ está
+definido; além disso, se $\mathfrak K'\subset\mathfrak K$ e
+$\mathfrak J'\subset\mathfrak J$ são dois ideais bilaterais abertos de $B$
+e $A$, respectivamente, tais que $\rho(\mathfrak J')\subset\mathfrak K'$,
+tem-se por (\EGALink{0.18.3.5.1}{18.3.5.1}) um homomorfismo canônico
+\begin{equation}
+\label{0.18.5.1.1-fr}
+\tag{18.5.1.1}
+  \operatorname{Exan}_{A/\mathfrak J}(B/\mathfrak K,L)
+  \longrightarrow
+  \operatorname{Exan}_{A/\mathfrak J'}(B/\mathfrak K',L).
+\end{equation}
+
+O conjunto dos pares de ideais abertos $(\mathfrak J,\mathfrak K)$ tais que
+$\rho(\mathfrak J)\subset\mathfrak K\subset\mathfrak K_0$ é evidentemente
+ordenado e filtrante à direita para a relação «~$\mathfrak J\supset\mathfrak J'$
+e $\mathfrak K\supset\mathfrak K'$~»; as aplicações (\EGALink{0.18.5.1.1}{18.5.1.1}) definem um
+\emph{sistema indutivo} de grupos aditivos que tem esse conjunto como conjunto
+de índices. Põe-se, por abuso de notação (pois já não se trata de um grupo em
+correspondência biunívoca natural com um conjunto de extensões),
+\begin{equation}
+\label{0.18.5.1.2-fr}
+\tag{18.5.1.2}
+  \operatorname{Exantop}_A(B,L)
+  =\varinjlim\operatorname{Exan}_{A/\mathfrak J}(B/\mathfrak K,L).
+\end{equation}
+
+Dizer que o segundo membro de (\EGALink{0.18.5.1.2}{18.5.1.2}) é \emph{nulo} significa, portanto,
+que, para todo par de ideais abertos $\mathfrak J\subset A$,
+$\mathfrak K\subset B$ tais que
+$\rho(\mathfrak J)\subset\mathfrak K\subset\mathfrak K_0$ e toda
+$(A/\mathfrak J)$-extensão $E$ de $B/\mathfrak K$ por $L$, existem dois
+ideais abertos $\mathfrak J'\subset\mathfrak J$ e
+$\mathfrak K'\subset\mathfrak K$ tais que
+$\rho(\mathfrak J')\subset\mathfrak K'$ e a imagem inversa pelo
+homomorfismo $B/\mathfrak K'\to B/\mathfrak K$ de $E$ seja \emph{trivial}.
+
+Deixamos ao leitor a definição análoga dos limites indutivos
+$\operatorname{Exaltop}_A(B,L)$, $\operatorname{Exalcotop}_A(B,L)$ a partir de
+$\operatorname{Exal}_{A/\mathfrak J}(B/\mathfrak K,L)$ e de
+$\operatorname{Exalcom}_{A/\mathfrak J}(B/\mathfrak K,L)$ para o caso em que
+$A$ é comutativo e $B$ é uma $A$-álgebra (resp. uma
+$A$-álgebra comutativa) topológica.
+\end{env}
+
+\begin{env}[18.5.2]
+\label{0.18.5.2-fr}
+Se se tem um diagrama comutativo de homomorfismos contínuos de anéis
+\[
+  \xymatrix@C=3pc@R=2pc{
+    B'\ar[r] & B\\
+    A'\ar[u]\ar[r] & A\ar[u]
+  }
+\]
+deduzem-se canonicamente dois homomorfismos de grupos aditivos
+\[
+  \operatorname{Exantop}_A(B,L)
+  \longrightarrow\operatorname{Exantop}_{A'}(B,L)
+  \longrightarrow\operatorname{Exantop}_{A'}(B',L)
+\]
+passando ao limite indutivo a partir de (\EGALink{0.18.3.5.1}{18.3.5.1}).
+
+Pela exatidão do funtor $\varinjlim$ na categoria dos grupos abelianos,
+o núcleo do homomorfismo
+\[
+  \operatorname{Exantop}_A(B,L)
+  \longrightarrow\operatorname{Exantop}_{A'}(B,L)
+\]
+é o limite indutivo dos núcleos dos homomorfismos
+\[
+  \operatorname{Exan}_{A/\mathfrak J}(B/\mathfrak K,L)
+  \longrightarrow
+  \operatorname{Exan}_{A'/\mathfrak J'}(B/\mathfrak K,L)
+\]
+em que se tomou para $\mathfrak J'$ a imagem inversa de $\mathfrak J$; denota-se
+esse núcleo por $\operatorname{Exantop}_{A/A'}(B,L)$. Definem-se do mesmo modo
+$\operatorname{Exaltop}_{A/A'}(B,L)$ e
+$\operatorname{Exalcotop}_{A/A'}(B,L)$. Por fim, se há um homomorfismo
+
+\oldpage[0\textsubscript{IV-1}]{68}
+
+contínuo de $B$-bimódulos $L\to L'$, deduz-se canonicamente um
+homomorfismo de grupos aditivos
+\[
+  \operatorname{Exantop}_A(B,L)\longrightarrow
+  \operatorname{Exantop}_A(B,L')
+\]
+passando ao limite indutivo a partir de (\EGALink{0.18.3.6.1}{18.3.6.1}).
+\end{env}
+
+\begin{env}[18.5.3]
+\label{0.18.5.3-fr}
+Dados um anel topológico $C$ e dois $C$-bimódulos topológicos
+$M$, $N$,\linebreak denota-se por $\operatorname{Hom.\ cont}_C(M,N)$ o grupo aditivo dos
+$C$-homomorfismos \emph{contínuos} de $M$ em $N$.
+\end{env}
+
+\begin{lemma}[18.5.3.1]
+\label{0.18.5.3.1-fr}
+Sejam $C$ um anel topológico e $E$, $L$ dois $C$-bimódulos topológicos;
+supõe-se que as topologias são lineares, que $L$ é discreto e é anulado
+por um ideal bilateral aberto de $C$. Então há um isomorfismo canônico
+\begin{equation}
+\label{0.18.5.3.2-fr}
+\tag{18.5.3.2}
+  \varinjlim\operatorname{Hom}_{C/\mathfrak K}(E/V,L)
+  \xrightarrow{\sim}\operatorname{Hom.\ cont}_C(E,L)
+\end{equation}
+em que, no primeiro membro, o limite indutivo é tomado segundo o conjunto
+ordenado filtrante dos pares $(\mathfrak K,V)$ tais que $\mathfrak K$ seja um
+ideal bilateral aberto de $C$, $V$ um sub-$C$-bimódulo aberto de $E$, e
+$\mathfrak K.L=L.\mathfrak K=0$, $\mathfrak K.E\subset V$,
+$E.\mathfrak K\subset V$.
+\end{lemma}
+
+\begin{proof}
+Como $C/\mathfrak K$ e $E/V$ são discretos, têm-se homomorfismos
+canônicos
+$w_{\mathfrak K,V}:\operatorname{Hom}_{C/\mathfrak K}(E/V,L)\longrightarrow\operatorname{Hom.\ cont}_C(E,L)$
+que formam um sistema indutivo, donde se obtém um homomorfismo (\EGALink{0.18.5.3.2}{18.5.3.2})
+passando ao limite indutivo. Como o homomorfismo $E/V'\to E/V$ é sobrejetivo
+para $V'\subset V$, segue imediatamente da definição que o homomorfismo
+$\operatorname{Hom}_{C/\mathfrak K}(E/V,L)\longrightarrow\operatorname{Hom}_{C/\mathfrak K}(E/V',L)$
+(com $\mathfrak K.L=L.\mathfrak K=0$, $\mathfrak K.E\subset V'$,
+$E.\mathfrak K\subset V'$) é injetivo; e evidentemente o mesmo vale para o
+homomorfismo
+\[
+  \operatorname{Hom}_{C/\mathfrak K}(E/V,L)
+  \longrightarrow\operatorname{Hom}_{C/\mathfrak K'}(E/V,L)
+\]
+quando $\mathfrak K'\subset\mathfrak K$; conclui-se que o homomorfismo
+(\EGALink{0.18.5.3.2}{18.5.3.2}) é injetivo. Por outro lado, se $u$ é um $C$-homomorfismo contínuo
+de $E$ em $L$, seu núcleo é um subbimódulo aberto $V_0$ de $E$; e, se
+$\mathfrak K_0$ é um ideal bilateral aberto de $C$ tal que
+$\mathfrak K_0.L=L.\mathfrak K_0=0$ e $\mathfrak K_0.E\subset V_0$,
+$E.\mathfrak K_0\subset V_0$, é claro que $u$ é a imagem canônica de um
+$(C/\mathfrak K_0)$-homomorfismo de $E/V_0$ em $L$, logo (\EGALink{0.18.5.3.2}{18.5.3.2}) é
+sobrejetivo.
+\end{proof}
+
+Isso posto, a proposição (\EGALink{0.18.3.8}{18.3.8}) se generaliza como segue aos anéis
+topológicos:
+
+\begin{proposition}[18.5.4]
+\label{0.18.5.4-fr}
+Sejam $B$ um anel topológico linearmente topologizado, $\mathfrak J$ um
+ideal bilateral de $B$, e $C=B/\mathfrak J$ o anel topológico quociente;
+$\mathfrak J/\mathfrak J^2$ (em que $\mathfrak J$ recebe a topologia induzida
+pela de $B$, e $\mathfrak J/\mathfrak J^2$ a topologia quociente da de
+$\mathfrak J$) é então canonicamente munido de uma estrutura de
+$C$-bimódulo topológico. Para todo $C$-bimódulo discreto $L$ anulado por um
+ideal aberto de $C$, existe um isomorfismo canônico
+\begin{equation}
+\label{0.18.5.4.1-fr}
+\tag{18.5.4.1}
+  \operatorname{Hom.\ cont}_C(\mathfrak J/\mathfrak J^2,L)
+  \xrightarrow{\sim}\operatorname{Exantop}_B(C,L).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+De fato, para todo ideal aberto $\mathfrak K$ de $B$ tal que
+$(\mathfrak J+\mathfrak K)/\mathfrak J$ anule $L$, tem-se, por (18.3.9),
+um isomorfismo canônico
+\[
+  \operatorname{Hom}_{B/(\mathfrak J+\mathfrak K)}
+    ((\mathfrak J+\mathfrak K)/(\mathfrak J^2+\mathfrak K),L)
+  \xrightarrow{\sim}
+  \operatorname{Exan}_{B/\mathfrak K}(B/(\mathfrak J+\mathfrak K),L)
+\]
+e basta passar ao limite indutivo, levando em conta (\EGALink{0.18.5.3.1}{18.5.3.1}).
+\end{proof}
+\oldpage[0\textsubscript{IV-1}]{69}
+

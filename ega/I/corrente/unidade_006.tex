@@ -1,0 +1,948 @@
+\section{Espaços anelados}
+\label{section:0.4-fr}
+
+\subsection{\texorpdfstring{Espaços anelados, $\mathcal{A}$-Módulos, $\mathcal{A}$-Álgebras}{Espaços anelados, A-Módulos, A-Álgebras}}
+\label{subsection:0.4.1-fr}
+
+\begin{env}[4.1.1]
+\label{0.4.1.1-fr}
+Um \emph{espaço anelado} (resp. \emph{espaço anelado topológico}) é um par
+$(X,\mathcal{A})$ formado por um espaço topológico $X$ e um feixe de anéis
+(não necessariamente comutativos) (resp. um feixe de anéis topológicos)
+$\mathcal{A}$ sobre $X$. Diz-se que $X$ é o espaço
+\oldpage[0\textsubscript{I}]{36}
+topológico \emph{subjacente} ao espaço anelado $(X,\mathcal{A})$ e que
+$\mathcal{A}$ é o \emph{feixe estrutural}. Este último se denota por
+$\mathcal{O}_X$, e seu talo em um ponto $x\in X$ se denota por
+$\mathcal{O}_{X,x}$ ou simplesmente por $\mathcal{O}_x$, quando daí não
+resultar confusão.
+
+Denota-se por $1$ ou $e$ a \emph{seção unidade} de $\mathcal{O}_X$
+sobre $X$ (elemento unidade de $\Gamma(X,\mathcal{O}_X)$).
+
+Como neste Tratado consideraremos sobretudo feixes de anéis
+\emph{comutativos}, ao falarmos de um espaço anelado $(X,\mathcal{A})$
+sem outra especificação, ficará subentendido que $\mathcal{A}$ é um
+feixe de anéis comutativos.
+
+Os espaços anelados com feixe estrutural não necessariamente comutativo
+(resp. os espaços anelados topológicos) formam uma \emph{categoria}
+quando se define um \emph{morfismo}
+$(X,\mathcal{A})\to(Y,\mathcal{B})$ como um par
+$(\psi,\theta)=\Psi$ formado por uma aplicação contínua $\psi:X\to Y$ e um
+$\psi$-\emph{morfismo} $\theta:\mathcal{B}\to\mathcal{A}$ (\EGALink{0.3.5.1}{3.5.1}) de
+feixes de anéis (resp. de feixes de anéis topológicos). O \emph{composto}
+de um segundo morfismo
+$\Psi'=(\psi',\theta'):(Y,\mathcal{B})\to(Z,\mathcal{C})$ e de $\Psi$,
+denotado por $\Psi''=\Psi'\circ\Psi$, é o morfismo $(\psi'',\theta'')$ em
+que $\psi''=\psi'\circ\psi$, e $\theta''$ é o composto de $\theta$ e
+$\theta'$ (igual a $\psi'_*(\theta)\circ\theta'$, cf. \EGALink{0.3.5.2}{3.5.2}). Para os
+espaços anelados, lembremos que se tem então
+$\theta''^\sharp=\theta^\sharp\circ\psi^*(\theta'^\sharp)$ (\EGALink{0.3.5.5}{3.5.5}).
+Assim, se $\theta'^\sharp$ e $\theta^\sharp$ são homomorfismos
+\emph{injetivos} (resp. \emph{sobrejetivos}), o mesmo vale para
+$\theta''^\sharp$, dado que $\psi_x\circ\rho_{\psi(x)}$ é um isomorfismo
+para todo $x\in X$ (\EGALink{0.3.7.2}{3.7.2}). Verifica-se imediatamente, pelo que precede,
+que, quando $\psi$ é uma aplicação contínua \emph{injetiva} e
+$\theta^\sharp$ é um homomorfismo \emph{sobrejetivo} de feixes de anéis,
+o morfismo $(\psi,\theta)$ é um \emph{monomorfismo} (T, 1.1) na
+categoria dos espaços anelados.
+
+Por abuso de linguagem, substitui-se frequentemente $\psi$ por $\Psi$
+nas notações, escrevendo, por exemplo, $\Psi^{-1}(U)$ em vez de
+$\psi^{-1}(U)$ para uma parte $U$ de $Y$, quando isso não puder causar
+confusão.
+\end{env}
+
+\begin{env}[4.1.2]
+\label{0.4.1.2-fr}
+Para toda parte $M$ de $X$, o par $(M,\mathcal{A}|M)$ é evidentemente um
+espaço anelado, dito \emph{induzido} sobre $M$ pelo espaço anelado
+$(X,\mathcal{A})$ (também chamado de \emph{restrição} de
+$(X,\mathcal{A})$ a $M$). Se $j$ é a injeção canônica $M\to X$ e
+$\omega$ é a aplicação identidade de $\mathcal{A}|M$, $(j,\omega^\flat)$
+é um monomorfismo $(M,\mathcal{A}|M)\to(X,\mathcal{A})$ de espaços
+anelados, chamado de \emph{injeção canônica}. O composto de um morfismo
+$\Psi:(X,\mathcal{A})\to(Y,\mathcal{B})$ e dessa injeção é chamado de
+\emph{restrição} de $\Psi$ a $M$.
+\end{env}
+
+\begin{env}[4.1.3]
+\label{0.4.1.3-fr}
+Não voltaremos à definição dos $\mathcal{A}$-\emph{Módulos} ou
+\emph{feixes algébricos} sobre um espaço anelado $(X,\mathcal{A})$
+(G, II, 2.2). Quando $\mathcal{A}$ é um feixe de anéis não
+necessariamente comutativos, por $\mathcal{A}$-Módulo deve-se sempre
+entender «$\mathcal{A}$-Módulo à esquerda», salvo menção expressa em
+contrário. Os sub-$\mathcal{A}$-Módulos de $\mathcal{A}$ serão
+chamados de \emph{feixes de ideais} (à esquerda, à direita ou bilaterais)
+em $\mathcal{A}$ ou de $\mathcal{A}$-\emph{Ideais}.
+
+Quando $\mathcal{A}$ é um feixe de anéis comutativos e, na definição dos
+$\mathcal{A}$-Módulos, se substitui em toda parte a estrutura de
+\emph{módulo} pela de \emph{álgebra}, obtém-se a definição de uma
+$\mathcal{A}$-\emph{Álgebra} sobre $X$. Equivalentemente, uma
+$\mathcal{A}$-Álgebra (não necessariamente comutativa) é um
+$\mathcal{A}$-Módulo $\mathcal{C}$ munido de um homomorfismo de
+$\mathcal{A}$-Módulos
+$\varphi:\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}\to\mathcal{C}$ e de
+uma seção $e$ sobre $X$. Valem as condições seguintes.
+1\textsuperscript{o} O diagrama
+\oldpage[0\textsubscript{I}]{37}
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}
+  \arrow[r,"\varphi\otimes 1"]
+  \arrow[d,"1\otimes\varphi"']
+&
+\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}
+  \arrow[d,"\varphi"]
+\\
+\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}
+  \arrow[r,"\varphi"']
+&
+\mathcal{C}
+\end{tikzcd}
+\]
+é comutativo. 2\textsuperscript{o} Para todo aberto $U\subset X$ e toda
+seção $s\in\Gamma(U,\mathcal{C})$, tem-se
+$\varphi((e|U)\otimes s)=\varphi(s\otimes(e|U))=s$. Dizer que
+$\mathcal{C}$ é uma $\mathcal{A}$-Álgebra comutativa equivale ainda a
+dizer que o diagrama
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}
+  \arrow[rr,"\sigma"]
+  \arrow[dr,"\varphi"']
+&&
+\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}
+  \arrow[dl,"\varphi"]
+\\
+& \mathcal{C} &
+\end{tikzcd}
+\]
+é comutativo, onde $\sigma$ denota a simetria canônica do produto
+tensorial $\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C}$.
+
+Os homomorfismos de $\mathcal{A}$-Álgebras se definem também como os
+homomorfismos de $\mathcal{A}$-Módulos em (G, II, 2.2), mas naturalmente
+já não formam um grupo abeliano.
+
+Se $\mathcal{M}$ é um sub-$\mathcal{A}$-Módulo de uma
+$\mathcal{A}$-Álgebra $\mathcal{C}$, a \emph{sub-$\mathcal{A}$-Álgebra de
+$\mathcal{C}$ gerada por $\mathcal{M}$} é a soma das imagens dos
+homomorfismos $\bigotimes^n\mathcal{M}\to\mathcal{C}$ (para
+$n\geqslant 0$). É também o feixe associado ao pré-feixe
+$U\to\mathcal{B}(U)$ de álgebras, sendo $\mathcal{B}(U)$ a subálgebra
+de $\Gamma(U,\mathcal{C})$ gerada pelo submódulo
+$\Gamma(U,\mathcal{M})$.
+\end{env}
+
+\begin{env}[4.1.4]
+\label{0.4.1.4-fr}
+Diz-se que um feixe de anéis $\mathcal{A}$ sobre um espaço topológico
+$X$ é \emph{reduzido} em um ponto $x$ de $X$ se o talo $\mathcal{A}_x$ é
+um anel \emph{reduzido} (\EGALink{0.1.1.1}{1.1.1}). Diz-se que $\mathcal{A}$ é
+\emph{reduzido} se é reduzido em todo ponto de $X$. Lembremos que um
+anel $A$ é dito \emph{regular} se cada um dos anéis locais
+$A_{\mathfrak p}$ (em que $\mathfrak p$ percorre o conjunto dos ideais
+primos de $A$) é um anel local regular. Diremos que um feixe de anéis
+$\mathcal{A}$ sobre $X$ é \emph{regular em um ponto} $x$ (resp.
+\emph{regular}) se o talo $\mathcal{A}_x$ é um anel regular (resp.
+se $\mathcal{A}$ é regular em todo ponto). Por fim, diremos que um feixe
+de anéis $\mathcal{A}$ sobre $X$ é \emph{normal em um ponto} $x$ (resp.
+\emph{normal}) se seu talo $\mathcal{A}_x$ é um anel \emph{íntegro e
+integralmente fechado} (resp. se $\mathcal{A}$ é normal em todo ponto).
+Diremos que um espaço anelado $(X,\mathcal{A})$ tem uma das
+propriedades precedentes se o feixe de anéis $\mathcal{A}$ tem essa
+propriedade.
+
+Um feixe de \emph{anéis graduados} $\mathcal{A}$ é, por definição, um
+feixe de anéis que é soma direta (G, II, 2.7) de uma família
+$(\mathcal{A}_n)_{n\in\mathbf Z}$ de feixes de grupos abelianos com as
+condições $\mathcal{A}_m\mathcal{A}_n\subset\mathcal{A}_{m+n}$.
+Um $\mathcal{A}$-\emph{Módulo graduado} é um $\mathcal{A}$-Módulo
+$\mathcal{F}$ que é soma direta de uma família
+$(\mathcal{F}_n)_{n\in\mathbf Z}$ de feixes de grupos abelianos e que
+satisfaz as condições $\mathcal{A}_m\mathcal{F}_n\subset\mathcal{F}_{m+n}$.
+Além disso, é equivalente dizer que se tem
+$(\mathcal{A}_m)_x(\mathcal{A}_n)_x\subset(\mathcal{A}_{m+n})_x$
+(resp. $(\mathcal{A}_m)_x(\mathcal{F}_n)_x\subset(\mathcal{F}_{m+n})_x$)
+em todo ponto $x$.
+\end{env}
+
+%
+
+
+%
+\begin{env}[4.1.5]
+\label{0.4.1.5-fr}
+Dado um espaço anelado $(X,\mathcal{A})$ (não necessariamente
+comutativo), não recordaremos aqui as definições dos bifuntores
+$\mathcal{F}\otimes_{\mathcal{A}}\mathcal{G}$,
+$\mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G})$ e
+$\operatorname{Hom}_{\mathcal{A}}(\mathcal{F},\mathcal{G})$
+(G, II, 2.8 e 2.2) nas categorias dos $\mathcal{A}$-Módulos à esquerda ou
+à direita (conforme o caso), com valores na categoria dos feixes de grupos
+abelianos (ou, mais
+\oldpage[0\textsubscript{I}]{38}
+geralmente, dos $\mathcal{C}$-Módulos, se $\mathcal{C}$ é o centro de
+$\mathcal{A}$). O talo
+$(\mathcal{F}\otimes_{\mathcal{A}}\mathcal{G})_x$ em todo ponto $x\in X$
+identifica-se canonicamente com
+$\mathcal{F}_x\otimes_{\mathcal{A}_x}\mathcal{G}_x$ e define-se um
+homomorfismo canônico funtorial
+\[
+  (\mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G}))_x
+  \longrightarrow
+  \operatorname{Hom}_{\mathcal{A}_x}(\mathcal{F}_x,\mathcal{G}_x)
+\]
+que, em geral, não é injetivo nem sobrejetivo. Os bifuntores considerados
+acima são aditivos e, em particular, comutam com somas diretas finitas.
+$\mathcal{F}\otimes_{\mathcal{A}}\mathcal{G}$ é exato à direita em
+$\mathcal{F}$ e em $\mathcal{G}$, comuta com limites indutivos, e
+$\mathcal{A}\otimes_{\mathcal{A}}\mathcal{G}$
+(resp. $\mathcal{F}\otimes_{\mathcal{A}}\mathcal{A}$) identifica-se
+canonicamente com $\mathcal{G}$ (resp. $\mathcal{F}$). Os funtores
+$\mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G})$ e
+$\operatorname{Hom}_{\mathcal{A}}(\mathcal{F},\mathcal{G})$ são
+\emph{exatos à esquerda} em $\mathcal{F}$ e $\mathcal{G}$. Mais precisamente,
+se se tem uma sequência exata da forma
+$0\to\mathcal{G}'\to\mathcal{G}\to\mathcal{G}''$, a sequência
+\[
+  0\longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G}')
+  \longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G})
+  \longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G}'')
+\]
+é exata, e, se se tem uma sequência exata da forma
+$\mathcal{F}'\to\mathcal{F}\to\mathcal{F}''\to0$, a sequência
+\[
+  0\longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}(\mathcal{F}'',\mathcal{G})
+  \longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G})
+  \longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}(\mathcal{F}',\mathcal{G})
+\]
+é exata, com propriedades análogas para o funtor
+$\operatorname{Hom}$. Além disso,
+$\mathcal{H}\!om_{\mathcal{A}}(\mathcal{A},\mathcal{G})$ identifica-se
+canonicamente com $\mathcal{G}$. Por fim, para todo aberto $U\subset X$, tem-se
+\[
+  \Gamma\bigl(U,\mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{G})\bigr)
+  =
+  \operatorname{Hom}_{\mathcal{A}|U}(\mathcal{F}|U,\mathcal{G}|U).
+\]
+
+Para todo $\mathcal{A}$-Módulo à esquerda $\mathcal{F}$ (resp. à direita),
+chama-se \emph{dual} de $\mathcal{F}$ e denota-se por $\check{\mathcal{F}}$
+o $\mathcal{A}$-Módulo à direita (resp. à esquerda)
+$\mathcal{H}\!om_{\mathcal{A}}(\mathcal{F},\mathcal{A})$.
+
+Finalmente, se $\mathcal{A}$ é um feixe de anéis comutativos e
+$\mathcal{F}$ é um $\mathcal{A}$-Módulo,
+$U\to\bigwedge^p\Gamma(U,\mathcal{F})$ é um pré-feixe cujo feixe
+associado é um $\mathcal{A}$-Módulo que se denota por
+$\bigwedge^p\mathcal{F}$ e se chama a \emph{$p$-ésima potência exterior
+de $\mathcal{F}$}. Verifica-se facilmente que a aplicação canônica do
+pré-feixe $U\to\bigwedge^p\Gamma(U,\mathcal{F})$ no feixe
+associado $\bigwedge^p\mathcal{F}$ é \emph{injetiva} e que, para todo
+$x\in X$, se tem
+$(\bigwedge^p\mathcal{F})_x=\bigwedge^p(\mathcal{F}_x)$. É claro que
+$\bigwedge^p\mathcal{F}$ é um funtor covariante em $\mathcal{F}$.
+\end{env}
+
+\begin{env}[4.1.6]
+\label{0.4.1.6-fr}
+Suponhamos que $\mathcal{A}$ seja um feixe de anéis não necessariamente
+comutativos, $\mathcal{J}$ um feixe de ideais à esquerda de $\mathcal{A}$ e
+$\mathcal{F}$ um $\mathcal{A}$-Módulo à esquerda. Denota-se então por
+$\mathcal{J}\mathcal{F}$ o sub-$\mathcal{A}$-Módulo de $\mathcal{F}$ que é
+a imagem de $\mathcal{J}\otimes_{\mathbf Z}\mathcal{F}$ (onde $\mathbf Z$ é o
+feixe associado ao pré-feixe constante $U\to\mathbf Z$) pela aplicação
+canônica $\mathcal{J}\otimes_{\mathbf Z}\mathcal{F}\to\mathcal{F}$. É
+claro que, para todo $x\in X$, se tem
+$(\mathcal{J}\mathcal{F})_x=\mathcal{J}_x\mathcal{F}_x$. Quando
+$\mathcal{A}$ é comutativo, $\mathcal{J}\mathcal{F}$ é também a imagem
+canônica de $\mathcal{J}\otimes_{\mathcal{A}}\mathcal{F}\to\mathcal{F}$.
+É imediato que $\mathcal{J}\mathcal{F}$ é também o
+$\mathcal{A}$-Módulo associado ao pré-feixe
+$U\to\Gamma(U,\mathcal{J})\Gamma(U,\mathcal{F})$. Se
+$\mathcal{J}_1$, $\mathcal{J}_2$ são dois feixes de ideais à esquerda de
+$\mathcal{A}$, tem-se
+$\mathcal{J}_1(\mathcal{J}_2\mathcal{F})=(\mathcal{J}_1\mathcal{J}_2)\mathcal{F}$.
+\end{env}
+
+\begin{env}[4.1.7]
+\label{0.4.1.7-fr}
+Seja $(X_\lambda,\mathcal{A}_\lambda)_{\lambda\in L}$ uma família de
+espaços anelados. Para todo par $(\lambda,\mu)$, suponhamos dados uma
+parte aberta $V_{\lambda\mu}$ de $X_\lambda$ e um isomorfismo de espaços
+anelados
+\[
+  \varphi_{\lambda\mu}:
+  (V_{\mu\lambda},\mathcal{A}_\mu|V_{\mu\lambda})
+  \xrightarrow{\sim}
+  (V_{\lambda\mu},\mathcal{A}_\lambda|V_{\lambda\mu}),
+\]
+com $V_{\lambda\lambda}=X_\lambda$, sendo $\varphi_{\lambda\lambda}$ a
+identidade. Suponhamos ainda que, para toda terna $(\lambda,\mu,\nu)$,
+denotando por $\varphi'_{\mu\lambda}$ a restrição de
+$\varphi_{\mu\lambda}$ a $V_{\lambda\mu}\cap V_{\lambda\nu}$,
+$\varphi'_{\mu\lambda}$ seja um isomorfismo de
+\[
+  (V_{\lambda\mu}\cap V_{\lambda\nu},
+   \mathcal{A}_\lambda|(V_{\lambda\mu}\cap V_{\lambda\nu}))
+\]
+sobre
+\[
+  (V_{\mu\nu}\cap V_{\mu\lambda},
+   \mathcal{A}_\mu|(V_{\mu\nu}\cap V_{\mu\lambda}))
+\]
+e que se tenha
+$\varphi'_{\lambda\nu}=\varphi'_{\lambda\mu}\circ\varphi'_{\mu\nu}$
+(\emph{condição de colagem} para os $\varphi_{\lambda\mu}$). Pode-se então
+considerar primeiro o espaço topológico obtido por colagem (por meio
+dos $\varphi_{\lambda\mu}$) dos $X_\lambda$
+\oldpage[0\textsubscript{I}]{39}
+ao longo dos $V_{\lambda\mu}$. Se se identificar $X_\lambda$ com a parte
+aberta $X'_\lambda$ correspondente em $X$, as hipóteses implicam que os
+três conjuntos $V_{\lambda\mu}\cap V_{\lambda\nu}$,
+$V_{\mu\nu}\cap V_{\mu\lambda}$,
+$V_{\nu\lambda}\cap V_{\nu\mu}$ se identificam com
+$X'_\lambda\cap X'_\mu\cap X'_\nu$. Pode-se então transportar para
+$X'_\lambda$ a estrutura de espaço anelado de $X_\lambda$. Se
+$\mathcal{A}'_\lambda$ é o feixe de anéis obtido transportando-se
+$\mathcal{A}_\lambda$, os $\mathcal{A}'_\lambda$ satisfazem a condição de
+colagem (\EGALink{0.3.3.1}{3.3.1}) e, portanto, definem um feixe de anéis $\mathcal{A}$ sobre
+$X$. Diz-se que $(X,\mathcal{A})$ é o espaço anelado obtido por
+\emph{colagem dos $(X_\lambda,\mathcal{A}_\lambda)$ ao longo dos
+$V_{\lambda\mu}$}, por meio dos $\varphi_{\lambda\mu}$.
+\end{env}
+
+%
+
+
+%
+\subsection{\texorpdfstring{Imagem direta de um $\mathcal{A}$-Módulo}{Imagem direta de um A-Módulo}}
+\label{subsection:0.4.2-fr}
+
+\begin{env}[4.2.1]
+\label{0.4.2.1-fr}
+Sejam $(X,\mathcal{A})$, $(Y,\mathcal{B})$ dois espaços anelados e
+$\Psi=(\psi,\theta)$ um morfismo
+$(X,\mathcal{A})\to(Y,\mathcal{B})$. Então $\psi_*(\mathcal{A})$ é um
+feixe de anéis sobre $Y$, e $\theta$ é um homomorfismo
+$\mathcal{B}\to\psi_*(\mathcal{A})$ de feixes de anéis. Seja agora
+$\mathcal{F}$ um $\mathcal{A}$-Módulo. Sua imagem direta
+$\psi_*(\mathcal{F})$ é um feixe de grupos abelianos sobre $Y$. Além
+disso, para todo aberto $U\subset Y$,
+\[
+  \Gamma(U,\psi_*(\mathcal{F}))
+  =\Gamma(\psi^{-1}(U),\mathcal{F})
+\]
+é munido de uma estrutura de módulo sobre o anel
+$\Gamma(U,\psi_*(\mathcal{A}))=\Gamma(\psi^{-1}(U),\mathcal{A})$.
+As aplicações bilineares que definem essas estruturas são compatíveis
+com as operações de restrição e definem em $\psi_*(\mathcal{F})$ uma
+estrutura de $\psi_*(\mathcal{A})$-Módulo. O homomorfismo
+$\theta:\mathcal{B}\to\psi_*(\mathcal{A})$ permite então definir também
+em $\psi_*(\mathcal{F})$ uma estrutura de $\mathcal{B}$-\emph{Módulo}.
+Diremos que esse $\mathcal{B}$-Módulo é a \emph{imagem direta de
+$\mathcal{F}$ pelo morfismo $\Psi$} e o denotaremos por
+$\Psi_*(\mathcal{F})$. Se $\mathcal{F}_1$, $\mathcal{F}_2$ são dois
+$\mathcal{A}$-Módulos sobre $X$ e $u$ é um $\mathcal{A}$-homomorfismo
+$\mathcal{F}_1\to\mathcal{F}_2$, é imediato (considerando as seções
+sobre os abertos de $Y$) que $\psi_*(u)$ é um
+$\psi_*(\mathcal{A})$-homomorfismo $\psi_*(\mathcal{F}_1)\to\psi_*(\mathcal{F}_2)$
+e, \emph{a fortiori}, um $\mathcal{B}$-homomorfismo
+$\Psi_*(\mathcal{F}_1)\to\Psi_*(\mathcal{F}_2)$. Como
+$\mathcal{B}$-homomorfismo, nós o denotaremos por $\Psi_*(u)$. Vê-se,
+portanto, que $\Psi_*$ é um \emph{funtor covariante} da categoria dos
+$\mathcal{A}$-Módulos para a dos $\mathcal{B}$-Módulos. Além disso, é
+imediato que esse funtor é \emph{exato à esquerda} (G, II, 2.12).
+
+Em $\psi_*(\mathcal{A})$, a estrutura de $\mathcal{B}$-Módulo e a
+estrutura de feixe de anéis definem uma estrutura de
+$\mathcal{B}$-Álgebra. Denota-se por $\Psi_*(\mathcal{A})$ essa
+$\mathcal{B}$-Álgebra.
+\end{env}
+
+\begin{env}[4.2.2]
+\label{0.4.2.2-fr}
+Sejam $\mathcal{M}$, $\mathcal{N}$ dois $\mathcal{A}$-Módulos. Para todo
+aberto $U$ de $Y$, tem-se uma aplicação canônica
+\[
+  \Gamma(\psi^{-1}(U),\mathcal{M})
+  \times\Gamma(\psi^{-1}(U),\mathcal{N})
+  \longrightarrow
+  \Gamma(\psi^{-1}(U),\mathcal{M}\otimes_{\mathcal{A}}\mathcal{N})
+\]
+que é bilinear sobre o anel
+$\Gamma(\psi^{-1}(U),\mathcal{A})=\Gamma(U,\psi_*(\mathcal{A}))$ e,
+\emph{a fortiori}, sobre $\Gamma(U,\mathcal{B})$. Ela define, portanto,
+um homomorfismo
+\[
+  \Gamma(U,\Psi_*(\mathcal{M}))
+  \otimes_{\Gamma(U,\mathcal{B})}
+  \Gamma(U,\Psi_*(\mathcal{N}))
+  \longrightarrow
+  \Gamma(U,\Psi_*(\mathcal{M}\otimes_{\mathcal{A}}\mathcal{N}))
+\]
+e, como se verifica imediatamente que esses homomorfismos são
+compatíveis com as operações de restrição, eles dão um homomorfismo
+canônico funtorial de $\mathcal{B}$-Módulos
+\[
+  \Psi_*(\mathcal{M})\otimes_{\mathcal{B}}\Psi_*(\mathcal{N})
+  \longrightarrow
+  \Psi_*(\mathcal{M}\otimes_{\mathcal{A}}\mathcal{N})
+  \tag{4.2.2.1}\label{0.4.2.2.1-fr}
+\]
+\oldpage[0\textsubscript{I}]{40}
+que, em geral, não será injetivo nem sobrejetivo. Se $\mathcal{P}$ é um
+terceiro $\mathcal{A}$-Módulo, verifica-se imediatamente que o diagrama
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+\Psi_*(\mathcal{M})\otimes_{\mathcal{B}}\Psi_*(\mathcal{N})
+  \otimes_{\mathcal{B}}\Psi_*(\mathcal{P})
+  \arrow[r]
+  \arrow[d]
+&
+\Psi_*(\mathcal{M}\otimes_{\mathcal{A}}\mathcal{N})
+  \otimes_{\mathcal{B}}\Psi_*(\mathcal{P})
+  \arrow[d]
+\\
+\Psi_*(\mathcal{M})\otimes_{\mathcal{B}}
+  \Psi_*(\mathcal{N}\otimes_{\mathcal{A}}\mathcal{P})
+  \arrow[r]
+&
+\Psi_*(\mathcal{M}\otimes_{\mathcal{A}}\mathcal{N}
+  \otimes_{\mathcal{A}}\mathcal{P})
+\end{tikzcd}
+\tag{4.2.2.2}\label{0.4.2.2.2-fr}
+\]
+é comutativo.
+\end{env}
+
+\begin{env}[4.2.3]
+\label{0.4.2.3-fr}
+Sejam $\mathcal{M}$, $\mathcal{N}$ dois $\mathcal{A}$-Módulos. Para todo
+aberto $U\subset Y$, tem-se por definição
+\[
+  \Gamma\bigl(\psi^{-1}(U),
+    \mathcal{H}\!om_{\mathcal{A}}(\mathcal{M},\mathcal{N})\bigr)
+  =
+  \operatorname{Hom}_{\mathcal{A}|V}
+    (\mathcal{M}|V,\mathcal{N}|V),
+\]
+onde se pôs $V=\psi^{-1}(U)$ para simplificar. A aplicação
+$u\to\Psi_*(u)$ é um homomorfismo
+\[
+  \operatorname{Hom}_{\mathcal{A}|V}(\mathcal{M}|V,\mathcal{N}|V)
+  \longrightarrow
+  \operatorname{Hom}_{\mathcal{B}|U}
+    (\Psi_*(\mathcal{M})|U,\Psi_*(\mathcal{N})|U)
+\]
+para as estruturas de $\Gamma(U,\mathcal{B})$-módulos. Esses
+homomorfismos são compatíveis com as operações de restrição e, portanto,
+definem um homomorfismo canônico funtorial de $\mathcal{B}$-Módulos
+\[
+  \Psi_*\bigl(\mathcal{H}\!om_{\mathcal{A}}(\mathcal{M},\mathcal{N})\bigr)
+  \longrightarrow
+  \mathcal{H}\!om_{\mathcal{B}}
+    (\Psi_*(\mathcal{M}),\Psi_*(\mathcal{N})).
+  \tag{4.2.3.1}\label{0.4.2.3.1-fr}
+\]
+\end{env}
+
+\begin{env}[4.2.4]
+\label{0.4.2.4-fr}
+Se $\mathcal{C}$ é uma $\mathcal{A}$-Álgebra, o homomorfismo composto
+\[
+  \Psi_*(\mathcal{C})\otimes_{\mathcal{B}}\Psi_*(\mathcal{C})
+  \longrightarrow
+  \Psi_*(\mathcal{C}\otimes_{\mathcal{A}}\mathcal{C})
+  \longrightarrow
+  \Psi_*(\mathcal{C})
+\]
+define em $\Psi_*(\mathcal{C})$ uma estrutura de $\mathcal{B}$-\emph{Álgebra},
+como resulta de (\EGALink{0.4.2.2.2}{4.2.2.2}). Vê-se do mesmo modo que, se $\mathcal{M}$ é
+um $\mathcal{C}$-Módulo, $\Psi_*(\mathcal{M})$ é munido canonicamente
+de uma estrutura de $\Psi_*(\mathcal{C})$-Módulo.
+\end{env}
+
+\begin{env}[4.2.5]
+\label{0.4.2.5-fr}
+Consideremos em particular o caso em que $X$ é um subespaço
+\emph{fechado} de $Y$ e $\psi$ é a injeção canônica $j:X\to Y$. Se
+$\mathcal{B}'=\mathcal{B}|X=j^*(\mathcal{B})$ é a restrição do feixe
+de anéis $\mathcal{B}$ a $X$, um $\mathcal{A}$-Módulo $\mathcal{M}$
+pode ser considerado um $\mathcal{B}'$-Módulo por meio do homomorfismo
+$\theta^\sharp:\mathcal{B}'\to\mathcal{A}$. Então $\Psi_*(\mathcal{M})$
+é o $\mathcal{B}$-Módulo que induz $\mathcal{M}$ sobre $X$ e $0$ nos
+demais pontos. Se $\mathcal{N}$ é um segundo $\mathcal{A}$-Módulo,
+$\Psi_*(\mathcal{M})\otimes_{\mathcal{B}}\Psi_*(\mathcal{N})$ identifica-se
+assim com $\Psi_*(\mathcal{M}\otimes_{\mathcal{B}'}\mathcal{N})$, e
+$\mathcal{H}\!om_{\mathcal{B}}(\Psi_*(\mathcal{M}),\Psi_*(\mathcal{N}))$
+com
+$\Psi_*\bigl(\mathcal{H}\!om_{\mathcal{B}'}(\mathcal{M},\mathcal{N})\bigr)$.
+\end{env}
+
+\begin{env}[4.2.6]
+\label{0.4.2.6-fr}
+Sejam $(Z,\mathcal{C})$ um terceiro espaço anelado e
+$\Psi'=(\psi',\theta')$ um morfismo
+$(Y,\mathcal{B})\to(Z,\mathcal{C})$. Se $\Psi''$ é o morfismo composto
+$\Psi'\circ\Psi$, é claro que se tem
+$\Psi''_*=\Psi'_*\circ\Psi_*$.
+\end{env}
+
+%
+
+
+%
+\subsection{\texorpdfstring{Imagem inversa de um $\mathcal{B}$-Módulo}{Imagem inversa de um B-Módulo}}
+\label{subsection:0.4.3-fr}
+
+\begin{env}[4.3.1]
+\label{0.4.3.1-fr}
+Com as hipóteses e notações de (\EGALink{0.4.2.1}{4.2.1}), seja $\mathcal{G}$ um
+$\mathcal{B}$-Módulo e seja $\psi^*(\mathcal{G})$ sua imagem inversa
+(\EGALink{0.3.7.1}{3.7.1}), que é, portanto, um feixe de grupos abelianos sobre $X$. A
+definição das seções de $\psi^*(\mathcal{G})$ e de $\psi^*(\mathcal{B})$
+(\EGALink{0.3.7.1}{3.7.1}) mostra que $\psi^*(\mathcal{G})$ é canonicamente munido de uma
+estrutura de $\psi^*(\mathcal{B})$-Módulo. Por outro lado, o
+homomorfismo $\theta^\sharp:\psi^*(\mathcal{B})\to\mathcal{A}$ mune
+$\mathcal{A}$ de uma estrutura de $\psi^*(\mathcal{B})$-Módulo, que
+denotaremos por $\mathcal{A}_{[\theta]}$ quando for preciso evitar
+confusão. O produto tensorial
+$\psi^*(\mathcal{G})\otimes_{\psi^*(\mathcal{B})}\mathcal{A}_{[\theta]}$
+é então munido de uma estrutura de $\mathcal{A}$-Módulo. Diremos que
+esse $\mathcal{A}$-Módulo é a \emph{imagem
+\oldpage[0\textsubscript{I}]{41}
+inversa de $\mathcal{G}$ pelo morfismo}
+$\Psi$ e o denotaremos por $\Psi^*(\mathcal{G})$. Se $\mathcal{G}_1$,
+$\mathcal{G}_2$ são dois $\mathcal{B}$-Módulos sobre $Y$ e $v$ é um
+$\mathcal{B}$-homomorfismo $\mathcal{G}_1\to\mathcal{G}_2$,
+$\psi^*(v)$ é, como se verifica imediatamente, um
+$\psi^*(\mathcal{B})$-homomorfismo de $\psi^*(\mathcal{G}_1)$ em
+$\psi^*(\mathcal{G}_2)$. Portanto, $\psi^*(v)\otimes1$ é um
+$\mathcal{A}$-homomorfismo $\Psi^*(\mathcal{G}_1)\to\Psi^*(\mathcal{G}_2)$,
+que denotaremos por $\Psi^*(v)$. Assim, definiu-se $\Psi^*$ como um
+\emph{funtor covariante} da categoria dos $\mathcal{B}$-Módulos para a
+dos $\mathcal{A}$-Módulos. Aqui, esse funtor (ao contrário de $\psi^*$)
+em geral deixa de ser exato e é apenas \emph{exato à direita}, pois
+o produto tensorial com $\mathcal{A}$ é um funtor exato à direita na
+categoria dos $\psi^*(\mathcal{B})$-Módulos.
+
+Para todo $x\in X$, tem-se
+\[
+  (\Psi^*(\mathcal{G}))_x
+  =\mathcal{G}_{\psi(x)}\otimes_{\mathcal{B}_{\psi(x)}}\mathcal{A}_x,
+\]
+em virtude de (\EGALink{0.3.7.2}{3.7.2}). Portanto, o suporte de $\Psi^*(\mathcal{G})$ está
+contido em $\psi^{-1}(\operatorname{Supp}\mathcal{G})$.
+\end{env}
+
+\begin{env}[4.3.2]
+\label{0.4.3.2-fr}
+Seja $(\mathcal{G}_\lambda)$ um sistema indutivo de $\mathcal{B}$-Módulos
+e seja $\mathcal{G}=\varinjlim\mathcal{G}_\lambda$ seu limite indutivo.
+Os homomorfismos canônicos $\mathcal{G}_\lambda\to\mathcal{G}$ definem
+$\psi^*(\mathcal{B})$-homomorfismos
+$\psi^*(\mathcal{G}_\lambda)\to\psi^*(\mathcal{G})$, que dão um
+homomorfismo canônico
+\[
+  \varinjlim\psi^*(\mathcal{G}_\lambda)
+  \longrightarrow
+  \psi^*(\mathcal{G}).
+\]
+Como o talo em um ponto de um limite indutivo de feixes é o limite
+indutivo dos talos no mesmo ponto (G, II, 1.11), o homomorfismo
+canônico precedente é \emph{bijetivo} (\EGALink{0.3.7.2}{3.7.2}). Além disso, o produto
+tensorial comuta com os limites indutivos de feixes, e tem-se, portanto,
+um \emph{isomorfismo canônico funtorial}
+\[
+  \varinjlim\Psi^*(\mathcal{G}_\lambda)
+  \xrightarrow{\sim}
+  \Psi^*\bigl(\varinjlim\mathcal{G}_\lambda\bigr)
+\]
+de $\mathcal{A}$-Módulos.
+
+Por outro lado, para uma soma direta finita $\bigoplus_i\mathcal{G}_i$
+de $\mathcal{B}$-Módulos, é claro que
+\[
+  \psi^*\bigl(\bigoplus_i\mathcal{G}_i\bigr)
+  =\bigoplus_i\psi^*(\mathcal{G}_i),
+\]
+e, portanto, tomando o produto tensorial com $\mathcal{A}_{[\theta]}$,
+\[
+  \Psi^*\bigl(\bigoplus_i\mathcal{G}_i\bigr)
+  =\bigoplus_i\Psi^*(\mathcal{G}_i).
+  \tag{4.3.2.1}\label{0.4.3.2.1-fr}
+\]
+Passando ao limite indutivo, deduz-se do que precede que a igualdade
+anterior ainda vale para uma soma direta \emph{qualquer}.
+\end{env}
+
+\begin{env}[4.3.3]
+\EGAReaderTarget{canon-ref.0.4.3.3-fr}{0.4.3.3-fr}
+Sejam $\mathcal{G}_1$, $\mathcal{G}_2$ dois $\mathcal{B}$-Módulos. Da
+definição das imagens inversas de feixes de grupos abelianos (\EGALink{0.3.7.1}{3.7.1}),
+deduz-se imediatamente um homomorfismo canônico
+\[
+  \psi^*(\mathcal{G}_1)\otimes_{\psi^*(\mathcal{B})}\psi^*(\mathcal{G}_2)
+  \longrightarrow
+  \psi^*(\mathcal{G}_1\otimes_{\mathcal{B}}\mathcal{G}_2)
+\]
+de $\psi^*(\mathcal{B})$-Módulos. Como o talo do produto tensorial de
+feixes em um ponto é o produto tensorial dos talos nesse ponto
+(G, II, 2.8), deduz-se de (\EGALink{0.3.7.2}{3.7.2}) que o homomorfismo precedente é de
+fato um \emph{isomorfismo}. Tomando o produto tensorial com
+$\mathcal{A}$, deduz-se um \emph{isomorfismo canônico} funtorial
+\[
+  \Psi^*(\mathcal{G}_1)\otimes_{\mathcal{A}}\Psi^*(\mathcal{G}_2)
+  \xrightarrow{\sim}
+  \Psi^*(\mathcal{G}_1\otimes_{\mathcal{B}}\mathcal{G}_2).
+  \tag{4.3.3.1}\label{0.4.3.3.1-fr}
+\]
+\end{env}
+
+%
+
+
+%
+\begin{env}[4.3.4]
+\label{0.4.3.4-fr}
+Seja $\mathcal{C}$ uma $\mathcal{B}$-Álgebra. Dar uma estrutura de
+Álgebra a $\mathcal{C}$ equivale a dar um $\mathcal{B}$-homomorfismo
+\[
+  \mathcal{C}\otimes_{\mathcal{B}}\mathcal{C}\longrightarrow\mathcal{C}
+\]
+que satisfaça às condições de associatividade e de comutatividade
+(condições que se verificam em cada talo). O isomorfismo precedente
+permite transportar esse homomorfismo para um homomorfismo de
+$\mathcal{A}$-Módulos
+\[
+  \Psi^*(\mathcal{C})\otimes_{\mathcal{A}}\Psi^*(\mathcal{C})
+  \longrightarrow\Psi^*(\mathcal{C})
+\]
+que satisfaz às mesmas condições, de modo que $\Psi^*(\mathcal{C})$
+fica assim munido de uma estrutura de $\mathcal{A}$-Álgebra. Em
+particular, decorre imediatamente das definições que a
+$\mathcal{A}$-Álgebra $\Psi^*(\mathcal{B})$ é \emph{igual a}
+$\mathcal{A}$ (a menos de um isomorfismo canônico).
+
+Do mesmo modo, se $\mathcal{M}$ é um $\mathcal{C}$-Módulo, dar essa
+estrutura de Módulo equivale a dar
+\oldpage[0\textsubscript{I}]{42}
+um $\mathcal{B}$-homomorfismo
+$\mathcal{C}\otimes_{\mathcal{B}}\mathcal{M}\to\mathcal{M}$ que
+verifique a condição de associatividade. Por transporte, obtém-se
+uma estrutura de $\Psi^*(\mathcal{C})$-Módulo em $\Psi^*(\mathcal{M})$.
+\end{env}
+
+\begin{env}[4.3.5]
+\label{0.4.3.5-fr}
+Seja $\mathcal{J}$ um feixe de ideais de $\mathcal{B}$. Como o funtor
+$\psi^*$ é exato, o $\psi^*(\mathcal{B})$-Módulo $\psi^*(\mathcal{J})$
+identifica-se canonicamente com um feixe de ideais de
+$\psi^*(\mathcal{B})$. A injeção canônica
+$\psi^*(\mathcal{J})\to\psi^*(\mathcal{B})$ dá então um homomorfismo
+de $\mathcal{A}$-Módulos
+\[
+  \Psi^*(\mathcal{J})
+  =\psi^*(\mathcal{J})\otimes_{\psi^*(\mathcal{B})}\mathcal{A}_{[\theta]}
+  \longrightarrow\mathcal{A}~;
+\]
+denotaremos por $\Psi^*(\mathcal{J})\mathcal{A}$, ou por
+$\mathcal{J}\mathcal{A}$ se não houver risco de confusão, a imagem de
+$\Psi^*(\mathcal{J})$ por esse homomorfismo. Tem-se, portanto, por definição,
+\[
+  \mathcal{J}\mathcal{A}
+  =\theta^\sharp\bigl(\psi^*(\mathcal{J})\bigr)\mathcal{A}
+\]
+e, em particular, para todo $x\in X$,
+\[
+  (\mathcal{J}\mathcal{A})_x
+  =\theta_x^\sharp(\mathcal{J}_{\psi(x)})\mathcal{A}_x,
+\]
+levando em conta a identificação canônica dos talos de
+$\psi^*(\mathcal{J})$ com os de $\mathcal{J}$ (\EGALink{0.3.7.2}{3.7.2}). Se
+$\mathcal{J}_1$, $\mathcal{J}_2$ são dois ideais de $\mathcal{B}$, tem-se
+\[
+  (\mathcal{J}_1\mathcal{J}_2)\mathcal{A}
+  =\mathcal{J}_1(\mathcal{J}_2\mathcal{A})
+  =(\mathcal{J}_1\mathcal{A})(\mathcal{J}_2\mathcal{A}).
+\]
+
+Se $\mathcal{F}$ é um $\mathcal{A}$-Módulo, põe-se
+$\mathcal{J}\mathcal{F}=(\mathcal{J}\mathcal{A})\mathcal{F}$.
+\end{env}
+
+\begin{env}[4.3.6]
+\label{0.4.3.6-fr}
+Sejam $(Z,\mathcal{C})$ um terceiro espaço anelado e
+$\Psi'=(\psi',\theta')$ um morfismo $(Y,\mathcal{B})\to(Z,\mathcal{C})$.
+Se $\Psi''$ é o morfismo composto $\Psi'\circ\Psi$, decorre da
+definição (\EGALink{0.4.3.1}{4.3.1}) e de (\EGALink{0.4.3.3.1}{4.3.3.1}) que se tem
+${\Psi''}^*=\Psi^*\circ{\Psi'}^*$.
+\end{env}
+
+%
+
+
+%
+\subsection{Relações entre imagens diretas e imagens inversas}
+\label{subsection:0.4.4-fr}
+
+\begin{env}[4.4.1]
+\label{0.4.4.1-fr}
+Com as hipóteses e notações de (\EGALink{0.4.2.1}{4.2.1}), seja $\mathcal{G}$ um
+$\mathcal{B}$-Módulo. Por definição, um homomorfismo
+$u:\mathcal{G}\to\Psi_*(\mathcal{F})$ de $\mathcal{B}$-Módulos também
+se chama \emph{$\Psi$-morfismo de $\mathcal{G}$ em $\mathcal{F}$}, ou
+simplesmente \emph{homomorfismo de $\mathcal{G}$ em $\mathcal{F}$}, e
+escreve-se $u:\mathcal{G}\to\mathcal{F}$ quando daí não resulta confusão.
+Dar tal homomorfismo equivale a dar, para cada par $(U,V)$ de abertos,
+com $U$ em $X$ e $V$ em $Y$, tais que $\psi(U)\subset V$, um
+\emph{homomorfismo}
+\[
+  u_{U,V}:\Gamma(V,\mathcal{G})\longrightarrow\Gamma(U,\mathcal{F})
+\]
+\emph{de $\Gamma(V,\mathcal{B})$-módulos}, considerando-se
+$\Gamma(U,\mathcal{F})$ como $\Gamma(V,\mathcal{B})$-módulo por meio do
+homomorfismo de anéis
+$\theta_{U,V}:\Gamma(V,\mathcal{B})\to\Gamma(U,\mathcal{A})$. Além disso,
+os $u_{U,V}$ devem tornar comutativos os diagramas (\EGALink{0.3.5.1.1}{3.5.1.1}). Para
+definir $u$, aliás, basta dar os $u_{U,V}$ quando $U$ (resp.
+$V$) percorre uma base $\mathfrak{B}$ (resp. $\mathfrak{B}'$) da
+topologia de $X$ (resp. $Y$) e verificar a comutatividade de (\EGALink{0.3.5.1.1}{3.5.1.1})
+para essas restrições.
+\end{env}
+
+\begin{env}[4.4.2]
+\label{0.4.4.2-fr}
+Sob as hipóteses de (\EGALink{0.4.2.1}{4.2.1}) e (\EGALink{0.4.2.6}{4.2.6}), sejam $\mathcal{H}$ um
+$\mathcal{C}$-Módulo e $v:\mathcal{H}\to\Psi'_*(\mathcal{G})$ um
+$\Psi'$-morfismo. Então
+\[
+  w:\mathcal{H}\xrightarrow{v}\Psi'_*(\mathcal{G})
+  \xrightarrow{\Psi'_*(u)}\Psi'_*(\Psi_*(\mathcal{F}))
+\]
+é um $\Psi''$-morfismo que se chama o \emph{composto} de $u$ e $v$.
+\end{env}
+
+%
+
+
+%
+\begin{env}[4.4.3]
+\label{0.4.4.3-fr}
+Vamos agora ver que se pode definir um \emph{isomorfismo}
+canônico de \emph{bifuntores} em $\mathcal{F}$ e $\mathcal{G}$
+\[
+  \operatorname{Hom}_{\mathcal{A}}(\Psi^*(\mathcal{G}),\mathcal{F})
+  \xrightarrow{\sim}
+  \operatorname{Hom}_{\mathcal{B}}(\mathcal{G},\Psi_*(\mathcal{F}))
+  \tag{4.4.3.1}\label{0.4.4.3.1-fr}
+\]
+que denotaremos por $v\to v_\theta^\flat$ (ou simplesmente
+$v\to v^\flat$ se não houver possibilidade de confusão); denotaremos por
+$u\to u_\theta^\sharp$, ou $u\to u^\sharp$, o isomorfismo inverso.
+Essa definição é a seguinte: compondo
+$v:\Psi^*(\mathcal{G})\to\mathcal{F}$ com a aplicação canônica
+$\psi^*(\mathcal{G})\to\Psi^*(\mathcal{G})$, obtém-se um homomorfismo de
+feixes de grupos $v':\psi^*(\mathcal{G})\to\mathcal{F}$, que também é um
+homomorfismo de $\psi^*(\mathcal{B})$-módulos. Deduz-se daí (\EGALink{0.3.7.1}{3.7.1}) um
+homomorfismo
+${v'}^\flat:\mathcal{G}\to\psi_*(\mathcal{F})=\Psi_*(\mathcal{F})$, que
+também é um homomorfismo de $\mathcal{B}$-Módulos, como
+\oldpage[0\textsubscript{I}]{43}
+se verifica sem dificuldade; toma-se $v_\theta^\flat={v'}^\flat$. Do mesmo modo, de
+$u:\mathcal{G}\to\Psi_*(\mathcal{F})$, que é um homomorfismo de
+$\mathcal{B}$-Módulos, deduz-se (\EGALink{0.3.7.1}{3.7.1}) um homomorfismo
+$u^\sharp:\psi^*(\mathcal{G})\to\mathcal{F}$ de
+$\psi^*(\mathcal{B})$-Módulos, de onde, por tensorização com $\mathcal{A}$, um
+homomorfismo de $\mathcal{A}$-Módulos
+$\Psi^*(\mathcal{G})\to\mathcal{F}$, que denotaremos por
+$u_\theta^\sharp$. É imediato verificar que
+$(u_\theta^\sharp)_\theta^\flat=u$ e
+$(v_\theta^\flat)_\theta^\sharp=v$, assim como o caráter funtorial em
+$\mathcal{F}$ do isomorfismo $v\to v_\theta^\flat$. O caráter
+funtorial em $\mathcal{G}$ de $u\to u_\theta^\sharp$ deduz-se então daí
+formalmente como em (\EGALink{0.3.5.4}{3.5.4}) (raciocínio que demonstraria também o
+caráter funtorial de $\Psi^*$ estabelecido diretamente em (\EGALink{0.4.3.1}{4.3.1})).
+
+Se se toma como $v$ o homomorfismo identidade de $\Psi^*(\mathcal{G})$,
+$v_\theta^\flat$ é um homomorfismo
+\[
+  \rho_{\mathcal{G}}:\mathcal{G}\longrightarrow
+  \Psi_*(\Psi^*(\mathcal{G}))~;
+  \tag{4.4.3.2}\label{0.4.4.3.2-fr}
+\]
+se se toma como $u$ o homomorfismo identidade de $\Psi_*(\mathcal{F})$,
+$u_\theta^\sharp$ é um homomorfismo
+\[
+  \sigma_{\mathcal{F}}:\Psi^*(\Psi_*(\mathcal{F}))
+  \longrightarrow\mathcal{F}~;
+  \tag{4.4.3.3}\label{0.4.4.3.3-fr}
+\]
+esses homomorfismos serão ditos \emph{canônicos}. Em geral, não são nem
+injetivos nem sobrejetivos. Têm-se fatorações canônicas análogas a
+(\EGALink{0.3.5.3.3}{3.5.3.3}) e (\EGALink{0.3.5.4.4}{3.5.4.4}).
+
+Observe-se que, se $s$ é uma seção de $\mathcal{G}$ sobre um aberto
+$V$ de $Y$, $\rho_{\mathcal{G}}(s)$ é a seção $s'\otimes1$ de
+$\Psi^*(\mathcal{G})$ sobre $\psi^{-1}(V)$, sendo $s'$ tal que
+$s'_x=s_{\psi(x)}$ para todo $x\in\psi^{-1}(V)$. Observemos também que, se
+$u:\mathcal{G}\to\psi_*(\mathcal{F})$ é um homomorfismo, ele define, para
+todo $x\in X$, um homomorfismo
+$u_x:\mathcal{G}_{\psi(x)}\to\mathcal{F}_x$ nos talos, obtido compondo
+$(u^\sharp)_x:(\Psi^*(\mathcal{G}))_x\to\mathcal{F}_x$ com o homomorfismo
+canônico $s_x\to s_x\otimes1$ de $\mathcal{G}_{\psi(x)}$ em
+$(\Psi^*(\mathcal{G}))_x
+=\mathcal{G}_{\psi(x)}\otimes_{\mathcal{B}_{\psi(x)}}\mathcal{A}_x$.
+O homomorfismo $u_x$ também se obtém por passagem ao limite indutivo a
+partir dos homomorfismos
+\[
+  \Gamma(V,\mathcal{G})\xrightarrow{u}
+  \Gamma(\psi^{-1}(V),\mathcal{F})\longrightarrow\mathcal{F}_x,
+\]
+onde $V$ percorre as vizinhanças de $\psi(x)$.
+\end{env}
+
+\begin{env}[4.4.4]
+\label{0.4.4.4-fr}
+Sejam $\mathcal{F}_1$, $\mathcal{F}_2$ $\mathcal{A}$-Módulos,
+$\mathcal{G}_1$, $\mathcal{G}_2$ $\mathcal{B}$-Módulos, $u_i$ ($i=1,2$)
+um homomorfismo de $\mathcal{G}_i$ em $\mathcal{F}_i$. Denotaremos por
+$u_1\otimes u_2$ o homomorfismo
+\[
+  u:\mathcal{G}_1\otimes_{\mathcal{B}}\mathcal{G}_2
+  \longrightarrow
+  \mathcal{F}_1\otimes_{\mathcal{A}}\mathcal{F}_2
+\]
+tal que $u^\sharp=(u_1)^\sharp\otimes(u_2)^\sharp$ (levando em conta
+(\EGALink{0.4.3.3.1}{4.3.3.1})); verifica-se que $u$ também é o composto
+\[
+  \mathcal{G}_1\otimes_{\mathcal{B}}\mathcal{G}_2
+  \longrightarrow
+  \Psi_*(\mathcal{F}_1)\otimes_{\mathcal{B}}\Psi_*(\mathcal{F}_2)
+  \longrightarrow
+  \Psi_*(\mathcal{F}_1\otimes_{\mathcal{A}}\mathcal{F}_2),
+\]
+onde a primeira seta é o produto tensorial ordinário
+$u_1\otimes_{\mathcal{B}}u_2$ e a segunda, o homomorfismo canônico
+(\EGALink{0.4.2.2.1}{4.2.2.1}).
+\end{env}
+
+\begin{env}[4.4.5]
+\label{0.4.4.5-fr}
+Seja $(\mathcal{G}_\lambda)_{\lambda\in L}$ um sistema indutivo de
+$\mathcal{B}$-Módulos, e, para todo $\lambda\in L$, seja $u_\lambda$ um
+homomorfismo $\mathcal{G}_\lambda\to\Psi_*(\mathcal{F})$, formando um sistema
+indutivo; ponhamos
+$\mathcal{G}=\varinjlim\mathcal{G}_\lambda$ e
+$u=\varinjlim u_\lambda$; então os $(u_\lambda)^\sharp$ formam um sistema
+indutivo de homomorfismos $\Psi^*(\mathcal{G}_\lambda)\to\mathcal{F}$, e o
+limite indutivo desse sistema não é outro senão $u^\sharp$.
+\end{env}
+
+\begin{env}[4.4.6]
+\label{0.4.4.6-fr}
+Sejam $\mathcal{M}$, $\mathcal{N}$ dois $\mathcal{B}$-Módulos, $V$ um aberto
+de $Y$, $U=\psi^{-1}(V)$; a aplicação $v\to\Psi^*(v)$ é um
+homomorfismo
+\[
+  \operatorname{Hom}_{\mathcal{B}|V}(\mathcal{M}|V,\mathcal{N}|V)
+  \longrightarrow
+  \operatorname{Hom}_{\mathcal{A}|U}
+  (\Psi^*(\mathcal{M})|U,\Psi^*(\mathcal{N})|U)
+\]
+\begin{sloppypar}
+para as estruturas de $\Gamma(V,\mathcal{B})$-módulo
+($\operatorname{Hom}_{\mathcal{A}|U}
+(\Psi^*(\mathcal{M})|U,\allowbreak\Psi^*(\mathcal{N})|U)$ está normalmente munido de uma
+estrutura de $\Gamma(U,\psi^*(\mathcal{B}))$-módulo, e, graças ao
+homomorfismo
+\oldpage[0\textsubscript{I}]{44}
+canônico (\EGALink{0.3.7.2}{3.7.2})
+$\Gamma(V,\mathcal{B})\to\Gamma(U,\psi^*(\mathcal{B}))$, é, portanto, também um
+$\Gamma(V,\mathcal{B})$-módulo).
+\end{sloppypar}
+Vê-se imediatamente que esses homomorfismos são
+compatíveis com as restrições e, por conseguinte, definem um homomorfismo
+canônico funtorial
+\[
+  \gamma:\mathcal{H}\!om_{\mathcal{B}}(\mathcal{M},\mathcal{N})
+  \longrightarrow
+  \Psi_*\bigl(\mathcal{H}\!om_{\mathcal{A}}
+  (\Psi^*(\mathcal{M}),\Psi^*(\mathcal{N}))\bigr)~;
+\]
+a esse homomorfismo corresponde, portanto, também o homomorfismo
+\[
+  \gamma^\sharp:
+  \Psi^*\bigl(\mathcal{H}\!om_{\mathcal{B}}(\mathcal{M},\mathcal{N})\bigr)
+  \longrightarrow
+  \mathcal{H}\!om_{\mathcal{A}}
+  (\Psi^*(\mathcal{M}),\Psi^*(\mathcal{N}))
+\]
+e esses homomorfismos canônicos são funtoriais em $\mathcal{M}$ e
+$\mathcal{N}$.
+\end{env}
+
+\begin{env}[4.4.7]
+\label{0.4.4.7-fr}
+Suponhamos que $\mathcal{F}$ (resp. $\mathcal{G}$) seja uma
+$\mathcal{A}$-Álgebra (resp. uma $\mathcal{B}$-Álgebra). Se
+$u:\mathcal{G}\to\Psi_*(\mathcal{F})$ é um homomorfismo de
+$\mathcal{B}$-Álgebras, $u^\sharp$ é um homomorfismo
+$\Psi^*(\mathcal{G})\to\mathcal{F}$ de $\mathcal{A}$-Álgebras; isso resulta
+da comutatividade do diagrama
+\[
+\begin{tikzcd}[column sep=huge,row sep=large]
+\mathcal{G}\otimes_{\mathcal{B}}\mathcal{G}
+  \arrow[r] \arrow[d]
+  & \mathcal{G} \arrow[d,"u"] \\
+\Psi_*(\mathcal{F}\otimes_{\mathcal{A}}\mathcal{F})
+  \arrow[r]
+  & \Psi_*(\mathcal{F})
+\end{tikzcd}
+\]
+e de (\EGALink{0.4.4.4}{4.4.4}). Do mesmo modo, se $v:\Psi^*(\mathcal{G})\to\mathcal{F}$ é um
+homomorfismo de $\mathcal{A}$-Álgebras,
+$v^\flat:\mathcal{G}\to\Psi_*(\mathcal{F})$ é um homomorfismo de
+$\mathcal{B}$-Álgebras.
+\end{env}
+
+\begin{env}[4.4.8]
+\label{0.4.4.8-fr}
+Sejam $(Z,\mathcal{C})$ um terceiro espaço anelado,
+$\Psi'=(\psi',\theta')$ um morfismo $(Y,\mathcal{B})\to(Z,\mathcal{C})$, e
+$\Psi'':(X,\mathcal{A})\to(Z,\mathcal{C})$ o morfismo composto
+$\Psi'\circ\Psi$. Seja $\mathcal{H}$ um $\mathcal{C}$-Módulo, $v'$ um
+homomorfismo de $\mathcal{H}$ em $\mathcal{G}$; o composto
+$v''=v\circ v'$ é, por definição, o homomorfismo de $\mathcal{H}$ em
+$\mathcal{F}$ definido por
+\[
+  \mathcal{H}\xrightarrow{v'}\Psi'_*(\mathcal{G})
+  \xrightarrow{\Psi'_*(v)}\Psi'_*(\Psi_*(\mathcal{F}))~;
+\]
+verifica-se que ${v''}^\sharp$ é o homomorfismo
+\[
+  \Psi^*({\Psi'}^*(\mathcal{H}))
+  \xrightarrow{\Psi^*({v'}^\sharp)}
+  \Psi^*(\mathcal{G})
+  \xrightarrow{v^\sharp}\mathcal{F}.
+\]
+\end{env}
+
+
+%
+
+
+%

@@ -1,0 +1,198 @@
+% EGA em português brasileiro. Preâmbulo único da edição de 29-11-2026.
+% Composição produzida por GPT-6 Astra, OpenAI, modo ChatGPT Pro.
+\RequirePackage{fix-cm}
+\documentclass[10pt,oneside,openany,a4paper]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{babel}
+\babelprovide[import=pt-BR,main]{brazilian}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathrsfs}
+\usepackage[all]{xy}
+\usepackage{tikz-cd}
+\usepackage[shortlabels]{enumitem}
+\usepackage{xparse,xstring,xcolor,xurl,graphicx,adjustbox,etoolbox}
+\usepackage{longtable,array,multicol,marginnote,needspace,pdfrender}
+\usepackage[a4paper,left=21mm,right=23mm,top=22mm,bottom=23mm,marginparwidth=17mm,marginparsep=3mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\definecolor{egalink}{RGB}{38,65,92}
+\usepackage[unicode=true,pdfencoding=auto,hypertexnames=false,hyperfootnotes=false,bookmarksnumbered=true,colorlinks=true,linkcolor=egalink,citecolor=egalink,urlcolor=egalink]{hyperref}
+\usepackage{bookmark,fancyhdr}
+\urlstyle{same}
+\renewcommand{\contentsname}{Sumário}
+\renewcommand{\bibname}{Bibliografia}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\setlength{\emergencystretch}{8em}
+\setlength{\maxbalancingoverflow}{0pt}
+\tolerance=3000\hfuzz=0pt\vfuzz=0pt
+\allowdisplaybreaks[2]\raggedbottom
+\widowpenalty=500\clubpenalty=500
+\pagestyle{fancy}\fancyhf{}
+\providecommand{\EGAPartName}{EGA}
+\providecommand{\EGACurrentPart}{EGA}
+\renewenvironment{titlepage}{\clearpage\thispagestyle{empty}}{\clearpage}
+\fancyhead[L]{\small\itshape Elementos de geometria algébrica}
+\fancyhead[R]{\small\EGAPartName}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{.2pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}}
+\makeatletter
+\renewcommand{\@pnumwidth}{2.8em}
+\renewcommand{\@tocrmarg}{4em}
+\patchcmd{\section}{\normalfont\Large\bfseries}{\normalfont\Large\bfseries\raggedright}{}{}
+\patchcmd{\subsection}{\normalfont\large\bfseries}{\normalfont\large\bfseries\raggedright}{}{}
+\newcommand{\EGAReaderReserve}{\if@nobreak\else\Needspace{3\baselineskip}\fi}
+\newcommand{\setmanualcurrentlabel}[1]{\def\@currentlabel{#1}}
+\makeatother
+\newcommand{\EGAReaderParagraphSettings}[1]{}
+\newcommand{\EGAPendingBlankMarker}{}
+\newcommand{\EGAOriginalBlankBefore}[2]{\gdef\EGAPendingBlankMarker{\textbf{#1}~|~#2\par(em branco)\par}}
+\newcommand{\oldpage}[2][]{\setcounter{footnote}{0}\marginnote{\raggedright\normalfont\scriptsize\EGAPendingBlankMarker\textbf{#1}~|~#2}\gdef\EGAPendingBlankMarker{}\ignorespaces}
+\newenvironment{env}[1][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\textbf{(#1)}\ }{\par}
+\newenvironment{definition}[1][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\itshape Definição (#1). ---\ }{\par}
+\newenvironment{proposition}[1][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\itshape Proposição (#1). ---\ }{\par}
+\newenvironment{theorem}[1][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\itshape Teorema (#1). ---\ }{\par}
+\newenvironment{corollary}[1][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\itshape Corolário (#1). ---\ }{\par}
+\newenvironment{remark}[1][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\itshape Observação (#1). ---\ }{\par}
+\newenvironment{remarks}[1][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\itshape Observações (#1). ---\ }{\par}
+\newenvironment{lemma}[1][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\itshape Lema (#1). ---\ }{\par}
+\newenvironment{scholium}[1][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\itshape Escólio (#1). ---\ }{\par}
+\newenvironment{example}[1][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\textit{Exemplo (#1). ---}\ }{\par}
+\newenvironment{examples}[1][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\textit{Exemplos (#1). ---}\ }{\par}
+\newenvironment{notation}[1][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\textit{Notações (#1). ---}\ }{\par}
+\newenvironment{namedtheorem}[2][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\itshape #2 (#1). ---\ }{\par}
+\newenvironment{namedlemma}[2][]{\par\medskip\EGAReaderReserve\setmanualcurrentlabel{#1}\noindent\itshape #2 (#1). ---\ }{\par}
+\renewcommand{\proofname}{Demonstração}
+\renewenvironment{proof}[1][\proofname]{\par\medskip\EGAReaderReserve\noindent\textit{#1. ---\ }}{\par}
+\newcommand{\sectionbreak}{\begin{center}***\end{center}}
+\newcommand{\EGAResetCounters}{\setcounter{section}{0}\setcounter{subsection}{0}\setcounter{equation}{0}\setcounter{footnote}{0}}
+\newcommand{\EGASetPart}[1]{\renewcommand{\EGAPartName}{EGA #1}\renewcommand{\EGACurrentPart}{#1}\EGAResetCounters\renewcommand{\vphi}{\varphi}\IfStrEq{#1}{IV2}{\renewcommand{\vphi}{\phi}}{}}
+\providecommand{\Frac}{\operatorname{Frac}}
+\providecommand{\og}{«\,}\providecommand{\fg}{\,»}
+\providecommand{\shHom}{\mathcal{H}\!\mathit{om}}
+\providecommand{\shExt}{\mathcal{E}\!\mathit{xt}}
+\providecommand{\shTor}{\mathcal{T}\!\mathit{or}}
+\providecommand{\shProj}{\mathcal{P}\!\mathit{roj}}
+\providecommand{\shAut}{\mathcal{A}\!\mathit{ut}}
+\providecommand{\shGr}{\mathcal{G}\!\mathit{r}}
+\providecommand{\shDer}{\mathcal{D}\!\mathit{er}}
+\providecommand{\shDiff}{\mathcal{D}\!\mathit{iff}}
+\providecommand{\shHomcont}{\mathcal{H}\!\mathit{om.\,cont}}
+\newcommand{\unsure}[1]{#1 {\color{red}(?)}}
+\newcommand{\completelyunsure}{{\color{red}(???)}}
+\newcommand{\erratum}[2][]{#2\marginpar{\scriptsize\textbf{Err}\textsubscript{#1}}}
+\newcommand{\NotaEdicao}[1]{\footnote{\textit{N. da E.}\ #1}}
+\newcommand{\NotaEdicaoTrecho}[1]{\textit{N. da E.}\ #1}
+\newenvironment{NotaEdicaoBloco}{\par\smallskip\begingroup\small\noindent\textit{N. da E.}\ }{\par\endgroup\smallskip}
+\makeatletter
+\NewCommandCopy\EGARawCite\cite
+\RenewDocumentCommand{\cite}{o m}{\@ifundefined{b@#2}{[\IfSubStr{#2}{-}{\StrBehind{#2}{-}}{#2}\IfValueT{#1}{, #1}]}{\IfNoValueTF{#1}{\EGARawCite{#2}}{\EGARawCite[#1]{#2}}}}
+\NewCommandCopy\EGARawHyperref\hyperref
+\newcommand{\EGAReferenceAlias}[2]{\expandafter\gdef\csname EGARefAlias@#1\endcsname{#2}}
+\RenewDocumentCommand{\hyperref}{o m}{\IfNoValueTF{#1}{\EGARawHyperref{#2}}{\@ifundefined{r@#1}{\@ifundefined{EGARefAlias@#1}{#2}{\hyperlink{EGA.\csname EGARefAlias@#1\endcsname}{#2}}}{\EGARawHyperref[#1]{#2}}}}
+\NewDocumentCommand{\EGAHyperref}{o m}{\IfNoValueTF{#1}{#2}{\hyperref[#1]{#2}}}
+\newcommand{\EGAUnavailableHyperref}[2]{\hyperref[#1]{#2}}
+\newcommand{\EGAMaybeRefLink}[2]{\hyperref[#1]{#2}}
+\newcommand{\EGARefText}[1]{\begingroup\StrBehind{#1}{.}[\EGARefNumber]\StrSubstitute{\EGARefNumber}{-fr}{}[\EGARefNumber]\StrSubstitute{\EGARefNumber}{-ptbr}{}[\EGARefNumber]\EGARefNumber\endgroup}
+\NewDocumentCommand{\sref}{o m o}{\hyperref[#2]{\normalfont(\IfValueT{#1}{\textbf{#1},~}\EGARefText{#2}\IfValueT{#3}{,~#3})}}
+\newcommand{\eref}[1]{\hyperref[#1]{\normalfont(\EGARefText{#1})}}
+\newif\ifEGAExplicitTarget
+\NewCommandCopy\EGAOriginalLabel\label
+\newcommand{\EGAWriteLabel}[1]{\@ifundefined{EGALabelSeen@#1}{\expandafter\gdef\csname EGALabelSeen@#1\endcsname{1}\ifEGAExplicitTarget\else\ifmmode\else\phantomsection\fi\fi\EGAOriginalLabel{#1}\Hy@raisedlink{\hyper@anchorstart{EGA.\EGACurrentPart.#1}\hyper@anchorend}\@ifundefined{EGAExtra@#1}{}{\csname EGAExtra@#1\endcsname}}{}}
+\newcommand{\EGAAddedLabel}[1]{\EGAWriteLabel{#1}}
+\AtBeginDocument{\global\let\ltx@label\label}
+\renewcommand{\label}[1]{\EGAWriteLabel{#1}\begingroup\StrSubstitute{#1}{-fr}{}[\EGABareLabel]\StrSubstitute{\EGABareLabel}{-ptbr}{}[\EGABareLabel]\expandafter\EGAWriteLabel\expandafter{\EGABareLabel}\endgroup}
+\newcommand{\EGAReaderTarget}[2]{\@ifundefined{EGASeenTarget@#1}{\expandafter\gdef\csname EGASeenTarget@#1\endcsname{1}\hypertarget{#1}{}\@bsphack\begingroup\EGAExplicitTargettrue\def\@currentHref{#1}\label{#2}\label{canon-index.#1}\endgroup\@esphack}{}}
+\newcommand{\EGAReaderExtraAnchor}[2]{\expandafter\g@addto@macro\csname EGAExtra@#1\endcsname{\hypertarget{#2}{}\EGAOriginalLabel{canon-index.#2}}}
+\NewCommandCopy\EGARawHyperlink\hyperlink
+\newcommand{\EGAReaderKnownTarget}[1]{\expandafter\gdef\csname EGAKnown@#1\endcsname{1}}
+\renewcommand{\hyperlink}[2]{\@ifundefined{EGAKnown@#1}{\@ifundefined{EGARefAlias@#1}{#2}{\hyperlink{EGA.\csname EGARefAlias@#1\endcsname}{#2}}}{\EGARawHyperlink{#1}{#2}}}
+\NewCommandCopy\EGAOriginalTextsc\textsc
+\newcommand{\EGABoldSmallCaps}[1]{{\mdseries\pdfrender{TextRenderingMode=FillStroke,LineWidth=.18pt}\EGAOriginalTextsc{#1}}}
+\RenewDocumentCommand{\textsc}{m}{\IfStrEq{\f@series}{bx}{\EGABoldSmallCaps{#1}}{\EGAOriginalTextsc{#1}}}
+\makeatother
+\newcounter{EGAphysical}
+\AddToHook{shipout/before}{\stepcounter{EGAphysical}\typeout{EGA-PDF-PAGE:\arabic{EGAphysical}}}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+% BEGIN SOURCE PREAMBLE-BASE
+% Notation of the EGA editions: the abbreviations the transcription uses for alphabets, symbols, operators and
+% arrows. Written for these editions and dedicated to the public domain under CC0 1.0.
+\makeatletter
+% a command that may or may not exist already is (re)defined in one step
+\newcommand{\ega@define}[2]{\providecommand{#1}{}\renewcommand{#1}{#2}}
+\newcommand{\ega@operator}[2]{\providecommand{#1}{}\renewcommand{#1}{\operatorname{#2}}}
+
+% alphabets: sheaves, bold letters, categories
+\ega@define{\sh}{\mathcal}
+\ega@define{\bb}{\mathbf}
+\ega@define{\cat}{\mathtt}
+\ega@define{\C}{\cat{C}}
+\ega@define{\Set}{\cat{Set}}
+\ega@define{\CHom}{\cat{Hom}}
+\ega@define{\op}{^{\cat{op}}}
+\ega@define{\GL}{\bb{GL}}
+\ega@define{\bbGamma}{\boldsymbol{\Gamma}}
+
+% letters and symbols
+\renewcommand{\leq}{\leqslant}
+\renewcommand{\geq}{\geqslant}
+\ega@define{\setmin}{-}
+\ega@define{\emp}{\varnothing}
+\ega@define{\vphi}{\varphi}
+\ega@define{\kres}{k}
+\ega@define{\rad}{\mathfrak{r}}
+\ega@define{\nilrad}{\mathfrak{N}}
+\ega@define{\HH}{\mathrm{H}}
+\ega@define{\CHH}{\check{\mathrm{H}}}
+\ega@define{\RR}{\mathrm{R}}
+\ega@define{\LL}{\mathrm{L}}
+\ega@define{\red}{\mathrm{red}}
+\providecommand{\dual}{}\renewcommand{\dual}[1]{{#1}^{\vee}}
+% the tilde of the sheaf associated with a module, written after it: M\supertilde
+\ega@define{\supertilde}{{\,\widetilde{\,}\,}}
+
+% operators
+\ega@operator{\rg}{rg}
+\ega@operator{\gr}{gr}
+\ega@operator{\Gr}{Gr}
+\ega@operator{\Hom}{Hom}
+\ega@operator{\Proj}{Proj}
+\ega@operator{\Tor}{Tor}
+\ega@operator{\Ext}{Ext}
+\ega@operator{\Supp}{Supp}
+\ega@operator{\Ker}{Ker}
+\ega@operator{\Im}{Im}
+\ega@operator{\Coker}{Coker}
+\ega@operator{\Spec}{Spec}
+\ega@operator{\Spm}{Spm}
+\ega@operator{\Spf}{Spf}
+\ega@operator{\grad}{grad}
+\ega@operator{\dimc}{dimc}
+\ega@operator{\codim}{codim}
+\ega@operator{\id}{id}
+\ega@operator{\Der}{Der}
+\ega@operator{\Diff}{Diff}
+\ega@operator{\Hyp}{Hyp}
+\ega@operator{\Tr}{Tr}
+
+% arrows: long in displays, short in text, scripts and subscripts
+\let\ega@shortmapsto\mapsto
+\renewcommand{\to}{\mathchoice{\longrightarrow}{\rightarrow}{\rightarrow}{\rightarrow}}
+\providecommand{\from}{}\renewcommand{\from}{\mathchoice{\longleftarrow}{\leftarrow}{\leftarrow}{\leftarrow}}
+\renewcommand{\mapsto}{\mathchoice{\longmapsto}{\ega@shortmapsto}{\ega@shortmapsto}{\ega@shortmapsto}}
+\ega@define{\isoto}{\simeq}
+\ega@define{\simto}{\xrightarrow{\sim}}
+
+% wide accents
+\renewcommand{\hat}[1]{\widehat{#1}}
+\renewcommand{\tilde}[1]{\widetilde{#1}}
+\makeatother
+
+\DeclareRobustCommand{\EGALink}[2]{\hyperlink{EGA.#1}{#2}}
+\DeclareRobustCommand{\EGANoteLink}[2]{\href{EGA_PTBR_COMPLETO_CURRENT.pdf\#EGA.#1}{#2}}
+\DeclareRobustCommand{\EGAForeignCite}[2]{[\EGARawHyperlink{cite.#1}{#2}]}
+\newcommand{\EGAref}[3]{\href{EGA_PTBR_COMPLETO_CURRENT.pdf\#EGA.#1.#2}{#3}}
+\pdfstringdefDisableCommands{\def\EGANoteLink#1#2{#2}\def\EGALink#1#2{#2}\def\EGAref#1#2#3{#3}}

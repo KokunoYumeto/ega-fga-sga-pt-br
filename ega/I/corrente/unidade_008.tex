@@ -1,0 +1,577 @@
+\section{Planicidade}
+\label{section:0.6-fr}
+
+\begin{env}[6.0]\EGAAddedLabel{editorial.0.6.0}
+\label{0.6.0.0-fr}
+A noção de planicidade se deve a J.-P.~Serre [16]; no que segue, omitem-se
+as demonstrações dos resultados que estão expostos na \emph{Algèbre
+commutative} de N.~Bourbaki, à qual remetemos o leitor. Supomos todos os
+anéis comutativos\footnote{Ver a exposição citada de
+N.~Bourbaki para a generalização da maior parte dos resultados ao caso não
+comutativo.}.
+
+\oldpage[0\textsubscript{I}]{55}
+
+Se $M$, $N$ são dois $A$-módulos, $M'$ (resp. $N'$) um submódulo de $M$
+(resp. $N$), denotaremos por $\operatorname{Im}(M'\otimes_A N')$ o submódulo
+de $M\otimes_A N$, imagem da aplicação canônica
+$M'\otimes_A N'\to M\otimes_A N$.
+\end{env}
+
+\subsection{Módulos planos}
+\label{subsection:0.6.1-fr}
+
+\begin{env}[6.1.1]
+\label{0.6.1.1-fr}
+Seja $M$ um $A$-módulo. As propriedades seguintes são equivalentes:
+\begin{enumerate}
+  \item[$a)$] O funtor $M\otimes_A N$ em $N$ é exato na categoria
+    dos $A$-módulos;
+  \item[$b)$] $\operatorname{Tor}_i^A(M,N)=0$ para todo $i>0$ e todo
+    $A$-módulo $N$;
+  \item[$c)$] $\operatorname{Tor}_1^A(M,N)=0$ para todo $A$-módulo $N$.
+\end{enumerate}
+
+Quando $M$ verifica essas condições, diz-se que $M$ é um
+$A$-\emph{módulo plano}. É claro que todo $A$-módulo livre é plano.
+
+Para que $M$ seja um $A$-módulo plano, basta que para todo ideal
+$\mathfrak{J}$ de $A$, de \emph{tipo finito}, a aplicação canônica
+$M\otimes_A\mathfrak{J}\to M\otimes_A A=M$ seja \emph{injetiva}.
+\end{env}
+
+\begin{env}[6.1.2]
+\EGAReaderTarget{canon-ref.0.6.1.2-fr}{0.6.1.2-fr}
+Todo limite indutivo de $A$-módulos planos é um $A$-módulo plano. Para
+que uma soma direta $\bigoplus_{\lambda\in L}M_\lambda$ de $A$-módulos seja
+um $A$-módulo plano, é necessário e suficiente que cada um dos $A$-módulos
+$M_\lambda$ seja plano. Em particular, todo $A$-módulo projetivo é plano.
+
+Seja
+\[
+  0\longrightarrow M'\longrightarrow M\longrightarrow M''\longrightarrow 0
+\]
+uma sequência exata de $A$-módulos, tal que $M''$ seja \emph{plano}. Então, para
+todo $A$-módulo $N$, a sequência
+\[
+  0\longrightarrow M'\otimes N\longrightarrow M\otimes N
+  \longrightarrow M''\otimes N\longrightarrow 0
+\]
+é exata. Além disso, para que $M$ seja plano, é necessário e suficiente então que
+$M'$ o seja (mas pode ocorrer que $M$ e $M'$ sejam planos sem que
+$M''=M/M'$ o seja).
+\end{env}
+
+\begin{env}[6.1.3]
+\label{0.6.1.3-fr}
+Sejam $M$ um $A$-módulo plano, $N$ um $A$-módulo qualquer; para dois
+submódulos $N'$, $N''$ de $N$, tem-se então
+\[
+  \operatorname{Im}(M\otimes(N'+N''))
+  =\operatorname{Im}(M\otimes N')+\operatorname{Im}(M\otimes N'')
+\]
+\[
+  \operatorname{Im}(M\otimes(N'\cap N''))
+  =\operatorname{Im}(M\otimes N')\cap\operatorname{Im}(M\otimes N'')
+\]
+(imagens tomadas em $M\otimes N$).
+\end{env}
+
+\begin{env}[6.1.4]
+\label{0.6.1.4-fr}
+Sejam $M$, $N$ dois $A$-módulos, $M'$ (resp. $N'$) um submódulo de $M$
+(resp. $N$), e suponhamos que um dos módulos $M/M'$, $N/N'$ seja plano.
+Então tem-se
+\[
+  \operatorname{Im}(M'\otimes N')
+  =\operatorname{Im}(M'\otimes N)\cap\operatorname{Im}(M\otimes N')
+\]
+(imagens em $M\otimes N$). Em particular, se $\mathfrak{J}$ é um ideal
+de $A$ e se $M/M'$ é plano, tem-se
+$\mathfrak{J}M'=M'\cap\mathfrak{J}M$.
+\end{env}
+
+%
+
+
+%
+\subsection{Mudança de anéis}
+\label{subsection:0.6.2-fr}
+
+Quando um grupo aditivo $M$ é munido de várias estruturas de módulo em
+relação a anéis $A$, $B$, \ldots, em vez de dizer que $M$ é plano
+como $A$-módulo, $B$-módulo, \ldots, diremos às vezes também que $M$
+é $A$-\emph{plano}, $B$-\emph{plano}, \ldots
+
+\begin{env}[6.2.1]
+\label{0.6.2.1-fr}
+Sejam $A$ e $B$ dois anéis, $M$ um $A$-módulo, $N$ um
+$(A,B)$-bimódulo. Se $M$ é plano e se $N$ é $B$-plano, então
+$M\otimes_A N$ é $B$-plano. Em particular, se $M$ e $N$ são dois
+$A$-módulos planos, $M\otimes_A N$ é um $A$-módulo plano. Se $B$ é uma
+$A$-álgebra e se $M$ é
+\oldpage[0\textsubscript{I}]{56}
+um $A$-módulo plano, o $B$-módulo $M_{(B)}=M\otimes_A B$ é plano. Finalmente, se
+$B$ é uma $A$-álgebra que é plana como $A$-módulo, e se $N$ é
+um $B$-módulo plano, então $N$ é também $A$-plano.
+\end{env}
+
+\begin{env}[6.2.2]
+\label{0.6.2.2-fr}
+Sejam $A$ um anel, $B$ uma $A$-álgebra plana como $A$-módulo.
+Sejam $M$, $N$ dois $A$-módulos, tais que $M$ admita uma apresentação
+finita; então o homomorfismo canônico
+\[
+  \operatorname{Hom}_A(M,N)\otimes_A B
+  \longrightarrow
+  \operatorname{Hom}_B(M\otimes_A B,N\otimes_A B)
+  \tag{6.2.2.1}\EGAAddedLabel{editorial.0.6.2.2.1}
+\]
+(que transforma $u\otimes b$ no homomorfismo
+$m\otimes b'\to u(m)\otimes b'b$) é um isomorfismo.
+\end{env}
+
+\begin{env}[6.2.3]
+\label{0.6.2.3-fr}
+Seja $(A_\lambda,\varphi_{\mu\lambda})$ um sistema indutivo filtrante
+de anéis; seja $A=\varinjlim A_\lambda$. Seja, por outro lado, para cada
+$\lambda$, $M_\lambda$ um $A_\lambda$-módulo e para $\lambda\leq\mu$ seja
+$\theta_{\mu\lambda}:M_\lambda\to M_\mu$ um
+$\varphi_{\mu\lambda}$-homomorfismo, tal que
+$(M_\lambda,\theta_{\mu\lambda})$ seja um sistema indutivo;
+$M=\varinjlim M_\lambda$ é então um $A$-módulo. Assim, se para todo
+$\lambda$, $M_\lambda$ é um $A_\lambda$-módulo \emph{plano}, então $M$ é
+um $A$-módulo \emph{plano}. De fato, seja $\mathfrak{J}$ um ideal \emph{de
+tipo finito} de $A$; pela definição de limite indutivo, existem um
+índice $\lambda$ e um ideal $\mathfrak{J}_\lambda$ de $A_\lambda$ tais que
+$\mathfrak{J}=\mathfrak{J}_\lambda A$. Se se põe
+$\mathfrak{J}'_\mu=\mathfrak{J}_\lambda A_\mu$ para $\mu\geq\lambda$, tem-se
+também $\mathfrak{J}=\varinjlim\mathfrak{J}'_\mu$ (onde $\mu$ percorre os
+índices $\geq\lambda$), de onde (sendo o funtor $\varinjlim$ exato e
+comutando com o produto tensorial)
+\[
+  M\otimes_A\mathfrak{J}
+  =\varinjlim(M_\mu\otimes_{A_\mu}\mathfrak{J}'_\mu)
+  =\varinjlim\mathfrak{J}'_\mu M_\mu
+  =\mathfrak{J}M.
+\]
+\end{env}
+
+%
+
+
+%
+\subsection{Localização da planicidade}
+\label{subsection:0.6.3-fr}
+
+\begin{env}[6.3.1]
+\label{0.6.3.1-fr}
+Se $A$ é um anel, $S$ uma parte multiplicativa de $A$, $S^{-1}A$ é
+um $A$-\emph{módulo plano}. De fato, para todo $A$-módulo $N$,
+$N\otimes_A S^{-1}A$ se identifica a $S^{-1}N$ (\EGALink{0.1.2.5}{1.2.5}) e sabe-se (\EGALink{0.1.3.2}{1.3.2})
+que $S^{-1}N$ é um funtor exato em $N$.
+
+Se agora $M$ é um $A$-módulo plano,
+$S^{-1}M=M\otimes_A S^{-1}A$ é um $S^{-1}A$-módulo plano (\EGALink{0.6.2.1}{6.2.1}), portanto
+é também $A$-plano em virtude do que precede e de (\EGALink{0.6.2.1}{6.2.1}). Em particular,
+se $P$ é um $S^{-1}A$-módulo, pode-se considerá-lo como um $A$-módulo
+isomorfo a $S^{-1}P$; para que $P$ seja $A$-plano, é necessário e suficiente
+que seja $S^{-1}A$-plano.
+\end{env}
+
+\begin{env}[6.3.2]
+\label{0.6.3.2-fr}
+Sejam $A$ um anel, $B$ uma $A$-álgebra, $T$ uma parte multiplicativa de
+$B$. Se $P$ é um $B$-módulo que é $A$-\emph{plano}, $T^{-1}P$ é $A$-\emph{plano}. De
+fato, para todo $A$-módulo $N$, tem-se
+\[
+  (T^{-1}P)\otimes_A N
+  =(T^{-1}B\otimes_B P)\otimes_A N
+  =T^{-1}B\otimes_B(P\otimes_A N)
+  =T^{-1}(P\otimes_A N)~;
+\]
+ora, $T^{-1}(P\otimes_A N)$ é um funtor exato em $N$, sendo composto dos
+dois funtores exatos $P\otimes_A N$ (em $N$) e $T^{-1}Q$ (em $Q$). Se $S$
+é uma parte multiplicativa de $A$ cuja imagem em $B$ está
+\emph{contida em $T$}, $T^{-1}P$ é igual a $S^{-1}(T^{-1}P)$, portanto é
+também $S^{-1}A$-plano em virtude de (\EGALink{0.6.3.1}{6.3.1}).
+\end{env}
+
+\begin{env}[6.3.3]
+\label{0.6.3.3-fr}
+Sejam $\varphi:A\to B$ um homomorfismo de anéis, $M$ um $B$-módulo. As
+propriedades seguintes são equivalentes:
+\begin{enumerate}
+  \item[$a)$] $M$ é um $A$-módulo plano.
+  \item[$b)$] Para todo ideal maximal $\mathfrak{n}$ de $B$,
+    $M_\mathfrak{n}$ é um $A$-módulo plano.
+  \item[$c)$] Para todo ideal maximal $\mathfrak{n}$ de $B$, pondo
+    $\mathfrak{m}=\varphi^{-1}(\mathfrak{n})$, $M_\mathfrak{n}$ é um
+    $A_\mathfrak{m}$-módulo plano.
+\end{enumerate}
+
+De fato, como $M_\mathfrak{n}=(M_\mathfrak{n})_\mathfrak{m}$,
+a equivalência de $b)$ e $c)$ resulta de (\EGALink{0.6.3.1}{6.3.1}), e o fato de que $a)$
+implica $b)$ é um caso particular de (\EGALink{0.6.3.2}{6.3.2}). Resta ver que $b)$
+implica $a)$,
+\oldpage[0\textsubscript{I}]{57}
+isto é, que, para todo homomorfismo injetivo $u:N'\to N$ de
+$A$-módulos, o homomorfismo
+$v=1\otimes u:M\otimes_A N'\to M\otimes_A N$ é injetivo. Ora, $v$ é também
+um homomorfismo de $B$-módulos, e sabe-se que para que seja injetivo,
+basta que para todo ideal maximal $\mathfrak{n}$ de $B$,
+\[
+  v_\mathfrak{n}:(M\otimes_A N')_\mathfrak{n}
+  \longrightarrow(M\otimes_A N)_\mathfrak{n}
+\]
+seja injetivo. Mas como
+\[
+  (M\otimes_A N)_\mathfrak{n}
+  =B_\mathfrak{n}\otimes_B(M\otimes_A N)
+  =M_\mathfrak{n}\otimes_A N,
+\]
+$v_\mathfrak{n}$ é precisamente o homomorfismo
+\[
+  1\otimes u:M_\mathfrak{n}\otimes_A N'
+  \longrightarrow M_\mathfrak{n}\otimes_A N,
+\]
+que é injetivo pois $M_\mathfrak{n}$ é $A$-plano.
+
+Em particular (fazendo $B=A$), para que um $A$-módulo $M$ seja plano, é
+necessário e suficiente que $M_\mathfrak{m}$ seja $A_\mathfrak{m}$-plano para todo
+ideal maximal $\mathfrak{m}$ de $A$.
+\end{env}
+
+\begin{env}[6.3.4]
+\label{0.6.3.4-fr}
+Seja $M$ um $A$-módulo; se $M$ é plano, e se $f\in A$ não é divisor
+de $0$ em $A$, $f$ não anula nenhum elemento $\neq0$ de $M$, pois
+o homomorfismo $m\to f.m$ se escreve $1\otimes u$, onde $u$ é a
+multiplicação $a\to f.a$ em $A$ e $M$ é identificado a
+$M\otimes_A A$; se $u$ é injetiva, o mesmo vale, portanto, para
+$1\otimes u$ pois $M$ é plano. Em particular, se $A$ é
+\emph{íntegro}, $M$ é \emph{livre de torção}.
+
+Inversamente, suponhamos $A$ íntegro, $M$ livre de torção, e suponhamos que para
+todo ideal maximal $\mathfrak{m}$ de $A$, $A_\mathfrak{m}$ seja um
+\emph{anel de valoração discreta}; então $M$ é $A$-\emph{plano}. Basta, de
+fato (\EGALink{0.6.3.3}{6.3.3}), provar que $M_\mathfrak{m}$ é $A_\mathfrak{m}$-plano, e
+pode-se, portanto, supor que $A$ já é um anel de valoração discreta. Mas
+como $M$ é limite indutivo de seus submódulos de tipo finito, e como estes
+são livres de torção, pode-se além disso limitar-se ao caso em que $M$ é de
+tipo finito (\EGALink{0.6.1.2}{6.1.2}). A proposição resulta, nesse caso, de que $M$ é um
+$A$-módulo livre.
+
+Em particular, se $A$ é um anel \emph{íntegro},
+$\varphi:A\to B$ um homomorfismo de anéis que faz de $B$ um $A$-módulo
+\emph{plano} e $\neq\{0\}$, $\varphi$ é necessariamente \emph{injetivo}.
+Inversamente, se $B$ é íntegro, $A$ um subanel de $B$ e se para todo
+ideal maximal $\mathfrak{m}$ de $A$, $A_\mathfrak{m}$ é um anel de
+valoração discreta, $B$ é $A$-\emph{plano}.
+\end{env}
+
+%
+
+
+%
+\subsection{Módulos fielmente planos}
+\label{subsection:0.6.4-fr}
+
+\begin{env}[6.4.1]
+\label{0.6.4.1-fr}
+Para um $A$-módulo $M$, as quatro propriedades seguintes são equivalentes:
+\begin{enumerate}
+  \item[$a)$] Para que uma sequência $N'\to N\to N''$ de $A$-módulos seja exata,
+    é necessário e suficiente que a sequência
+    $M\otimes N'\to M\otimes N\to M\otimes N''$ seja exata;
+  \item[$b)$] $M$ é plano e para todo $A$-módulo $N$, a relação
+    $M\otimes N=0$ implica $N=0$;
+  \item[$c)$] $M$ é plano e para todo homomorfismo $v:N\to N'$ de
+    $A$-módulos, a relação $1_M\otimes v=0$ implica $v=0$, sendo $1_M$
+    o automorfismo identidade de $M$;
+  \item[$d)$] $M$ é plano e para todo ideal maximal $\mathfrak{m}$ de
+    $A$, $\mathfrak{m}M\neq M$.
+\end{enumerate}
+
+Quando $M$ verifica essas condições, diz-se que $M$ é um $A$-módulo
+\emph{fielmente plano}; $M$ é então necessariamente um módulo
+\emph{fiel}. Além disso, se $u:N\to N'$ é um homomorfismo de $A$-módulos,
+para que $u$ seja injetivo (resp. sobrejetivo, bijetivo), é necessário e suficiente
+que $1\otimes u:M\otimes N\to M\otimes N'$ o seja.
+\end{env}
+
+\oldpage[0\textsubscript{I}]{58}
+
+\begin{env}[6.4.2]
+\label{0.6.4.2-fr}
+Um módulo livre $\neq\{0\}$ é fielmente plano; o mesmo vale para a
+soma direta de um módulo plano e de um módulo fielmente plano. Se $S$ é
+uma parte multiplicativa de $A$, $S^{-1}A$ só é um $A$-módulo fielmente
+plano se $S$ é formada de elementos invertíveis (portanto $S^{-1}A=A$).
+\end{env}
+
+\begin{env}[6.4.3]
+\label{0.6.4.3-fr}
+Seja
+\[
+  0\longrightarrow M'\longrightarrow M\longrightarrow M''\longrightarrow 0
+\]
+uma sequência exata de $A$-módulos; se $M'$ e $M''$ são planos, e se um
+deles é fielmente plano, então $M$ é fielmente plano.
+\end{env}
+
+\begin{env}[6.4.4]
+\label{0.6.4.4-fr}
+Sejam $A$ e $B$ dois anéis, $M$ um $A$-módulo, $N$ um
+$(A,B)$-bimódulo. Se $M$ é fielmente plano e se $N$ é um $B$-módulo
+fielmente plano, então $M\otimes_A N$ é um $B$-módulo fielmente plano. Em
+particular, se $M$ e $N$ são dois $A$-módulos fielmente planos, o mesmo
+vale para $M\otimes_A N$. Se $B$ é uma $A$-álgebra e se $M$ é um
+$A$-módulo fielmente plano, o $B$-módulo $M_{(B)}$ é fielmente plano.
+\end{env}
+
+\begin{env}[6.4.5]
+\label{0.6.4.5-fr}
+Se $M$ é um $A$-módulo fielmente plano e se $S$ é uma parte
+multiplicativa de $A$, $S^{-1}M$ é um $S^{-1}A$-módulo fielmente plano,
+pois $S^{-1}M=M\otimes_A(S^{-1}A)$ (\EGALink{0.6.4.4}{6.4.4}). Inversamente, se para todo
+ideal maximal $\mathfrak{m}$ de $A$, $M_\mathfrak{m}$ é um
+$A_\mathfrak{m}$-módulo fielmente plano, $M$ é um $A$-módulo fielmente
+plano, pois $M$ é $A$-plano (\EGALink{0.6.3.3}{6.3.3}), e tem-se
+\[
+  M_\mathfrak{m}/\mathfrak{m}M_\mathfrak{m}
+  =(M\otimes_A A_\mathfrak{m})
+  \otimes_{A_\mathfrak{m}}
+  (A_\mathfrak{m}/\mathfrak{m}A_\mathfrak{m})
+  =M\otimes_A(A/\mathfrak{m})
+  =M/\mathfrak{m}M
+\]
+portanto a hipótese implica que $M/\mathfrak{m}M\neq0$ para todo ideal
+maximal $\mathfrak{m}$ de $A$, o que prova nossa afirmação (\EGALink{0.6.4.1}{6.4.1}).
+\end{env}
+
+%
+
+
+%
+\subsection{Restrição dos escalares}
+\label{subsection:0.6.5-fr}
+
+\begin{env}[6.5.1]
+\label{0.6.5.1-fr}
+Sejam $A$ um anel, $\varphi:A\to B$ um homomorfismo de anéis que faz
+de $B$ uma $A$-álgebra. Suponhamos que exista um $B$-módulo $N$ que seja um
+$A$-módulo \emph{fielmente plano}. Então, para todo $A$-módulo $M$,
+o homomorfismo $x\to 1\otimes x$ de $M$ em
+$B\otimes_A M=M_{(B)}$ é \emph{injetivo}. Em particular, $\varphi$ é
+injetivo; para todo ideal $\mathfrak{a}$ de $A$, tem-se
+$\varphi^{-1}(\mathfrak{a}B)=\mathfrak{a}$; para todo ideal maximal (resp.
+primo) $\mathfrak{m}$ de $A$, existe um ideal maximal (resp. primo)
+$\mathfrak{n}$ de $B$ tal que $\varphi^{-1}(\mathfrak{n})=\mathfrak{m}$.
+\end{env}
+
+\begin{env}[6.5.2]
+\label{0.6.5.2-fr}
+Quando a condição de (\EGALink{0.6.5.1}{6.5.1}) é satisfeita, identifica-se $A$ a um
+subanel de $B$ por $\varphi$ e, mais geralmente, para todo $A$-módulo
+$M$, identifica-se $M$ a um sub-$A$-módulo de $M_{(B)}$. Note-se que se
+$B$ é então \emph{noetheriano}, o mesmo vale para $A$, pois a aplicação
+$\mathfrak{a}\to\mathfrak{a}B$ é uma injeção crescente do
+conjunto dos ideais de $A$ no conjunto dos ideais de $B$;
+a existência de uma sequência infinita estritamente crescente de ideais de $A$
+implicaria, portanto, a existência de uma sequência análoga de ideais de $B$.
+\end{env}
+
+%
+
+
+%
+\subsection{Anéis fielmente planos}
+\label{subsection:0.6.6-fr}
+
+\begin{env}[6.6.1]
+\label{0.6.6.1-fr}
+Seja $\varphi:A\to B$ um homomorfismo de anéis que faz de $B$ uma
+$A$-álgebra. As cinco propriedades seguintes são equivalentes:
+\begin{enumerate}
+  \item[$a)$] $B$ é um $A$-módulo fielmente plano (em outras palavras,
+    $M_{(B)}$ é um funtor \emph{exato} e \emph{fiel} em $M$).
+  \item[$b)$] O homomorfismo $\varphi$ é injetivo e o $A$-módulo
+    $B/\varphi(A)$ é plano.
+
+\oldpage[0\textsubscript{I}]{59}
+
+  \item[$c)$] O $A$-módulo $B$ é plano (em outras palavras, o funtor
+    $M_{(B)}$ é \emph{exato}), e para todo $A$-módulo $M$, o homomorfismo
+    $x\to1\otimes x$ de $M$ em $M_{(B)}$ é injetivo.
+  \item[$d)$] O $A$-módulo $B$ é plano e para todo ideal $\mathfrak a$ de
+    $A$, tem-se $\varphi^{-1}(\mathfrak aB)=\mathfrak a$.
+  \item[$e)$] O $A$-módulo $B$ é plano e para todo ideal maximal
+    $\mathfrak m$ de $A$, existe um ideal maximal $\mathfrak n$ de $B$ tal
+    que $\varphi^{-1}(\mathfrak n)=\mathfrak m$.
+\end{enumerate}
+
+Quando essas condições se verificam, identifica-se $A$ a um subanel de $B$.
+\end{env}
+
+\begin{env}[6.6.2]
+\label{0.6.6.2-fr}
+Sejam $A$ um anel \emph{local}, $\mathfrak m$ seu ideal maximal, $B$ uma
+$A$-álgebra tal que $\mathfrak mB\neq B$ (o que ocorre, por exemplo, quando
+$B$ é um anel local e $A\to B$ um homomorfismo \emph{local}). Se $B$ é um
+$A$-módulo \emph{plano}, $B$ é um $A$-módulo \emph{fielmente plano}. De fato, como
+$\mathfrak mB\neq B$, há um ideal maximal $\mathfrak n$ de $B$ que contém
+$\mathfrak mB$; como $\varphi^{-1}(\mathfrak n)\cap A$ contém
+$\mathfrak m$ e não contém $1$, tem-se
+$\varphi^{-1}(\mathfrak n)=\mathfrak m$ e o critério $e)$ de (\EGALink{0.6.6.1}{6.6.1})
+se aplica. Sob as condições indicadas, vê-se, portanto, que se $B$ é
+noetheriano, o mesmo vale para $A$ (\EGALink{0.6.5.2}{6.5.2}).
+
+\NotaEdicao{A lista~1 substitui a justificativa por uma aplicação de (\EGALink{0.6.4.1}{6.4.1},d). Para o anel local $A$, a condição $\mathfrak mB\ne B$ significa $B/\mathfrak mB\ne0$; junto à planura de $B$, é precisamente o critério de planura fiel. O corpo fornecido conserva a demonstração anterior por um ideal maximal de $B$. \EGALink{errata:L1:10}{Ver a entrada da lista.}}
+\end{env}
+
+\begin{env}[6.6.3]
+\label{0.6.6.3-fr}
+Seja $B$ uma $A$-álgebra que é um $A$-módulo fielmente plano. Para todo
+$A$-módulo $M$ e todo sub-$A$-módulo $M'$ de $M$, tem-se (identificando $M$
+a um sub-$A$-módulo de $M_{(B)}$) $M'=M\cap M'_{(B)}$. Para que $M$ seja um
+$A$-módulo plano (resp. fielmente plano), é necessário e suficiente que $M_{(B)}$
+seja um $B$-módulo plano (resp. fielmente plano).
+\end{env}
+
+\begin{env}[6.6.4]
+\label{0.6.6.4-fr}
+Sejam $B$ uma $A$-álgebra, $N$ um $B$-módulo fielmente plano. Para que $B$
+seja um $A$-módulo plano (resp. fielmente plano), é necessário e suficiente que $N$
+o seja.
+
+Em particular, seja $C$ uma $B$-álgebra; se o anel $C$ é fielmente
+plano sobre $B$ e $B$ fielmente plano sobre $A$, então $C$ é fielmente plano
+sobre $A$; se $C$ é fielmente plano sobre $B$ e sobre $A$, então $B$ é
+fielmente plano sobre $A$.
+\end{env}
+
+%
+
+
+%
+\subsection{Morfismos planos de espaços anelados}
+\label{subsection:0.6.7-fr}
+
+\begin{env}[6.7.1]
+\label{0.6.7.1-fr}
+Seja $f:X\to Y$ um morfismo de espaços anelados, e seja $\mathcal F$ um
+$\mathcal O_X$-Módulo. Diz-se que $\mathcal F$ é \emph{$f$-plano} (ou $Y$-\emph{plano}
+quando não há risco de confusão quanto a $f$) \emph{em um ponto} $x\in X$ se
+$\mathcal F_x$ é um $\mathcal O_{f(x)}$-módulo plano; diz-se que
+$\mathcal F$ é \emph{$f$-plano acima de} $y\in Y$ se $\mathcal F$ é $f$-plano
+em todos os pontos $x\in f^{-1}(y)$; diz-se que $\mathcal F$ é \emph{$f$-plano}
+se $\mathcal F$ é $f$-plano em todos os pontos de $X$. Diz-se que o
+morfismo $f$ é \emph{plano em} $x\in X$ (resp. \emph{plano acima de} $y\in Y$, resp.
+\emph{plano}) se $\mathcal O_X$ é $f$-plano em $x$ (resp. $f$-plano acima de $y$,
+resp. $f$-plano).
+
+\NotaEdicao{A lista~1 acrescenta a terminologia: se $f:X\to Y$ é plano, diz-se também que $X$ é \emph{plano sobre $Y$}, ou \emph{$Y$-plano}. \EGALink{errata:L1:11}{Ver a entrada da lista.}}
+\end{env}
+
+\begin{env}[6.7.2]
+\label{0.6.7.2-fr}
+Com as notações de (\EGALink{0.6.7.1}{6.7.1}), se $\mathcal F$ é $f$-plano em $x$, para toda
+vizinhança aberta $U$ de $y=f(x)$, o funtor
+$(f^*(\mathcal G)\otimes_{\mathcal O_X}\mathcal F)_x$ em $\mathcal G$ é
+\emph{exato} na categoria dos $(\mathcal O_Y|U)$-Módulos; de fato, esse
+talo se identifica canonicamente a
+$\mathcal G_y\otimes_{\mathcal O_y}\mathcal F_x$, e nossa afirmação resulta
+da definição. Em particular, se $f$ é um morfismo \emph{plano}, o funtor
+$f^*$ é \emph{exato} na categoria dos $\mathcal O_Y$-Módulos.
+\end{env}
+
+\begin{env}[6.7.3]
+\label{0.6.7.3-fr}
+Inversamente, suponhamos o feixe de anéis $\mathcal O_Y$ \emph{coerente}, e
+suponhamos que para \emph{toda} vizinhança aberta $U$ de $y$, o funtor
+$(f^*(\mathcal G)\otimes_{\mathcal O_X}\mathcal F)_x$ seja exato em
+$\mathcal G$ na categoria dos $(\mathcal O_Y|U)$-Módulos \emph{coerentes}.
+Então $\mathcal F$ é \emph{$f$-plano em $x$}. De fato, basta provar que
+para todo ideal de tipo finito $\mathfrak J$ de $\mathcal O_y$,
+o homomorfismo canônico
+$\mathfrak J\otimes_{\mathcal O_y}\mathcal F_x\to\mathcal F_x$ é injetivo
+(\EGALink{0.6.1.1}{6.1.1}). Ora, sabe-se (\EGALink{0.5.3.8}{5.3.8}) que existe então uma vizinhança
+
+\oldpage[0\textsubscript{I}]{60}
+
+aberta $U$ de $y$ e um feixe coerente de ideais $\mathcal J$ de
+$\mathcal O_Y|U$ tal que $\mathcal J_y=\mathfrak J$, de onde a conclusão.
+\end{env}
+
+\begin{env}[6.7.4]
+\label{0.6.7.4-fr}
+Os resultados de (\EGALink{0.6.1}{6.1}) sobre os módulos planos se transcrevem imediatamente em
+proposições sobre os feixes $f$-planos em um ponto:
+
+Se $0\to\mathcal F'\to\mathcal F\to\mathcal F''\to0$ é uma sequência exata
+de $\mathcal O_X$-Módulos e se $\mathcal F''$ é $f$-plano no ponto
+$x\in X$, então, para toda vizinhança aberta $U$ de $y=f(x)$ e todo
+$(\mathcal O_Y|U)$-Módulo $\mathcal G$, a sequência
+\[
+  0\longrightarrow
+  (f^*(\mathcal G)\otimes_{\mathcal O_X}\mathcal F')_x
+  \longrightarrow
+  (f^*(\mathcal G)\otimes_{\mathcal O_X}\mathcal F)_x
+  \longrightarrow
+  (f^*(\mathcal G)\otimes_{\mathcal O_X}\mathcal F'')_x
+  \longrightarrow0
+\]
+é exata. Para que $\mathcal F$ seja $f$-plano em $x$, é necessário e suficiente
+então que $\mathcal F'$ o seja. Têm-se enunciados análogos para as noções
+correspondentes de $\mathcal O_X$-Módulo $f$-plano acima de $y\in Y$, ou
+de $\mathcal O_X$-Módulo $f$-plano.
+\end{env}
+
+\begin{env}[6.7.5]
+\label{0.6.7.5-fr}
+Sejam $f:X\to Y$, $g:Y\to Z$ dois morfismos de espaços anelados; sejam
+$x\in X$, $y=f(x)$, $\mathcal F$ um $\mathcal O_X$-Módulo. Se $\mathcal F$
+é $f$-plano no ponto $x$ e se o morfismo $g$ é plano no ponto $y$, então
+$\mathcal F$ é $(g\circ f)$-plano em $x$ (\EGALink{0.6.2.1}{6.2.1}). Em particular, se $f$ e
+$g$ são morfismos planos, $g\circ f$ é plano.
+\end{env}
+
+\begin{env}[6.7.6]
+\label{0.6.7.6-fr}
+Sejam $X$, $Y$ dois espaços anelados, $f:X\to Y$ um morfismo \emph{plano}. Então
+o homomorfismo canônico de bifuntores (\EGALink{0.4.4.6}{4.4.6})
+\[
+  f^*(\mathcal{H}om_{\mathcal O_Y}(\mathcal F,\mathcal G))
+  \longrightarrow
+  \mathcal{H}om_{\mathcal O_X}(f^*(\mathcal F),f^*(\mathcal G))
+  \tag{6.7.6.1}
+  \label{0.6.7.6.1-fr}
+\]
+é um \emph{isomorfismo} quando $\mathcal F$ admite uma \emph{apresentação finita}
+(\EGALink{0.5.2.5}{5.2.5}).
+
+De fato, sendo a questão local, pode-se supor que exista uma sequência
+exata $\mathcal O_Y^m\to\mathcal O_Y^n\to\mathcal F\to0$. Ora, os dois
+membros de (\EGALink{0.6.7.6.1}{6.7.6.1}) são funtores exatos à esquerda em $\mathcal F$ em
+virtude da hipótese sobre $f$; fica-se então reduzido a demonstrar a proposição
+quando $\mathcal F=\mathcal O_Y$, caso em que ela é trivial.
+\end{env}
+
+\begin{env}[6.7.8]
+\label{0.6.7.8-fr}
+Diz-se que um morfismo $f:X\to Y$ de espaços anelados é \emph{fielmente plano} se
+$f$ é \emph{sobrejetivo} e se, para todo $x\in X$, $\mathcal O_x$ é um
+$\mathcal O_{f(x)}$-módulo \emph{fielmente plano}. Quando $X$ e $Y$ são
+espaços anelados em anéis locais (\EGALink{0.5.5.1}{5.5.1}), equivale a dizer que o
+morfismo $f$ é \emph{sobrejetivo} e \emph{plano} (\EGALink{0.6.6.2}{6.6.2}). Quando $f$ é fielmente plano,
+$f^*$ é um funtor \emph{exato} e \emph{fiel} na categoria dos
+$\mathcal O_Y$-Módulos (\EGALink{0.6.6.1}{6.6.1}, $a)$) e para que um $\mathcal O_Y$-Módulo
+$\mathcal G$ seja $Y$-plano, é necessário e suficiente que $f^*(\mathcal G)$ o
+seja (\EGALink{0.6.6.3}{6.6.3}).
+\end{env}
+
+%
+
+
+%

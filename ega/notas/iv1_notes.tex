@@ -1,0 +1,134 @@
+\subsection{Regularidade e homotetias: \EGANoteLink{0.15.1.8}{15.1.8}}
+\label{note:iv1-1}
+A regularidade de um elemento sobre um módulo significa que a homotetia
+correspondente é injetiva. Uma extensão polinomial é, como módulo
+sobre o anel de base, uma soma direta de cópias do módulo inicial; ela
+conserva, portanto, essa injetividade. A sobrejetividade não é exigida.
+Por exemplo, para $A=k[x,y]$, $M=A$, com a filtração $M_0=M$ e
+$M_i=0$ para $i\geq1$, a sequência $(x,y)$ é regular. Sobre
+$M/xM=k[y]$, a multiplicação por $y$ é injetiva, mas $1$ não está
+em sua imagem. É, portanto, a injetividade que intervém no
+argumento sobre $\operatorname{gr}_\bullet(M)\otimes_A(A/\mathfrak J'')$.
+
+\subsection{Dimensão de um quociente: \EGANoteLink{0.16.3.4}{16.3.4}}
+\label{note:iv1-2}
+Nas hipóteses de \EGANoteLink{0.16.3.4}{16.3.4}, seja $N=M/xM$. O número de elementos
+escolhidos no radical é o mínimo $s(N)$ para o qual o quociente
+de $N$ tem comprimento finito. A igualdade de \EGANoteLink{0.16.2.3}{16.2.3} dá
+$n=s(N)=\dim(N)$. Se os elementos escolhidos são $x_1,\ldots,x_n$,
+o quociente
+\[
+ M/(xM+x_1M+\cdots+x_nM)
+\]
+tem comprimento finito. Assim, $s(M)\leq n+1$ e
+$\dim(M)\leq\dim(N)+1$. Uma escolha de $n$ não mínima não bastaria,
+por si só, para dar a última desigualdade.
+
+\subsection{Cocadeias de Hochschild: \EGANoteLink{0.18.4.4}{18.4.4}}
+\label{note:iv1-3}
+A estrutura de $B$-módulo sobre $B\otimes_A B$ incide sobre o primeiro
+fator. Se $h':B\otimes_A B\to L$ é $B$-linear, a aplicação
+$g(y)=h'(1\otimes y)$ é $A$-linear. Reciprocamente, toda
+aplicação $A$-linear $g:B\to L$ define tal $h'$ por
+$h'(x\otimes y)=xg(y)$: a relação tensorial é respeitada porque
+$g(ay)=ag(y)$ para $a\in A$.
+Não decorre daí que $g$ seja $B$-linear. Para
+$A=\mathbf Q$, $B=L=\mathbf Q[t]$, a aplicação $g=d/dt$ fornece
+um exemplo: $g(1)=0$ e $g(t)=1$.
+A fórmula do cobordo é, portanto, de fato
+\[
+ h'(d_2(1\otimes x\otimes y))=xg(y)-g(xy)+yg(x)
+\]
+com $g$ simplesmente $A$-linear.
+
+\subsection{Ideais abertos dos dois anéis: \EGANoteLink{0.18.5.1}{18.5.1}}
+\label{note:iv1-4}
+Para o homomorfismo contínuo $\rho:A\to B$, os quocientes considerados
+são $A/\mathfrak J$ e $B/\mathfrak R$, com
+$\mathfrak J\subset A$, $\mathfrak R\subset B$ e
+$\rho(\mathfrak J)\subset\mathfrak R$.
+Os refinamentos satisfazem, por conseguinte,
+$\mathfrak J'\subset\mathfrak J\subset A$ e
+$\mathfrak R'\subset\mathfrak R\subset B$.
+Na ordem $(\mathfrak R',\mathfrak J')$, os anéis ambientes são
+respectivamente $B$ e $A$. Essas inclusões dão os homomorfismos
+entre quocientes necessários ao sistema indutivo de \EGANoteLink{0.18.5.1.1}{18.5.1.1}.
+
+\subsection{Redução e levantamento de uma base: \EGANoteLink{0.19.1.10}{19.1.10}}
+\label{note:iv1-5}
+A redução de um homomorfismo $u:M\to N$ módulo o ideal maximal
+$\mathfrak J_0$ tem por contradomínio $N/\mathfrak J_0N$.
+Na parte local da prova, pôr
+$r=\dim_{A/\mathfrak J}(M/\mathfrak JM)$ permite escolher
+$L=A^r$. As imagens inversas de uma base de $M/\mathfrak JM$
+definem $f:L\to M$, cuja redução é um isomorfismo.
+O módulo $L$ é assim livre de tipo finito. Esse caráter livre é utilizado
+no argumento do determinante aplicado à redução de $u\circ f$;
+a mera finitude de $L$ não justificaria essa etapa.
+
+\subsection{Denominadores de um inverso local: \EGANoteLink{0.19.1.12}{19.1.12}}
+\label{note:iv1-6}
+Após a redução da prova ao caso em que $N$ é livre de tipo finito,
+um homomorfismo
+$w_{\mathfrak p}:N_{\mathfrak p}\to M_{\mathfrak p}$ se escreve
+\[
+ w_{\mathfrak p}=w\otimes(1/f)1_{A_{\mathfrak p}},
+ \qquad w:N\to M,\quad f\notin\mathfrak p.
+\]
+Se $w_{\mathfrak p}u_{\mathfrak p}=1$, então
+$(wu)_{\mathfrak p}=f\,1_{M_{\mathfrak p}}$.
+A finitude de $M$ permite escolher um mesmo $g\notin\mathfrak p$
+que anule $wu-f1_M$ sobre todos os seus geradores. Após localização em
+$fg$, a multiplicação por $f$ é invertível e
+$f^{-1}w$ dá o inverso à esquerda desejado. É de fato o homomorfismo
+local $w_{\mathfrak p}$, e não $w$, que é representado por essa fração.
+
+\subsection{Prolongamento ao completamento: \EGANoteLink{0.19.3.6}{19.3.6}}
+\label{note:iv1-7}
+O prolongamento canônico $B\to\widehat B\to C$ utiliza um
+homomorfismo \emph{contínuo} de $B$ para a álgebra discreta $C$.
+Um grupo topológico discreto é separado e completo; a continuidade
+dá o prolongamento ao completamento separado, e a densidade da imagem de
+$B$ assegura sua unicidade. A multiplicatividade e a compatibilidade com
+a ação de $A$ se prolongam com as operações contínuas. Essa
+propriedade universal não diz respeito aos homomorfismos abstratos
+sem hipótese de continuidade.
+
+\subsection{Módulo da extensão infinitesimal: \EGANoteLink{0.19.4.4}{19.4.4}}
+\label{note:iv1-8}
+Para $\mathfrak J^2=0$ em $C$, o produto fibrado
+\[
+ E_\lambda=B_\lambda\mathbin{\times}_{C/\mathfrak J}C
+\]
+é uma extensão de $B_\lambda$ por $\mathfrak J$.
+A ação de $B$ sobre esse núcleo passa por
+$B\to B_\lambda\to C/\mathfrak J$; em particular, o núcleo é
+anulado pelo ideal aberto que define $B_\lambda$.
+O grupo cujo anulamento trivializa essa extensão após
+refinamento é, portanto,
+$\operatorname{Exalcotop}_A(B,\mathfrak J)$.
+A hipótese de \EGANoteLink{0.19.4.4}{19.4.4} se aplica precisamente a esse módulo discreto.
+
+\subsection{Preliminares IV, 19--20: restrições dos homomorfismos}
+\label{note:iv1-domains}
+Em \EGANoteLink{0.19.6.3}{19.6.3}, o homomorfismo $u$ restrito ao subcorpo $k$
+coincide com $f$. Em \EGANoteLink{0.19.6.5}{19.6.5}, o critério é aplicado às
+localizações de $A'$ em seus ideais maximais.
+Uma derivação relativa a $A$ se anula sobre a imagem de $A$
+(\EGANoteLink{0.20.1.1}{20.1.1}). Em \EGANoteLink{0.20.1.4}{20.1.4}, a restrição a $L$ é nula.
+Para a composição $A\to B\to C$, as derivações de $C$
+relativas a $B$ são as que se anulam sobre $v(B)$ (\EGANoteLink{0.20.2.2}{20.2.2}).
+Essas preposições exprimem restrições a um subanel
+ou a um submódulo, e não uma mudança do módulo de chegada.
+\par
+
+\subsection{0, \EGANoteLink{0.20.6.25}{20.6.25}: os dois homomorfismos de extensões}
+\label{note:iv1-extensions}
+Em \EGANoteLink{0.20.6.25}{20.6.25}, $u^1$ é o homomorfismo de restrição de escalares
+definido em \EGANoteLink{0.18.3.6.4}{18.3.6.4}, enquanto $v^1$ provém da imagem inversa
+das extensões definida em \EGANoteLink{0.18.3.6.2}{18.3.6.2}. São os dois homomorfismos
+explicitamente nomeados no enunciado, página~146 de EGA~IV, primeira
+parte. O último parágrafo da demonstração identifica esses
+mesmos homomorfismos por meio de \EGANoteLink{0.20.6.6.4}{20.6.6.4}; suas referências
+pertinentes são, portanto, \EGANoteLink{0.18.3.6.4}{18.3.6.4} e \EGANoteLink{0.18.3.6.2}{18.3.6.2}, respectivamente,
+em lugar da remissão impressa 18.3.4.2.

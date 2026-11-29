@@ -1,0 +1,167 @@
+\subsection{I: objetos, variância e domínios}
+\label{note:base1-functorial}
+O espectro é contravariante (\EGANoteLink{I.1.2.3}{1.2.3}): a uma composição
+$A\to B\to C$ corresponde $\operatorname{Spec}(C)\to
+\operatorname{Spec}(B)\to\operatorname{Spec}(A)$.
+Na prova de \EGANoteLink{I.1.1.15}{1.1.15}, o ideal $\mathfrak a$ é próprio:
+o ideal unidade não está contido em nenhum ideal maximal e seu fechado
+$V(A)$ é vazio. Para mostrar que toda vizinhança de $V(\mathfrak J)$
+é o espectro inteiro, basta encontrar cada fechado não vazio,
+portanto considerar os ideais $\mathfrak a\ne A$.
+
+Para $\varphi:A'\to A$, o núcleo é um ideal de $A'$.
+A densidade da imagem em $X'=\operatorname{Spec}(A')$ equivale em
+\EGANoteLink{I.1.2.7}{1.2.7} a $V(\ker\varphi)=X'$, portanto à inclusão do núcleo no
+nilradical de $A'$. O homomorfismo dos corpos residuais de \EGANoteLink{I.1.2.1}{1.2.1}
+se escreve $k({}^a\varphi(x))\to k(x)$.
+Essas notações de \EGANoteLink{I.1.2.1}{1.2.1} e \EGANoteLink{I.1.2.7}{1.2.7} são as das erratas publicadas pelos
+autores em EGA II, p.~217, lista~1; as passagens originais
+figuram em EGA I, pp.~83--84.
+
+O ponto genérico de \EGANoteLink{I.2.1.5}{2.1.5} é o de $Y$.
+Em \EGANoteLink{I.2.5.5}{2.5.5}, o objeto é um $S$-pré-esquema; em \EGANoteLink{I.3.3.8}{3.3.8}, a seta considerada
+é $g$. O contradomínio da mudança de base de \EGANoteLink{I.3.3.12}{3.3.12} é $X'$.
+Em \EGANoteLink{I.3.3.15}{3.3.15}, o morfismo para o espaço afim tem o sentido
+$X\to\operatorname{Spec}(\mathbf Z[T])$.
+Em \EGANoteLink{I.3.7.2}{3.7.2}, o fecho contém $X'$.
+
+Para uma imersão em \EGANoteLink{I.4.2.2}{4.2.2}, o morfismo de feixes de anéis é
+a sobrejeção $\psi^*\mathcal O_X\to\mathcal O_Y$; a aplicação sobre
+as seções de \EGANoteLink{I.4.2.3}{4.2.3} provém de $\theta$.
+A extensão do ideal $K\subset B$ a $A$ em \EGANoteLink{I.4.4.5}{4.4.5} utiliza a estrutura
+de $B$-álgebra de $A$. O argumento sobre os corpos residuais de \EGANoteLink{I.4.5.5}{4.5.5}
+se faz para um ponto $z$ e sua imagem $z'$.
+A restrição de \EGANoteLink{I.5.1.9.2}{5.1.9.2} é $\mathcal F|V$.
+O complementar empregado no aberto $U$ em \EGANoteLink{I.6.1.8}{6.1.8} deve ser intersectado
+com $U$. As vizinhanças de \EGANoteLink{I.6.6.2}{6.6.2} e \EGANoteLink{I.6.6.3}{6.6.3} são as dos pontos imagens
+$f(x)$ e $y$, respectivamente. Em \EGANoteLink{I.9.5.11}{9.5.11}, o esquema considerado após
+mudança de base é $Y'$.
+
+\subsection{I, 3--4: produtos, somas e quocientes}
+\label{note:base1-categorical}
+As propriedades universais dos produtos de \EGANoteLink{I.3.3}{3.3} se interpretam em
+uma categoria na qual esses produtos existem. A afirmação de \EGANoteLink{I.3.3.10}{3.3.10} sobre
+as somas exige, porém, uma propriedade suplementar da
+categoria. Nos conjuntos pontuados, se $A$ tem dois elementos e
+$*=\{*\}$, então $A\times(*\vee*)=A$ tem dois elementos, enquanto
+$(A\times*)\vee(A\times*)$ tem três. O produto não distribui,
+portanto, sempre as somas. Essa afirmação pertence às
+exceções enumeradas em \EGANoteLink{I.3.3.1}{3.3.1}.
+
+Em \EGANoteLink{I.3.4.9}{3.4.9}, o morfismo de um produto tensorial para um corpo residual
+não é necessariamente injetivo. A multiplicação
+$\mathbf C\otimes_{\mathbf R}\mathbf C\to\mathbf C$ fornece
+um exemplo: $i\otimes1-1\otimes i$ é não nulo e tem imagem nula.
+Em \EGANoteLink{I.4.3.1}{4.3.1}, para ideais $\mathfrak b\subset B$ e
+$\mathfrak c\subset C$, o núcleo do morfismo para
+$(B/\mathfrak b)\otimes_A(C/\mathfrak c)$ é
+\[
+ \mathfrak b(B\otimes_A C)+\mathfrak c(B\otimes_A C).
+\]
+As imagens de $\mathfrak b$ e $\mathfrak c$ geram esses ideais;
+suas simples imagens aditivas não constituem necessariamente
+ideais do produto tensorial.
+
+\subsection{I, \EGANoteLink{I.5.3}{5.3} e \EGANoteLink{I.6.1}{6.1}: diagonal e não vacuidade}
+\label{note:base1-diagonal}
+Em \EGANoteLink{I.5.3.5}{5.3.5}, o morfismo estrutural de $Y$ é $g:Y\to S$.
+Para um subfuntor do funtor final, cada conjunto de pontos
+contém \emph{no máximo} um elemento (\EGANoteLink{I.5.3.8}{5.3.8}): a injeção em um
+conjunto unitário permite também o conjunto vazio.
+
+A prova de \EGANoteLink{I.5.3.9}{5.3.9} se baseia na errata dos autores publicada em
+III, segunda parte, p.~220, Errata III, n\textsuperscript{o}~10.
+Para a verificação local, escolhem-se um aberto afim $V\subset S$
+e um aberto afim $U\subset f^{-1}(V)$. Então
+$U\times_S U=U\times_V U$ é afim, e a diagonal nele corresponde
+à sobrejeção $A\otimes_B A\to A$, $a\otimes a'\mapsto aa'$.
+Ela é, portanto, uma imersão fechada sobre esse aberto. Esses abertos
+cobrem a imagem da diagonal; o critério local de I, \EGANoteLink{I.4.2.4}{4.2.4}(a)
+dá a imersão. A escolha explícita de $V$ precisa o quadro afim
+do argumento dos autores.
+
+Em \EGANoteLink{I.6.1.12}{6.1.12}, a caracterização da integralidade exige um espaço
+conexo \emph{não vazio}, além das condições sobre seus anéis locais.
+O espaço vazio satisfaria, caso contrário, as condições locais por vacuidade.
+
+\subsection{I, 7: aplicações racionais e posto genérico}
+\label{note:base1-rational}
+Dois representantes de uma mesma aplicação racional coincidem
+sobre um aberto denso comum. Em \EGANoteLink{I.7.1.2}{7.1.2}, a comparação dos três
+representantes utiliza, portanto, um aberto denso de $U\cap V\cap W$,
+sem afirmar sua igualdade sobre toda essa interseção.
+
+Para I, \EGANoteLink{I.7.3.8}{7.3.8}, a leitura é a da errata dos autores publicada em
+II, pp.~221--222. Para $X,Y$ íntegros e $f:X\to Y$ dominante,
+dispõe-se do morfismo canônico
+$\tau:f^*\mathscr R(Y)\to\mathscr R(X)$, que é um isomorfismo
+no ponto genérico de $X$. Não se trata, em geral, de um isomorfismo global:
+para $X=\mathbb A^1_k$ e $Y=\operatorname{Spec}(k)$,
+o morfismo é a inclusão $\mathcal O_X\to k(t)$.
+
+O sentido recíproco de \EGANoteLink{I.7.4.3}{7.4.3} diz respeito a um submódulo
+\emph{quase-coerente não nulo} de $\mathscr R(X)$.
+Ele é sem torção e seu talo genérico é um subespaço não nulo
+do corpo de funções, portanto de dimensão um sobre esse corpo.
+O submódulo nulo teria posto zero; a quase-coerência não decorre
+da mera inclusão em um feixe.
+Em \EGANoteLink{I.7.4.4}{7.4.4}, os talos genéricos são espaços vetoriais sobre
+o corpo de funções: o produto tensorial de dois vetores
+não nulos é nele não nulo. Em \EGANoteLink{I.7.4.7}{7.4.7}, para um espaço redutível, a
+condição sobre o suporte exclui \emph{cada} componente irredutível,
+o que exprime o anulamento em cada um dos pontos genéricos.
+
+\subsection{I, \EGANoteLink{I.9.4}{9.4}--\EGANoteLink{I.9.5}{9.5}: colagem e fecho esquemático}
+\label{note:base1-transfinite}
+Para a cobertura bem ordenada de \EGANoteLink{I.9.4.6}{9.4.6}, seja $\kappa$ seu tipo
+de ordem, com os abertos $V_\mu$ para $\mu<\kappa$.
+Põe-se $U_\lambda=U\cup\bigcup_{\mu<\lambda}V_\mu$ para
+$0\leq\lambda\leq\kappa$. A etapa inicial é o módulo dado
+$\mathcal G$ sobre $U_0=U$. Uma etapa sucessora estende o módulo
+ao aberto seguinte pelo argumento local da proposição.
+Em um ordinal limite, os módulos compatíveis se colam sobre
+a reunião; a quase-coerência e o tipo finito são propriedades
+locais. A etapa $\kappa$ é indispensável, inclusive quando a
+cobertura tem um último índice, pois $U_\kappa=X$.
+Obtém-se assim o módulo desejado sobre todo $X$ sob as hipóteses
+da proposição.
+
+Em \EGANoteLink{I.9.5.1}{9.5.1}, o fecho esquemático é o menor
+\emph{subesquema fechado} com a propriedade considerada.
+A condição de fechamento é parte integrante dessa
+caracterização por um ideal quase-coerente.
+
+\subsection{I, 10: esquemas formais, ideais e adjunção}
+\label{note:base1-formal}
+Para um ideal aberto $J$ de $A$, o espectro formal de $A/J$ se identifica
+com o fechado $V(J)$ de $\operatorname{Spf}(A)$ em \EGANoteLink{I.10.3.2}{10.3.2}.
+Esse fechado não é necessariamente o espaço inteiro: para $k[t]$ discreto
+e $J=(t)$, ele é o ponto $(t)$. Para um ideal de definição,
+o fechado contém todos os primos abertos e é o espaço inteiro.
+
+A seção $h$ de \EGANoteLink{I.10.9.4}{10.9.4} pertence a $\Gamma(X,\mathcal O_X)$.
+Os postos dos módulos livres em \EGANoteLink{I.10.10.5}{10.10.5} são $p,q$.
+A correspondência de \EGANoteLink{I.10.14.2}{10.14.2} diz respeito aos ideais coerentes: o
+quociente por um ideal é uma álgebra e define um subesquema fechado.
+Em \EGANoteLink{I.10.14.4}{10.14.4}, fora da imagem fechada, o ideal é igual a $\mathcal O_X$;
+é o quociente por esse ideal que tem o suporte fechado anunciado.
+A fatoração é $f=j\circ g$, na ordem dos domínios.
+Finalmente, o morfismo $u$ de \EGANoteLink{I.10.14.6}{10.14.6} é o adjunto de $f_*(\rho)$,
+em que $\rho:\mathcal F\to p_*p^*\mathcal F$ é a unidade de adjunção.
+Os dois homomorfismos pertencem a grupos Hom distintos,
+identificados pela adjunção; eles não são literalmente a mesma seta.
+
+\subsection{I, \EGANoteLink{I.10.9.9}{10.9.9}: o objeto formal}
+\label{note:base1-formalname}
+O completamento $X_{/X'}$ é um pré-esquema formal.
+Essa qualificação indica a categoria na qual é tomado
+o diagrama de \EGANoteLink{I.10.9.9}{10.9.9} e a estrutura topológica de seus anéis.
+
+\subsection{I: referências dos critérios locais e das composições}
+\label{note:base1-refs}
+A definição invocada em \EGANoteLink{I.10.5.1}{10.5.1} é \EGANoteLink{I.10.3.7}{10.3.7}.
+O resultado sobre a composição das imersões, utilizado em \EGANoteLink{I.4.5.5}{4.5.5}
+e \EGANoteLink{I.5.3.13}{5.3.13}, é \EGANoteLink{I.4.2.5}{4.2.5}. A remissão de \EGANoteLink{I.5.1.4}{5.1.4} é \EGANoteLink{I.2.1.8}{2.1.8}; a de
+\EGANoteLink{I.5.4.8}{5.4.8} é \EGANoteLink{I.5.4.4}{5.4.4}. Em particular, o critério local de imersão
+de \EGANoteLink{I.4.2.4}{4.2.4} e sua estabilidade por composição em \EGANoteLink{I.4.2.5}{4.2.5} têm papéis distintos.
+\par

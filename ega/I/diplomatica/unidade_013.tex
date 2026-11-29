@@ -1,0 +1,431 @@
+\section{Subpré-esquemas e morfismos de imersão}
+\label{section:I.4-fr}
+
+\subsection{Subpré-esquemas}
+\label{subsection:I.4.1-fr}
+
+\begin{env}[4.1.1]
+\label{I.4.1.1-fr}
+Como a noção de feixe quase-coerente \sref[0]{0.5.1.3-fr} é local, um $\mathscr{O}_X$-módulo quase-coerente $\mathscr{F}$ sobre um pré-esquema $X$ pode ser definido pela condição de que, para todo aberto afim $V$ de $X$, $\mathscr{F}|V$ é isomorfo a um feixe associado a um $\Gamma(V,\mathscr{O}_X)$-módulo \sref{I.1.4.1-fr}.
+É claro que, sobre um pré-esquema $X$, o feixe estrutural $\mathscr{O}_X$ é quase-coerente, e que os núcleos, conúcleos e imagens de homomorfismos de $\mathscr{O}_X$-módulos quase-coerentes, bem como os limites indutivos e as somas diretas de $\mathscr{O}_X$-módulos quase-coerentes, são também quase-coerentes (Teorema~\sref{I.1.3.7-fr} e Corolário~\sref{I.1.3.9-fr}).
+\end{env}
+
+\begin{proposition}[4.1.2]
+\label{I.4.1.2-fr}
+Sejam $X$ um pré-esquema e $\mathscr{I}$ um feixe quase-coerente de ideais de $\mathscr{O}_X$.
+Então o suporte $Y$ do feixe $\mathscr{O}_X/\mathscr{I}$ é fechado e, se se denotar por $\mathscr{O}_Y$ a restrição de $\mathscr{O}_X/\mathscr{I}$ a $Y$, então $(Y,\mathscr{O}_Y)$ é um pré-esquema.
+\end{proposition}
+
+
+\oldpage[I]{120}
+Basta evidentemente \sref{I.2.1.3-fr} considerar o caso em que $X$ é um esquema afim e mostrar que, nesse caso, $Y$ é fechado em $X$ e é um \emph{esquema afim}.
+Com efeito, se $X=\operatorname{Spec}(A)$, então $\mathscr{O}_X=\widetilde{A}$ e $\mathscr{I}=\widetilde{\mathfrak{J}}$, onde $\mathfrak{J}$ é um ideal de $A$ \sref{I.1.4.1-fr};
+$Y$ é então igual à parte fechada $V(\mathfrak{J})$ de $X$ e se identifica com o espectro primo do anel $B=A/\mathfrak{J}$ \sref{I.1.1.11-fr};
+além disso, se $\varphi$ é o homomorfismo canônico $A\to B=A/\mathfrak{J}$, a imagem direta ${}^a\varphi_*(\widetilde{B})$ identifica-se canonicamente com o feixe $\widetilde{A}/\widetilde{\mathfrak{J}}=\mathscr{O}_X/\mathscr{I}$ (Proposição~\sref{I.1.6.3-fr} e Corolário~\sref{I.1.3.9-fr}), o que conclui a demonstração.
+
+
+Dizemos que $(Y,\mathscr{O}_Y)$ é o \emph{subpré-esquema} de $(X,\mathscr{O}_X)$ \emph{definido pelo feixe de ideais $\mathscr{I}$};
+este é um caso particular da noção geral de \emph{subpré-esquema}:
+
+\begin{definition}[4.1.3]
+\label{I.4.1.3-fr}
+{\itshape Diz-se que um espaço anelado $(Y,\mathscr{O}_Y)$ é um subpré-esquema de um pré-esquema $(X,\mathscr{O}_X)$ se:
+\begin{enumerate}
+  \item[$1^\circ$] $Y$ é um subespaço localmente fechado de $X$;
+  \item[$2^\circ$] se $U$ denota o maior aberto de $X$ que contém $Y$ e tal que $Y$ seja fechado em $U$ (\textup{equivalentemente,} o complementar em $X$ da fronteira de $Y$ relativamente a $\overline{Y}$), então $(Y,\mathscr{O}_Y)$ é um subpré-esquema de $(U,\mathscr{O}_X|U)$ definido por um feixe quase-coerente de ideais de $\mathscr{O}_X|U$.
+\end{enumerate}
+Diz-se que o subpré-esquema $(Y,\mathscr{O}_Y)$ de $(X,\mathscr{O}_X)$ é fechado se $Y$ é fechado em $X$ (caso em que $U=X$).}
+\end{definition}
+
+Resulta imediatamente desta definição e da Proposição~\sref{I.4.1.2-fr} que os subpré-esquemas fechados de $X$ estão em \emph{correspondência biunívoca} canônica com os feixes quase-coerentes de ideais $\mathscr{J}$ de $\mathscr{O}_X$, pois, se dois desses feixes $\mathscr{J}$ e $\mathscr{J}'$ tiverem o mesmo suporte (fechado) $Y$, e se as restrições de $\mathscr{O}_X/\mathscr{J}$ e de $\mathscr{O}_X/\mathscr{J}'$ a $Y$ forem idênticas, então $\mathscr{J}'=\mathscr{J}$.
+
+\begin{env}[4.1.4]
+\label{I.4.1.4-fr}
+Sejam $(Y,\mathscr{O}_Y)$ um subpré-esquema de $X$, $U$ o maior aberto de $X$ que contém $Y$ e no qual $Y$ seja fechado, e $V$ um aberto de $X$ contido em $U$;
+então $V\cap Y$ é fechado em $V$.
+Além disso, se $Y$ é definido pelo feixe quase-coerente de ideais $\mathscr{J}$ de $\mathscr{O}_X|U$, então $\mathscr{J}|V$ é um feixe quase-coerente de ideais de $\mathscr{O}_X|V$, e é imediato que o pré-esquema induzido por $Y$ sobre $Y\cap V$ é o subpré-esquema fechado de $V$ definido pelo feixe de ideais $\mathscr{J}|V$.
+Reciprocamente:
+\end{env}
+
+\begin{proposition}[4.1.5]
+\label{I.4.1.5-fr}
+Seja $(Y,\mathscr{O}_Y)$ um espaço anelado tal que $Y$ seja um subespaço de $X$ e que exista uma cobertura $(V_\alpha)$ de $Y$ por abertos de $X$ tais que, para todo $\alpha$, $Y\cap V_\alpha$ seja fechado em $V_\alpha$, e que o espaço anelado $(Y\cap V_\alpha,\mathscr{O}_Y|(Y\cap V_\alpha))$ seja um subpré-esquema fechado do pré-esquema induzido sobre $V_\alpha$ por $X$.
+Então $(Y,\mathscr{O}_Y)$ é um subpré-esquema de $X$.
+\end{proposition}
+
+
+A hipótese implica que $Y$ é localmente fechado em $X$ e que o maior aberto $U$ que contém $Y$ e no qual $Y$ é fechado contém todos os $V_\alpha$;
+pode-se, portanto, reduzir ao caso em que $U=X$ e $Y$ é fechado em $X$.
+Define-se então um feixe quase-coerente de ideais $\mathscr{J}$ de $\mathscr{O}_X$ tomando como $\mathscr{J}|V_\alpha$ o feixe de ideais de $\mathscr{O}_X|V_\alpha$ que define o subpré-esquema fechado $(Y\cap V_\alpha,\mathscr{O}_Y|(Y\cap V_\alpha))$ e, para todo aberto $W$ de $X$ disjunto de $Y$, tomando $\mathscr{J}|W=\mathscr{O}_X|W$.
+Verifica-se imediatamente, pela Definição~\sref{I.4.1.3-fr} e por \sref{I.4.1.4-fr}, que existe um único feixe de ideais $\mathscr{J}$ que satisfaz essas condições e que ele define o subpré-esquema fechado $(Y,\mathscr{O}_Y)$.
+
+
+Em particular, o pré-esquema \emph{induzido} (por $X$) sobre um \emph{aberto} de $X$ é um \emph{subpré-esquema} de $X$.
+
+\begin{proposition}[4.1.6]
+\label{I.4.1.6-fr}
+Um subpré-esquema (\textup{resp.} um subpré-esquema fechado) de um subpré-esquema
+\oldpage[I]{121}
+(\textup{resp.} um subpré-esquema fechado) de $X$ identifica-se canonicamente com um subpré-esquema (\textup{resp.} um subpré-esquema fechado) de $X$.
+\end{proposition}
+
+
+Como uma parte localmente fechada de um subespaço localmente fechado de $X$ é um subespaço localmente fechado de $X$, fica claro, por \sref{I.4.1.5-fr}, que a questão é local e que se pode, portanto, supor $X$ afim;
+a proposição resulta então da identificação canônica de $A/\mathfrak{J}'$ com $(A/\mathfrak{J})/(\mathfrak{J}'/\mathfrak{J})$, quando $\mathfrak{J}$ e $\mathfrak{J}'$ são dois ideais de um anel $A$ tais que $\mathfrak{J}\subset\mathfrak{J}'$.
+
+
+Doravante, faremos sempre a identificação precedente.
+
+\begin{env}[4.1.7]
+\label{I.4.1.7-fr}
+Seja $Y$ um subpré-esquema de um pré-esquema $X$, e denotemos por $\psi$ a injeção canônica $Y\to X$ dos \emph{espaços subjacentes};
+sabe-se que a imagem inversa $\psi^*(\mathscr{O}_X)$ é a restrição $\mathscr{O}_X|Y$ \sref[0]{0.3.7.1-fr}.
+Se, para todo $y\in Y$, denota-se por $\omega_y$ o homomorfismo canônico $(\mathscr{O}_X)_y\to(\mathscr{O}_Y)_y$, esses homomorfismos são os induzidos nos talos por um homomorfismo \emph{sobrejetivo} $\omega$ de feixes de anéis $\mathscr{O}_X|Y\to\mathscr{O}_Y$: com efeito, basta verificá-lo localmente sobre $Y$, isto é, pode-se supor que $X$ seja afim e que o subpré-esquema $Y$ seja fechado; se, nesse caso, $\mathscr{I}$ é o feixe de ideais de $\mathscr{O}_X$ que define $Y$, os $\omega_y$ não são senão os homomorfismos induzidos nos talos por $\mathscr{O}_X|Y\to(\mathscr{O}_X/\mathscr{I})|Y$.
+Definimos assim um \emph{monomorfismo de espaços anelados} \sref[0]{0.4.1.1-fr} $j=(\psi,\omega^\flat)$, que é evidentemente um morfismo $Y\to X$ de pré-esquemas \sref{I.2.2.1-fr}, e que chamaremos \emph{morfismo de injeção canônico}.
+
+Se $f:X\to Z$ é um morfismo, diremos ainda que o morfismo composto $Y\xrightarrow{j}X\xrightarrow{f}Z$ é a \emph{restrição} de $f$ ao subpré-esquema $Y$.
+\end{env}
+
+\begin{env}[4.1.8]
+\label{I.4.1.8-fr}
+De acordo com as definições gerais (T, I, 1.1), diremos que um morfismo de pré-esquemas $f:Z\to X$ é \emph{dominado} pelo morfismo de injeção $j:Y\to X$ de um subpré-esquema $Y$ de $X$ se $f$ se fatora em $Z\xrightarrow{g}Y\xrightarrow{j}X$, onde $g$ é um morfismo de pré-esquemas;
+além disso, $g$ é necessariamente \emph{único}, pois $j$ é um monomorfismo.
+\end{env}
+
+\begin{proposition}[4.1.9]
+\label{I.4.1.9-fr}
+Para que um morfismo $f:Z\to X$ seja dominado por um morfismo de injeção $j:Y\to X$, é necessário e suficiente que $f(Z)\subset Y$ e que, para todo $z\in Z$, pondo $y=f(z)$, o homomorfismo $(\mathscr{O}_X)_y\to\mathscr{O}_z$ correspondente a $f$ se fatore em $(\mathscr{O}_X)_y\to(\mathscr{O}_Y)_y\to\mathscr{O}_z$ (\textup{ou, equivalentemente, que} o núcleo de $(\mathscr{O}_X)_y\to\mathscr{O}_z$ contenha o de $(\mathscr{O}_X)_y\to(\mathscr{O}_Y)_y$).
+\end{proposition}
+
+
+As condições são evidentemente necessárias.
+Para ver que são suficientes, pode-se reduzir ao caso em que $Y$ é um subpré-esquema \emph{fechado} de $X$, substituindo, se necessário, $X$ por um aberto $U$ tal que $Y$ seja fechado em $U$ \sref{I.4.1.3-fr};
+$Y$ fica então definido por um feixe quase-coerente de ideais $\mathscr{I}$ de $\mathscr{O}_X$.
+Seja $f=(\psi,\theta)$, e seja $\mathscr{J}$ o feixe de ideais de $\psi^*(\mathscr{O}_X)$ que é o núcleo de $\theta^\sharp:\psi^*(\mathscr{O}_X)\to\mathscr{O}_Z$;
+levando em conta as propriedades do funtor $\psi^*$ \sref[0]{0.3.7.2-fr}, as hipóteses implicam que, para todo $z\in Z$, tem-se $(\psi^*(\mathscr{I}))_z\subset\mathscr{J}_z$ e, por conseguinte, $\psi^*(\mathscr{I})\subset\mathscr{J}$.
+Portanto, $\theta^\sharp$ se fatora em
+\[
+  \psi^*(\mathscr{O}_X)\longrightarrow
+  \psi^*(\mathscr{O}_X)/\psi^*(\mathscr{I})
+  =\psi^*(\mathscr{O}_X/\mathscr{I})
+  \xrightarrow{\omega}\mathscr{O}_Z
+\]
+sendo a primeira seta o homomorfismo canônico.
+Seja $\psi'$ a aplicação contínua $Z\to Y$ que coincide com $\psi$;
+é claro que se tem ${\psi'}^*(\mathscr{O}_Y)=\psi^*(\mathscr{O}_X/\mathscr{J})$;
+por outro lado, $\omega$ é evidentemente um homomorfismo local, de modo que $g=(\psi',\omega^\flat)$ é um morfismo
+\oldpage[I]{122}
+de pré-esquemas $Z\to Y$ \sref{I.2.2.1-fr} que, em virtude do que precede, satisfaz $f=j\circ g$, o que demonstra a proposição.
+
+
+\begin{corollary}[4.1.10]
+\label{I.4.1.10-fr}
+Para que um morfismo de injeção $Z\to X$ seja dominado pelo morfismo de injeção $Y\to X$, é necessário e suficiente que $Z$ seja um subpré-esquema de $Y$.
+\end{corollary}
+
+Escreve-se então $Z\leq Y$, e essa relação é evidentemente uma \emph{relação de ordem} no conjunto dos subpré-esquemas de $X$.
+
+\subsection{Morfismos de imersão.}
+\label{subsection:I.4.2-fr}
+
+\begin{definition}[4.2.1]
+\label{I.4.2.1-fr}
+{\itshape Diz-se que um morfismo $f:Y\to X$ é uma imersão (\textup{resp.} uma imersão fechada, uma imersão aberta) se ele se fatora em $Y\xrightarrow{g}Z\xrightarrow{j}X$, onde $g$ é um isomorfismo, $Z$ é um subpré-esquema de $X$ (\textup{resp.} um subpré-esquema fechado, um subpré-esquema induzido sobre um aberto), e $j$ é o morfismo de injeção.}
+\end{definition}
+
+O subpré-esquema $Z$ e o isomorfismo $g$ ficam então determinados de maneira \emph{única}, pois, se $Z'$ é um segundo subpré-esquema de $X$, $j'$ é a injeção $Z'\to X$, e $g'$ um isomorfismo $Y\to Z'$ tal que $j\circ g=j'\circ g'$, então se tem $j'=j\circ g\circ {g'}^{-1}$, donde $Z'\leq Z$ \sref{I.4.1.10-fr}, e mostra-se do mesmo modo que $Z\leq Z'$; portanto, $Z'=Z$ e, como $j$ é um monomorfismo de pré-esquemas, $g'=g$.
+
+Diz-se que $f=j\circ g$ é a \emph{fatoração canônica} da imersão $f$, e que o subpré-esquema $Z$ e o isomorfismo $g$ estão \emph{associados a $f$}.
+
+É claro que uma imersão é um \emph{monomorfismo} de pré-esquemas \sref{I.4.1.7-fr} e, \emph{a fortiori}, um morfismo \emph{radicial} \sref{I.3.5.4-fr}.
+
+\begin{proposition}[4.2.2]
+\label{I.4.2.2-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[\textup{a)}] Para que um morfismo $f=(\psi,\theta):Y\to X$ seja uma imersão aberta, é necessário e suficiente que $\psi$ seja um homeomorfismo de $Y$ sobre um subconjunto aberto de $X$ e que, para todo $y\in Y$, o homomorfismo $\theta_y^\sharp:\mathscr{O}_{\psi(y)}\to\mathscr{O}_y$ seja bijetivo.
+  \item[\textup{b)}] Para que um morfismo $f=(\psi,\theta):Y\to X$ seja uma imersão (\textup{resp.} uma imersão fechada), é necessário e suficiente que $\psi$ seja um homeomorfismo de $Y$ sobre um subconjunto localmente fechado (\textup{resp.} fechado) de $X$ e que, para todo $y\in Y$, o homomorfismo $\theta_y^\sharp:\mathscr{O}_{\psi(y)}\to\mathscr{O}_y$ seja sobrejetivo.
+\end{enumerate}
+\end{proposition}
+
+
+\medskip\noindent
+\begin{enumerate}
+  \item[\emph{a)}] As condições são evidentemente necessárias.
+    Reciprocamente, se são satisfeitas, é claro que $\theta^\sharp$ é um isomorfismo de $\mathscr{O}_Y$ sobre $\psi^*(\mathscr{O}_X)$, e $\psi^*(\mathscr{O}_X)$ é o feixe obtido por ``transporte de estrutura'' mediante $\psi^{-1}$ a partir de $\mathscr{O}_X|\psi(Y)$;
+    donde a conclusão.
+
+  \item[\emph{b)}] As condições são evidentemente necessárias; provemos que são suficientes.
+    Consideremos primeiro o caso particular em que se supõe que $X$ é um esquema afim e que $Z=\psi(Y)$ é \emph{fechado} em $X$.
+    Sabe-se então \sref[0]{0.3.4.6-fr} que $\psi_*(\mathscr{O}_Y)$ tem suporte $Z$, e que, se se denota por $\mathscr{O}'_Z$ sua restrição a $Z$, o espaço anelado $(Z,\mathscr{O}'_Z)$ se deduz de $(Y,\mathscr{O}_Y)$ por transporte de estrutura mediante o homeomorfismo $\psi$, considerado como aplicação de $Y$ sobre $Z$.
+    Mostremos agora que $f_*(\mathscr{O}_Y)=\psi_*(\mathscr{O}_Y)$ é um $\mathscr{O}_X$-módulo \emph{quase-coerente}.
+    Com efeito, para todo $x\notin Z$, $\psi_*(\mathscr{O}_Y)$, restrito a uma vizinhança adequada de $x$, é nulo.
+    Se, ao contrário, $x\in Z$, então $x=\psi(y)$ para um único $y\in Y$;
+    seja $V$ uma vizinhança aberta afim de $y$ em $Y$;
+    $\psi(V)$ é então aberto em $Z$ e, portanto, igual à interseção de $Z$ com um aberto $U$ de $X$, e a restrição a $U$ de $\psi_*(\mathscr{O}_Y)$ identifica-se com a restrição a $U$ da imagem direta
+\oldpage[I]{123}
+    $(\psi_V)_*(\mathscr{O}_Y|V)$, onde $\psi_V$ é a restrição de $\psi$ a $V$.
+    Ora, a restrição a $(V,\mathscr{O}_Y|V)$ do morfismo $(\psi,\theta)$ é um morfismo deste pré-esquema em $(X,\mathscr{O}_X)$ e, por conseguinte, é da forma $({}^a\varphi,\widetilde{\varphi})$, onde $\varphi$ é o homomorfismo do anel $A=\Gamma(X,\mathscr{O}_X)$ para o anel $\Gamma(V,\mathscr{O}_Y)$ \sref{I.1.7.3-fr};
+    deduz-se que $(\psi_V)_*(\mathscr{O}_Y|V)$ é um $\mathscr{O}_X$-módulo quase-coerente \sref{I.1.6.3-fr}, o que prova nossa afirmação, em razão do caráter local dos feixes quase-coerentes.
+
+    Além disso, a hipótese de que $\psi$ é um homeomorfismo implica \sref[0]{0.3.4.5-fr} que, para todo $y\in Y$, $\psi_y$ é um isomorfismo $(\psi_*(\mathscr{O}_Y))_{\psi(y)}\to\mathscr{O}_y$;
+    como o diagrama
+    \label{I.4.2.2.theta-diagram-fr}
+\[
+    \xymatrix{
+      \mathscr{O}_{\psi(y)}\ar[r]^{\theta_{\psi(y)}}
+        \ar[d]_{\psi_y\circ\alpha_{\psi(y)}} &
+      (\psi_*(\mathscr{O}_Y))_{\psi(y)}\ar[d]^{\psi_y}\\
+      (\psi^*(\mathscr{O}_X))_y\ar[r]^{\theta_y^\sharp} &
+      \mathscr{O}_y
+    }
+  \]
+    é comutativo e as flechas verticais são os isomorfismos \sref[0]{0.3.7.2-fr}, a hipótese de que $\theta_y^\sharp$ é sobrejetivo implica que $\theta_{\psi(y)}$ também é sobrejetivo.
+    Como o suporte de $\psi_*(\mathscr{O}_Y)$ é $Z=\psi(Y)$, $\theta$ é um homomorfismo \emph{sobrejetivo} de $\mathscr{O}_X=\widetilde{A}$ sobre o $\mathscr{O}_X$-módulo quase-coerente $f_*(\mathscr{O}_Y)$.
+    Por conseguinte, existe um único isomorfismo $\omega$ de um feixe quociente $\widetilde{A}/\widetilde{\mathfrak{J}}$ (onde $\mathfrak{J}$ é um ideal de $A$) sobre $f_*(\mathscr{O}_Y)$ que, composto com o homomorfismo canônico $\widetilde{A}\to\widetilde{A}/\widetilde{\mathfrak{J}}$, dá $\theta$ \sref{I.1.3.8-fr};
+    se $\mathscr{O}_Z$ denota a restrição de $\widetilde{A}/\widetilde{\mathfrak{J}}$ a $Z$, então $(Z,\mathscr{O}_Z)$ é um subpré-esquema de $(X,\mathscr{O}_X)$, e $f$ se fatora pela injeção canônica deste subpré-esquema em $X$ e pelo isomorfismo $(\psi_0,\omega_0)$, onde $\psi_0$ é $\psi$ considerado como aplicação de $Y$ sobre $Z$, e $\omega_0$ é a restrição de $\omega$ a $\mathscr{O}_Z$.
+
+    Passemos agora ao caso geral.
+    Seja $U$ um aberto afim de $X$ tal que $U\cap\psi(Y)$ seja fechado em $U$ e não vazio.
+    Restringindo $f$ ao pré-esquema induzido por $Y$ sobre o aberto $\psi^{-1}(U)$ e considerando-o como um morfismo deste pré-esquema para o pré-esquema induzido por $X$ sobre $U$, fica-se reduzido no primeiro caso;
+    a restrição de $f$ a $\psi^{-1}(U)$ é, portanto, uma imersão fechada $\psi^{-1}(U)\to U$, que se fatora canonicamente como $j_U\circ g_U$, onde $g_U$ é um isomorfismo do pré-esquema $\psi^{-1}(U)$ sobre um subpré-esquema $Z_U$ de $U$, e $j_U$ é a injeção canônica $Z_U\to U$.
+    Seja $V$ outro aberto afim de $X$ tal que $V\subset U$;
+    como a restrição $Z'_V$ de $Z_U$ a $V$ é um subpré-esquema do pré-esquema $V$, a restrição de $f$ a $\psi^{-1}(V)$ se fatora como $j'_V\circ g'_V$, onde $j'_V$ é a injeção canônica $Z'_V\to V$ e $g'_V$ é um isomorfismo de $\psi^{-1}(V)$ sobre $Z'_V$.
+    Pela unicidade da fatoração canônica de uma imersão \sref{I.4.2.1-fr}, tem-se necessariamente $Z'_V=Z_V$ e $g'_V=g_V$.
+    Deduz-se \sref{I.4.1.5-fr} que existe um subpré-esquema $Z$ de $X$ cujo espaço subjacente é $\psi(Y)$ e cuja restrição a cada $U\cap\psi(Y)$ é $Z_U$;
+    os $g_U$ são então as restrições a $\psi^{-1}(U)$ de um isomorfismo $g:Y\to Z$ tal que $f=j\circ g$, onde $j$ é a injeção canônica $Z\to X$.
+\end{enumerate}
+
+
+\begin{corollary}[4.2.3]
+\label{I.4.2.3-fr}
+Seja $X$ um esquema afim.
+Para que um morfismo $f=(\psi,\theta):Y\to X$ seja uma imersão fechada, é necessário e suficiente que $Y$ seja um esquema afim e que o homomorfismo $\Gamma(\psi):\Gamma(\mathscr{O}_X)\to\Gamma(\mathscr{O}_Y)$ seja sobrejetivo.
+\end{corollary}
+
+\begin{corollary}[4.2.4]
+\label{I.4.2.4-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[\textup{a)}] Sejam $f$ um morfismo $Y\to X$ e $(V_\lambda)$ uma cobertura de $f(Y)$ por abertos de $X$.
+    Para que $f$ seja uma imersão (\textup{resp.} uma imersão aberta), é necessário e suficiente
+\oldpage[I]{124}
+    que sua restrição a cada um dos pré-esquemas induzidos $f^{-1}(V_\lambda)$ seja uma imersão (\textup{resp.} uma imersão aberta) em $V_\lambda$.
+  \item[\textup{b)}] Sejam $f$ um morfismo $Y\to X$ e $(V_\lambda)$ uma cobertura aberta de $X$.
+    Para que $f$ seja uma imersão fechada, é necessário e suficiente que sua restrição a cada um dos pré-esquemas induzidos $f^{-1}(V_\lambda)$ seja uma imersão fechada em $V_\lambda$.
+\end{enumerate}
+\end{corollary}
+
+
+Seja $f=(\psi,\theta)$;
+no caso \emph{a)}, $\theta_y^\sharp$ é sobrejetivo (resp. bijetivo) para todo $y\in Y$, e, no caso \emph{b)} $\theta_y^\sharp$ é sobrejetivo para todo $y\in Y$;
+basta, portanto, verificar que $\psi$, no caso \emph{a)}, é um homeomorfismo de $Y$ sobre um subconjunto localmente fechado (resp. aberto) de $X$ e, no caso \emph{b)}, um homeomorfismo de $Y$ sobre um subconjunto fechado de $X$.
+Ora, $\psi$ é evidentemente injetiva e transforma toda vizinhança de $y$ em $Y$ em uma vizinhança de $\psi(y)$ em $\psi(Y)$, para todo $y\in Y$, em virtude da hipótese;
+no caso \emph{a)}, $\psi(Y)\cap V_\lambda$ é localmente fechado (resp. aberto) em $V_\lambda$, logo $\psi(Y)$ é localmente fechado (resp. aberto) na união dos $V_\lambda$, e \emph{a fortiori} em $X$;
+no caso \emph{b)}, $\psi(Y)\cap V_\lambda$ é fechado em $V_\lambda$, logo $\psi(Y)$ é fechado em $X$, pois $X=\bigcup_\lambda V_\lambda$.
+
+
+\begin{proposition}[4.2.5]
+\label{I.4.2.5-fr}
+O composto de duas imersões quaisquer (\textup{resp.} de duas imersões abertas, de duas imersões fechadas) é uma imersão (\textup{resp.} uma imersão aberta, uma imersão fechada).
+\end{proposition}
+
+
+Isso resulta trivialmente de \sref{I.4.1.6-fr}.
+
+
+\subsection{Produto de imersões}
+\label{subsection:I.4.3-fr}
+\label{I.4.3}
+
+\begin{proposition}[4.3.1]
+\label{I.4.3.1-fr}
+Sejam $\alpha:X'\to X$, $\beta:Y'\to Y$ dois $S$-morfismos; se $\alpha$ e $\beta$ são imersões (\textup{resp.} imersões abertas, imersões fechadas), então $\alpha\times_S\beta$ é uma imersão (\textup{resp.} uma imersão aberta, uma imersão fechada).
+Além disso, se $\alpha$ (\textup{resp.}~$\beta$) identifica $X'$ (\textup{resp.}~$Y'$) com um subpré-esquema $X''$ (\textup{resp.}~$Y''$) de $X$ (\textup{resp.}~$Y$), então $\alpha\times_S\beta$ identifica o espaço subjacente a $X'\times_S Y'$ com o subespaço $p^{-1}(X'')\cap q^{-1}(Y'')$ do espaço subjacente a $X\times_S Y$, onde $p$ e $q$ denotam as projeções de $X\times_S Y$ sobre $X$ e $Y$, respectivamente.
+\end{proposition}
+
+
+Em vista da Definição~\sref{I.4.2.1-fr}, pode-se restringir ao caso em que $X'$ e $Y'$ são subpré-esquemas, e $\alpha$ e $\beta$ são os morfismos de injeção.
+A proposição já foi estabelecida para os subpré-esquemas induzidos sobre os abertos \sref{I.3.2.7-fr};
+como todo subpré-esquema é um subpré-esquema fechado de um pré-esquema induzido sobre um aberto \sref{I.4.1.3-fr}, pode-se reduzir ao caso em que $X'$ e $Y'$ são subpré-esquemas \emph{fechados}.
+
+Demonstremos primeiro que se pode supor que $S$ é \emph{afim}.
+Com efeito, seja $(S_\lambda)$ uma cobertura de $S$ formada por abertos afins;
+se $\varphi$ e $\psi$ são os morfismos estruturais de $X$ e $Y$, sejam $X_\lambda=\varphi^{-1}(S_\lambda)$ e $Y_\lambda=\psi^{-1}(S_\lambda)$.
+A restrição $X'_\lambda$ (resp. $Y'_\lambda$) de $X'$ (resp. $Y'$) a $X_\lambda\cap X'$ (resp. $Y_\lambda\cap Y'$) é um subpré-esquema fechado de $X_\lambda$ (resp. $Y_\lambda$); os pré-esquemas $X_\lambda$, $Y_\lambda$, $X'_\lambda$ e $Y'_\lambda$ podem ser considerados como $S_\lambda$-pré-esquemas, e os produtos $X_\lambda\times_S Y_\lambda$ e $X_\lambda\times_{S_\lambda}Y_\lambda$ (resp. $X'_\lambda\times_S Y'_\lambda$ e $X'_\lambda\times_{S_\lambda}Y'_\lambda$) são idênticos \sref{I.3.2.5-fr}.
+Se a proposição é verdadeira quando $S$ é afim, a restrição de $\alpha\times_S\beta$ a cada um dos $X'_\lambda\times_S Y'_\lambda$ é, portanto, uma imersão \sref{I.3.2.7-fr}.
+Como o produto $X'_\lambda\times_S Y'_\mu$ (resp. $X_\lambda\times_S Y_\mu$) se identifica com $(X'_\lambda\cap X'_\mu)\times_S(Y'_\lambda\cap Y'_\mu)$ (resp. $(X_\lambda\cap X_\mu)\times_S(Y_\lambda\cap Y_\mu)$) \sref{I.3.2.6.4-fr}, a restrição de $\alpha\times_S\beta$
+\oldpage[I]{125}
+a cada um dos $X'_\lambda\times_S Y'_\mu$ é ainda uma imersão;
+o mesmo vale, portanto, para $\alpha\times_S\beta$ em virtude de \sref{I.4.2.4-fr}.
+
+Em segundo lugar, demonstremos que também se pode supor que $X$ e $Y$ são \emph{afins}.
+Com efeito, seja $(U_i)$ (resp. $(V_j)$) uma cobertura de $X$ (resp. $Y$) por abertos afins, e seja $X'_i$ (resp. $Y'_j$) a restrição de $X'$ (resp. $Y'$) a $X'\cap U_i$ (resp. $Y'\cap V_j$), que é um subpré-esquema fechado de $U_i$ (resp. $V_j$);
+$U_i\times_S V_j$ se identifica com a restrição de $X\times_S Y$ a $p^{-1}(U_i)\cap q^{-1}(V_j)$ \sref{I.3.2.7-fr};
+de modo análogo, se $p'$ e $q'$ são as projeções de $X'\times_S Y'$, então $X'_i\times_S Y'_j$ se identifica com a restrição de $X'\times_S Y'$ a ${p'}^{-1}(X'_i)\cap{q'}^{-1}(Y'_j)$.
+Ponhamos $\gamma=\alpha\times_S\beta$;
+tem-se, por definição, $p\circ\gamma=\alpha\circ p'$ e $q\circ\gamma=\beta\circ q'$;
+como $X'_i=\alpha^{-1}(U_i)$ e $Y'_j=\beta^{-1}(V_j)$, tem-se também ${p'}^{-1}(X'_i)=\gamma^{-1}(p^{-1}(U_i))$ e ${q'}^{-1}(Y'_j)=\gamma^{-1}(q^{-1}(V_j))$, de onde
+\[
+  {p'}^{-1}(X'_i)\cap{q'}^{-1}(Y'_j)
+  =\gamma^{-1}\bigl(p^{-1}(U_i)\cap q^{-1}(V_j)\bigr)
+  =\gamma^{-1}(U_i\times_S V_j)
+\]
+e conclui-se então como na primeira parte do raciocínio.
+
+Suponhamos, pois, que $X$, $Y$ e $S$ são afins, e sejam $B$, $C$ e $A$ seus anéis respectivos.
+Então $B$ e $C$ são $A$-álgebras, e $X'$ e $Y'$ são esquemas afins cujos anéis são as álgebras quocientes $B'$ e $C'$ de $B$ e $C$, respectivamente.
+Além disso, tem-se $\alpha=({}^a\rho,\widetilde{\rho})$ e $\beta=({}^a\sigma,\widetilde{\sigma})$, onde $\rho$ e $\sigma$ são, respectivamente, os homomorfismos canônicos $B\to B'$ e $C\to C'$ \sref{I.1.7.3-fr}.
+Nessas condições, sabe-se que $X\times_S Y$ (resp. $X'\times_S Y'$) é um esquema afim de anel $B\otimes_A C$ (resp. $B'\otimes_A C'$), e $\alpha\times_S\beta=({}^a\tau,\widetilde{\tau})$, onde $\tau$ é o homomorfismo $\rho\otimes\sigma$ de $B\otimes_A C$ em $B'\otimes_A C'$ (Proposição~\sref{I.3.2.2-fr} e Corolário~\sref{I.3.2.3-fr});
+como esse homomorfismo é sobrejetivo, $\alpha\times_S\beta$ é uma imersão.
+Além disso, se $\mathfrak{b}$ (resp. $\mathfrak{c}$) é o núcleo de $\rho$ (resp. $\sigma$), o núcleo de $\tau$ é $u(\mathfrak{b})+v(\mathfrak{c})$, onde $u$ (resp. $v$) é o homomorfismo $b\to b\otimes1$ (resp. $c\to1\otimes c$).
+Como $p=({}^a u,\widetilde{u})$ e $q=({}^a v,\widetilde{v})$, esse núcleo corresponde, no espectro primo de $B\otimes_A C$, ao conjunto fechado $p^{-1}(X')\cap q^{-1}(Y')$, em virtude de \sref{I.1.2.2.1-fr} e da Proposição~\sref{I.1.1.2-fr}[iii], o que conclui a demonstração.
+
+
+\begin{corollary}[4.3.2]
+\label{I.4.3.2-fr}
+Se $f:X\to Y$ é uma imersão (\textup{resp.} uma imersão aberta, uma imersão fechada) e um $S$-morfismo, então $f_{(S')}$ é uma imersão (\textup{resp.} uma imersão aberta, uma imersão fechada) para toda extensão $S'\to S$ do pré-esquema de base.
+\end{corollary}
+
+\subsection{Imagem inversa de um subpré-esquema}
+\label{subsection:I.4.4-fr}
+
+\begin{proposition}[4.4.1]
+\label{I.4.4.1-fr}
+Sejam $f:X\to Y$ um morfismo, $Y'$ um subpré-esquema (\textup{resp.} um subpré-esquema fechado, um pré-esquema induzido sobre um aberto) de $Y$, e $j:Y'\to Y$ o morfismo de injeção.
+Então a projeção $p:X\times_Y Y'\to X$ é uma imersão (\textup{resp.} uma imersão fechada, uma imersão aberta);
+o espaço subjacente do subpré-esquema de $X$ associado a $p$ é $f^{-1}(Y')$;
+além disso, se $j'$ é o morfismo de injeção desse subpré-esquema em $X$, então, para todo morfismo $h:Z\to X$, o composto $f\circ h:Z\to Y$ é dominado por $j$ se e somente se $h$ é dominado por $j'$.
+\end{proposition}
+
+
+Como $p=1_X\times_Y j$ \sref{I.3.3.4-fr}, a primeira afirmação decorre da Proposição~\sref{I.4.3.1-fr};
+a segunda é um caso particular do Corolário~\sref{I.3.5.10-fr} (trocando os papéis de $X$ e de $Y'$).
+Finalmente, se $f\circ h=j\circ h'$, onde $h'$ é um morfismo $Z\to Y'$, decorre da definição do produto que $h=p\circ u$, onde $u$ é um morfismo $Z\to X\times_Y Y'$; daí segue a última afirmação.
+
+
+Diremos que o subpré-esquema de $X$ assim definido é a \emph{imagem inversa} do subpré-esquema $Y'$ de $Y$ pelo morfismo $f$, terminologia que está de acordo com a introduzida
+\oldpage[I]{126}
+de modo mais geral em \sref{I.3.3.6-fr}.
+Quando falarmos de $f^{-1}(Y')$ como de um subpré-esquema de $X$, tratar-se-á sempre deste subpré-esquema.
+
+Quando os pré-esquemas $f^{-1}(Y')$ e $X$ são idênticos, $j'$ é a identidade e todo morfismo $h:Z\to X$ é, portanto, dominado por $j'$; portanto, \emph{o morfismo $f:X\to Y$ se fatora então em} $X\xrightarrow{g}Y'\xrightarrow{j}Y$.
+
+Quando $y$ é um ponto \emph{fechado} de $Y$ e $Y'=\operatorname{Spec}(\boldsymbol{k}(y))$ é o menor subpré-esquema fechado de $Y$ que tem $\{y\}$ como espaço subjacente \sref{I.4.1.9-fr}, o subpré-esquema fechado $f^{-1}(Y')$ é canonicamente isomorfo à \emph{fibra} $f^{-1}(y)$ definida em \sref{I.3.6.2-fr}, com a qual se identifica.
+
+\begin{corollary}[4.4.2]
+\label{I.4.4.2-fr}
+Sejam $f:X\to Y$ e $g:Y\to Z$ dois morfismos, e seja $h=g\circ f$ sua composição.
+Para todo subpré-esquema $Z'$ de $Z$, os subpré-esquemas $f^{-1}(g^{-1}(Z'))$ e $h^{-1}(Z')$ de $X$ são idênticos.
+\end{corollary}
+
+
+Isso resulta da existência do isomorfismo canônico $X\times_Y(Y\times_Z Z')\xrightarrow{\sim}X\times_Z Z'$ \sref{I.3.3.9.1-fr}.
+
+
+\begin{corollary}[4.4.3]
+\label{I.4.4.3-fr}
+Sejam $X'$ e $X''$ dois subpré-esquemas de $X$, e sejam $j':X'\to X$ e $j'':X''\to X$ seus morfismos de injeção;
+então ${j'}^{-1}(X'')$ e ${j''}^{-1}(X')$ são ambos iguais ao ínfimo $\inf(X',X'')$ de $X'$ e $X''$ para a relação de ordem entre subpré-esquemas, e são canonicamente isomorfos a $X'\times_X X''$.
+\end{corollary}
+
+
+Isso resulta imediatamente da Proposição~\sref{I.4.4.1-fr} e do Corolário~\sref{I.4.1.10-fr}.
+
+
+\begin{corollary}[4.4.4]
+\label{I.4.4.4-fr}
+Seja $f:X\to Y$ um morfismo, e sejam $Y'$ e $Y''$ dois subpré-esquemas de $Y$;
+então
+\[
+  f^{-1}(\inf(Y',Y''))=\inf(f^{-1}(Y'),f^{-1}(Y'')).
+\]
+\end{corollary}
+
+
+Isso resulta da existência do isomorfismo canônico entre $(X\times_Y Y')\times_X(X\times_Y Y'')$ e $X\times_Y(Y'\times_Y Y'')$ \sref{I.3.3.9.1-fr}.
+
+
+\begin{proposition}[4.4.5]
+\label{I.4.4.5-fr}
+Sejam $f:X\to Y$ um morfismo e $Y'$ um subpré-esquema fechado de $Y$ definido por um feixe quase-coerente $\mathscr{K}$ de ideais de $\mathscr{O}_Y$ \sref{I.4.1.3-fr};
+então o subpré-esquema fechado $f^{-1}(Y')$ de $X$ é definido pelo feixe quase-coerente de ideais $f^*(\mathscr{K})\mathscr{O}_X$ de $\mathscr{O}_X$.
+\end{proposition}
+
+
+A questão é evidentemente local em $X$ e $Y$;
+basta, então, observar que, se \erratum[II]{$B$ é uma $A$-álgebra} e $\mathfrak{K}$ é um ideal de $B$, então se tem $A\otimes_B(B/\mathfrak{K})=A/\mathfrak{K}A$, e aplicar \sref{I.1.6.9-fr}.
+
+
+\begin{corollary}[4.4.6]
+\label{I.4.4.6-fr}
+Sejam $X'$ um subpré-esquema fechado de $X$ definido por um feixe quase-coerente de ideais $\mathscr{J}$ de $\mathscr{O}_X$, e $i$ a injeção $X'\to X$;
+para que a restrição $f\circ i$ de $f$ a $X'$ seja dominada pela injeção $j:Y'\to Y$ \textup{(em outras palavras, se fatore como $j\circ g$, onde $g$ é um morfismo $X'\to Y'$)}, é necessário e suficiente que $f^*(\mathscr{K})\mathscr{O}_X\subset\mathscr{J}$.
+\end{corollary}
+
+
+Basta aplicar a Proposição~\sref{I.4.4.1-fr} a $i$, levando em conta a Proposição~\sref{I.4.4.5-fr}.
+
+
+\subsection{Imersões locais e isomorfismos locais}
+\label{subsection:I.4.5-fr}
+
+\begin{definition}[4.5.1]
+\label{I.4.5.1-fr}
+{\itshape Seja $f:X\to Y$ um morfismo de pré-esquemas.
+Diz-se que $f$ é uma imersão local em um ponto $x\in X$ se existem uma vizinhança aberta $U$ de $x$ em $X$ e uma vizinhança aberta $V$ de $f(x)$ em $Y$ tais que a restrição de $f$ ao pré-esquema induzido $U$ seja uma imersão fechada de $U$ no pré-esquema induzido $V$.
+Diz-se que $f$ é uma imersão local se $f$ é uma imersão local em todo ponto de $X$.}
+\end{definition}
+
+\begin{definition}[4.5.2]
+\label{I.4.5.2-fr}
+Diz-se que um morfismo $f:X\to Y$ é um isomorfismo local em
+\oldpage[I]{127}
+um ponto $x\in X$ se existe uma vizinhança aberta $U$ de $x$ em $X$ tal que a restrição de $f$ ao pré-esquema induzido $U$ seja uma imersão aberta de $U$ em $Y$.
+Diz-se que $f$ é um isomorfismo local se $f$ é um isomorfismo local em todo ponto de $X$.
+\end{definition}
+
+\begin{env}[4.5.3]
+\label{I.4.5.3-fr}
+Uma imersão (resp. uma imersão fechada) $f:X\to Y$ pode ser caracterizada como uma imersão local tal que $f$ seja um homeomorfismo do espaço subjacente a $X$ sobre um subconjunto (resp. um subconjunto fechado) de $Y$.
+Uma imersão aberta $f$ pode ser caracterizada como um isomorfismo local \emph{injetivo}.
+\end{env}
+
+\begin{proposition}[4.5.4]
+\label{I.4.5.4-fr}
+Sejam $X$ um pré-esquema irredutível e $f:X\to Y$ um morfismo injetivo dominante.
+Se $f$ é uma imersão local, então $f$ é uma imersão e $f(X)$ é aberto em $Y$.
+\end{proposition}
+
+
+Seja $x\in X$, e sejam $U$ uma vizinhança aberta de $x$ e $V$ uma vizinhança aberta de $f(x)$ em $Y$ tais que a restrição de $f$ a $U$ seja uma imersão fechada em $V$;
+como $U$ é denso em $X$, $f(U)$ é denso em $Y$ por hipótese, portanto $f(U)=V$, e $f$ é um homeomorfismo de $U$ sobre $V$;
+a hipótese de que $f$ é injetivo implica que $f^{-1}(V)=U$, de onde resulta imediatamente a proposição.
+
+
+\begin{proposition}[4.5.5]
+\label{I.4.5.5-fr}
+\medskip\noindent
+\begin{enumerate}
+  \item[{\rm(i)}] O composto de duas imersões locais (\textup{resp.} de dois isomorfismos locais) é uma imersão local (\textup{resp.} um isomorfismo local).
+  \item[{\rm(ii)}] Sejam $f:X\to X'$ e $g:Y\to Y'$ dois $S$-morfismos.
+    Se $f$ e $g$ são imersões locais (\textup{resp.} isomorfismos locais), então $f\times_S g$ também é uma imersão local (resp. um isomorfismo local).
+  \item[{\rm(iii)}] Se um $S$-morfismo $f$ é uma imersão local (\textup{resp.} um isomorfismo local), então $f_{(S')}$ também o é para toda extensão $S'\to S$ do pré-esquema de base.
+\end{enumerate}
+\end{proposition}
+
+
+Segundo \sref{I.3.5.1-fr}, basta demonstrar (i) e (ii).
+
+(i) resulta imediatamente da transitividade das imersões fechadas (resp. abertas) \sref{I.4.2.4-fr} e do fato de que, se $f$ é um homeomorfismo de $X$ sobre um subconjunto fechado de $Y$, para todo aberto $U\subset X$, $f(U)$ é aberto em $f(X)$; portanto, existe um subconjunto aberto $V$ de $Y$ tal que $f(U)=V\cap f(X)$ e, por conseguinte, $f(U)$ é fechado em $V$.
+
+Para demonstrar (ii), sejam $p$ e $q$ as projeções de $X\times_S Y$, e sejam $p'$ e $q'$ as projeções de $X'\times_S Y'$.
+Existem, por hipótese, vizinhanças abertas $U$, $U'$, $V$ e $V'$ de $x=p(z)$, $x'=p'(z')$, $y=q(z)$ e $y'=q'(z')$, respectivamente, tais que as restrições de $f$ e $g$ a $U$ e $V$, respectivamente, sejam imersões fechadas (resp. abertas) em $U'$ e $V'$, respectivamente.
+Como os espaços subjacentes de $U\times_S V$ e $U'\times_S V'$ se identificam com as vizinhanças abertas $p^{-1}(U)\cap q^{-1}(V)$ e ${p'}^{-1}(U')\cap{q'}^{-1}(V')$ de $z$ e $z'$, respectivamente, \sref{I.3.2.7-fr}, a proposição decorre da Proposição~\sref{I.4.3.1-fr}.
+
+
+
+%
+
+
+%

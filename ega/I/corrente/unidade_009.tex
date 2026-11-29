@@ -1,0 +1,1613 @@
+\section{Anéis ádicos}
+\label{section:0.7-fr}
+
+\subsection{Anéis admissíveis}
+\label{subsection:0.7.1-fr}
+
+\begin{env}[7.1.1]
+\label{0.7.1.1-fr}
+Lembremos que, em um anel topológico $A$ (não necessariamente separado),
+diz-se que um elemento $x$ é \emph{topologicamente nilpotente} se $0$ é \emph{um} limite da
+sequência $(x^n)_{n\geq0}$. Diz-se que um anel topológico $A$ é
+\emph{linearmente topologizado} se existe um sistema fundamental de vizinhanças de
+$0$ em $A$ formado de \emph{ideais} (necessariamente \emph{abertos}).
+\end{env}
+
+\begin{definition}[7.1.2]
+\label{0.7.1.2-fr}
+Em um anel linearmente topologizado $A$, diz-se que um ideal $\mathfrak J$
+é um \textup{ideal de definição} se $\mathfrak J$ é aberto e se, para toda
+vizinhança $V$ de $0$, existe um inteiro $n>0$ tal
+
+\oldpage[0\textsubscript{I}]{61}
+
+que $\mathfrak J^n\subset V$ \textup{(o que se exprime, por abuso de linguagem, dizendo
+que a sequência $(\mathfrak J^n)$ \emph{tende a} $0$)}. Diz-se que um anel linearmente
+topologizado $A$ é \emph{pré-admissível} se existe em $A$ um ideal de definição;
+diz-se que $A$ é \emph{admissível} se é pré-admissível e se, além disso, é
+separado e completo.
+\end{definition}
+
+É claro que se $\mathfrak J$ é um ideal de definição, $\mathfrak L$ um
+ideal aberto de $A$, $\mathfrak J\cap\mathfrak L$ é ainda um ideal de
+definição; os ideais de definição de um anel pré-admissível $A$ formam,
+portanto, um \emph{sistema fundamental de vizinhanças de} $0$.
+
+\begin{lemma}[7.1.3]
+\label{0.7.1.3-fr}
+Seja $A$ um anel linearmente topologizado.
+\begin{enumerate}
+  \item[{\upshape(i)}] Para que $x\in A$ seja topologicamente nilpotente, é
+    necessário e suficiente que para todo ideal aberto $\mathfrak J$ de $A$, a imagem
+    canônica de $x$ em $A/\mathfrak J$ seja nilpotente. O conjunto
+    $\mathfrak T$ dos elementos topologicamente nilpotentes de $A$ é um ideal.
+  \item[{\upshape(ii)}] Suponhamos, além disso, que $A$ seja pré-admissível, e seja
+    $\mathfrak J$ um ideal de definição de $A$. Para que $x\in A$ seja
+    topologicamente nilpotente, é necessário e suficiente que sua imagem canônica em
+    $A/\mathfrak J$ seja nilpotente; o ideal $\mathfrak T$ é a imagem
+    inversa do nilradical de $A/\mathfrak J$ e é, portanto, aberto.
+\end{enumerate}
+\end{lemma}
+
+(i) decorre imediatamente das definições. Para provar (ii), basta
+observar que para toda vizinhança $V$ de $0$ em $A$, existe $n>0$ tal que
+$\mathfrak J^n\subset V$; se $x\in A$ é tal que $x^m\in\mathfrak J$, tem-se
+$x^{mq}\in V$ para $q\geq n$, portanto $x$ é topologicamente nilpotente.
+
+\begin{proposition}[7.1.4]
+\label{0.7.1.4-fr}
+Sejam $A$ um anel pré-admissível, $\mathfrak J$ um ideal de definição de
+$A$.
+\begin{enumerate}
+  \item[{\upshape(i)}] Para que um ideal $\mathfrak J'$ de $A$ esteja contido
+    em um ideal de definição, é necessário e suficiente que exista um inteiro
+    $n>0$ tal que ${\mathfrak J'}^n\subset\mathfrak J$.
+  \item[{\upshape(ii)}] Para que um $x\in A$ esteja contido em um ideal de
+    definição, é necessário e suficiente que seja topologicamente nilpotente.
+\end{enumerate}
+\end{proposition}
+
+(i) Se ${\mathfrak J'}^n\subset\mathfrak J$, para toda vizinhança aberta $V$ de
+$0$ em $A$, existe $m$ tal que $\mathfrak J^m\subset V$, portanto
+${\mathfrak J'}^{mn}\subset V$.
+
+(ii) A condição é evidentemente necessária; é suficiente, pois se ela
+é satisfeita, existe $n$ tal que $x^n\in\mathfrak J$, portanto
+$\mathfrak J'=\mathfrak J+Ax$ é um ideal de definição, pois é aberto,
+e ${\mathfrak J'}^n\subset\mathfrak J$.
+
+\begin{corollary}[7.1.5]
+\label{0.7.1.5-fr}
+Em um anel pré-admissível $A$, um ideal primo aberto contém todos os
+ideais de definição.
+\end{corollary}
+
+\begin{corollary}[7.1.6]
+\label{0.7.1.6-fr}
+Sendo as notações e hipóteses as de \textup{(\EGALink{0.7.1.4}{7.1.4})}, as propriedades seguintes
+de um ideal $\mathfrak J_0$ de $A$ são equivalentes:
+\begin{enumerate}
+  \item[$a)$] $\mathfrak J_0$ é o maior ideal de definição de $A$;
+  \item[$b)$] $\mathfrak J_0$ é um ideal de definição maximal;
+  \item[$c)$] $\mathfrak J_0$ é um ideal de definição tal que o anel
+    $A/\mathfrak J_0$ seja reduzido.
+\end{enumerate}
+Para que exista um ideal $\mathfrak J_0$ que tenha essas propriedades, é necessário e
+suficiente que o nilradical de $A/\mathfrak J$ seja nilpotente; $\mathfrak J_0$
+é então igual ao ideal $\mathfrak T$ dos elementos topologicamente nilpotentes
+de $A$.
+\end{corollary}
+
+É claro que $a)$ implica $b)$, e $b)$ implica $c)$ em virtude de
+(\EGALink{0.7.1.4}{7.1.4}, (ii)) e (\EGALink{0.7.1.3}{7.1.3}, (ii)); pela mesma razão, $c)$ implica $a)$. A
+última afirmação resulta de (\EGALink{0.7.1.4}{7.1.4}, (i)) e (\EGALink{0.7.1.3}{7.1.3}, (ii)).
+
+Quando $\mathfrak T/\mathfrak J$, nilradical de $A/\mathfrak J$, é
+nilpotente, denota-se por $A_{\mathrm{red}}$ o anel quociente (reduzido)
+$A/\mathfrak T$.
+
+\oldpage[0\textsubscript{I}]{62}
+
+\begin{corollary}[7.1.7]
+\label{0.7.1.7-fr}
+Um anel pré-admissível noetheriano admite um maior ideal de definição.
+\end{corollary}
+
+\begin{corollary}[7.1.8]
+\label{0.7.1.8-fr}
+Se um anel pré-admissível $A$ é tal que, para um ideal de definição
+$\mathfrak J$, as potências $\mathfrak J^n$ ($n>0$) formam um sistema
+fundamental de vizinhanças de $0$, o mesmo vale para as potências
+${\mathfrak J'}^n$ de todo ideal de definição $\mathfrak J'$ de $A$.
+\end{corollary}
+
+\begin{definition}[7.1.9]
+\label{0.7.1.9-fr}
+Diz-se que um anel pré-admissível $A$ é \emph{pré-ádico} se existe um ideal de
+definição $\mathfrak J$ de $A$ tal que os $\mathfrak J^n$ formem um sistema
+fundamental de vizinhanças de $0$ em $A$ \textup{(ou, o que é equivalente, tal que
+os $\mathfrak J^n$ sejam \emph{abertos})}. Chama-se anel \emph{ádico} um anel
+pré-ádico separado e completo.
+\end{definition}
+
+Se $\mathfrak J$ é um ideal de definição de um anel pré-ádico (resp.
+ádico) $A$, diz-se ainda que $A$ é um anel
+\emph{$\mathfrak J$-pré-ádico} (resp. \emph{$\mathfrak J$-ádico}), e que sua
+topologia é a topologia \emph{$\mathfrak J$-pré-ádica} (resp.
+\emph{$\mathfrak J$-ádica}). Mais geralmente, se $M$ é um $A$-módulo, a
+topologia sobre $M$ que tem por sistema fundamental de vizinhanças de $0$ os
+submódulos $\mathfrak J^nM$ é dita topologia
+\emph{$\mathfrak J$-pré-ádica} (resp. \emph{$\mathfrak J$-ádica}). Em virtude
+de (\EGALink{0.7.1.8}{7.1.8}), essas topologias são independentes da escolha do ideal de definição
+$\mathfrak J$.
+
+\begin{proposition}[7.1.10]
+\label{0.7.1.10-fr}
+Sejam $A$ um anel admissível, $\mathfrak J$ um ideal de definição de $A$.
+Então $\mathfrak J$ está contido no radical de $A$.
+\end{proposition}
+
+Esse enunciado é equivalente a qualquer um dos corolários seguintes:
+
+\begin{corollary}[7.1.11]
+\label{0.7.1.11-fr}
+Para todo $x\in\mathfrak J$, $1+x$ é invertível em $A$.
+\end{corollary}
+
+\begin{corollary}[7.1.12]
+\label{0.7.1.12-fr}
+Para que $f\in A$ seja invertível em $A$, é necessário e suficiente que sua imagem
+canônica em $A/\mathfrak J$ seja invertível em $A/\mathfrak J$.
+\end{corollary}
+
+\begin{corollary}[7.1.13]
+\label{0.7.1.13-fr}
+Para todo $A$-módulo $M$ de tipo finito, a relação $M=\mathfrak JM$
+(equivalente a $M\otimes_A(A/\mathfrak J)=0$) implica $M=0$.
+\end{corollary}
+
+\begin{corollary}[7.1.14]
+\label{0.7.1.14-fr}
+Seja $u:M\to N$ um homomorfismo de $A$-módulos, sendo $N$ de tipo finito;
+para que $u$ seja sobrejetivo, é necessário e suficiente que
+$u\otimes1:M\otimes_A(A/\mathfrak J)\to N\otimes_A(A/\mathfrak J)$ o seja.
+\end{corollary}
+
+De fato, a equivalência de (\EGALink{0.7.1.10}{7.1.10}) e (\EGALink{0.7.1.11}{7.1.11}) resulta de Bourbaki,
+\emph{Alg.}, cap.~VIII, \textsection6, n\textsuperscript{o}~3, teorema~1, e
+a de (\EGALink{0.7.1.10}{7.1.10}) e (\EGALink{0.7.1.13}{7.1.13}) de \emph{loc. cit.}, teorema~2; o fato de que
+(\EGALink{0.7.1.10}{7.1.10}) implica (\EGALink{0.7.1.14}{7.1.14}) resulta de \emph{loc. cit.}, cor.~4 da prop.~6;
+por outro lado, (\EGALink{0.7.1.14}{7.1.14}) implica (\EGALink{0.7.1.13}{7.1.13}) ao aplicá-lo ao homomorfismo nulo.
+Finalmente, (\EGALink{0.7.1.10}{7.1.10}) implica que se $f$ é invertível em $A/\mathfrak J$, $f$
+não está contido em nenhum ideal maximal de $A$, portanto $f$ é invertível em
+$A$, em outras palavras (\EGALink{0.7.1.10}{7.1.10}) implica (\EGALink{0.7.1.12}{7.1.12}); e inversamente, (\EGALink{0.7.1.12}{7.1.12})
+implica (\EGALink{0.7.1.11}{7.1.11}).
+
+Tudo se reduz, portanto, a demonstrar (\EGALink{0.7.1.11}{7.1.11}). Ora, como $A$ é separado e completo e
+a sequência $(\mathfrak J^n)$ tende a $0$, é imediato que a série
+$\sum_{n=0}^{\infty}(-1)^n x^n$ é convergente em $A$ e que, se $y$ é
+sua soma, tem-se $y(1+x)=1$.
+
+%
+
+
+%
+\subsection{Anéis ádicos e limites projetivos}
+\label{subsection:0.7.2-fr}
+
+\begin{env}[7.2.1]
+\label{0.7.2.1-fr}
+Todo limite projetivo de anéis \emph{discretos} é evidentemente um anel
+linearmente topologizado, separado e completo. Inversamente, seja $A$ um anel
+linearmente topologizado, e seja $(\mathfrak J_\lambda)$ um sistema fundamental
+de vizinhanças abertas de $0$ em $A$ formado
+
+\oldpage[0\textsubscript{I}]{63}
+
+de ideais. As aplicações canônicas
+$\varphi_\lambda:A\to A/\mathfrak J_\lambda$ formam um sistema projetivo de
+representações contínuas e definem, portanto, uma representação contínua
+$\varphi:A\to\varprojlim A/\mathfrak J_\lambda$; se $A$ é \emph{separado},
+$\varphi$ é um isomorfismo topológico de $A$ sobre um
+subanel denso em toda parte de $\varprojlim A/\mathfrak J_\lambda$; se, além
+disso, $A$ é \emph{completo}, $\varphi$ é um isomorfismo topológico de $A$ \emph{sobre}
+$\varprojlim A/\mathfrak J_\lambda$.
+\end{env}
+
+\begin{lemma}[7.2.2]
+\label{0.7.2.2-fr}
+Para que um anel linearmente topologizado seja admissível, é necessário e suficiente
+que seja isomorfo a um limite projetivo
+$A=\varprojlim A_\lambda$, onde $(A_\lambda,u_{\lambda\mu})$ é um sistema
+projetivo de anéis discretos que tem por conjunto de índices um conjunto ordenado
+filtrante $L$ (para $\leq$) que admite um menor elemento denotado por $0$ e satisfaz
+as condições seguintes: 1\textsuperscript{o} os
+$u_\lambda:A\to A_\lambda$ são sobrejetivos; 2\textsuperscript{o} o núcleo
+$\mathfrak J_\lambda$ de $u_{0\lambda}:A_\lambda\to A_0$ é nilpotente.
+Quando isso ocorre, o núcleo $\mathfrak J$ de $u_0:A\to A_0$ é igual a
+$\varprojlim\mathfrak J_\lambda$.
+\end{lemma}
+
+A necessidade da condição resulta de (\EGALink{0.7.2.1}{7.2.1}), tomando para
+$(\mathfrak J_\lambda)$ um sistema fundamental de vizinhanças de $0$ formado
+de ideais de definição contidos em um deles $\mathfrak J_0$ e aplicando
+(\EGALink{0.7.1.4}{7.1.4}, (i)). A recíproca resulta da definição de limite projetivo e
+de (\EGALink{0.7.1.2}{7.1.2}), e a última afirmação é imediata.
+
+\begin{env}[7.2.3]
+\label{0.7.2.3-fr}
+Sejam $A$ um anel topológico \emph{admissível}, $\mathfrak J$ um ideal de $A$
+contido em um ideal de definição (em outras palavras (\EGALink{0.7.1.4}{7.1.4}), tal que
+$(\mathfrak J^n)$ tenda a $0$); pode-se considerar sobre $A$ a topologia
+de anel que tem por sistema fundamental de vizinhanças de $0$ as potências
+$\mathfrak J^n$ ($n>0$); ainda a chamaremos de topologia
+\emph{$\mathfrak J$-pré-ádica}. A hipótese de que $A$ é admissível implica que
+$\bigcap_n\mathfrak J^n=0$, portanto a topologia $\mathfrak J$-pré-ádica sobre $A$
+é \emph{separada}; seja
+$\widehat A=\varprojlim A/\mathfrak J^n$ o completamento de $A$ para essa topologia
+(onde os $A/\mathfrak J^n$ são munidos da topologia discreta), e denotemos
+por $u$ o homomorfismo de anéis $A\to\widehat A$ (não necessariamente
+contínuo), limite projetivo da sequência de homomorfismos
+$u_n:A\to A/\mathfrak J^n$. Por outro lado, a topologia $\mathfrak J$-pré-ádica
+sobre $A$ é mais fina que a topologia dada $\mathcal T$ sobre $A$; como $A$
+é separado e completo para $\mathcal T$, pode-se prolongar por continuidade
+a aplicação identidade de $A$ (munido da topologia $\mathfrak J$-pré-ádica)
+em $A$ munido de $\mathcal T$; isso dá uma representação contínua
+$v:\widehat A\to A$.
+\end{env}
+
+\begin{proposition}[7.2.4]
+\label{0.7.2.4-fr}
+Se $A$ é um anel admissível e $\mathfrak J$ está contido em um ideal de
+definição de $A$, $A$ é separado e completo para a topologia
+$\mathfrak J$-pré-ádica.
+
+\NotaEdicao{Em $\mathrm{Err}_{\mathrm{III}},3$, exige-se adicionalmente que todos os ideais $\mathfrak J^n$ sejam \emph{fechados} em $A$; a exigência vale para (\EGALink{0.7.2.4}{7.2.4}), (\EGALink{0.7.2.5}{7.2.5}) e (\EGALink{0.7.2.6}{7.2.6}). A prova antiga de (\EGALink{0.7.2.4}{7.2.4}) não deve ser usada sem essa hipótese. Uma família compatível de classes módulo $\mathfrak J^n$ tem representantes que são de Cauchy para a topologia admissível, pois $\mathfrak J$ está contido num ideal de definição. Seu limite existe em $A$ e pertence a cada classe prescrita porque $\mathfrak J^n$ é fechado. A separação segue de $\bigcap_n\mathfrak J^n=0$. \EGALink{errata:L2B:03}{Ver a entrada da lista.}}
+\end{proposition}
+
+De fato, com as notações de (\EGALink{0.7.2.3}{7.2.3}), é imediato que $v\circ u$ é
+a aplicação identidade de $A$. Por outro lado,
+$u_n\circ v:\widehat A\to A/\mathfrak J^n$ é o prolongamento por continuidade
+(para a topologia $\mathfrak J$-pré-ádica sobre $A$ e a topologia discreta sobre
+$A/\mathfrak J^n$) da aplicação canônica $u_n$; em outras palavras, é
+a aplicação canônica de
+$\widehat A=\varprojlim_k A/\mathfrak J^k$ sobre $A/\mathfrak J^n$;
+$u\circ v$ é, portanto, limite projetivo dessa sequência de aplicações,
+isto é, por definição, a aplicação identidade de $\widehat A$; isso
+demonstra a proposição.
+
+\begin{corollary}[7.2.5]
+\label{0.7.2.5-fr}
+Sob as hipóteses de \textup{(\EGALink{0.7.2.3}{7.2.3})}, as condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[{\upshape a)}] O homomorfismo $u$ é contínuo;
+
+\oldpage[0\textsubscript{I}]{64}
+
+  \item[{\upshape b)}] O homomorfismo $v$ é bicontínuo;
+  \item[{\upshape c)}] $A$ é um anel $\mathfrak J$-ádico.
+\end{enumerate}
+
+\NotaEdicao{Em $\mathrm{Err}_{\mathrm{III}},3$, exige-se adicionalmente que todos os ideais $\mathfrak J^n$ sejam \emph{fechados} em $A$; a exigência vale para (\EGALink{0.7.2.4}{7.2.4}), (\EGALink{0.7.2.5}{7.2.5}) e (\EGALink{0.7.2.6}{7.2.6}). A prova antiga de (\EGALink{0.7.2.4}{7.2.4}) não deve ser usada sem essa hipótese. Uma família compatível de classes módulo $\mathfrak J^n$ tem representantes que são de Cauchy para a topologia admissível, pois $\mathfrak J$ está contido num ideal de definição. Seu limite existe em $A$ e pertence a cada classe prescrita porque $\mathfrak J^n$ é fechado. A separação segue de $\bigcap_n\mathfrak J^n=0$. \EGALink{errata:L2B:03}{Ver a entrada da lista.}}
+\end{corollary}
+
+\begin{corollary}[7.2.6]
+\label{0.7.2.6-fr}
+Sejam $A$ um anel admissível, $\mathfrak J$ um ideal de definição de $A$.
+Para que $A$ seja noetheriano, é necessário e suficiente que $A/\mathfrak J$ seja
+noetheriano e que $\mathfrak J/\mathfrak J^2$ seja um
+$(A/\mathfrak J)$-módulo de tipo finito.
+
+\NotaEdicao{Em $\mathrm{Err}_{\mathrm{III}},3$, exige-se adicionalmente que todos os ideais $\mathfrak J^n$ sejam \emph{fechados} em $A$; a exigência vale para (\EGALink{0.7.2.4}{7.2.4}), (\EGALink{0.7.2.5}{7.2.5}) e (\EGALink{0.7.2.6}{7.2.6}). A prova antiga de (\EGALink{0.7.2.4}{7.2.4}) não deve ser usada sem essa hipótese. Uma família compatível de classes módulo $\mathfrak J^n$ tem representantes que são de Cauchy para a topologia admissível, pois $\mathfrak J$ está contido num ideal de definição. Seu limite existe em $A$ e pertence a cada classe prescrita porque $\mathfrak J^n$ é fechado. A separação segue de $\bigcap_n\mathfrak J^n=0$. \EGALink{errata:L2B:03}{Ver a entrada da lista.}}
+\end{corollary}
+
+Essas condições são evidentemente necessárias. Inversamente, suponhamos que
+sejam verificadas; como, em virtude de (\EGALink{0.7.2.4}{7.2.4}), $A$ é completo para a topologia
+$\mathfrak J$-pré-ádica, para que seja noetheriano, é necessário e suficiente que
+o anel graduado associado $\operatorname{grad}(A)$ (para a filtração dos
+$\mathfrak J^n$) o seja ([1], p.~18-07, teorema~4). Ora, sejam
+$a_1,\ldots,a_n$ elementos de $\mathfrak J$ cujas classes mod.
+$\mathfrak J^2$ são geradores de $\mathfrak J/\mathfrak J^2$ como
+$A/\mathfrak J$-módulo. É imediato por indução que as classes mod.
+$\mathfrak J^{m+1}$ dos monômios de grau total $m$ nos $a_i$
+$(1\leq i\leq n)$ formam um sistema de geradores do
+$(A/\mathfrak J)$-módulo $\mathfrak J^m/\mathfrak J^{m+1}$. Conclui-se que
+$\operatorname{grad}(A)$ é um anel isomorfo a um quociente de
+$(A/\mathfrak J)[T_1,\ldots,T_n]$ ($T_i$ indeterminadas), o que conclui a
+demonstração.
+
+\begin{proposition}[7.2.7]
+\label{0.7.2.7-fr}
+Seja $(A_i,u_{ij})$ um sistema projetivo $(i\in\mathbf N)$ de anéis discretos,
+e para todo inteiro $i$, seja $\mathfrak J_i$ o núcleo em $A_i$ do
+homomorfismo $u_{0i}:A_i\to A_0$. Supõe-se que:
+\begin{enumerate}
+  \item[{\upshape a)}] Para $i\leq j$, $u_{ij}$ é sobrejetivo e seu núcleo é
+    $\mathfrak J_j^{i+1}$ \textup{(portanto $A_i$ é isomorfo a
+    $A_j/\mathfrak J_j^{i+1}$)}.
+  \item[{\upshape b)}] $\mathfrak J_1/\mathfrak J_1^2$ ($=\mathfrak J_1$) é um
+    módulo de tipo finito sobre $A_0=A_1/\mathfrak J_1$.
+\end{enumerate}
+Seja $A=\varprojlim_i A_i$, e para todo inteiro $n\geq0$, sejam $u_n$
+o homomorfismo canônico $A\to A_n$, $\mathfrak J^{(n+1)}\subset A$ seu
+núcleo. Nessas condições:
+\begin{enumerate}
+  \item[{\upshape(i)}] $A$ é um anel ádico, que tem por ideal de definição
+    $\mathfrak J=\mathfrak J^{(1)}$.
+  \item[{\upshape(ii)}] Tem-se $\mathfrak J^{(n)}=\mathfrak J^n$ para todo $n\geq1$.
+  \item[{\upshape(iii)}] $\mathfrak J/\mathfrak J^2$ é isomorfo a
+    $\mathfrak J_1=\mathfrak J_1/\mathfrak J_1^2$, e é, por conseguinte, um módulo
+    de tipo finito sobre $A_0=A/\mathfrak J$.
+\end{enumerate}
+\end{proposition}
+
+A hipótese de sobrejetividade dos $u_{ij}$ implica que $u_n$ é sobrejetivo;
+além disso, a hipótese a) implica que $\mathfrak J_j^{j+1}=0$, portanto $A$ é
+um anel admissível (\EGALink{0.7.2.2}{7.2.2}); por definição, os $\mathfrak J^{(n)}$ formam
+um sistema fundamental de vizinhanças de $0$ em $A$, portanto (ii) implica (i).
+Além disso, tem-se $\mathfrak J=\varprojlim_i\mathfrak J_i$ e as aplicações
+$\mathfrak J\to\mathfrak J_i$ são sobrejetivas, portanto (ii) implica (iii), e
+fica-se reduzido a provar (ii). Por definição, $\mathfrak J^{(n)}$ é formado
+dos elementos $(x_k)_{k\geq0}$ de $A$ tais que $x_k=0$ para $k<n$, portanto
+$\mathfrak J^{(n)}\mathfrak J^{(m)}\subset\mathfrak J^{(n+m)}$, em outras palavras
+os $\mathfrak J^{(n)}$ constituem uma \emph{filtração} de $A$. Por outro
+lado, $\mathfrak J^{(n)}/\mathfrak J^{(n+1)}$ é isomorfo à projeção de
+$\mathfrak J^{(n)}$ sobre $A_n$; como
+$\mathfrak J^{(n)}=\varprojlim_{i>n}\mathfrak J_i^n$, essa projeção é
+precisamente $\mathfrak J_n^n$, que é um módulo sobre
+$A_0=A_n/\mathfrak J_n$. Sejam então $a_j=(a_{jk})_{k\geq0}$ $r$ elementos de
+$\mathfrak J=\mathfrak J^{(1)}$ tais que $a_{11},\ldots,a_{r1}$ formem um
+sistema de geradores de $\mathfrak J_1$ sobre $A_0$; vamos ver que
+o conjunto $S_n$ dos monômios de grau total $n$ nos $a_j$ gera o ideal
+$\mathfrak J^{(n)}$ de $A$. Como $\mathfrak J_i^{i+1}=0$, é claro,
+antes de tudo, que $S_n\subset\mathfrak J^{(n)}$; como $A$ é completo para a
+filtração $(\mathfrak J^{(m)})$, basta provar que o conjunto
+$\overline S_n$ das classes mod. $\mathfrak J^{(n+1)}$ dos elementos de $S_n$
+gera o módulo graduado $\operatorname{grad}(\mathfrak J^{(n)})$ sobre
+o anel graduado $\operatorname{grad}(A)$ para a filtração precedente
+([1], p.~18-06, lema); em virtude da definição da multiplicação em
+$\operatorname{grad}(A)$,
+
+\oldpage[0\textsubscript{I}]{65}
+
+basta provar que para todo $m$, $\overline S_m$ é um sistema de
+geradores do $A_0$-módulo
+$\mathfrak J^{(m)}/\mathfrak J^{(m+1)}$, ou ainda que $\mathfrak J_m^m$ é
+gerado pelos monômios de grau $m$ nos $a_{jm}$ ($1\leq j\leq r$).
+Para isso, resta mostrar que $\mathfrak J_m$ é (como
+$A_m$-módulo) gerado pelos monômios de grau $\leq m$ em relação aos
+$a_{jm}$; sendo a proposição evidente por definição para $m=1$,
+raciocinemos por indução sobre $m$, e seja $\mathfrak J'_m$ o sub-$A_m$-módulo
+de $\mathfrak J_m$ gerado por esses monômios. A relação
+$\mathfrak J_{m-1}=\mathfrak J_m/\mathfrak J_m^m$ e a hipótese de indução
+provam que $\mathfrak J_m=\mathfrak J'_m+\mathfrak J_m^m$ de onde, como
+$\mathfrak J_m^{m+1}=0$, se obtém
+$\mathfrak J_m^m={\mathfrak J'_m}^{\,m}$, e finalmente
+$\mathfrak J_m=\mathfrak J'_m$.
+
+\begin{corollary}[7.2.8]
+\label{0.7.2.8-fr}
+Sob as condições de \textup{(\EGALink{0.7.2.7}{7.2.7})}, para que $A$ seja noetheriano, é necessário e
+suficiente que $A_0$ o seja.
+\end{corollary}
+
+Isso resulta imediatamente de (\EGALink{0.7.2.6}{7.2.6}).
+
+\begin{proposition}[7.2.9]
+\label{0.7.2.9-fr}
+Suponhamos verificadas as hipóteses de \textup{(\EGALink{0.7.2.7}{7.2.7})}: para todo inteiro $i$, seja
+$M_i$ um $A_i$-módulo, e, para $i\leq j$, seja
+$v_{ij}:M_j\to M_i$ um $u_{ij}$-homomorfismo, tais que $(M_i,v_{ij})$ seja um
+sistema projetivo. Suponhamos, além disso, que $M_0$ seja um $A_0$-módulo de tipo
+finito, que $v_{ij}$ seja sobrejetivo e que seu núcleo seja
+$\mathfrak J_j^{i+1}M_j$. Então $M=\varprojlim M_i$ é um $A$-módulo de tipo
+finito, e o núcleo do $u_n$-homomorfismo sobrejetivo $v_n:M\to M_n$ é
+$\mathfrak J^{n+1}M$ \textup{(de modo que $M_n$ se identifica a
+$M/\mathfrak J^{n+1}M=M\otimes_A(A/\mathfrak J^{n+1})$)}.
+\end{proposition}
+
+Seja $z_h=(z_{hk})_{k\geq0}$ um sistema de $s$ elementos de $M$ tais que os
+$z_{h0}$ ($1\leq h\leq s$) formem um sistema de geradores de $M_0$; vai-se
+mostrar que os $z_h$ geram o $A$-módulo $M$. O $A$-módulo $M$ é
+separado e completo para a filtração formada pelos $M^{(n)}$, onde $M^{(n)}$
+é o conjunto dos $y=(y_k)_{k\geq0}$ de $M$ tais que $y_k=0$ para $k<n$;
+é claro que se tem $\mathfrak J^{(n)}M\subset M^{(n)}$ e que
+$M^{(n)}/M^{(n+1)}=\mathfrak J_n^nM_n$. Fica-se, portanto, reduzido a mostrar que as
+classes dos $z_h$ mod. $M^{(1)}$ geram o módulo graduado
+$\operatorname{grad}(M)$ (para a filtração precedente) sobre o anel graduado
+$\operatorname{grad}(A)$ ([1], p.~18-06, lema); para isso, verifica-se
+facilmente que basta ainda provar que os $z_{hn}$ ($1\leq h\leq s$)
+geram o $A_n$-módulo $M_n$. Raciocina-se de novo por indução sobre
+$n$, sendo a proposição evidente por definição para $n=0$; a relação
+$M_{n-1}=M_n/\mathfrak J_n^nM_n$ e a hipótese de indução mostram que se
+$M'_n$ é o submódulo de $M_n$ gerado pelos $z_{hn}$, tem-se
+$M_n=M'_n+\mathfrak J_n^nM_n$, e como $\mathfrak J_n$ é nilpotente, isso
+implica $M_n=M'_n$. O mesmo raciocínio de passagem aos módulos graduados
+associados mostra que a aplicação canônica de $\mathfrak J^{(n)}M$ em
+$M^{(n)}$ é sobrejetiva (portanto bijetiva), em outras palavras que
+$\mathfrak J^{(n)}M=\mathfrak J^nM$ é o núcleo de $M\to M_{n-1}$.
+
+\begin{corollary}[7.2.10]
+\label{0.7.2.10-fr}
+Seja $(N_i,w_{ij})$ um segundo sistema projetivo de $A_i$-módulos que verifica as
+condições de \textup{(\EGALink{0.7.2.9}{7.2.9})}, e seja $N=\varprojlim N_i$. Há correspondência
+biunívoca entre os sistemas projetivos $(h_i)$ de $A_i$-homomorfismos
+$h_i:M_i\to N_i$ e os homomorfismos de $A$-módulos $h:M\to N$ (que são
+necessariamente contínuos para as topologias $\mathfrak J$-ádicas).
+\end{corollary}
+
+É claro que se $h:M\to N$ é um $A$-homomorfismo, tem-se
+$h(\mathfrak J^nM)\subset\mathfrak J^nN$, de onde a continuidade de $h$; por
+passagem aos quocientes, corresponde, portanto, a $h$ um sistema projetivo de
+$A_i$-homomorfismos $h_i:M_i\to N_i$, do qual $h$ é o limite projetivo,
+de onde o corolário.
+
+\begin{remark}[7.2.11]
+\label{0.7.2.11-fr}
+Seja $A$ um anel ádico que tem um ideal de definição $\mathfrak J$ tal que
+$\mathfrak J/\mathfrak J^2$ seja um $(A/\mathfrak J)$-módulo de tipo finito;
+é claro que os $A_i=A/\mathfrak J^{i+1}$ verificam
+\oldpage[0\textsubscript{I}]{66}
+as condições de (\EGALink{0.7.2.7}{7.2.7}); como $A$ é o limite projetivo dos $A_i$, vê-se
+que a prop. (\EGALink{0.7.2.7}{7.2.7}) dá a descrição de \emph{todos} os anéis
+ádicos do tipo considerado (e em particular de todos os anéis
+\emph{ádicos noetherianos}).
+\end{remark}
+
+\begin{example}[7.2.12]
+\label{0.7.2.12-fr}
+Sejam $B$ um anel, $\mathfrak J$ um ideal de $B$ tal que
+$\mathfrak J/\mathfrak J^2$ seja um módulo de tipo finito sobre
+$B/\mathfrak J$ (ou sobre $B$, o que é equivalente); ponhamos
+$A=\varprojlim_n B/\mathfrak J^{n+1}$; $A$ é o completamento separado de $B$
+munido da topologia $\mathfrak J$-pré-ádica. Se
+$A_n=B/\mathfrak J^{n+1}$, é imediato que os $A_n$ verificam as
+condições de (\EGALink{0.7.2.7}{7.2.7}); portanto $A$ é um anel ádico e se
+$\overline{\mathfrak J}$ é o fecho em $A$ da imagem canônica de
+$\mathfrak J$, $\overline{\mathfrak J}$ é um ideal de definição de $A$,
+$\overline{\mathfrak J}^n$ é o fecho da imagem canônica de
+$\mathfrak J^n$, $A/\overline{\mathfrak J}^n$ se identifica a
+$B/\mathfrak J^n$ e
+$\overline{\mathfrak J}/\overline{\mathfrak J}^2$ é isomorfo a
+$\mathfrak J/\mathfrak J^2$ como
+$(A/\overline{\mathfrak J})$-módulo. Do mesmo modo, se $N$ é tal que
+$N/\mathfrak JN$ seja um $B$-módulo de tipo finito, e se se põe
+$M_i=N/\mathfrak J^{i+1}N$, $M=\varprojlim M_i$ é um $A$-módulo de tipo
+finito, isomorfo ao completamento separado de $N$ para a topologia
+$\mathfrak J$-pré-ádica, $\overline{\mathfrak J}^nM$ se identifica ao
+fecho da imagem canônica de $\mathfrak J^nN$, e
+$M/\overline{\mathfrak J}^nM$ a $N/\mathfrak J^nN$.
+\end{example}
+
+%
+
+
+%
+\subsection{Anéis pré-ádicos noetherianos}
+\label{subsection:0.7.3-fr}
+
+\begin{env}[7.3.1]
+\label{0.7.3.1-fr}
+Sejam $A$ um anel, $\mathfrak J$ um ideal de $A$, $M$ um $A$-módulo;
+denotaremos por
+$\widehat A=\varprojlim_n A/\mathfrak J^n$ (resp.
+$\widehat M=\varprojlim_n M/\mathfrak J^nM$) o completamento separado de $A$
+(resp. $M$) para a topologia $\mathfrak J$-pré-ádica. Seja
+$M'\xrightarrow{u}M\xrightarrow{v}M''\to0$
+uma sequência exata de $A$-módulos; como
+$M/\mathfrak J^nM=M\otimes_A(A/\mathfrak J^n)$, a sequência
+\[
+  M'/\mathfrak J^nM'\xrightarrow{u_n}
+  M/\mathfrak J^nM\xrightarrow{v_n}
+  M''/\mathfrak J^nM''\to0
+\]
+é exata para todo $n$. Além disso, como
+$v(\mathfrak J^nM)=\mathfrak J^nv(M)=\mathfrak J^nM''$,
+$\widehat v=\varprojlim v_n$ é sobrejetiva (Bourbaki,
+\emph{Top. gén.}, cap.~IX, 2\textsuperscript{a} ed., p.~60, cor.~2).
+Por outro lado, se $z=(z_k)$ é um elemento do núcleo de $\widehat v$, para todo
+inteiro $k$, existe um $z'_k\in M'/\mathfrak J^kM'$ tal que
+$u_k(z'_k)=z_k$; conclui-se que existe
+$z'=(z'_n)\in\widehat{M}'$ tal que as $k$ primeiras componentes de
+$\widehat u(z')$ coincidem com as de $z$; em outras palavras, a imagem por
+$\widehat u$ de $\widehat{M}'$ é \emph{densa} no núcleo de
+$\widehat v$.
+
+Se se supõe $A$ \emph{noetheriano}, o mesmo vale para $\widehat A$, em
+virtude de (\EGALink{0.7.2.12}{7.2.12}), sendo então $\mathfrak J/\mathfrak J^2$ um $A$-módulo de
+tipo finito. Além disso:
+\end{env}
+
+\begin{namedtheorem}[7.3.2]{Teorema de Krull}
+\label{0.7.3.2-fr}
+Sejam $A$ um anel \textup{noetheriano}, $\mathfrak J$ um ideal de $A$, $M$ um
+$A$-módulo \textup{de tipo finito}, $M'$ um submódulo de $M$; então a topologia
+induzida sobre $M'$ pela topologia $\mathfrak J$-pré-ádica de $M$ é idêntica
+à topologia $\mathfrak J$-pré-ádica de $M'$.
+\end{namedtheorem}
+
+Isso resulta imediatamente do
+
+\begin{namedlemma}[7.3.2.1]{Lema de Artin-Rees}
+\label{0.7.3.2.1-fr}
+Sob as hipóteses de \textup{(\EGALink{0.7.3.2}{7.3.2})}, existe um inteiro $p$ tal que, para
+$n\geq p$, se tenha
+\[
+  M'\cap\mathfrak J^nM=\mathfrak J^{n-p}
+  (M'\cap\mathfrak J^pM)
+\]
+\end{namedlemma}
+
+Para a demonstração, ver ([1], p.~2-04).
+
+\oldpage[0\textsubscript{I}]{67}
+
+\begin{corollary}[7.3.3]
+\label{0.7.3.3-fr}
+Sob as hipóteses de \textup{(\EGALink{0.7.3.2}{7.3.2})}, a aplicação canônica
+$M\otimes_A\widehat A\to\widehat M$ é bijetiva, e o funtor
+$M\otimes_A\widehat A$ é exato em $M$ na categoria dos $A$-módulos de
+tipo finito; por conseguinte, o completamento separado $\mathfrak J$-ádico $\widehat A$
+é um $A$-módulo plano \textup{(\EGALink{0.6.1.1}{6.1.1})}.
+\end{corollary}
+
+Notemos primeiro que, na categoria dos $A$-módulos de tipo finito,
+$\widehat M$ é um funtor \emph{exato} em $M$. Seja, de fato,
+$0\to M'\xrightarrow{u}M\xrightarrow{v}M''\to0$
+uma sequência exata; já se sabe que
+$\widehat v:\widehat M\to\widehat{M}''$ é sobrejetivo (\EGALink{0.7.3.1}{7.3.1}); por outro lado,
+se $i$ é o homomorfismo canônico $M\to\widehat M$, resulta do teorema de
+Krull que o fecho em $\widehat M$ de $i(u(M'))$ se identifica ao completamento
+separado de $M'$ para a topologia $\mathfrak J$-pré-ádica; portanto
+$\widehat u$ é injetivo, e em virtude de (\EGALink{0.7.3.1}{7.3.1}) a imagem de $\widehat u$ é
+igual ao núcleo de $\widehat v$.
+
+Assim, a aplicação canônica $M\otimes_A\widehat A\to\widehat M$
+se obtém passando ao limite projetivo nas aplicações
+$M\otimes_A\widehat A\to M\otimes_A(A/\mathfrak J^n)=M/\mathfrak J^nM$.
+É claro que essa aplicação é bijetiva quando $M$ é da forma
+$A^p$. Se $M$ é um $A$-módulo de tipo finito, tem-se uma sequência exata
+$A^p\to A^q\to M\to0$, de onde, em virtude da exatidão \emph{à direita} dos
+funtores $M\otimes_A\widehat A$ e $\widehat M$ (em $M$) na categoria
+dos $A$-módulos de tipo finito, o diagrama comutativo
+\[
+\begin{tikzcd}[column sep=large,row sep=large]
+  A^p\otimes\widehat A \arrow[r] \arrow[d] &
+  A^q\otimes\widehat A \arrow[r] \arrow[d] &
+  M\otimes\widehat A \arrow[r] \arrow[d] &
+  0 \\
+  \widehat A^{\,p} \arrow[r] &
+  \widehat A^{\,q} \arrow[r] &
+  \widehat M \arrow[r] &
+  0
+\end{tikzcd}
+\]
+onde as duas linhas são exatas e as duas primeiras setas verticais são
+isomorfismos; daí se obtém imediatamente a conclusão.
+
+\begin{corollary}[7.3.4]
+\label{0.7.3.4-fr}
+Sejam $A$ um anel noetheriano, $\mathfrak J$ um ideal de $A$, $M$, $N$ dois
+$A$-módulos de tipo finito; têm-se isomorfismos canônicos funtoriais
+\[
+  (M\otimes_A N)^\wedge
+  \xrightarrow{\sim}
+  \widehat M\otimes_{\widehat A}\widehat N,
+  \qquad
+  (\operatorname{Hom}_A(M,N))^\wedge
+  \xrightarrow{\sim}
+  \operatorname{Hom}_{\widehat A}(\widehat M,\widehat N)
+\]
+\end{corollary}
+
+Isso resulta de (\EGALink{0.7.3.3}{7.3.3}), (\EGALink{0.6.2.1}{6.2.1}) e (\EGALink{0.6.2.2}{6.2.2}).
+
+\begin{corollary}[7.3.5]
+\label{0.7.3.5-fr}
+Sejam $A$ um anel noetheriano, $\mathfrak J$ um ideal de $A$. As
+condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[$a)$] $\mathfrak J$ está contido no radical de $A$.
+  \item[$b)$] $\widehat A$ é um $A$-módulo fielmente plano \textup{(\EGALink{0.6.4.1}{6.4.1})}.
+  \item[$c)$] Todo $A$-módulo de tipo finito é separado para a topologia
+  $\mathfrak J$-pré-ádica.
+  \item[$d)$] Todo submódulo de um $A$-módulo de tipo finito é fechado para a
+  topologia $\mathfrak J$-pré-ádica.
+\end{enumerate}
+\end{corollary}
+
+Como $\widehat A$ é um $A$-módulo plano, as condições $b)$ e $c)$ são
+equivalentes, pois $b)$ equivale a dizer que se $M$ é um $A$-módulo de tipo
+finito, a aplicação canônica
+$M\to\widehat M=M\otimes_A\widehat A$ é injetiva (\EGALink{0.6.6.1}{6.6.1}, $c)$). É
+imediato que $c)$ implica $d)$, pois se $N$ é um submódulo de um $A$-módulo
+$M$ de tipo finito, $M/N$ é separado para a topologia $\mathfrak J$-pré-ádica,
+portanto $N$ é fechado em $M$. Mostremos que $d)$ implica $a)$: se
+$\mathfrak m$ é um ideal maximal de $A$, $\mathfrak m$ é fechado em $A$
+para a topologia $\mathfrak J$-pré-ádica, portanto $\mathfrak m=\bigcap_{p\geq0}(\mathfrak m+\mathfrak J^p)$,
+e como $\mathfrak m+\mathfrak J^p$ é necessariamente igual a $A$ ou a
+$\mathfrak m$, tem-se $\mathfrak m+\mathfrak J^p=\mathfrak m$ para $p$ suficientemente
+\oldpage[0\textsubscript{I}]{68}
+grande, de onde $\mathfrak J^p\subset\mathfrak m$ e
+$\mathfrak J\subset\mathfrak m$ pois $\mathfrak m$ é primo. Finalmente,
+$a)$ implica $b)$: seja, de fato, $P$ o fecho de $\{0\}$ em um
+$A$-módulo $M$ de tipo finito, para a topologia $\mathfrak J$-pré-ádica; em
+virtude do teorema de Krull (\EGALink{0.7.3.2}{7.3.2}), a topologia induzida sobre $P$ pela topologia
+$\mathfrak J$-pré-ádica de $M$ é a topologia $\mathfrak J$-pré-ádica de
+$P$, portanto $\mathfrak JP=P$; como $P$ é de tipo finito, resulta do lema
+de Nakayama que $P=0$ (estando $\mathfrak J$ contido no radical de $A$).
+
+Note-se que as condições de (\EGALink{0.7.3.5}{7.3.5}) são satisfeitas quando $A$ é um
+\emph{anel local noetheriano} e $\mathfrak J\neq A$ um ideal qualquer de
+$A$.
+
+\begin{corollary}[7.3.6]
+\label{0.7.3.6-fr}
+Se $A$ é um anel $\mathfrak J$-ádico noetheriano, todo $A$-módulo de tipo
+finito é separado e completo para a topologia $\mathfrak J$-pré-ádica.
+\end{corollary}
+
+Como se tem então $\widehat A=A$, isso resulta imediatamente de (\EGALink{0.7.3.3}{7.3.3}).
+
+Conclui-se que a prop. (\EGALink{0.7.2.9}{7.2.9}) dá a descrição de \emph{todos} os
+módulos de tipo finito sobre um anel ádico noetheriano.
+
+\begin{corollary}[7.3.7]
+\label{0.7.3.7-fr}
+Sob as hipóteses de \textup{(\EGALink{0.7.3.2}{7.3.2})}, o núcleo da aplicação canônica
+$M\to\widehat M=M\otimes_A\widehat A$ é o conjunto dos $x\in M$ anulados por
+um elemento de $1+\mathfrak J$.
+\end{corollary}
+
+De fato, para que $x\in M$ pertença a esse núcleo, é necessário e suficiente que
+o completamento separado do submódulo $Ax$ se reduza a 0 (por (\EGALink{0.7.3.2}{7.3.2})), em outras
+palavras que $x\in\mathfrak Jx$.
+
+%
+
+
+%
+\subsection{Módulos quase-finitos sobre os anéis locais}
+\label{subsection:0.7.4-fr}
+
+\begin{definition}[7.4.1]
+\label{0.7.4.1-fr}
+Dado um anel local $A$, de ideal maximal $\mathfrak m$, diz-se que um
+$A$-módulo $M$ é quase-finito (sobre $A$) se $M/\mathfrak mM$ é de posto finito
+sobre o corpo residual $k=A/\mathfrak m$.
+\end{definition}
+
+Quando $A$ é \emph{noetheriano}, o completamento separado $\widehat M$ de $M$ para a
+topologia $\mathfrak m$-pré-ádica é então um
+$\widehat A$-\emph{módulo de tipo finito}; de fato, como
+$\mathfrak m/\mathfrak m^2$ é então um $A$-módulo de tipo finito, isso resulta
+de (\EGALink{0.7.2.12}{7.2.12}) e da hipótese sobre $M/\mathfrak mM$.
+
+Em particular, se se supõe, além disso, que $A$ é \emph{completo} e $M$
+\emph{separado} para a topologia $\mathfrak m$-pré-ádica (em outras palavras,
+$\bigcap_n\mathfrak m^nM=0$), o próprio $M$ é um
+$A$-\emph{módulo de tipo finito}: de fato, $\widehat M$ é então um
+$A$-módulo de tipo finito, e como $M$ se identifica a um submódulo de
+$\widehat M$, $M$ também é de tipo finito (e, aliás, idêntico ao seu
+completamento em virtude de (\EGALink{0.7.3.6}{7.3.6})).
+
+\begin{proposition}[7.4.2]
+\label{0.7.4.2-fr}
+Sejam $A$, $B$ dois anéis locais, $\mathfrak m$, $\mathfrak n$ seus ideais
+maximais, e suponhamos $B$ noetheriano. Sejam $\varphi:A\to B$ um
+homomorfismo local, $M$ um $B$-módulo de tipo finito. Se $M$ é um $A$-módulo
+quase-finito, as topologias $\mathfrak m$-pré-ádica e $\mathfrak n$-pré-ádica
+sobre $M$ são idênticas, portanto separadas.
+\end{proposition}
+
+Observemos que, por hipótese, $M/\mathfrak mM$ é de \emph{comprimento finito} como
+$A$-módulo, portanto também \emph{a fortiori} como $B$-módulo. Conclui-se
+que $\mathfrak n$ é o \emph{único ideal primo} de $B$ que contém
+o anulador de $M/\mathfrak mM$: de fato, fica-se imediatamente reduzido, em virtude
+de (\EGALink{0.1.7.4}{1.7.4}) e (\EGALink{0.1.7.2}{1.7.2}), ao caso em que $M/\mathfrak mM$ é \emph{simples}, portanto
+necessariamente isomorfo a $B/\mathfrak n$, e nossa afirmação é evidente
+nesse último caso. Por outro lado, como $M$ é um $B$-módulo de tipo finito,
+os ideais primos que contêm o anulador de $M/\mathfrak mM$ são os
+que contêm $\mathfrak mB+\mathfrak b$, denotando por $\mathfrak b$
+o anulador do $B$-módulo $M$ (\EGALink{0.1.7.5}{1.7.5}). Como $B$ é noetheriano, conclui-se
+([11], p.~127, cor.~4) que $\mathfrak mB+\mathfrak b$ é um ideal
+\oldpage[0\textsubscript{I}]{69}
+de definição de $B$, em outras palavras, que existe $k>0$ tal que
+$\mathfrak n^k\subset\mathfrak mB+\mathfrak b\subset\mathfrak n$; por conseguinte,
+para todo $h>0$
+\[
+  \mathfrak n^{hk}M
+  \subset(\mathfrak mB+\mathfrak b)^hM
+  =\mathfrak m^hM
+  \subset\mathfrak n^hM
+\]
+o que prova que as topologias $\mathfrak m$-pré-ádica e
+$\mathfrak n$-pré-ádica sobre $M$ são as mesmas; a segunda é, aliás,
+separada em virtude de (\EGALink{0.7.3.5}{7.3.5}).
+
+\begin{corollary}[7.4.3]
+\label{0.7.4.3-fr}
+Sob as hipóteses de \textup{(\EGALink{0.7.4.2}{7.4.2})}, se, além disso, $A$ é noetheriano e completo para
+a topologia $\mathfrak m$-pré-ádica, $M$ é um $A$-módulo de tipo finito.
+\end{corollary}
+
+De fato, $M$ é então separado para a topologia $\mathfrak m$-pré-ádica, e
+nossa afirmação resulta da observação feita em (\EGALink{0.7.4.1}{7.4.1}).
+
+\begin{env}[7.4.4]
+\label{0.7.4.4-fr}
+O caso de aplicação de (\EGALink{0.7.4.2}{7.4.2}) que é o mais importante é aquele em que o próprio
+$B$ é um $A$-\emph{módulo quase-finito}, o que equivale a dizer que
+$B/\mathfrak mB$ é uma \emph{álgebra de posto finito sobre}
+$k=A/\mathfrak m$; essa condição pode, aliás, decompor-se na
+conjunção das duas seguintes, em virtude do que precede:
+\begin{enumerate}
+  \item[(i)] $\mathfrak mB$ \emph{é um ideal de definição de} $B$;
+  \item[(ii)] $B/\mathfrak n$ \emph{é uma extensão de posto finito do corpo}
+  $A/\mathfrak m$.
+\end{enumerate}
+
+Quando isso ocorre, todo $B$-módulo de tipo finito é evidentemente um
+$A$-módulo quase-finito.
+\end{env}
+
+\begin{corollary}[7.4.5]
+\label{0.7.4.5-fr}
+Sob as hipóteses de \textup{(\EGALink{0.7.4.2}{7.4.2})}, se $\mathfrak b$ é o anulador do
+$B$-módulo $M$, $B/\mathfrak b$ é um $A$-módulo quase-finito.
+\end{corollary}
+
+Suponhamos $M\neq0$ (caso contrário, o corolário é evidente). Pode-se considerar $M$
+como um módulo sobre o anel local noetheriano $B/\mathfrak b$; sendo seu anulador
+então reduzido a $0$, a demonstração de (\EGALink{0.7.4.2}{7.4.2}) mostra que
+$\mathfrak m(B/\mathfrak b)$ é um ideal de definição de
+$B/\mathfrak b$. Por outro lado, $M/\mathfrak nM$ é um espaço vetorial de
+posto finito sobre $A/\mathfrak m$, sendo um quociente de $M/\mathfrak mM$, que é
+por hipótese de posto finito sobre $A/\mathfrak m$; como $M\neq0$, tem-se
+$M\neq\mathfrak nM$ em virtude do lema de Nakayama; como
+$M/\mathfrak nM$ é um espaço vetorial $\neq0$ sobre $B/\mathfrak n$, o fato
+de que é de posto finito sobre $A/\mathfrak m$ implica que $B/\mathfrak n$ é
+também de posto finito sobre $A/\mathfrak m$; a conclusão resulta, portanto, de (\EGALink{0.7.4.4}{7.4.4})
+aplicado ao anel $B/\mathfrak b$.
+
+%
+
+
+%
+\subsection{Anéis de séries formais restritas}
+\label{subsection:0.7.5-fr}
+
+\begin{env}[7.5.1]
+\label{0.7.5.1-fr}
+Seja $A$ um anel topológico, linearmente topologizado, separado e completo;
+seja $(\mathfrak J_\lambda)$ um sistema fundamental de vizinhanças de $0$ em
+$A$ formado por ideais (abertos), de modo que $A$ se identifica canonicamente com
+$\varprojlim A/\mathfrak J_\lambda$ (\EGALink{0.7.2.1}{7.2.1}). Para todo $\lambda$, seja
+$B_\lambda=(A/\mathfrak J_\lambda)[T_1,\ldots,T_r]$, onde os $T_i$ são
+indeterminadas; é claro que os $B_\lambda$ formam um sistema projetivo
+de anéis discretos. Poremos
+$\varprojlim B_\lambda=A\{T_1,\ldots,T_r\}$, e vamos ver que esse anel
+topológico independe do sistema fundamental de ideais
+$(\mathfrak J_\lambda)$ considerado. De maneira precisa, seja $A'$ o subanel
+do anel de séries formais $A[\![T_1,\ldots,T_r]\!]$ formado pelas séries
+formais $\sum_\alpha c_\alpha T^\alpha$ (com
+$\alpha=(\alpha_1,\ldots,\alpha_r)\in\mathbf{N}^r$) tais que
+$\lim c_\alpha=0$ (segundo o filtro dos complementares das partes
+finitas de $\mathbf{N}^r$); diremos que essas séries são as séries
+formais \emph{restritas} nas $T_i$, com coeficientes em $A$.
+\oldpage[0\textsubscript{I}]{70}
+Para toda vizinhança $V$ de $0$ em $A$, seja $V'$ o conjunto dos
+$x=\sum_\alpha c_\alpha T^\alpha\in A'$ tais que $c_\alpha\in V$ para todo
+$\alpha$. Verifica-se imediatamente que os $V'$ formam um sistema fundamental de
+vizinhanças de $0$ que define em $A'$ uma topologia de anel \emph{separada};
+vamos definir canonicamente um \emph{isomorfismo topológico} do
+anel $A\{T_1,\ldots,T_r\}$ sobre $A'$. Para todo
+$\alpha\in\mathbf{N}^r$ e todo $\lambda$, seja
+$\varphi_{\lambda,\alpha}$ a aplicação de
+$(A/\mathfrak J_\lambda)[T_1,\ldots,T_r]$ em
+$A/\mathfrak J_\lambda$ que, a todo polinômio do primeiro anel, faz
+corresponder o coeficiente de $T^\alpha$ nesse polinômio. É claro que
+as $\varphi_{\lambda,\alpha}$ formam um sistema projetivo de homomorfismos
+de $(A/\mathfrak J_\lambda)$-módulos, cujo limite projetivo é um
+homomorfismo contínuo
+$\varphi_\alpha:A\{T_1,\ldots,T_r\}\to A$; vamos ver que, para todo
+$y\in A\{T_1,\ldots,T_r\}$, a série formal
+$\sum_\alpha\varphi_\alpha(y)T^\alpha$ é \emph{restrita}. Com efeito, se
+$y_\lambda$ é a componente de $y$ em $B_\lambda$, e se se denota por
+$H_\lambda$ o conjunto finito dos $\alpha\in\mathbf{N}^r$ para os quais os
+coeficientes do polinômio $y_\lambda$ não são nulos, tem-se
+$\varphi_{\mu,\alpha}(y_\mu)\in\mathfrak J_\lambda$ para
+$\mathfrak J_\mu\subset\mathfrak J_\lambda$ e $\alpha\notin H_\lambda$ e,
+por passagem ao limite, $\varphi_\alpha(y)\in\mathfrak J_\lambda$ para
+$\alpha\notin H_\lambda$. Define-se, portanto, um homomorfismo de anéis
+$\varphi:A\{T_1,\ldots,T_r\}\to A'$ pondo
+$\varphi(y)=\sum_\alpha\varphi_\alpha(y)T^\alpha$, e é imediato que
+$\varphi$ é contínuo. Inversamente, se $\theta_\lambda$ é o homomorfismo
+canônico $A\to A/\mathfrak J_\lambda$, para todo elemento
+$z=\sum_\alpha c_\alpha T^\alpha\in A'$ e todo $\lambda$, há apenas um
+número finito de índices $\alpha$ tais que $\theta_\lambda(c_\alpha)\neq0$, e,
+por conseguinte,
+$\psi_\lambda(z)=\sum_\alpha\theta_\lambda(c_\alpha)T^\alpha$ pertence a
+$B_\lambda$; os $\psi_\lambda$ são contínuos e formam um sistema
+projetivo de homomorfismos cujo limite projetivo é um homomorfismo
+contínuo $\psi:A'\to A\{T_1,\ldots,T_r\}$; resta, enfim, verificar que
+$\varphi\circ\psi$ e $\psi\circ\varphi$ são os automorfismos identidade,
+o que é imediato.
+\end{env}
+
+\begin{env}[7.5.2]
+\label{0.7.5.2-fr}
+Identificaremos $A\{T_1,\ldots,T_r\}$ com o anel $A'$ das séries formais
+restritas por meio dos isomorfismos definidos em (\EGALink{0.7.5.1}{7.5.1}). Os isomorfismos
+canônicos
+\[
+  ((A/\mathfrak J_\lambda)[T_1,\ldots,T_r])
+  [T_{r+1},\ldots,T_s]
+  \xrightarrow{\sim}
+  (A/\mathfrak J_\lambda)[T_1,\ldots,T_s]
+\]
+definem, por passagem ao limite projetivo, um isomorfismo canônico
+\[
+  (A\{T_1,\ldots,T_r\})\{T_{r+1},\ldots,T_s\}
+  \xrightarrow{\sim}
+  A\{T_1,\ldots,T_s\}
+\]
+\end{env}
+
+\begin{env}[7.5.3]
+\label{0.7.5.3-fr}
+Para todo homomorfismo contínuo $u:A\to B$ de $A$ em um anel linearmente
+topologizado $B$, separado e completo, e todo sistema $(b_1,\ldots,b_r)$ de $r$
+elementos de $B$, existe \emph{um homomorfismo contínuo e um só}
+$\overline u:A\{T_1,\ldots,T_r\}\to B$, tal que $\overline u(a)=u(a)$ para
+todo $a\in A$ e $\overline u(T_j)=b_j$ para $1\leq j\leq r$. Basta,
+com efeito, tomar
+\[
+  \overline u\Bigl(\sum_\alpha c_\alpha T^\alpha\Bigr)
+  =\sum_\alpha u(c_\alpha)b_1^{\alpha_1}\ldots b_r^{\alpha_r}~;
+\]
+as verificações de que a família
+$(u(c_\alpha)b_1^{\alpha_1}\ldots b_r^{\alpha_r})$ é somável em $B$ e
+da continuidade de $\overline u$ são imediatas e deixadas ao leitor. Note-se
+que essa propriedade (para $B$ e os $b_j$ arbitrários)
+\emph{caracteriza} o anel topológico $A\{T_1,\ldots,T_r\}$ a menos de um
+isomorfismo único.
+\end{env}
+
+\begin{proposition}[7.5.4]
+\label{0.7.5.4-fr}
+\begin{enumerate}
+  \item[\textup{(i)}] Se $A$ é um anel admissível, o mesmo ocorre com
+  $A'=A\{T_1,\ldots,T_r\}$.
+  \item[\textup{(ii)}] Sejam $A$ um anel ádico, $\mathfrak J$ um ideal de definição
+  de $A$ tal que $\mathfrak J/\mathfrak J^2$ seja de tipo finito
+\oldpage[0\textsubscript{I}]{71}
+  sobre $A/\mathfrak J$. Se se põe $\mathfrak J'=\mathfrak JA'$, $A'$ é então
+  um anel $\mathfrak J'$-ádico, e
+  $\mathfrak J'/\mathfrak J'^{\,2}$ é de tipo finito sobre
+  $A'/\mathfrak J'$. Se, além disso, $A$ é noetheriano, o mesmo ocorre com
+  $A'$.
+\end{enumerate}
+\end{proposition}
+
+\begin{enumerate}
+  \item[(i)] Se $\mathfrak J$ é um ideal de $A$, $\mathfrak J'$ o ideal de
+  $A'$ formado pelos $\sum_\alpha c_\alpha T^\alpha$ tais que
+  $c_\alpha\in\mathfrak J$ para todo $\alpha$, então
+  $(\mathfrak J')^n\subset(\mathfrak J^n)'$; se $\mathfrak J$ é um ideal de
+  definição de $A$, $\mathfrak J'$ é, portanto, um ideal de definição de $A'$.
+
+  \item[(ii)] Ponhamos $A_i=A/\mathfrak J^{i+1}$ e, para $i\leq j$, seja
+  $u_{ij}$ o homomorfismo canônico
+  $A/\mathfrak J^{j+1}\to A/\mathfrak J^{i+1}$; ponhamos
+  $A'_i=A_i[T_1,\ldots,T_r]$, e seja $u'_{ij}$ o homomorfismo
+  $A'_j\to A'_i$ ($i\leq j$) obtido aplicando $u_{ij}$ aos coeficientes
+  dos polinômios de $A'_j$. Mostremos que o sistema projetivo
+  $(A'_i,u'_{ij})$ verifica as condições de (\EGALink{0.7.2.7}{7.2.7}); como $\mathfrak J'$ é
+  o núcleo de $A'\to A'_0$, isso demonstrará a primeira afirmação de (ii). Ora,
+  é claro que os $u'_{ij}$ são sobrejetivos; o núcleo $\mathfrak J'_i$
+  de $u'_{0i}$ é o conjunto dos polinômios de
+  $A_i[T_1,\ldots,T_r]$ cujos coeficientes estão em
+  $\mathfrak J/\mathfrak J^{i+1}$; em particular, $\mathfrak J'_1$ é
+  o conjunto dos polinômios de $A_1[T_1,\ldots,T_r]$ cujos coeficientes
+  estão em $\mathfrak J/\mathfrak J^2$. Como $\mathfrak J/\mathfrak J^2$
+  é de tipo finito sobre $A_1=A/\mathfrak J^2$, já se vê que
+  $\mathfrak J'_1/\mathfrak J_1'^{\,2}$ é um módulo de tipo finito sobre $A'_1$
+  (ou, o que dá no mesmo, sobre
+  $A'_0=A'_1/\mathfrak J'_1$). Mostremos que o núcleo de $u'_{ij}$ é
+  $\mathfrak J_j'^{\,i+1}$. É evidente que
+  $\mathfrak J_j'^{\,i+1}$ está contido nesse núcleo. Por outro lado, sejam
+  $a_1,\ldots,a_m$ elementos de $\mathfrak J$ cujas classes
+  mod.~$\mathfrak J^2$ geram $\mathfrak J/\mathfrak J^2$; verifica-se
+  imediatamente que as classes mod.~$\mathfrak J^{j+1}$ dos monômios de grau
+  $\leq j$ nos $a_k$ ($1\leq k\leq m$) geram
+  $\mathfrak J/\mathfrak J^{j+1}$, e as classes dos monômios de grau $>i$
+  e $\leq j$ geram, portanto,
+  $\mathfrak J^{i+1}/\mathfrak J^{j+1}$; um monômio nos $T_k$ que tenha tal
+  elemento como coeficiente é, portanto, produto de $i+1$ elementos de
+  $\mathfrak J'_j$, o que estabelece nossa afirmação. Enfim, se $A$ é
+  noetheriano, o mesmo ocorre com
+  $A'/\mathfrak J'=(A/\mathfrak J)[T_1,\ldots,T_r]$, logo $A'$ é noetheriano
+  (\EGALink{0.7.2.8}{7.2.8}).
+\end{enumerate}
+
+\begin{proposition}[7.5.5]
+\label{0.7.5.5-fr}
+Sejam $A$ um anel noetheriano $\mathfrak J$-ádico, $B$ um anel topológico
+admissível, $\varphi:A\to B$ um homomorfismo contínuo, que faz de $B$ uma
+$A$-álgebra. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[a)] $B$ é noetheriano e $\mathfrak JB$-ádico, e
+  $B/\mathfrak JB$ é uma álgebra de tipo finito sobre $A/\mathfrak J$.
+
+  \item[b)] $B$ é topologicamente $A$-isomorfo a $\varprojlim B_n$, onde
+  $B_n=B_m/\mathfrak J^{n+1}B_m$ para $m\geq n$, e $B_1$ é uma álgebra de
+  tipo finito sobre $A_1=A/\mathfrak J^2$.
+
+  \item[c)] $B$ é topologicamente $A$-isomorfo a um quociente de uma álgebra
+  da forma\linebreak $A\{T_1,\ldots,T_r\}$ por um ideal (necessariamente fechado em virtude
+  de \textup{(\EGALink{0.7.3.6}{7.3.6})} e \textup{(\EGALink{0.7.5.4}{7.5.4} (ii))}).
+\end{enumerate}
+\end{proposition}
+
+Como $A$ é noetheriano, o mesmo ocorre com
+$A'=A\{T_1,\ldots,T_r\}$ (\EGALink{0.7.5.4}{7.5.4}), logo \emph{c)} implica que $B$ é noetheriano;
+como $\mathfrak J'=\mathfrak JA'$ é uma vizinhança aberta de 0 em $A'$ tal
+que as $\mathfrak J'^{n}$ formam um sistema fundamental de vizinhanças de 0,
+as imagens $\mathfrak J^nB$ das $\mathfrak J'^{n}$ formam um sistema
+fundamental de vizinhanças de 0 em $B$, e, como se sabe que $B$ é separado e
+completo, $B$ é um anel $\mathfrak JB$-ádico. Enfim, $B/\mathfrak JB$ é
+uma álgebra (sobre $A/\mathfrak J$) quociente de
+$A'/\mathfrak JA'=(A/\mathfrak J)[T_1,\ldots,T_r]$, logo é de tipo finito, o
+que termina de provar que \emph{c)} implica \emph{a)}.
+
+Se $B$ é $\mathfrak JB$-ádico e noetheriano, $B$ é isomorfo a
+$\varprojlim B_n$, onde $B_n=B/\mathfrak J^{n+1}B$ (\EGALink{0.7.2.11}{7.2.11}), e
+$\mathfrak JB/\mathfrak J^2B$ é um módulo de tipo finito sobre
+$B/\mathfrak JB$. Sejam $(a_j)_{1\leq j\leq s}$ um sistema de geradores do
+$(B/\mathfrak JB)$-módulo $\mathfrak JB/\mathfrak J^2B$, e
+$(c_i)_{1\leq i\leq r}$ um sistema de elementos de $B/\mathfrak J^2B$ cujas
+classes
+\oldpage[0\textsubscript{I}]{72}
+mod.~$\mathfrak JB/\mathfrak J^2B$ formam um sistema de geradores da
+$(A/\mathfrak J)$-álgebra $B/\mathfrak JB$; vê-se imediatamente que os $c_i,a_j$
+formam um sistema de geradores da $(A/\mathfrak J^2)$-álgebra
+$B/\mathfrak J^2B$, logo \emph{a)} implica \emph{b)}.
+
+Resta provar que \emph{b)} implica \emph{c)}. A hipótese implica que $B_1$ é um
+anel noetheriano e, como $B_1=B_2/\mathfrak J^2B_2$, tem-se
+$\mathfrak J^2B_1=0$, logo
+$\mathfrak JB_1=\mathfrak JB_1/\mathfrak J^2B_1$ é um $B_0$-módulo de tipo
+finito. As condições de (\EGALink{0.7.2.7}{7.2.7}) são, portanto, verificadas pelo sistema projetivo
+$(B_n)$ e $B$ é um anel $\mathfrak JB$-ádico. Seja
+$(c_i)_{1\leq i\leq r}$ um sistema finito de elementos de $B$ cujas classes
+mod.~$\mathfrak JB$ geram a $(A/\mathfrak J)$-álgebra
+$B/\mathfrak JB$, e cujas combinações lineares com coeficientes em
+$\mathfrak J$ são tais que suas classes mod.~$\mathfrak J^2B$ geram
+o $B_0$-módulo $\mathfrak JB/\mathfrak J^2B$. Existe um
+$A$-homomorfismo contínuo $u$ de $A'=A\{T_1,\ldots,T_r\}$ em $B$ que se
+reduz a $\varphi$ em $A$ e é tal que $u(T_i)=c_i$ para $1\leq i\leq r$
+(\EGALink{0.7.5.3}{7.5.3}); se provarmos que $u$ é \emph{sobrejetivo}, \emph{c)} estará estabelecido, pois de
+$u(A')=B$ deduzir-se-á $u(\mathfrak J^nA')=\mathfrak J^nB$, isto é, $u$
+será um morfismo estrito de anéis topológicos e $B$ será, portanto, isomorfo a um
+quociente de $A'$ por um ideal fechado. Ora, como $B$ é completo para a topologia
+$\mathfrak JB$-ádica, basta ([1], p.~18-07) mostrar que
+o homomorfismo $\operatorname{grad}(A')\to\operatorname{grad}(B)$ deduzido
+canonicamente de $u$ para as filtrações $\mathfrak J$-ádicas em $A'$ e
+$B$ é sobrejetivo. Mas, por definição, os homomorfismos
+$A'/\mathfrak JA'\to B/\mathfrak JB$ e
+$\mathfrak JA'/\mathfrak J^2A'\to\mathfrak JB/\mathfrak J^2B$ deduzidos de $u$
+são sobrejetivos; por indução sobre $n$, deduz-se imediatamente que o mesmo ocorre
+com $\mathfrak JA'/\mathfrak J^nA'\to\mathfrak JB/\mathfrak J^nB$, e
+\emph{a fortiori} com
+$\mathfrak J^nA'/\mathfrak J^{n+1}A'\to
+\mathfrak J^nB/\mathfrak J^{n+1}B$, o que conclui a demonstração.
+
+%
+
+
+%
+\subsection{Anéis completos de frações}
+\label{subsection:0.7.6-fr}
+
+\begin{env}[7.6.1]
+\label{0.7.6.1-fr}
+Sejam $A$ um anel linearmente topologizado, $(\mathfrak J_\lambda)$ um
+sistema fundamental de vizinhanças de 0 em $A$ formado por ideais, $S$ uma parte
+multiplicativa de $A$. Seja $u_\lambda$ o homomorfismo canônico
+$A\to A_\lambda=A/\mathfrak J_\lambda$ e, para
+$\mathfrak J_\mu\subset\mathfrak J_\lambda$, seja $u_{\lambda\mu}$
+o homomorfismo canônico $A_\mu\to A_\lambda$. Ponhamos
+$S_\lambda=u_\lambda(S)$, de modo que
+$u_{\lambda\mu}(S_\mu)=S_\lambda$. Os $u_{\lambda\mu}$ dão
+canonicamente homomorfismos sobrejetivos
+$S_\mu^{-1}A_\mu\to S_\lambda^{-1}A_\lambda$, para os quais esses anéis
+formam um sistema projetivo; denotemos por $A\{S^{-1}\}$ o limite
+projetivo desse sistema. Essa definição não depende do sistema fundamental
+de vizinhanças $(\mathfrak J_\lambda)$ escolhido; com efeito:
+\end{env}
+
+\begin{proposition}[7.6.2]
+\label{0.7.6.2-fr}
+O anel $A\{S^{-1}\}$ é topologicamente isomorfo ao completamento separado do
+anel $S^{-1}A$ para a topologia da qual um sistema fundamental de vizinhanças
+de 0 é formado pelos $S^{-1}\mathfrak J_\lambda$.
+\end{proposition}
+
+Com efeito, se $v_\lambda$ é o homomorfismo canônico
+$S^{-1}A\to S_\lambda^{-1}A_\lambda$ deduzido de $u_\lambda$, o núcleo de
+$v_\lambda$ é $S^{-1}\mathfrak J_\lambda$ e $v_\lambda$ é sobrejetivo,
+de onde a proposição (\EGALink{0.7.2.1}{7.2.1}).
+
+\begin{corollary}[7.6.3]
+\label{0.7.6.3-fr}
+Se $S'$ é a imagem canônica de $S$ no completamento separado $\widehat A$ de
+$A$, $A\{S^{-1}\}$ se identifica canonicamente com
+$\widehat A\{{S'}^{-1}\}$.
+\end{corollary}
+
+Note-se que, mesmo se $A$ é separado e completo, o mesmo não ocorre com
+$S^{-1}A$ para a topologia definida pelos
+$S^{-1}\mathfrak J_\lambda$, como se vê, por exemplo, tomando para $S$
+o conjunto dos $f^n$ ($n\geq0$), onde $f$ é topologicamente nilpotente e não
+nilpotente: com efeito, $S^{-1}A$ não se reduz a 0 e, por outro lado, para todo
+$\lambda$ existe $n$ tal que $f^n\in\mathfrak J_\lambda$, logo
+$1=f^n/f^n\in S^{-1}\mathfrak J_\lambda$ e
+$S^{-1}\mathfrak J_\lambda=S^{-1}A$.
+
+\oldpage[0\textsubscript{I}]{73}
+
+\begin{corollary}[7.6.4]
+\label{0.7.6.4-fr}
+Se, em $A$, $0$ não pertence ao fecho de $S$, o anel $A\{S^{-1}\}$ não se
+reduz a $0$.
+\end{corollary}
+
+Com efeito, $0$ não pertence ao fecho de $\{1\}$ no anel $S^{-1}A$; caso contrário,
+ter-se-ia $1\in S^{-1}\mathfrak J_\lambda$ para todo ideal aberto
+$\mathfrak J_\lambda$ de $A$, e disso resultaria que
+$\mathfrak J_\lambda\cap S\neq\varnothing$ para todo $\lambda$, contrariando
+a hipótese.
+
+\begin{env}[7.6.5]
+\label{0.7.6.5-fr}
+Diremos que $A\{S^{-1}\}$ é o \emph{anel completo das frações} de $A$
+que têm seus denominadores em $S$. Com as notações precedentes, é claro
+que a imagem inversa de $S^{-1}\mathfrak J_\lambda$ em $A$ contém
+$\mathfrak J_\lambda$, logo a aplicação canônica $A\to S^{-1}A$ é
+contínua e, se se compõe essa aplicação com a aplicação canônica
+$S^{-1}A\to A\{S^{-1}\}$, obtém-se um homomorfismo canônico contínuo
+$A\to A\{S^{-1}\}$, limite projetivo dos homomorfismos
+$A\to S_\lambda^{-1}A_\lambda$.
+\end{env}
+
+\begin{env}[7.6.6]
+\label{0.7.6.6-fr}
+O par formado por $A\{S^{-1}\}$ e pela aplicação canônica
+$A\to A\{S^{-1}\}$ é caracterizado pela \emph{propriedade universal}
+seguinte: todo homomorfismo contínuo $u$ de $A$ em um anel linearmente
+topologizado $B$, separado e completo, tal que $u(S)$ seja formado por elementos
+invertíveis em $B$, se fatora de uma só maneira em
+$A\to A\{S^{-1}\}\xrightarrow{u'}B$, onde $u'$ é contínuo. Com efeito, $u$ se
+fatora de uma só maneira em $A\to S^{-1}A\xrightarrow{v'}B$; como, para
+todo ideal aberto $\mathfrak K$ de $B$, $u^{-1}(\mathfrak K)$ contém um
+$\mathfrak J_\lambda$, ${v'}^{-1}(\mathfrak K)$ contém necessariamente
+$S^{-1}\mathfrak J_\lambda$, logo $v'$ é contínuo; como $B$ é separado e
+completo, $v'$ se fatora de uma só maneira em
+$S^{-1}A\to A\{S^{-1}\}\xrightarrow{u'}B$, onde $u'$ é contínuo; de onde nossa
+afirmação.
+\end{env}
+
+\begin{env}[7.6.7]
+\label{0.7.6.7-fr}
+Sejam $B$ um segundo anel linearmente topologizado, $T$ uma parte
+multiplicativa de $B$, $\varphi:A\to B$ um homomorfismo contínuo tal que
+$\varphi(S)\subset T$. Pelo que precede, o homomorfismo contínuo
+$A\xrightarrow{\varphi}B\to B\{T^{-1}\}$ se fatora de modo único em
+$A\to A\{S^{-1}\}\xrightarrow{\varphi'}B\{T^{-1}\}$, onde $\varphi'$ é
+contínuo. Em particular, se $B=A$ e se $\varphi$ é a identidade, vê-se que,
+para $S\subset T$, tem-se um homomorfismo contínuo
+$\rho^{T,S}:A\{S^{-1}\}\to A\{T^{-1}\}$ obtido por passagem ao completamento separado
+a partir de $S^{-1}A\to T^{-1}A$; se $U$ é uma terceira parte
+multiplicativa de $A$ tal que $S\subset T\subset U$, tem-se
+$\rho^{U,S}=\rho^{U,T}\circ\rho^{T,S}$.
+\end{env}
+
+\begin{env}[7.6.8]
+\label{0.7.6.8-fr}
+Sejam $S_1$, $S_2$ duas partes multiplicativas de $A$, e seja $S_2'$ a imagem
+canônica de $S_2$ em $A\{S_1^{-1}\}$; tem-se então um isomorfismo
+topológico canônico
+$A\{(S_1S_2)^{-1}\}\xrightarrow{\sim}A\{S_1^{-1}\}\{{S_2'}^{-1}\}$,
+como se vê partindo do isomorfismo canônico
+$(S_1S_2)^{-1}A\xrightarrow{\sim}{S_2''}^{-1}(S_1^{-1}A)$ (onde $S_2''$ é
+a imagem canônica de $S_2$ em $S_1^{-1}A$), que é bicontínuo.
+\end{env}
+
+\begin{env}[7.6.9]
+\label{0.7.6.9-fr}
+Seja $\mathfrak a$ um ideal \emph{aberto} de $A$; pode-se supor que
+$\mathfrak J_\lambda\subset\mathfrak a$ para todo $\lambda$, e, por conseguinte,
+$S^{-1}\mathfrak J_\lambda\subset S^{-1}\mathfrak a$ no anel
+$S^{-1}A$, isto é, $S^{-1}\mathfrak a$ é um ideal \emph{aberto} de
+$S^{-1}A$; denotaremos por $\mathfrak a\{S^{-1}\}$ seu completamento separado,
+igual a $\varprojlim(S^{-1}\mathfrak a/S^{-1}\mathfrak J_\lambda)$, que é um
+ideal \emph{aberto} de $A\{S^{-1}\}$, isomorfo ao fecho da imagem
+canônica de $S^{-1}\mathfrak a$. Além disso, \emph{o anel discreto
+$A\{S^{-1}\}/\mathfrak a\{S^{-1}\}$ é canonicamente isomorfo a
+$S^{-1}A/S^{-1}\mathfrak a=S^{-1}(A/\mathfrak a)$}. Inversamente, se
+$\mathfrak a'$ é um ideal aberto de $A\{S^{-1}\}$, $\mathfrak a'$ contém
+um ideal da forma $\mathfrak J_\lambda\{S^{-1}\}$, logo é a imagem
+inversa de um ideal de $S^{-1}A/S^{-1}\mathfrak J_\lambda$, que é
+necessariamente (\EGALink{0.1.2.6}{1.2.6}) da forma $S^{-1}\mathfrak a$, onde
+$\mathfrak a\supset\mathfrak J_\lambda$. Conclui-se daí que se tem
+$\mathfrak a'=\mathfrak a\{S^{-1}\}$. Em particular (\EGALink{0.1.2.6}{1.2.6}):
+\end{env}
+
+\begin{proposition}[7.6.10]
+\label{0.7.6.10-fr}
+A aplicação $\mathfrak p\to\mathfrak p\{S^{-1}\}$ é uma bijeção
+crescente do conjunto dos ideais \textup{primos abertos} $\mathfrak p$ de $A$ tais
+que $\mathfrak p\cap S=\varnothing$ sobre o conjunto dos ideais \textup{primos abertos}
+\oldpage[0\textsubscript{I}]{74}
+de $A\{S^{-1}\}$; além disso, o corpo de frações de
+$A\{S^{-1}\}/\mathfrak p\{S^{-1}\}$ é canonicamente isomorfo ao de
+$A/\mathfrak p$.
+\end{proposition}
+
+\begin{proposition}[7.6.11]
+\label{0.7.6.11-fr}
+\begin{enumerate}
+  \item[\rm(i)] Se $A$ é um anel admissível, o mesmo ocorre com
+    $A'=A\{S^{-1}\}$ e, para todo ideal de definição $\mathfrak J$ de $A$,
+    $\mathfrak J'=\mathfrak J\{S^{-1}\}$ é um ideal de definição de $A'$.
+  \item[\rm(ii)] Sejam $A$ um anel ádico, $\mathfrak J$ um ideal de
+    definição de $A$ tal que $\mathfrak J/\mathfrak J^2$ seja de tipo finito
+    sobre $A/\mathfrak J$; então $A'$ é um anel $\mathfrak J'$-ádico e
+    $\mathfrak J'/\mathfrak J'^2$ é de tipo finito sobre
+    $A'/\mathfrak J'$. Se, além disso, $A$ é noetheriano, o mesmo ocorre com
+    $A'$.
+\end{enumerate}
+\end{proposition}
+
+\begin{enumerate}
+  \item[\rm(i)] Se $\mathfrak J$ é um ideal de definição em $A$, é
+    claro que $S^{-1}\mathfrak J$ é um ideal de definição no anel
+    topológico $S^{-1}A$, pois tem-se
+    $(S^{-1}\mathfrak J)^n=S^{-1}\mathfrak J^n$. Sejam $A''$ o anel separado
+    associado a $S^{-1}A$, $\mathfrak J''$ a imagem de $S^{-1}\mathfrak J$ em
+    $A''$; a imagem de $S^{-1}\mathfrak J^n$ é $\mathfrak J''^n$, logo
+    $\mathfrak J''^n$ tende a 0 em $A''$; como $\mathfrak J'$ é
+    o fecho de $\mathfrak J''$ em $A'$, $\mathfrak J'^n$ está contido
+    no fecho de $\mathfrak J''^n$, logo tende a 0 em $A'$.
+  \item[\rm(ii)] Ponhamos $A_i=A/\mathfrak J^{i+1}$ e, para $i\leq j$, seja
+    $u_{ij}$ o homomorfismo canônico
+    $A/\mathfrak J^{j+1}\to A/\mathfrak J^{i+1}$; seja $S_i$ a imagem
+    canônica de $S$ em $A_i$, e ponhamos $A_i'=S_i^{-1}A_i$; seja, enfim,
+    $u_{ij}':A_j'\to A_i'$ o homomorfismo deduzido canonicamente de $u_{ij}$.
+    Mostremos que o sistema projetivo $(A_i',u_{ij}')$ verifica as condições
+    da prop.~(\EGALink{0.7.2.7}{7.2.7}): é claro que os $u_{ij}'$ são sobrejetivos;
+    por outro lado, o núcleo de $u_{ij}'$ é
+    $S_j^{-1}(\mathfrak J^{i+1}/\mathfrak J^{j+1})$ (\EGALink{0.1.3.2}{1.3.2}), igual a
+    $\mathfrak J_j'^{i+1}$, onde
+    $\mathfrak J_j'=S_j^{-1}(\mathfrak J/\mathfrak J^{j+1})$; enfim,
+    $\mathfrak J_1'/\mathfrak J_1'^2=S_1^{-1}(\mathfrak J/\mathfrak J^2)$,
+    e, como $\mathfrak J/\mathfrak J^2$ é de tipo finito sobre
+    $A/\mathfrak J^2$, $\mathfrak J_1'/\mathfrak J_1'^2$ é de tipo finito
+    sobre $A_1'$. Enfim, se $A$ é noetheriano, o mesmo ocorre com
+    $A_0'=S_0^{-1}(A/\mathfrak J)$, o que, pelo corolário (\EGALink{0.7.2.8}{7.2.8}), termina de demonstrar a proposição
+    (\EGALink{0.7.6.11}{7.6.11}).
+\end{enumerate}
+
+\begin{corollary}[7.6.12]
+\label{0.7.6.12-fr}
+Sob as hipóteses de \textup{(\EGALink{0.7.6.11}{7.6.11}, (ii))}, tem-se
+$(\mathfrak J\{S^{-1}\})^n=\mathfrak J^n\{S^{-1}\}$.
+\end{corollary}
+
+Isso resulta, com efeito, de (\EGALink{0.7.2.7}{7.2.7}) e da demonstração de (\EGALink{0.7.6.11}{7.6.11}).
+
+\begin{proposition}[7.6.13]
+\label{0.7.6.13-fr}
+Sejam $A$ um anel ádico noetheriano, $S$ uma parte multiplicativa de $A$;
+então $A\{S^{-1}\}$ é um $A$-módulo plano.
+\end{proposition}
+
+Com efeito, se $\mathfrak J$ é um ideal de definição de $A$,
+$A\{S^{-1}\}$ é o completamento separado do anel noetheriano $S^{-1}A$ munido
+da topologia $S^{-1}\mathfrak J$-pré-ádica; por conseguinte (\EGALink{0.7.3.3}{7.3.3}),
+$A\{S^{-1}\}$ é um $S^{-1}A$-módulo plano; como $S^{-1}A$ é um
+$A$-módulo plano (\EGALink{0.6.3.1}{6.3.1}), a proposição resulta da transitividade da
+planicidade (\EGALink{0.6.2.1}{6.2.1}).
+
+\begin{corollary}[7.6.14]
+\label{0.7.6.14-fr}
+Sob as hipóteses de \textup{(\EGALink{0.7.6.13}{7.6.13})}, seja $S'\subset S$ uma segunda parte
+multiplicativa de $A$; então $A\{S^{-1}\}$ é um
+$A\{{S'}^{-1}\}$-módulo plano.
+\end{corollary}
+
+Com efeito (\EGALink{0.7.6.8}{7.6.8}), $A\{S^{-1}\}$ se identifica canonicamente com
+$A\{{S'}^{-1}\}\{S_0^{-1}\}$, onde $S_0$ é a imagem canônica de $S$ em
+$A\{{S'}^{-1}\}$, e $A\{{S'}^{-1}\}$ é noetheriano (\EGALink{0.7.6.11}{7.6.11}).
+
+\begin{env}[7.6.15]
+\label{0.7.6.15-fr}
+Para todo elemento $f$ de um anel linearmente topologizado $A$,
+denotaremos por $A_{\{f\}}$ o anel completo de frações $A\{S_f^{-1}\}$,
+onde $S_f$ é o conjunto multiplicativo dos $f^n$ ($n\geq 0$); para todo
+ideal aberto $\mathfrak a$ de $A$, escreveremos $\mathfrak a_{\{f\}}$ em
+vez de $\mathfrak a\{S_f^{-1}\}$. Se $g$ é um segundo elemento de $A$, tem-se
+um homomorfismo canônico contínuo $A_{\{f\}}\to A_{\{fg\}}$ (\EGALink{0.7.6.7}{7.6.7}).
+Quando $f$ percorre uma parte multiplicativa $S$ de $A$, os $A_{\{f\}}$
+formam, portanto, um sistema indutivo filtrante de anéis para os homomorfismos
+precedentes; poremos
+$A_{\{S\}}=\varinjlim_{f\in S}A_{\{f\}}$. Para todo $f\in S$, tem-se um
+homomorfismo $A_{\{f\}}\to A\{S^{-1}\}$ (\EGALink{0.7.6.7}{7.6.7}), e
+\oldpage[0\textsubscript{I}]{75}
+esses homomorfismos formam um sistema indutivo; por passagem ao limite
+indutivo, definem, portanto, um homomorfismo canônico
+$A_{\{S\}}\to A\{S^{-1}\}$.
+\end{env}
+
+\begin{proposition}[7.6.16]
+\label{0.7.6.16-fr}
+Se $A$ é um anel noetheriano, $A\{S^{-1}\}$ é um módulo plano sobre
+$A_{\{S\}}$.
+\end{proposition}
+
+Com efeito (\EGALink{0.7.6.14}{7.6.14}), $A\{S^{-1}\}$ é plano sobre cada um dos anéis
+$A_{\{f\}}$ para $f\in S$, e a conclusão resulta de (\EGALink{0.6.2.3}{6.2.3}).
+
+\begin{proposition}[7.6.17]
+\label{0.7.6.17-fr}
+Seja $\mathfrak p$ um ideal primo aberto em um anel admissível $A$, e
+seja $S=A\setmin\mathfrak p$. Então os anéis $A\{S^{-1}\}$ e $A_{\{S\}}$ são
+anéis locais, o homomorfismo canônico
+$A_{\{S\}}\to A\{S^{-1}\}$ é local e os corpos residuais de $A_{\{S\}}$
+e $A\{S^{-1}\}$ são canonicamente isomorfos ao corpo de frações de
+$A/\mathfrak p$.
+\end{proposition}
+
+Com efeito, seja $\mathfrak J\subset\mathfrak p$ um ideal de definição de
+$A$; tem-se $S^{-1}\mathfrak J\subset S^{-1}\mathfrak p=\mathfrak p
+A_{\mathfrak p}$, logo $A_{\mathfrak p}/S^{-1}\mathfrak J$ é um anel
+local; conclui-se de (\EGALink{0.7.1.12}{7.1.12}), (\EGALink{0.7.6.9}{7.6.9}) e (\EGALink{0.7.6.11}{7.6.11}, (i)) que
+$A\{S^{-1}\}$ é um anel local. Ponhamos
+$\mathfrak m=\varinjlim_{f\in S}\mathfrak p_{\{f\}}$, que é um ideal de
+$A_{\{S\}}$; vamos ver que todo elemento de $A_{\{S\}}$ que não pertence
+a $\mathfrak m$ é invertível. Com efeito, tal elemento é a imagem em
+$A_{\{S\}}$ de um elemento $z\in A_{\{f\}}$ que não pertence a
+$\mathfrak p_{\{f\}}$, para um $f\in S$; sua imagem canônica $z_0$ em
+$A_{\{f\}}/\mathfrak J_{\{f\}}=S_f^{-1}(A/\mathfrak J)$ não pertence, portanto,
+a $S_f^{-1}(\mathfrak p/\mathfrak J)$ (\EGALink{0.7.6.9}{7.6.9}), o que significa que
+$z_0=\overline{x}/\overline{f}^k$, onde $x\notin\mathfrak p$ e
+$\overline{x},\overline{f}$ são as classes de $x,f$ mod.~$\mathfrak J$.
+Como $x\in S$, tem-se $g=xf\in S$, e, em $S_g^{-1}A$,
+$y_0=x^{k+1}/g^k$, imagem canônica de $x/f^k\in S_f^{-1}A$, admite um
+inverso $x^{k-1}f^{2k}/g^k$. Isso implica \emph{a fortiori} que a imagem de
+$y_0$ em $S_g^{-1}A/S_g^{-1}\mathfrak J$ é invertível, logo (\EGALink{0.7.6.9}{7.6.9} e
+\EGALink{0.7.1.12}{7.1.12}) a imagem canônica $y$ de $z$ em $A_{\{g\}}$ é invertível;
+a imagem de $z$ em $A_{\{S\}}$ (igual à de $y$) é, por conseguinte,
+invertível. Vê-se, portanto, que $A_{\{S\}}$ é um anel local de ideal maximal
+$\mathfrak m$; além disso, a imagem de $\mathfrak p_{\{f\}}$ em
+$A\{S^{-1}\}$ está contida no ideal maximal $\mathfrak p\{S^{-1}\}$ desse
+anel; \emph{a fortiori}, a imagem de $\mathfrak m$ em
+$A\{S^{-1}\}$ está contida em $\mathfrak p\{S^{-1}\}$, logo
+o homomorfismo canônico $A_{\{S\}}\to A\{S^{-1}\}$ é local. Enfim,
+como todo elemento de $A\{S^{-1}\}/\mathfrak p\{S^{-1}\}$ é imagem de um
+elemento de um anel $S_f^{-1}A$ para um $f\in S$ conveniente,
+o homomorfismo $A_{\{S\}}\to A\{S^{-1}\}/\mathfrak p\{S^{-1}\}$ é
+sobrejetivo e dá, portanto, por passagem aos quocientes, um isomorfismo dos corpos
+residuais.
+
+\begin{corollary}[7.6.18]
+\label{0.7.6.18-fr}
+Sob as hipóteses de \textup{(\EGALink{0.7.6.17}{7.6.17})}, se se supõe, além disso, que $A$ é um anel
+ádico noetheriano, os anéis locais $A\{S^{-1}\}$ e $A_{\{S\}}$ são
+noetherianos, e $A\{S^{-1}\}$ é um $A_{\{S\}}$-módulo fielmente plano.
+\end{corollary}
+
+Já se sabe (\EGALink{0.7.6.11}{7.6.11}, (ii)) que $A\{S^{-1}\}$ é noetheriano e
+$A_{\{S\}}$-plano (\EGALink{0.7.6.16}{7.6.16}); como o homomorfismo
+$A_{\{S\}}\to A\{S^{-1}\}$ é local, conclui-se daí que $A\{S^{-1}\}$ é
+um $A_{\{S\}}$-módulo fielmente plano (\EGALink{0.6.6.2}{6.6.2}), e, por conseguinte, que $A_{\{S\}}$
+é noetheriano (\EGALink{0.6.5.2}{6.5.2}).
+
+
+%
+
+
+%
+\subsection{Produtos tensoriais completados}
+\label{subsection:0.7.7-fr}
+
+\begin{env}[7.7.1]
+\label{0.7.7.1-fr}
+Sejam $A$ um anel linearmente topologizado, $M$, $N$, dois $A$-módulos
+linearmente topologizados. Sejam $\mathfrak J$, $V$, $W$ vizinhanças
+abertas de $0$ em $A$, $M$, $N$ respectivamente, que sejam
+$A$-módulos, e tais que $\mathfrak J.M\subset V$, $\mathfrak J.N\subset W$,
+de modo que $M/V$ e $N/W$ podem ser considerados como
+$(A/\mathfrak J)$-módulos. Quando $\mathfrak J$, $V$, $W$ percorrem os
+sistemas de vizinhanças abertas que verificam as condições precedentes, é
+imediato que os módulos
+$(M/V)\otimes_{A/\mathfrak J}(N/W)$ formam um sistema projetivo de módulos
+\oldpage[0\textsubscript{I}]{76}
+sobre o sistema projetivo de anéis $A/\mathfrak J$; por passagem ao limite
+projetivo, deduz-se daí, portanto, um módulo sobre o completamento separado $\widehat A$
+de $A$, que se chama o \emph{produto tensorial completado} de $M$ e de
+$N$ e que se denota por $(M\otimes_A N)^\wedge$. Se se observa que $M/V$
+é canonicamente isomorfo a $\widehat M/\overline V$, onde $\widehat M$ é
+o completamento separado de $M$ e $\overline V$ o fecho em $\widehat M$ da
+imagem de $V$, vê-se que o produto tensorial completado
+$(M\otimes_A N)^\wedge$ se identifica canonicamente com
+$(\widehat M\otimes_{\widehat A}\widehat N)^\wedge$, que se denota também por
+$\widehat M\widehat\otimes_{\widehat A}\widehat N$.
+\end{env}
+
+\begin{env}[7.7.2]
+\label{0.7.7.2-fr}
+\begin{sloppypar}
+Com as notações precedentes, os produtos tensoriais
+$(M/V)\otimes_A(N/W)$ e
+$(M/V)\otimes_{A/\mathfrak J}(N/W)$ se identificam canonicamente;
+identificam-se, portanto, também com
+$(M\otimes_A N)/(\Im(V\otimes_A N)+\Im(M\otimes_A W))$.
+Conclui-se daí que $(M\otimes_A N)^\wedge$ é o \emph{completamento separado do
+$A$-módulo $M\otimes_A N$, munido da topologia para a qual os
+submódulos}
+\[
+  \Im(V\otimes_A N)+\Im(M\otimes_A W)
+\]
+\emph{formam um sistema fundamental de vizinhanças de $0$} ($V$ e $W$
+percorrendo o conjunto dos submódulos abertos de $M$ e $N$
+respectivamente); diremos, para abreviar, que essa topologia é o
+\emph{produto tensorial} das topologias dadas em $M$ e $N$.
+\end{sloppypar}
+\end{env}
+
+\begin{env}[7.7.3]
+\label{0.7.7.3-fr}
+Sejam $M'$, $N'$ dois $A$-módulos linearmente topologizados,
+$u:M\to M'$, $v:N\to N'$ dois homomorfismos contínuos; é imediato
+que $u\otimes v$ é contínuo para as topologias produtos tensoriais em
+$M\otimes N$ e $M'\otimes N'$ respectivamente; por passagem ao completamento
+separado, deduz-se daí um homomorfismo contínuo
+$(M\otimes N)^\wedge\to(M'\otimes N')^\wedge$, que denotaremos
+por $u\widehat\otimes v$; $(M\otimes_A N)^\wedge$ é, portanto, um
+\emph{bifuntor} em $M$ e $N$ na categoria dos $A$-módulos
+linearmente topologizados.
+\end{env}
+
+\begin{env}[7.7.4]
+\label{0.7.7.4-fr}
+Define-se da mesma maneira o produto tensorial completado de um número finito qualquer
+de $A$-módulos linearmente topologizados; é imediato que esse produto
+possui as propriedades usuais de associatividade e de comutatividade.
+\end{env}
+
+\begin{env}[7.7.5]
+\label{0.7.7.5-fr}
+Se $B$, $C$ são duas $A$-álgebras topológicas linearmente topologizadas,
+a topologia produto tensorial em $B\otimes_A C$ tem como sistema fundamental
+de vizinhanças de $0$ os \emph{ideais}
+$\Im(\mathfrak K\otimes_A C)+\Im(B\otimes_A\mathfrak L)$ da álgebra
+$B\otimes_A C$, com $\mathfrak K$ (resp. $\mathfrak L$) percorrendo o conjunto
+dos ideais abertos de $B$ (resp. $C$). Por conseguinte, $(B\otimes_A C)^\wedge$
+é munido de uma estrutura de \emph{$\widehat A$-álgebra topológica}, limite
+projetivo do sistema projetivo de $(A/\mathfrak J)$-álgebras
+$(B/\mathfrak K)\otimes_{A/\mathfrak J}(C/\mathfrak L)$ ($\mathfrak J$
+ideal aberto de $A$ tal que $\mathfrak J.B\subset\mathfrak K$,
+$\mathfrak J.C\subset\mathfrak L$; sempre existe um tal ideal). Diz-se que
+essa álgebra é o \emph{produto tensorial completado} das álgebras $B$ e
+$C$.
+\end{env}
+
+\begin{env}[7.7.6]
+\label{0.7.7.6-fr}
+Os homomorfismos de $A$-álgebras $b\to b\otimes 1$,
+$c\to 1\otimes c$ de $B$ e $C$ em $B\otimes_A C$ são contínuos
+quando se mune essa última álgebra da topologia produto tensorial;
+por composição com o homomorfismo canônico de $B\otimes_A C$ em seu
+completamento separado, dão, portanto, \emph{homomorfismos canônicos}
+$\rho:B\to(B\otimes_A C)^\wedge$, $\sigma:C\to(B\otimes_A C)^\wedge$.
+A álgebra $(B\otimes_A C)^\wedge$ e os homomorfismos $\rho$ e $\sigma$
+possuem, além disso, a \emph{propriedade universal} seguinte; para toda
+$A$-álgebra linearmente topologizada, separada e completa $D$, e todo
+par de $A$-homomorfismos contínuos $u:B\to D$, $v:C\to D$, existe um
+$A$-homomorfismo contínuo e um só
+$w:(B\otimes_A C)^\wedge\to D$ tal que $u=w\circ\rho$ e
+$v=w\circ\sigma$. Com efeito, já existe um $A$-homomorfismo único
+$w_0:B\otimes_A C\to D$ tal que $u(b)=w_0(b\otimes 1)$ e
+$v(c)=w_0(1\otimes c)$, e tudo se reduz a provar que $w_0$ é \emph{contínuo},
+pois ele dará então um
+
+\oldpage[0\textsubscript{I}]{77}
+
+homomorfismo contínuo $w$ por passagem ao completamento separado. Ora, se
+$\mathfrak M$ é um ideal aberto de $D$, existem por hipótese ideais
+abertos $\mathfrak K\subset B$, $\mathfrak L\subset C$ tais que
+$u(\mathfrak K)\subset\mathfrak M$, $v(\mathfrak L)\subset\mathfrak M$;
+a imagem por $w_0$ de
+$\Im(\mathfrak K\otimes C)+\Im(B\otimes\mathfrak L)$ ainda está
+contida em $\mathfrak M$, de onde nossa afirmação.
+\end{env}
+
+\begin{proposition}[7.7.7]
+\label{0.7.7.7-fr}
+Se $B$ e $C$ são duas $A$-álgebras pré-admissíveis,
+$(B\otimes_A C)^\wedge$ é admissível e, se $\mathfrak K$ \textup{(resp.
+$\mathfrak L$)} é um ideal de definição de $B$ \textup{(resp. $C$)}, o fecho
+em $(B\otimes_A C)^\wedge$ da imagem canônica de
+$\mathfrak H=\Im(\mathfrak K\otimes C)+\Im(B\otimes\mathfrak L)$ é
+um ideal de definição.
+\end{proposition}
+
+Basta mostrar que $\mathfrak H^n$ tende a $0$ para a topologia
+produto tensorial, o que resulta imediatamente da inclusão
+\[
+  \mathfrak H^{2n}\subset
+  \Im(\mathfrak K^n\otimes C)+\Im(B\otimes\mathfrak L^n)
+\]
+
+\begin{proposition}[7.7.8]
+\label{0.7.7.8-fr}
+Sejam $A$ um anel pré-ádico, $\mathfrak J$ um ideal de definição de
+$A$, $M$ um $A$-módulo \emph{de tipo finito}, munido da topologia
+$\mathfrak J$-pré-ádica. Para toda $A$-álgebra topológica ádica e
+noetheriana $B$, $B\otimes_A M$ se identifica com o produto tensorial completado
+$(B\otimes_A M)^\wedge$.
+\end{proposition}
+
+Se $\mathfrak K$ é um ideal de definição de $B$, existe por hipótese
+um inteiro $m$ tal que $\mathfrak J^mB\subset\mathfrak K$, logo
+$\Im(B\otimes_A\mathfrak J^{nm}M)=
+\Im(\mathfrak J^{nm}B\otimes_A M)\subset
+\Im(\mathfrak K^nB\otimes_A M)=\mathfrak K^n(B\otimes_A M)$; conclui-se
+daí que, em $B\otimes_A M$, o produto tensorial das topologias de $B$
+e de $M$ é a topologia $\mathfrak K$-pré-ádica. Como $B\otimes_A M$
+é um $B$-módulo de tipo finito, a proposição resulta imediatamente de (\EGALink{0.7.3.6}{7.3.6}).
+
+
+%
+
+
+%
+\subsection{Topologias nos módulos de homomorfismos}
+\label{subsection:0.7.8-fr}
+
+\begin{env}[7.8.1]
+\label{0.7.8.1-fr}
+Sejam $A$ um anel \emph{$\mathfrak J$-ádico noetheriano}, $M$ e $N$ dois
+$A$-módulos de tipo finito, munidos da topologia $\mathfrak J$-pré-ádica;
+sabe-se (\EGALink{0.7.3.6}{7.3.6}) que são separados e completos; além disso, todo
+$A$-homomorfismo $M\to N$ é automaticamente contínuo, e o $A$-módulo
+$\operatorname{Hom}_A(M,N)$ é de tipo finito. Para todo inteiro $i\geq 0$, ponhamos
+$A_i=A/\mathfrak J^{i+1}$, $M_i=M/\mathfrak J^{i+1}M$,
+$N_i=N/\mathfrak J^{i+1}N$; para $i\leq j$, todo homomorfismo
+$u_j:M_j\to N_j$ aplica $\mathfrak J^{i+1}M_j$ em
+$\mathfrak J^{i+1}N_j$, logo dá, por passagem aos quocientes, um
+homomorfismo $u_i:M_i\to N_i$, o que define um homomorfismo canônico
+$\operatorname{Hom}_{A_j}(M_j,N_j)\to\operatorname{Hom}_{A_i}(M_i,N_i)$; além disso, os
+$\operatorname{Hom}_{A_i}(M_i,N_i)$ constituem um \emph{sistema projetivo} para esses
+homomorfismos, e resulta de (\EGALink{0.7.2.10}{7.2.10}) que há um isomorfismo
+canônico
+\[
+  \varphi:\operatorname{Hom}_A(M,N)\longrightarrow
+  \varprojlim_i\operatorname{Hom}_{A_i}(M_i,N_i).
+\]
+Além disso:
+\end{env}
+
+\begin{proposition}[7.8.2]
+\label{0.7.8.2-fr}
+Se $M$ e $N$ são módulos de tipo finito sobre um anel $\mathfrak J$-ádico
+noetheriano $A$, os submódulos $\operatorname{Hom}_A(M,\mathfrak J^{i+1}N)$ formam um
+sistema fundamental de vizinhanças de $0$ em $\operatorname{Hom}_A(M,N)$ para a
+topologia $\mathfrak J$-ádica, e o homomorfismo canônico
+\[
+  \varphi:\operatorname{Hom}_A(M,N)\longrightarrow
+  \varprojlim_i\operatorname{Hom}_{A_i}(M_i,N_i)
+\]
+é um isomorfismo topológico.
+\end{proposition}
+
+Pode-se, com efeito, considerar $M$ como quociente de um $A$-módulo livre $L$ de
+tipo finito, e, por conseguinte, identificar $\operatorname{Hom}_A(M,N)$ com um submódulo de
+$\operatorname{Hom}_A(L,N)$; nessa identificação,
+$\operatorname{Hom}_A(M,\mathfrak J^{i+1}N)$ é a interseção de $\operatorname{Hom}_A(M,N)$ com
+$\operatorname{Hom}_A(L,\mathfrak J^{i+1}N)$; como a topologia induzida em
+$\operatorname{Hom}_A(M,N)$ pela topologia $\mathfrak J$-ádica de $\operatorname{Hom}_A(L,N)$ é
+a topologia $\mathfrak J$-ádica (\EGALink{0.7.3.2}{7.3.2}), fica-se reduzido a demonstrar a
+primeira afirmação
+
+\oldpage[0\textsubscript{I}]{78}
+
+para $M=L=A^m$; mas então $\operatorname{Hom}_A(L,N)=N^m$,
+$\operatorname{Hom}_A(L,\mathfrak J^{i+1}N)=(\mathfrak J^{i+1}N)^m=
+\mathfrak J^{i+1}N^m$ e o resultado é evidente. Para estabelecer a segunda
+afirmação, notemos que a imagem de $\operatorname{Hom}_A(M,\mathfrak J^{i+1}N)$ em
+$\operatorname{Hom}_{A_j}(M_j,N_j)$ é nula para $j\leq i$, logo $\varphi$ é
+contínuo; inversamente, a imagem inversa em $\operatorname{Hom}_A(M,N)$ do $0$ de
+$\operatorname{Hom}_{A_i}(M_i,N_i)$ é $\operatorname{Hom}_A(M,\mathfrak J^{i+1}N)$, logo $\varphi$
+é bicontínuo.
+
+Se se supõe apenas que $A$ é um anel \emph{$\mathfrak J$-pré-ádico
+noetheriano}, $M$ e $N$ dois $A$-módulos de tipo finito, separados para a
+topologia $\mathfrak J$-pré-ádica, a demonstração precedente mostra que
+a primeira afirmação de (\EGALink{0.7.8.2}{7.8.2}) permanece válida, e que $\varphi$ é um
+isomorfismo topológico de $\operatorname{Hom}_A(M,N)$ sobre um submódulo de
+$\varprojlim_i\operatorname{Hom}_{A_i}(M_i,N_i)$.
+
+\begin{proposition}[7.8.3]
+\label{0.7.8.3-fr}
+Sob as hipóteses de \textup{(\EGALink{0.7.8.2}{7.8.2})}, o conjunto dos homomorfismos injetivos
+\textup{(resp.} sobrejetivos, bijetivos) de $M$ em $N$ é uma parte aberta de
+$\operatorname{Hom}_A(M,N)$.
+\end{proposition}
+
+Com efeito, em virtude de (\EGALink{0.7.3.5}{7.3.5}) e (\EGALink{0.7.1.14}{7.1.14}), para que $u$ seja sobrejetivo, é
+necessário e suficiente que o homomorfismo correspondente
+$u_0:M/\mathfrak JM\to N/\mathfrak JN$ o seja, e o conjunto dos
+homomorfismos sobrejetivos de $M$ em $N$ é, portanto, a imagem inversa pela
+aplicação contínua $\operatorname{Hom}_A(M,N)\to\operatorname{Hom}_{A_0}(M_0,N_0)$ de uma parte
+de um espaço discreto. Mostremos agora que o conjunto dos homomorfismos
+injetivos é aberto; seja $v$ um tal homomorfismo e ponhamos $M'=v(M)$;
+pelo lema de Artin-Rees (\EGALink{0.7.3.2.1}{7.3.2.1}), existe um inteiro $k\geq 0$ tal que
+$M'\cap\mathfrak J^{m+k}N\subset\mathfrak J^mM'$ para todo $m>0$; vamos
+ver que, para $w\in\mathfrak J^{k+1}\operatorname{Hom}_A(M,N)$,
+$u=v+w$ é injetivo, o que concluirá a demonstração. Com efeito, seja
+$x\in M$ tal que $u(x)=0$; provemos que, para todo $i\geq 0$, a relação
+$x\in\mathfrak J^iM$ implica $x\in\mathfrak J^{i+1}M$; disso resultará,
+com efeito,
+\[
+  x\in\bigcap_{i\geq 0}\mathfrak J^iM=(0).
+\]
+Com efeito, tem-se então $w(x)\in\mathfrak J^{i+k+1}N$ e, por outro lado,
+$w(x)=-v(x)\in M'$, logo
+$v(x)\in M'\cap\mathfrak J^{i+k+1}N\subset\mathfrak J^{i+1}M'$, e, como
+$v$ é um isomorfismo de $M$ sobre $M'$, $x\in\mathfrak J^{i+1}M$;
+c.q.d.
+
+\begin{flushright}
+\emph{(Continua.)}
+\end{flushright}
+
+%
+
+\clearpage\EGAResetCounters\phantomsection\addcontentsline{toc}{chapter}{Capítulo I — A linguagem dos esquemas}
+
+%
+\clearpage
+\oldpage[I]{79}
+\phantomsection
+\label{chapter:I-fr}
+\begin{center}
+{\large CAPÍTULO PRIMEIRO\par}
+\vspace{1.5em}
+{\Large\bfseries A LINGUAGEM DOS ESQUEMAS\par}
+\vspace{1.8em}
+{\bfseries Sumário\par}
+\end{center}
+\medskip
+\begin{tabular}{@{}r@{\ }l@{}}
+\S~1.  & Esquemas afins.\\
+\S~2.  & Pré-esquemas e morfismos de pré-esquemas.\\
+\S~3.  & Produtos de pré-esquemas.\\
+\S~4.  & Subpré-esquemas e morfismos de imersão.\\
+\S~5.  & Pré-esquemas reduzidos; condição de separação.\\
+\S~6.  & Condições de finitude.\\
+\S~7.  & Aplicações racionais.\\
+\S~8.  & Os esquemas de Chevalley.\\
+\S~9.  & Complementos sobre os feixes quase-coerentes.\\
+\S~10. & Esquemas formais.
+\end{tabular}\par
+\medskip
+Os \S\S~1 a~8 quase nada fazem além de desenvolver uma linguagem, aquela que será utilizada em toda a continuação. Observemos, contudo, que, em conformidade com o espírito geral deste Tratado, os \S\S~7 e~8 serão menos utilizados que os outros, e de maneira menos essencial; aliás, só se falou dos esquemas de Chevalley para estabelecer a ligação com a linguagem de Chevalley~\cite{I-1} e Nagata~\cite{I-9}. O \S~9 dá definições e resultados sobre os feixes quase-coerentes, alguns dos quais já não se limitam a uma tradução em linguagem «geométrica» de noções conhecidas de Álgebra comutativa, mas já são de natureza global; serão indispensáveis, desde os capítulos seguintes, no estudo global dos morfismos. Por fim, o \S~10 introduz uma generalização da noção de esquema, que nos servirá de intermediário no capítulo~III para formular e demonstrar de maneira cômoda os resultados fundamentais do estudo cohomológico dos morfismos próprios; por outro lado, assinalemos que a noção de esquema formal parece indispensável para exprimir certos fatos da «teoria dos módulos» (problemas de classificação das variedades algébricas). Os resultados do \S~10 não serão utilizados antes do \S~3 do capítulo~III, e recomenda-se omitir sua leitura até lá.
+\clearpage
+
+%
+
+
+%

@@ -1,0 +1,684 @@
+% Notas adicionais: exame da edição de 29 de novembro de 2026.
+% A numeração continua após as 54 notas efetivamente contidas no anexo francês.
+\section{Notas adicionais: reexame dos registros de 28 de novembro de 2026}
+\label{notas:reexame-20261129}
+
+As notas que seguem distinguem os enunciados dos autores dos passos auxiliares
+de suas demonstrações. A expressão ``leitura impressa'' designa a leitura da
+transcrição diplomática fornecida; não constitui alegação de cotejo novo com
+uma digitalização do impresso. Cada passagem foi lida também no francês corrente
+e no português publicado. As verificações aqui escritas foram realizadas nesta
+edição por GPT-6 Astra, OpenAI, ChatGPT Pro mode, em 29 de novembro de 2026;
+o modo não expõe uma configuração de esforço. Os identificadores N055--N073
+associam as notas aos eventos e às fontes em \texttt{CHECK\_EVENTS.tsv} e
+\texttt{INVENTARIO\_ACHADOS.tsv}. Uma tradução ou uma comparação textual não
+é contada como demonstração.
+
+\subsection{Restrição de escalares em 0, 1.2.4}
+\label{note:run-restriction-scalars}
+\paragraph{Lugar e leitura.}
+Em \EGANoteLink{0.1.2.4}{$\mathbf0_{\mathrm I}$, 1.2.4}, o parêntese
+descreve a estrutura de ``$B$-módulo em $N$ definida por $u:A\to B$'',
+embora se esteja considerando um homomorfismo de $A$-módulos
+$v:M\to N$. A estrutura de $B$-módulo em $N$ já foi dada; o homomorfismo
+$u$ fornece a estrutura de \emph{$A$-módulo} por restrição de escalares.
+
+\paragraph{Refinamento e verificação.}
+Defina-se $a\cdot n=u(a)n$. Como $u$ preserva soma, produto e unidade,
+tem-se $(a+a')n=an+a'n$, $(aa')n=a(a'n)$ e $1_An=n$; obtém-se assim
+um $A$-módulo. Se $u(s)$ é invertível para $s\in S$, a fatoração da
+localização é dada explicitamente por
+\[
+ v^*(m/s)=u(s)^{-1}v(m).
+\]
+Se $m/s=m'/s'$, existe $t\in S$ com
+$t(s'm-sm')=0$; a $A$-linearidade de $v$ e a invertibilidade de $u(t)$,
+$u(s)$ e $u(s')$ dão a igualdade das duas imagens. A fórmula é
+$S^{-1}A$-linear e sua unicidade resulta de $m/s=(1/s)(m/1)$.
+O refinamento corrige apenas o anel que atua no parêntese.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_I\_II\_FINISH}, 28 de novembro de 2026,
+evento \texttt{0.1.2.4:restriction-of-scalars}. A corrente portuguesa
+já conserva esta emenda; a diplomática conserva $B$ e a nota explicativa.
+Eventos desta edição: N055, verificação dirigida da restrição e da fatoração;
+a afirmação geral da propriedade universal não foi tomada como mera correção
+de terminologia.
+
+\subsection{Componentes do morfismo na nota de 0, 3.2.2}
+\label{note:run-canonical-components}
+\paragraph{Lugar e leitura.}
+A nota de rodapé de
+\EGANoteLink{0.3.2.2}{$\mathbf0_{\mathrm I}$, 3.2.2} apresenta
+$\rho_{\alpha\beta}=(\rho_V'')$ como definido pela compatibilidade
+\[
+ \rho_W^V\circ\rho_V''=\rho_W^{V'}\circ\rho_{V'}''.
+\]
+Essa compatibilidade não determina, por si só, as componentes do morfismo.
+
+\paragraph{Refinamento e verificação.}
+As componentes canônicas são
+$\rho_V''=\rho_V^{U_\alpha}$. A transitividade das restrições implica
+então a igualdade exibida, pois ambos os membros são
+$\rho_W^{U_\alpha}$. Para ver que a condição impressa não é uma
+definição unívoca, tome-se um espaço com um único ponto, a base formada
+pelo próprio espaço e um feixe de conjuntos cujo valor é $\{0,1\}$.
+Tome-se a cobertura com um único aberto. A condição reduz-se à
+igualdade tautológica $\rho''=\rho''$;
+tanto a identidade quanto a aplicação constante de valor $0$ a satisfazem.
+A restrição canônica é a identidade, de modo que a compatibilidade sozinha
+admite escolhas indevidas. A definição explícita das componentes recupera
+o diagrama de colagem utilizado no enunciado.
+
+\paragraph{Origem e eventos.}
+Emenda herdada R588, conservada e descrita pela execução
+\texttt{EGA\_PTBR\_I\_II\_FINISH}, nos registros do capítulo 0 e na
+decisão D005. O reexame N056 confirma a insuficiência da caracterização
+literal e verifica a compatibilidade das componentes canônicas. A variante
+``base da topologia de $U$'', já tratada nas notas francesas, é uma questão
+distinta da explicitação aqui examinada.
+
+\subsection{Subsistemas projetivos em 0, 3.2.6}
+\label{note:run-projective-subsystem}
+\paragraph{Lugar e leitura.}
+Em \EGANoteLink{0.3.2.6}{$\mathbf0_{\mathrm I}$, 3.2.6}, a identificação
+canônica de $\varprojlim\mathfrak H_\lambda$ com um subfeixe de
+$\varprojlim\mathcal F_\lambda$ é enunciada para um sistema projetivo
+$(\mathfrak H_\lambda)$ cujos termos são subfeixes dos
+$\mathcal F_\lambda$. É necessário que as inclusões sejam compatíveis
+com os morfismos de transição: trata-se de um \emph{subsistema}.
+
+\paragraph{Refinamento e verificação.}
+Num espaço com um único ponto, considerem-se dois índices $1\geq0$,
+$F_0=F_1=\{0,1\}$ e a transição identidade. Ponham-se
+$H_0=\{0\}$, $H_1=\{1\}$, com a única aplicação $H_1\to H_0$.
+Cada $H_i$ é subconjunto de $F_i$, mas as inclusões não comutam com a
+transição. O único elemento de $\varprojlim H_i$ é o par $(0,1)$,
+que não pertence ao subconjunto diagonal $\varprojlim F_i$.
+Logo as inclusões termo a termo não produzem a identificação declarada.
+Se, ao contrário, os $H_\lambda$ formam um subsistema, uma família
+compatível de seções dos $H_\lambda$ é também uma família compatível de
+seções dos $F_\lambda$; a aplicação resultante é injetiva em cada aberto
+e comuta com as restrições. Define, portanto, o subfeixe afirmado.
+
+\paragraph{Origem e eventos.}
+Emenda herdada R590, conservada pela execução
+\texttt{EGA\_PTBR\_I\_II\_FINISH}, decisão D005 e revisão final do
+capítulo 0. N057 verifica o contraexemplo à leitura sem compatibilidade e
+o refinamento por subsistemas. A exatidão à esquerda, enunciada na mesma
+passagem para grupos comutativos, não é objeto deste evento.
+
+\subsection{O ponto imagem na correspondência de I, 2.4.5}
+\label{note:run-local-closed-point}
+\paragraph{Lugar e leitura.}
+\EGANoteLink{I.2.4.5}{I, 2.4.5} afirma, após uma observação sobre
+homomorfismos \emph{locais} $A\to K$, que os morfismos
+$\operatorname{Spec}(K)\to\operatorname{Spec}(A)$ correspondem aos
+monomorfismos $A/\mathfrak m\to K$. A frase final precisa limitar-se
+aos morfismos cujo ponto imagem é o ponto fechado $\mathfrak m$.
+
+\paragraph{Contraexemplo e refinamento.}
+A inclusão $\mathbb Q[t]_{(t)}\to\mathbb Q(t)$ tem núcleo $(0)$,
+e o morfismo de espectros correspondente envia o único ponto ao ponto
+genérico, não ao ponto fechado $(t)$. Não se fatora pelo corpo residual
+$\mathbb Q[t]_{(t)}/(t)$, pois $t$ tem imagem não nula.
+Em geral, o ponto imagem de um homomorfismo $\varphi:A\to K$ é
+$\ker\varphi$. Assim, ele é $\mathfrak m$ se e somente se
+$\ker\varphi=\mathfrak m$, o que equivale a uma fatoração
+$A\to A/\mathfrak m\hookrightarrow K$. O segundo homomorfismo é
+injetivo porque seu domínio é um corpo e ele preserva a unidade.
+Isso verifica exatamente a correspondência com a condição adicional.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_I\_II\_FINISH}, 28 de novembro de 2026,
+identificadores \texttt{I.2.4.5:printed-unrestricted-correspondence} e
+\texttt{I.2.4.5:closed-point-correspondence}. A corrente portuguesa
+já contém a condição e sua nota; a diplomática conserva a omissão.
+N058 refuta a correspondência irrestrita e verifica a correspondência
+refinada, sem atribuir a refutação ao restante de I, 2.4.
+
+\subsection{As duas origens da reta em I, 5.5.11}
+\label{note:run-doubled-origin}
+\paragraph{Lugar e leitura.}
+Na reta com origem duplicada de
+\EGANoteLink{I.5.5.11}{I, 5.5.11}, a leitura impressa põe
+$\mathfrak j_y=(0)$ no ponto cuja fibra contém duas origens, e
+$\mathfrak j_y\neq(0)$ nos demais pontos.
+
+\paragraph{Refinamento e verificação.}
+As duas cópias de $\operatorname{Spec}(K[s])$ são coladas no aberto
+$D(s)$. O ideal primo $(0)$ não contém $s$, portanto pertence a esse
+aberto e suas duas cópias são identificadas. Já um ideal primo que
+contém $s$ é necessariamente $(s)$, pois $K[s]/(s)=K$ é corpo.
+Esse ponto está fora do aberto de colagem, de modo que suas duas cópias
+permanecem distintas. Logo a fibra de dois pontos está sobre $(s)$,
+e as outras fibras contêm um único ponto. O refinamento troca $(0)$
+por $(s)$ nas duas condições, preservando todo o restante do exemplo.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_I\_II\_FINISH}, 28 de novembro de 2026,
+identificadores \texttt{I.5.5.11:printed-origin-ideal} e
+\texttt{I.5.5.11:origin-ideal-corrected}. N059 reconfirma a distinção
+entre origem e ponto genérico e a descrição das fibras. A corrente
+portuguesa aplica a emenda com nota; a diplomática conserva $(0)$.
+
+\subsection{Qual condição falha no plano duplicado de I, 5.5.11}
+\label{note:run-doubled-plane}
+\paragraph{Lugar e leitura.}
+Na parte final de \EGANoteLink{I.5.5.11}{I, 5.5.11}, a leitura
+impressa afirma que nenhuma das duas condições de
+\EGANoteLink{I.5.5.6}{I, 5.5.6} é satisfeita pelo plano com origem
+duplicada. Para a cobertura ali dada, somente a primeira falha.
+
+\paragraph{Refinamento e verificação.}
+Ponham-se $A=K[s,t]$, $Y=\operatorname{Spec}(A)$ e
+$U=D(s)\cup D(t)$. A condição de colagem de seções, dentro do corpo
+$K(s,t)$, dá
+\[
+ \Gamma(U,\mathscr O_Y)=A_s\cap A_t=A.
+\]
+Com efeito, se $a/s^m=b/t^n$, então $t^na=s^mb$; como $s$ e $t$
+são primos não associados no anel fatorial $K[s,t]$, $s^m$ divide
+$a$, e a fração pertence a $A$. A inclusão recíproca é imediata.
+Assim, as imagens dos anéis das duas cópias de $Y$ geram o anel de
+seções da interseção: a segunda condição é satisfeita. Se $U$ fosse
+afim, sua inclusão em $Y$ seria o morfismo afim induzido pelo
+isomorfismo identidade em $A$ e, portanto, seria um isomorfismo.
+Isso é impossível, pois a origem $(s,t)$ não pertence a $U$.
+Logo a interseção não é afim, que é precisamente a falha da primeira
+condição.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_I\_II\_FINISH}, 28 de novembro de 2026,
+identificadores \texttt{I.5.5.11:printed-plane-neither-condition} e
+\texttt{I.5.5.11:plane-first-condition-only}. N060 verifica a
+interseção dos anéis e a não afinidade. A emenda já está na corrente
+portuguesa, com nota; a diplomática conserva a afirmação impressa.
+
+\subsection{O traço de um fechado em I, 8.2.2}
+\label{note:run-closed-trace}
+\paragraph{Lugar e leitura.}
+Na demonstração de \EGANoteLink{I.8.2.2}{I, 8.2.2}, define-se $F$
+como o traço em $W$ de $V(\mathfrak a)\subset U$, mas aparece depois
+$x\in V(\mathfrak a)=W\cap F$ para $x\in U$.
+
+\paragraph{Refinamento e verificação.}
+Por definição do traço, $F=W\cap V(\mathfrak a)$, e o passo diz
+respeito a $x\in W$. Para tais $x$, a condição
+$\mathfrak a\subset\mathfrak m_x$ equivale a $x\in V(\mathfrak a)$
+e, portanto, a $x\in F$. A igualdade literal da leitura impressa
+falha já com $X=U=\operatorname{Spec}(k[t])$, $V=W=D(t)$,
+$\mathfrak a=(0)$ e $F=W$. Nesse caso, $V(\mathfrak a)=U$, enquanto
+$W\cap F=W\neq U$, pois $(t)$ pertence somente a $U$.
+A correção verifica a igualdade $\psi(F)=V(\mathfrak aC)$ utilizada
+no argumento, sem alterar a proposição.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_I\_II\_FINISH}, revisão
+\texttt{audit\_I\_06\_10}, 28 de novembro de 2026. N061 reexamina a
+igualdade auxiliar e o domínio do ponto. A corrente portuguesa já
+traz ambos os ajustes e sua nota; a diplomática conserva a leitura
+impressa.
+
+\subsection{O anel e seu espectro em II, 2.4.3}
+\label{note:run-affine-chart-spectrum}
+\paragraph{Lugar e leitura.}
+Em \EGANoteLink{II.2.4.3}{II, 2.4.3}, os esquemas afins
+$D_+(T_1)$ e $D_+(T_2)$ de
+$\operatorname{Proj}(K[T_1,T_2])$ são ditos canonicamente isomorfos
+a $K[T]$. O termo que designa o esquema deve ser
+$\operatorname{Spec}(K[T])$; equivalentemente, são seus anéis que
+são isomorfos a $K[T]$.
+
+\paragraph{Verificação.}
+O anel de $D_+(T_1)$ é a parte de grau zero de
+$K[T_1,T_2]_{T_1}$, isto é, $K[T_2/T_1]$; analogamente, o anel
+de $D_+(T_2)$ é $K[T_1/T_2]$. Os homomorfismos que enviam $T$
+respectivamente a $T_2/T_1$ e $T_1/T_2$ identificam esses anéis
+com $K[T]$. A construção de $\operatorname{Proj}$ fornece os
+isomorfismos dos abertos com seus espectros. No aberto comum, as
+duas coordenadas são inversas, recuperando a colagem da reta
+projetiva. A observação é uma correção do tipo do objeto escrito,
+não um contraexemplo à construção.
+
+\paragraph{Origem e eventos.}
+Leitura duvidosa registrada em \texttt{records/egaII\_audit/REVIEW.md}
+da execução \texttt{EGA\_PTBR\_I\_II\_FINISH}, 28 de novembro de 2026.
+N062 confere os dois anéis de grau zero e a interpretação correta.
+Ambas as traduções publicadas conservam $K[T]$; a nota explicita o
+objeto pretendido.
+
+\subsection{A seção e os graus na demonstração de II, 3.8.5}
+\label{note:run-section-indices}
+\paragraph{Lugar e leitura.}
+No último parêntese da demonstração de
+\EGANoteLink{II.3.8.5}{II, 3.8.5}, introduz-se uma seção
+$f_{ij}$, mas escreve-se depois que $f|V$ é uma base de
+$\Gamma(V,\mathcal L^{\otimes n})$, sem definir a seção $f$.
+Deve-se ler $f_{ij}|V$, após a escolha dos graus comuns efetuada
+no argumento.
+
+\paragraph{Verificação da seção.}
+Por definição de $X_{f_{ij}}$, o germe de $f_{ij}$ gera o módulo
+invertível em todo ponto desse aberto. Numa trivialização local,
+$f_{ij}$ é o produto de uma base por uma função cujo germe é
+invertível; restringindo a um aberto afim onde essa função é
+invertível, $f_{ij}$ torna-se uma base. Isso justifica exatamente
+o parêntese com os índices restaurados.
+
+\paragraph{Verificação adicional dos graus.}
+O reexame encontra também na mesma passagem a relação
+$\rho m_{ijk}n_{ij}=n$ junto das substituições
+$s_{ij}\mapsto s_{ij}^{\rho}$ e
+$t_{ijk}\mapsto t_{ijk}s_{ij}^{\rho-m_{ijk}}$. A igualdade que
+compatibiliza \emph{essas} substituições é
+$\rho n_{ij}=n$. De fato, ambos os novos elementos têm grau
+$\rho n_{ij}$, e o quociente de seções é conservado:
+\[
+ \frac{t_{ijk}s_{ij}^{\rho-m_{ijk}}}{s_{ij}^{\rho}}
+ =\frac{t_{ijk}}{s_{ij}^{m_{ijk}}}.
+\]
+Escolha-se $n$ múltiplo comum positivo suficientemente grande dos
+$m_{ijk}n_{ij}$ e ponha-se $\rho_{ij}=n/n_{ij}$; então
+$\rho_{ij}\geq m_{ijk}$ para todos os índices considerados.
+Isso torna não negativos os expoentes e põe os elementos em grau
+$n$. A relação literal não basta: com $m_{ijk}=2$, $n_{ij}=1$ e
+$n=2$, ela dá $\rho=1$, deixando $s_{ij}^{\rho}$ em grau $1$ e
+produzindo o expoente $-1$ no multiplicador.
+
+\paragraph{Origem e eventos.}
+A falta dos índices de $f$ foi registrada em
+\texttt{records/egaII\_audit/REVIEW.md}, execução
+\texttt{EGA\_PTBR\_I\_II\_FINISH}, 28 de novembro de 2026.
+A verificação dos graus é adicional desta edição e é distinguida
+em N063b de N063a, relativo à seção. Não se declara aqui uma nova
+prova de toda a proposição. As leituras dos autores permanecem
+identificadas como tais nos leitores.
+
+\subsection{Uma sobrejeção formalmente suave em 0, 19.10.3(i)}
+\label{note:run-formally-smooth-quotient}
+\paragraph{Lugar e leitura.}
+\EGANoteLink{0.19.10.3}{$\mathbf0_{\mathrm{IV}}$, 19.10.3(i)}
+afirma que, sendo $\rho:A\to B$ sobrejetivo, $B$ só é formalmente
+suave sobre $A$ se $\rho$ é bijetivo. A afirmação literal é falsa.
+
+\paragraph{Contraexemplo verificado.}
+Sejam $A=k\times k$, $B=k$ e $\rho$ a primeira projeção.
+Dada uma $A$-álgebra $E$, um ideal nilpotente $J\subset E$ e um
+$A$-homomorfismo $u:B\to E/J$, a imagem $e$ de $(0,1)$ em $E$
+pertence a $J$ e satisfaz $e^2=e$. Um idempotente nilpotente é
+nulo: de $e^2=e$ segue $e^r=e$ para todo $r\geq1$. Assim, o
+homomorfismo estrutural $A\to E$ anula o segundo fator e se
+fatora unicamente por $B$. Essa fatoração levanta $u$, pois os
+dois homomorfismos compostos com a sobrejeção $\rho$ coincidem.
+Logo $B$ é formalmente étale, em particular formalmente suave,
+mas $\rho$ não é injetivo. Trata-se igualmente da localização
+de $A$ no idempotente $(1,0)$; cf.
+\EGANoteLink{0.19.10.3}{19.10.3(ii)} e, para a propriedade
+geral de localizações, \href{https://stacks.math.columbia.edu/tag/00UP}{Stacks Project, 10.150.5}.
+
+\paragraph{Refinamento verificado.}
+Se se supõe além disso que $\ker\rho$ é nilpotente, a afirmação
+torna-se verdadeira. Aplique-se o levantamento a $E=A$,
+$J=\ker\rho$ e $u=1_B$. O levantamento $v:B\to A$, por ser
+$A$-linear como homomorfismo de álgebras, satisfaz
+$v\rho=1_A$, portanto $\rho$ é injetivo. A recíproca é
+imediata quando $\rho$ é isomorfismo.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_IV1\_FINISH}, registro
+\texttt{agent\_19\_20/NOTA\_19\_10\_3.md}, 28 de novembro de 2026.
+N064 verifica diretamente o contraexemplo e o refinamento por núcleo
+nilpotente. Ambas as camadas portuguesas conservaram a afirmação
+fornecida; a presente nota limita a refutação à última frase de (i).
+
+\subsection{Completude na classificação de 0, 22.2.6}
+\label{note:run-completeness}
+\paragraph{Lugar e leitura.}
+\EGANoteLink{0.22.2.6}{$\mathbf0_{\mathrm{IV}}$, 22.2.6}
+afirma que a $k$-álgebra local noetheriana formalmente suave, de
+corpo residual fixado $K$, é determinada por sua dimensão.
+Ao contrário de
+\EGANoteLink{0.22.2.4}{22.2.4} e
+\EGANoteLink{0.22.2.5}{22.2.5}, o enunciado não exige
+completude. Essa hipótese é necessária para a unicidade indicada.
+
+\paragraph{Contraexemplo verificado.}
+Tomem-se $k=K=\mathbb Q$,
+$A_1=\mathbb Q[t]_{(t)}$ e $A_2=\mathbb Q[[t]]$.
+São anéis locais noetherianos regulares de dimensão $1$, de
+corpo residual $\mathbb Q$. Ambos são formalmente suaves para
+a topologia $(t)$-ádica. Com efeito, um homomorfismo contínuo
+para uma álgebra discreta $E/J$, com $J$ nilpotente, envia $t$
+a um elemento nilpotente. Qualquer levantamento $e\in E$ desse
+elemento é nilpotente: se $\bar e^r=0$ e $J^s=0$, então
+$e^{rs}=0$. A avaliação $t\mapsto e$ define um levantamento
+em $A_1$, pois os denominadores com termo constante não nulo
+tornam-se unidades, e em $A_2$, pois cada série se avalia por
+uma soma finita. Os levantamentos são contínuos porque alguma
+potência de $t$ é anulada.
+Contudo, $A_1$ é enumerável e $A_2$ não é: todas as séries de
+coeficientes em $\{0,1\}$ pertencem ao segundo. Portanto não
+são sequer equipotentes, e não podem ser isomorfos.
+
+\paragraph{Refinamento e alcance.}
+A classificação por dimensão deve restringir-se às álgebras
+\emph{completas}. Sob a classificação de 22.2.5, duas injeções
+de $\Upsilon_{K/k}$ em espaços vetoriais de mesma dimensão finita
+são conjugadas por um isomorfismo dos espaços de chegada:
+estendem-se bases das imagens a bases completas. Assim se obtém
+a unicidade pretendida; a existência já é produzida por 22.2.5
+no âmbito completo. Verifica-se essa dedução, não uma nova prova
+independente de toda a classificação.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_IV1\_FINISH}, registro
+\texttt{agent\_21\_22/SOURCE\_ISSUE\_22\_2\_6.md}, 28 de novembro de 2026.
+N065 separa o contraexemplo, a verificação da suavidade topológica
+e a dedução condicional do refinamento. Ambas as traduções
+publicadas conservam o enunciado sem completude.
+
+\subsection{Apresentação finita, não projetividade, em IV, 2.5.8.7}
+\label{note:run-endomorphism-module}
+\paragraph{Lugar e leitura.}
+Na redução de \EGANoteLink{IV.2.5.8.7}{IV, 2.5.8.7}, sob a
+hipótese (ii) de \EGANoteLink{IV.2.5.8}{2.5.8}, escreve-se
+que $C=\operatorname{End}_B(V)$ é um $A$-módulo projetivo de
+tipo finito, por ser somando direto de $V^n$. A hipótese faz
+$V$ projetivo sobre $B$, mas somente de apresentação finita
+sobre $A$.
+
+\paragraph{Contraexemplo verificado.}
+Ponham-se $A=k[\varepsilon]/(\varepsilon^2)$,
+$B=V=W=k$ e $A'=A$. O anel $A$ é local; $B$ é finito sobre
+$A$; $V$ é livre de posto $1$ sobre $B$ e de apresentação
+finita sobre $A$; a mudança $A\to A'$ é fielmente plana.
+Tem-se $C=k$. Se $k$ fosse projetivo sobre $A$, a sobrejeção
+$A\to k$ admitiria seção $A$-linear. A imagem de $1$ teria a
+forma $1+a\varepsilon$ e deveria ser anulada por $\varepsilon$,
+mas $\varepsilon(1+a\varepsilon)=\varepsilon\neq0$.
+Portanto a afirmação auxiliar de projetividade é falsa.
+
+\paragraph{Refinamento verificado.}
+Como somando direto de $V^n$, $C$ é de \emph{apresentação
+finita sobre $A$}. Essa é a propriedade necessária à redução:
+o módulo regular à direita de $C$ é livre de posto $1$ sobre
+$C^{\mathrm{op}}$, e $C^{\mathrm{op}}$ continua finito como
+$A$-módulo. As condições da alternativa (ii) ficam, assim,
+disponíveis sobre o novo anel. Não se refuta 2.5.8; no
+contraexemplo sua conclusão é satisfeita, pois $V=W$.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_IV2\_FINISH}, revisões
+\texttt{existing\_2\_4\_2\_8} e \texttt{targeted\_review},
+28 de novembro de 2026. N066 verifica a não cisão e a
+propriedade suficiente herdada pelo somando direto. A leitura
+auxiliar é conservada no texto autoral das duas camadas e
+explicada aqui.
+
+\subsection{A família de subálgebras em IV, 2.7.1.1}
+\label{note:run-finite-type-subalgebras}
+\paragraph{Lugar e leitura.}
+Na prova de \EGANoteLink{IV.2.7.1.1}{IV, 2.7.1.1},
+$(B_\alpha)$ é chamada apenas de família filtrante das
+sub-$A$-álgebras de $B$. Para que a igualdade final
+$B=B_\alpha$ prove a finitude de tipo, a família deve ser
+a das subálgebras \emph{de tipo finito}. A família literal de
+todas as subálgebras contém o próprio $B$ e não fornece essa
+conclusão.
+
+\paragraph{Refinamento e verificação.}
+Se $A'$ é fielmente plano sobre $A$ e
+$B'=B\otimes_A A'$ é gerada por $x'_1,\ldots,x'_r$, escreva-se
+$x'_i=\sum_j b_{ij}\otimes a'_{ij}$ e ponha-se
+$B_0=A[b_{ij}]$. Há apenas um número finito de coeficientes,
+portanto $B_0$ é de tipo finito. A planicidade identifica
+$B_0\otimes_A A'$ com uma subálgebra de $B'$; como ela contém
+todos os $x'_i$, é igual a $B'$. Logo
+$(B/B_0)\otimes_A A'=0$, e a fidelidade implica $B/B_0=0$.
+Obtém-se $B=B_0$, como desejado. A escolha explicita a
+qualificação omitida, sem refutar o lema. A mesma prova local
+é registrada no
+\href{https://stacks.math.columbia.edu/tag/05N4}{Stacks Project, 10.126.1}.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_IV2\_FINISH}, revisões
+\texttt{existing\_2\_4\_2\_8} e \texttt{targeted\_review},
+28 de novembro de 2026. N067 verifica somente a descida da
+finitude de tipo e a função da qualificação; não atribui nova
+verificação à segunda parte do lema, sobre apresentação finita.
+
+\subsection{As quatro remissões a IV, 2.6.2(v)}
+\label{note:run-quasicompact-reference}
+\paragraph{Lugares e leitura.}
+As provas de \EGANoteLink{IV.2.7.1}{IV, 2.7.1}, itens
+(v), (xi) e (xiii)--(xiv), e de
+\EGANoteLink{IV.2.7.2}{IV, 2.7.2}, remetem a 2.6.2(v).
+A proposição \EGANoteLink{IV.2.6.2}{2.6.2} possui apenas
+os itens (i)--(iv). O resultado pretendido é
+\EGANoteLink{IV.2.6.4}{2.6.4(v)}, sobre a descida da
+quase-compacidade.
+
+\paragraph{Verificação.}
+Nos quatro lugares, o passo em questão é passar da
+quase-compacidade de $f'$ à de $f$, sob mudança de base
+fielmente plana e quase-compacta. São precisamente as
+hipóteses e a propriedade de 2.6.4(v). Pode-se conferir o
+passo topológico diretamente: sobre um aberto afim da base,
+seu inverso na base de mudança é quase-compacto; a imagem
+inversa deste por $f'$ é quase-compacta, e sua projeção
+sobre a imagem inversa por $f$ é sobrejetiva. A imagem
+contínua de um quase-compacto é quase-compacta. O refinamento
+troca o número do resultado, preservando o item (v).
+Em 2.7.2 a quase-compacidade de $f$ já é também hipótese,
+de modo que essa parte da remissão é redundante.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_IV2\_FINISH},
+\texttt{records/targeted\_review/REVIEW.md}, 28 de novembro
+de 2026. N068 distingue as quatro ocorrências, verifica os
+itens existentes e as hipóteses do resultado correto. A
+remissão de 2.7.1(xvi) a (xv), examinada nos mesmos
+registros, é válida e não integra esta correção; sua
+justificação por fibras consta de \texttt{OPEN\_DECISIONS.md}.
+
+\subsection{O sujeito da condição suficiente em IV, 4.6.14}
+\label{note:run-component-subject}
+\paragraph{Lugar e leitura.}
+Em \EGANoteLink{IV.4.6.14}{IV, 4.6.14}, a condição
+suficiente diz que $X$ é geometricamente reduzido em $x$ e
+``pertence a uma única componente irredutível de $X$''.
+O sujeito da pertença deve ser o \emph{ponto $x$}; supõe-se
+ainda geometricamente irredutível a componente que o contém.
+
+\paragraph{Refinamento e verificação.}
+Ponham-se $A=\mathcal O_{X,x}$ e $z$ o ponto genérico da
+única componente $Z$ que contém $x$. A redução em $x$ e a
+unicidade da componente fazem de $A$ um domínio com corpo
+de frações $\boldsymbol k(z)$. A irredutibilidade geométrica
+de $Z$ e o critério
+\EGANoteLink{IV.4.5.9}{4.5.9} tornam
+$\operatorname{Spec}(A)$ geometricamente irredutível; a
+redução geométrica em $x$, por
+\EGANoteLink{IV.4.6.12}{4.6.12(d)}, torna-o
+geometricamente reduzido. Logo $A\otimes_k K$ é íntegro
+para toda extensão $K/k$, e suas localizações nos pontos
+acima de $x$ também são íntegras. Obtém-se a integridade
+geométrica pontual afirmada.
+No caso localmente noetheriano, escolha-se a vizinhança
+geometricamente reduzida de
+\EGANoteLink{IV.4.6.13}{4.6.13} e excluam-se as
+demais componentes, que são localmente finitas. Resta um
+aberto geometricamente reduzido e geometricamente
+irredutível, portanto geometricamente íntegro.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_IV2\_FINISH}, revisão
+\texttt{targeted\_review}, 28 de novembro de 2026. N069
+verifica a leitura com sujeito $x$ e a suficiência
+condicional aos critérios citados. Trata-se de uma
+omissão gramatical na condição, não de refutação do
+critério pretendido.
+
+\subsection{A vizinhança na prova de IV, 4.6.15(ii)}
+\label{note:run-closed-neighborhood}
+\paragraph{Lugar e leitura.}
+Na prova de \EGANoteLink{IV.4.6.15}{IV, 4.6.15(ii)},
+seja $p:X'=X\otimes_k k'\to X$ a projeção finita e
+sobrejetiva, e sejam $V'_j$ vizinhanças íntegras dos pontos
+da fibra sobre $x$. A frase ``como $p$ é fechado, cada
+$p(V'_j)$ é uma vizinhança de $x$'' omite uma justificação.
+
+\paragraph{Distinção e refinamento.}
+As imagens são realmente vizinhanças neste contexto:
+$p$ é aberto por \EGANoteLink{IV.2.4.10}{IV, 2.4.10}.
+A propriedade de ser fechado, isoladamente, não o implica.
+Por exemplo, o morfismo
+$\operatorname{Spec}(k)\amalg\mathbb A^1_k\to\mathbb A^1_k$
+que é a inclusão da origem no primeiro somando e a
+identidade no segundo é finito, sobrejetivo e fechado;
+a imagem do primeiro somando, aberto do domínio, é
+apenas a origem, que não é uma vizinhança.
+Esse exemplo não é uma projeção por extensão de corpo.
+
+O passo necessário decorre diretamente da propriedade
+fechada citada. Ponham-se
+\[
+ V'=\bigcup_j V'_j,\qquad
+ U=X\setminus p(X'\setminus V').
+\]
+A fibra inteira $p^{-1}(x)$ está contida em $V'$,
+portanto $x\in U$. Como $p$ é fechado, $U$ é aberto;
+pela própria definição, $p^{-1}(U)\subset V'$.
+Isso fornece exatamente a vizinhança usada na
+continuação da prova, sem confundir imagens de abertos
+com o controle da fibra inteira.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_IV2\_FINISH}, revisão
+\texttt{targeted\_review}, 28 de novembro de 2026. N070
+verifica a construção pelo complementar e delimita
+o contraexemplo à inferência geral. A afirmação das
+vizinhanças, no contexto específico, é mantida.
+
+\subsection{A localização do quociente em IV, 5.12.9}
+\label{note:run-localized-quotient}
+\paragraph{Lugar e leitura.}
+Em \EGANoteLink{IV.5.12.9}{IV, 5.12.9},
+ponham-se $B=k[X,Y,Z]$, $C=B/(XZ,YZ)$ e
+$A=C_{(X,Y,Z)}$. O ideal $\mathfrak p$ é a imagem
+localizada de $(Y,Z)$. A leitura fornecida identifica
+$A/\mathfrak p$ com $k[X]$.
+
+\paragraph{Refinamento e verificação.}
+A localização comuta com o quociente, dando
+\[
+ A/\mathfrak p
+ \simeq \bigl(B/(Y,Z)\bigr)_{(X,Y,Z)/(Y,Z)}
+ \simeq k[X]_{(X)}.
+\]
+O quociente de um anel local é local. Já $k[X]$
+possui os dois ideais maximais distintos $(X)$ e
+$(X-1)$, sobre qualquer corpo $k$, e não é local.
+Portanto a identificação literal é falsa mesmo
+como isomorfismo abstrato de anéis. O refinamento
+substitui somente o anel polinomial pelo localizado.
+O anel resultante continua integralmente fechado:
+é uma localização do domínio principal $k[X]$.
+Essa é a propriedade usada no exemplo; não se
+atribuem a este cálculo verificações das demais
+afirmações de 5.12.9.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_IV2\_FINISH}, revisões
+\texttt{section5} e \texttt{targeted\_review},
+28 de novembro de 2026. N071 verifica a identificação
+localizada e refuta apenas a igualdade auxiliar
+sem localização. Ambas as camadas conservam a
+leitura fornecida no corpo dos autores.
+
+\subsection{Um ideal nil que não é nilpotente em IV, 5.13.2}
+\label{note:run-nil-not-nilpotent}
+\paragraph{Lugar e leitura.}
+A prova de \EGANoteLink{IV.5.13.2}{IV, 5.13.2}
+chama $\varinjlim\mathfrak N_\alpha$ de ideal
+nilpotente de $A$. Para sistemas filtrantes gerais,
+ele é um ideal formado por elementos nilpotentes,
+sem que alguma potência uniforme do ideal se anule.
+
+\paragraph{Contraexemplo verificado.}
+Considerem-se as inclusões naturais
+\[
+ A_n=k[t_1,\ldots,t_n]/(t_1^2,\ldots,t_n^2),
+ \qquad A=\varinjlim_n A_n.
+\]
+O nilradical de $A_n$ é $N_n=(t_1,\ldots,t_n)$:
+o quociente é $k$ e $N_n^{n+1}=0$.
+Os monômios sem quadrados formam uma base de
+$A_n$ sobre $k$; em particular, as transições são
+injetivas. No limite, todo elemento de
+$N=(t_1,t_2,\ldots)$ pertence a algum $N_n$ e é
+nilpotente. Mas, para todo $r\geq1$, o monômio
+$t_1\cdots t_r$ é não nulo e pertence a $N^r$.
+Logo nenhuma potência de $N$ é nula.
+
+\paragraph{Refinamento e verificação.}
+Substitua-se ``ideal nilpotente'' por ``ideal
+formado por elementos nilpotentes''. Cada elemento
+vindo de um $\mathfrak N_\alpha$ é nilpotente no
+limite. Reciprocamente, se $x^h=0$ no limite,
+escolha-se um representante $x_\alpha$; a igualdade
+se realiza em algum estágio $\beta\geq\alpha$,
+onde sua imagem pertence a $\mathfrak N_\beta$.
+Isso prova a igualdade de nilradicais usada pelo
+corolário. A exatidão dos limites filtrantes,
+aplicada aos quocientes, dá também a identificação
+dos anéis reduzidos. O corolário não é refutado.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_IV2\_FINISH}, revisões
+\texttt{section5} e \texttt{targeted\_review},
+28 de novembro de 2026. N072 verifica o argumento
+uniforme para todo $r$, além de uma conferência
+computacional finita das bases monomiais; essa
+conferência finita não substitui a prova geral.
+
+\subsection{Especialização em IV, 21.12.15}
+\label{note:run-specialization-direction}
+\paragraph{Lugar e leitura.}
+Na redução da prova de
+\EGANoteLink{IV.21.12.15}{IV, 21.12.15},
+a leitura fornecida diz que todo $s\in S$ é
+``generalização de um ponto maximal $\eta$''.
+Com a ordem de especialização usada em EGA,
+deve-se dizer \emph{especialização}.
+
+\paragraph{Refinamento e verificação.}
+Em $\operatorname{Spec}(k[t])$, o ponto $(t)$
+pertence ao fecho do ponto genérico $(0)$,
+enquanto $(0)$ não pertence ao fecho de $(t)$.
+Logo $(t)$ é uma especialização, não uma
+generalização, de $(0)$. Em geral, escolhe-se
+uma componente irredutível que contém $s$ e
+seu ponto genérico $\eta$; então
+$s\in\overline{\{\eta\}}$. A estrutura reduzida
+$S'$ nesse fecho é íntegra, e
+$\operatorname{Spec}(\mathcal O_{S',s})$ tem
+ponto fechado $s$ e ponto genérico $\eta$.
+Seus corpos residuais nesses pontos coincidem
+com os usados na mudança de base da prova,
+o que justifica a direção da redução local.
+O adjetivo ``maximal'' refere-se aqui ao
+ponto genérico da componente, e não a um
+ideal maximal numa apresentação afim.
+
+\paragraph{Origem e eventos.}
+Execução \texttt{EGA\_PTBR\_IV3\_IV4\_FINISH},
+28 de novembro de 2026, identificadores
+\texttt{IV.21.12.15.proof.generization} e
+\texttt{IV.21.12.15.proof.specialization}.
+N073 verifica a direção topológica e a
+redução ao anel local íntegro, sem declarar
+verificada toda a proposição. Ambas as
+camadas portuguesas conservam a leitura
+fornecida, explicada nesta nota.

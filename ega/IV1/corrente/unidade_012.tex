@@ -1,0 +1,2157 @@
+\section{Condições de finitude relativas. Conjuntos construtíveis nos pré-esquemas}
+\label{section:IV.1-fr}
+
+Vamos, neste parágrafo, retomar, completando-a, a exposição das
+«~condições de finitude~» para um morfismo de pré-esquemas $f:X\to Y$, dada
+em (\textbf{I}, \EGALink{I.6.3}{6.3} e \EGALink{I.6.6}{6.6}). Há essencialmente duas noções de «~finitude~» de
+natureza \emph{global} sobre $X$, a de morfismo \emph{quase-compacto}
+(definida em (\textbf{I}, \EGALink{I.6.6.1}{6.6.1})) e a de morfismo \emph{quase-separado}~; há,
+por outro lado, duas noções de «~finitude~» de natureza \emph{local} sobre $X$,
+a de morfismo \emph{localmente de tipo finito} (definida em (\textbf{I}, \EGALink{I.6.6.2}{6.6.2}))
+e a de morfismo \emph{localmente de apresentação finita}. Combinando
+essas noções locais com as noções globais anteriores, obtêm-se as noções
+de morfismo \emph{de tipo finito} (definida em (\textbf{I}, \EGALink{I.6.3.1}{6.3.1})) e de morfismo
+\emph{de apresentação finita}. Para comodidade do leitor, daremos
+novamente, neste parágrafo, as principais propriedades enunciadas em (\textbf{I}, \EGALink{I.6.3}{6.3}
+e \EGALink{I.6.6}{6.6}), remetendo, naturalmente, a esses números do capítulo I para suas
+demonstrações.
+
+Nos n\textsuperscript{os}~(\EGALink{IV.1.8}{1.8}) e (\EGALink{IV.1.9}{1.9}), completamos, no âmbito dos
+pré-esquemas, e fazendo uso das noções de finitude anteriores, os
+resultados sobre os conjuntos construtíveis dados em
+(\textbf{0}\textsubscript{III}, §~9).
+
+\subsection{Morfismos quase-compactos.}
+\label{subsection:IV.1.1-fr}
+
+\begin{definition}[1.1.1]
+\label{IV.1.1.1-fr}
+Diz-se que um morfismo de pré-esquemas $f:X\to Y$ é quase-compacto se
+a aplicação contínua $f$ do espaço topológico $X$ no espaço
+topológico $Y$ é quase-compacta \textup{(\textbf{0}\textsubscript{III}, \EGALink{0.9.1.1}{9.1.1})}, em outras
+palavras, se a imagem inversa $f^{-1}(U)$ de todo aberto quase-compacto $U$ de $Y$
+é quase-compacta \textup{(cf. (\textbf{I}, \EGALink{I.6.6.1}{6.6.1}))}.
+\end{definition}
+
+Se $\mathfrak B$ é uma base da topologia de $Y$ formada por abertos
+afins, para que $f$ seja quase-compacto, é necessário e suficiente que, para todo
+$V\in\mathfrak B$, $f^{-1}(V)$ seja \emph{união finita de abertos afins}.
+Por exemplo, se $Y$ é afim e $X$ quase-compacto, \emph{todo} morfismo
+$f:X\to Y$ é quase-compacto (\textbf{I}, \EGALink{I.6.6.1}{6.6.1}).
+
+Se $f:X\to Y$ é um morfismo quase-compacto, é claro que, para todo
+aberto $V$ de $Y$, a restrição de $f$ a $f^{-1}(V)$ é um morfismo
+quase-compacto $f^{-1}(V)\to V$. Inversamente, se $(U_\alpha)$ é uma
+cobertura aberta de $Y$ e $f:X\to Y$ um morfismo tal que as restrições
+$f^{-1}(U_\alpha)\to U_\alpha$ sejam quase-compactas, então $f$ é
+quase-compacto. Por
+\oldpage[IV-1]{225}
+conseguinte, se $f:X\to Y$ é um $S$-morfismo de $S$-pré-esquemas, e se existe
+uma cobertura aberta $(S_\lambda)$ de $S$ tal que as restrições
+$g^{-1}(S_\lambda)\to h^{-1}(S_\lambda)$ de $f$ (onde $g$ e $h$ são os
+morfismos estruturais) sejam quase-compactas, então $f$ é quase-compacto.
+
+\begin{proposition}[1.1.2]
+\label{IV.1.1.2-fr}
+\begin{enumerate}
+  \item[\textup{(i)}] Uma imersão $X\to Y$ é quase-compacta se é fechada, ou se
+  o espaço subjacente a $Y$ é localmente noetheriano ou se o espaço
+  subjacente a $X$ é noetheriano.
+  \item[\textup{(ii)}] O composto de dois morfismos quase-compactos é quase-compacto.
+  \item[\textup{(iii)}] Se $f:X\to Y$ é um $S$-morfismo quase-compacto, o mesmo ocorre com
+  $f_{(S')}:X_{(S')}\to Y_{(S')}$ para toda extensão $g:S'\to S$ do
+  pré-esquema de base.
+  \item[\textup{(iv)}] Se $f:X\to X'$ e $g:Y\to Y'$ são dois $S$-morfismos
+  quase-compactos,
+  \[
+    f\times_S g:X\times_S Y\to X'\times_S Y'
+  \]
+  é quase-compacto.
+  \item[\textup{(v)}] Se o composto $g\circ f$ de dois morfismos $f:X\to Y$, $g:Y\to Z$
+  é quase-compacto, e se $g$ é separado, ou o espaço subjacente a $X$
+  localmente noetheriano, $f$ é quase-compacto.
+  \item[\textup{(vi)}] Para que um morfismo $f$ seja quase-compacto, é necessário e suficiente que
+  $f_{\mathrm{red}}$ o seja.
+\end{enumerate}
+\end{proposition}
+
+Para a demonstração, ver (\textbf{I}, \EGALink{I.6.6.4}{6.6.4}). Observe-se que a afirmação (vi) é
+também consequência da proposição mais geral~:
+
+\begin{proposition}[1.1.3]
+\label{IV.1.1.3-fr}
+Sejam $f:X\to Y$, $g:Y\to Z$ dois morfismos. Se $g\circ f$ é
+quase-compacto e $f$ sobrejetivo, $g$ é quase-compacto.
+\end{proposition}
+
+\begin{proof}
+Com efeito, se $V$ é um aberto quase-compacto em $Z$,
+$f^{-1}(g^{-1}(V))$ é quase-compacto por hipótese, e tem-se
+$g^{-1}(V)=f(f^{-1}(g^{-1}(V)))$, pois $f$ é sobrejetivo~; portanto,
+$g^{-1}(V)$ é quase-compacto.
+\end{proof}
+
+\begin{corollary}[1.1.4]
+\label{IV.1.1.4-fr}
+Sejam $f:X\to Y$, $g:Y'\to Y$ dois morfismos, $X'=X\times_Y Y'$,
+$f'=f_{(Y')}:X'\to Y'$~; suponhamos $g$ quase-compacto e sobrejetivo \textup{(resp.}
+sobrejetivo\textup{)}. Então, para que $f$ seja quase-compacto \textup{(resp.} dominante\textup{)}, basta
+que $f'$ o seja.
+\end{corollary}
+
+\begin{proof}
+Se $g':X'\to X$ é a projeção canônica, $g'$ é um morfismo sobrejetivo
+(\textbf{I}, \EGALink{I.3.5.2}{3.5.2}), e tem-se $f\circ g'=g\circ f'$~; se $f'$ é quase-compacto
+(resp. dominante), o mesmo ocorre com $g\circ f'$, pois $g$ é
+quase-compacto (\EGALink{IV.1.1.2}{1.1.2}) (resp. sobrejetivo)~; como $f\circ g'$ é quase-compacto
+(resp. dominante) e $g'$ é sobrejetivo, deduz-se que $f$ é
+quase-compacto (\EGALink{IV.1.1.3}{1.1.3}) (resp. dominante).
+\end{proof}
+
+Para abreviar, chamaremos \emph{ponto maximal} de um pré-esquema $X$ todo
+ponto genérico de uma componente irredutível de $X$~; se
+$X=\operatorname{Spec}(A)$ é afim, os pontos maximais de $X$ são os
+\emph{ideais primos minimais} de $A$.
+
+\begin{proposition}[1.1.5]
+\label{IV.1.1.5-fr}
+Seja $f:X\to Y$ um morfismo quase-compacto. As condições seguintes são
+equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $f$ é dominante~;
+  \item[\textup{b)}] para todo ponto maximal $y$ de $Y$, tem-se
+  $f^{-1}(y)\neq\varnothing$~;
+  \item[\textup{c)}] para todo ponto maximal $y$ de $Y$, $f^{-1}(y)$ contém um ponto
+  maximal de $X$.
+\end{enumerate}
+\end{proposition}
+
+A equivalência de \emph{a)} e \emph{c)} foi demonstrada em (\textbf{I}, \EGALink{I.6.6.5}{6.6.5}). É
+claro que \emph{c)} implica \emph{b)}~; por outro lado, se $X'$ é uma
+componente irredutível de $X$ que encontra $f^{-1}(y)$, $f(X')$ é
+irredutível e contém $y$, portanto está contido na componente irredutí%
+\oldpage[IV-1]{226}
+vel
+$Y'=\overline{\{y\}}$ de $Y$ (\textbf{0}\textsubscript{I}, \EGALink{0.2.1.6}{2.1.6})~; se $x$ é o
+ponto genérico de $X'$, tem-se, portanto, necessariamente $f(x)=y$
+(\textbf{0}\textsubscript{I}, \EGALink{0.2.1.5}{2.1.5})~; logo, \emph{b)} implica \emph{c)}.
+
+\begin{proposition}[1.1.6]
+\label{IV.1.1.6-fr}
+Sejam $f':X'\to Y$, $f'':X''\to Y$ dois morfismos, $X$ o pré-esquema soma
+$X'\amalg X''$, $f:X\to Y$ o morfismo igual a $f'$ em $X'$ e a $f''$
+em $X''$. Para que $f$ seja quase-compacto, é necessário e suficiente que $f'$ e
+$f''$ o sejam.
+\end{proposition}
+
+Isso resulta imediatamente da definição.
+
+\subsection{Morfismos quase-separados.}
+\label{subsection:IV.1.2-fr}
+
+\begin{definition}[1.2.1]
+\label{IV.1.2.1-fr}
+Sejam $X$, $Y$ dois pré-esquemas. Diz-se que um morfismo $f:X\to Y$ é
+quase-separado \textup{(ou que} $X$ é quase-separado sobre $Y$\textup{)} se o
+morfismo diagonal
+$\Delta_f=(1_X,1_X)_Y:X\to X\times_Y X$ é quase-compacto. Diz-se que um
+pré-esquema $X$ é quase-separado se é quase-separado sobre
+$\operatorname{Spec}(\mathbf Z)$.
+\end{definition}
+
+Por definição, todo morfismo separado é quase-separado, pois $\Delta_f$ é uma
+imersão fechada (\EGALink{IV.1.1.2}{1.1.2}, (i))~; um \emph{esquema} $X$ é um pré-esquema
+quase-separado, sendo separado sobre $\operatorname{Spec}(\mathbf Z)$ (\textbf{I}, \EGALink{I.5.4.1}{5.4.1}).
+
+\begin{proposition}[1.2.2]
+\label{IV.1.2.2-fr}
+\begin{enumerate}
+  \item[\textup{(i)}] Todo monomorfismo de pré-esquemas $f:X\to Y$ (em particular toda
+  imersão) é quase-separado.
+  \item[\textup{(ii)}] Se $f:X\to Y$ e $g:Y\to Z$ são dois morfismos quase-separados,
+  $g\circ f:X\to Z$ é quase-separado.
+  \item[\textup{(iii)}] Sejam $X$, $Y$ dois $S$-pré-esquemas, $f:X\to Y$ um $S$-morfismo
+  quase-separado. Então, para toda mudança de base $g:S'\to S$, o morfismo
+  $f_{(S')}:X_{(S')}\to Y_{(S')}$ é quase-separado.
+  \item[\textup{(iv)}] Se $f:X\to Y$, $f':X'\to Y'$ são dois $S$-morfismos quase-separados,
+  então
+  \[
+    f\times_S f':X\times_S X'\to Y\times_S Y'
+  \]
+  é quase-separado.
+  \item[\textup{(v)}] Se $f:X\to Y$, $g:Y\to Z$ são dois morfismos tais que $g\circ f$
+  seja quase-separado, então $f$ é quase-separado.
+  \item[\textup{(vi)}] Se $f:X\to Y$ é um morfismo quase-separado,
+  $f_{\mathrm{red}}:X_{\mathrm{red}}\to Y_{\mathrm{red}}$ é quase-separado.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Em virtude de (\textbf{I}, \EGALink{I.5.5.12}{5.5.12}), basta demonstrar (i), (ii) e (iii).
+
+A afirmação (i) é trivial, pois todo monomorfismo é separado (\textbf{I}, \EGALink{I.5.5.1}{5.5.1}).
+Para demonstrar (iii), reduz-se imediatamente ao caso em que $Y=S$ (\textbf{I}, \EGALink{I.3.3.11}{3.3.11}) e
+a afirmação resulta de que
+$\Delta_{f_{(S')}}=(\Delta_f)_{(S')}$ (\textbf{I}, \EGALink{I.5.3.4}{5.3.4}) e de (\EGALink{IV.1.1.2}{1.1.2}, (iii)). Para
+demonstrar (ii), consideremos as projeções $p$ e $q$ de $X\times_Y X$ sobre
+$X$~; se $i=(p,q)_Z$, sabe-se que o diagrama
+\[
+\xymatrix{
+  X\times_Y X \ar[r]^-{i} \ar[d]_-{\pi} & X\times_Z X
+    \ar[d]^-{f\times_Z f} \\
+  Y \ar[r]_-{\Delta_g} & Y\times_Z Y
+}
+\]
+(onde $\pi$ é o morfismo estrutural) é comutativo e identifica
+$X\times_Y X$ ao produto dos $(Y\times_Z Y)$-pré-esquemas $Y$ e
+$X\times_Z X$ (\textbf{I}, \EGALink{I.5.3.5}{5.3.5}). Se $g$ é quase-separado, $\Delta_g$ é
+quase-compacto,
+\oldpage[IV-1]{227}
+portanto o mesmo ocorre com $i$ (\EGALink{IV.1.1.2}{1.1.2}, (iii))~; se, além disso, $f$
+é quase-separado, $\Delta_f$ é quase-compacto, portanto o mesmo ocorre com
+$i\circ\Delta_f$ (\EGALink{IV.1.1.2}{1.1.2}, (ii)), que é igual a $\Delta_{g\circ f}$.
+\end{proof}
+
+\begin{corollary}[1.2.3]
+\label{IV.1.2.3-fr}
+\begin{enumerate}
+  \item[\textup{(i)}] Seja $X$ um pré-esquema quase-separado. Então todo morfismo $f:X\to Y$
+  é quase-separado.
+  \item[\textup{(ii)}] Seja $Y$ um pré-esquema quase-separado. Para que um morfismo $f:X\to Y$
+  seja quase-separado, é necessário e suficiente que o pré-esquema $X$ seja
+  quase-separado.
+\end{enumerate}
+\end{corollary}
+
+Isso resulta imediatamente de (\EGALink{IV.1.2.2}{1.2.2}, (ii) e (v)) aplicado a $X$, $Y$ e
+$\operatorname{Spec}(\mathbf Z)$.
+
+\begin{proposition}[1.2.4]
+\label{IV.1.2.4-fr}
+Sejam $f:X\to Y$ um morfismo, $g:Y\to Z$ um morfismo quase-separado. Se
+$g\circ f$ é quase-compacto, o mesmo ocorre com $f$.
+\end{proposition}
+
+\begin{proof}
+Sabe-se que $f$ é o morfismo composto
+$X\xrightarrow{\Gamma_f}X\times_ZY\xrightarrow{\mathrm{pr}_2}Y$
+(\textbf{I}, \EGALink{I.5.3.13}{5.3.13})~; por outro lado, $\mathrm{pr}_2$ se identifica a
+$(g\circ f)\times_Z1_Y$ (\textbf{I}, \EGALink{I.3.3.4}{3.3.4}) e, se $g\circ f$ é quase-compacto, o
+mesmo ocorre com $\mathrm{pr}_2$ (\EGALink{IV.1.1.2}{1.1.2}, (iv)). Finalmente, tem-se o diagrama
+comutativo
+\[
+\xymatrix{
+  X \ar[r]^-{\Gamma_f} \ar[d]_-{f} & X\times_ZY
+    \ar[d]^-{f\times 1_Y} \\
+  Y \ar[r]_-{\Delta_g} & Y\times_ZY
+}
+\tag{1.2.4.1}
+\label{IV.1.2.4.1-fr}
+\]
+que identifica $X$ ao produto dos $(Y\times_ZY)$-pré-esquemas $Y$ e
+$X\times_ZY$ (\textbf{I}, \EGALink{I.5.3.7}{5.3.7}). Como, por hipótese, $\Delta_g$ é um morfismo
+quase-compacto, o mesmo ocorre com $\Gamma_f$ (\EGALink{IV.1.1.2}{1.1.2}, (iii))~; a conclusão
+resulta, portanto, de (\EGALink{IV.1.1.2}{1.1.2}, (ii)).
+\end{proof}
+
+\begin{proposition}[1.2.5]
+\label{IV.1.2.5-fr}
+Sejam $f:X\to Y$, $g:Y'\to Y$ dois morfismos,
+$X'=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$. Se $g$ é quase-compacto e
+sobrejetivo e $f'$ quase-separado, então $f$ é quase-separado.
+\end{proposition}
+
+\begin{proof}
+Tem-se, com efeito, $(X'\times_{Y'}X')=(X\times_YX)_{(Y')}$ e
+$\Delta_{f'}=(\Delta_f)_{(Y')}$ (\textbf{I}, \EGALink{I.5.3.4}{5.3.4})~; como a projeção
+$X'\times_{Y'}X'\to X\times_YX$ é quase-compacta (\EGALink{IV.1.1.2}{1.1.2}, (iii)) e
+sobrejetiva (\textbf{I}, \EGALink{I.3.5.2}{3.5.2}), pode-se, em virtude de (\textbf{I}, \EGALink{I.3.3.11}{3.3.11}), aplicar (\EGALink{IV.1.1.4}{1.1.4}),
+que mostra que, sendo $\Delta_{f'}$ um morfismo quase-compacto, o mesmo
+ocorre com $\Delta_f$.
+\end{proof}
+
+\begin{proposition}[1.2.6]
+\label{IV.1.2.6-fr}
+Sejam $f:X\to Y$ um morfismo, $(U_\alpha)$ uma cobertura de $Y$ por
+abertos tais que os pré-esquemas induzidos $U_\alpha$ sejam quase-separados. Para
+que $f$ seja quase-separado, é necessário e suficiente que cada um dos pré-esquemas
+induzidos por $X$ nos abertos $f^{-1}(U_\alpha)$ seja quase-separado.
+\end{proposition}
+
+\begin{proof}
+A imagem inversa em $X\times_YX$ de $U_\alpha$ é
+$X_\alpha\times_{U_\alpha}X_\alpha$, pondo
+$X_\alpha=f^{-1}(U_\alpha)$, e a restrição
+$X_\alpha\to X_\alpha\times_{U_\alpha}X_\alpha$ de $\Delta_f$ não é outra
+senão $\Delta_{f_\alpha}$, designando por $f_\alpha$ a restrição
+$X_\alpha\to U_\alpha$ de $f$~; em virtude da definição (\EGALink{IV.1.2.1}{1.2.1}) e do
+caráter local da noção de morfismo quase-compacto (\EGALink{IV.1.1.1}{1.1.1}), para que $f$
+seja quase-separado, é necessário e suficiente que cada um dos morfismos $f_\alpha$
+o seja. Mas, como, por hipótese, o morfismo
+$U_\alpha\to\operatorname{Spec}(\mathbf Z)$ é quase-separado, equivale a
+dizer que $f_\alpha$ é quase-separado ou que o composto
+$X_\alpha\xrightarrow{f_\alpha}U_\alpha\to\operatorname{Spec}(\mathbf Z)$
+o é (\EGALink{IV.1.2.2}{1.2.2}, (ii) e (v)), donde a proposição.
+\end{proof}
+
+\oldpage[IV-1]{228}
+
+Para verificar que um morfismo é quase-separado, fica-se, portanto, reduzido a dar
+critérios para que um pré-esquema seja quase-separado~:
+
+\begin{proposition}[1.2.7]
+\label{IV.1.2.7-fr}
+Sejam $X$ um pré-esquema, $(U_\alpha)$ uma cobertura de $X$ formada por abertos
+quase-compactos. As propriedades seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $X$ é quase-separado.
+  \item[\textup{b)}] Para todo aberto quase-compacto $U$ de $X$, a imersão canônica
+  $U\to X$ é quase-compacta \textup{(em outras palavras, $U$ é \emph{retrocompacto} em $X$)}.
+  \item[\textup{b')}] A interseção de dois abertos quase-compactos de $X$ é
+  quase-compacta.
+  \item[\textup{c)}] Para todo par de índices $(\alpha,\beta)$, a interseção
+  $U_\alpha\cap U_\beta$ é quase-compacta.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+As propriedades \emph{b)} e \emph{b')} são trivialmente equivalentes pela
+definição de um morfismo quase-compacto. Como um aberto quase-compacto é
+união finita de abertos afins, para dois abertos quase-compactos $U$, $V$ de
+$X$, $U\times_{\mathbf Z}V$ é um aberto quase-compacto de
+$X\times_{\mathbf Z}X$ (\textbf{I}, \EGALink{I.3.2.7}{3.2.7}), cuja imagem inversa por $\Delta_X$ é
+$U\cap V$, portanto \emph{a)} implica \emph{b')}. É trivial que \emph{b')}
+implica \emph{c)}~; finalmente, se \emph{c)} é verificada, os
+$U_\alpha\times_{\mathbf Z}U_\beta$ formam uma cobertura de
+$X\times_{\mathbf Z}X$ por abertos quase-compactos, e sabe-se que, para
+que o morfismo $\Delta_X:X\to X\times_{\mathbf Z}X$ seja quase-compacto,
+basta que as imagens inversas $U_\alpha\cap U_\beta$ dos
+$U_\alpha\times_{\mathbf Z}U_\beta$ por $\Delta_X$ sejam quase-compactas
+(\EGALink{IV.1.1.1}{1.1.1})~; logo, \emph{c)} implica \emph{a)}.
+\end{proof}
+
+\begin{corollary}[1.2.8]
+\label{IV.1.2.8-fr}
+Todo pré-esquema $X$ cujo espaço subjacente é localmente noetheriano (por
+exemplo um pré-esquema localmente noetheriano) é quase-separado~; todo morfismo
+$f:X\to Y$ é então quase-separado.
+\end{corollary}
+
+\begin{proposition}[1.2.9]
+\label{IV.1.2.9-fr}
+Sejam $X'$, $X''$ dois pré-esquemas, $X=X'\coprod X''$ sua soma,
+$f':X'\to Y$, $f'':X''\to Y$ dois morfismos, $f:X\to Y$ o morfismo que
+coincide com $f'$ em $X'$ e com $f''$ em $X''$. Para que $f$ seja
+quase-separado, é necessário e suficiente que $f'$ e $f''$ o sejam.
+\end{proposition}
+
+\begin{proof}
+Com efeito, $X\times_YX$ é soma dos quatro pré-esquemas
+$X'\times_YX'$, $X'\times_YX''$, $X''\times_YX'$ e $X''\times_YX''$, e
+$\Delta_f$ é o morfismo que coincide com $\Delta_{f'}$ em $X'$ e com
+$\Delta_{f''}$ em $X''$~; a proposição resulta, portanto, imediatamente das
+definições.
+\end{proof}
+
+\subsection{Morfismos localmente de tipo finito}
+\label{subsection:IV.1.3-fr}
+
+\begin{env}[1.3.1]
+\label{IV.1.3.1-fr}
+Recordemos que, se $A$ é um anel, uma $A$-álgebra (comutativa) $B$ é dita
+\emph{de tipo finito} se é gerada por um número finito de elementos de
+$B$, ou, o que equivale ao mesmo, se é isomorfa ao quociente de uma
+álgebra de polinômios $A[T_1,\ldots,T_n]$ por um ideal dessa álgebra. É
+claro que, para toda $A$-álgebra (comutativa) $A'$,
+$B\otimes_AA'$ é então uma $A'$-álgebra de tipo finito. Se $B$ é uma
+$A$-álgebra de tipo finito e $C$ uma $B$-álgebra de tipo finito, $C$ é uma
+$A$-álgebra de tipo finito, pois, se $C$ é um quociente de
+$B[T_1,\ldots,T_n]$ e $B$ um quociente de $A[S_1,\ldots,S_m]$,
+$B[T_1,\ldots,T_n]=B\otimes_AA[T_1,\ldots,T_n]$ é um quociente de
+$A[S_1,\ldots,S_m,T_1,\ldots,T_n]$, portanto o mesmo ocorre com $C$.
+\end{env}
+
+\begin{definition}[1.3.2]
+\label{IV.1.3.2-fr}
+Sejam $f:X\to Y$ um morfismo de pré-esquemas, $x$ um ponto de $X$,
+$y=f(x)$. Diz-se que $f$ é de tipo finito em $x$ se existe uma
+vizinhança aberta afim $V$ de $y$ e uma vizinhança aberta afim $U$ de $x$
+tais que $f(U)\subset V$ e que o anel $A(U)$ seja uma $A(V)$-álgebra de
+tipo finito. Diz-se que $f$ é localmente de tipo finito se é de tipo
+finito em todo ponto de $X$.
+\end{definition}
+
+\oldpage[IV-1]{229}
+
+\begin{proposition}[1.3.3]
+\label{IV.1.3.3-fr}
+Se $Y$ é um pré-esquema localmente noetheriano e $f:X\to Y$ um morfismo
+localmente de tipo finito, então $X$ é localmente noetheriano.
+\end{proposition}
+
+Para a demonstração, ver (\textbf{I}, \EGALink{I.6.3.7}{6.3.7}).
+
+\begin{proposition}[1.3.4]
+\label{IV.1.3.4-fr}
+\begin{enumerate}
+  \item[\textup{(i)}] Toda imersão local é localmente de tipo finito.
+  \item[\textup{(ii)}] Se dois morfismos $f:X\to Y$, $g:Y\to Z$ são localmente de
+  tipo finito, o mesmo ocorre com $g\circ f$.
+  \item[\textup{(iii)}] Se $f:X\to Y$ é um $S$-morfismo localmente de tipo finito,
+  $f_{(S')}:X_{(S')}\to Y_{(S')}$ é localmente de tipo finito para toda
+  extensão $S'\to S$ do pré-esquema de base.
+  \item[\textup{(iv)}] Se $f:X\to X'$ e $g:Y\to Y'$ são dois $S$-morfismos
+  localmente de tipo finito, $f\times_Sg$ é localmente de tipo finito.
+  \item[\textup{(v)}] Se o composto $g\circ f$ de dois morfismos é localmente de
+  tipo finito, $f$ é localmente de tipo finito.
+  \item[\textup{(vi)}] Se um morfismo $f$ é localmente de tipo finito, o mesmo ocorre com
+  $f_{\mathrm{red}}$.
+\end{enumerate}
+\end{proposition}
+
+Para a demonstração, ver (\textbf{I}, \EGALink{I.6.6.6}{6.6.6}).
+
+\begin{corollary}[1.3.5]
+\label{IV.1.3.5-fr}
+Seja $f:X\to Y$ um morfismo localmente de tipo finito. Para todo morfismo
+$Y'\to Y$ tal que $Y'$ seja localmente noetheriano, $X\times_YY'$ é
+localmente noetheriano.
+\end{corollary}
+
+\begin{proof}
+Com efeito, $f_{(Y')}:X\times_YY'\to Y'$ é localmente de tipo finito por
+(\EGALink{IV.1.3.4}{1.3.4}, (iii)), e basta aplicar (\EGALink{IV.1.3.3}{1.3.3}).
+\end{proof}
+
+\begin{proposition}[1.3.6]
+\label{IV.1.3.6-fr}
+Seja $\varphi:A\to B$ um homomorfismo de anéis. Para que o morfismo
+correspondente $f:\operatorname{Spec}(B)\to\operatorname{Spec}(A)$ seja localmente de tipo finito, é necessário e
+suficiente que $B$ seja uma $A$-álgebra de tipo finito.
+\end{proposition}
+
+Para a demonstração, ver (\textbf{I}, \EGALink{I.6.3.3}{6.3.3}), levando em conta que $f$ é
+quase-compacto e (\textbf{I}, \EGALink{I.6.6.3}{6.6.3}).
+
+\begin{proposition}[1.3.7]
+\label{IV.1.3.7-fr}
+Para que um morfismo localmente de tipo finito $f:X\to Y$ seja sobrejetivo, é
+necessário e suficiente que, para todo corpo algebricamente fechado $\Omega$,
+a aplicação $X(\Omega)\to Y(\Omega)$ correspondente a $f$ \textup{(\textbf{I}, \EGALink{I.3.4.1}{3.4.1})} seja
+sobrejetiva.
+\end{proposition}
+
+Para a demonstração, ver (\textbf{I}, \EGALink{I.6.3.10}{6.3.10}).
+
+\begin{env}[1.3.8]
+\label{IV.1.3.8-fr}
+Seja $A$ um anel. Diz-se que uma $A$-álgebra $B$ é \emph{essencialmente de
+tipo finito} se $B$ é $A$-isomorfa a uma $A$-álgebra da forma $S^{-1}C$,
+onde $C$ é uma $A$-álgebra \emph{de tipo finito} e $S$ uma parte multiplicativa
+de $C$.
+\end{env}
+
+\par\medskip\noindent
+\begin{proposition}[1.3.9]
+\label{IV.1.3.9-fr}
+\begin{enumerate}
+  \item[\textup{(i)}] Se $B$ é uma $A$-álgebra essencialmente de tipo finito e $C$
+  uma $B$-álgebra essencialmente de tipo finito, então $C$ é uma
+  $A$-álgebra essencialmente de tipo finito.
+  \item[\textup{(ii)}] Sejam $B$ uma $A$-álgebra essencialmente de tipo finito, $A'$
+  uma $A$-álgebra~; então $B'=B\otimes_AA'$ é uma $A'$-álgebra
+  essencialmente de tipo finito.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\begin{enumerate}
+  \item[(i)] Sejam $B=S'^{-1}B'$ e $C=T'^{-1}C'$, onde $B'$ (resp. $C'$) é
+  uma $A$-álgebra (resp. uma $B$-álgebra) de tipo finito e $S'$ (resp. $T'$)
+  uma parte multiplicativa de $B'$ (resp. $C'$)~; então $C'$ é da forma
+  $S'^{-1}C''$, onde $C''$ é uma $B'$-álgebra de tipo finito, portanto $C$ é também
+  um anel de frações de $C''$~; como $C''$ é uma $A$-álgebra de tipo
+  finito, isso prova nossa afirmação.
+  \item[(ii)] Se $B$ é anel de frações de uma $A$-álgebra de tipo finito
+  $C$, $B'$ é um anel de frações da $A'$-álgebra de tipo finito
+  $C\otimes_AA'$, donde (ii).
+\end{enumerate}
+\end{proof}
+
+\oldpage[IV-1]{230}
+
+\begin{env}[1.3.10]
+\label{IV.1.3.10-fr}
+Se $B$ é uma $A$-álgebra \emph{local} essencialmente de tipo finito, $B$ é
+da forma $C_{\mathfrak q}$, onde $C$ é uma $A$-álgebra de tipo finito e
+$\mathfrak q$ um ideal primo de $C$ (Bourbaki, \emph{Alg. comm.}, cap. II,
+\S~5, prop. 11). Seja $\mathfrak p$ a imagem inversa em $A$ do ideal
+$\mathfrak q$~; se se põe $S=A\setmin\mathfrak p$, $C_{\mathfrak q}$ é também um
+anel local em um ideal primo de $S^{-1}C$~; como $S^{-1}C$ é uma
+álgebra de tipo finito sobre $A_{\mathfrak p}=S^{-1}A$, vê-se que $B$ é também
+uma $A_{\mathfrak p}$-\emph{álgebra essencialmente de tipo finito}, e, além disso,
+o homomorfismo $A_{\mathfrak p}\to B$ é \emph{local}.
+\end{env}
+
+\begin{proposition}[1.3.11]
+\label{IV.1.3.11-fr}
+Se $B$ é uma $A$-álgebra local essencialmente de tipo finito, $B$ é
+$A$-isomorfa a uma $A$-álgebra quociente de uma $A$-álgebra da forma
+$C_{\mathfrak q}$, onde $C$ é uma álgebra de polinômios
+$A[T_1,\ldots,T_n]$ e $\mathfrak q$ um ideal primo de $C$.
+\end{proposition}
+
+\begin{proof}
+Com efeito, por definição, $B$ é isomorfa a $C'_{\mathfrak q'}$, onde $C'$ é
+uma $A$-álgebra de tipo finito e $\mathfrak q'$ um ideal primo de $C'$~; mas
+$C'=C/\mathfrak b$, onde $C=A[T_1,\ldots,T_n]$ e $\mathfrak b$ é um ideal de
+$C$~; portanto, $\mathfrak q'=\mathfrak q/\mathfrak b$, onde $\mathfrak q$ é um
+ideal primo de $C$, e $C'_{\mathfrak q'}$ é isomorfo a
+$C_{\mathfrak q}/\mathfrak bC_{\mathfrak q}$.
+\end{proof}
+
+\subsection{Morfismos localmente de apresentação finita}
+\label{subsection:IV.1.4-fr}
+
+\begin{env}[1.4.1]
+\label{IV.1.4.1-fr}
+Dado um anel $A$, diremos que uma $A$-álgebra $B$ (comutativa)
+é \emph{de apresentação finita} se é isomorfa ao quociente
+$A[T_1,\ldots,T_n]/\mathfrak a$ de uma álgebra de polinômios sobre $A$ por um
+ideal \emph{de tipo finito} $\mathfrak a$ de $A[T_1,\ldots,T_n]$. Para toda
+$A$-álgebra (comutativa) $A'$, $B\otimes_AA'$ é então uma $A'$-álgebra de
+apresentação finita, sendo isomorfa ao quociente de $A'[T_1,\ldots,T_n]$ pela
+imagem canônica nesse anel de $\mathfrak a\otimes_AA'$, que é
+evidentemente um $A'[T_1,\ldots,T_n]$-módulo de tipo finito. Se $B$ é uma
+$A$-álgebra de apresentação finita e $C$ uma $B$-álgebra de apresentação
+finita, então $C$ é uma $A$-álgebra de apresentação finita. Com efeito, sejam
+$B=A[S_1,\ldots,S_m]/\mathfrak a$ e
+$C=B[T_1,\ldots,T_n]/\mathfrak b$, onde $\mathfrak a$ (resp. $\mathfrak b$) é
+um ideal de tipo finito de $A[S_1,\ldots,S_m]$ (resp.
+$B[T_1,\ldots,T_n]$)~; o anel $B[T_1,\ldots,T_n]$ é isomorfo a
+$A[S_1,\ldots,S_m,T_1,\ldots,T_n]/\mathfrak a'$, onde $\mathfrak a'$ é
+a imagem canônica de
+$\mathfrak a\otimes_AA[T_1,\ldots,T_n]$, e é, portanto, um ideal de tipo finito de
+$A[S_1,\ldots,S_m,T_1,\ldots,T_n]$~; o ideal $\mathfrak b$ de
+$B[T_1,\ldots,T_n]$ é da forma $\mathfrak b'/\mathfrak a'$, onde
+$\mathfrak b'$ é um ideal de $A[S_1,\ldots,S_m,T_1,\ldots,T_n]$~; como
+$\mathfrak a'$ e $\mathfrak b'/\mathfrak a'$ são módulos de tipo finito
+sobre $A[S_1,\ldots,S_m,T_1,\ldots,T_n]$, o mesmo ocorre com $\mathfrak b'$,
+e $C$, isomorfo a
+$A[S_1,\ldots,S_m,T_1,\ldots,T_n]/\mathfrak b'$, é, portanto, de fato uma
+$A$-álgebra de apresentação finita. Notemos finalmente que, se $A$ é
+\emph{noetheriano}, o mesmo ocorre com $A[T_1,\ldots,T_n]$, portanto toda
+$A$-álgebra de tipo finito é então de apresentação finita.
+\end{env}
+
+\begin{definition}[1.4.2]
+\label{IV.1.4.2-fr}
+Sejam $f:X\to Y$ um morfismo de pré-esquemas, $x$ um ponto de $X$, $y=f(x)$.
+Diz-se que $f$ é de apresentação finita em $x$ se existe uma vizinhança
+aberta afim $V$ de $y$ e uma vizinhança aberta afim $U$ de $x$ tais que
+$f(U)\subset V$ e que o anel $A(U)$ seja uma $A(V)$-álgebra de apresentação
+finita. Diz-se que $f$ é localmente de apresentação finita se é de
+apresentação finita em todo ponto de $X$.
+\end{definition}
+
+Se $Y$ é localmente noetheriano, equivale a dizer que $f$ é
+localmente de tipo finito ou localmente de apresentação finita.
+
+\begin{proposition}[1.4.3]
+\label{IV.1.4.3-fr}
+\begin{enumerate}
+  \item[\textup{(i)}] Todo isomorfismo local é localmente de apresentação finita.
+  \item[\textup{(ii)}] Se dois morfismos $f:X\to Y$, $g:Y\to Z$ são localmente de
+  apresentação finita, o mesmo ocorre com $g\circ f$.
+
+\oldpage[IV-1]{231}
+
+  \item[\textup{(iii)}] Se $f:X\to Y$ é um $S$-morfismo localmente de apresentação
+  finita, $f_{(S')}:X_{(S')}\to Y_{(S')}$ é localmente de apresentação finita
+  para toda extensão $S'\to S$ do pré-esquema de base.
+  \item[\textup{(iv)}] Se $f:X\to X'$ e $g:Y\to Y'$ são dois $S$-morfismos
+  localmente de apresentação finita, $f\times_Sg$ é localmente de
+  apresentação finita.
+  \item[\textup{(v)}] Se o composto $g\circ f$ de dois morfismos é localmente de
+  apresentação finita e se $g$ é localmente de tipo finito, então $f$ é
+  localmente de apresentação finita.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A afirmação (i) é trivial. Para demonstrar (iii), pode-se limitar ao caso
+em que $S=Y$ (\textbf{I}, \EGALink{I.3.3.11}{3.3.11})~; sejam $x'$ um ponto de $X_{(S')}$, $s'$ e $x$ suas
+projeções sobre $S'$ e $X$ respectivamente, $s$ a projeção comum de $s'$
+e $x$ sobre $S$. Por hipótese, há uma vizinhança aberta afim $V$ (resp.
+$U$) de $s$ (resp. $x$) tais que a imagem de $U$ esteja contida em $V$ e que
+$A(U)$ seja uma $A(V)$-álgebra de apresentação finita~; seja $V'$ uma vizinhança
+aberta afim de $s'$ cuja imagem em $S$ esteja contida em $V$~; então
+$U\times_VV'$ é uma vizinhança aberta afim de $x'$ cuja imagem em $S'$
+está contida em $V'$ e cujo anel $A(U)\otimes_{A(V)}A(V')$ é uma
+$A(V')$-álgebra de apresentação finita (\EGALink{IV.1.4.1}{1.4.1}).
+
+Para demonstrar (ii), consideremos um ponto $x\in X$, e sejam $y=f(x)$,
+$z=g(f(x))$. Há, por hipótese, uma vizinhança aberta afim $W=\operatorname{Spec}(C)$
+(resp. $V=\operatorname{Spec}(B)$) de $z$ (resp. $y$) tais que $g(V)\subset W$ e que $B$
+seja uma $C$-álgebra de apresentação finita. Por outro lado, há uma vizinhança
+aberta afim $V'=\operatorname{Spec}(B')$ (resp. $U=\operatorname{Spec}(A)$) de $y$ (resp. $x$) tais que
+$f(U)\subset V'$ e que $A$ seja uma $B'$-álgebra de apresentação finita. Seja
+$s\in B$ tal que o aberto $D(s)=\operatorname{Spec}(B_s)$ em $V$ seja uma vizinhança de $y$
+contida em $V'$, e seja $U'=f^{-1}(D(s))\subset U$~; tem-se
+$U'=\operatorname{Spec}(A\otimes_{B'}B_s)$, e $A\otimes_{B'}B_s$ é uma $B_s$-álgebra de
+apresentação finita (\EGALink{IV.1.4.1}{1.4.1})~; por outro lado, $B_s=B[T]/(1\setmin sT)$ é uma
+$B$-álgebra de apresentação finita por definição~; por conseguinte (\EGALink{IV.1.4.1}{1.4.1}),
+$A\otimes_{B'}B_s$ é uma $C$-álgebra de apresentação finita, o que prova
+(ii).
+
+Sabe-se que (iv) resulta de (i), (ii) e (iii) (\textbf{I}, \EGALink{I.3.5.1}{3.5.1}). Para provar (v),
+consideremos o diagrama comutativo
+\[
+\xymatrix{
+X \ar[r]^{\Gamma_f} \ar[d] & X\times_ZY \ar[d]^{f\times 1} \\
+Y \ar[r]_{\Delta_g} & Y\times_ZY
+}
+\]
+que identifica $X$ ao produto dos $(Y\times_ZY)$-pré-esquemas $Y$ e
+$X\times_ZY$ (\textbf{I}, \EGALink{I.5.3.7}{5.3.7}, sendo $\Delta_g$ o morfismo diagonal). Se se sabe
+que $\Delta_g$ é localmente de apresentação finita, resultará por
+(iii) que o mesmo ocorre com $\Gamma_f$. Por outro lado, tem-se a fatoração
+de $f$ em
+$X\xrightarrow{\Gamma_f}X\times_ZY\xrightarrow{p_2}Y$ (\textbf{I}, \EGALink{I.5.3.13}{5.3.13}), onde a
+projeção $p_2$ é igual a $(g\circ f)\times_Z1_Y$~; como $g\circ f$ é
+suposto localmente de apresentação finita, o mesmo ocorre com $p_2$ por
+(iv), e resultará finalmente de (ii) que $f$ é também localmente de
+apresentação finita. Vê-se, portanto, que se fica reduzido a demonstrar o
+\end{proof}
+
+\begin{corollary}[1.4.3.1]
+\label{IV.1.4.3.1-fr}
+Seja $g:Y\to Z$ um morfismo localmente de tipo finito~; então o morfismo
+diagonal $\Delta_g:Y\to Y\times_ZY$ é localmente de apresentação finita.
+\end{corollary}
+
+\oldpage[IV-1]{232}
+
+\begin{proof}
+Pode-se restringir ao caso em que $Z=\operatorname{Spec}(A)$, $Y=\operatorname{Spec}(B)$, sendo $B$ uma
+$A$-álgebra de tipo finito~; o morfismo $\Delta_g$ corresponde então ao
+\emph{homomorfismo de aumentação} $\delta:B\otimes_AB\to B$ tal que
+$\delta(x\otimes y)=xy$. Levando em conta a definição (\EGALink{IV.1.4.2}{1.4.2}), basta
+mostrar que o núcleo $\mathfrak J$ de $\delta$ é um ideal \emph{de tipo
+finito}, o que resulta de (\textbf{0}, \EGALink{0.20.4.4}{20.4.4}).
+\end{proof}
+
+\begin{proposition}[1.4.4]
+\label{IV.1.4.4-fr}
+Sejam $A$ um anel, $B$ uma $A$-álgebra, $B'$ uma álgebra de polinômios
+$A[T_1,\ldots,T_n]$, $u:B'\to B$ um homomorfismo sobrejetivo de
+$A$-álgebras. Para que $B$ seja uma $A$-álgebra de apresentação finita, é necessário
+e suficiente que o núcleo $\mathfrak J$ de $u$ seja um ideal de tipo finito de
+$B'$.
+\end{proposition}
+
+\begin{proof}
+A condição é suficiente por definição (\EGALink{IV.1.4.1}{1.4.1}). Para ver que é
+necessária, observemos que o morfismo $g:\operatorname{Spec}(B')\to\operatorname{Spec}(A)$ é
+localmente de tipo finito~; se $B$ é uma $A$-álgebra de apresentação finita,
+o morfismo $f:\operatorname{Spec}(B)\to\operatorname{Spec}(B')$ correspondente a $u$ é tal que
+$g\circ f:\operatorname{Spec}(B)\to\operatorname{Spec}(A)$ seja localmente de apresentação finita, portanto
+resulta de (\EGALink{IV.1.4.3}{1.4.3}, (v)) que $f$ é também localmente de apresentação finita.
+Ora, para demonstrar que o ideal $\mathfrak J$ é de tipo finito, basta
+provar que $\widetilde{\mathfrak J}$ é um $\widetilde{B}'$-Módulo de tipo
+finito (\textbf{II}, \EGALink{II.6.1.4.1}{6.1.4.1}). Voltando à definição (\EGALink{IV.1.4.2}{1.4.2}), fica-se finalmente reduzido
+a provar o
+\end{proof}
+
+\begin{lemma}[1.4.4.1]
+\label{IV.1.4.4.1-fr}
+Sejam $\mathfrak a$ um ideal de um anel $C$, $s$ um elemento de $C$, tal que
+$C_s/\mathfrak a_s$ seja uma $C$-álgebra de apresentação finita~; então
+$\mathfrak a_s$ é um ideal de tipo finito no anel $C_s$.
+\end{lemma}
+
+\begin{proof}
+Por hipótese, existe uma $C$-álgebra de polinômios
+$C'=C[T_1,\ldots,T_n]$ e um $C$-homomorfismo sobrejetivo
+$v:C'\to C_s/\mathfrak a_s$ cujo núcleo $\mathfrak b$ é de tipo finito.
+Seja $p:C_s\to C_s/\mathfrak a_s$ o homomorfismo canônico~; para todo $i$,
+há um $t_i\in C$ tal que $p(t_i/s^k)=v(T_i)$ (pode-se supor que
+o expoente $k$ é o mesmo para todos os índices $i$). Consideremos então a
+$C_s$-álgebra $D=C_s[T_1,\ldots,T_n]$, e o homomorfismo de $C_s$-álgebras
+$w:D\to C_s$ tal que $w(T_i)=t_i/s^k$~; $w$ é evidentemente sobrejetivo, e o
+mesmo ocorre, por conseguinte, com $v'=p\circ w:D\to C_s/\mathfrak a_s$. Por outro
+lado, todo polinômio de $D$ pode ser escrito $P/s^m$, onde
+$P\in C'=C[T_1,\ldots,T_n]$, e tem-se
+$v'(P/s^m)=(1/s^m)v(P)$~; como $1/s$ é invertível em $C_s$, a relação
+$v'(P/s^m)=0$ em $C_s/\mathfrak a_s$ equivale a $v(P)=0$, e, por conseguinte, o
+núcleo $\mathfrak b'$ de $v'$ é gerado pela imagem canônica de
+$\mathfrak b$ em $D$, e \emph{a fortiori} é \emph{de tipo finito} no anel
+$D$. Mas
+$\mathfrak b'=v'^{-1}(0)=w^{-1}(p^{-1}(0))=w^{-1}(\mathfrak a_s)$, e, como
+$w$ é sobrejetivo, $\mathfrak a_s=w(\mathfrak b')$, o que prova que
+$\mathfrak a_s$ é um ideal de tipo finito de $C_s$.
+\end{proof}
+
+\begin{corollary}[1.4.5]
+\label{IV.1.4.5-fr}
+Sejam $X$, $Y$ dois pré-esquemas, $j:X\to Y$ uma imersão, $U$ um aberto de
+$Y$ tal que $j(X)$ seja fechado em $U$, $\mathcal J$ o Ideal quase-coerente de
+$\mathcal O_U$ que define o subpré-esquema fechado de $Y$ associado a $j$. Para
+que $j$ seja localmente de apresentação finita, é necessário e suficiente que
+$\mathcal J$ seja um $\mathcal O_U$-Módulo de tipo finito.
+\end{corollary}
+
+\par\medskip\noindent
+\begin{proposition}[1.4.6]
+\label{IV.1.4.6-fr}
+Seja $\varphi:A\to B$ um homomorfismo de anéis. Para que o morfismo
+correspondente $f:\operatorname{Spec}(B)\to\operatorname{Spec}(A)$ seja localmente de apresentação finita,
+é necessário e suficiente que $B$ seja uma $A$-álgebra de apresentação finita.
+\end{proposition}
+
+\begin{proof}
+Sendo a condição trivialmente suficiente, resta provar que é
+necessária. Se $f$ é localmente de apresentação finita, já resulta de
+(\EGALink{IV.1.3.6}{1.3.6}) que $B$ é uma $A$-álgebra de tipo finito, portanto existe um
+homomorfismo sobrejetivo $u:B'=A[T_1,\ldots,T_n]\to B$ de $A$-álgebras~;
+resulta de (\EGALink{IV.1.4.3}{1.4.3}, (v)) que a imersão
+$j:\operatorname{Spec}(B)\to\operatorname{Spec}(B')$ é localmente
+\oldpage[IV-1]{233}
+de apresentação finita~; portanto (\EGALink{IV.1.4.5}{1.4.5}), se $\mathfrak J$ é o núcleo de $u$,
+o $\widetilde{B}'$-Módulo $\widetilde{\mathfrak J}$ é de tipo finito, e, por
+conseguinte (\textbf{II}, \EGALink{II.6.1.4.1}{6.1.4.1}), $\mathfrak J$ é um ideal de tipo finito.
+\end{proof}
+
+\begin{proposition}[1.4.7]
+\label{IV.1.4.7-fr}
+Seja $\rho:A\to B$ um homomorfismo de anéis que faz de $B$ uma $A$-álgebra
+finita. Para que $B$ seja uma $A$-álgebra de apresentação finita, é necessário e
+suficiente que $B$ seja um $A$-módulo de apresentação finita.
+\end{proposition}
+
+Utilizaremos o
+
+\begin{lemma}[1.4.7.1]
+\label{IV.1.4.7.1-fr}
+Se $B$ é uma $A$-álgebra finita, existe um $A$-homomorfismo sobrejetivo
+de álgebras $u:B'\to B$, onde $B'$ é uma $A$-álgebra finita e de apresentação
+finita que é um $A$-módulo livre.
+\end{lemma}
+
+\begin{proof}
+Com efeito, há um sistema finito $(a_i)_{1\leq i\leq m}$ de geradores da
+$A$-álgebra $B$ tal que cada $a_i$ verifica uma relação $F_i(a_i)=0$, onde
+$F_i\in A[X]$ é um polinômio mônico de grau $>0$~; a $A$-álgebra quociente
+$B'_i=A[X]/(F_i)$ é, portanto, livre de posto finito sobre $A$~; seja $c_i$ a classe de
+$X$ em $B'_i$. Existe um $A$-homomorfismo de álgebras $u_i:B'_i\to B$
+tal que $u_i(c_i)=a_i$~; basta então tomar para $B'$ o produto
+tensorial $B'_1\otimes_AB'_2\otimes\ldots\otimes_AB'_m$ e considerar
+o homomorfismo $u_1\otimes u_2\otimes\ldots\otimes u_m:B'\to B$, que é
+sobrejetivo por construção. Além disso, se $B''=A[T_1,\ldots,T_m]$ e se $b'_i$
+designa a imagem canônica de $c_i$ em $B'$, o $A$-homomorfismo de álgebras
+$v:B''\to B'$ tal que $v(T_i)=b'_i$ ($1\leq i\leq m$) é sobrejetivo, e seu
+núcleo $\mathfrak b'$ é o ideal de $B''$ gerado pelos $F_i(T_i)$, portanto de
+tipo finito~; isso prova que $B'$ é uma $A$-álgebra de apresentação finita.
+\end{proof}
+
+\begin{proof}
+Demonstrado esse lema, conservemos as mesmas notações, e seja
+$w=u\circ v:B''\to B$. Se $\mathfrak b$ (resp. $\mathfrak a$) é o núcleo de
+$w$ (resp. $u$), tem-se $\mathfrak a=v(\mathfrak b)$, pois $v$ é sobrejetivo.
+Ora (\EGALink{IV.1.4.4}{1.4.4}), se $B$ é uma $A$-álgebra de apresentação finita, $\mathfrak b$
+é um ideal de tipo finito de $B''$, portanto $\mathfrak a$ é um ideal de tipo
+finito de $B'$, logo um $A$-módulo de tipo finito, pois $B'$ é uma $A$-álgebra
+finita~; como $B'$ é um $A$-módulo livre, $B$ é um $A$-módulo de
+apresentação finita. Inversamente, se $B$ é um $A$-módulo de apresentação
+finita, $\mathfrak a$ é um $A$-módulo de tipo finito (Bourbaki,
+\emph{Alg. comm.}, cap. I, \S~2, n\textsuperscript{o}~8, lema 9) e
+\emph{a fortiori} um ideal de tipo finito de $B'$~; por conseguinte, $B$ é, por
+definição, uma $B'$-álgebra de apresentação finita, e, como $B'$ é uma
+$A$-álgebra de apresentação finita, $B$ é uma $A$-álgebra de apresentação
+finita.
+\end{proof}
+
+\subsection{Morfismos de tipo finito.}
+\label{subsection:IV.1.5-fr}
+
+\begin{proposition}[1.5.1]
+\label{IV.1.5.1-fr}
+Sejam $f:X\to Y$ um morfismo, $(U_\alpha)$ uma cobertura de $Y$ formada
+por abertos afins. As condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $f$ é localmente de tipo finito e quase-compacto.
+  \item[\textup{b)}] Para todo $\alpha$, $f^{-1}(U_\alpha)$ é união finita de abertos
+  afins $V_{\alpha i}$ tais que cada anel $A(V_{\alpha i})$ seja uma
+  $A(U_\alpha)$-álgebra de tipo finito.
+  \item[\textup{c)}] Para todo aberto afim $U$ de $Y$, $f^{-1}(U)$ é união finita
+  de abertos afins $V_j$ tais que os anéis $A(V_j)$ sejam
+  $A(U)$-álgebras de tipo finito.
+\end{enumerate}
+\end{proposition}
+
+Para a demonstração, ver (\textbf{I}, \EGALink{I.6.3.2}{6.3.2} e \EGALink{I.6.6.3}{6.6.3}).
+
+\begin{definition}[1.5.2]
+\label{IV.1.5.2-fr}
+Diz-se que um morfismo $f$ é de tipo finito se verifica as condições
+equivalentes da proposição \textup{(\EGALink{IV.1.5.1}{1.5.1})}.
+\end{definition}
+
+\oldpage[IV-1]{234}
+
+\begin{proposition}[1.5.3]
+\label{IV.1.5.3-fr}
+Seja $f:X\to Y$ um morfismo de tipo finito~; se $Y$ é noetheriano, o mesmo
+ocorre com $X$.
+\end{proposition}
+
+Para a demonstração, ver (\textbf{I}, \EGALink{I.6.3.7}{6.3.7}).
+
+\begin{proposition}[1.5.4]
+\label{IV.1.5.4-fr}
+\begin{enumerate}
+  \item[\textup{(i)}] Seja $j:X\to Y$ um morfismo de imersão. Se $j$ é
+  quase-compacto (o que ocorre se $j$ é uma imersão fechada, ou se
+  o espaço subjacente a $X$ é noetheriano, ou se o espaço subjacente a $Y$
+  é localmente noetheriano), $j$ é de tipo finito.
+  \item[\textup{(ii)}] O composto de dois morfismos de tipo finito é de tipo finito.
+  \item[\textup{(iii)}] Se $f:X\to Y$ é um $S$-morfismo de tipo finito,
+  $f_{(S')}:X_{(S')}\to Y_{(S')}$ é de tipo finito para toda extensão
+  $S'\to S$ do pré-esquema de base.
+  \item[\textup{(iv)}] Se $f:X\to X'$ e $g:Y\to Y'$ são dois $S$-morfismos de tipo
+  finito, $f\times_Sg$ é de tipo finito.
+  \item[\textup{(v)}] Se o composto $g\circ f$ de dois morfismos é de tipo finito e
+  se $g$ é quase-separado ou se $X$ é noetheriano, $f$ é de tipo finito.
+  \item[\textup{(vi)}] Se um morfismo $f$ é de tipo finito, o mesmo ocorre com
+  $f_{\mathrm{red}}$.
+\end{enumerate}
+\end{proposition}
+
+Isso resulta imediatamente (salvo o caso (v) em que $X$ é noetheriano, demonstrado em
+(\textbf{I}, \EGALink{I.6.3.6}{6.3.6})) das definições e de (\EGALink{IV.1.1.2}{1.1.2}), (\EGALink{IV.1.2.4}{1.2.4}) e (\EGALink{IV.1.3.4}{1.3.4}).
+
+\begin{corollary}[1.5.5]
+\label{IV.1.5.5-fr}
+Seja $f:X\to Y$ um morfismo de tipo finito. Para todo morfismo $Y'\to Y$ tal
+que $Y'$ seja noetheriano, $X\times_YY'$ é noetheriano.
+\end{corollary}
+
+Isso resulta de (\EGALink{IV.1.5.4}{1.5.4}, (iii)) e de (\EGALink{IV.1.5.3}{1.5.3}).
+
+\begin{corollary}[1.5.6]
+\label{IV.1.5.6-fr}
+Seja $X$ um pré-esquema de tipo finito sobre um pré-esquema localmente noetheriano $S$.
+Então todo $S$-morfismo $f:X\to Y$ é de tipo finito.
+\end{corollary}
+
+Para a demonstração, ver (\textbf{I}, \EGALink{I.6.3.9}{6.3.9}).
+
+\begin{proposition}[1.5.7]
+\label{IV.1.5.7-fr}
+Seja $\varphi:A\to B$ um homomorfismo de anéis. Para que o morfismo
+correspondente $f:\operatorname{Spec}(B)\to\operatorname{Spec}(A)$ seja de tipo finito, é necessário e suficiente
+que $\varphi$ faça de $B$ uma $A$-álgebra de tipo finito.
+\end{proposition}
+
+Para a demonstração, ver (\textbf{I}, \EGALink{I.6.3.3}{6.3.3}).
+
+\subsection{Morfismos de apresentação finita.}
+\label{subsection:IV.1.6-fr}
+
+\begin{definition}[1.6.1]
+\label{IV.1.6.1-fr}
+Sejam $X$, $Y$ dois pré-esquemas. Diz-se que um morfismo $f:X\to Y$ é
+de apresentação finita se verifica as três condições seguintes~:
+\begin{enumerate}
+  \item[\textup{(i)}] $f$ é localmente de apresentação finita~;
+  \item[\textup{(ii)}] $f$ é quase-compacto \textup{(o que, quando (i) é verificada,
+  equivale a dizer que $f$ é \emph{de tipo finito} (\EGALink{IV.1.5.2}{1.5.2}))}~;
+  \item[\textup{(iii)}] $f$ é quase-separado.
+\end{enumerate}
+Diz-se então também que $X$ é de apresentação finita sobre $Y$, ou um
+$Y$-pré-esquema de apresentação finita.
+\end{definition}
+
+A condição (iii) é automaticamente verificada se $f$ é separado, ou se $X$
+é localmente noetheriano (\EGALink{IV.1.2.8}{1.2.8})~; quando $Y$ é localmente noetheriano,
+equivale a dizer que $f$ é \emph{de apresentação finita} ou que $f$
+é \emph{de tipo finito} (esta última condição implicando que $X$ é
+localmente noetheriano (\EGALink{IV.1.3.3}{1.3.3})).
+
+\oldpage[IV-1]{235}
+
+\begin{proposition}[1.6.2]
+\label{IV.1.6.2-fr}
+\begin{enumerate}
+  \item[\textup{(i)}] Toda imersão quase-compacta e localmente de apresentação
+  finita (em particular toda imersão aberta quase-compacta) é de
+  apresentação finita.
+  \item[\textup{(ii)}] O composto de dois morfismos de apresentação finita é de
+  apresentação finita.
+  \item[\textup{(iii)}] Sejam $X$, $Y$ dois $S$-pré-esquemas, $f:X\to Y$ um
+  $S$-morfismo de apresentação finita. Então, para todo morfismo $S'\to S$,
+  o morfismo $f_{(S')}:X_{(S')}\to Y_{(S')}$ é de apresentação finita.
+  \item[\textup{(iv)}] Sejam $f:X\to Y$, $f':X'\to Y'$ dois $S$-morfismos de
+  apresentação finita~; então
+  $f\times_Sf':X\times_SX'\to Y\times_SY'$ é de apresentação finita.
+  \item[\textup{(v)}] Se o composto $g\circ f$ de dois morfismos é de apresentação
+  finita e se $g$ é quase-separado e localmente de apresentação finita, $f$
+  é de apresentação finita.
+\end{enumerate}
+\end{proposition}
+
+Isso resulta imediatamente de (\EGALink{IV.1.1.2}{1.1.2}), (\EGALink{IV.1.2.2}{1.2.2}), (\EGALink{IV.1.2.4}{1.2.4}) e (\EGALink{IV.1.4.3}{1.4.3}).
+
+Resulta em particular de (\EGALink{IV.1.6.2}{1.6.2}, (iii)) que, se $f$ é um morfismo de
+apresentação finita e $U$ um aberto de $Y$, a restrição
+$f^{-1}(U)\to U$ de $f$ é um morfismo de apresentação finita. Inversamente,
+seja $(U_\alpha)$ uma cobertura de $Y$ por abertos afins, e suponhamos
+que as restrições $f^{-1}(U_\alpha)\to U_\alpha$ de $f$ sejam
+morfismos de apresentação finita~; resulta então que $f$ é de
+apresentação finita, pois $f$ é evidentemente localmente de apresentação finita,
+quase-compacto em virtude de (\EGALink{IV.1.1.1}{1.1.1}) e quase-separado em virtude de (\EGALink{IV.1.2.6}{1.2.6}). Pode-se,
+portanto, dizer que a propriedade de um morfismo $f:X\to Y$ ser de apresentação
+finita é \emph{local sobre $Y$}.
+
+Se $X$ é um pré-esquema quase-separado, todo morfismo $f:X\to Y$ é
+quase-separado (\EGALink{IV.1.2.3}{1.2.3}). Logo, se $f$ é quase-compacto e localmente de
+apresentação finita, $f$ é então de apresentação finita.
+
+Em particular~:
+
+\begin{corollary}[1.6.3]
+\label{IV.1.6.3-fr}
+Seja $\varphi:A\to B$ um homomorfismo de anéis. Para que o morfismo
+correspondente $f:\operatorname{Spec}(B)\to\operatorname{Spec}(A)$ seja de apresentação finita, é necessário e
+suficiente que $\varphi$ faça de $B$ uma $A$-álgebra de apresentação finita.
+\end{corollary}
+
+A necessidade da condição resulta, com efeito, de (\EGALink{IV.1.4.6}{1.4.6}).
+
+\begin{remark}[1.6.4]
+\label{IV.1.6.4-fr}
+Na definição (\EGALink{IV.1.6.1}{1.6.1}), a condição (iii) não é consequência das duas
+outras. Seja, por exemplo, $Y$ um esquema afim cujo espaço subjacente não
+seja noetheriano, e seja $U$ um aberto não quase-compacto em $Y$. Seja
+$X$ o pré-esquema obtido colando dois pré-esquemas $Y_1$, $Y_2$ isomorfos a
+$Y$ ao longo dos abertos $U_1$, $U_2$ correspondentes a $U$ ($\mathbf{0}_{\mathrm I}$,
+\EGALink{0.4.1.7}{4.1.7}), de modo que $X$ é união de dois abertos isomorfos respectivamente
+a $Y_1$ e $Y_2$ (e que identificamos a estes últimos), com
+$Y_1\cap Y_2=U$. Além disso, há um morfismo $f:X\to Y$ que coincide em
+$Y_i$ com o isomorfismo dado $Y_i\to Y$ ($i=1,2$). É claro que $f$
+verifica a condição (i) de (\EGALink{IV.1.6.1}{1.6.1}), sendo um isomorfismo local~; verifica
+também (ii), pois a imagem inversa de um aberto quase-compacto de $Y$ é a
+união de suas imagens em $Y_1$ e $Y_2$~; mas, como $Y_1\cap Y_2$ não é
+quase-compacto, $f$ não é quase-separado (\EGALink{IV.1.2.7}{1.2.7}).
+\end{remark}
+
+\begin{proposition}[1.6.5]
+\label{IV.1.6.5-fr}
+Sejam $X'$, $X''$ dois pré-esquemas, $X=X'\amalg X''$ sua soma,
+$f':X'\to Y$, $f'':X''\to Y$ dois morfismos, $f:X\to Y$ o morfismo que
+coincide com $f'$ em $X'$ e com $f''$ em $X''$. Para que $f$ seja de
+apresentação finita, é necessário e suficiente que $f'$ e $f''$ o sejam.
+\end{proposition}
+
+\par\medskip\noindent
+\begin{proof}
+Basta mostrar que, para que $f$ possua uma das três propriedades da
+definição
+\oldpage[IV-1]{236}
+(\EGALink{IV.1.6.1}{1.6.1}), é necessário e suficiente que $f'$ e $f''$ a possuam~; isso é evidente
+para a propriedade de ser localmente de apresentação finita, que é local sobre
+$X$~; para a propriedade de ser quase-compacto, isso foi visto em (\EGALink{IV.1.1.6}{1.1.6}) e para
+a propriedade de ser quase-separado, em (\EGALink{IV.1.2.9}{1.2.9}).
+\end{proof}
+
+\subsection{Aperfeiçoamentos de resultados anteriores.}
+\label{subsection:IV.1.7-fr}
+
+Vamos dar neste número uma lista de proposições demonstradas nos
+capítulos anteriores, cujo enunciado pode ser aperfeiçoado com o auxílio das
+novas condições de finitude introduzidas acima.
+
+\begin{env}[1.7.1]
+\label{IV.1.7.1-fr}
+Nos enunciados de (\textbf{I}, \EGALink{I.6.4.2}{6.4.2}, \EGALink{I.6.4.3}{6.4.3} e \EGALink{I.6.4.9}{6.4.9}), pode-se, em vez de supor
+que $X$ e $Y$ são de tipo finito sobre o corpo $K$, supor apenas que
+são \emph{localmente de tipo finito} sobre $K$~; para (\textbf{I}, \EGALink{I.6.4.2}{6.4.2}), basta
+observar que todo ponto de um pré-esquema $X$ que é fechado em todo aberto
+afim de $X$ é fechado em $X$, e um esquema afim localmente de tipo finito
+sobre $K$ é \emph{ipso facto} de tipo finito (\EGALink{IV.1.5.1}{1.5.1}). Para (\textbf{I}, \EGALink{I.6.4.9}{6.4.9}), utiliza-se
+(\EGALink{IV.1.3.7}{1.3.7}) e (\EGALink{IV.1.3.4}{1.3.4}, (v)).
+\end{env}
+
+\begin{env}[1.7.2]
+\label{IV.1.7.2-fr}
+Em (\textbf{I}, \EGALink{I.6.5.1}{6.5.1}, (ii)), pode-se, em vez de supor que $S$ é localmente
+noetheriano e $Y$ de tipo finito sobre $S$, supor apenas que $Y$ é
+\emph{localmente de apresentação finita} sobre $S$, como mostra imediatamente a
+demonstração (aplicando a definição (\EGALink{IV.1.4.2}{1.4.2})). Do mesmo modo, em (\textbf{I}, \EGALink{I.6.5.4}{6.5.4},
+(ii)) e (\textbf{I}, \EGALink{I.6.5.5}{6.5.5}, (ii)), basta supor que $f$ é um $S$-morfismo,
+sendo $Y$ \emph{localmente de apresentação finita} sobre $S$.
+\end{env}
+
+\begin{env}[1.7.3]
+\label{IV.1.7.3-fr}
+Em (\textbf{I}, \EGALink{I.7.1.11}{7.1.11}), para a segunda afirmação, em vez de supor $S$
+localmente noetheriano e $Y$ de tipo finito sobre $S$, pode-se supor apenas
+$Y$ localmente de apresentação finita sobre $S$ (pois a demonstração depende de
+(\textbf{I}, \EGALink{I.6.5.1}{6.5.1}, (ii)))~; do mesmo modo, em (\textbf{I}, \EGALink{I.7.1.12}{7.1.12} a \EGALink{I.7.1.15}{7.1.15}).
+\end{env}
+
+\begin{env}[1.7.4]
+\EGAReaderTarget{ega4.c04.statement.1-7-4}{IV.1.7.4-fr}
+Em (\textbf{I}, \EGALink{I.9.2.2}{9.2.2}), podem-se substituir as três hipóteses pela única hipótese
+(implicada por cada uma das outras) de que $f$ é \emph{quase-compacto e
+quase-separado}, em virtude de (\EGALink{IV.1.2.6}{1.2.6}) e (\EGALink{IV.1.2.7}{1.2.7}). Observe-se que, em (\textbf{I}, \EGALink{I.9.2.1}{9.2.1}),
+a hipótese significa exatamente que $f$ é quase-compacto e quase-separado.
+\end{env}
+
+\begin{env}[1.7.5]
+\label{IV.1.7.5-fr}
+Em (\textbf{I}, \EGALink{I.9.3.1}{9.3.1}, \EGALink{I.9.3.2}{9.3.2} e \EGALink{I.9.3.3}{9.3.3}), podem-se substituir as duas hipóteses sobre $X$
+pela hipótese (menos forte) de que $X$ é um pré-esquema \emph{quase-compacto e
+quase-separado}, pois a demonstração utiliza exatamente essas duas propriedades (em
+virtude de (\EGALink{IV.1.2.7}{1.2.7})).
+\end{env}
+
+\begin{env}[1.7.6]
+\label{IV.1.7.6-fr}
+Em (\textbf{I}, \EGALink{I.9.3.4}{9.3.4} e \EGALink{I.9.3.5}{9.3.5}), basta supor $X$ quase-compacto,
+$\mathcal F$ e $\mathcal J$ quase-coerentes e de tipo finito.
+\end{env}
+
+\begin{env}[1.7.7]
+\label{IV.1.7.7-fr}
+Em (\textbf{I}, \EGALink{I.9.4.7}{9.4.7}), pode-se enfraquecer a hipótese \emph{b)} supondo apenas $X$
+\emph{quase-separado}, pois basta somente que a imersão canônica
+$U\to X$ seja quase-compacta (\EGALink{IV.1.2.7}{1.2.7}). Pode-se fazer a mesma modificação em
+(\textbf{I}, \EGALink{I.9.4.8}{9.4.8}, \EGALink{I.9.4.9}{9.4.9} e \EGALink{I.9.4.10}{9.4.10}).
+\end{env}
+
+\begin{env}[1.7.8]
+\label{IV.1.7.8-fr}
+Em (\textbf{I}, \EGALink{I.9.5.1}{9.5.1}), as condições indicadas entre parênteses no enunciado
+podem ser substituídas pela condição de que $f$ seja quase-compacto e
+quase-separado.
+\end{env}
+
+\begin{env}[1.7.9]
+\label{IV.1.7.9-fr}
+Em (\textbf{I}, \EGALink{I.9.6.5}{9.6.5}), podem-se substituir as hipóteses sobre $X$ pela hipótese
+menos forte de que $X$ é \emph{quase-compacto e quase-separado}, como mostra a
+demonstração,
+\oldpage[IV-1]{237}
+que só utiliza (\textbf{I}, \EGALink{I.9.4.7}{9.4.7}). Em (\textbf{I}, \EGALink{I.9.6.6}{9.6.6}), a hipótese «~$X$ é um
+esquema quase-compacto~» pode ser substituída por «~$X$ é um pré-esquema
+quase-compacto e quase-separado~».
+\end{env}
+
+\begin{env}[1.7.10]
+\label{IV.1.7.10-fr}
+Em (\textbf{II}, \EGALink{II.1.7.15}{1.7.15}), pode-se supor apenas que $Y$ é quase-compacto e
+quase-separado, pois a demonstração só utiliza (\textbf{I}, \EGALink{I.9.6.5}{9.6.5}).
+\end{env}
+
+\begin{env}[1.7.11]
+\label{IV.1.7.11-fr}
+Na segunda afirmação de (\textbf{II}, \EGALink{II.3.4.5}{3.4.5}), podem-se substituir as duas
+hipóteses sobre $Y$ pela hipótese mais fraca de que $Y$ é quase-compacto e
+quase-separado. Do mesmo modo, em (\textbf{II}, \EGALink{II.3.4.8}{3.4.8}).
+\end{env}
+
+\begin{env}[1.7.12]
+\label{IV.1.7.12-fr}
+Em (\textbf{II}, \EGALink{II.3.8.5}{3.8.5}), pode-se do mesmo modo supor apenas que $Y$ é quase-compacto
+e quase-separado, intervindo essa hipótese por (\textbf{I}, \EGALink{I.9.4.7}{9.4.7}).
+\end{env}
+
+\begin{env}[1.7.13]
+\label{IV.1.7.13-fr}
+Em (\textbf{II}, \EGALink{II.4.4.1}{4.4.1}, \EGALink{II.4.4.6}{4.4.6} e \EGALink{II.4.4.7}{4.4.7}), basta supor que $Y$ é
+\emph{quase-compacto e quase-separado}, levando em conta (\EGALink{IV.1.2.3}{1.2.3}) na
+demonstração de (\textbf{II}, \EGALink{II.4.4.7}{4.4.7}). Do mesmo modo, em (\textbf{II}, \EGALink{II.4.4.10.1}{4.4.10.1}), basta
+supor $Z$ quase-compacto e quase-separado.
+\end{env}
+
+\begin{env}[1.7.14]
+\label{IV.1.7.14-fr}
+Em (\textbf{II}, \EGALink{II.4.5.2}{4.5.2}) e (\textbf{II}, \EGALink{II.4.5.5}{4.5.5}), basta supor $X$
+\emph{quase-compacto e quase-separado}, intervindo essa hipótese por (\textbf{I},
+\EGALink{I.9.3.1}{9.3.1} e \EGALink{I.9.3.2}{9.3.2}).
+\end{env}
+
+\begin{env}[1.7.15]
+\label{IV.1.7.15-fr}
+Em (\textbf{II}, \EGALink{II.4.6.8}{4.6.8}), basta ainda supor $X$ \emph{quase-compacto e
+quase-separado}, intervindo essa hipótese por (\textbf{I}, \EGALink{I.9.4.7}{9.4.7}).
+\end{env}
+
+\begin{env}[1.7.16]
+\label{IV.1.7.16-fr}
+Em (\textbf{II}, \EGALink{II.5.1.2}{5.1.2}), basta supor que $X$ é quase-compacto e
+quase-separado (intervindo a hipótese por (\textbf{II}, \EGALink{II.4.5.2}{4.5.2} e \EGALink{II.4.5.5}{4.5.5})). Do mesmo modo, em
+(\textbf{II}, \EGALink{II.5.1.9}{5.1.9}), onde se utiliza (\textbf{I}, \EGALink{I.9.6.5}{9.6.5}).
+\end{env}
+
+\begin{env}[1.7.17]
+\label{IV.1.7.17-fr}
+Em (\textbf{II}, \EGALink{II.5.2.1}{5.2.1}), basta sempre supor $X$ quase-compacto e
+quase-separado (intervindo a hipótese por (\textbf{II}, \EGALink{II.4.5.2}{4.5.2})).
+\end{env}
+
+\begin{env}[1.7.18]
+\label{IV.1.7.18-fr}
+Em (\textbf{II}, \EGALink{II.5.2.2}{5.2.2}), é preciso supor $f$ \emph{quase-compacto} e $X$ \emph{quase-separado}~; a
+demonstração atual é, com efeito, insuficiente (com as hipóteses feitas),
+pois, do fato de que, para todo $\mathcal O_X$-Módulo quase-coerente $\mathscr F$,
+se tem $\mathrm R^1f_*(\mathscr F)=0$, não decorre necessariamente, para um
+aberto afim $U$ de $Y$, que a mesma propriedade seja válida para os
+$(\mathcal O_X|f^{-1}(U))$-Módulos quase-coerentes, se não se sabe que tal
+Módulo é a \emph{restrição} de um $\mathcal O_X$-Módulo quase-coerente (a
+mesma observação se aplicando às condições \emph{b)} e \emph{c')})~; quando $f$ é
+quase-compacto e $X$ quase-separado, esse prolongamento é possível em virtude de
+(\textbf{I}, \EGALink{I.9.4.7}{9.4.7}), modificado acima (\EGALink{IV.1.7.7}{1.7.7}).
+\end{env}
+
+\begin{env}[1.7.19]
+\label{IV.1.7.19-fr}
+Em (\textbf{II}, \EGALink{II.5.3.2}{5.3.2}), basta supor $Y$ \emph{quase-compacto e
+quase-separado} (o que intervém por (\textbf{II}, \EGALink{II.4.4.6}{4.4.6} e \EGALink{II.4.4.7}{4.4.7})). Do mesmo modo, em (\textbf{II},
+\EGALink{II.5.5.3}{5.5.3}, (ii)).
+\end{env}
+
+\begin{env}[1.7.20]
+\label{IV.1.7.20-fr}
+Em (\textbf{III}, \EGALink{III.1.2.2}{1.2.2}, \EGALink{III.1.2.3}{1.2.3} e \EGALink{III.1.2.4}{1.2.4}), podem-se substituir as duas hipóteses sobre
+$X$ pela hipótese menos forte de que $X$ é um pré-esquema \emph{quase-compacto
+e quase-separado}, pois a demonstração só utiliza (\textbf{I}, \EGALink{I.9.3.3}{9.3.3}).
+\end{env}
+
+\begin{env}[1.7.21]
+\label{IV.1.7.21-fr}
+Em (\textbf{III}, \EGALink{III.1.4.10}{1.4.10} a \EGALink{III.1.4.14}{1.4.14}), pode-se substituir «~separado~» por
+«~quase-separado~», servindo essa hipótese unicamente para poder aplicar (\textbf{I},
+\EGALink{I.9.2.2}{9.2.2}) (ver acima (\EGALink{IV.1.7.4}{1.7.4})). Do mesmo modo, em (\textbf{III}, \EGALink{III.1.4.15}{1.4.15}), basta
+supor que o morfismo $u$ é \emph{quase-separado e quase-compacto}.
+\end{env}
+
+\begin{env}[1.7.22]
+\label{IV.1.7.22-fr}
+Em (\textbf{III}, \EGALink{III.2.1.3}{2.1.3}), podem-se ainda substituir as hipóteses pela hipótese
+menos forte de que $X$ é um pré-esquema quase-compacto e quase-separado, sendo
+o raciocínio o mesmo que em (\textbf{III}, \EGALink{III.1.2.2}{1.2.2}).
+\end{env}
+
+\oldpage[IV-1]{238}
+\subsection{Morfismos de apresentação finita e conjuntos construtíveis.}
+\label{subsection:IV.1.8-fr}
+
+\begin{env}[1.8.1]
+\label{IV.1.8.1-fr}
+Seja $X$ um pré-esquema~; sabe-se que todo aberto quase-compacto em $X$ é
+união finita de abertos afins, e reciprocamente. Para que um aberto $U$ de
+$X$ seja \emph{retrocompacto} em $X$ (\textbf{0}\textsubscript{III}, \EGALink{0.9.1.1}{9.1.1}), é necessário
+e suficiente, portanto, que, para todo \emph{aberto afim} $V$ de $X$, $U\cap V$
+seja quase-compacto. Quando $X$ é \emph{quase-separado} (\EGALink{IV.1.2.1}{1.2.1}), todo aberto
+quase-compacto em $X$ é retrocompacto em $X$ (\EGALink{IV.1.2.7}{1.2.7}), portanto toda parte
+localmente construtível de $X$ é retrocompacta em $X$
+(\textbf{0}\textsubscript{III}, \EGALink{0.9.1.13}{9.1.13})~; se, \emph{além disso}, $X$ é
+\emph{quase-compacto}, há identidade entre partes construtíveis e partes
+localmente construtíveis em $X$ (\textbf{0}\textsubscript{III}, \EGALink{0.9.1.12}{9.1.12}), e entre
+partes abertas construtíveis e partes abertas quase-compactas
+(\textbf{0}\textsubscript{III}, \EGALink{0.9.1.5}{9.1.5}).
+\end{env}
+
+\begin{proposition}[1.8.2]
+\label{IV.1.8.2-fr}
+Sejam $X$, $Y$ dois pré-esquemas, $f:X\to Y$ um morfismo. Para toda parte
+construtível (\textup{resp.} localmente construtível) $Z$ de $Y$, $f^{-1}(Z)$ é
+uma parte construtível (\textup{resp.} localmente construtível) de $X$.
+\end{proposition}
+
+\begin{proof}
+Suponhamos $Z$ localmente construtível~; para todo $x\in X$, haverá uma
+vizinhança aberta afim $V$ de $f(x)$ tal que $Z\cap V$ seja construtível
+em $V$~; se a proposição é demonstrada para as partes construtíveis,
+$f^{-1}(Z)\cap f^{-1}(V)$ será construtível em $f^{-1}(V)$, portanto
+$f^{-1}(Z)$ será localmente construtível. Basta, por conseguinte, considerar
+o caso em que $Z$ é construtível, e, levando em conta (\textbf{0}\textsubscript{III},
+\EGALink{0.9.1.3}{9.1.3}), fica-se reduzido ao caso em que $Z$ é aberto e \emph{retrocompacto em}
+$Y$, em outras palavras, tal que a injeção canônica $Z\to Y$ seja um morfismo
+quase-compacto~; basta então ver que $f^{-1}(Z)$ é
+\emph{retrocompacto em $X$}, em outras palavras, tal que a injeção canônica
+$f^{-1}(Z)\to X$ seja um morfismo quase-compacto~; mas isso resulta de
+(\EGALink{IV.1.1.2}{1.1.2}, (iii)), pois $f^{-1}(Z)=Z\times_YX$ (\textbf{I}, \EGALink{I.4.4.1}{4.4.1}).
+\end{proof}
+
+\begin{lemma}[1.8.3]
+\label{IV.1.8.3-fr}
+Sejam $X$ um pré-esquema quase-compacto e quase-separado, $Z$ uma parte
+construtível de $X$. Existe então um esquema afim $X'$ e um morfismo
+de apresentação finita $f:X'\to X$ tais que $f(X')=Z$.
+\end{lemma}
+
+\begin{proof}
+Como $X$ é quase-compacto, é união finita de abertos afins $X_i$
+($i\in I$), e, como $X$ é quase-separado, resulta de (\EGALink{IV.1.2.7}{1.2.7}) que cada uma
+das imersões canônicas $g_i:X_i\to X$ é de apresentação finita~;
+conclui-se que, se $f_i:X'_i\to X_i$ é um morfismo de apresentação finita, o
+mesmo ocorre com $g_i\circ f_i:X'_i\to X$ (\EGALink{IV.1.6.2}{1.6.2}), e, se $X'$ é o
+pré-esquema soma dos $X'_i$, o morfismo $h:X'\to X$ que coincide com
+$g_i\circ f_i$ em cada $X'_i$ é também de apresentação finita
+(\EGALink{IV.1.6.5}{1.6.5}). Como $Z\cap X_i$ é construtível em $X_i$
+(\textbf{0}\textsubscript{III}, \EGALink{0.9.1.8}{9.1.8}), vê-se que se fica reduzido a provar o lema
+quando $X$ é \emph{afim} de anel $A$. Como $Z$ é então união
+finita de conjuntos da forma $U\cap\complement V$, onde $U$ e $V$ são
+abertos quase-compactos (\textbf{0}\textsubscript{III}, \EGALink{0.9.1.3}{9.1.3}), vê-se, considerando
+ainda uma soma conveniente de pré-esquemas, que se pode reduzir ao caso em que
+$Z=U\cap\complement V$~; como, aliás, $U$ é união finita de abertos
+afins, pode-se até restringir ao caso em que $U$ é \emph{afim}. Como $V$
+é quase-compacto, é união finita de abertos da forma $X_{f_i}$, onde
+$f_i\in A$~; seja $\mathfrak J$ o ideal de $A$ gerado pelos $f_i$, e
+seja $Z'$ o subesquema fechado afim de $X$ que ele define (e que é, por
+construção, de apresentação finita sobre $X$)~; tem-se, por definição,
+$V=\complement Z'$, portanto $U\cap\complement V=U\cap Z'$. Consideremos o
+esquema afim $X'=Z'\times_XU$
+\oldpage[IV-1]{239}
+e seja $f:X'\to X$ o morfismo estrutural~; acaba-se de ver que
+a imersão canônica $Z'\to X$ é de apresentação finita, e o mesmo ocorre com
+a imersão aberta $U\to X$, que é quase-compacta, pois $U$ e
+$X$ são afins~; conclui-se, portanto, de (\EGALink{IV.1.6.2}{1.6.2}, (iv)) que $f$ é de
+apresentação finita, e tem-se $f(X')=Z'\cap U$ (\textbf{I}, \EGALink{I.3.4.8}{3.4.8}), o que conclui a
+demonstração.
+\end{proof}
+
+\begin{theorem}[1.8.4]
+\label{IV.1.8.4-fr}
+\textup{(Chevalley).} --- Seja $f:X\to Y$ um morfismo de apresentação
+finita. Para toda parte localmente construtível $Z$ de $X$, $f(Z)$ é
+localmente construtível em $Y$.
+\end{theorem}
+
+\begin{proof}
+Sejam $y\in Y$ e $V$ uma vizinhança aberta afim de $y$~; como $f$ é
+quase-compacto e quase-separado, o mesmo ocorre com sua restrição
+$f^{-1}(V)\to V$, portanto $f^{-1}(V)$ é um pré-esquema quase-compacto e
+quase-separado (\EGALink{IV.1.2.3}{1.2.3})~; como $Z\cap f^{-1}(V)$ é construtível em
+$f^{-1}(V)$ (\EGALink{IV.1.8.1}{1.8.1}), vê-se que se pode restringir ao caso em que $Y$ é afim
+e $Z$ construtível~; $X$ é então quase-compacto e quase-separado, portanto
+(\EGALink{IV.1.8.3}{1.8.3}) existe um morfismo de apresentação finita $g:X'\to X$ tal que
+$Z=g(X')$~; como $f\circ g$ é de apresentação finita, vê-se que se fica
+reduzido ao caso em que $Z=X$~; em outras palavras, bastará provar o
+\end{proof}
+
+\begin{lemma}[1.8.4.1]
+\label{IV.1.8.4.1-fr}
+Sejam $Y$ um esquema afim, $f:X\to Y$ um morfismo quase-compacto e
+localmente de apresentação finita~; então $f(X)$ é uma parte construtível
+de $Y$.
+\end{lemma}
+
+\begin{proof}
+Como $X$ é quase-compacto, é união finita de abertos afins~; pode-se,
+portanto, restringir ao caso em que $Y=\operatorname{Spec}(A)$,
+$X=\operatorname{Spec}(B)$, sendo $B$ uma $A$-álgebra de apresentação finita
+(\EGALink{IV.1.4.6}{1.4.6}). Ora, tem-se o
+\end{proof}
+
+\begin{lemma}[1.8.4.2]
+\label{IV.1.8.4.2-fr}
+Sejam $A_0$ um anel, $(A_\lambda)_{\lambda\in L}$ um sistema indutivo de
+$A_0$-álgebras, $A=\varinjlim A_\lambda$~; se $B$ é uma $A$-álgebra de
+apresentação finita, existe um $\lambda$ e uma $A_\lambda$-álgebra de
+apresentação finita $B_\lambda$ tais que $B$ seja isomorfa a
+$B_\lambda\otimes_{A_\lambda}A$.
+\end{lemma}
+
+\begin{proof}
+Por hipótese, $B$ é isomorfa a uma álgebra da forma
+$A[T_1,\ldots,T_n]/\mathfrak J$, onde os $T_i$ são indeterminadas e
+$\mathfrak J$ um ideal de tipo finito~; seja $(F_j)$ ($1\leq j\leq m$) um
+sistema de geradores de $\mathfrak J$. Seja
+$\varphi_\lambda:A_\lambda\to A$ o homomorfismo canônico. Como $L$ é
+filtrante, existe $\lambda$ tal que cada um dos coeficientes de cada um dos
+polinômios $F_j$ seja a imagem por $\varphi_\lambda$ de um elemento de
+$A_\lambda$. Em outras palavras, existe um sistema de polinômios
+$(F_{j\lambda})_{1\leq j\leq m}$ de $A_\lambda[T_1,\ldots,T_n]$ tais que
+$F_j=\varphi_\lambda(F_{j\lambda})$ para $1\leq j\leq m$. Se
+$\mathfrak J_\lambda$ é o ideal de $A_\lambda[T_1,\ldots,T_n]$ gerado
+pelos $F_{j\lambda}$, $\mathfrak J$ é a imagem de
+$\mathfrak J_\lambda\otimes_{A_\lambda}A$ em
+$A[T_1,\ldots,T_n]=A_\lambda[T_1,\ldots,T_n]\otimes_{A_\lambda}A$~;
+o anel $B_\lambda=A_\lambda[T_1,\ldots,T_n]/\mathfrak J_\lambda$ satisfaz
+o requerido.
+\end{proof}
+
+Aplicar-se-á aqui esse lema considerando $A$ como limite indutivo de suas
+\emph{sub-$\mathbf Z$-álgebras de tipo finito}. Vê-se, portanto, que existe uma
+tal sub-$\mathbf Z$-álgebra $A_0$ de $A$, e uma $A_0$-álgebra de
+apresentação finita $B_0$ tais que $B$ seja isomorfa a
+$B_0\otimes_{A_0}A$~; ponhamos $X_0=\operatorname{Spec}(B_0)$,
+$Y_0=\operatorname{Spec}(A_0)$, de modo que se tem $X=X_0\times_{Y_0}Y$,
+sendo $f$ a projeção $X\to Y$~; sejam $f_0:X_0\to Y_0$,
+$g_0:Y\to Y_0$ os morfismos estruturais~; resulta de (\textbf{I}, \EGALink{I.3.4.8}{3.4.8}) que
+se tem $f(X)=g_0^{-1}(f_0(X_0))$~; levando em conta (\EGALink{IV.1.8.2}{1.8.2}), basta, portanto,
+mostrar que $f_0(X_0)$ é construtível. Em outras palavras, fica-se finalmente
+reduzido a demonstrar o
+
+\begin{corollary}[1.8.5]
+\label{IV.1.8.5-fr}
+Sejam $Y$ um pré-esquema noetheriano, $f:X\to Y$ um morfismo de tipo finito.
+Para toda parte construtível $Z$ de $X$, $f(Z)$ é uma parte
+construtível de $Y$.
+\end{corollary}
+
+\oldpage[IV-1]{240}
+
+\begin{proof}
+Reduz-se, como acima, a provar que $f(X)$ é construtível.
+Apliquemos o critério (\textbf{0}\textsubscript{III}, \EGALink{0.9.2.3}{9.2.3})~: é preciso provar que, para
+toda parte fechada irredutível $T$ de $Y$, $T\cap f(X)=f(f^{-1}(T))$ é
+rara em $T$ ou contém um aberto não vazio de $T$~; tomando um
+subpré-esquema de $Y$ que tenha $T$ como espaço subjacente (\textbf{I}, \EGALink{I.5.2.1}{5.2.1}) e
+considerando sua imagem inversa por $f$, vê-se finalmente (levando em conta
+(\EGALink{IV.1.5.4}{1.5.4}, (iii))) que se fica reduzido a provar que, se se supõe $Y$
+\emph{irredutível} e $f$ \emph{dominante}, $f(X)$ contém um aberto não vazio de
+$Y$. Pode-se, além disso, supor $Y$ afim~; então $X$ é união finita
+de abertos afins $V_i$, e, como $f(X)$ é denso em $Y$, o mesmo ocorre com
+pelo menos um dos $f(V_i)$. Pode-se, portanto, também supor $X$ afim~; se
+$(X_j)$ é a família (finita) das componentes irredutíveis de $X$, vê-se,
+como acima, que pelo menos um dos $f(X_j)$ é denso em $Y$~; pode-se, portanto,
+supor $X$ irredutível. Finalmente, substituindo $f$ por $f_{\mathrm{red}}$
+(\EGALink{IV.1.5.4}{1.5.4}, (vi)), podem-se supor $X$ e $Y$ \emph{íntegros}. Então
+$X=\operatorname{Spec}(B)$, $Y=\operatorname{Spec}(A)$, onde $A$ é um
+anel íntegro noetheriano, $B$ uma $A$-álgebra íntegra de tipo finito que contém
+$A$ (\textbf{I}, \EGALink{I.1.2.7}{1.2.7}). Basta mostrar que existe $g\in A$ tal que, para todo
+$y\in D(g)$ (isto é, tal que $g\notin\mathfrak j_y$), o ideal
+$\mathfrak j_y$ seja a interseção de $A$ e de um ideal primo de $B$, pois
+isso mostrará que $D(g)\subset f(X)$. Finalmente, basta provar o
+\end{proof}
+
+\begin{lemma}[1.8.5.1]
+\label{IV.1.8.5.1-fr}
+Sejam $A$ um anel íntegro, $B$ uma $A$-álgebra íntegra de tipo finito.
+Existe $g\in A$ tal que todo homomorfismo de $A$ em um corpo
+algebricamente fechado $\Omega$, não nulo em $g$, se prolongue em um homomorfismo
+de $B$ em $\Omega$.
+\end{lemma}
+
+\begin{proof}
+Ora, esse é um resultado clássico de álgebra comutativa (Bourbaki,
+\emph{Alg. comm.}, cap. V, \S~3, n\textsuperscript{o}~1, cor. 3 do teorema 1).
+\end{proof}
+
+\begin{corollary}[1.8.6]
+\label{IV.1.8.6-fr}
+Sejam $Y$ um pré-esquema irredutível, $\eta$ seu ponto genérico,
+$f:X\to Y$ um morfismo localmente de tipo finito. Se $f^{-1}(\eta)$ não é
+vazia, existe uma vizinhança aberta $U$ de $\eta$ em $Y$ tal que
+$f^{-1}(y)$ seja não vazia para todo $y\in U$. Se $\mathscr F$ é um
+$\mathcal O_X$-Módulo quase-coerente de tipo finito, e se
+$\mathscr F_\eta=\mathscr F\otimes_{\mathcal O_Y}\boldsymbol{k}(\eta)$ não é nulo,
+então existe uma vizinhança aberta $U'$ de $\eta$ em $Y$ tal que
+$\mathscr F_y=\mathscr F\otimes_{\mathcal O_Y}\boldsymbol{k}(y)$ não seja nulo para
+todo $y\in U'$.
+\end{corollary}
+
+\begin{proof}
+Se $p_y$ é a projeção canônica da fibra
+$f^{-1}(y)=X\times_Y\operatorname{Spec}(\boldsymbol{k}(y))$ em $X$, tem-se
+$\mathscr F_y=p_y^*(\mathscr F)$, portanto
+$\operatorname{Supp}(\mathscr F_y)=p_y^{-1}(\operatorname{Supp}(\mathscr F))
+=\operatorname{Supp}(\mathscr F)\cap f^{-1}(y)$ em virtude de (\textbf{I}, \EGALink{I.9.1.13.1}{9.1.13.1}) e
+(\textbf{I}, \EGALink{I.3.6.1}{3.6.1}), pois $\mathscr F$ é de tipo finito~; além disso,
+$\operatorname{Supp}(\mathscr F)$ é fechado em $X$ (\textbf{0}\textsubscript{I},
+\EGALink{0.5.2.2}{5.2.2}), e, se $Z$ é um subpré-esquema fechado de $X$ que tem como espaço
+subjacente $\operatorname{Supp}(\mathscr F)$ (\textbf{I}, \EGALink{I.5.2.1}{5.2.1}), e $j$ a imersão
+canônica $Z\to X$, $f\circ j$ é localmente de tipo finito (\EGALink{IV.1.3.4}{1.3.4})~; isso
+prova que a primeira afirmação implica a segunda. Para provar a
+primeira afirmação, observemos inicialmente que se podem supor $X$ e $Y$
+reduzidos (\EGALink{IV.1.3.4}{1.3.4}, (vi)), em outras palavras, $Y$ \emph{íntegro}. Seja $\xi$ um ponto de
+$f^{-1}(\eta)$~; podem-se substituir $X$ e $Y$ por vizinhanças abertas
+afins de $\xi$ e $\eta$ respectivamente, e, por conseguinte, supor que
+$X=\operatorname{Spec}(B)$, $Y=\operatorname{Spec}(A)$, sendo $B$ uma
+$A$-álgebra de tipo finito. Além disso, se $Z$ é o subpré-esquema fechado reduzido
+de $X$ que tem $\overline{\{\xi\}}$ como conjunto subjacente (\textbf{I}, \EGALink{I.5.2.1}{5.2.1}),
+pode-se, como acima, substituir $X$ por $Z$, em outras palavras, supor $B$
+\emph{íntegro} (\textbf{I}, \EGALink{I.5.1.4}{5.1.4}). Como o morfismo $f$ é então dominante,
+o homomorfismo correspondente $\varphi:A\to B$ é injetivo (\textbf{I}, \EGALink{I.1.2.7}{1.2.7})~;
+portanto, o corolário resulta finalmente do lema (\EGALink{IV.1.8.5.1}{1.8.5.1}).
+\end{proof}
+
+\oldpage[IV-1]{241}
+
+\begin{proposition}[1.8.7]
+\label{IV.1.8.7-fr}
+Sejam $S$ um pré-esquema, $g:X\to S$, $h:Y\to S$ dois morfismos de
+apresentação finita, $f:X\to Y$ um $S$-morfismo. Para todo $s\in S$, ponhamos
+$X_s=g^{-1}(s)=X\times_S\operatorname{Spec}(\boldsymbol{k}(s))$,
+$Y_s=h^{-1}(s)=Y\times_S\operatorname{Spec}(\boldsymbol{k}(s))$,
+$f_s=f\times 1:X_s\to Y_s$. Então o conjunto dos $s\in S$ tais que $f_s$
+seja sobrejetivo (\textup{resp.} radicial) é localmente construtível.
+\end{proposition}
+
+\begin{proof}
+Seja $E$ o conjunto dos $s\in S$ tais que $f_s$ seja sobrejetivo~; o conjunto
+$S\setmin E$ é igual a $h(Y\setmin f(X))$~; ora, $f$ é de apresentação finita (\EGALink{IV.1.6.2}{1.6.2}, (v)),
+portanto $f(X)$ é localmente construtível em $Y$ (\EGALink{IV.1.8.4}{1.8.4})~; como $h$ é de
+apresentação finita, $h(Y\setmin f(X))$ é localmente construtível em $S$, portanto
+também $E$.
+
+Para mostrar que o conjunto $E'$ dos $s\in S$ tais que $f_s$ seja radicial
+é localmente construtível, utilizaremos o
+\end{proof}
+
+\begin{lemma}[1.8.7.1]
+\EGAReaderTarget{ega4.c04.lem.1-8-7-1}{IV.1.8.7.1-fr}
+Sejam $U$, $V$ dois pré-esquemas~; para que um morfismo $f:U\to V$ seja
+radicial, é necessário e suficiente que o morfismo diagonal
+$\Delta_f:U\to U\times_VU$ seja sobrejetivo. Por conseguinte, todo morfismo radicial
+é separado.
+\end{lemma}
+
+\begin{proof}
+Com efeito, $\Delta_f$, sendo uma imersão (\textbf{I}, \EGALink{I.5.3.9}{5.3.9}), é um morfismo
+localmente de tipo finito (\EGALink{IV.1.3.4}{1.3.4})~; dizer que $\Delta_f$ é sobrejetivo significa,
+portanto, que, para todo corpo algebricamente fechado $K$, a aplicação
+correspondente $U(K)\to(U\times_VU)(K)=U(K)\times_{V(K)}U(K)$ é sobrejetiva
+(\EGALink{IV.1.3.7}{1.3.7} e \textbf{I}, \EGALink{I.3.4.2.1}{3.4.2.1})~; mas, pela definição de um produto fibrado de conjuntos,
+isso significa que a aplicação $U(K)\to V(K)$ correspondente a $f$ é
+injetiva, e isso equivale a dizer que $f$ é radicial (\textbf{I}, \EGALink{I.3.5.5}{3.5.5}).
+
+Assim sendo, $\Delta_{f_s}$ se deduz de $\Delta_f:X\to X\times_YX$ pela
+mudança de base $\operatorname{Spec}(\boldsymbol{k}(s))\to S$ (\textbf{I}, \EGALink{I.5.3.4}{5.3.4}). Como $f$
+é de apresentação finita, o mesmo ocorre com o morfismo estrutural
+$X\times_YX\to Y$ (\EGALink{IV.1.6.2}{1.6.2}, (iv)), portanto também com $\Delta_f$ (\EGALink{IV.1.6.2}{1.6.2}, (v))~;
+basta, portanto, aplicar a primeira parte da proposição a $\Delta_f$,
+utilizando o lema (\EGALink{IV.1.8.7.1}{1.8.7.1}).
+\end{proof}
+
+\subsection{Conjuntos pró-construtíveis e ind-construtíveis.}
+\label{subsection:IV.1.9-fr}
+
+\begin{lemma}[1.9.1]
+\label{IV.1.9.1-fr}
+Seja $(A_\alpha)_{\alpha\in I}$ um sistema indutivo de anéis cujo conjunto
+de índices $I$ é filtrante à direita, e seja $A=\varinjlim A_\alpha$. Para que
+$A=0$, é necessário e suficiente que exista um índice $\gamma$ tal que
+$A_\gamma=0$ (e tem-se então $A_\beta=0$ para todo $\beta\geq\gamma$).
+\end{lemma}
+
+\begin{proof}
+Com efeito, para todo $\alpha\in I$, o homomorfismo canônico
+$\varphi_\alpha:A_\alpha\to A$ transforma o elemento unidade em elemento unidade~;
+dizer que $A=0$ significa que $\varphi_\alpha(1)=0$, ou ainda
+$\varphi_\alpha(1)=\varphi_\alpha(0)$~; sabe-se que isso equivale a dizer
+que existe um índice $\gamma\geq\alpha$ tal que o homomorfismo
+$\varphi_{\gamma\alpha}:A_\alpha\to A_\gamma$ seja tal que
+$\varphi_{\gamma\alpha}(1)=\varphi_{\gamma\alpha}(0)$, e esta última
+relação equivale a $A_\gamma=0$, donde o lema.
+\end{proof}
+
+\begin{proposition}[1.9.2]
+\label{IV.1.9.2-fr}
+Sejam $B$ um anel, $(A_\alpha)_{\alpha\in I}$ um sistema indutivo de
+$B$-álgebras cujo conjunto de índices $I$ é filtrante à direita, e seja
+$A=\varinjlim A_\alpha$~; ponhamos $Y=\operatorname{Spec}(B)$,
+$X_\alpha=\operatorname{Spec}(A_\alpha)$, $X=\operatorname{Spec}(A)$, e
+sejam $u:X\to Y$, $u_\alpha:X_\alpha\to Y$ os morfismos correspondentes aos
+homomorfismos estruturais $B\to A$, $B\to A_\alpha$. Então~:
+\end{proposition}
+
+\setmanualcurrentlabel{\EGALink{IV.1.9.2}{1.9.2}.i}\label{IV.1.9.2.i-fr}%
+(i) \emph{Para que $X=\varnothing$, é necessário e suficiente que exista um
+$\gamma\in I$ tal que $X_\gamma=\varnothing$, e tem-se então
+$X_\alpha=\varnothing$ para $\alpha\geq\gamma$.}\par
+
+\oldpage[IV-1]{242}
+
+(ii) {\setmanualcurrentlabel{\EGALink{IV.1.9.2}{1.9.2}.ii}\label{IV.1.9.2.ii-fr}}\emph{Tem-se}
+\[
+  u(X)=\bigcap_{\alpha\in I}u_\alpha(X_\alpha). \tag{1.9.2.1}
+  \label{IV.1.9.2.1-fr}
+\]
+
+A afirmação (i) não é senão a tradução de (\EGALink{IV.1.9.1}{1.9.1}). Para demonstrar
+(ii), notemos que, como $u$ se fatora em
+$X\to X_\alpha\xrightarrow{u_\alpha}Y$, o primeiro membro de (\EGALink{IV.1.9.2.1}{1.9.2.1}) está
+contido no segundo. Inversamente, seja $y\in Y\setmin u(X)$~; tem-se
+$u^{-1}(y)=\varnothing$, e $u^{-1}(y)$ é o espaço subjacente ao
+$\boldsymbol{k}(y)$-pré-esquema $\operatorname{Spec}(A\otimes_B\boldsymbol{k}(y))$~; como, na
+categoria dos $B$-módulos, o funtor $\varinjlim$ comuta com o produto
+tensorial, $A\otimes_B\boldsymbol{k}(y)$ é limite indutivo do sistema indutivo de anéis
+$A_\alpha\otimes_B\boldsymbol{k}(y)$~; o lema (\EGALink{IV.1.9.1}{1.9.1}) mostra que existe $\alpha$ tal
+que $A_\alpha\otimes_B\boldsymbol{k}(y)=0$, isto é,
+$u_\alpha^{-1}(y)=\varnothing$, portanto $y\notin u_\alpha(X_\alpha)$. C.Q.D.
+
+\begin{proposition}[1.9.3]
+\label{IV.1.9.3-fr}
+Sejam $X$ um pré-esquema quase-compacto e quase-separado, $E$ uma parte de $X$,
+$(X_\alpha)_{\alpha\in I}$ uma cobertura aberta afim de $X$, e, para
+todo $\alpha\in I$, ponhamos $E_\alpha=E\cap X_\alpha$. As condições
+seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] Existe um morfismo quase-compacto $f:X'\to X$ tal que
+  $E=f(X')$.
+  \item[\textup{a$'$)}] Para todo $\alpha$, existe um morfismo quase-compacto
+  $f_\alpha:X'_\alpha\to X_\alpha$ tal que
+  $E_\alpha=f_\alpha(X'_\alpha)$.
+  \item[\textup{a$''$)}] Para todo $\alpha$, existe um esquema afim $X'_\alpha$
+  e um morfismo $f_\alpha:X'_\alpha\to X_\alpha$ tal que
+  $f_\alpha(X'_\alpha)=E_\alpha$.
+  \item[\textup{b)}] $E$ é interseção de partes construtíveis de $X$.
+  \item[\textup{b$'$)}] $F=X\setmin E$ é união de partes construtíveis de $X$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+É claro que $b)$ e $b')$ são equivalentes. A condição $a)$ implica
+$a')$ tomando para $X'_\alpha$ o pré-esquema induzido no aberto
+$f^{-1}(X_\alpha)$ de $X'$ e para $f_\alpha$ a restrição de $f$. Para
+ver que $a')$ implica $a'')$, basta observar que $X'_\alpha$ é
+união de abertos afins $X''_{\alpha\lambda}$ ($\lambda\in L$)~; seja
+$X''_\alpha$ o pré-esquema \emph{soma} dos $X''_{\alpha\lambda}$
+($\lambda\in L$), que é um esquema afim~; se
+$g_\alpha:X''_\alpha\to X'_\alpha$ é o morfismo que coincide com
+a identidade em cada um dos $X''_{\alpha\lambda}$, é claro que, se se
+põe $f'_\alpha=f_\alpha\circ g_\alpha$, tem-se
+$E_\alpha=f'_\alpha(X''_\alpha)$, pois $g_\alpha$ é sobrejetivo. Para
+mostrar que $a'')$ implica $a)$, notemos que há uma parte finita $J$ de
+$I$ tal que os $X_\alpha$ de índices $\alpha\in J$ cobrem $X$~; seja
+$X'$ o pré-esquema soma dos $X'_\alpha$ para $\alpha\in J$, e seja
+$f:X'\to X$ o morfismo que coincide com $j_\alpha\circ f_\alpha$ para todo
+$\alpha\in J$, onde $j_\alpha:X_\alpha\to X$ é a injeção canônica. Como
+$E$ é união dos $E\cap X_\alpha$ para $\alpha\in J$, tem-se de fato
+$E=f(X')$ e resta ver que $f$ é um morfismo quase-compacto~; mas
+a hipótese de que $X$ é quase-separado implica que $j_\alpha$ é
+quase-compacto (\EGALink{IV.1.2.7}{1.2.7}), portanto o mesmo ocorre com
+$j_\alpha\circ f_\alpha$ (\EGALink{IV.1.1.1}{1.1.1} e \EGALink{IV.1.1.2}{1.1.2}) e, finalmente, com $f$ (\EGALink{IV.1.1.6}{1.1.6}).
+
+Resta, portanto, provar a equivalência de $a'')$ e de $b)$. Provemos em primeiro
+lugar que $a'')$ implica $b)$~: consideremos uma parte finita $J$ de $I$ tal
+que os $X_\alpha$ para $\alpha\in J$ cubram $X$~; bastará mostrar
+que, para todo $\alpha\in J$, $E_\alpha$ é interseção de partes
+construtíveis $F_{\alpha\lambda}$ de $X_\alpha$ ($\lambda\in L_\alpha$)~;
+com efeito, todo $F_{\alpha\lambda}$ é também uma parte construtível de $X$
+em virtude de (\textbf{0}\textsubscript{III}, \EGALink{0.9.1.8}{9.1.8}, (ii)), pois a hipótese de que $X$ é
+quase-separado implica que todo $X_\alpha$ é retrocompacto em $X$ (\EGALink{IV.1.2.7}{1.2.7})~;
+$E$, sendo união dos $E_\alpha$ para $\alpha\in J$, é interseção das
+uniões (finitas) $\bigcup_{\alpha\in J}F_{\alpha,\lambda(\alpha)}$, para
+todas as escolhas dos $\lambda(\alpha)\in L_\alpha$~; sendo essas uniões
+construtíveis em $X$, isso estabelece nossa afirmação. Pode-se, portanto, restringir
+ao caso
+
+\oldpage[IV-1]{243}
+
+em que $X=\operatorname{Spec}(A)$ e em que $E=f(X')$, onde
+$X'=\operatorname{Spec}(A')$ é afim, $f:X'\to X$ um morfismo
+correspondente a um homomorfismo de anéis $A\to A'$. Notemos agora que
+$A'$ é limite indutivo da família $(A'_\lambda)$ de suas
+sub-$A$-álgebras \emph{de tipo finito}, ordenada por inclusão~; se
+$X'_\lambda=\operatorname{Spec}(A'_\lambda)$, $f$ se fatora em
+$X'\to X'_\lambda\xrightarrow{f_\lambda}X$ e resulta de (\EGALink{IV.1.9.2}{1.9.2}, (ii))
+que se tem $f(X')=\bigcap_\lambda f_\lambda(X'_\lambda)$~; se se demonstra
+que $f_\lambda(X'_\lambda)$ é interseção de partes construtíveis de
+$X$, o mesmo ocorrerá com $f(X')$. Pode-se, portanto, restringir ao caso em que $A'$ é
+uma $A$-álgebra \emph{de tipo finito}. Ora, tem-se o lema seguinte~:
+\end{proof}
+
+\begin{lemma}[1.9.3.1]
+\label{IV.1.9.3.1-fr}
+Sejam $A$ um anel, $A'$ uma $A$-álgebra de tipo finito. Então $A'$ é
+$A$-isomorfa a um limite indutivo filtrante $\varinjlim A''_\mu$ onde as
+$A''_\mu$ são $A$-álgebras de apresentação finita \textup{(\EGALink{IV.1.4.1}{1.4.1})}.
+\end{lemma}
+
+\begin{proof}
+Com efeito, pode-se escrever $A'=B/\mathfrak J$, com
+$B=A[T_1,\ldots,T_n]$ e $\mathfrak J$ um ideal de $B$. Mas $\mathfrak J$
+é limite indutivo dos ideais \emph{de tipo finito} $\mathfrak J'_\mu$ de
+$B$, contidos em $\mathfrak J$, ordenados por inclusão~; como, na
+categoria dos $B$-módulos, o funtor $\varinjlim$ é exato, conclui-se
+que $A'=\varinjlim B/\mathfrak J'_\mu$ a menos de um $A$-isomorfismo.
+\end{proof}
+
+O mesmo raciocínio que acima permite então a redução ao caso em que $A'$
+é uma $A$-álgebra de apresentação finita~; mas então $f(X')$ é
+construtível em $X$ em virtude do teorema de Chevalley (\EGALink{IV.1.8.5}{1.8.5}), o que
+prova $b)$.
+
+Demonstremos finalmente que $b)$ implica $a'')$. Se $E$ é interseção de uma
+família $(G_\lambda)_{\lambda\in L}$ de partes construtíveis de $X$,
+cada $E_\alpha$ é interseção dos $G_\lambda\cap X_\alpha$, que são
+construtíveis em $X_\alpha$ (\textbf{0}\textsubscript{III}, \EGALink{0.9.1.8}{9.1.8}, (i)), portanto
+fica-se reduzido ao caso em que $X=\operatorname{Spec}(A)$ é afim.
+
+Sabe-se então (\EGALink{IV.1.8.3}{1.8.3}) que, para todo $\lambda\in L$, existe um morfismo
+$f_\lambda:X'_\lambda\to X$, onde
+$X'_\lambda=\operatorname{Spec}(A'_\lambda)$ é afim, tal que
+$f_\lambda(X'_\lambda)=G_\lambda$. Basta, portanto, provar o lema
+seguinte~:
+
+\begin{lemma}[1.9.3.2]
+\label{IV.1.9.3.2-fr}
+Sejam $(A'_\lambda)_{\lambda\in L}$ uma família de $A$-álgebras,
+$X=\operatorname{Spec}(A)$, $X'_\lambda=\operatorname{Spec}(A'_\lambda)$,
+e seja $f_\lambda:X'_\lambda\to X$ o morfismo estrutural. Para toda
+parte finita $J$ de $L$, ponhamos
+$A'_J=\bigotimes_{\lambda\in J}A'_\lambda$ (produto tensorial de
+$A$-álgebras), $X'_J=\operatorname{Spec}(A'_J)$, e seja $f_J:X'_J\to X$ o
+morfismo estrutural. Tem-se então
+$f_J(X'_J)=\bigcap_{\lambda\in J}f_\lambda(X'_\lambda)$. Se
+$A'=\varinjlim A'_J$, percorrendo $J$ o conjunto filtrante das partes finitas
+de $L$, $X'=\operatorname{Spec}(A')$, e se $f:X'\to X$ é o morfismo
+estrutural, tem-se $f(X')=\bigcap_{\lambda\in L}f_\lambda(X'_\lambda)$.
+\end{lemma}
+
+\begin{proof}
+A primeira afirmação resulta de (\textbf{I}, \EGALink{I.3.4.7}{3.4.7})~; a segunda resulta de (\EGALink{IV.1.9.2}{1.9.2},
+(ii)), que dá a relação $f(X')=\bigcap_Jf_J(X'_J)$.
+\end{proof}
+
+\begin{definition}[1.9.4]
+\label{IV.1.9.4-fr}
+Seja $X$ um espaço topológico. Diz-se que uma parte $E$ de $X$ é
+pró-construtível \textup{(resp.} ind-construtível\textup{)} em $X$ se, para
+todo $x\in X$, existe uma vizinhança aberta $U$ de $x$ em $X$ tal que
+$E\cap U$ seja interseção \textup{(resp.} união\textup{)} de partes localmente
+construtíveis de $U$.
+\end{definition}
+
+Levando em conta (\EGALink{IV.1.2.7}{1.2.7}) e (\textbf{0}\textsubscript{III}, \EGALink{0.9.1.8}{9.1.8} e \EGALink{0.9.1.12}{9.1.12}), as
+condições equivalentes da proposição (\EGALink{IV.1.9.3}{1.9.3}) exprimem-se, portanto, dizendo
+que $E$ é \emph{pró-construtível} em $X$, pois os conjuntos localmente
+construtíveis em $X$ são idênticos aos conjuntos construtíveis em
+$X$ sob as hipóteses de (\EGALink{IV.1.9.3}{1.9.3}).
+
+\oldpage[IV-1]{244}
+
+\begin{proposition}[1.9.5]
+\label{IV.1.9.5-fr}
+Seja $X$ um pré-esquema.
+\begin{enumerate}
+  \item[\textup{(i)}] Para que uma parte $E$ de $X$ seja pró-construtível, é necessário e
+  suficiente que $X\setmin E$ seja ind-construtível.
+  \item[\textup{(ii)}] Toda união finita e toda interseção de partes
+  pró-construtíveis de $X$ são pró-construtíveis. Toda interseção
+  finita e toda união de partes ind-construtíveis de $X$ são
+  ind-construtíveis.
+  \item[\textup{(iii)}] Toda interseção \textup{(resp.} união\textup{)} de partes localmente
+  construtíveis de $X$ é pró-construtível \textup{(resp.} ind-construtível\textup{)}.
+  Inversamente, se $X$ é quase-compacto e quase-separado, toda parte
+  pró-construtível \textup{(resp.} ind-construtível\textup{)} de $X$ é interseção \textup{(resp.}
+  união\textup{)} de partes construtíveis de $X$.
+  \item[\textup{(iv)}] Seja $(U_\alpha)$ uma cobertura aberta de $X$. Para que uma
+  parte $E$ de $X$ seja pró-construtível \textup{(resp.} ind-construtível\textup{)} em
+  $X$, é necessário e suficiente que, para todo $\alpha$, $E\cap U_\alpha$ seja
+  pró-construtível \textup{(resp.} ind-construtível\textup{)} em $U_\alpha$.
+  \item[\textup{(v)}] Toda parte pró-construtível $E$ de $X$ é retrocompacta
+  em $X$. Para que uma parte localmente fechada $E$ de $X$ seja
+  retrocompacta em $X$, é necessário e suficiente que seja
+  pró-construtível em $X$.
+  \item[\textup{(vi)}] Seja $f:X'\to X$ um morfismo de pré-esquemas~; para toda parte
+  pró-construtível \textup{(resp.} ind-construtível\textup{)} $E$ de $X$, $f^{-1}(E)$ é
+  pró-construtível \textup{(resp.} ind-construtível\textup{)} em $X'$.
+  \item[\textup{(vii)}] Seja $f:X'\to X$ um morfismo quase-compacto~; para toda
+  parte pró-construtível $E'$ de $X'$, $f(E')$ é pró-construtível em
+  $X$~; em particular, $f(X')$ é pró-construtível em $X$.
+  \item[\textup{(viii)}] Seja $f:X'\to X$ um morfismo localmente de apresentação
+  finita~; para toda parte ind-construtível $E'$ de $X'$, $f(E')$ é
+  ind-construtível em $X$~; em particular, $f(X')$ é ind-construtível
+  em $X$.
+  \item[\textup{(ix)}] Suponhamos que $X$ seja quase-compacto e quase-separado~; então,
+  para que uma parte $E$ de $X$ seja pró-construtível, é necessário e suficiente
+  que exista um esquema afim $X'$ e um morfismo (necessariamente
+  quase-compacto) $f:X'\to X$ tais que $E=f(X')$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+As propriedades (i), (ii), (iv) e a primeira afirmação de (iii) resultam
+da definição (\EGALink{IV.1.9.4}{1.9.4}) e são válidas para um espaço topológico
+qualquer, utilizando a distributividade mútua da interseção e da
+união e o fato de que, se $T$ é localmente construtível em $X$,
+$T\cap U$ é localmente construtível em $U$ para todo aberto $U$ de $X$.
+Se $X$ é quase-compacto e quase-separado e $E$ é pró-construtível em
+$X$, há uma cobertura finita $(U_i)$ de $X$ formada por abertos afins tais
+que $E\cap U_i$ seja interseção de partes construtíveis $M_{i\lambda}$
+de $U_i$ ($\lambda\in L_i$)~; os $M_{i\lambda}$ são também construtíveis
+em $X$ em virtude de (\EGALink{IV.1.2.7}{1.2.7}) e (\textbf{0}\textsubscript{III}, \EGALink{0.9.1.8}{9.1.8}, (ii)) e $E$ é
+interseção das uniões finitas $\bigcup_iM_{i,\lambda(i)}$ (onde
+$\lambda(i)\in L_i$ para todo $i$), que são partes construtíveis em
+$X$~; isso demonstra a segunda afirmação de (iii). A afirmação (ix) resulta
+de (iii) e de (\EGALink{IV.1.9.3}{1.9.3}). Para demonstrar a primeira afirmação de (v), pode-se
+limitar ao caso em que $X$ é afim, e provar então que $E$ é
+quase-compacta (\textbf{0}\textsubscript{III}, \EGALink{0.9.1.1}{9.1.1})~; mas, como $X$ é então
+quase-separado, existe, em virtude de (ix), um morfismo quase-compacto
+$f:X'\to X$ tal que $E=f(X')$~; como $X'$ é quase-compacto, o mesmo ocorre com
+sua imagem $E$ por uma aplicação contínua.
+
+Para provar (vi), pode-se restringir, em virtude de (iv), ao caso em que $X$ é
+afim~; a conclusão resulta então de (iii) e de (\EGALink{IV.1.8.2}{1.8.2}).
+
+\oldpage[IV-1]{245}
+
+Do mesmo modo, para demonstrar (vii), pode-se restringir ao caso em que $X$ é afim~;
+então $X'$ é união finita de abertos afins $X'_i$ e $f(E')$ é união
+dos $f(E'\cap X'_i)$, de modo que se pode também supor que $X'$ é afim,
+em virtude de (ii)~; mas então $E'=g(X'')$, onde $g:X''\to X'$ é um morfismo
+quase-compacto, em virtude de (ix), e tem-se $f(E')=f(g(X''))$, portanto $f(E')$ é
+pró-construtível, pois $f\circ g$ é quase-compacto.
+
+Deduz-se de (vii) a demonstração da segunda afirmação de (v)~: com
+efeito, seja $E$ uma parte localmente fechada e retrocompacta em $X$, e
+consideremos um subpré-esquema de $X$ que tenha $E$ como espaço subjacente (\textbf{I},
+\EGALink{I.5.2.1}{5.2.1})~; a injeção canônica $j:E\to X$ é então, por hipótese, um
+morfismo quase-compacto, e resulta de (vii) que $E=j(E)$ é
+pró-construtível em $X$.
+
+
+Finalmente, para provar (viii), pode-se ainda supor $X$ afim~; além disso, se
+$(X'_\alpha)$ é uma cobertura aberta afim de $X'$ tal que
+$E'\cap X'_\alpha$ seja união de partes construtíveis de $X'_\alpha$
+((iii) e (iv)), $f(E')$ é união dos $f(E'\cap X'_\alpha)$ e, em virtude
+do teorema de Chevalley (\EGALink{IV.1.8.4}{1.8.4}), cada uma das $f(E'\cap X'_\alpha)$ é
+união de partes construtíveis de $X$, donde a conclusão.
+\end{proof}
+
+\begin{examples}[1.9.6]
+\label{IV.1.9.6-fr}
+Toda parte \emph{finita} de um pré-esquema $X$
+é pró-construtível~: com efeito, basta considerar as partes
+$\{x\}$ reduzidas a um só ponto (\EGALink{IV.1.9.5}{1.9.5}, (ii)) e $\{x\}$ é a imagem de
+$\operatorname{Spec}(\boldsymbol{k}(x))$ pelo morfismo canônico
+$\operatorname{Spec}(\boldsymbol{k}(x))\to X$, que é quase-compacto~; donde a conclusão
+por (\EGALink{IV.1.9.5}{1.9.5}, (vii)). Em contrapartida, uma parte $\{x\}$ reduzida a um ponto não é
+necessariamente ind-construtível~; por exemplo, seja $A$ um anel
+noetheriano íntegro que possui uma infinidade de ideais maximais, e seja $x$ o ponto
+genérico de $X=\operatorname{Spec}(A)$~; se $\{x\}$ fosse ind-construtível
+em $X$, seria construtível em virtude de (\EGALink{IV.1.9.5}{1.9.5}, (iii)) e, por conseguinte,
+conteria um aberto não vazio de $X$ (\textbf{0}\textsubscript{III}, \EGALink{0.9.2.2}{9.2.2})~; mas
+isso contradiz a hipótese de que $A$ possui uma infinidade de ideais maximais, em
+virtude do teorema de Artin-Tate (\textbf{0}, \EGALink{0.16.3.3}{16.3.3}).
+
+Toda parte \emph{fechada} $Y$ de um pré-esquema $X$ é pró-construtível, por
+(\EGALink{IV.1.9.5}{1.9.5}, (v)). Toda parte aberta de $X$ é, portanto, ind-construtível, mas
+uma parte aberta $U$ de $X$ só é pró-construtível se é
+\emph{retrocompacta}, ainda em virtude de (\EGALink{IV.1.9.5}{1.9.5}, (v)).
+
+Finalmente, se $X$ é um pré-esquema \emph{noetheriano}, portanto quase-separado (\EGALink{IV.1.2.8}{1.2.8}),
+resulta de (\EGALink{IV.1.9.5}{1.9.5}, (iii)) e de (\textbf{0}\textsubscript{III}, \EGALink{0.9.1.7}{9.1.7}) que as
+partes ind-construtíveis de $X$ são as \emph{uniões de partes
+localmente fechadas de $X$}.
+\end{examples}
+
+\begin{theorem}[1.9.7]
+\label{IV.1.9.7-fr}
+Sejam $X$ um pré-esquema quase-compacto, $E$ uma parte ind-construtível de
+$X$, $(F_\lambda)_{\lambda\in L}$ uma família de partes pró-construtíveis
+de $X$ tal que $\bigcap_{\lambda\in L}F_\lambda\subset E$~; então existe
+uma parte finita $J$ de $L$ tal que
+$\bigcap_{\lambda\in J}F_\lambda\subset E$.
+\end{theorem}
+
+\begin{proof}
+Notemos que os conjuntos $F=X\setmin E$ e $F\cap F_\lambda$ são
+pró-construtíveis, portanto fica-se reduzido ao
+\end{proof}
+
+\begin{corollary}[1.9.8]
+\label{IV.1.9.8-fr}
+Sejam $X$ um pré-esquema quase-compacto, $(F_\lambda)_{\lambda\in L}$ uma
+família de partes pró-construtíveis de $X$ cuja interseção é vazia~;
+então existe uma subfamília finita $(F_\lambda)_{\lambda\in J}$ cuja
+interseção é vazia.
+\end{corollary}
+
+\begin{proof}
+Cobrindo $X$ por um número finito de abertos afins, e utilizando (\EGALink{IV.1.9.5}{1.9.5},
+(iv)), fica-se reduzido ao caso em que $X$ é afim~; em virtude de (\EGALink{IV.1.9.5}{1.9.5}, (ix)),
+tem-se $F_\lambda=f_\lambda(X'_\lambda)$,
+
+\oldpage[IV-1]{246}
+
+onde $X'_\lambda=\operatorname{Spec}(A'_\lambda)$ é afim, e $f_\lambda$
+é um morfismo $X'_\lambda\to X$~; então, com as notações de (\EGALink{IV.1.9.3.2}{1.9.3.2}),
+tem-se, por hipótese, $f(X')=\varnothing$, portanto $X'=\varnothing$~; mas isso
+implica, por (\EGALink{IV.1.9.2}{1.9.2}, (i)), que existe uma parte finita $J$ de $L$ tal que
+$X'_J=\varnothing$, portanto
+$f_J(X'_J)=\bigcap_{\lambda\in J}F_\lambda=\varnothing$.
+\end{proof}
+
+\begin{corollary}[1.9.9]
+\label{IV.1.9.9-fr}
+Sejam $X$ um pré-esquema quase-compacto, $F$ uma parte pró-construtível de
+$X$, $(E_\lambda)_{\lambda\in L}$ uma família de partes ind-construtíveis
+de $X$ tal que $F\subset\bigcup_{\lambda\in L}E_\lambda$~; então existe
+uma parte finita $J$ de $L$ tal que
+$F\subset\bigcup_{\lambda\in J}E_\lambda$. Em particular, de toda
+cobertura de $X$ por partes ind-construtíveis, pode-se extrair uma
+cobertura finita de $X$.
+\end{corollary}
+
+\begin{proof}
+Isso resulta de (\EGALink{IV.1.9.7}{1.9.7}) por passagem aos complementares.
+\end{proof}
+
+\begin{proposition}[1.9.10]
+\label{IV.1.9.10-fr}
+Seja $X$ um pré-esquema. Para que uma parte $E$ de $X$ seja
+ind-construtível, é necessário que, para todo $x\in X$, a interseção
+$E\cap\overline{\{x\}}$ seja uma vizinhança de $x$ em
+$\overline{\{x\}}$. Se $X$ é localmente noetheriano, essa condição é
+suficiente.
+\end{proposition}
+
+\begin{proof}
+Suponhamos $E$ ind-construtível, e seja $Y$ a interseção de
+$\overline{\{x\}}$ e de um aberto afim em $X$, que contém $x$~; há,
+portanto, um subpré-esquema de $X$ que tem $Y$ como espaço subjacente (\textbf{I}, \EGALink{I.5.2.1}{5.2.1}),
+e, se $j:Y\to X$ é a injeção canônica,
+$E\cap Y=j^{-1}(E)$ é ind-construtível em $Y$ (\EGALink{IV.1.9.5}{1.9.5}, (vi)). Como $Y$
+é quase-compacto e separado, $E\cap Y$ é, portanto, união de partes
+construtíveis de $Y$ (\EGALink{IV.1.9.5}{1.9.5}, (iii))~; por conseguinte, há dois abertos $U$,
+$V$ em $Y$ tais que
+$x\in U\cap\complement V\subset E\cap Y$ (\textbf{0}\textsubscript{III}, \EGALink{0.9.1.3}{9.1.3}).
+Mas, como $x$ é ponto genérico do espaço irredutível $Y$, $V$ é
+necessariamente vazio e tem-se $U\subset E\cap Y$.
+
+Suponhamos agora $X$ localmente noetheriano, e seja $E$ uma parte de
+$X$ que verifica a condição do enunciado. Em virtude da definição (\EGALink{IV.1.9.4}{1.9.4}),
+pode-se restringir ao caso em que $X$ é \emph{noetheriano}. Então, para todo $x\in E$,
+$E\cap\overline{\{x\}}$ contém uma parte não vazia da forma
+$U\cap\overline{\{x\}}$, onde $U$ é aberto em $X$~; isso mostra que $E$
+é união de partes localmente fechadas de $X$, portanto é
+ind-construtível (\EGALink{IV.1.9.6}{1.9.6}).
+\end{proof}
+
+\begin{proposition}[1.9.11]
+\label{IV.1.9.11-fr}
+Sejam $X$ um pré-esquema, $E$ uma parte de $X$. As propriedades seguintes são
+equivalentes~:
+\begin{enumerate}
+  \item[a)] $E$ é localmente construtível.
+  \item[b)] $E$ é ind-construtível e pró-construtível.
+  \item[c)] $E$ e $X\setmin E$ são pró-construtíveis.
+  \item[d)] $E$ e $X\setmin E$ são ind-construtíveis.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Basta evidentemente provar que $d)$ implica $a)$, e pode-se restringir
+ao caso em que $X$ é afim. Então (\EGALink{IV.1.9.5}{1.9.5}, (iii)), $E$ (resp. $X\setmin E$) é união
+de uma família $(E_\lambda)$ (resp. $(E'_\mu)$) de partes construtíveis de
+$X$~; como os $E_\lambda$ e os $E'_\mu$ formam uma cobertura de $X$,
+resulta de (\EGALink{IV.1.9.9}{1.9.9}) que há índices em número finito $\lambda_i$,
+$\mu_j$ tais que os $E_{\lambda_i}$ e os $E'_{\mu_j}$ formam uma
+cobertura de $X$~; isso implica que $E$ é união dos
+$E_{\lambda_i}$, portanto é construtível.
+\end{proof}
+
+\begin{corollary}[1.9.12]
+\label{IV.1.9.12-fr}
+Seja $f:X\to Y$ um morfismo sobrejetivo, que é, ou quase-compacto, ou
+localmente de apresentação finita. Para que uma parte $E$ de $Y$ seja
+localmente construtível \textup{(resp.} pró-construtível, \textup{resp.} ind-construtível\textup{)},
+é necessário e suficiente que $f^{-1}(E)$ o seja em $X$.
+\end{corollary}
+
+\oldpage[IV-1]{247}
+
+\begin{proof}
+Sabe-se que a condição é necessária ((\EGALink{IV.1.8.2}{1.8.2}) e (\EGALink{IV.1.9.5}{1.9.5}, (vi)))~; para
+mostrar que é suficiente, fica-se reduzido ao caso em que $X$ é afim, em
+virtude de (\EGALink{IV.1.9.5}{1.9.5}, (iv))~; além disso, em virtude de (\EGALink{IV.1.9.11}{1.9.11}), pode-se restringir ao
+caso em que $f^{-1}(E)$ é pró-construtível, \emph{ou} ao caso em que $f^{-1}(E)$ é
+ind-construtível. Se $f$ é sobrejetivo e quase-compacto, e $f^{-1}(E)$
+pró-construtível, resulta de (\EGALink{IV.1.9.5}{1.9.5}, (vii)) que
+$E=f(f^{-1}(E))$ é pró-construtível. Se $f$ é sobrejetivo e localmente de
+apresentação finita, e $f^{-1}(E)$ ind-construtível,
+$E=f(f^{-1}(E))$ é ind-construtível por (\EGALink{IV.1.9.5}{1.9.5}, (viii)), o que conclui a
+demonstração.
+\end{proof}
+
+\begin{env}[1.9.13]
+\label{IV.1.9.13-fr}
+Sejam $X$ um pré-esquema, $\mathscr T$ sua topologia~; resulta de (\EGALink{IV.1.9.5}{1.9.5},
+(i) e (ii)) que as partes ind-construtíveis (resp. pró-construtíveis) de
+$X$ são as partes abertas (resp. fechadas) para uma topologia sobre $X$,
+chamada \emph{topologia construtível} e que denotaremos por
+$\mathscr T^{\mathrm{cons}}$~; designaremos por $X^{\mathrm{cons}}$
+o conjunto $X$ munido da topologia $\mathscr T^{\mathrm{cons}}$.
+\end{env}
+
+\begin{proposition}[1.9.14]
+\label{IV.1.9.14-fr}
+Sejam $X$ um pré-esquema, $\mathscr T$ sua topologia,
+$\mathscr T^{\mathrm{cons}}$ a topologia construtível sobre $X$.
+\begin{enumerate}
+  \item[\textup{(i)}] A topologia $\mathscr T^{\mathrm{cons}}$ é mais fina que
+  $\mathscr T$.
+  \item[\textup{(ii)}] As partes localmente construtíveis de $X$ são idênticas
+  às partes simultaneamente abertas e fechadas do espaço $X^{\mathrm{cons}}$.
+  \item[\textup{(iii)}] Para todo morfismo $f:X\to Y$, a aplicação subjacente de
+  $X^{\mathrm{cons}}$ em $Y^{\mathrm{cons}}$ é contínua~; ela é denotada por
+  $f^{\mathrm{cons}}$.
+  \item[\textup{(iv)}] Se o morfismo $f:X\to Y$ é quase-compacto,
+  $f^{\mathrm{cons}}$ é uma aplicação fechada~; em particular, se $f$
+  é quase-compacto e bijetivo, $f^{\mathrm{cons}}$ é um homeomorfismo.
+  \item[\textup{(v)}] Se um morfismo $f:X\to Y$ é localmente de apresentação
+  finita, $f^{\mathrm{cons}}$ é uma aplicação aberta~; em particular,
+  se $f$ é bijetivo e localmente de apresentação finita,
+  $f^{\mathrm{cons}}$ é um homeomorfismo.
+  \item[\textup{(vi)}] Para todo aberto $U$ de $X$, a topologia induzida por
+  $\mathscr T^{\mathrm{cons}}$ sobre $U$ é idêntica à topologia de
+  $U^{\mathrm{cons}}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Com efeito, (i) resulta de que todo aberto para $\mathscr T$ é um aberto
+para $\mathscr T^{\mathrm{cons}}$ (\EGALink{IV.1.9.6}{1.9.6}), e (ii) é uma tradução de
+(\EGALink{IV.1.9.11}{1.9.11})~; (iii), (iv) e (v) traduzem respectivamente (\EGALink{IV.1.9.5}{1.9.5}, (vi), (vii)
+e (viii)). Finalmente, para demonstrar (vi), basta observar que a injeção
+canônica $j:U\to X$ é localmente de apresentação finita (\EGALink{IV.1.4.3}{1.4.3}), portanto
+$j^{\mathrm{cons}}:U^{\mathrm{cons}}\to X^{\mathrm{cons}}$ é uma
+aplicação contínua aberta.
+\end{proof}
+
+\begin{proposition}[1.9.15]
+\label{IV.1.9.15-fr}
+Seja $X$ um pré-esquema.
+\begin{enumerate}
+  \item[\textup{(i)}] Para que $X^{\mathrm{cons}}$ seja quase-compacto, é necessário e
+  suficiente que $X$ seja quase-compacto.
+  \item[\textup{(ii)}] Para que $X^{\mathrm{cons}}$ seja separado, é necessário e suficiente
+  que $X$ seja quase-separado, e então $X^{\mathrm{cons}}$ é localmente
+  compacto e totalmente desconexo.
+  \item[\textup{(iii)}] Para que $X^{\mathrm{cons}}$ seja compacto, é necessário e suficiente
+  que $X$ seja quase-compacto e quase-separado.
+  \item[\textup{(iv)}] Todo ponto de $X$ admite, para a topologia
+  $\mathscr T^{\mathrm{cons}}$, uma vizinhança aberta e compacta.
+  \item[\textup{(v)}] Para que um morfismo $f:X\to Y$ seja quase-compacto, é necessário e
+  suficiente que a aplicação contínua
+  $f^{\mathrm{cons}}:X^{\mathrm{cons}}\to Y^{\mathrm{cons}}$ seja própria.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Como $\mathscr T^{\mathrm{cons}}$ é mais fina que $\mathscr T$, é
+claro que, se $X^{\mathrm{cons}}$ é quase-compacto, o mesmo ocorre com $X$~;
+a recíproca resulta de (\EGALink{IV.1.9.9}{1.9.9}).
+
+(ii) Suponhamos $X$ quase-separado, e mostremos que $X^{\mathrm{cons}}$ é
+totalmente desconexo~: com efeito, se $x$, $y$ são dois pontos distintos de
+$X$ e se, por exemplo, $x\notin\overline{\{y\}}$, existe uma
+\oldpage[IV-1]{248}
+vizinhança aberta afim $U$ de $x$ que não contém $y$~; como $X$ é
+quase-separado, $U$ é retrocompacto em $X$ (\EGALink{IV.1.2.7}{1.2.7}), portanto $U$ e $X\setmin U$ são
+localmente construtíveis em $X$, e, por conseguinte, abertos em
+$X^{\mathrm{cons}}$ em virtude de (\EGALink{IV.1.9.11}{1.9.11}), donde nossa afirmação. Como, sobre todo
+aberto afim $U$ de $X$, a topologia induzida por $\mathscr T^{\mathrm{cons}}$
+é a de $U^{\mathrm{cons}}$ em virtude de (\EGALink{IV.1.9.14}{1.9.14}, (vi)), resulta do
+que precede que $X^{\mathrm{cons}}$ é localmente compacto, pois $U$ é
+aberto em $X^{\mathrm{cons}}$ e $U^{\mathrm{cons}}$ é compacto. Resta
+provar que, se $X^{\mathrm{cons}}$ é separado, então $X$ é quase-separado~;
+consideremos, com efeito, um aberto afim $U$ de $X$~; a topologia induzida sobre
+$U$ por $\mathscr T^{\mathrm{cons}}$ é a de $U^{\mathrm{cons}}$
+(\EGALink{IV.1.9.14}{1.9.14}, (vi)), portanto $U$ é compacto para essa topologia induzida, pois
+$U^{\mathrm{cons}}$ é compacto pela primeira parte do raciocínio. Se
+$V$ é um segundo aberto afim em $X$, $U\cap V$ é, portanto, uma parte
+compacta do espaço separado $X^{\mathrm{cons}}$, sendo interseção de duas
+partes compactas desse espaço~; como a topologia induzida por
+$\mathscr T^{\mathrm{cons}}$ sobre $U\cap V$ é a de
+$(U\cap V)^{\mathrm{cons}}$ (\EGALink{IV.1.9.14}{1.9.14}, (vi)) e a aplicação idêntica
+$(U\cap V)^{\mathrm{cons}}\to U\cap V$ é contínua, conclui-se que
+$U\cap V$ é quase-compacto para a topologia induzida por $\mathscr T$~; $X$
+é, por conseguinte, quase-separado em virtude de (\EGALink{IV.1.2.7}{1.2.7}).
+
+(iii) é um corolário imediato de (i) e (ii).
+
+(iv) Para todo $x\in X$, uma vizinhança aberta afim $U$ de $x$ para
+$\mathscr T$ é também uma vizinhança de $x$ para $\mathscr T^{\mathrm{cons}}$
+e é compacta em virtude de (iii) e de (\EGALink{IV.1.9.14}{1.9.14}, (vi)), pois a topologia induzida
+sobre $U$ por $\mathscr T^{\mathrm{cons}}$ é idêntica à de
+$U^{\mathrm{cons}}$.
+
+(v) Suponhamos $f$ quase-compacto~; então já se sabe (\EGALink{IV.1.9.14}{1.9.14}, (iv)) que
+$f^{\mathrm{cons}}$ é uma aplicação \emph{fechada}. Seja, por outro lado, $y$ um
+ponto de $Y$, e ponhamos
+\[
+  Z=f^{-1}(y)=X\times_Y\operatorname{Spec}(\boldsymbol{k}(y));
+\]
+$Z$ é quase-compacto (\EGALink{IV.1.1.2}{1.1.2}, (iii)) e, como o morfismo canônico
+$p:Z\to X$ é injetivo, resulta de (i) e de que a aplicação
+$p^{\mathrm{cons}}$ é contínua que a topologia induzida sobre $f^{-1}(y)$
+pela de $X^{\mathrm{cons}}$ faz de $f^{-1}(y)$ um espaço quase-compacto.
+Isso prova que $f^{\mathrm{cons}}$ é uma aplicação própria (Bourbaki,
+\emph{Top. gén.}, cap. I, 3\textsuperscript{a} ed.,
+\S~10, n\textsuperscript{o}~2, teorema~1). Inversamente, suponhamos que
+a aplicação contínua $f^{\mathrm{cons}}$ seja própria, e seja $V$ um aberto
+quase-compacto de $Y$~; se $h:V\to Y$ é a injeção canônica,
+$h^{\mathrm{cons}}:V^{\mathrm{cons}}\to Y^{\mathrm{cons}}$ é contínua e
+injetiva e $V^{\mathrm{cons}}$ é quase-compacto por (i), portanto a topologia
+induzida sobre $V$ pela de $Y^{\mathrm{cons}}$ faz de $V$ um espaço
+quase-compacto. A hipótese de que $f^{\mathrm{cons}}$ é própria implica então
+que a topologia induzida sobre $f^{-1}(V)$ pela de $X^{\mathrm{cons}}$ faz
+de $f^{-1}(V)$ um espaço quase-compacto (\emph{loc. cit.}, prop.~6), portanto
+$f^{-1}(V)$ é também um subespaço quase-compacto de $X$, o que mostra que
+o morfismo $f$ é quase-compacto.
+\end{proof}
+
+\begin{env}[1.9.16]
+\label{IV.1.9.16-fr}
+Mostraremos mais tarde como se pode, para todo pré-esquema $X$, munir
+o espaço $X^{\mathrm{cons}}$ de um feixe de anéis que o torna um pré-esquema
+cujos anéis locais são todos corpos, idênticos aos corpos residuais nos
+pontos de $X$. Tais pré-esquemas se introduzem, por exemplo, de modo natural
+na tradução, em linguagem dos esquemas, das construções de
+Néron [32] em sua teoria da redução das variedades abelianas.
+\end{env}
+
+\oldpage[IV-1]{249}
+
+\subsection{Aplicação aos morfismos abertos.}
+\label{subsection:IV.1.10-fr}
+
+\begin{theorem}[1.10.1]
+\label{IV.1.10.1-fr}
+Sejam $X$ um pré-esquema, $E$ uma parte ind-construtível de $X$ \textup{(\EGALink{IV.1.9.4}{1.9.4})}, $x$
+um ponto de $X$. Para que $x$ seja interior a $E$, é necessário e suficiente que
+toda generalização \textup{($\mathbf{0}_{\mathrm I}$, \EGALink{0.2.1.2}{2.1.2})} $x'$ de $x$ pertença a $E$,
+em outras palavras \textup{(\textbf{I}, \EGALink{I.2.4.2}{2.4.2})}, que se tenha
+$\operatorname{Spec}(\mathcal O_{X,x})\subset E$.
+\end{theorem}
+
+\begin{proof}
+A condição é evidentemente necessária, pois toda vizinhança de $x$ contém as
+generalizações de $x$. Para ver que é suficiente, pode-se evidentemente
+restringir ao caso em que $X=\operatorname{Spec}(A)$ é afim, sendo $x$ um ideal primo
+$\mathfrak p$ de $A$. Sabe-se então (\EGALink{IV.1.9.5}{1.9.5}, (ix)) que existe um esquema afim
+$X'=\operatorname{Spec}(A')$ e um morfismo $f:X'\to X$ tais que
+$f(X')=X\setmin E$. Ponhamos $Y=\operatorname{Spec}(\mathcal O_{X,x})$ e
+$Y'=X'\times_XY$~; a hipótese significa (em
+virtude de (\textbf{I}, \EGALink{I.3.6.5}{3.6.5})) que se tem $Y'=\varnothing$, em outras palavras,
+$A'\otimes_AA_{\mathfrak p}=0$. Como
+$A_{\mathfrak p}=\varinjlim A_t$, onde $t$ percorre $A\setmin\mathfrak p$
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.4.5}{1.4.5}), tem-se $\varinjlim A_t'=0$, pois o funtor
+$\varinjlim$ comuta com o produto tensorial. Por conseguinte (\EGALink{IV.1.9.1}{1.9.1}), existe um
+$t\in A\setmin\mathfrak p$ tal que $A_t'=0$, e $\mathrm D(t)$ é então uma
+vizinhança aberta de $x$ em $X$ contida em $E$.
+\end{proof}
+
+\begin{corollary}[1.10.2]
+\label{IV.1.10.2-fr}
+Seja $f:X\to Y$ um morfismo localmente de apresentação finita, e seja
+$y\in Y$. Para que $y$ seja interior a $f(X)$, é necessário e suficiente que toda
+generalização $y'$ de $y$ pertença a $f(X)$.
+\end{corollary}
+
+\begin{proof}
+Sabe-se, com efeito (\EGALink{IV.1.9.5}{1.9.5}, (viii)), que $f(X)$ é ind-construtível em $Y$ e
+basta aplicar (\EGALink{IV.1.10.1}{1.10.1}).
+\end{proof}
+
+Diremos que uma aplicação contínua $f:X\to Y$ é \emph{aberta em um
+ponto} $x\in X$ se a imagem por $f$ de \emph{toda} vizinhança de $x$ em $X$
+é uma vizinhança de $f(x)$ em $Y$.
+
+\begin{proposition}[1.10.3]
+\EGAReaderTarget{ega4.c04.prop.1-10-3}{IV.1.10.3-fr}
+Sejam $f:X\to Y$ um morfismo, $x$ um ponto de $X$, $y=f(x)$. Consideremos
+as condições seguintes~:
+\begin{enumerate}
+  \item[\textup{a)}] $f$ é aberto no ponto $x$.
+  \item[\textup{b)}] Para toda generalização $y'$ de $y$, existe uma generalização
+  $x'$ de $x$ tal que $f(x')=y'$.
+  \item[\textup{b')}] A imagem por $f$ de $\operatorname{Spec}(\mathcal O_{X,x})$ é
+  $\operatorname{Spec}(\mathcal O_{Y,y})$.
+  \item[\textup{c)}] Para toda parte fechada irredutível $Y'$ de $Y$ que contém $y$,
+  existe uma componente irredutível de $X'=f^{-1}(Y')$ que contém $x$ e
+  domina $Y'$.
+\end{enumerate}
+Então se têm as implicações
+$\mathrm{a)}\Rightarrow\mathrm{b)}\Leftrightarrow\mathrm{b')}
+\Leftrightarrow\mathrm{c)}$. Se, além disso, $f$ é localmente de apresentação
+finita, as quatro condições são equivalentes.
+\end{proposition}
+
+\begin{proof}
+Pela definição de uma generalização, a imagem por $f$ de
+$\operatorname{Spec}(\mathcal O_{X,x})$ está sempre contida em
+$\operatorname{Spec}(\mathcal O_{Y,y})$, portanto \emph{b)} e \emph{b')} são equivalentes. É
+imediato
+que \emph{c)} implica \emph{b)}, pois, se $y'$ é uma generalização de $y$,
+$Y'=\overline{\{y'\}}$ é uma parte irredutível de $Y$ que contém $y$~; se
+$x'$ é o ponto genérico de uma componente irredutível de $f^{-1}(Y')$ que
+contém $x$ e domina $Y'$, tem-se $f(x')=y'$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.2.1.5}{2.1.5}) e $x'$
+é uma generalização de $x$. Inversamente, \emph{b)} implica \emph{c)}~: com efeito, seja
+$y'$ o ponto genérico de $Y'$ e seja $x'$ uma generalização de $x$ tal
+que $f(x')=y'$~; seja $Z'$ uma componente irredutível de $f^{-1}(Y')$
+que contém $x'$ (portanto $x$)~; como $f(x')$ já é denso em $Y'$, o mesmo
+ocorre \emph{a fortiori} com $f(Z')$.
+
+Para ver que \emph{a)} implica \emph{b')}, pode-se evidentemente restringir ao caso em que
+$X=\operatorname{Spec}(B)$ e $Y=\operatorname{Spec}(A)$ são afins, sendo $x$
+um ideal primo
+$\mathfrak q$ de $B$, de modo que
+$\mathcal O_{X,x}=B_{\mathfrak q}=\varinjlim B_t$,
+\oldpage[IV-1]{250}
+onde $t$ percorre $B\setmin\mathfrak q$. Tem-se, por conseguinte (\EGALink{IV.1.9.2}{1.9.2}),
+$f(\operatorname{Spec}(\mathcal O_{X,x}))
+=\bigcap_t f(\operatorname{Spec}(B_t))=\bigcap_t f(\mathrm D(t))$,
+e, por hipótese, para todo $t\in B\setmin\mathfrak q$, $y$ é interior a
+$f(\mathrm D(t))$, portanto $f(\mathrm D(t))$ contém
+$\operatorname{Spec}(\mathcal O_{Y,y})$~; donde
+$\operatorname{Spec}(\mathcal O_{Y,y})
+\subset f(\operatorname{Spec}(\mathcal O_{X,x}))$, o que estabelece
+nossa afirmação. Finalmente, quando $f$ é localmente de apresentação finita, \emph{b)}
+implica \emph{a)} em virtude de (\EGALink{IV.1.10.2}{1.10.2}) aplicado à restrição $U\to Y$ de $f$ a
+uma vizinhança aberta arbitrária $U$ de $x$.
+\end{proof}
+
+\begin{corollary}[1.10.4]
+\label{IV.1.10.4-fr}
+Seja $f:X\to Y$ um morfismo. Consideremos as condições seguintes~:
+\begin{enumerate}
+  \item[\textup{a)}] $f$ é aberto.
+  \item[\textup{b)}] Para todo $x\in X$ e toda generalização $y'$ de $y=f(x)$,
+  existe uma generalização $x'$ de $x$ tal que $f(x')=y'$.
+  \item[\textup{b')}] Para todo $x\in X$, a imagem por $f$ de
+  $\operatorname{Spec}(\mathcal O_{X,x})$ é
+  $\operatorname{Spec}(\mathcal O_{Y,f(x)})$.
+  \item[\textup{c)}] Para toda parte fechada irredutível $Y'$ de $Y$, toda
+  componente irredutível de $f^{-1}(Y')$ domina $Y'$.
+\end{enumerate}
+Então se têm as implicações
+$\mathrm{a)}\Rightarrow\mathrm{b)}\Leftrightarrow\mathrm{b')}
+\Leftrightarrow\mathrm{c)}$. Se, além disso, $f$ é localmente de apresentação
+finita, as quatro condições são equivalentes.
+\end{corollary}
+
+\begin{proof}
+Dizer que $f$ é aberto significa que $f$ é aberto em todo ponto $x\in X$,
+portanto as implicações
+$\textit{a)}\Rightarrow\textit{b)}\Leftrightarrow\textit{b')}$ resultam das
+implicações análogas em (\EGALink{IV.1.10.3}{1.10.3}), assim como a implicação
+$\textit{b)}\Rightarrow\textit{a)}$ quando $f$ é localmente de apresentação
+finita. A implicação $\textit{c)}\Rightarrow\textit{b)}$ resulta também da
+implicação análoga em (\EGALink{IV.1.10.3}{1.10.3})~; provemos finalmente que \emph{b)} implica \emph{c)}. Com
+efeito, seja $x'$ o ponto genérico de uma componente
+irredutível de $f^{-1}(Y')$, e mostremos que $y'=f(x')$ é o ponto genérico
+de $Y'$. Seja $y''$ uma generalização de $y'$~; existe, por hipótese, uma
+generalização $x''$ de $x'$ tal que $f(x'')=y''$, e, como
+$x''\in f^{-1}(Y')$, tem-se necessariamente $x''=x'$, portanto $y''=y'$, o que
+conclui a demonstração.
+\end{proof}
+
+\begin{center}
+\emph{(Continua.)}
+\end{center}
+
+\clearpage
+\oldpage[IV-1]{251}
+\phantomsection
+\addcontentsline{toc}{section}{Bibliografia (continuação)}

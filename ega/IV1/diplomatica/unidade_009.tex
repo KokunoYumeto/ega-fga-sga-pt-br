@@ -1,0 +1,2327 @@
+\section{Diferenciais nos anéis de característica p}
+Os resultados deste parágrafo, de natureza mais especial e técnica que
+os dos §§19, 20 e 22, só servirão excepcionalmente no decorrer do
+cap. IV. Seu papel principal é aqui na demonstração de três teoremas
+do §22 (\EGALink{0.22.3.3}{22.3.3}, \EGALink{0.22.5.8}{22.5.8} e \EGALink{0.22.7.3}{22.7.3}), dos quais o primeiro e o último intervêm
+de maneira essencial na teoria «fina» dos anéis locais noetherianos do
+cap. IV, §7.
+\oldpage[0\textsubscript{IV-1}]{154}
+\subsection{Sistemas de p-geradores e p-bases}
+\label{0.21.1-fr}
+
+\begin{env}[21.1.1]
+\label{0.21.1.1-fr}
+Dado um número $p$ que é, ou $0$, ou um número primo, diremos
+que um anel $A$ é \emph{de característica $p$} se existe um homomorfismo
+de anéis $P\to A$, onde $P$ é o \emph{corpo primo} de característica $p$~;
+observa-se que esse homomorfismo é então único, sendo o composto
+$\mathbf Z\to P\to A$ o único homomorfismo de $\mathbf Z$ em $A$.
+Se $A\neq0$, equivale a dizer que $A$ \emph{contém um corpo de
+característica $p$}, sendo a imagem de $P$ necessariamente um corpo isomorfo a
+$P$ (e, aliás, o único subcorpo de $A$ isomorfo a $P$).
+\end{env}
+
+\begin{env}[21.1.2]
+\label{0.21.1.2-fr}
+Se $p>0$, dizer que $A$ é de característica $p$ equivale a dizer que, em
+$A$, tem-se $p.1=0$, ou ainda $pA=0$. Se $p=0$, dizer que $A$ é de
+característica $p$ equivale a dizer que, para todo inteiro $n\neq0$, $n.1$
+é \emph{invertível} em $A$. Se $A\neq0$, só pode existir um único $p$
+(primo ou $0$) tal que $A$ seja de característica $p$~; isso resulta do que precede e da
+identidade de Bezout $ap+bq=1$ para dois números primos distintos $p,q$.
+Em contrapartida, o anel reduzido a $0$ é de característica $p$ para \emph{todo} $p$.
+\end{env}
+
+\begin{env}[21.1.3]
+\label{0.21.1.3-fr}
+Se $A$ é de característica $p$, o mesmo ocorre com toda \emph{álgebra} sobre
+$A$. Em particular, para todo ideal primo $\mathfrak p$ de $A$, o \emph{corpo
+residual} de $A$ em $\mathfrak p$ é de característica $p$. Reciprocamente,
+se $p=0$ e se, para todo ideal \emph{maximal} $\mathfrak m$ de $A$, o corpo
+residual de $A$ em $\mathfrak m$ é de característica $0$, o mesmo ocorre
+com $A$, pois, para todo inteiro $n\neq0$, $n.1$ é então invertível em
+todos os $A_{\mathfrak m}$, logo também em $A$. Em contrapartida, se $p>0$, um
+anel local pode ter seu corpo residual de característica $p$ sem ser
+ele próprio de característica $p$, como mostra o exemplo do \emph{anel
+primo} (íntegro) $\mathbf Z_{p\mathbf Z}$ (\EGALink{0.19.8.3}{19.8.3}) ou do anel local artiniano
+$\mathbf Z/p^n\mathbf Z$ para $n\geq2$, que não contêm corpo.
+
+Notemos, enfim, que, para um anel (mesmo reduzido), os corpos residuais em seus
+ideais primos podem ter características diferentes, como
+mostra o exemplo de $\mathbf Z$.
+\end{env}
+
+\begin{env}[21.1.4]
+\label{0.21.1.4-fr}
+Em todo o restante deste parágrafo, supomos fixado um \emph{número primo
+$p$} e todos os anéis serão supostos \emph{de característica $p$}, salvo menção
+expressa em contrário. Para um tal anel $A$, a aplicação $x\leadsto x^p$
+é um \emph{endomorfismo} de $A$, que se denota por $F_A$~; se $A$ é \emph{reduzido}, $F_A$
+é \emph{injetivo}. Põe-se $A^p=F_A(A)$ (subanel de $A$ formado pelos $x^p$,
+para $x\in A$)~; pode-se naturalmente considerar $A$ como uma $A^p$-álgebra.
+
+Pode-se também considerar $A$ como uma $A$-\emph{álgebra por meio
+do homomorfismo} $F_A:x\leadsto x^p$ de $A$ em $A$~; em outras palavras,
+trata-se da $A$-álgebra $A_{[F_A]}$, para a qual o produto $\lambda.x$ de
+$x\in A$ por um escalar $\lambda\in A$ é o produto $\lambda^p x$ no
+anel $A$~; denotaremos essa $A$-álgebra por $A^{(p)}$. É claro que, para todo homomorfismo de anéis $u:A\to B$,
+o par $(u,u)$ é um \emph{di-homomorfismo} de álgebras $A^{(p)}\to B^{(p)}$.
+Para todo $A$-módulo $E$, põe-se $E^{(p)}=E\otimes_A A^{(p)}$, onde
+$A^{(p)}$ é considerado como um $(A,A)$-bimódulo, sendo a estrutura de
+$A$-módulo à esquerda a que se acaba de definir, e a estrutura de
+$A$-módulo à direita definida pela multiplicação em $A$~; $E^{(p)}$ é munido da estrutura de $A$-módulo proveniente da estrutura de $A$-módulo à direita de $A^{(p)}$, de modo que, para
+$x\in E$, $\alpha$, $\beta$ em $A$, tem-se
+\[
+  \alpha(x\otimes\beta)=x\otimes(\alpha\beta)\qquad\text{e}\qquad
+  (\alpha x)\otimes\beta=\alpha^p(x\otimes\beta)=x\otimes\alpha^p\beta.
+\]
+\oldpage[0\textsubscript{IV-1}]{155}
+Pondo $x^{(p)}=x\otimes1$, tem-se, portanto, $(\alpha x)^{(p)}=\alpha^p x^{(p)}$.
+Quando $F_A$ é \emph{injetivo}, pode-se identificar $A^{(p)}$ ao anel $A$
+considerado como álgebra sobre seu \emph{subanel} $A^p$.
+\end{env}
+
+\begin{proposition}[21.1.5]
+\label{0.21.1.5-fr}
+Sejam $A$, $B$ dois anéis, $u:A\to B$ um homomorfismo.
+\begin{enumerate}
+  \item[\textup{(i)}] Toda $A$-derivação de $B$ em um $B$-módulo $L$ é nula
+  em $A[B^p]$ (logo é uma $A[B^p]$-derivação).
+  \item[\textup{(ii)}] Para toda sub-$A$-álgebra $A'$ de $A[B^p]$, se
+  $j:A'\to B$ é a injeção canônica, o homomorfismo canônico
+  \[
+  j_{B/A'/A}:\Omega^1_{B/A}\longrightarrow\Omega^1_{B/A'}
+  \]
+  é bijetivo.
+  \item[\textup{(iii)}] Suponhamos que exista um inteiro $s\geq0$ tal que
+  $u(A)\supset B^{p^s}$. Então, no anel $B\otimes_A B$,
+  $\mathfrak J_{B/A}$ é um nilideal.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Por indução a partir de (\EGALink{0.20.1.1.1}{20.1.1.1}), deduz-se, para toda
+$A$-derivação $D:B\to L$, que se tem $D(x^k)=kx^{k-1}D(x)$, donde, em particular,
+$D(x^p)=0$.
+
+(ii) Em vista de (\EGALink{0.20.4.8}{20.4.8}), a afirmação (ii) é apenas uma tradução de (i),
+escrevendo-se esta última $\operatorname{D\acute{e}r}_A(B,L)=\operatorname{D\acute{e}r}_{A[B^p]}(B,L)$
+para todo $B$-módulo $L$.
+
+(iii) Para todo $x\in B$, tem-se
+$(x\otimes1\setmin1\otimes x)^{p^s}=x^{p^s}\otimes1\setmin1\otimes x^{p^s}=x^{p^s}(1\otimes1\setmin1\otimes1)=0$,
+pois $x^{p^s}\in u(A)$. A conclusão resulta de que os elementos
+$1\otimes x\setmin x\otimes1$ geram $\mathfrak J_{B/A}$ (\EGALink{0.20.4.4}{20.4.4}).
+\end{proof}
+
+Resulta imediatamente de (\EGALink{0.21.1.5}{21.1.5}) que se tem, para todo par de homomorfismos
+de anéis $A\to B\to C$,
+\begin{equation}
+\tag{21.1.5.1}
+\label{0.21.1.5.1-fr}
+\Upsilon_{C/B/A}=\Upsilon_{C/B/A'}
+\end{equation}
+para toda sub-$A$-álgebra $A'\subset A[B^p]$ de $B$.
+
+Por outro lado, (\EGALink{0.21.1.5}{21.1.5}) também mostra que se tem, em particular, para os módulos de
+diferenciais «absolutas»
+\begin{equation}
+\tag{21.1.5.2}
+\label{0.21.1.5.2-fr}
+\Omega^1_A=\Omega^1_{A/A^p}
+\end{equation}
+
+\begin{corollary}[21.1.6]
+\label{0.21.1.6-fr}
+Suponhamos que $B$ seja uma $A$-álgebra de tipo finito e que exista um
+inteiro $s\geq0$ tal que $u(A)\supset B^{p^s}$. Se se tem $\Omega^1_{B/A}=0$,
+$u$ é sobrejetivo.
+\end{corollary}
+
+\begin{proof}
+Por (\EGALink{0.21.1.5}{21.1.5}, (iii)), $\mathfrak J_{B/A}$ é um nilideal~; além disso,
+em virtude de (\EGALink{0.20.4.4}{20.4.4}) e da hipótese, $\mathfrak J_{B/A}$ é um ideal de
+tipo finito, logo é \emph{nilpotente}~; como a relação $\Omega^1_{B/A}=0$
+significa que $\mathfrak J_{B/A}=\mathfrak J_{B/A}^2$, conclui-se daí que
+$\mathfrak J_{B/A}=0$, ou ainda que $\pi:B\otimes_A B\to B$ é \emph{bijetivo}.
+Por outro lado, tendo todo elemento de $B$ sua potência $p^s$-ésima em $u(A)$,
+$B$ é \emph{integral} sobre $A$ e, sendo de tipo finito, é uma $A$-álgebra \emph{finita}.
+Fica-se assim reduzido a provar o lema seguinte (no qual \emph{não se supõe} que
+os anéis considerados sejam de característica $p$) :
+\end{proof}
+
+\begin{lemma}[21.1.6.1]
+\label{0.21.1.6.1-fr}
+Sejam $R$ um anel, $S$ uma $R$-álgebra finita~; se o homomorfismo
+canônico $\pi:S\otimes_R S\to S$ é bijetivo, então o homomorfismo
+estrutural $u:R\to S$ é sobrejetivo.
+\end{lemma}
+
+\begin{proof}
+Basta mostrar que, para todo ideal maximal $\mathfrak m$ de $R$, se
+se põe $T=R\setmin\mathfrak m$, o homomorfismo
+$u_{\mathfrak m}:R_{\mathfrak m}\to T^{-1}S$ é sobrejetivo (Bourbaki,
+\emph{Alg. comm.}, cap.~II, §~3, n\textsuperscript{o}~3, teorema~1)~; ora, a hipótese
+implica que o homomorfismo
+$(T^{-1}S)\otimes_{R_{\mathfrak m}}(T^{-1}S)\to T^{-1}S$
+\oldpage[0\textsubscript{IV-1}]{156}
+é bijetivo ($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.3.4}{1.3.4}), e, como $T^{-1}S$ é uma
+$R_{\mathfrak m}$-álgebra finita, vê-se que se pode limitar ao caso em que
+$R$ é um anel \emph{local}.
+Denotando ainda por $\mathfrak m$ seu ideal maximal, basta provar que
+$u\otimes1:R/\mathfrak m\to S/\mathfrak mS$ é sobrejetivo, em virtude do
+lema de Nakayama (sendo $S$ um $R$-módulo de tipo finito)~; como
+o homomorfismo canônico
+$(S/\mathfrak mS)\otimes_{R/\mathfrak m}(S/\mathfrak mS)\to S/\mathfrak mS$
+é bijetivo e $S/\mathfrak mS$ é uma $(R/\mathfrak m)$-álgebra finita,
+fica-se finalmente reduzido ao caso em que $R$ é um \emph{corpo}~; mas então os postos de
+$S\otimes_R S$ e de $S$ sobre $R$ só podem ser iguais se $S$ é de posto
+$0$ ou $1$, logo se $u:R\to S$ é sobrejetivo.
+\end{proof}
+
+\begin{proposition}[21.1.7]
+\label{0.21.1.7-fr}
+Sejam $A$ um anel, $B$ uma $A$-álgebra, $(x_\alpha)_{\alpha\in I}$ uma
+família de elementos de $B$. Consideremos as propriedades seguintes~:
+\begin{enumerate}
+  \item[\textup{a)}] $B=A[B^p,(x_\alpha)]$, ou seja, a $A[B^p]$-álgebra
+  $B$ é gerada pela família $(x_\alpha)_{\alpha\in I}$.
+  \item[\textup{b)}] O $A[B^p]$-módulo $B$ é gerado pelos monômios
+  $\prod_\alpha x_\alpha^{n(\alpha)}$, onde $(n(\alpha))_{\alpha\in I}$ é
+  uma família de inteiros de suporte finito tal que $0\leq n(\alpha)<p$ para
+  todo $\alpha\in I$.
+  \item[\textup{c)}] O $B$-módulo $\Omega^1_{B/A}$ é gerado pelos
+  $d_{B/A}(x_\alpha)$ $(\alpha\in I)$.
+\end{enumerate}
+
+Então as propriedades \textup{a)} e \textup{b)} são equivalentes e implicam \textup{c)}~; se,
+além disso, $B$ é uma $A[B^p]$-álgebra de tipo finito, \textup{c)} é equivalente a \textup{a)} e \textup{b)}.
+\end{proposition}
+
+\begin{proof}
+É claro que \emph{b)} implica \emph{a)} e, inversamente, \emph{a)} implica \emph{b)}, pois todo
+monômio $\prod_\alpha x_\alpha^{m(\alpha)}$, onde os $m(\alpha)$ são
+inteiros $\geq0$ (formando uma família de suporte finito), pode ser escrito
+$(\prod_\alpha x_\alpha^{q(\alpha)})^p\prod_\alpha x_\alpha^{r(\alpha)}$,
+dividindo cada $m(\alpha)$ por $p$, o que dá
+$m(\alpha)=p.q(\alpha)+r(\alpha)$ com $0\leq r(\alpha)<p$.
+O fato de que \emph{a)} implica \emph{c)} resulta de (\EGALink{0.21.1.5}{21.1.5}, (ii)) e de (\EGALink{0.20.4.7}{20.4.7}).
+Suponhamos, inversamente, \emph{c)} verificada e que $B$ seja uma $A[B^p]$-álgebra de
+tipo finito~; seja $B'$ a sub-$A[B^p]$-álgebra de $B$ gerada pelos
+$x_\alpha$~; na sequência exata (\EGALink{0.20.5.7.1}{20.5.7.1})
+\[
+\Omega^1_{B'/A[B^p]}\otimes_{B'}B\longrightarrow
+\Omega^1_{B/A[B^p]}\longrightarrow\Omega^1_{B/B'}\longrightarrow0
+\]
+a hipótese implica que a seta da esquerda é sobrejetiva (levando em conta
+(\EGALink{0.21.1.5}{21.1.5}, (ii))~; tem-se, portanto, $\Omega^1_{B/B'}=0$ e, como
+$B^p\subset B'\subset B$ e $B$ é uma $B'$-álgebra de tipo finito,
+tem-se necessariamente $B'=B$ por (\EGALink{0.21.1.6}{21.1.6}).
+\end{proof}
+
+\begin{remark}[21.1.8]
+\label{0.21.1.8-fr}
+Quando $B$ é um \emph{corpo}, demonstraremos a equivalência das propriedades \emph{a)},
+\emph{b)} e \emph{c)} sem hipótese de finitude (\EGALink{0.21.4.5}{21.4.5}).
+\end{remark}
+
+\begin{definition}[21.1.9]
+\label{0.21.1.9-fr}
+Sejam $A$ um anel (de característica $p$), $B$ uma $A$-álgebra. Diz-se
+que uma família $(x_\alpha)_{\alpha\in I}$ de elementos de $B$ é $p$-livre sobre
+$A$ (\textup{resp.} um sistema de $p$-geradores de $B$ sobre $A$, \textup{resp.} uma $p$-base
+de $B$ sobre $A$) se a família dos monômios
+$\prod_\alpha x_\alpha^{n(\alpha)}$ ($0\leq n(\alpha)<p$,
+$(n(\alpha))_{\alpha\in I}$ de suporte finito) é uma família livre (\textup{resp.} um
+sistema de geradores, \textup{resp.} uma base) no $A[B^p]$-módulo $B$.
+\end{definition}
+
+Têm-se definições correspondentes para um \emph{conjunto} $M$ de elementos de $B$,
+considerando a família definida pela injeção canônica $M\to B$.
+Quando se toma para $A$ o \emph{corpo primo} $\mathbf F_p$ (caso em que
+$A[B^p]=B^p$), omite-se a menção a $A$ na definição precedente (ou
+diz-se ainda que uma família é «absolutamente» $p$-livre, resp. um sistema
+«absoluto» de $p$-geradores, resp. uma $p$-base «absoluta»).
+
+\oldpage[0\textsubscript{IV-1}]{157}
+É claro que as noções definidas em (\EGALink{0.21.1.9}{21.1.9}) não mudam quando aí se
+substitui $A$ pelo subanel $A[B^p]$ de $B$~; em outras palavras, pode-se sempre
+supor que se tem $B^p\subset A\subset B$.
+
+Se $M$ é uma parte $p$-livre de $B$ sobre $A$, é claro que toda parte
+de $M$ é $p$-livre sobre $A$. Além disso~:
+
+\begin{lemma}[21.1.10]
+\label{0.21.1.10-fr}
+Sejam $C$ uma sub-$A$-álgebra de $B$ tal que $B^p\subset C$, $M$ uma
+parte de $C$, $N$ uma parte de $B$.
+\begin{enumerate}
+  \item[\textup{(i)}] Se $M$ é um sistema de $p$-geradores de $C$ sobre $A$ e $N$
+  um sistema de $p$-geradores de $B$ sobre $C$, então $M\cup N$ é um sistema
+  de $p$-geradores de $B$ sobre $A$.
+  \item[\textup{(ii)}] Suponhamos que $M$ seja uma $p$-base de $C$ sobre $A$~; então,
+  para que $N$ seja $p$-livre sobre $C$, é necessário e suficiente que $M\cup N$
+  seja $p$-livre sobre $A$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Pode-se limitar ao caso em que $B^p\subset A\subset C\subset B$. Então (i)
+é um caso particular do fato de que, se $P$ (resp. $Q$) é um sistema de
+geradores do $A$-módulo $C$ (resp. do $C$-módulo $B$), o conjunto dos
+$xy$, onde $x\in P$ e $y\in Q$, é um sistema de geradores do
+$A$-módulo $B$.
+Conservando as mesmas notações, se $P$ é uma base do $A$-módulo $C$,
+dizer que $Q$ é uma família livre sobre $C$ significa que a relação
+$\sum_{\lambda,\mu}a_{\lambda\mu}x_\lambda y_\mu=0$, onde
+$a_{\lambda\mu}\in A$, $x_\lambda\in P$, $y_\mu\in Q$ (sendo os $x_\lambda$
+(resp. $y_\mu$) dois a dois distintos), equivale a
+$\sum_\lambda a_{\lambda\mu}x_\lambda=0$ para todo $\mu$, ou ainda
+a $a_{\lambda\mu}=0$ para todo par $(\lambda,\mu)$~; donde
+a afirmação (ii).
+\end{proof}
+
+\subsection{p-bases e suavidade formal.}
+\label{0.21.2-fr}
+
+\begin{theorem}[21.2.1]
+\label{0.21.2.1-fr}
+Sejam $B$ um anel, $A$ um subanel de $B$ tal que $B^p\subset A\subset B$,
+$(x_\alpha)_{\alpha\in I}$ uma $p$-base de $B$ sobre $A$.
+Sejam $E$ uma $A$-álgebra, $u:A\to E$ o homomorfismo estrutural,
+$q:E\to B$ um $A$-homomorfismo sobrejetivo, $\mathfrak K$ seu núcleo, e
+suponhamos que $\mathfrak K^p=0$. Então~:
+\begin{enumerate}
+  \item[\textup{(i)}] Para que exista um $A$-homomorfismo $v:B\to E$ inverso à
+  direita do homomorfismo $q:E\to B$, é necessário e suficiente que se tenha
+  $u(q(z)^p)=z^p$ para todo $z\in E$.
+  \item[\textup{(ii)}] Quando a condição de \textup{(i)} é satisfeita, para toda família
+  $(z_\alpha)_{\alpha\in I}$ de elementos de $E$ tal que
+  $q(z_\alpha)=x_\alpha$ para todo $\alpha\in I$, existe um
+  $A$-homomorfismo $v:B\to E$ e um só tal que $v(x_\alpha)=z_\alpha$
+  para todo $\alpha\in I$, e $v$ é inverso à direita de $q$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Se existe um $A$-homomorfismo $v:B\to E$, deve-se ter $v(a)=u(a)$ para
+todo $a\in A\subset B$, logo $v(q(z)^p)=u(q(z)^p)$ para todo $z\in E$,
+pois $B^p\subset A$. Mas tem-se $v(q(z)^p)=(v(q(z)))^p$ e, por definição,
+$v(q(z))\equiv z$ (mod.~$\mathfrak K$) se $q\circ v=1_B$, logo
+$(v(q(z)))^p=z^p$, pois $\mathfrak K^p=0$~; donde a necessidade de (i).
+A suficiência da condição (i) resultará de (ii).
+Ora, sob as hipóteses de (ii), a unicidade de $v$ é evidente, pois os
+monômios $\prod_\alpha x_\alpha^{n(\alpha)}$ geram o $A$-módulo $B$~;
+como esses monômios formam, além disso, uma \emph{base} do $A$-módulo $B$, existe
+uma aplicação $A$-\emph{linear} $v$ de $B$ em $E$ tal que
+$v(\prod_\alpha x_\alpha^{n(\alpha)})=\prod_\alpha z_\alpha^{n\,\alpha)}$
+para toda família $(n(\alpha))_{\alpha\in I}$ de suporte finito com
+$0\leq n(\alpha)<p$ para todo $\alpha$. Resta ver que $v$ é um
+homomorfismo de \emph{anéis}. Ora, pode-se escrever
+$(\prod_\alpha x_\alpha^{m(\alpha)})(\prod_\alpha x_\alpha^{n(\alpha)})
+=a.\prod_\alpha x_\alpha^{r(\alpha)}$, onde
+$r(\alpha)=m(\alpha)+n(\alpha)$ se $m(\alpha)+n(\alpha)<p$,
+$r(\alpha)=m(\alpha)+n(\alpha)\setmin p$ no caso contrário, e $a\in A$
+\oldpage[0\textsubscript{IV-1}]{158}
+é o produto dos $x_\alpha^p$ para os $\alpha\in I$ tais que
+$m(\alpha)+n(\alpha)\geq p$~; trata-se de ver que
+$u(a)=\prod_\alpha z_\alpha^p$~; mas, como $x_\alpha=q(z_\alpha)$, isso
+resulta da hipótese. C.Q.D.
+\end{proof}
+
+\begin{corollary}[21.2.2]
+\label{0.21.2.2-fr}
+Sejam $B$ um anel, $A$ um subanel de $B$ tal que $B^p\subset A\subset B$.
+Se existe uma $p$-base de $B$ sobre $A$, $B$ é uma $A$-álgebra formalmente
+suave relativamente a $B^p$ (para as topologias discretas).
+\end{corollary}
+
+\begin{proof}
+Com efeito, sejam $E$ uma $A$-extensão de $B$ por um $B$-módulo $L$, $q:E\to B$
+a aumentação, $u:A\to E$ o homomorfismo estrutural. Dizer que $E$ é
+$B^p$-trivial significa que existe um homomorfismo de anéis $v:B\to E$
+tal que $q(v(b))=b$ e $v(b^p)=u(b^p)$ para todo $b\in B$. Deduz-se daí que,
+para $z\in E$, tem-se $u(q(z)^p)=v(q(z)^p)=(v(q(z)))^p$~; mas, em virtude
+da relação $L^2=0$, tem-se também $L^p=0$ e, como $v(q(z))\setmin z\in L$, tem-se
+$(v(q(z)))^p=z^p$~; a condição de (\EGALink{0.21.2.1}{21.2.1}, (i)) é, portanto, satisfeita, e
+$E$ é $B$-trivial.
+\end{proof}
+
+\begin{corollary}[21.2.3]
+\label{0.21.2.3-fr}
+Sejam $B$ um anel, $A$ um subanel de $B$ tal que $B^p\subset A\subset B$,
+e $\left(x_\alpha\right)_{\alpha\in I}$ uma $p$-base de $B$ sobre $A$. Seja
+$L$ um $B$-módulo. Então~:
+\begin{enumerate}
+  \item[\textup{(i)}] Para que uma derivação $D$ de $A$ em $L$ se prolongue a uma
+  derivação de $B$ em $L$, é necessário e suficiente que $D$ se anule em $B^p$.
+  \item[\textup{(ii)}] Se $D$ se anula em $B^p$, então, para toda família
+  $(y_\alpha)_{\alpha\in I}$ de elementos de $L$, existe uma derivação
+  $D'$ de $B$ em $L$ e uma só que prolonga $D$ e tal que
+  $D'(x_\alpha)=y_\alpha$ para todo $\alpha\in I$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Dada uma derivação $D$ de $A$ em $L$, consideremos o anel
+$E=D_B(L)$ e o homomorfismo $u:A\to E$ definido por $u(a)=(a,D(a))$~; um
+$A$-homomorfismo $v:B\to E$ inverso à direita do homomorfismo canônico
+$q:E\to B$ é então da forma $x\leadsto(x,D'(x))$, onde $D'$ é uma
+derivação de $B$ em $L$ que prolonga $D$ (\EGALink{0.20.1.5}{20.1.5})~; como
+$u(q(z)^p)=(q(z)^p,D(q(z)^p))$ para $z\in E$, o corolário resulta imediatamente
+de (\EGALink{0.21.2.1}{21.2.1}) aplicado a $E$.
+\end{proof}
+
+Resulta de (\EGALink{0.21.2.3}{21.2.3}) que a sequência
+\begin{equation}
+\tag{21.2.3.1}
+\label{0.21.2.3.1-fr}
+0\to\operatorname{D\acute{e}r}_A(B,L)\to\operatorname{D\acute{e}r}_{B^p}(B,L)
+\to\operatorname{D\acute{e}r}_{B^p}(A,L)\to0
+\end{equation}
+(cf. (\EGALink{0.20.2.2.1}{20.2.2.1})) é \emph{exata}, e que a aplicação
+\begin{equation}
+\tag{21.2.3.2}
+\label{0.21.2.3.2-fr}
+D'\leadsto(D'(x_\alpha))_{\alpha\in I}
+\end{equation}
+é um \emph{isomorfismo} do $B$-módulo $\operatorname{D\acute{e}r}_A(B,L)$ sobre o
+$B$-módulo \emph{produto} $L^I$ (fazendo $D=0$ em (\EGALink{0.21.2.3}{21.2.3})).
+
+\begin{corollary}[21.2.4]
+\label{0.21.2.4-fr}
+Sob as hipóteses de \textup{(\EGALink{0.21.2.3}{21.2.3})}, a sequência
+\begin{equation}
+\tag{21.2.4.1}
+\label{0.21.2.4.1-fr}
+0\to\Omega^1_{A/B^p}\otimes_A B\to\Omega^1_{B/B^p}
+\to\Omega^1_{B/A}\to0
+\end{equation}
+é exata e cindida, e a família $(d_{B/A}(x_\alpha))_{\alpha\in I}$ é
+uma base do $B$-módulo $\Omega^1_{B/A}$.
+\end{corollary}
+
+\begin{proof}
+Isso resulta imediatamente de (\EGALink{0.21.2.3}{21.2.3}) e da fórmula
+$\operatorname{D\acute{e}r}_A(B,L)=\operatorname{Hom}_B(\Omega^1_{B/A},L)$ (\EGALink{0.20.4.8}{20.4.8}).
+\end{proof}
+
+\begin{corollary}[21.2.5]
+\label{0.21.2.5-fr}
+Sejam $A$ um anel, $B$ uma $A$-álgebra, $(x_\alpha)_{\alpha\in I}$ uma
+$p$-base de $B$ sobre $A$. Então $(d_{B/A}(x_\alpha))_{\alpha\in I}$ é uma
+base do $B$-módulo $\Omega^1_{B/A}$.
+\end{corollary}
+
+\begin{proof}
+Utilizando (\EGALink{0.21.1.5}{21.1.5}, (ii)), reduz-se, com efeito, ao caso em que $A=A[B^p]$ e basta
+então aplicar (\EGALink{0.21.2.4}{21.2.4}).
+\end{proof}
+
+\oldpage[0\textsubscript{IV-1}]{159}
+\begin{env}[21.2.6]
+\label{0.21.2.6-fr}
+Sejam $A$, $B$ dois anéis, $u:A\to B$ um homomorfismo de anéis~; tem-se
+(com as notações de (\EGALink{0.21.1.4}{21.1.4})) um diagrama comutativo
+\begin{equation}
+\tag{21.2.6.1}
+\label{0.21.2.6.1-fr}
+\xymatrix{
+ A^{(p)} \ar[r]^{u} & B^{(p)}\\
+ A \ar[u]^{F_A} \ar[r]_{u} & B \ar[u]_{F_B}
+}
+\end{equation}
+Deduz-se daí, portanto, canonicamente um homomorfismo de $B$-\emph{álgebras}
+\begin{equation}
+\tag{21.2.6.2}
+\label{0.21.2.6.2-fr}
+u\otimes1:A^{(p)}\otimes_A B\longrightarrow B^{(p)}
+\end{equation}
+cuja imagem é o anel $A[B^p]$ (que é uma $B$-álgebra para
+o homomorfismo $F_B:B\to B^p$).
+\end{env}
+
+\begin{theorem}[21.2.7]
+\label{0.21.2.7-fr}
+Sejam $A$ um anel, $B$ uma $A$-álgebra, $u:A\to B$ o homomorfismo
+estrutural. Supõem-se verificadas as condições seguintes~:
+\begin{enumerate}
+  \item[\textup{(i)}] O homomorfismo \textup{(\EGALink{0.21.2.6.2}{21.2.6.2})} deduzido de $u$ é injetivo.
+  \item[\textup{(ii)}] $B$ admite uma $p$-base $(x_\alpha)_{\alpha\in I}$ em relação a $A$.
+\end{enumerate}
+
+Então $B$ é uma $A$-álgebra formalmente suave (para as topologias
+discretas). Mais precisamente, munamos $A$ e $B$ das topologias
+discretas~; sejam $E$ uma $A$-álgebra topológica admissível
+\textup{($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.1.2}{7.1.2})}, $\mathfrak K$ um ideal de definição de $E$, $C=E/\mathfrak K$,
+$v:B\to C$ um $A$-homomorfismo, $q:E\to C$ a aumentação. Então, para
+toda família $(z_\alpha)_{\alpha\in I}$ de elementos de $E$ tais que
+$q(z_\alpha)=v(x_\alpha)$ para todo $\alpha\in I$, existe um
+$A$-homomorfismo $w:B\to E$ e um só tal que $v=q\circ w$ e
+$w(x_\alpha)=z_\alpha$ para todo $\alpha\in I$.
+\end{theorem}
+
+\begin{proof}
+Consideremos primeiro o caso em que $E$ é \emph{discreto}, logo $\mathfrak K$ nilpotente.
+Pode-se limitar ao caso em que $v$ é sobrejetivo; além disso, o raciocínio de
+(\EGALink{0.19.4.3}{19.4.3}) permite supor $\mathfrak K^2=0$ e, por conseguinte, $\mathfrak K^p=0$.
+Enfim, considerando a imagem inversa por $v$ da extensão $E$ de $C$
+por $\mathfrak K$, pode-se limitar ao caso em que $C=B$ e em que $v$ é a identidade
+(\EGALink{0.19.4.4}{19.4.4}). Como o homomorfismo de anéis $F_E:z\rightsquigarrow z^p$
+se anula em $\mathfrak K$, ele se fatora em
+$E\xrightarrow q B\xrightarrow{F'}E$,
+e $F'$, considerado como homomorfismo de $B$ \emph{em} $E^{(p)}$, é um
+\emph{$A$-homomorfismo} por definição da estrutura de $A$-álgebra de $E^{(p)}$
+com o auxílio do homomorfismo composto
+$A\xrightarrow r E\xrightarrow{F_E}E^{(p)}$, onde $r:A\to E$ é o homomorfismo
+estrutural da $A$-álgebra $E$; aliás,
+$r:A^{(p)}\to E^{(p)}$ também é um $A$-homomorfismo. Há, portanto, um único
+$A$-homomorfismo $f:A^{(p)}\otimes_A B\to E^{(p)}$ tal que os compostos de $f$
+e dos homomorfismos canônicos $A^{(p)}\to A^{(p)}\otimes_A B$ e
+$B\to A^{(p)}\otimes_A B$ sejam, respectivamente, $r$ e $F'$. Ora, por hipótese,
+pode-se identificar $A^{(p)}\otimes_A B$ a $A[B^p]$, identificando-se os homomorfismos canônicos
+$A^{(p)}\to A^{(p)}\otimes_A B$ e $B\to A^{(p)}\otimes_A B$,
+respectivamente, a $u$ e a $F_B$. Pode-se, portanto, agora considerar $E$ como
+uma $A[B^p]$-álgebra por meio do homomorfismo $f$ e, por construção, tem-se
+$f(q(z)^p)=z^p$ para todo $z\in E$; encontram-se, portanto, satisfeitas as condições
+de aplicação de (\EGALink{0.21.2.1}{21.2.1}), donde o teorema neste caso.
+
+Para passar ao caso geral, consideremos um sistema fundamental
+$(\mathfrak J_\lambda)$ de ideais abertos de $E$, e sejam
+$E_\lambda=E/\mathfrak J_\lambda$,
+$\mathfrak K_\lambda=(\mathfrak K+\mathfrak J_\lambda)/\mathfrak J_\lambda$,
+$C_\lambda=E_\lambda/\mathfrak K_\lambda=E/(\mathfrak K+\mathfrak J_\lambda)$;
+como $E$ é admissível, tem-se $E=\varprojlim E_\lambda$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.2.2}{7.2.2}).
+Para todo par $(\alpha,\lambda)$, denotemos por $z_{\alpha\lambda}$
+a imagem canônica de $z_\alpha$ em $E_\lambda$, por
+$p_\lambda:C\to C_\lambda$ o homomorfismo canônico,
+\oldpage[0\textsubscript{IV-1}]{160}
+por $q_\lambda$ o homomorfismo canônico $E_\lambda\to C_\lambda$.
+Como, por hipótese, $\mathfrak K_\lambda$ é nilpotente em $E_\lambda$,
+a primeira parte da demonstração prova a existência e a unicidade de um
+$A$-homomorfismo $w_\lambda:B\to E_\lambda$ tal que
+$p_\lambda\circ v=q_\lambda\circ w_\lambda$ e
+$w_\lambda(x_\alpha)=z_{\alpha\lambda}$ para todo $\alpha$.
+A unicidade dos $w_\lambda$ mostra então imediatamente que $(w_\lambda)$ é um
+sistema projetivo de homomorfismos, e $w=\varprojlim w_\lambda$ satisfaz
+o que se pede.
+\end{proof}
+
+\begin{remark}[21.2.8]
+\label{0.21.2.8-fr}
+A verificação da existência e da unicidade do homomorfismo $w:B\to E$
+tal que $w(x_\alpha)=z_\alpha$ para todo $\alpha$ pode ser deduzida diretamente
+do fato de que $B$ é uma $A$-álgebra formalmente suave e de que os
+$d_{B/A}(x_\alpha)$ formam uma base do $B$-módulo $\Omega^1_{B/A}$ (\EGALink{0.21.2.4}{21.2.4}),
+sem fazer intervir o fato de que se trata de uma $p$-base (de modo que o
+resultado é válido sem supor os anéis de característica $p$).
+Com efeito, pode-se limitar ao caso em que $\mathfrak K^2=0$~; como
+$\operatorname{D\acute{e}r}_A(B,\mathfrak K)=\operatorname{Hom}_B(\Omega^1_{B/A},\mathfrak K)$
+por (\EGALink{0.20.4.8}{20.4.8}), existe uma $A$-derivação $D$ e uma só de $B$ em
+$\mathfrak K$ tal que $D(x_\alpha)=z'_\alpha$ para toda família
+$(z'_\alpha)$ de elementos de $\mathfrak K$~; a conclusão resulta, portanto, de (\EGALink{0.20.1.1}{20.1.1}).
+\end{remark}
+
+\subsection{p-bases e módulos de imperfeição.}
+\label{0.21.3-fr}
+
+\begin{env}[21.3.1]
+\label{0.21.3.1-fr}
+Sejam $A$, $B$ dois anéis (de característica $p$), $i:A\to B$,
+$j:B\to A$ dois homomorfismos de anéis tais que se tenha
+\begin{align}
+\tag{21.3.1.1}\label{0.21.3.1.1-fr}
+j(i(a))&=a^p\quad\text{para todo }a\in A,\\
+\tag{21.3.1.2}\label{0.21.3.1.2-fr}
+i(j(b))&=b^p\quad\text{para todo }b\in B.
+\end{align}
+
+Na maioria das vezes, $i$ será \emph{injetivo}, de modo que $A$ se identificará por
+$i:A\to B$ a um subanel de $B$~; uma vez feita essa identificação,
+a existência de $j$ implica que $B^p\subset A$, e $j$ se identifica então a $F_B$.
+\end{env}
+
+\begin{env}[21.3.2]
+\label{0.21.3.2-fr}
+Se $h:A^p\to A$ é a injeção canônica, tem-se, por (\EGALink{0.21.3.1.1}{21.3.1.1}), um diagrama comutativo
+\begin{equation}
+\tag{21.3.2.1}\label{0.21.3.2.1-fr}
+\xymatrix{
+ B \ar[r]^{j} & A\\
+ A \ar[u]^{i} \ar[r]_{F_A} & A^p \ar[u]_{h}
+}
+\end{equation}
+de modo que o par $(j,F_A)$ pode ser considerado como um \emph{di-homomorfismo}
+da $A$-álgebra $B$ (para $i$) na $A^p$-álgebra $A$ (para $h$).
+Deduz-se daí um \emph{homomorfismo canônico de} $A$-\emph{módulos}
+\begin{equation}
+\tag{21.3.2.2}\label{0.21.3.2.2-fr}
+\pi_{B/A}:\Omega^1_{B/A}\otimes_B A_{[j]}\longrightarrow
+\Omega^1_{A/A^p}=\Omega^1_A
+\end{equation}
+(cf. (\EGALink{0.20.5.4}{20.5.4})~; a identificação de $\Omega^1_{A/A^p}$ com o módulo das
+diferenciais absolutas $\Omega^1_A$ provém de (\EGALink{0.21.1.5}{21.1.5}, (ii))).
+
+Põe-se
+\begin{align}
+\tag{21.3.2.3}\label{0.21.3.2.3-fr}
+\Theta_{B/A}&=\Omega^1_{B/A}\otimes_B A_{[j]}\\
+\tag{21.3.2.4}\label{0.21.3.2.4-fr}
+\Xi_{B/A}&=\operatorname{Ker}(\pi_{B/A})
+\end{align}
+\oldpage[0\textsubscript{IV-1}]{161}
+de modo que se tem a sequência exata
+\begin{equation}
+\tag{21.3.2.5}\label{0.21.3.2.5-fr}
+0\to\Xi_{B/A}\to\Theta_{B/A}\xrightarrow{\pi_{B/A}}\Omega^1_A
+\end{equation}
+(observa-se que essas notações podem dar margem a confusão, pois
+$\Theta_{B/A}$ e $\pi_{B/A}$ dependem não somente de $A$ e de $B$,
+mas também de $i$ e de $j$).
+\end{env}
+
+\begin{env}[21.3.3]
+\label{0.21.3.3-fr}
+Como, em virtude de (\EGALink{0.21.3.1.2}{21.3.1.2}), tem-se $F_B=i\circ j$, pode-se escrever, para
+todo $B$-módulo $M$ (cf. (\EGALink{0.21.1.4}{21.1.4})),
+\begin{equation}
+\tag{21.3.3.1}\label{0.21.3.3.1-fr}
+M^{(p)}=M\otimes_B B^{(p)}=(M\otimes_B A_{[j]})\otimes_A B_{[i]}
+\end{equation}
+donde, em particular,
+\begin{equation}
+\tag{21.3.3.2}\label{0.21.3.3.2-fr}
+(\Omega^1_{B/A})^{(p)}=\Theta_{B/A}\otimes_A B_{[i]}
+\end{equation}
+e deduz-se, portanto, de (\EGALink{0.21.3.2.2}{21.3.2.2}) um \emph{homomorfismo canônico de $B$-módulos}
+\begin{equation}
+\tag{21.3.3.3}\label{0.21.3.3.3-fr}
+\pi_{B/A}\otimes1_B:(\Omega^1_{B/A})^{(p)}\longrightarrow
+\Omega^1_A\otimes_A B_{[i]}.
+\end{equation}
+
+Levando em conta (\EGALink{0.20.5.4.2}{20.5.4.2}), a imagem desse homomorfismo é o $B$-módulo
+\emph{gerado pelos elementos} $d_A(j(b))\otimes1$ para $b\in B$. Sua imagem
+pelo homomorfismo canônico $i_{B/A}:\Omega^1_A\otimes_A B\to\Omega^1_B$
+deduzido de $i$ (\EGALink{0.20.5.2}{20.5.2}) está, portanto, no sub-$B$-módulo de $\Omega^1_B$
+gerado pelos $d_B(i(j(b)))$ para $b\in B$~; em virtude de (\EGALink{0.21.3.1.2}{21.3.1.2}),
+essa imagem é \emph{nula}. Em outras palavras, tem-se uma sequência de homomorfismos
+\begin{equation}
+\tag{21.3.3.4}\label{0.21.3.3.4-fr}
+0\to\Xi_{B/A}\otimes_A B_{[i]}\to(\Omega^1_{B/A})^{(p)}
+\to\Upsilon_{B/A}
+\end{equation}
+que não é necessariamente exata, mas na qual o composto de dois
+homomorfismos consecutivos é \emph{nulo}.
+\end{env}
+
+\begin{proposition}[21.3.4]
+\label{0.21.3.4-fr}
+Se $B$ é um $A$-módulo plano (para $i$), a sequência (\EGALink{0.21.3.3.4}{21.3.3.4}) é exata.
+\end{proposition}
+\begin{proof}
+Isso resulta da definição de planicidade.
+
+A proposição (\EGALink{0.21.3.4}{21.3.4}) aplica-se, em
+particular, quando se tem $B^p\subset A\subset B$, sendo $i$ e $j$, respectivamente,
+a injeção canônica e $F_B$, e quando $B$ admite uma \emph{$p$-base} sobre $A$ (de modo
+que $B$ é então um $A$-módulo livre). Mas, mesmo nesse caso, o núcleo
+$\Xi_{B/A}$ não é necessariamente nulo. Contudo~:
+\end{proof}
+
+\begin{proposition}[21.3.5]
+\label{0.21.3.5-fr}
+Sejam $B$ um anel reduzido, $A$ um subanel de $B$ tal que
+$B^p\subset A\subset B$. Suponhamos que exista uma $p$-base
+$(x_\lambda)_{\lambda\in L}$ de $B$ sobre $A$ e uma $p$-base
+$(y_\mu)_{\mu\in M}$ de $A$ sobre $B^p$~; então o homomorfismo canônico
+(\EGALink{0.21.3.3.4}{21.3.3.4})
+\begin{equation}
+\tag{21.3.5.1}\label{0.21.3.5.1-fr}
+(\Omega^1_{B/A})^{(p)}\longrightarrow\Upsilon_{B/A}
+\end{equation}
+é bijetivo, e os elementos $d_A(x_\lambda^p)\otimes1$ formam uma base
+do $B$-módulo $\Upsilon_{B/A}$.
+\end{proposition}
+
+\begin{proof}
+Como $B$ é reduzido, $x\rightsquigarrow x^p$ é um \emph{isomorfismo} de
+$B$ sobre $B^p$ e, por transporte de estrutura por meio desse isomorfismo,
+vê-se que $(x_\lambda^p)_{\lambda\in L}$ é uma \emph{$p$-base}
+de $B^p$ sobre $A^p$~; conclui-se daí que os $x_\lambda^p$ e os $y_\mu$ formam
+uma \emph{$p$-base de} $A$ \emph{sobre} $A^p$ (\EGALink{0.21.1.10}{21.1.10})~; por conseguinte (\EGALink{0.21.1.5}{21.1.5}, (ii) e
+\EGALink{0.21.2.5}{21.2.5}), os $d_A(x_\lambda^p)$ e os $d_A(y_\mu)$ formam uma \emph{base} do
+$A$-módulo $\Omega^1_A$~; logo os $d_A(x_\lambda^p)\otimes1$ e os $d_A(y_\mu)\otimes1$
+formam uma base do $B$-módulo $\Omega^1_A\otimes_A B$. Ora, a imagem de $d_A(x_\lambda^p)\otimes1$ por
+$i_{B/A}$ é $d_B(x_\lambda^p)=0$~; por outro lado, a imagem de $d_A(y_\mu)$
+por $i_{B/A}$
+\oldpage[0\textsubscript{IV-1}]{162}
+é $d_B(y_\mu)$ e, como os $y_\mu$ e os $x_\lambda$
+formam uma $p$-base de $B$ sobre $B^p$ (\EGALink{0.21.1.10}{21.1.10}), os $d_B(y_\mu)$ são
+\emph{linearmente independentes} (sobre $B$) em $\Omega^1_B$ (\EGALink{0.21.2.5}{21.2.5})~; deduz-se daí imediatamente
+que o núcleo de $i_{B/A}$ tem uma base formada pelos
+$d_A(x_\lambda^p)\otimes1$~; como estes são as imagens por (\EGALink{0.21.3.5.1}{21.3.5.1}) dos
+elementos $d_{B/A}(x_\lambda)\otimes1$ em $\Omega^1_{B/A}\otimes_B B^{(p)}$, e estes últimos
+formam uma base do $B$-módulo $\Omega^1_{B/A}\otimes_B B^{(p)}$ (\EGALink{0.21.2.5}{21.2.5}),
+o homomorfismo (\EGALink{0.21.3.5.1}{21.3.5.1}) de $B$-módulos é bijetivo.
+\end{proof}
+
+\begin{remarks}[21.3.6]
+\label{0.21.3.6-fr}
+\begin{enumerate}
+  \item[(i)] Sejam $A'$, $B'$ dois anéis de característica $p$, e
+  suponhamos que se tenham dois homomorfismos $i':A'\to B'$, $j':B'\to A'$ que verificam
+  (\EGALink{0.21.3.1.1}{21.3.1.1}) e (\EGALink{0.21.3.1.2}{21.3.1.2}), e homomorfismos de anéis
+  $f:A\to A'$, $g:B\to B'$ que tornam comutativo o diagrama
+  \[
+  \xymatrix{
+  A'\ar[r]^{i'}&B'\ar[r]^{j'}&A'\\
+  A\ar[u]^f\ar[r]_i&B\ar[u]^g\ar[r]_j&A\ar[u]^f
+  }
+  \]
+
+  Então o homomorfismo canônico $\Omega^1_{B/A}\to\Omega^1_{B'/A'}$
+  (\EGALink{0.20.5.4.3}{20.5.4.3}) dá um di-homomorfismo canônico
+  $\Theta_{B/A}\to\Theta_{B'/A'}$ que torna comutativo o diagrama
+  \[
+  \xymatrix{
+  0\ar[r]&\Xi_{B/A}\ar[r]\ar[d]&\Theta_{B/A}\ar[r]^{\pi_{B/A}}\ar[d]&\Omega^1_A\ar[d]\\
+  0\ar[r]&\Xi_{B'/A'}\ar[r]&\Theta_{B'/A'}\ar[r]_{\pi_{B'/A'}}&\Omega^1_{A'}
+  }
+  \]
+  \item[(ii)] Seja $A'$ uma $A$-álgebra qualquer, e ponhamos
+  $B'=B\otimes_A A'$~; então $i'=i\otimes1:A'\to B'$ e
+  $j'=j\otimes1:B'\to A'$ verificam (\EGALink{0.21.3.1.1}{21.3.1.1}) e (\EGALink{0.21.3.1.2}{21.3.1.2}), e tem-se
+  \[
+  \Omega^1_{B'/A'}=\Omega^1_{B/A}\otimes_A A'=\Omega^1_{B/A}\otimes_B B'
+  \]
+  (\EGALink{0.20.5.5}{20.5.5})~; deduz-se daí um $A'$-\emph{isomorfismo canônico}
+  \begin{equation}
+  \tag{21.3.6.1}\label{0.21.3.6.1-fr}
+  \Theta_{B/A}\otimes_A A'\xrightarrow{\sim}\Theta_{B'/A'}
+  \end{equation}
+  e também um $B'$-\emph{homomorfismo canônico}
+  \begin{equation}
+  \tag{21.3.6.2}\label{0.21.3.6.2-fr}
+  (\Omega^1_{B/A})^{(p)}\otimes_B B'\xrightarrow{\sim}
+  (\Omega^1_{B'/A'})^{(p)}.
+  \end{equation}
+\end{enumerate}
+\end{remarks}
+
+\subsection{Caso das extensões de corpos.}
+\label{0.21.4-fr}
+
+\begin{env}[21.4.0]
+\label{0.21.4.0-fr}
+Sejam $K$ um corpo de característica $p>0$, $k$ um subcorpo de $K$~;
+então o anel $k[K^p]$ é igual ao corpo $k(K^p)$, pois $k$ é algébrico
+sobre $K^p$. Poder-se-á, portanto, aplicar os resultados dos números precedentes
+substituindo em toda parte $A$, $B$ e $A[B^p]$ por $k$, $K$ e $k(K^p)$.
+\end{env}
+
+\begin{lemma}[21.4.1]
+\label{0.21.4.1-fr}
+Sejam $k$ um corpo de característica $p>0$, $K$ uma extensão de $k$.
+Para que um elemento $x\in K$ seja $p$-livre sobre $k$, é necessário e suficiente que
+$x\notin k(K^p)$.
+\end{lemma}
+
+\oldpage[0\textsubscript{IV-1}]{163}
+\begin{proof}
+Com efeito, $x$ é raiz do polinômio $X^p\setmin x^p$ de $k(K^p)[X]$, e sabe-se
+(Bourbaki, \emph{Alg.}, cap.~V, §~8, n\textsuperscript{o}~1, prop.~1) que, se
+$x\notin k(K^p)$, esse polinômio é irredutível, de modo que os elementos
+$1,x,\ldots,x^{p-1}$ formam uma base do $k(K^p)$-módulo $k(K^p)(x)$.
+\end{proof}
+
+\begin{theorem}[21.4.2]
+\label{0.21.4.2-fr}
+Sejam $k$ um corpo de característica $p>0$, $K$ uma extensão de $k$,
+$S$ um sistema de $p$-geradores de $K$ sobre $k$, $L\subset S$ uma parte
+$p$-livre sobre $k$. Existe então uma $p$-base $B$ de $K$ sobre $k$ tal que
+$L\subset B\subset S$. Em particular, toda extensão de $k$ admite uma
+$p$-base sobre $k$.
+\end{theorem}
+
+\begin{proof}
+Pode-se limitar ao caso em que $K^p\subset k$. Em virtude do teorema de Zorn,
+existe em $K$ uma parte $B$ tal que $L\subset B\subset S$, $p$-livre
+sobre $k$ e \emph{maximal} entre as partes de $S$ que têm essas propriedades. Basta
+ver que o subcorpo $K'$ de $K$ gerado por $k$ e $B$ é igual a $K$.
+No caso contrário, existiria $x\in S$ que não está em $K'$~; como
+$K^p\subset k$, tem-se $K'=K'(K^p)$~; logo $x$ seria $p$-livre sobre $K'$
+(\EGALink{0.21.4.1}{21.4.1}) e, por conseguinte, $B\cup\{x\}$ seria $p$-livre sobre $k$ (\EGALink{0.21.1.10}{21.1.10}),
+contrariamente à definição de $B$. A última afirmação de (\EGALink{0.21.4.2}{21.4.2})
+obtém-se tomando $L=\varnothing$, $S=K$. C.Q.D.
+\end{proof}
+
+\begin{corollary}[21.4.3]
+\label{0.21.4.3-fr}
+Sejam $k$ um corpo de característica $p>0$, $K$ uma extensão de $k$.
+Para que uma família $(x_\alpha)$ de elementos de $K$ seja $p$-livre sobre $k$,
+é necessário e suficiente que, para todo $\alpha$, $x_\alpha$ não pertença ao
+corpo $K_\alpha$ gerado por $k(K^p)$ e pelos $x_\beta$ de índice
+$\beta\neq\alpha$.
+\end{corollary}
+
+\begin{proof}
+A condição é necessária em virtude de (\EGALink{0.21.1.10}{21.1.10}). Inversamente, suponhamo-la
+satisfeita~; pode-se limitar ao caso em que $(x_\alpha)$ é um sistema de
+$p$-geradores de $K$. Existe então uma subfamília de $(x_\alpha)$ que
+é uma $p$-base de $K$ (\EGALink{0.21.4.2}{21.4.2}), mas essa família não pode ser distinta de
+$(x_\alpha)$, pois, caso contrário, em virtude da hipótese, não seria uma família
+de $p$-geradores de $K$.
+\end{proof}
+
+\begin{corollary}[21.4.4]
+\label{0.21.4.4-fr}
+Sejam $k$ um corpo de característica $p>0$, $K$ uma extensão de $k$.
+Para que $\Omega^1_{K/k}=0$, é necessário e suficiente que $K=k(K^p)$.
+Em particular, para que $\Omega^1_K=0$, é necessário e suficiente que $K$ seja
+um corpo perfeito.
+\end{corollary}
+
+\begin{proof}
+Com efeito, se $(x_\alpha)$ é uma $p$-base de $K$ sobre $k$, os
+$d_{K/k}(x_\alpha)$ formam uma base do $K$-espaço vetorial $\Omega^1_{K/k}$
+(\EGALink{0.21.2.5}{21.2.5}).
+\end{proof}
+
+\begin{theorem}[21.4.5]
+\label{0.21.4.5-fr}
+Sejam $k$ um corpo de característica $p>0$, $K$ uma extensão de $k$,
+$(x_\alpha)$ uma família de elementos de $K$. Para que $(x_\alpha)$ seja
+$p$-livre sobre $k$ (\textup{resp.} uma família de $p$-geradores de $K$ sobre $k$,
+\textup{resp.} uma $p$-base de $K$ sobre $k$), é necessário e suficiente que a família
+$(d_{K/k}(x_\alpha))$ seja uma família livre (\textup{resp.} um sistema de
+geradores, \textup{resp.} uma base) no $K$-espaço vetorial $\Omega^1_{K/k}$.
+\end{theorem}
+
+\begin{proof}
+Seja $K'$ o subcorpo (igual ao subanel) de $K$ gerado por
+$k(K^p)$ e pelos $x_\alpha$~; levando em conta (\EGALink{0.20.4.7}{20.4.7}), vê-se que os
+$d_{K'/k}(x_\alpha)$ geram $\Omega^1_{K'/k(K^p)}=\Omega^1_{K'/k}$. Se os
+$d_{K/k}(x_\alpha)$ geram $\Omega^1_{K/k}=\Omega^1_{K/k(K^p)}$, a seta da
+esquerda na sequência exata (\EGALink{0.20.5.7.1}{20.5.7.1})
+\[
+\Omega^1_{K'/k(K^p)}\otimes_{K'}K\to\Omega^1_{K/k(K^p)}\to\Omega^1_{K/K'}\to0
+\]
+é sobrejetiva, logo $\Omega^1_{K/K'}=0$, o que implica $K'=K$ por (\EGALink{0.21.4.4}{21.4.4}).
+
+Se agora $(x_\alpha)$ é uma família $p$-livre, ela é uma subfamília
+de uma $p$-base de $K$ sobre $k$ (\EGALink{0.21.4.2}{21.4.2}), logo os $d_{K/k}(x_\alpha)$ fazem parte
+de uma base do $K$-espaço vetorial $\Omega^1_{K/k}$ (\EGALink{0.21.2.5}{21.2.5}), e são, por conseguinte,
+linearmente independentes sobre $K$. Provemos, reciprocamente, que, se os
+$d_{K/k}(x_\alpha)$ são linearmente independentes sobre $K$, a família
+$(x_\alpha)$ é $p$-livre sobre $k$.
+\oldpage[0\textsubscript{IV-1}]{164}
+Levando em conta (\EGALink{0.21.4.3}{21.4.3}), basta ver que,
+para cada $\alpha$, $x_\alpha$ não pertence a $K_\alpha$. Ora, na
+sequência exata
+\[
+\Omega^1_{K_\alpha/k(K^p)}\otimes_{K_\alpha}K\longrightarrow
+\Omega^1_{K/k(K^p)}\longrightarrow\Omega^1_{K/K_\alpha}\longrightarrow0
+\]
+as imagens pela seta da esquerda dos $d_{K_\alpha/k}(x_\beta)$ para
+$\beta\neq\alpha$ são os $d_{K/k}(x_\beta)$, logo geram um subespaço
+vetorial de $\Omega^1_{K/k(K^p)}$ que não contém $d_{K/k}(x_\alpha)$, e, como
+esse subespaço vetorial é o núcleo da seta da direita, vê-se que
+$d_{K/K_\alpha}(x_\alpha)\neq0$, logo $x_\alpha\notin K_\alpha$.
+\end{proof}
+
+\begin{corollary}[21.4.6]
+\label{0.21.4.6-fr}
+Sejam $k$ um corpo de característica $p>0$, $K$ uma extensão de $k$,
+$x$ um elemento de $K$. As três condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $x\notin k(K^p)$.
+  \item[\textup{b)}] $d_{K/k}(x)\neq0$.
+  \item[\textup{c)}] O elemento $x$ é $p$-livre sobre $k$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proposition}[21.4.7]
+\label{0.21.4.7-fr}
+Sejam $L$ um corpo de característica $p>0$, $K$ um subcorpo de $L$ tal
+que $L^p\subset K\subset L$. Então a sequência de $L$-espaços vetoriais
+\begin{equation}
+\tag{21.4.7.1}\label{0.21.4.7.1-fr}
+0\to\Omega^1_{K/L^p}\otimes_KL\to\Omega^1_{L/L^p}
+\to\Omega^1_{L/K}\to0
+\end{equation}
+é exata~; em outras palavras, tem-se $\Upsilon_{L/K/L^p}=0$.
+\end{proposition}
+\begin{proof}
+É um caso particular de (\EGALink{0.21.2.4}{21.2.4}), levando em conta (\EGALink{0.21.4.2}{21.4.2}).
+\end{proof}
+
+\begin{proposition}[21.4.8]
+\label{0.21.4.8-fr}
+Sob as hipóteses de (\EGALink{0.21.4.7}{21.4.7}), o homomorfismo canônico
+\begin{equation}
+\tag{21.4.8.1}\label{0.21.4.8.1-fr}
+(\Omega^1_{L/K})^{(p)}\longrightarrow\Upsilon_{L/K}
+\end{equation}
+é bijetivo~; se $(x_\lambda)$ é uma $p$-base de $L$ sobre $K$, os elementos
+$d_K(x_\lambda^p)\otimes1$ formam uma base do $L$-espaço vetorial $\Upsilon_{L/K}$.
+\end{proposition}
+\begin{proof}
+É um caso particular de (\EGALink{0.21.3.5}{21.3.5}).
+\end{proof}
+
+\subsection{Aplicação~: critérios de separabilidade.}
+\label{0.21.5-fr}
+
+Neste número e nos dois seguintes, \emph{não se supõe mais} que os anéis
+considerados sejam de característica $p>0$.
+
+\begin{env}[21.5.1]
+\label{0.21.5.1-fr}
+Notemos primeiro que o critério (\EGALink{0.21.2.7}{21.2.7}) permite demonstrar uma parte do
+teorema de Cohen sobre as extensões separáveis (\EGALink{0.19.6.1}{19.6.1}), a saber, que, se $k$
+é de característica $p>0$ e se $K$ é uma extensão separável de $k$,
+então $K$ é uma $k$-álgebra formalmente suave. Com efeito, $K$ admite uma
+$p$-base sobre $k$ (\EGALink{0.21.4.2}{21.4.2}) e, por outro lado, resulta do critério de MacLane
+(Bourbaki, \emph{Alg.}, cap.~V, §~8, n\textsuperscript{o}~2, prop.~3) que, em um
+fecho algébrico de $K$, $k^{p^{-1}}$ e $K$ são linearmente disjuntos sobre
+$k$ e, por conseguinte, que o homomorfismo canônico
+$k^{p^{-1}}\otimes_k K\to k^{p^{-1}}(K)$ é bijetivo, o que é precisamente
+a condição (i) de (\EGALink{0.21.2.7}{21.2.7}), após transporte de estrutura pelo
+isomorfismo $x\rightsquigarrow x^p$.
+\end{env}
+\begin{proposition}[21.5.2]
+\label{0.21.5.2-fr}
+\textnormal{(MacLane).}
+Sejam $A$, $B$ dois anéis de valoração discreta completos, $\mathfrak m$,
+$\mathfrak n$ seus ideais maximais respectivos, $K=A/\mathfrak m$ e
+$L=B/\mathfrak n$ seus corpos residuais, $u:A\to B$ um homomorfismo tal que
+$Bu(\mathfrak m)=\mathfrak n$, $u_0=u\otimes 1:K\to L$ o homomorfismo
+correspondente para os corpos residuais. Consideram-se as condições seguintes~:
+\begin{enumerate}
+  \item[\rm a)] $L$ é uma extensão separável de $K$ (para $u_0$).
+  \item[\rm b)] Para todo anel de valoração discreta completo $B'$ de ideal
+  maximal $\mathfrak n'$ e de corpo residual $L'$,
+\oldpage[0\textsubscript{IV-1}]{165}
+  todo homomorfismo
+  $u':A\to B'$ tal que $B'u'(\mathfrak m)=\mathfrak n'$ e todo
+  $K$-isomorfismo $\sigma:L\to L'$ (relativo a $u_0$ e
+  $u'_0=u'\otimes1:K\to L'$), existe um isomorfismo $w:B\to B'$ tal que
+  $u'=w\circ u$ e que $w_0=w\otimes1$ seja igual a $\sigma$.
+  \item[\rm b$'$)] Para todo homomorfismo $u':A\to B$ tal que
+  $Bu'(\mathfrak m)=\mathfrak n$ e tal que $u'_0=u'\otimes1:K\to L$ seja igual
+  a $u_0$, existe um automorfismo $w$ de $B$ tal que $u'=w\circ u$ e que
+  $w_0=w\otimes1:L\to L$ seja a identidade.
+  \item[\rm c)] Denotando por $u_1:A/\mathfrak m^2\to B/\mathfrak n^2$
+  o homomorfismo deduzido de $u$ por passagem aos quocientes, então, para todo
+  homomorfismo local $u'_1:A/\mathfrak m^2\to B/\mathfrak n^2$ tal que
+  $\operatorname{gr}_0(u'_1)=\operatorname{gr}_0(u_1)(=u_0)$, existe um
+  automorfismo $w_1$ de $B/\mathfrak n^2$ tal que
+  $\operatorname{gr}_0(w_1)$ seja a identidade e que $u'_1=w_1\circ u_1$.
+  \item[\rm c$'$)] Para todo homomorfismo local $u'_1:A/\mathfrak m^2\to
+  B/\mathfrak n^2$ tal que $\operatorname{gr}_0(u'_1)=\operatorname{gr}_0(u_1)$
+  e $\operatorname{gr}_1(u'_1)=\operatorname{gr}_1(u_1)$
+  (homomorfismo de $\mathfrak m/\mathfrak m^2$ em
+  $\mathfrak n/\mathfrak n^2$), existe um automorfismo $w_1$ de
+  $B/\mathfrak n^2$ tal que $\operatorname{gr}_0(w_1)$ seja a identidade e que
+  $u'_1=w_1\circ u_1$.
+\end{enumerate}
+
+ Então se têm as implicações $\mathrm{c})\Leftrightarrow\mathrm{c}')\Leftrightarrow\mathrm{a})\Rightarrow\mathrm{b})
+ \Rightarrow\mathrm{b}')$.
+
+Se, além disso, $A$ é um anel de Cohen, as cinco condições
+precedentes são equivalentes.
+
+\end{proposition}
+\begin{proof}
+As implicações $b)\Rightarrow b')$ e $c)\Rightarrow c')$ são triviais.
+Mostremos que $a)$ implica $b)$.
+O homomorfismo $u$ faz de $B$ um $A$-módulo sem torção, pois
+transforma, por hipótese, uma uniformizante de $A$ em uma uniformizante de $B$~;
+resulta daí que $B$ é um $A$-módulo \emph{plano} ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.3.4}{6.3.4}), logo uma
+$A$-\emph{álgebra de Cohen} (\EGALink{0.19.8.1}{19.8.1})~; o fato de que $a)$ implica $b)$ é então
+ consequência de (\EGALink{0.19.8.2}{19.8.2}, (i)) aplicado a $C=B'$, $\mathfrak J=\mathfrak n'$,
+ sendo $B'$ considerado como $A$-álgebra para $u'$ e sendo o homomorfismo
+$B\to B'/\mathfrak n'$ o composto
+$B\to B/\mathfrak n\xrightarrow{\sigma}B'/\mathfrak n'$, que é um $A$-homomorfismo em
+ virtude da hipótese $u'_0=\sigma\circ u_0$. O mesmo raciocínio prova que
+$a)$ implica $c)$, tomando desta vez $C=B/\mathfrak n^2$,
+$\mathfrak J=\mathfrak n/\mathfrak n^2$, sendo $C$ considerado como
+$A$-álgebra para $u'_1$.
+
+Provemos, em segundo lugar, que $c')$ implica $a)$. Os dois homomorfismos
+$u_1$ e $u'_1$ são tais que $u'_1=u_1+D$, onde $D$ é uma derivação de
+$A/\mathfrak m^2$ em $\mathfrak n/\mathfrak n^2$ (\EGALink{0.20.1.1}{20.1.1})~; aliás,
+a hipótese $\operatorname{gr}_1(u'_1)=\operatorname{gr}_1(u_1)$ significa
+que $D$ é nula em $\mathfrak m/\mathfrak m^2$ e pode, por conseguinte, ser
+considerada como uma derivação de $K=A/\mathfrak m$ em
+$\mathfrak n/\mathfrak n^2$, e $\mathfrak n/\mathfrak n^2$ se identifica
+(pela escolha de uma uniformizante de $B$) ao $K$-módulo $L$ (para $u_0$).
+Por outro lado, as condições impostas a $w_1$ implicam que
+ $\operatorname{gr}_1(w_1)$ também é a identidade (pois
+ $u_1(\mathfrak m/\mathfrak m^2)$ gera
+$\mathfrak n/\mathfrak n^2$)~; $w_1$ é, portanto, da forma
+$z\rightsquigarrow z+D'(z)$, onde $D'$ é desta vez uma derivação de
+$B/\mathfrak n^2$ no $(B/\mathfrak n^2)$-módulo
+$\mathfrak n/\mathfrak n^2$~; como $w_1$ é a identidade em
+$\mathfrak n/\mathfrak n^2$, $D'$ pode ainda (pela identificação
+precedente de $\mathfrak n/\mathfrak n^2$ com $L$) ser considerada como
+uma derivação \emph{de} $L$ \emph{em} $L$~; enfim, a relação $u'_1=w_1\circ u_1$
+significa que $D'$ \emph{prolonga} $D$. Notemos, por outro lado, que \emph{toda} derivação $D$
+de $K$ em $L$ corresponde a um homomorfismo $u'_1$ que verifica as condições
+de $c')$ (\EGALink{0.20.1.1}{20.1.1})~; a condição $c')$ significa, portanto, que toda derivação de
+$K$ em $L$ se prolonga a uma derivação de $L$ em si mesmo, isto é,
+(\EGALink{0.20.6.5}{20.6.5}) que $L$ é separável sobre $K$.
+
+Provemos, enfim, que, quando $A$ é um anel de Cohen, $b')$ implica $c')$.
+Provemos primeiro que, sob as hipóteses de $c')$, existe um homomorfismo
+$u':A\to B$ que verifica as hipóteses de $b')$ e, por passagem aos quocientes,
+dá $u'_1:A/\mathfrak m^2\to B/\mathfrak n^2$. Com efeito, isso resulta de
+(\EGALink{0.19.8.6}{19.8.6}, (i)) aplicado ao homomorfismo composto
+$v':A\to A/\mathfrak m^2\xrightarrow{u'_1}B/\mathfrak n^2$~;
+\oldpage[0\textsubscript{IV-1}]{166}
+este último se fatora, portanto, em $A\xrightarrow{u'}B\to B/\mathfrak n^2$, e
+as hipóteses sobre $\operatorname{gr}_0(u'_1)$ e
+$\operatorname{gr}_1(u'_1)$ implicam
+$\operatorname{gr}_0(u')=\operatorname{gr}_0(u)=u_0$ e
+$\operatorname{gr}_1(u')=\operatorname{gr}_1(u)$, logo a imagem por $u'$ de uma
+uniformizante de $A$ é uma uniformizante de $B$, e tem-se, por conseguinte,
+$Bu'(\mathfrak m)=\mathfrak n$. Basta então, para obter um automorfismo
+$w_1$ que satisfaça o que se pede, tomar o automorfismo deduzido por passagem
+aos quocientes do automorfismo $w$ de $B$ fornecido pela aplicação de $b')$
+ao homomorfismo $u'$.
+\end{proof}
+\begin{remarks}[21.5.3]
+\label{0.21.5.3-fr}
+\begin{enumerate}
+  \item[(i)] As propriedades diferenciais dos corpos permitem resolver a
+  questão da \emph{unicidade} do corpo de representantes em um anel local
+  noetheriano completo $C$ (\EGALink{0.19.8.7}{19.8.7}, (ii)). Sejam, com efeito, $\mathfrak J$ o ideal maximal
+  de $C$, $K=C/\mathfrak J$ o corpo residual de $C$~; pode-se limitar ao
+  caso $\mathfrak J\ne0$. Suponhamos que exista um homomorfismo $u:K\to C$
+  que, composto com a aumentação $C\to K$, dê a identidade~; então, \emph{para
+  que esse homomorfismo seja único, é necessário e suficiente que}
+  $\Omega^1_K=0$. Com efeito, a condição $\Omega^1_K=0$ implica que $K$ é
+  formalmente não ramificado sobre seu corpo primo (\EGALink{0.20.7.4}{20.7.4})~; se existisse um
+  segundo homomorfismo $v\ne u$ que satisfizesse o que se pede, haveria um maior
+  inteiro $n$ tal que $\mathfrak J^n$ contivesse o conjunto dos
+  $u(x)\setmin v(x)$ para $x\in K$~; por passagem ao quociente, $u$ e $v$ dariam
+  dois homomorfismos distintos $u'$, $v'$ de $K$ em
+  $C/\mathfrak J^{n+1}$, cujos compostos com
+  $C/\mathfrak J^{n+1}\to C/\mathfrak J^n$ seriam iguais, o que contradiz
+  a definição (\EGALink{0.19.10.2}{19.10.2}). Inversamente, suponhamos que $\Omega^1_K\ne0$~;
+  existe então uma derivação $D\ne0$ de $K$ em
+  $\mathfrak J/\mathfrak J^2$ (\EGALink{0.20.4.8}{20.4.8}), logo um homomorfismo
+  $v_1:K\to C/\mathfrak J^2$ tal que, se $u_1:K\to C/\mathfrak J^2$ é
+  obtido por passagem ao quociente a partir de $u$, tem-se $v_1=u_1+D$
+  (\EGALink{0.20.1.1}{20.1.1}). Se $k$ é o corpo primo de $K$, $C$ é uma $k$-álgebra e
+  $K$ uma $k$-álgebra formalmente suave (\EGALink{0.19.6.1}{19.6.1}), e as restrições de
+  $u_1$ e $v_1$ a $k$ coincidem, logo $v_1$ se fatora em
+  $K\xrightarrow{v}C\to C/\mathfrak J^2$ e tem-se $v\ne u$.
+
+  Recordemos ((\EGALink{0.20.6.20}{20.6.20}) e (\EGALink{0.21.4.4}{21.4.4})) que a condição $\Omega^1_K=0$ significa
+  que $K$ é \emph{perfeito} se é de característica $\ne0$, e extensão
+  algébrica de $\mathbf Q$ se é de característica $0$.
+  \item[(ii)] Da mesma maneira, sejam $W$ um anel de Cohen, $C$ um anel
+  local noetheriano completo, $\mathfrak J$ um ideal $\ne0$ de $C$ contido no
+  ideal maximal~; para que a fatoração $W\xrightarrow{v}C\to C/\mathfrak J$
+  em (\EGALink{0.19.8.6}{19.8.6}, (i)) seja \emph{única}, é necessário e suficiente que o corpo residual
+  $K$ do anel de Cohen $W$ seja tal que $\Omega^1_K=0$. Com efeito, se
+  $\Omega^1_K\ne0$ e se $\mathfrak m$ denota o ideal maximal de $W$,
+  basta compor uma derivação $D\ne0$ de $K$ em
+  $\mathfrak J/\mathfrak m\mathfrak J$ com a aumentação $W\to K$ para
+  obter uma derivação $D'\ne0$ de $W$ em
+  $\mathfrak J/\mathfrak m\mathfrak J$, e termina-se o raciocínio como
+  em (i), formando, com o auxílio de $D'$, um homomorfismo
+  $v_1:W\to C/\mathfrak m\mathfrak J$ distinto do homomorfismo
+  $u_1:W\to C/\mathfrak m\mathfrak J$ deduzido de $u$ por passagem ao quociente~;
+  conclui-se o raciocínio invocando desta vez (\EGALink{0.19.8.6}{19.8.6}, (i)). Se, ao
+  contrário, $\Omega^1_K=0$, a unicidade de $v$ já resulta de (i) quando
+  $W=K$ é um corpo de característica $0$. No caso contrário, tem-se
+  $\widehat{\Omega}^1_W=0$~; com efeito, tem-se então $\mathfrak m=pW$, sendo $p$
+  a característica de $K$ (\EGALink{0.19.8.5}{19.8.5}), e o homomorfismo canônico
+  $\mathfrak m/\mathfrak m^2\to\Omega^1_W/\mathfrak m\Omega^1_W$ (\EGALink{0.20.5.11.2}{20.5.11.2})
+  é, por conseguinte, nulo. A sequência exata (\EGALink{0.20.5.12.1}{20.5.12.1}) aplicada a $W$ e a
+  $K=W/\mathfrak m$ implica então que $\Omega^1_W=\mathfrak m\Omega^1_W$,
+  donde nossa afirmação. Mas então (\EGALink{0.20.7.4}{20.7.4}) $W$ é formalmente não ramificado
+  (para sua topologia ádica) sobre $\mathbf Z$, e a unicidade de $v$ se prova
+  como em (i).
+\end{enumerate}
+\end{remarks}
+
+\oldpage[0\textsubscript{IV-1}]{167}
+\subsection{Corpos admissíveis para uma extensão.}
+\label{section:0.21.6-fr}
+
+\begin{env}[21.6.1]
+\label{0.21.6.1-fr}
+Dados quatro corpos $k_0\subset k\subset K\subset L$, resulta de
+(\EGALink{0.20.6.16}{20.6.16}) e (\EGALink{0.20.6.17}{20.6.17}) que se tem uma sequência exata
+\begin{equation}
+\tag{21.6.1.1}
+\label{0.21.6.1.1-fr}
+0\to\Upsilon_{K/k/k_0}\otimes_KL\xrightarrow{v}\Upsilon_{L/k/k_0}
+\xrightarrow{u}\Upsilon_{L/K/k_0}\xrightarrow{s}\Upsilon_{L/K/k}\to0.
+\end{equation}
+
+Quando se deixam fixos $k_0$, $K$ e $L$ e se faz «variar» o corpo
+intermediário $k$ entre $k_0$ e $K$, tem-se evidentemente
+$\Upsilon_{L/K/k_0}=\Upsilon_{L/K/k}$ quando $k=k_0$. Quando
+o homomorfismo canônico $s$ de (\EGALink{0.21.6.1.1}{21.6.1.1}) é ainda \emph{bijetivo}, diz-se que
+$k$ é um \emph{corpo $k_0$-admissível para a extensão $L$ de $K$}. O interesse da
+existência, sob certas condições, de tais corpos $k$, que sejam, contudo,
+«suficientemente próximos» de $K$ (por exemplo, tais que $[K:k]$ seja \emph{finito}), é
+que permitem substituir, em certas questões, os módulos de
+diferenciais $\Omega^1_{K/k_0}$ e $\Omega^1_{L/k_0}$ (que podem ser
+«grandes demais», por exemplo, quando $k_0$ é o corpo primo) por
+$\Omega^1_{K/k}$ e $\Omega^1_{L/k}$, mais facilmente manejáveis.
+
+Quando $k_0$ é o \emph{corpo primo}, diz-se «corpo admissível» em vez
+de «corpo $k_0$-admissível».
+ 
+Põe-se
+\begin{equation}
+\label{0.21.6.1.2-fr}
+\tag{21.6.1.2}
+\Delta(L/K,k/k_0)=\operatorname{Coker}
+(\Upsilon_{K/k/k_0}\otimes_KL\to\Upsilon_{L/k/k_0})
+\cong\operatorname{Ker}(\Upsilon_{L/K/k_0}\to\Upsilon_{L/K/k})
+\end{equation}
+(espaço vetorial sobre $L$)~; seu posto será denotado por $d(L/K,k/k_0)$ e chamado
+\emph{defeito de $k_0$-admissibilidade de $k$ para a extensão $L$ de $K$}
+(ele é evidentemente nulo se e somente se $k$ é $k_0$-admissível para essa
+extensão). Quando $k_0$ é o corpo primo, escreve-se
+$\Delta(L/K,k)$ e $d(L/K,k)$ em vez de $\Delta(L/K,k/k_0)$ e
+$d(L/K,k/k_0)$.
+\end{env}
+
+\begin{proposition}[21.6.2]
+\label{0.21.6.2-fr}
+Sejam $k_0\subset k\subset K\subset L$ quatro corpos.
+\begin{enumerate}
+  \item[\rm (i)] As condições seguintes são equivalentes~:
+  \begin{enumerate}
+    \item[\rm a)] O corpo $k$ é $k_0$-admissível para a extensão $L$ de $K$
+    (em outras palavras, o homomorfismo $\Upsilon_{L/K/k_0}\to
+    \Upsilon_{L/K/k}$ é injetivo, logo bijetivo).
+    \item[\rm b)] O homomorfismo canônico
+    $u:\Upsilon_{L/k/k_0}\to\Upsilon_{L/K/k_0}$ é nulo.
+    \item[\rm c)] O homomorfismo canônico
+    $v:\Upsilon_{K/k/k_0}\otimes_KL\to\Upsilon_{L/k/k_0}$ é sobrejetivo
+    (logo bijetivo).
+    \item[\rm d)] Tem-se $d(L/K,k/k_0)=0$ (ou
+    $\Delta(L/K,k/k_0)=0$).
+  \end{enumerate}
+  \item[\rm (ii)] As condições equivalentes de \textup{(i)} são verificadas quando
+  se está em um dos casos seguintes~: $\alpha)$ $L$ é separável sobre $k$~;
+  $\beta)$ $L$ é separável sobre $K$~; $\gamma)$ tem-se
+  $k\subset k_0(K^p)$, denotando por $p$ o expoente característico de $k_0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\begin{enumerate}
+  \item[(i)] As afirmações resultam trivialmente da exatidão da sequência
+  (\EGALink{0.21.6.1.1}{21.6.1.1}).
+  \item[(ii)] Se $L$ é separável sobre $k$, tem-se
+  $\Upsilon_{L/k/k_0}=0$ (\EGALink{0.20.6.19}{20.6.19}), logo a condição \emph{b)} de (i) é satisfeita~;
+  se $L$ é separável sobre $K$, tem-se
+  $\Upsilon_{L/K/k_0}=0$ (\EGALink{0.20.6.19}{20.6.19}), logo a condição \emph{a)} de (i) é satisfeita~;
+  enfim, se se tem $k\subset k_0(K^p)$, resulta daí que
+  $\Upsilon_{L/K/k_0}=\Upsilon_{L/K/k}$ em virtude de (\EGALink{0.21.1.5.1}{21.1.5.1}), e a
+  condição \emph{a)} de (i) é verificada.
+\end{enumerate}
+\end{proof}
+\oldpage[0\textsubscript{IV-1}]{168}
+\begin{env}[21.6.3]
+\label{0.21.6.3-fr}
+Suponhamos que se tenha um diagrama comutativo de monomorfismos de corpos
+\[
+\xymatrix{
+ k'_0\ar[r]&k'\ar[r]&K'\ar[r]&L'\\
+ k_0\ar[u]\ar[r]&k\ar[u]\ar[r]&K\ar[u]\ar[r]&L\ar[u]
+}
+\]
+
+Resulta então de (\EGALink{0.20.6.17}{20.6.17}, (ii)) que se tem um homomorfismo canônico
+\begin{equation}
+\tag{21.6.3.1}
+\label{0.21.6.3.1-fr}
+\Delta(L/K,k/k_0)\longrightarrow\Delta(L'/K',k'/k'_0)
+\end{equation}
+com uma propriedade de transitividade evidente, de modo que se pode dizer que
+$\Delta(L/K,k/k_0)$ é um \emph{funtor} na quádrupla
+$(k_0,k,K,L)$.
+\end{env}
+
+\begin{proposition}[21.6.4]
+\label{0.21.6.4-fr}
+\begin{enumerate}
+  \item[\rm (i)] Sejam $k\subset k'\subset k''\subset K\subset L$ cinco corpos.
+  Tem-se uma sequência exata de homomorfismos canônicos
+\begin{equation}
+\tag{21.6.4.1}
+\label{0.21.6.4.1-fr}
+0\to\Delta(L/K,k'/k)\to\Delta(L/K,k''/k)\to\Delta(L/K,k''/k')\to0
+\end{equation}
+e, por conseguinte, a igualdade
+\begin{equation}
+\tag{21.6.4.2}
+\label{0.21.6.4.2-fr}
+d(L/K,k''/k)=d(L/K,k''/k')+d(L/K,k'/k).
+\end{equation}
+  \item[\rm (ii)] Sejam $k_0\subset k\subset K\subset L\subset M$ cinco corpos.
+  Tem-se uma sequência exata de homomorfismos canônicos
+\begin{equation}
+\tag{21.6.4.3}
+\label{0.21.6.4.3-fr}
+0\to\Delta(L/K,k/k_0)\otimes_LM\to\Delta(M/K,k/k_0)
+\to\Delta(M/L,k/k_0)\to0
+\end{equation}
+e, por conseguinte, a igualdade
+\begin{equation}
+\tag{21.6.4.4}
+\label{0.21.6.4.4-fr}
+d(M/K,k/k_0)=d(M/L,k/k_0)+d(L/K,k/k_0).
+\end{equation}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\begin{enumerate}
+  \item[(i)] Consideremos o diagrama comutativo
+\[
+\xymatrix{
+0\ar[r]&\Upsilon_{K/k'/k}\otimes_KL\ar[r]\ar[d]&
+\Upsilon_{K/k''/k}\otimes_KL\ar[r]\ar[d]&
+\Upsilon_{K/k''/k'}\otimes_KL\ar[r]\ar[d]&0\\
+0\ar[r]&\Upsilon_{L/k'/k}\ar[r]\ar[d]&
+\Upsilon_{L/k''/k}\ar[r]\ar[d]&
+\Upsilon_{L/k''/k'}\ar[r]\ar[d]&0\\
+0\ar[r]&\Delta(L/K,k'/k)\ar[r]&\Delta(L/K,k''/k)\ar[r]&
+\Delta(L/K,k''/k')\ar[r]&0
+}
+\]
+no qual se podem considerar as três linhas como \emph{complexos}
+$T^\bullet_1,T^\bullet_2,T^\bullet_3$, respectivamente~; a sequência exata (\EGALink{0.21.6.1.1}{21.6.1.1}) e a definição
+de $\Delta$ (\EGALink{0.21.6.1.2}{21.6.1.2}) mostram que se tem uma sequência exata de complexos
+$0\to T^\bullet_1\to T^\bullet_2\to T^\bullet_3\to0$~; apliquemos-lhe a sequência exata de
+\oldpage[0\textsubscript{IV-1}]{169}
+cohomologia, e notemos que, em virtude da exatidão de (\EGALink{0.21.6.1.1}{21.6.1.1}), a
+cohomologia de $T^\bullet_1$ e a de $T^\bullet_2$ são nulas salvo em um único e mesmo
+grau, para o qual os módulos de cohomologia são ambos iguais a
+$\Upsilon_{k''/k'/k}\otimes_{k''}L$~; como $T^\bullet_1$ e $T^\bullet_2$ têm assim a mesma
+cohomologia, a de $T^\bullet_3$ é necessariamente nula, o que prova (i).
+  \item[(ii)] Consideremos, da mesma maneira, o diagrama comutativo
+\[
+\xymatrix{
+0\ar[r]&\Delta(L/K,k/k_0)\otimes_LM\ar[r]\ar[d]&
+\Delta(M/K,k/k_0)\ar[r]\ar[d]&\Delta(M/L,k/k_0)\ar[r]\ar[d]&0\\
+0\ar[r]&\Upsilon_{L/K/k_0}\otimes_LM\ar[r]\ar[d]&
+\Upsilon_{M/K/k_0}\ar[r]\ar[d]&\Upsilon_{M/L/k_0}\ar[r]\ar[d]&0\\
+0\ar[r]&\Upsilon_{L/K/k}\otimes_LM\ar[r]&
+\Upsilon_{M/K/k}\ar[r]&\Upsilon_{M/L/k}\ar[r]&0
+}
+\]
+no qual, novamente, se consideram as três linhas como \emph{complexos}
+$T'^\bullet_1$, $T'^\bullet_2$ e $T'^\bullet_3$~; a sequência exata (\EGALink{0.21.6.1.1}{21.6.1.1}) e a definição de $\Delta$
+(\EGALink{0.21.6.1.2}{21.6.1.2}) dão aqui uma sequência exata de complexos
+$0\to T'^\bullet_1\to T'^\bullet_2\to T'^\bullet_3\to0$ à qual se aplica ainda a sequência exata
+de cohomologia~; desta vez, em virtude da exatidão de (\EGALink{0.21.6.1.1}{21.6.1.1}), a
+cohomologia de $T'^\bullet_2$ e a de $T'^\bullet_3$ são nulas salvo em um único e mesmo
+grau, para o qual os módulos de cohomologia são ambos iguais a
+$\Upsilon_{M/L/K}$~; conclui-se, portanto, aqui que a cohomologia de $T'^\bullet_1$ é
+nula, o que estabelece (ii).
+\end{enumerate}
+\end{proof}
+
+\begin{corollary}[21.6.5]
+\label{0.21.6.5-fr}
+\begin{enumerate}
+  \item[\textup{(i)}] Dados cinco corpos $k\subset k'\subset k''\subset K\subset L$,
+  para que $k''$ seja $k$-admissível para a extensão $L$ de $K$, é necessário e
+  suficiente que $k'$ seja $k$-admissível e que $k''$ seja $k'$-admissível
+  para a extensão $L$ de $K$.
+  \item[\textup{(ii)}] Dados cinco corpos
+  $k_0\subset k\subset K\subset L\subset M$, para que $k$ seja
+  $k_0$-admissível para a extensão $M$ de $K$, é necessário e suficiente que o
+  seja para a extensão $L$ de $K$ e para a extensão $M$ de $L$.
+\end{enumerate}
+\end{corollary}
+
+Isso resulta imediatamente das relações (\EGALink{0.21.6.4.2}{21.6.4.2}) e (\EGALink{0.21.6.4.4}{21.6.4.4}), sendo os valores de
+$d$ $\geqslant0$.
+
+\begin{corollary}[21.6.6]
+\label{0.21.6.6-fr}
+Sejam $k_0\subset k\subset K\subset L$ quatro corpos, e suponhamos que $k$
+seja $k_0$-admissível para a extensão $L$ de $K$. Então, se $k'_0$, $k'$,
+$K'$, $L'$ são quatro corpos tais que
+$k_0\subset k'_0\subset k'\subset k\subset K\subset K'\subset L'\subset L$,
+$k'$ é $k'_0$-admissível para a extensão $L'$ de $K'$.
+\end{corollary}
+
+\subsection{A igualdade de Cartier.}
+\label{subsection:0.21.7-fr}
+
+O resultado seguinte traduz em termos de diferenciais um teorema de
+MacLane sobre as derivações~:
+
+\oldpage[0\textsubscript{IV-1}]{170}
+\begin{theorem}[21.7.1]
+\label{0.21.7.1-fr}
+\textnormal{(Cartier).}
+Sejam $K$ um corpo, $L$ uma extensão de tipo finito de $K$. Então
+$\Omega^1_{L/K}$ e $\Upsilon_{L/K}$ são $L$-espaços vetoriais de posto
+finito, e tem-se
+\begin{equation}
+\tag{21.7.1.1}
+\label{0.21.7.1.1-fr}
+\operatorname{rg}\Omega^1_{L/K}\setmin\operatorname{rg}\Upsilon_{L/K}
+=\deg.\operatorname{tr}_K L.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Se $L'$ é um corpo tal que $K\subset L'\subset L$, tem-se a sequência exata
+(\EGALink{0.20.6.15.1}{20.6.15.1}) (aplicada a $\Lambda=P$, corpo primo de $K$, $A=K$,
+$B=L'$, $C=L$)
+\[
+0\to\Upsilon_{L'/K}\otimes_{L'}L\to\Upsilon_{L/K}\to\Upsilon_{L/L'}
+\to\Omega^1_{L'/K}\otimes_{L'}L\to\Omega^1_{L/K}
+\to\Omega^1_{L/L'}\to0
+\]
+donde ($\mathbf{0}_{\rm III}$, \EGALink{0.11.10.2}{11.10.2})
+\[
+\operatorname{rg}_L\Omega^1_{L/K}\setmin\operatorname{rg}_L\Upsilon_{L/K}
+=(\operatorname{rg}_L\Omega^1_{L/L'}\setmin\operatorname{rg}_L\Upsilon_{L/L'})
++(\operatorname{rg}_{L'}\Omega^1_{L'/K}\setmin\operatorname{rg}_{L'}\Upsilon_{L'/K}).
+\]
+Como, por outro lado, $\deg.\operatorname{tr}_K L=\deg.\operatorname{tr}_K L'
++\deg.\operatorname{tr}_{L'}L$, vê-se, por indução sobre o número de
+geradores da extensão $L$, que se fica reduzido a provar (\EGALink{0.21.7.1.1}{21.7.1.1})
+quando $L=K(x)$. Distingamos então três casos~:
+\begin{enumerate}
+  \item[\textit{a)}] $x$ é transcendente sobre $K$~; como $L$ é separável sobre
+  $K$, tem-se então $\Upsilon_{L/K}=0$ (\EGALink{0.20.6.3}{20.6.3})~; por outro lado, (\EGALink{0.20.5.9}{20.5.9}) e
+  (\EGALink{0.20.4.13}{20.4.13}) mostram que $\Omega^1_{L/K}$ é de posto $1$, donde
+  (\EGALink{0.21.7.1.1}{21.7.1.1}) neste caso.
+  \item[\textit{b)}] $L$ é uma extensão algébrica separável de $K$, de modo
+  que se tem ainda $\Upsilon_{L/K}=0$ (\EGALink{0.20.6.3}{20.6.3}). Por outro lado, tem-se
+  $\Omega^1_{L/K}=0$ por (\EGALink{0.20.6.20}{20.6.20}), donde ainda (\EGALink{0.21.7.1.1}{21.7.1.1}).
+  \item[\textit{c)}] $L$ é uma extensão algébrica inseparável de $K$~; o
+  raciocínio do início mostra que se pode limitar ao caso em que $L^p\subset K$~;
+  resulta, portanto, de (\EGALink{0.21.4.8}{21.4.8}) que se tem
+  $\operatorname{rg}_L\Upsilon_{L/K}=\operatorname{rg}_L\Omega^1_{L/K}$,
+  donde ainda (\EGALink{0.21.7.1.1}{21.7.1.1}).
+\end{enumerate}
+\end{proof}
+
+\begin{corollary}[21.7.2]
+\label{0.21.7.2-fr}
+Sejam $K$ um corpo, $L$ uma extensão de tipo finito de $K$, $k$ um subcorpo
+de $K$. Então $\Omega^1_{L/K}$ e $\Upsilon_{L/K/k}$ são espaços
+vetoriais de posto finito sobre $L$, e tem-se
+\begin{equation}
+\tag{21.7.2.1}
+\label{0.21.7.2.1-fr}
+\operatorname{rg}\Omega^1_{L/K}\setmin\operatorname{rg}\Upsilon_{L/K/k}
+=\deg.\operatorname{tr}_K L+d(L/K,k).
+\end{equation}
+
+Por conseguinte, tem-se a desigualdade
+\begin{equation}
+\tag{21.7.2.2}
+\label{0.21.7.2.2-fr}
+\operatorname{rg}\Omega^1_{L/K}\setmin\operatorname{rg}\Upsilon_{L/K/k}
+\geqslant\deg.\operatorname{tr}_K L.
+\end{equation}
+Além disso, para que os dois membros de \textup{(\EGALink{0.21.7.2.2}{21.7.2.2})} sejam iguais, é necessário e
+suficiente que $k$ seja um corpo admissível para a extensão $L$ de $K$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, como o homomorfismo
+$\Upsilon_{L/K}\to\Upsilon_{L/K/k}$ é sobrejetivo, tem-se, por definição,
+(\EGALink{0.21.6.1.2}{21.6.1.2})
+$\operatorname{rg}\Upsilon_{L/K}\setmin\operatorname{rg}\Upsilon_{L/K/k}
+=d(L/K,k)$, e o corolário resulta, portanto, imediatamente de (\EGALink{0.21.7.1}{21.7.1}) e de
+(\EGALink{0.21.6.2}{21.6.2}).
+\end{proof}
+
+\begin{corollary}[21.7.3]
+\label{0.21.7.3-fr}
+Sejam $k\subset K\subset L$ três corpos tais que $L$ seja uma extensão de
+tipo finito de $k$. Então se tem
+\begin{equation}
+\tag{21.7.3.1}
+\label{0.21.7.3.1-fr}
+\operatorname{rg}_L\Omega^1_{L/k}\setmin\operatorname{rg}_K\Omega^1_{K/k}
+=\deg.\operatorname{tr}_K L+d(L/K,k).
+\end{equation}
+\oldpage[0\textsubscript{IV-1}]{171}
+
+Por conseguinte, tem-se a desigualdade
+\begin{equation}
+\tag{21.7.3.2}
+\label{0.21.7.3.2-fr}
+\operatorname{rg}_L\Omega^1_{L/k}-\operatorname{rg}_K\Omega^1_{K/k}
+\geqslant\deg.\operatorname{tr}_K L
+\end{equation}
+atingindo-se a igualdade se e somente se $k$ é um corpo admissível para
+a extensão $L$ de $K$.
+\end{corollary}
+
+\begin{proof}
+Tem-se, com efeito, a sequência exata (\EGALink{0.20.6.1.1}{20.6.1.1})
+\[
+0\to\Upsilon_{L/K/k}\to\Omega^1_{K/k}\otimes_KL\to\Omega^1_{L/k}
+\to\Omega^1_{L/K}\to0
+\]
+logo o primeiro membro de (\EGALink{0.21.7.3.1}{21.7.3.1}) é igual a
+\[
+\operatorname{rg}_L\Omega^1_{L/K}-\operatorname{rg}_L\Upsilon_{L/K/k}
+\]
+e basta aplicar (\EGALink{0.21.7.2}{21.7.2}).
+\end{proof}
+
+O interesse deste último corolário é que ele só faz intervir
+módulos de diferenciais, com exclusão dos módulos de imperfeição.
+Veremos, aliás, mais adiante (\EGALink{0.21.8.6}{21.8.6}) que, para toda extensão de tipo finito
+$L$ de $K$, existe um subcorpo $k$ de $K$ tal que $[K:k]$ seja \emph{finito} e
+que é admissível para a extensão $L$ de $K$, de modo que os dois membros
+de (\EGALink{0.21.7.3.2}{21.7.3.2}) são então iguais.
+
+\begin{corollary}[21.7.4]
+\label{0.21.7.4-fr}
+Seja $K$ uma extensão de tipo finito de um corpo $k$. As condições seguintes
+são equivalentes~:
+\begin{enumerate}
+  \item[\rm a)] $K$ é uma extensão finita separável de $k$.
+  \item[\rm b)] $K$ é uma $k$-álgebra formalmente não ramificada \textup{(\EGALink{0.19.10.2}{19.10.2})}.
+  \item[\rm c)] $K$ é uma $k$-álgebra formalmente étale \textup{(\EGALink{0.19.10.2}{19.10.2})}.
+  \item[\rm d)] Tem-se $\Omega^1_{K/k}=0$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Com efeito, sabe-se (sendo discretas as topologias) que as condições \emph{b)} e
+\emph{d)} são equivalentes (\EGALink{0.20.7.4}{20.7.4}) e que \emph{a)} implica que $K$ é uma
+$k$-álgebra formalmente suave (\EGALink{0.19.6.1}{19.6.1}), logo a conjunção de \emph{a)} e \emph{b)}
+equivale a \emph{c)}. Tudo se reduz a ver que \emph{d)} implica \emph{a)}. Ora, em virtude de
+(\EGALink{0.21.7.1.1}{21.7.1.1}), a relação $\Omega^1_{K/k}=0$ implica que $K$ é algébrica
+(logo finita) sobre $k$ e que $\Upsilon_{K/k}=0$, isto é (\EGALink{0.20.6.3}{20.6.3}), que
+$K$ é separável sobre $k$.
+\end{proof}
+
+\begin{remark}[21.7.5]
+\label{0.21.7.5-fr}
+Em virtude de (20.6.3.2) e de (\textbf{0}$_{\rm III}$, \EGALink{0.11.10.2}{11.10.2}), o primeiro membro de
+(\EGALink{0.21.7.1.1}{21.7.1.1}) não é outro senão a \emph{característica de Euler-Poincaré} do
+complexo $K_\bullet(C/B/A)$ introduzido em (\EGALink{0.20.6.3}{20.6.3}), para $C=L$, $B=K$ e
+$A=P$ (corpo primo de $K$). No capítulo dedicado à teoria das
+interseções e ao teorema de Riemann-Roch, um papel importante será desempenhado
+também pelas características de Euler-Poincaré generalizadas (com valores
+em grupos de classes de $\mathcal O_X$-Módulos) de complexos
+que generalizam os complexos $F_\bullet(C/A)$ considerados em (\EGALink{0.20.6.22}{20.6.22}).
+\end{remark}
+
+\subsection{Critérios de admissibilidade}
+\label{subsection:0.21.8-fr}
+
+Voltamos às nossas convenções anteriores e supomos, portanto, que todos os
+corpos considerados neste número são de característica $p>0$.
+
+\begin{lemma}[21.8.1]
+\label{0.21.8.1-fr}
+Sejam $K$ um corpo, $k$ um subcorpo de $K$, $(k_\alpha)_{\alpha\in I}$ uma
+família filtrante decrescente de subcorpos de $K$ tal que
+$k=\bigcap_{\alpha\in I}k_\alpha$. Sejam $V$ um espaço vetorial sobre $K$,
+$(a_i)_{1\leqslant i\leqslant n}$
+\oldpage[0\textsubscript{IV-1}]{172}
+uma família finita de vetores de $V$~; se a
+família $(a_i)$ é livre sobre $k$, existe um índice $\gamma$ tal que ela
+seja também livre sobre $k_\gamma$.
+\end{lemma}
+
+\begin{proof}
+Seja $r$ o posto da família $(a_i)_{1\leqslant i\leqslant n}$ \emph{sobre} $K$, e
+raciocinemos por indução sobre $n-r$~; a proposição é evidente para $n=r$,
+pois então a família $(a_i)_{1\leqslant i\leqslant r}$ é livre sobre $K$, logo
+sobre todo subcorpo de $K$. Suponhamos, por exemplo, que
+$(a_i)_{1\leqslant i\leqslant r}$ seja livre sobre $K$, e escrevamos
+$a_{r+1}=\sum_{i=1}^r\lambda_i a_i$ com $\lambda_i\in K$~; sendo a família
+$(a_i)_{1\leqslant i\leqslant r+1}$ livre sobre $k$, os $\lambda_i$ não
+podem todos pertencer a $k$~; suponhamos, por exemplo, que
+$\lambda_{i_0}\notin k$. Então existe um índice $\beta$ tal que
+$\lambda_{i_0}\notin k_\beta$~; conclui-se daí que a família $(a_i)_{1\leqslant i\leqslant r+1}$ é \emph{livre sobre} $k_\beta$~; com efeito, como a
+família $(a_i)_{1\leqslant i\leqslant r}$ é livre sobre todo subcorpo de
+$K$, se a família $(a_i)_{1\leqslant i\leqslant r+1}$ não fosse livre sobre
+$k_\beta$, $a_{r+1}$ seria igual a uma combinação linear dos $a_i$ com
+coeficientes em $k_\beta$ e, como esses coeficientes são necessariamente
+os $\lambda_i$, chega-se a uma contradição. Basta agora
+aplicar a hipótese de indução substituindo $K$ por $k_\beta$ e a
+família $(k_\alpha)_{\alpha\in I}$ pela subfamília dos $k_\alpha$
+contidos em $k_\beta$.
+\end{proof}
+
+\begin{lemma}[21.8.2]
+\label{0.21.8.2-fr}
+Sejam $K$ um corpo, $p$ seu expoente característico, $k_0$ um subcorpo de
+$K$, $(k_\alpha)_{\alpha\in I}$ uma família filtrante decrescente de
+subcorpos de $K$ tal que $\bigcap_{\alpha\in I}k_\alpha(K^p)=k_0(K^p)$.
+Se $(x_i)_{1\leqslant i\leqslant n}$ é uma família finita de elementos de $K$
+que é $p$-livre sobre $k_0$, existe um índice $\alpha$ tal que $(x_i)$ seja
+$p$-livre sobre $k_\alpha$.
+\end{lemma}
+
+\begin{proof}
+Com efeito, dizer que a família $(x_i)$ é $p$-livre sobre um subcorpo $k$
+de $K$ significa que a família finita dos monômios
+$\prod_{i=0}^n x_i^{m(i)}$ com $0\leqslant m(i)<p$ é livre sobre $k(K^p)$~;
+basta, portanto, aplicar o lema (\EGALink{0.21.8.1}{21.8.1}) a essa família de monômios no
+espaço vetorial $V=K$, e aos subcorpos $k_\alpha(K^p)$ e $k_0(K^p)$
+de $K$.
+\end{proof}
+
+\begin{theorem}[21.8.3]
+\label{0.21.8.3-fr}
+Sejam $K$ um corpo de característica $p>0$, $k_0$ um subcorpo de $K$,
+$(k_\alpha)_{\alpha\in I}$ uma família filtrante decrescente de subcorpos
+de $K$ que contêm $k_0$. As condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\rm a)] $\bigcap_{\alpha\in I}k_\alpha(K^p)=k_0(K^p)$.
+  \item[\rm b)] Para toda extensão $L$ de $K$ tal que
+  $\Upsilon_{L/K/k_0}$ seja um $L$-espaço vetorial de posto finito
+  \textup{(}o que ocorre, em particular, se $L$ é uma extensão de tipo finito em
+  virtude de \textup{(\EGALink{0.21.7.2}{21.7.2}))}, existe $\alpha\in I$ tal que $k_\alpha$ seja
+  $k_0$-admissível para a extensão $L$ de $K$.
+  \item[\rm b$'$)] Para toda extensão $L=K(x)$ de $K$, com $x^p\in K$,
+  existe $\alpha\in I$ tal que $k_\alpha$ seja $k_0$-admissível para
+  a extensão $L$ de $K$.
+  \item[\rm c)] A aplicação canônica
+\begin{equation}
+\tag{21.8.3.1}
+\label{0.21.8.3.1-fr}
+\Omega^1_{K/k_0}\longrightarrow\varprojlim_{\alpha}\Omega^1_{K/k_\alpha}
+\end{equation}
+é injetiva.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+A aplicação canônica (\EGALink{0.21.8.3.1}{21.8.3.1}) é, naturalmente, obtida por passagem ao
+limite projetivo no sistema projetivo de homomorfismos
+$\Omega^1_{K/k_0}\to\Omega^1_{K/k_\alpha}$ (\EGALink{0.20.5.3.3}{20.5.3.3}). Vamos provar
+o teorema segundo o esquema lógico $c)\Rightarrow b)\Rightarrow b')
+\Rightarrow a)\Rightarrow c)$.
+
+Dizer que $k_\alpha$ é $k_0$-admissível para a extensão $L$ de $K$ significa
+que o homomorfismo
+\oldpage[0\textsubscript{IV-1}]{173}
+canônico $\Upsilon_{L/K/k_0}\to\Upsilon_{L/K/k_\alpha}$ é injetivo~; ora,
+se $N_\alpha$ é o núcleo desse homomorfismo, os $N_\alpha$ formam um
+sistema filtrante decrescente de subespaços vetoriais de
+$\Upsilon_{L/K/k_0}$ e, como $\Upsilon_{L/K/k_0}$ é, por hipótese, de posto
+\emph{finito}, equivale a dizer que um dos $N_\alpha$ é $0$ ou que sua
+\emph{interseção} é $0$. Mas essa interseção não é outra senão o núcleo do
+homomorfismo limite projetivo
+$\Upsilon_{L/K/k_0}\to\varprojlim_\alpha\Upsilon_{L/K/k_\alpha}$. Ora, tem-se
+o diagrama comutativo
+\[
+\xymatrix{
+\Upsilon_{L/K/k_0}\ar[r]\ar[d]&\varprojlim\Upsilon_{L/K/k_\alpha}\ar[d]\\
+\Omega^1_{K/k_0}\otimes_KL\ar[r]&
+\varprojlim\Omega^1_{K/k_\alpha}\otimes_KL
+}
+\]
+no qual a seta vertical da esquerda é injetiva por definição. Para provar
+que $c)$ implica $b)$, basta, portanto, mostrar que $c)$ implica que a aplicação canônica
+\begin{equation}
+\tag{21.8.3.2}
+\label{0.21.8.3.2-fr}
+\Omega^1_{K/k_0}\otimes_KV\longrightarrow
+\varprojlim(\Omega^1_{K/k_\alpha}\otimes_KV)
+\end{equation}
+é injetiva para todo \emph{espaço vetorial} $V$ sobre $K$ (e, em particular, para
+$V=L$). Ora, isso é evidente se $V=K^n$, pois então
+$W\otimes_KV=W^n$ para todo espaço vetorial sobre $K$, e os produtos
+e limites projetivos comutam. Por outro lado, para todo elemento $z$ do
+primeiro membro de (\EGALink{0.21.8.3.2}{21.8.3.2}), existe um subespaço $V'$ de $V$ de posto
+finito tal que $z\in\Omega^1_{K/k_0}\otimes_KV'$ (identificado canonicamente a um
+subespaço de $\Omega^1_{K/k_0}\otimes_KV$)~; se $z\ne0$, sua imagem em
+$\varprojlim_\alpha(\Omega^1_{K/k_\alpha}\otimes_KV')$ não é, portanto, nula~;
+como o funtor $\varprojlim$ é exato à esquerda, a imagem de $z$ no
+segundo membro de (\EGALink{0.21.8.3.2}{21.8.3.2}) é, portanto, também $\ne0$, o que conclui a demonstração
+de que $c)$ implica $b)$.
+
+É trivial que $b)$ implica $b')$~; mostremos que $b')$ implica $a)$.
+Com as notações de $b')$, pode-se supor que $L\ne K$. Resulta então
+de (\EGALink{0.21.4.7}{21.4.7}) que se tem $\operatorname{rg}\Upsilon_{L/K/k_0}\leqslant\operatorname{rg}\Upsilon_{L/K}\leqslant1$. Se
+$\Upsilon_{L/K/k_0}=0$, nada há a demonstrar em virtude de
+(\EGALink{0.21.6.1.1}{21.6.1.1}). Caso contrário, $\Upsilon_{L/K/k_0}$ se identifica canonicamente a
+$\Upsilon_{L/K}$ e, se se põe $a=x^p$, $\Upsilon_{L/K}$ tem uma base
+formada pelo único elemento $d_Ka\otimes1$ (\EGALink{0.21.4.7}{21.4.7})~;
+$\Upsilon_{L/K/k_0}$ tem, portanto, uma base formada pelo único elemento
+$d_{K/k_0}(a)\otimes1$, e dizer que um subcorpo $k_\alpha$ é
+$k_0$-admissível para a extensão $L$ de $K$ significa que se tem
+$d_{K/k_\alpha}(a)\ne0$, ou ainda (\EGALink{0.21.4.5}{21.4.5}) que
+$a\notin k_\alpha(K^p)$. Ora, para todo $a\notin k_0(K^p)$, tem-se
+$d_{K/k_0}(a)\ne0$ e $K(a^{1/p})\ne K$, logo pode-se aplicar $b')$, que
+prova a existência de um $\alpha$ tal que $a\notin k_\alpha(K^p)$~;
+em outras palavras, $b')$ implica $a)$.
+
+Resta mostrar que $a)$ implica $c)$. Seja $(x_\mu)_{\mu\in M}$ uma
+$p$-base de $K$ sobre $k_0$~; então os $d_{K/k_0}(x_\mu)$ formam uma base do
+$K$-espaço vetorial $\Omega^1_{K/k_0}$ (\EGALink{0.21.4.5}{21.4.5}), e a condição $c)$
+significa que, para toda parte finita $J$ do conjunto de índices $M$,
+existe um $\alpha\in I$ tal que os $d_{K/k_\alpha}(x_\mu)$ para $\mu\in J$
+sejam linearmente independentes em $\Omega^1_{K/k_\alpha}$~; mas isso
+significa também (\EGALink{0.21.4.5}{21.4.5}) que os $x_\mu$ para $\mu\in J$ formam uma família
+$p$-livre \emph{sobre} $k_\alpha$, e a existência de um $\alpha$ com essa propriedade
+decorre de (\EGALink{0.21.8.2}{21.8.2}) e da hipótese $a)$.
+\end{proof}
+\oldpage[0\textsubscript{IV-1}]{174}
+
+\begin{corollary}[21.8.4]
+\label{0.21.8.4-fr}
+Sejam $K$ um corpo de característica $p>0$, $k_0$ um subcorpo de $K$,
+$(k_\alpha)_{\alpha\in I}$ uma família filtrante decrescente de subcorpos
+de $K$, que contêm $k_0$, tal que
+\[
+  \bigcap_{\alpha\in I}k_\alpha(K^p)=k_0(K^p).
+\]
+Sejam $L$ uma extensão de $K$ tal que $\Upsilon_{L/K/k_0}$ seja um
+$L$-espaço vetorial de posto finito~; então, para todo corpo $K'$ tal que
+$K\subset K'\subset L$, existe $\alpha\in I$ tal que $k_\alpha$ seja
+$k_0$-admissível para a extensão $L$ de $K'$.
+\end{corollary}
+
+\begin{proof}
+Basta aplicar (\EGALink{0.21.8.3}{21.8.3}) e (\EGALink{0.21.6.6}{21.6.6}).
+\end{proof}
+
+\begin{corollary}[21.8.5]
+\label{0.21.8.5-fr}
+Sejam $K$ um corpo de característica $p>0$, $k_0$ um subcorpo de $K$,
+$(k_\alpha)_{\alpha\in I}$ uma família filtrante decrescente de subcorpos
+de $K$ que contêm $k_0$, tal que
+\[
+  \bigcap_{\alpha\in I}k_\alpha(K^p)=k_0(K^p).
+\]
+Então, para toda extensão $L$ de $K$ tal que $\Upsilon_{L/K/k_0}$ seja
+um $L$-espaço vetorial de posto finito, tem-se $\bigcap_{\alpha\in I}k_\alpha(L^p)=k_0(L^p)$.
+\end{corollary}
+
+\begin{proof}
+Suponhamos, com efeito, que $M$ seja uma extensão de $L$ tal que
+$\Upsilon_{M/L/k_0}$ seja um $M$-espaço vetorial de posto finito. A sequência
+exata (\EGALink{0.21.6.1.1}{21.6.1.1})
+\[
+  0\longrightarrow \Upsilon_{L/K/k_0}\otimes_L M
+  \longrightarrow \Upsilon_{M/K/k_0}
+  \longrightarrow \Upsilon_{M/L/k_0}
+\]
+e a hipótese mostram então que $\Upsilon_{M/K/k_0}$ é também um
+$M$-espaço vetorial de posto finito. Existe, portanto, um índice $\alpha$ tal que
+$k_\alpha$ seja $k_0$-admissível para a extensão $M$ de $K$ (\EGALink{0.21.8.3}{21.8.3}), logo
+também para a extensão $M$ de $L$ (\EGALink{0.21.6.6}{21.6.6})~; como isso ocorre para toda
+extensão $M$ de $L$ tal que $\Upsilon_{M/L/k_0}$ seja de posto finito, o
+corolário resulta da equivalência de $a)$ e $b)$ em (\EGALink{0.21.8.3}{21.8.3}).
+\end{proof}
+
+\begin{corollary}[21.8.6]
+\label{0.21.8.6-fr}
+Sejam $K$ um corpo, $p$ seu expoente característico, $k_0$ um subcorpo de
+$K$. Se $L$ é uma extensão de $K$ tal que $\Upsilon_{L/K/k_0}$ seja um
+$L$-espaço vetorial de posto finito, existe um subcorpo $k$ de $K$,
+que contém $k_0(K^p)$, tal que $[K:k]$ seja finito, e que seja
+$k_0$-admissível para a extensão $L$ de $K$.
+\end{corollary}
+
+\begin{proof}
+Basta, com efeito, em virtude de (\EGALink{0.21.8.3}{21.8.3}), construir uma família filtrante
+decrescente $(k_\alpha)_{\alpha\in I}$ de subcorpos de $K$, que contêm
+$K^p$ e $k_0$, para os quais $[K:k_\alpha]<+\infty$ e
+$\bigcap_\alpha k_\alpha=k_0(K^p)$. Para isso, considera-se uma $p$-base
+$(x_\lambda)_{\lambda\in J}$ de $K$ sobre $k_0$ e, para toda parte finita
+$H$ de $J$, considera-se o subcorpo $k_H$ de $K$ gerado por $k_0(K^p)$
+e pelos $x_\lambda$ de índice $\lambda\in J\setmin H$~; resulta dessa definição
+que $(x_\lambda)_{\lambda\in H}$ é uma $p$-base de $K$ sobre $k_H$, e
+conclui-se daí imediatamente que os $k_H$ verificam as condições desejadas.
+\end{proof}
+
+\begin{remarks}[21.8.7]
+\label{0.21.8.7-fr}
+\begin{enumerate}
+  \item[(i)] Já se viu (\EGALink{0.21.7.2}{21.7.2}) que, se $L$ é uma extensão
+  \emph{de tipo finito} de $K$, $\Upsilon_{L/K/k_0}$ é de posto finito para todo
+  subcorpo $k_0$ de $K$. O mesmo ocorre se $L$ é uma extensão
+  \emph{separável} de $K$, pois, em virtude de (\EGALink{0.20.6.19}{20.6.19}), tem-se
+  $\Upsilon_{L/K/k_0}=0$. Enfim, se $L$ é uma \emph{extensão de tipo finito
+  de uma extensão separável $L_0$ de $K$}, o mesmo raciocínio que em
+  (\EGALink{0.21.8.5}{21.8.5}) mostra que $\Upsilon_{L/K/k_0}$ é ainda de posto finito (e, de fato,
+  é isomorfo a um subespaço de $\Upsilon_{L/L_0/k}$).
+
+  \oldpage[0\textsubscript{IV-1}]{175}
+  \item[(ii)] No enunciado de (\EGALink{0.21.8.5}{21.8.5}) e, por conseguinte, também no de
+  (\EGALink{0.21.8.3}{21.8.3}, $b)$), não se pode omitir a hipótese de que $\Upsilon_{L/K/k_0}$ é
+  de posto finito sobre $L$. Tomemos para $k_0$ o corpo primo $\mathbf F_p$,
+  para $K$ um corpo tal que $[K:K^p]$ seja infinito enumerável (por exemplo, o
+  corpo de frações racionais $\mathbf F_p(X_1,\ldots,X_n,\ldots)$ em uma
+  infinidade de indeterminadas)~; o procedimento de construção de (\EGALink{0.21.8.6}{21.8.6}) mostra
+  imediatamente que existe uma sequência infinita estritamente decrescente $(K_n)$ de
+  subcorpos de $K$ tal que $K_0=K$ e $\bigcap_nK_n=K^p$. Vamos
+  construir uma sequência crescente de extensões finitas $M_n$ de $K$, tal que,
+  se $M$ é a união dos $M_n$, a extensão $L=M^{1/p}$ de $K$ constitua
+  um contraexemplo a (\EGALink{0.21.8.5}{21.8.5}). Para isso, seja $x$ um elemento de $K\setmin K^p$, ponhamos
+  $M_0=K^p$, e $M_n=K^p(a_1x,a_2x,\ldots,a_nx)$ para $n\geqslant1$, onde os
+  $a_n$ são construídos por indução de modo que $a_n\in K_n$ e
+  $a_{n+1}\notin M_n(x)$ para todo $n$~: isso é possível, pois $M_n(x)$ é
+  de grau finito sobre $K^p$, ao passo que o mesmo não ocorre com $K_n$. Conclui-se daí
+  imediatamente que $x\notin M=L^p$, mas, como
+  $x=(a_nx)a_n^{-1}$, tem-se $x\in K_n(M)=K_n(L^p)$ para todo $n$.
+\end{enumerate}
+\end{remarks}
+
+\begin{proposition}[21.8.8]
+\label{0.21.8.8-fr}
+Seja $k$ um corpo de característica $p>0$, e sejam
+$A=k[[T_1,\ldots,T_r]]$ o anel das séries formais em $r$ indeterminadas sobre
+$k$, $K=k((T_1,\ldots,T_r))$ seu corpo de frações. Então existe uma
+família filtrante decrescente $(A_\alpha)$ de subanéis noetherianos de $A$
+tal que $A$ seja um $A_\alpha$-módulo livre de tipo finito para todo $\alpha$
+e que, se $K_\alpha$ é o corpo de frações de $A_\alpha$, se tenha
+$\bigcap_\alpha K_\alpha=K^p$.
+\end{proposition}
+
+\begin{proof}
+Pode-se escrever $K^p=k^p((T_1^p,\ldots,T_r^p))$~; viu-se na demonstração
+de (\EGALink{0.21.8.6}{21.8.6}) que existe uma família decrescente $(k_\alpha)$ de subcorpos
+de $k$ tal que $[k:k_\alpha]$ seja \emph{finito} para todo $\alpha$ e
+$\bigcap_\alpha k_\alpha=k^p$~; é claro que, se se põe
+$A_\alpha=k_\alpha[[T_1^p,\ldots,T_r^p]]$, $A$ é um $A_\alpha$-módulo
+\emph{livre de tipo finito}~; tudo se reduz, portanto, a provar a relação
+\begin{equation}
+\tag{21.8.8.1}
+\label{0.21.8.8.1-fr}
+  \bigcap_\alpha k_\alpha((T_1^p,\ldots,T_r^p))
+  =k^p((T_1^p,\ldots,T_r^p)).
+\end{equation}
+
+Como $\bigcap_\alpha k_\alpha=k^p$, isso resultará dos dois lemas seguintes~:
+\end{proof}
+
+\begin{lemma}[21.8.8.2]
+\label{0.21.8.8.2-fr}
+Se $k'$ é uma extensão de um corpo $k$, tem-se
+\[
+  k'[[T_1,\ldots,T_r]]\cap k((T_1,\ldots,T_r))=k[[T_1,\ldots,T_r]].
+\]
+\end{lemma}
+
+\begin{proof}
+Com efeito, ponhamos $C=k[[T_1,\ldots,T_r]]$, $D=k'[[T_1,\ldots,T_r]]$~; como
+$k((T_1,\ldots,T_r))$ é o corpo de frações de $C$, bastará
+provar que $D$ é um $C$-módulo \emph{fielmente plano} (Bourbaki,
+\emph{Alg. comm.}, cap.~I, \S~3, n\textsuperscript{o}~5, prop.~10). Ora, $C$
+e $D$ são anéis locais noetherianos e, se $\mathfrak m$ é o ideal
+maximal de $C$, tem-se
+$D/\mathfrak m^jD=(C/\mathfrak m^j)\otimes_k k'$, logo
+$D/\mathfrak m^jD$ é um $(C/\mathfrak m^j)$-módulo plano~; basta, portanto,
+aplicar ($\mathbf 0_{\mathrm{III}}$, \EGALink{0.10.2.1}{10.2.1}) e
+($\mathbf 0_{\mathrm I}$, \EGALink{0.6.6.2}{6.6.2}).
+\end{proof}
+
+\begin{lemma}[21.8.8.3]
+\label{0.21.8.8.3-fr}
+Sejam $k$ um corpo, $(k_\alpha)$ uma família filtrante decrescente de
+subcorpos de $k$, e ponhamos $k_0=\bigcap_\alpha k_\alpha$. Supõe-se que
+exista uma potência $q$ do expoente característico de $k$ tal que
+$k^q\subset k_0$. Então se tem
+\begin{equation}
+\tag{21.8.8.4}
+\label{0.21.8.8.4-fr}
+  \bigcap_\alpha k_\alpha((T_1,\ldots,T_r))=k_0((T_1,\ldots,T_r)).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Basta provar que um elemento $f\ne0$ do primeiro membro de (\EGALink{0.21.8.8.4}{21.8.8.4})
+pertence ao segundo membro. Sejam $\gamma$ um índice,
+$g\in k_\gamma[[T_1,\ldots,T_r]]$ tal
+\oldpage[0\textsubscript{IV-1}]{176}
+que
+$gf\in k_\gamma[[T_1,\ldots,T_r]]$~; substituindo, se necessário, $g$ por $g^q$,
+pode-se supor que $g\in k_0[[T_1,\ldots,T_r]]$. Então, para todo
+$\alpha\geqslant\gamma$, tem-se
+\[
+  gf\in k_\gamma[[T_1,\ldots,T_r]]\cap k_\alpha((T_1,\ldots,T_r))
+  =k_\alpha[[T_1,\ldots,T_r]]
+\]
+em virtude do lema (\EGALink{0.21.8.8.2}{21.8.8.2}). Mas é claro que a interseção dos
+anéis $k_\alpha[[T_1,\ldots,T_r]]$ não é outra senão
+$k_0[[T_1,\ldots,T_r]]$, e tem-se, portanto, de fato,
+$f\in k_0((T_1,\ldots,T_r))$.
+\end{proof}
+
+\subsection{Módulos de diferenciais completados nos anéis de séries formais}
+\label{subsection:0.21.9-fr}
+
+Neste número, os corpos não são mais necessariamente supostos de
+característica $>0$.
+
+\begin{lemma}[21.9.1]
+\label{0.21.9.1-fr}
+Sejam $k$ um corpo, $A$ um anel local noetheriano completo que é uma
+$k$-álgebra, $K$ o corpo residual de $A$. Se $K$ é uma extensão de tipo
+finito de $k$, o $A$-módulo $\widehat\Omega^1_{A/k}$ é de tipo finito.
+\end{lemma}
+
+\begin{proof}
+Em virtude de (\EGALink{0.20.7.15}{20.7.15}), basta provar que $\Omega^1_{K/k}$ é um
+$K$-espaço vetorial de posto finito. Ora, por hipótese, $K$ é o corpo de
+frações de uma $k$-álgebra de tipo finito $B$~; como $\Omega^1_{B/k}$ é um
+$B$-módulo de tipo finito em virtude de (\EGALink{0.20.4.7}{20.4.7}), a conclusão resulta de
+(\EGALink{0.20.5.9}{20.5.9}).
+\end{proof}
+
+\begin{proposition}[21.9.2]
+\label{0.21.9.2-fr}
+Sejam $k_0$ um corpo, $A$ um anel local noetheriano completo que é uma
+$k_0$-álgebra formalmente suave, $\mathfrak m$ seu ideal maximal,
+$K=A/\mathfrak m$ seu corpo residual (de modo que, como anel, $A$ é
+isomorfo a um anel de séries formais $K[[T_1,\ldots,T_r]]$ (\EGALink{0.19.6.5}{19.6.5})).
+Se $K$ é uma extensão de tipo finito de $k_0$, então
+$\widehat\Omega^1_{A/k_0}$ é um $A$-módulo livre de posto igual a
+$\dim(A)+\deg.\operatorname{tr}_{k_0}K$. Além disso, para todo subcorpo $k$
+de $k_0$ tal que $\Omega^1_{k_0/k}$ seja de posto finito,
+$\widehat\Omega^1_{A/k}$ é um $A$-módulo livre de posto igual a
+$\dim(A)+\deg.\operatorname{tr}_{k_0}K+\operatorname{rg}_{k_0}(\Omega^1_{k_0/k})$.
+\end{proposition}
+
+\begin{proof}
+É claro que, se $P$ é o subcorpo primo de $k_0$, $K$ é uma
+$P$-álgebra formalmente suave (\EGALink{0.19.6.1}{19.6.1}). Notemos, por outro lado, que se tem
+$\Upsilon^K_{A/k_0/P}=0$~: com efeito, isso equivale a ver que o homomorfismo
+\[
+  u_{A/k_0/P}\otimes1_K:
+  \Omega^1_{k_0/P}\otimes_{k_0}K
+  \longrightarrow \Omega^1_{A/P}\otimes_A K
+\]
+é injetivo (\EGALink{0.20.6.14.5}{20.6.14.5}), denotando $u$ o homomorfismo estrutural
+$k_0\to A$. Mas, como $A$ é uma $k_0$-álgebra formalmente suave por
+hipótese, resulta de (\EGALink{0.20.7.2}{20.7.2}) que $u_{A/k_0/P}$ é formalmente
+invertível à esquerda, logo (\EGALink{0.19.1.7}{19.1.7}) $u_{A/k_0/P}\otimes1_K$ é invertível à
+esquerda e \emph{a fortiori} injetivo, o que prova nossa afirmação.
+Aplicando a sequência exata (\EGALink{0.20.6.22.1}{20.6.22.1}), na qual $\Lambda,A,B,C$ são substituídos por
+$P,k_0,A,K$, obtém-se a sequência exata
+\[
+  0\longrightarrow \Upsilon_{K/k_0}
+  \longrightarrow \mathfrak m/\mathfrak m^2
+  \longrightarrow \Omega^1_{A/k_0}\otimes_A K
+  \longrightarrow \Omega^1_{K/k_0}\longrightarrow0
+\]
+de modo que se tem
+\[
+\begin{split}
+  \operatorname{rg}_K(\Omega^1_{A/k_0}\otimes_AK)
+  &={\operatorname{rg}}_K(\mathfrak m/\mathfrak m^2)
+    +\bigl(\operatorname{rg}_K(\Omega^1_{K/k_0})
+    \setmin\operatorname{rg}_K(\Upsilon_{K/k_0})\bigr)\\
+  &={\operatorname{rg}}_K(\mathfrak m/\mathfrak m^2)
+    +\deg.\operatorname{tr}_{k_0}K
+\end{split}
+\]
+em virtude de (\EGALink{0.21.7.1}{21.7.1}). Por outro lado, $\Omega^1_{A/k_0}$ é um
+$A$-módulo formalmente projetivo (\EGALink{0.20.4.9}{20.4.9}) e, como sua topologia é a
+topologia $\mathfrak m$-pré-ádica (\EGALink{0.20.4.5}{20.4.5}),
+$\Omega^1_{A/k_0}/\mathfrak m^{j+1}\Omega^1_{A/k_0}$ é um
+$(A/\mathfrak m^{j+1})$-módulo projetivo para todo $j$ (\EGALink{0.19.2.4}{19.2.4}), logo livre
+($\mathbf 0_{\mathrm{III}}$, \EGALink{0.10.1.2}{10.1.2}) e de posto
+\oldpage[0\textsubscript{IV-1}]{177}
+$n=\operatorname{rg}_K(\Omega^1_{A/k_0}\otimes_AK)$. Em virtude de (\EGALink{0.21.9.1}{21.9.1}),
+$\widehat\Omega^1_{A/k_0}$ é um $A$-módulo de tipo finito e, além disso, esse
+$A$-módulo é plano em virtude de ($\mathbf 0_{\mathrm{III}}$, \EGALink{0.10.2.1}{10.2.1})~; ele é,
+portanto, livre ($\mathbf 0_{\mathrm{III}}$, \EGALink{0.10.1.3}{10.1.3}) de posto $n$, donde a primeira
+afirmação.
+
+Como, por hipótese, $\Omega^1_{k_0/k}$ é de posto finito sobre $k_0$, o produto
+tensorial completado
+$\widehat\Omega^1_{k_0/k}\widehat\otimes_{k_0}A$ se identifica a
+$\Omega^1_{k_0/k}\otimes_{k_0}A$~; como $A$ é uma $k_0$-álgebra
+formalmente suave, resulta de (\EGALink{0.20.7.18}{20.7.18}) que o homomorfismo
+\[
+  \widehat u_{A/k_0/k}:
+  \Omega^1_{k_0/k}\otimes_{k_0}A
+  \longrightarrow\widehat\Omega^1_{A/k}
+\]
+admite um inverso à esquerda que é um $A$-homomorfismo contínuo, o que
+implica, em particular, que sua imagem é \emph{fechada} em
+$\widehat\Omega^1_{A/k}$~; a sequência exata
+\[
+  0\longrightarrow \Omega^1_{k_0/k}\otimes_{k_0}A
+  \xrightarrow{\widehat u_{A/k_0/k}}\widehat\Omega^1_{A/k}
+  \longrightarrow\widehat\Omega^1_{A/k_0}\longrightarrow0
+\]
+é, portanto, \emph{exata e cindida} em virtude de (\EGALink{0.20.7.17}{20.7.17}) e do que precede~; o
+que conclui a prova da proposição.
+\end{proof}
+
+\begin{corollary}[21.9.3]
+\label{0.21.9.3-fr}
+Sejam $k$ um corpo, $A$ o anel de séries formais
+$k[[T_1,\ldots,T_r]]$, munido de sua estrutura usual de $k$-álgebra. Então
+$\widehat\Omega^1_{A/k}$ é um $A$-módulo livre de posto $r=\dim(A)$.
+\end{corollary}
+
+\begin{proof}
+Basta notar que $A$ é uma $k$-álgebra formalmente suave (\EGALink{0.19.3.4}{19.3.4}),
+e aplicar (\EGALink{0.21.9.2}{21.9.2}) com $k_0=k=K$.
+\end{proof}
+
+\begin{lemma}[21.9.4]
+\label{0.21.9.4-fr}
+Sejam $k$ um corpo de característica $p>0$, $A$ uma $k$-álgebra que é um
+anel local noetheriano completo, $B$ uma sub-$k$-álgebra de $A$ isomorfa a
+uma $k$-álgebra topológica da forma $k[[T_1,\ldots,T_r]]$ e tal que
+$A$ seja uma $B$-álgebra de tipo finito. Se $B_1$ é a subálgebra
+$k[[T_1^p,\ldots,T_r^p]]$ de $B$, $\widehat\Omega^1_{A/k}$ se identifica
+canonicamente a $\Omega^1_{A/B_1}$.
+\end{lemma}
+
+\begin{proof}
+Toda derivação contínua de $B_1$ em um $A$-módulo topológico $P$, que
+é restrição de uma $k$-derivação contínua de $A$ em $P$, é \emph{nula},
+pois ela o é no subanel $k[T_1^p,\ldots,T_r^p]$ dos polinômios, e
+este último é denso em $B_1$. A sequência exata (\EGALink{0.20.3.7.1}{20.3.7.1}) mostra, portanto, que
+o homomorfismo canônico
+\[
+  \operatorname{D\acute{e}r.\,cont}_{B_1}(A,P)
+  \longrightarrow \operatorname{D\acute{e}r.\,cont}_k(A,P)
+\]
+é bijetivo~; a conclusão resulta de (\EGALink{0.20.7.14.4}{20.7.14.4}), levando em conta que
+$\Omega^1_{A/B_1}$ é um $A$-módulo de tipo finito (\EGALink{0.20.4.7}{20.4.7}), logo separado e
+completo, pois $A$ é um anel local noetheriano completo.
+\end{proof}
+
+\begin{proposition}[21.9.5]
+\label{0.21.9.5-fr}
+Sejam $A$ um anel local noetheriano completo íntegro, $A_0$ um subanel
+de $A$ isomorfo a um anel de séries formais $k[[T_1,\ldots,T_r]]$ sobre
+um corpo $k$, tal que $A$ seja uma $A_0$-álgebra \textup{finita} e que o corpo de
+frações $E$ de $A$ seja uma extensão \textup{separável} do corpo de frações
+$L_0$ de $A_0$. Então se tem
+\begin{equation}
+\tag{21.9.5.1}
+\label{0.21.9.5.1-fr}
+  \operatorname{rg}_A\widehat\Omega^1_{A/k}
+  =\operatorname{rg}_E(\widehat\Omega^1_{A/k}\otimes_AE)=\dim(A).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Notemos que, se $\mathfrak m_0$ é o ideal maximal de $A_0$, a topologia de
+$A$ é a topologia $\mathfrak m_0$-ádica, pois $A$ é uma
+$A_0$-álgebra finita (Bourbaki, \emph{Alg. comm.}, cap.~IV, \S~2,
+n\textsuperscript{o}~5, cor.~3 da prop.~9), e induz em $A_0$ a topologia
+$\mathfrak m_0$-ádica (Bourbaki, \emph{Alg. comm.}, cap.~III, \S~3,
+n\textsuperscript{o}~4, teorema~3). Sabe-se (\EGALink{0.21.9.1}{21.9.1}) que
+$\widehat\Omega^1_{A/k}$ é um $A$-módulo de tipo finito e,
+\oldpage[0\textsubscript{IV-1}]{178}
+em virtude de (\EGALink{0.21.9.3}{21.9.3}), $\widehat\Omega^1_{A_0/k}$ é um $A_0$-módulo \emph{livre} de
+posto $r=\dim(A_0)=\dim(A)$ (\EGALink{0.16.1.5}{16.1.5})~; o produto tensorial
+$\widehat\Omega^1_{A_0/k}\otimes_{A_0}A$ é, portanto, um $A$-módulo livre de posto
+$r$ idêntico a seu completamento separado~; enfim, $\Omega^1_{A/A_0}$ é
+um $A$-módulo de tipo finito (\EGALink{0.20.4.7}{20.4.7}), logo idêntico a seu completamento separado
+($\mathbf 0_{\mathrm I}$, \EGALink{0.7.3.6}{7.3.6}). Isso posto, na sequência de homomorfismos
+\begin{equation}
+\tag{21.9.5.2}
+\label{0.21.9.5.2-fr}
+  \widehat\Omega^1_{A_0/k}\otimes_{A_0}A
+  \xrightarrow{u}\widehat\Omega^1_{A/k}
+  \xrightarrow{v}\Omega^1_{A/A_0}\longrightarrow0
+\end{equation}
+sabe-se que $v$ é \emph{sobrejetivo} e que $\operatorname{Im}(u)$ é \emph{denso} em
+$\operatorname{Ker}(v)$ (\EGALink{0.20.7.17}{20.7.17})~; mas todo sub-$A_0$-módulo de
+$\widehat\Omega^1_{A/k}$ é fechado para a topologia $\mathfrak m_0$-ádica
+($\mathbf 0_{\mathrm I}$, \EGALink{0.7.3.5}{7.3.5}), logo a sequência (\EGALink{0.21.9.5.2}{21.9.5.2}) é \emph{exata}. Notemos,
+por outro lado, que, como $A$ é integral sobre $A_0$, $A_0$ integralmente fechado
+e $E$ separável sobre $L_0$, $\Omega^1_{A/A_0}$ é um $A$-\emph{módulo de
+torção} (\EGALink{0.20.4.13}{20.4.13}, (iv))~; tensorizando a sequência exata (\EGALink{0.21.9.5.2}{21.9.5.2}) por $E$,
+obtém-se uma sequência exata
+\[
+  \widehat\Omega^1_{A_0/k}\otimes_{A_0}E
+  \longrightarrow \widehat\Omega^1_{A/k}\otimes_AE\longrightarrow0
+\]
+donde $\operatorname{rg}_E(\widehat\Omega^1_{A/k}\otimes_AE)\leqslant r$.
+Resta, portanto, mostrar que existem, em $\widehat\Omega^1_{A/k}\otimes_AE$,
+$r$ elementos linearmente independentes sobre $E$. Ora, sejam
+$D_i=\partial/\partial T_i$ as derivações canônicas de $A_0$ em si mesmo
+$(1\leqslant i\leqslant r)$~; elas se prolongam de maneira única a
+derivações (ainda denotadas por $D_i$) de $E$ em si mesmo, pois $E$ é
+extensão separável finita de $L_0$~; por restrição a $A$, essas derivações
+dão derivações de $A$ em $E$, e é imediato que essas
+derivações tomam seus valores em um mesmo sub-$A$-módulo de \emph{tipo finito}
+de $E$~; como elas são contínuas em $A_0$ e a topologia de $A$ é
+a topologia $\mathfrak m_0$-ádica, formaram-se assim $r$ derivações
+\emph{contínuas} de $A$ em um $A$-módulo topológico, que são evidentemente
+linearmente independentes, pois $D_i(T_j)=\delta_{ij}$~; isso conclui
+a prova da proposição.
+\end{proof}
+
+A proposição seguinte é um análogo «~formal~» de (\EGALink{0.21.7.3}{21.7.3})~:
+
+\begin{proposition}[21.9.6]
+\label{0.21.9.6-fr}
+Sejam $k_0\subset k\subset K_0$ três corpos de característica $p>0$, tais
+que $[K_0:k]<+\infty$~; põe-se
+\[
+  L_0=K_0((T_1,\ldots,T_r)),\qquad
+  M_0=K_0((T_1^p,\ldots,T_r^p))
+\]
+\[
+  L=k((T_1,\ldots,T_r)),\qquad
+  M=k((T_1^p,\ldots,T_r^p)),\qquad
+  N=k((T_1^{p^2},\ldots,T_r^{p^2})).
+\]
+Seja $E$ uma extensão de tipo finito de $L_0$.
+\begin{enumerate}
+  \item[\textup{(i)}] Se $\Upsilon_{K_0/k_0}$ é de posto finito, tem-se
+  \begin{equation}
+  \tag{21.9.6.1}
+  \label{0.21.9.6.1-fr}
+    \operatorname{rg}_E\Omega^1_{E/M}
+    \setmin\operatorname{rg}_{K_0}\Omega^1_{K_0/k}
+    =(r+\deg.\operatorname{tr}_{L_0}E)
+      +d(E/K_0,k_0)+d(E/M_0,N/k_0)
+  \end{equation}
+  (notações de (\EGALink{0.21.6.1}{21.6.1})) e, em particular, tem-se
+  \begin{equation}
+  \tag{21.9.6.2}
+  \label{0.21.9.6.2-fr}
+    \operatorname{rg}_E\Omega^1_{E/M}
+    \setmin\operatorname{rg}_{K_0}\Omega^1_{K_0/k}
+    \geqslant r+\deg.\operatorname{tr}_{L_0}E+d(E/K_0,k_0).
+  \end{equation}
+  Além disso, se os dois membros de (\EGALink{0.21.9.6.2}{21.9.6.2}) são iguais, eles assim permanecem
+  quando se substitui $k$ por um corpo $k'$ tal que $k_0\subset k'\subset k$.
+
+  \item[\textup{(ii)}] Supõe-se, além disso, que $[k_0:k_0^p]<+\infty$. Seja
+  $(k_\alpha)$ uma família filtrante decrescente de subcorpos de $K_0$
+  que contêm $k_0$, tais que $[K_0:k_\alpha]<+\infty$ para todo $\alpha$ e
+  que
+  $\bigcap_\alpha k_\alpha(K_0^p)=k_0(K_0^p)$~; então existe um $\alpha$
+  tal que, para $k=k_\alpha$, os dois membros de (\EGALink{0.21.9.6.2}{21.9.6.2}) sejam iguais.
+\end{enumerate}
+\end{proposition}
+
+  \oldpage[0\textsubscript{IV-1}]{179}
+\begin{proof}
+\begin{enumerate}
+  \item[(i)] Sabe-se (\EGALink{0.21.1.5}{21.1.5}, (ii)) que
+  $\operatorname{rg}_E\Omega^1_{E/M}$ não muda quando se substitui $M$ por
+  $M(L_0^p)$~; como
+  $L_0^p=K_0^p((T_1^p,\ldots,T_r^p))$ e
+  $[k(K_0^p):k]<+\infty$, tem-se
+  \[
+    M(L_0^p)=k(K_0^p)((T_1^p,\ldots,T_r^p))~;
+  \]
+  da mesma maneira, $\Omega^1_{K_0/k}$ não muda quando nele se substitui $k$ por
+  $k(K_0^p)$, de modo que se pode \emph{supor que $K_0^p\subset k$}, o
+  que faremos em todo o restante. Introduziremos também os corpos
+  \[
+    k'_0=k_0(K_0^p),\qquad
+    N'=k'_0((T_1^{p^2},\ldots,T_r^{p^2}))
+  \]
+  de modo que se tem o diagrama de corpos
+  \[
+    \xymatrix{
+      & K_0\ar[rr] & & M_0\ar[r] & L_0\ar[r] & E\\
+      & k\ar[u]\ar[r] & N\ar[r] & M\ar[u]\ar[r] & L\ar[u]\\
+      k_0\ar[r] & k'_0\ar[u]\ar[r] & N'\ar[u]
+    }
+  \]
+
+  Propomo-nos avaliar a diferença $\delta$ do primeiro e do
+  segundo membro de (\EGALink{0.21.9.6.2}{21.9.6.2}).
+
+  Resulta de (\EGALink{0.21.7.3}{21.7.3}) que se tem
+  \[
+    \operatorname{rg}_E\Omega^1_{E/M}
+    \setmin\operatorname{rg}_{M_0}\Omega^1_{M/M_0}
+    =\deg.\operatorname{tr}_{M_0}E+d(E/M_0,M)
+  \]
+  e, como $L_0$ é uma extensão finita de $M_0$, tem-se
+  $\deg.\operatorname{tr}_{L_0}E=\deg.\operatorname{tr}_{M_0}E$. Por outro
+  lado, uma $p$-base de $K_0$ sobre $k=k(K_0^p)$ é também uma $p$-base de
+  $M_0$ sobre $M$, logo (\EGALink{0.21.4.5}{21.4.5}), tem-se
+  \[
+    \operatorname{rg}_{M_0}\Omega^1_{M_0/M}
+    =\operatorname{rg}_{K_0}\Omega^1_{K_0/k}
+  \]
+  de modo que se tem
+  \begin{equation}
+  \tag{21.9.6.3}
+  \label{0.21.9.6.3-fr}
+    \delta=d(E/M_0,M)\setmin d(E/K_0,k_0)\setmin r.
+  \end{equation}
+
+  Notemos agora o lema clássico~:
+
+  \begin{lemma}[21.9.6.4]
+  \label{0.21.9.6.4-fr}
+  Para todo corpo $k$, o corpo de séries formais
+  $K=k((T_1,\ldots,T_r))$ é uma extensão separável de $k$.
+  \end{lemma}
+
+  \begin{proof}
+  Recordemos brevemente a demonstração desse lema, para sermos completos.
+  Basta (Bourbaki, \emph{Alg.}, cap.~VIII, \S~7,
+  n\textsuperscript{o}~3, demonstração do teorema~1) provar que, para toda
+  extensão \emph{finita} $k'$ de $k$, $K\otimes_k k'$ não tem elemento nilpotente~;
+  mas, se se põe $A=k[[T_1,\ldots,T_r]]$ e $S=A\setmin\{0\}$,
+  $K\otimes_k k'$ é igual a $S^{-1}(A\otimes_k k')$, e
+  $A\otimes_k k'$ se identifica canonicamente ao anel íntegro
+  $A'=k'[[T_1,\ldots,T_r]]$ e $A$ a um subanel de $A'$, donde a
+  conclusão.
+  \end{proof}
+
+  Utilizando esse lema e (\EGALink{0.21.6.2}{21.6.2}, (ii)), tem-se $d(L_0/K_0,k_0)=0$, e a
+  fórmula (\EGALink{0.21.6.4.4}{21.6.4.4}) dá, portanto,
+  \[
+    d(E/K_0,k_0)=d(E/L_0,k_0).
+  \]
+
+  \oldpage[0\textsubscript{IV-1}]{180}
+  As fórmulas (\EGALink{0.21.6.4.4}{21.6.4.4}) e (\EGALink{0.21.6.4.2}{21.6.4.2}) dão, por outro lado,
+  \[
+    d(E/M_0,M)=d(E/L_0,M)+d(L_0/M_0,M),
+  \]
+  \[
+    d(L_0/M_0,M)=d(L_0/M_0,M/N)+d(L_0/M_0,N)
+  \]
+  donde
+  \[
+    \delta=d(E/L_0,M)+d(L_0/M_0,N)\setmin d(E/L_0,k_0)
+    +d(L_0/M_0,M/N)\setmin r.
+  \]
+
+  Vamos mostrar que se tem a relação
+  \begin{equation}
+  \tag{21.9.6.5}
+  \label{0.21.9.6.5-fr}
+    d(L_0/M_0,M/N)=r.
+  \end{equation}
+
+  Para isso, observemos que, por definição, tem-se
+  \[
+    d(L_0/M_0,M/N)
+    =\operatorname{rg}_{L_0}\Upsilon_{L_0/M/N}
+    \setmin\operatorname{rg}_{M_0}\Upsilon_{M_0/M/N}.
+  \]
+
+  Levando em conta as duas sequências exatas
+  \[
+  \begin{aligned}
+    0&\longrightarrow\Upsilon_{L_0/M/N}
+      \longrightarrow\Omega^1_{M/N}\otimes_ML_0
+      \longrightarrow\Omega^1_{L_0/N}
+      \longrightarrow\Omega^1_{L_0/M}\longrightarrow0\\
+    0&\longrightarrow\Upsilon_{M_0/M/N}
+      \longrightarrow\Omega^1_{M/N}\otimes_MM_0
+      \longrightarrow\Omega^1_{M_0/N}
+      \longrightarrow\Omega^1_{M_0/M}\longrightarrow0
+  \end{aligned}
+  \]
+  obtém-se
+  \[
+  \begin{split}
+    d(L_0/M_0,M/N)={}&\operatorname{rg}_{L_0}\Omega^1_{L_0/M}
+      \setmin\operatorname{rg}_{L_0}\Omega^1_{L_0/N}\\
+      &\setmin\operatorname{rg}_{M_0}\Omega^1_{M_0/M}
+      +\operatorname{rg}_{M_0}\Omega^1_{M_0/N}.
+  \end{split}
+  \]
+  Ora, tem-se $N(L_0^p)\supset M$, logo
+  $\Omega^1_{L_0/N}=\Omega^1_{L_0/M}$ (\EGALink{0.21.1.5}{21.1.5}, (ii)). Por outro lado, os
+  $T_i^p$ $(1\leqslant i\leqslant r)$ formam uma $p$-base de $M$ sobre $N$,
+  e uma $p$-base de $K_0$ sobre $k$ é também uma $p$-base de $M_0$ sobre $M$,
+  logo, como $M_0^p\subset N$,
+  \[
+    \operatorname{rg}_{M_0}\Omega^1_{M_0/N}
+    =r+\operatorname{rg}_{K_0}\Omega^1_{K_0/k}
+    =r+\operatorname{rg}_{M_0}\Omega^1_{M_0/M}
+  \]
+  em virtude de (\EGALink{0.21.4.5}{21.4.5}) e (\EGALink{0.21.1.10}{21.1.10}), o que prova (\EGALink{0.21.9.6.5}{21.9.6.5}).
+
+  Tem-se ainda, por (\EGALink{0.21.6.4.2}{21.6.4.2}),
+  \[
+    d(E/L_0,M)-d(E/L_0,k_0)=d(E/L_0,M/k_0)
+  \]
+  e
+  \[
+    d(L_0/M_0,N)=d(L_0/M_0,N/k)+d(L_0/M_0,k).
+  \]
+
+  Mas, como $L_0$ é separável sobre $K_0$ (\EGALink{0.21.9.6.4}{21.9.6.4}), tem-se
+  $d(L_0/K_0,k)=0$ e, por conseguinte, também $d(L_0/M_0,k)=0$ ((\EGALink{0.21.6.2}{21.6.2}) e
+  (\EGALink{0.21.6.4}{21.6.4})). Obtém-se, portanto,
+  \[
+    \delta=d(E/L_0,M/k_0)+d(L_0/M_0,N/k).
+  \]
+
+  Apliquemos ainda duas vezes (\EGALink{0.21.6.4.2}{21.6.4.2}) ao primeiro termo do segundo membro
+dessa fórmula~; obtém-se
+  \[
+    d(E/L_0,M/k_0)=d(E/L_0,M/N)+d(E/L_0,N/k)+d(E/L_0,k/k_0).
+  \]
+
+  Como $M\subset N(L_0^p)$, tem-se $d(E/L_0,M/N)=0$ (\EGALink{0.21.6.2}{21.6.2}), logo (por
+  (\EGALink{0.21.6.4.4}{21.6.4.4}))
+  \[
+    \delta=d(E/L_0,k/k_0)+d(E/M_0,N/k).
+  \]
+
+  Mas $M_0$ e $L_0$ são extensões separáveis de $K_0$ (\EGALink{0.21.9.6.4}{21.9.6.4}),
+  logo
+  $d(L_0/K_0,k/k_0)=d(M_0/K_0,k/k_0)=0$
+  (\EGALink{0.21.6.2}{21.6.2}), e, aplicando ainda duas vezes (\EGALink{0.21.6.4.4}{21.6.4.4}),
+  \oldpage[0\textsubscript{IV-1}]{181}
+  tem-se
+  $d(E/L_0,k/k_0)=d(E/K_0,k/k_0)=d(E/M_0,k/k_0)$,
+  donde, por uma última aplicação de (\EGALink{0.21.6.4.2}{21.6.4.2}),
+  \[
+    \delta=d(E/M_0,N/k_0)\geqslant0
+  \]
+  o que prova (\EGALink{0.21.9.6.1}{21.9.6.1}). Além disso, quando $k$ é substituído por uma
+  subextensão $k'$ de $k_0$, $N$ é substituído por uma subextensão $N'$,
+  logo $d(E/M_0,N'/k_0)\leqslant d(E/M_0,N/k_0)$ (\EGALink{0.21.6.4.2}{21.6.4.2}), o que demonstra
+  a última afirmação de (i).
+
+  \item[(ii)] Para todo $\alpha$, ponhamos
+  $N_\alpha=k_\alpha((T_1^{p^2},\ldots,T_r^{p^2}))$. Em virtude de (\EGALink{0.21.9.6.1}{21.9.6.1})
+  e de (\EGALink{0.21.8.3}{21.8.3}), trata-se de mostrar (levando em conta que
+  $K_0^p\subset k_\alpha$ e que $E$ é uma extensão de tipo finito de
+  $M_0$) que se tem
+  \[
+    \bigcap_\alpha N_\alpha=k_0(M_0^p).
+  \]
+
+  Ora, tem-se
+  \begin{equation}
+  \tag{21.9.6.6}
+  \label{0.21.9.6.6-fr}
+    \bigcap_\alpha N_\alpha=N'
+    =(k_0(K_0^p))((T_1^{p^2},\ldots,T_r^{p^2}))
+  \end{equation}
+  em virtude de (\EGALink{0.21.8.8.3}{21.8.8.3}) e da relação
+  $\bigcap_\alpha k_\alpha=k_0(K_0^p)$ (\EGALink{0.21.8.6}{21.8.6}). Por outro lado, tem-se
+  $k_0(M_0^p)=k_0(K_0^p((T_1^{p^2},\ldots,T_r^{p^2})))$. Para concluir a
+  demonstração de (\EGALink{0.21.9.6}{21.9.6}, (ii)), resta, portanto, provar o
+
+  \begin{lemma}[21.9.6.7]
+  \label{0.21.9.6.7-fr}
+  Sejam $k_0$ um corpo de característica $p>0$ tal que
+  $[k_0:k_0^p]<+\infty$, $K_0$ uma extensão de $k_0$. Então se tem
+  \begin{equation}
+  \tag{21.9.6.8}
+  \label{0.21.9.6.8-fr}
+    (k_0(K_0^p))((T_1,\ldots,T_r))
+    =k_0\bigl(K_0^p((T_1,\ldots,T_r))\bigr).
+  \end{equation}
+  \end{lemma}
+
+  \begin{proof}
+  Como $k_0^p\subset K_0^p$, tem-se
+  $k_0^p(K_0^p((T_1,\ldots,T_r)))=K_0^p((T_1,\ldots,T_r))$.
+  Se $(c_i)_{1\leqslant i\leqslant n}$ é uma base de $k_0$ sobre $k_0^p$,
+  é imediato que $(c_i)$ é também um sistema de geradores de cada
+  um dos dois membros de (\EGALink{0.21.9.6.8}{21.9.6.8}) sobre $K_0^p((T_1,\ldots,T_r))$.
+  \end{proof}
+\end{enumerate}
+\end{proof}
+
+\begin{remark}[21.9.7]
+\label{0.21.9.7-fr}
+A afirmação de (\EGALink{0.21.9.6}{21.9.6}, (ii)) \emph{não se estende} ao caso em que
+$[k_0:k_0^p]$ é infinito. Tomemos, com efeito, para $k_0$ o corpo
+$\mathbf F_p(X_n)_{n\geqslant0}$ de frações racionais em uma infinidade
+de indeterminadas, de modo que os $X_n^p$ formam uma $p$-base de $k_0$ sobre
+$\mathbf F_p$ e, por conseguinte, $[k_0:k_0^p]=+\infty$. No enunciado de (\EGALink{0.21.9.6}{21.9.6}),
+tomemos $K_0=k_0$ (logo necessariamente $k=k_0$), $L_0=k_0((T))$, para $E$
+a extensão $L_0(y)$, onde $y$ é raiz do polinômio $Y^p-\sum_{n=0}^{\infty}X_nT^{np}$
+de $L_0[Y]$. Então a diferença $\delta$ dos dois membros de (\EGALink{0.21.9.6.2}{21.9.6.2}) é
+\emph{não nula}. Com efeito, $E$ é \emph{separável} sobre $k_0$, pois, caso contrário,
+$y^p$ seria elemento de $k_0(L_0^p)$, e vê-se imediatamente que isso não é
+possível (pelo fato de haver uma infinidade de $X_n$ algebricamente
+independentes)~; tem-se, portanto, $d(E/K_0,k_0)=0$, a fórmula (\EGALink{0.21.9.6.3}{21.9.6.3}) se reduz a
+$\delta=d(E/M_0,M_0)-1$, e é claro que
+$d(E/M_0,M_0)=\operatorname{rg}_E\Upsilon_{E/M_0}$. Tudo se reduz a verificar
+que esse posto é $2$. Ora, tem-se $E^p\subset M_0$, uma $p$-base de $E$ sobre $L_0$
+é formada pelo único elemento $y$, e $L_0$ tem evidentemente uma $p$-base sobre $M_0$
+formada pelo único elemento $T$~; logo, como $E$ é extensão algébrica de
+$M_0$, nossa afirmação resulta de (\EGALink{0.21.7.1}{21.7.1}) e (\EGALink{0.21.4.5}{21.4.5}).
+\end{remark}
+
+\begin{proposition}[21.9.8]
+\label{0.21.9.8-fr}
+Sejam $k_0$ um corpo (de característica qualquer), $K_0$ uma extensão
+separável de $k_0$, $A$ um anel local noetheriano completo, que é uma
+$k_0$-álgebra e cujo corpo residual
+\oldpage[0\textsubscript{IV-1}]{182}
+é uma extensão finita de $K_0$. Para todo ideal primo $\mathfrak p$ de
+$A$, seja $\boldsymbol{k}(\mathfrak p)$ o corpo residual de $A$ em $\mathfrak p$. Então,
+para todo corpo $k$ tal que $k_0\subset k\subset K_0$ e tal que
+$[K_0:k]<+\infty$, tem-se
+\begin{equation}
+\tag{21.9.8.1}
+\label{0.21.9.8.1-fr}
+\begin{split}
+  &\operatorname{rg}_{\mathbf{k}(\mathfrak p)}
+    \bigl(\widehat\Omega^1_{(A/\mathfrak p)/k}
+      \otimes_{A/\mathfrak p}\boldsymbol{k}(\mathfrak p)\bigr)
+    -\operatorname{rg}_{K_0}\Omega^1_{K_0/k}\\
+  &\hspace{35mm}\geqslant
+    \dim(A/\mathfrak p)
+    +\operatorname{rg}_{\mathbf{k}(\mathfrak p)}\Upsilon_{\mathbf{k}(\mathfrak p)/k_0}.
+\end{split}
+\end{equation}
+
+Suponhamos, além disso, que $[k_0:k_0^p]<+\infty$ (onde $p$ é o expoente
+característico de $k_0$). Então se pode encontrar um corpo $k$ tal que
+$k_0(K_0^p)\subset k\subset K_0$ e $[K_0:k]<+\infty$, para o qual os dois
+membros de \textup{(\EGALink{0.21.9.8.1}{21.9.8.1})} são iguais.
+\end{proposition}
+
+\begin{proof}
+Como $A/\mathfrak p$ tem o mesmo corpo residual $K$ que $A$ e é completo,
+pode-se limitar ao caso em que $A$ é \emph{íntegro} e $\mathfrak p=0$~; põe-se
+então $E=\boldsymbol{k}(\mathfrak p)$, corpo de frações de $A$. Como $K_0$ é
+formalmente suave sobre $k_0$ (\EGALink{0.19.6.1}{19.6.1}), existe um $k_0$-monomorfismo
+$K_0\to A$ que faz de $A$ uma $K_0$-álgebra~; sabe-se, além disso, que existe
+uma sub-$K_0$-álgebra $A_0$ de $A$, $K_0$-isomorfa a uma álgebra de séries
+formais $K_0[[T_1,\ldots,T_r]]$ e tal que $A$ seja uma $A_0$-álgebra
+\emph{finita} (\EGALink{0.19.8.9}{19.8.9}), o que implica que $E$ é uma extensão \emph{finita} do
+corpo de frações $L_0=K_0((T_1,\ldots,T_r))$ de $A_0$. Tem-se então
+$\Upsilon_{K_0/k_0}=0$, pois $K_0$ é separável sobre $k_0$, e
+$\deg.\operatorname{tr}_{L_0}E=0$~; além disso, como $A$ é uma
+$A_0$-álgebra finita, tem-se $\dim(A)=\dim(A_0)$ (\EGALink{0.16.1.5}{16.1.5}).
+
+Se $p=1$, tem-se
+$\operatorname{rg}_E(\widehat\Omega^1_{A/k}\otimes_AE)=r$ por (\EGALink{0.21.9.5}{21.9.5}) e
+(\EGALink{0.17.1.4}{17.1.4}, (iii)), e $\Omega^1_{K_0/k}=0$, pois $K_0$ é extensão finita
+separável de $k$ (\EGALink{0.21.7.4}{21.7.4})~; por outro lado, $\Upsilon_{E/k_0}=0$, sendo $E$
+extensão separável de $k_0$~; os dois membros de (\EGALink{0.21.9.8.1}{21.9.8.1}) são, portanto, iguais
+neste caso.
+
+Suponhamos agora que $p>1$~; se $B=k[[T_1,\ldots,T_r]]$, $A$ é uma
+$B$-álgebra finita, logo, pondo $B_1=k[[T_1^p,\ldots,T_r^p]]$,
+$\widehat\Omega^1_{A/k}$ se identifica a $\Omega^1_{A/B_1}$ (\EGALink{0.21.9.4}{21.9.4}), e,
+denotando por $M$ o corpo de frações $k((T_1^p,\ldots,T_r^p))$,
+resulta de (\EGALink{0.20.5.9}{20.5.9}) que $\widehat\Omega^1_{A/k}\otimes_AE$ se identifica a
+$\Omega^1_{E/M}$~; a desigualdade (\EGALink{0.21.9.8.1}{21.9.8.1}) não é outra senão (\EGALink{0.21.9.6.2}{21.9.6.2}),
+e a última afirmação do corolário resulta de (\EGALink{0.21.9.6}{21.9.6}, (ii)).
+\end{proof}
+

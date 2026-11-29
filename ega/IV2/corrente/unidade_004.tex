@@ -1,0 +1,2922 @@
+\section{Mudança do corpo de base em pré-esquemas algébricos}
+\label{IV.2.4-fr}
+
+\subsection{Dimensão dos pré-esquemas algébricos.}
+\label{subsection:IV.2.4.1-fr}
+
+Desenvolveremos no \S~5 a teoria geral da dimensão dos pré-esquemas~;
+mas a teoria da dimensão dos pré-esquemas \emph{algébricos} pode ser
+desenvolvida de maneira mais elementar e, como apresenta ainda muitas
+características próprias, faremos aqui uma exposição breve,
+independente da teoria geral.
+
+Se $K$ é um corpo e $L$ uma extensão de $K$, denotar-se-á por
+$\operatorname{deg.tr}_K L$ o \emph{grau de transcendência} de $L$ sobre $K$.
+
+\begin{definition}[4.1.1]
+\label{IV.2.4.1.1-fr}
+Sejam $k$ um corpo e $X$ um pré-esquema localmente de tipo finito sobre $k$.
+Chama-se dimensão de $X$ o número
+\begin{equation}
+\tag{4.1.1.1}
+\label{IV.2.4.1.1.1-fr}
+\dim X=\sup_x\operatorname{deg.tr}_k \boldsymbol{k}(x)
+\end{equation}
+em que $x$ percorre o conjunto dos pontos maximais de $X$.
+\end{definition}
+
+Veremos no \S~5 (\EGALink{IV.5.2.2}{5.2.2}) que a definição (\EGALink{IV.4.1.1}{4.1.1}) depende apenas
+aparentemente do corpo de base $k$ sobre o qual $X$ é localmente de tipo
+finito e que o número $\dim(X)$ assim definido coincide com a dimensão do
+\emph{espaço subjacente} $X$ (definida em $(\mathbf{0},\EGALink{0.14.1.2}{14.1.2})$).
+Tem-se evidentemente
+$\dim X=\dim X_{\mathrm{red}}$.
+
+Note-se que cada $\boldsymbol{k}(x)$ é uma extensão \emph{de tipo finito}
+de $k$ (\textbf{I}, \EGALink{I.6.3.3}{6.3.3}) e, portanto, tem grau de transcendência finito
+sobre $k$. Se $X$ é de tipo finito sobre $k$ e não vazio, é noetheriano
+(\textbf{I}, \EGALink{I.6.3.7}{6.3.7}), logo tem apenas um número finito de componentes
+irredutíveis e, por conseguinte, $\dim(X)$ é \emph{finita} e
+$\geqslant0$~; a definição (\EGALink{IV.4.1.1}{4.1.1}) dá
+\[
+\dim(\varnothing)=\setmin\infty.
+\]
+
+É claro que, se se denota por $(X_\alpha)$ a família dos subpré-esquemas
+fechados reduzidos de $X$ cujos espaços subjacentes são as componentes
+irredutíveis de $X$ (\textbf{I}, \EGALink{I.5.2.1}{5.2.1}), tem-se
+\begin{equation}
+\tag{4.1.1.2}
+\label{IV.2.4.1.1.2-fr}
+\dim(X)=\sup_\alpha\dim(X_\alpha).
+\end{equation}
+
+Isso reduz, portanto, o cálculo da dimensão ao caso dos pré-esquemas
+\emph{íntegros} (localmente de tipo finito sobre $k$). Enfim, tem-se
+evidentemente
+\begin{equation}
+\tag{4.1.1.3}
+\label{IV.2.4.1.1.3-fr}
+\dim(X)=\dim(U)
+\end{equation}
+para todo subpré-esquema induzido sobre um aberto \emph{denso em toda
+parte} $U$ de $X$~; assim, a noção de dimensão se reduz, por fim, ao caso
+de um esquema \emph{afim de tipo finito sobre $k$}.
+
+%
+%
+\begin{theorem}[4.1.2]
+\label{IV.2.4.1.2-fr}
+Sejam $X$, $Y$ dois pré-esquemas localmente de tipo finito sobre um corpo $k$
+e $f:X\to Y$ um $k$-morfismo.
+
+\oldpage[IV-2]{53}
+
+\begin{enumerate}
+\item[\textup{(i)}] Se $f$ é quase-compacto e dominante, tem-se
+$\dim(Y)\leqslant\dim(X)$.
+\item[\textup{(ii)}] Se $f$ é quase-finito, tem-se
+$\dim(X)\leqslant\dim(Y)$.
+\item[\textup{(iii)}] Suponhamos que $X$ seja de tipo finito sobre $k$. Para que
+$\dim(X)\geqslant n$ \textup{(resp. $\dim(X)\leqslant n$, $\dim(X)=n$)}, é necessário e
+suficiente que existam um aberto $U$ denso em $X$ e um $k$-morfismo
+$g:U\longrightarrow\mathbf V(k^n)$
+$(=\operatorname{Spec}(k[T_1,\ldots,T_n])$,
+que também denotaremos por $\mathbf V_k^n)$, que seja sobrejetivo
+\textup{(resp.} finito, \textup{resp.} finito e sobrejetivo\textup{)}.
+Se $X$ é um esquema afim, pode-se tomar $U=X$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) Seja $y$ um ponto maximal de $Y$~; sabe-se que $f^{-1}(y)$ contém um
+ponto maximal $x$ de $X$ (\EGALink{IV.1.1.5}{1.1.5}), logo $\boldsymbol{k}(x)$ é uma extensão de
+$\boldsymbol{k}(y)$, donde a desigualdade
+$\operatorname{deg.tr}_k \boldsymbol{k}(y)
+\leqslant\operatorname{deg.tr}_k \boldsymbol{k}(x)
+\leqslant\dim(X)$,
+o que demonstra (i).
+
+(ii) Se $x$ é ponto maximal de $X$, $\boldsymbol{k}(x)$ é uma extensão finita de
+$\boldsymbol{k}(f(x))$ (\textbf{II}, \EGALink{II.6.2.2}{6.2.2}), logo tem o mesmo grau de
+transcendência sobre $k$. Considerando o subpré-esquema fechado reduzido de
+$Y$ com espaço subjacente $\overline{\{f(x)\}}$, vê-se que se reduz a
+demonstrar o
+\end{proof}
+
+\begin{corollary}[4.1.2.1]
+\label{IV.2.4.1.2.1-fr}
+Seja $Y$ um $k$-pré-esquema localmente de tipo finito~; para todo subpré-esquema
+$Z$ de $Y$, tem-se $\dim(Z)\leqslant\dim(Y)$. Suponhamos ainda que as
+componentes irredutíveis de $Y$ tenham todas a mesma dimensão~; então, para que
+$Z$ seja raro em $Y$, é necessário e suficiente que
+$\dim(Z)<\dim(Y)$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, seja $z$ um ponto maximal de $Z$~; considerando um dos
+subpré-esquemas fechados reduzidos de $Y$ cujo espaço subjacente é uma das
+componentes irredutíveis de $Y$ que contêm $z$, reduz-se ao caso em que
+$Y$ é íntegro, de ponto genérico $y$; depois, considerando em $Y$ um aberto
+afim que contém $z$, reduz-se ao caso em que $Y$ é afim e de tipo finito
+sobre $k$, seja $Y=\operatorname{Spec}(A)$, e em que $Z$ é fechado em $Y$, seja
+$Z=\operatorname{Spec}(A/\mathfrak a)$, onde $\mathfrak a$ é um ideal do anel
+íntegro $A$, distinto de $A$. Em virtude do lema de normalização
+(Bourbaki, \emph{Alg. comm.}, cap.~V, \S~3,
+n\textsuperscript{o}~1, teorema~1), existe uma sequência finita
+$(x_i)_{1\leqslant i\leqslant n}$ de elementos de $A$, algebricamente
+independentes sobre $k$, tais que $A$ seja inteiro sobre o anel
+$B=k[x_1,\ldots,x_n]$ e que $\mathfrak a\cap B$ seja gerado por uma
+subfamília $(x_i)_{1\leqslant i\leqslant p}$ (eventualmente vazia) de
+$(x_i)_{1\leqslant i\leqslant n}$. Seja
+$g:Y\to\operatorname{Spec}(B)=\mathbf V_k^n$ o morfismo finito dominante que
+corresponde à injeção canônica $B\to A$~; como
+$C=B/(\mathfrak a\cap B)$ é isomorfo a $k[x_{p+1},\ldots,x_n]$, $g$ induz
+sobre $Z$ um morfismo finito dominante $Z\to\mathbf V_k^{n-p}$~; tem-se, portanto,
+$\operatorname{deg.tr}_k \boldsymbol{k}(y)=n$ e
+$\operatorname{deg.tr}_k \boldsymbol{k}(z)=n\setmin p$, pois $\boldsymbol{k}(y)$ (resp. $\boldsymbol{k}(z)$)
+é uma extensão finita de $\boldsymbol{k}(g(y))$ (resp. $\boldsymbol{k}(g(z))$).
+Isso demonstra a primeira afirmação de (\EGALink{IV.4.1.2.1}{4.1.2.1}). Além disso, se $p=0$, tem-se
+necessariamente $z=y$, pois $y$ é o único ponto de $Y$ cuja imagem por $g$
+é o ponto genérico de $\mathbf V_k^n$~; nesse caso, $Z$ contém, portanto, um
+aberto não vazio de $Y$. Se, ao contrário, $p>0$, tem-se necessariamente
+$z\neq y$ e $\overline{\{z\}}$ é, portanto, \emph{raro} em
+$\overline{\{y\}}$, o que termina de provar (\EGALink{IV.4.1.2.1}{4.1.2.1}).
+\end{proof}
+
+\begin{proof}
+(iii) O fato de as condições enunciadas serem suficientes resulta
+imediatamente de (i) e (ii) e de (\EGALink{IV.1.5.4}{1.5.4}, (v)). Para provar que são
+necessárias, pode-se considerar um aberto denso $U$ de $X$, reunião de
+abertos afins $U_i$ dois a dois disjuntos e irredutíveis
+$(1\leqslant i\leqslant m)$, cada um dos quais contém um dos pontos maximais
+de $X$ $(\mathbf{0}_{\mathrm I},\EGALink{0.2.1.6}{2.1.6})$~; pode-se, além disso, supor $X$
+reduzido e, se $X$ é afim, pode-se naturalmente tomar $U=X$. O mesmo
+\oldpage[IV-2]{54}
+raciocínio de (\EGALink{IV.4.1.2.1}{4.1.2.1}) mostra que, se $\dim(U_i)=n_i$, existe um
+$k$-morfismo $g_i:U_i\to\mathbf V_k^{n_i}$ que é finito e dominante, logo
+sobrejetivo (\textbf{II}, \EGALink{II.6.1.10}{6.1.10}). Seja $n=\dim(X)=\sup_i n_i$~; para cada
+$n_i$ existe, portanto, um morfismo $h_i:\mathbf V_k^{n_i}\to\mathbf V_k^n$
+que é uma imersão fechada correspondente ao homomorfismo canônico
+$k[T_1,\ldots,T_n]\to k[T_1,\ldots,T_{n_i}]$ e que é a identidade para
+$n_i=n$. Como $U$ é a soma dos $U_i$, tomar-se-á para $g$ o morfismo que
+em cada $U_i$ coincide com $h_i\circ g_i$~; ele é evidentemente finito e
+sobrejetivo. Quando $n'\geqslant n$, ter-se-á um morfismo finito
+$U\to\mathbf V_k^{n'}$ compondo a imersão fechada canônica
+$\mathbf V_k^n\to\mathbf V_k^{n'}$ com $g$~; quando $n'\leqslant n$,
+compõe-se do mesmo modo com $g$ o morfismo canônico
+$p:\mathbf V_k^n\to\mathbf V_k^{n'}$ que corresponde à injeção canônica
+$k[T_1,\ldots,T_{n'}]\to k[T_1,\ldots,T_n]$, observando que $p$ é fielmente
+plano, logo \emph{sobrejetivo}.
+\end{proof}
+
+%
+%
+\begin{remark}[4.1.3]
+\label{IV.2.4.1.3-fr}
+O corolário (\EGALink{IV.4.1.2.1}{4.1.2.1}) mostra que, na fórmula (\EGALink{IV.4.1.1.1}{4.1.1.1}), pode-se supor que
+$x$ percorre o conjunto de \emph{todos os pontos} de $X$.
+\end{remark}
+
+\begin{corollary}[4.1.4]
+\label{IV.2.4.1.4-fr}
+Sejam $X$ um pré-esquema localmente de tipo finito sobre um corpo $k$ e $K$
+uma extensão de $k$~; então $\dim(X\otimes_k K)=\dim(X)$.
+\end{corollary}
+
+\begin{proof}
+Pode-se evidentemente limitar ao caso em que $X$ é de tipo finito
+sobre $k$~; então o morfismo $u:X\otimes_k K\to X$ é fielmente plano
+(\EGALink{IV.2.2.13}{2.2.13}, (i)), logo, se $U$ é um aberto denso em toda parte em $X$,
+$u^{-1}(U)=U\otimes_k K$ é denso em $X\otimes_k K$ (\EGALink{IV.2.3.10}{2.3.10})~; se
+$g:U\to\mathbf V_k^n$ é finito e sobrejetivo, o mesmo vale para
+$g_{(K)}:U\otimes_k K\to\mathbf V_K^n$ (\textbf{I}, \EGALink{I.3.5.2}{3.5.2} e \textbf{II}, \EGALink{II.6.1.5}{6.1.5}),
+donde o corolário.
+\end{proof}
+
+\begin{corollary}[4.1.5]
+\label{IV.2.4.1.5-fr}
+Sejam $X$ e $Y$ dois pré-esquemas localmente de tipo finito sobre um corpo $k$~;
+então $\dim(X\times_k Y)=\dim(X)+\dim(Y)$.
+\end{corollary}
+
+\begin{proof}
+Basta demonstrar que, se $U$ (resp. $V$) é uma vizinhança afim de um
+ponto $x$ (resp. $y$) de $X$ (resp. $Y$) tal que
+$\operatorname{deg.tr}_k \boldsymbol{k}(x)=m=\dim U$ e
+$\operatorname{deg.tr}_k \boldsymbol{k}(y)=n=\dim V$, então tem-se
+$\dim(U\times_k V)=m+n$, em outras palavras, pode-se supor, em virtude de
+(\EGALink{IV.4.1.2}{4.1.2}), que existem $k$-morfismos finitos sobrejetivos
+$f:X\to\mathbf V_k^m$, $g:Y\to\mathbf V_k^n$~; então
+$f\times g:X\times_k Y\to\mathbf V_k^{m+n}$ é finito e sobrejetivo
+(\textbf{I}, \EGALink{I.3.5.2}{3.5.2} e \textbf{II}, \EGALink{II.6.1.5}{6.1.5}), donde o corolário.
+\end{proof}
+
+%
+%
+\subsection{Ciclos primos associados em pré-esquemas algébricos.}
+\label{subsection:IV.2.4.2-fr}
+
+\begin{proposition}[4.2.1]
+\EGAReaderTarget{ega4.c04.prop.4-2-1}{IV.2.4.2.1-fr}
+Sejam $K$ e $L$ duas extensões de um corpo $k$ tais que $K\otimes_k L$
+seja noetheriano. Então os ideais primos associados a $K\otimes_k L$ são
+minimais e, se $E$ é o corpo residual do anel local de um tal ideal, tem-se
+\begin{equation}
+\tag{4.2.1.1}
+\label{IV.2.4.2.1.1-fr}
+\operatorname{deg.tr}_K E=\operatorname{deg.tr}_k L,
+\qquad
+\operatorname{deg.tr}_L E=\operatorname{deg.tr}_k K
+\end{equation}
+donde
+\begin{equation}
+\tag{4.2.1.2}
+\label{IV.2.4.2.1.2-fr}
+\operatorname{deg.tr}_k E
+=\operatorname{deg.tr}_k K+\operatorname{deg.tr}_k L.
+\end{equation}\NotaEdicao{A Lista~3 acrescenta (\EGALink{IV.4.2.1.4}{4.2.1.4}): sob as hipóteses de (\EGALink{IV.4.2.1}{4.2.1}), tem-se $\dim(K\otimes_kL)=\inf(\operatorname{deg.tr}_kK,\operatorname{deg.tr}_kL)$, com valor $+\infty$ quando ambos os graus de transcendência são infinitos. A demonstração completa está na lista; na versão corrente, a redução usa o corpo $k(T_1,\ldots,T_n)$. Ver \EGALink{errata3-B19}{Lista~3, B, 19}.}
+\end{proposition}
+
+\begin{proof}
+Sabe-se que $K$ é uma extensão algébrica de uma extensão transcendente
+pura $K'=k(\mathbf t)$, onde $\mathbf t=(t_\alpha)_{\alpha\in I}$ é uma família
+de indeterminadas~; o anel $k[\mathbf t]\otimes_k L=L[\mathbf t]$ é íntegro,
+logo o mesmo vale para $K'\otimes_k L$, que é um anel de frações dele,
+e o
+\oldpage[IV-2]{55}
+corpo de frações de $K'\otimes_k L$ é $L(\mathbf t)$~; tem-se o
+diagrama comutativo de homomorfismos canônicos
+\begin{equation}
+\tag{4.2.1.3}
+\label{IV.2.4.2.1.3-fr}
+\xymatrix@C=3.5em@R=2.8em{
+K \ar[r] & K\otimes_k L \ar[r] & K\otimes_{K'}L(\mathbf t)\\
+K' \ar[u] \ar[r] & K'\otimes_k L \ar[u] \ar[r] & L(\mathbf t) \ar[u]\\
+k \ar[u] \ar[r] & L \ar[u] &
+}
+\end{equation}
+Como $K$ é fielmente plano sobre $K'$, $K\otimes_k L
+=K\otimes_{K'}(K'\otimes_k L)$ é fielmente plano sobre $K'\otimes_k L$,
+logo $K'\otimes_k L$ é noetheriano $(\mathbf{0}_{\mathrm I},\EGALink{0.6.5.2}{6.5.2})$~; além disso,
+$K'\otimes_k L$ identifica-se com um subanel de $K\otimes_k L$~; o traço
+sobre $K'\otimes_k L$ de um ideal primo $\mathfrak p$ associado a $K\otimes_k L$
+é o ideal $0$, pois um elemento $\neq0$ de $K'\otimes_k L$ não é divisor de
+zero em $K\otimes_k L$ $(\mathbf{0}_{\mathrm I},\EGALink{0.6.3.4}{6.3.4}$ e Bourbaki,
+\emph{Alg. comm.}, cap.~IV, \S~1, n\textsuperscript{o}~1, cor.~3 da
+prop.~2). Como, além disso, $K$ é algébrico sobre $K'$, $K\otimes_k L$ é uma
+álgebra inteira sobre $K'\otimes_k L$, e os ideais primos de $K\otimes_k L$
+que induzem $0$ em $K'\otimes_k L$ são necessariamente incomparáveis
+por inclusão (Bourbaki, \emph{Alg. comm.}, cap.~V, \S~2,
+n\textsuperscript{o}~1, cor.~1 da prop.~1)~; isso prova a primeira
+afirmação (Bourbaki, \emph{Alg. comm.}, cap.~IV, \S~1,
+n\textsuperscript{o}~3, cor.~1 da prop.~7). Além disso, o corpo residual $E$
+de $\mathfrak p$ é algébrico sobre o corpo residual do ideal $(0)$ de
+$K'\otimes_k L$, isto é, $L(\mathbf t)$~; logo
+$\operatorname{deg.tr}_L E=\operatorname{deg.tr}_L L(\mathbf t)
+=\operatorname{Card}(I)=\operatorname{deg.tr}_k K$, em outras palavras,
+tem-se a segunda relação (\EGALink{IV.4.2.1.1}{4.2.1.1})~; trocando os papéis de $K$ e $L$, tem-se a
+primeira relação (\EGALink{IV.4.2.1.1}{4.2.1.1}), donde (\EGALink{IV.4.2.1.2}{4.2.1.2}).
+\end{proof}
+
+%
+%
+\begin{corollary}[4.2.2]
+\label{IV.2.4.2.2-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.3.3.6}{3.3.6})}, se os pré-esquemas $T_{x,y}$ são
+localmente noetherianos, eles não têm ciclo primo associado imerso.
+\end{corollary}
+
+\begin{corollary}[4.2.3]
+\label{IV.2.4.2.3-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.3.3.6}{3.3.6}) (resp. (\EGALink{IV.3.3.7}{3.3.7}))}, se os $T_{x,y}$ são
+localmente noetherianos e se $\mathcal F$ e os $\mathcal G_s$ \textup{(}para $s\in S$\textup{)}
+\textup{(resp.} $\mathcal F$ e $\mathcal G$\textup{)} não têm ciclo primo associado imerso,
+o mesmo vale para $\mathcal F\otimes_S\mathcal G$.
+\end{corollary}
+
+Isso resulta de (\EGALink{IV.4.2.2}{4.2.2}), (\EGALink{IV.3.3.2}{3.3.2}) e da demonstração de (\EGALink{IV.3.3.6}{3.3.6}). Em
+particular, como todo pré-esquema sobre um corpo $k$ é \emph{plano} sobre $k$,
+fica assim demonstrada a afirmação (i) da
+
+\begin{proposition}[4.2.4]
+\label{IV.2.4.2.4-fr}
+Sejam $k$ um corpo e $X$ e $Y$ dois $k$-pré-esquemas localmente noetherianos
+tais que $X\times_k Y$ seja localmente noetheriano. Suponhamos ainda que $X$ e
+$Y$ sejam íntegros. Então~:
+\begin{enumerate}
+\item[\textup{(i)}] $X\times_k Y$ não tem ciclo primo associado imerso~; cada uma das
+componentes irredutíveis de $X\times_k Y$ domina $X$ e $Y$, e o conjunto
+dessas componentes está em correspondência biunívoca com o conjunto das
+componentes irredutíveis de
+$\operatorname{Spec}(R(X)\otimes_k R(Y))$ \textup{(em outras palavras,} o conjunto dos
+ideais primos minimais de $R(X)\otimes_k R(Y)$\textup{)}, onde $R(X)$ e $R(Y)$ são
+os corpos de funções racionais de $X$ e $Y$, respectivamente.
+\item[\textup{(ii)}] Se um ponto maximal $z$ de $X\times_k Y$ é identificado com um ideal
+primo minimal $\mathfrak p$ de $R(X)\otimes_k R(Y)$, o anel local
+$\mathcal O_{X\times_k Y,z}$ é isomorfo ao anel de frações
+$(R(X)\otimes_k R(Y))_{\mathfrak p}$. Em particular, se $R(X)$ ou $R(Y)$ é
+separável sobre $k$, então $X\times_k Y$ é reduzido.
+
+\oldpage[IV-2]{56}
+
+\item[\textup{(iii)}] Se, além disso, $X$ e $Y$ são localmente de tipo finito sobre $k$,
+toda componente irredutível de $X\times_k Y$ tem dimensão
+$\dim(X)+\dim(Y)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A afirmação (iii) resulta de (\EGALink{IV.4.2.1.2}{4.2.1.2}), levando em conta (i) e (ii). Para
+demonstrar (ii), pode-se evidentemente limitar ao caso em que
+$X=\operatorname{Spec}(A)$, $Y=\operatorname{Spec}(B)$ são afins, sendo $A$ e
+$B$, portanto, anéis íntegros com corpos de frações respectivos
+$K=R(X)$ e $L=R(Y)$~; a afirmação (i) mostra que todo ideal primo minimal
+$\mathfrak q$ de $A\otimes_k B$ é o traço sobre $A\otimes_k B$ de um ideal
+primo minimal $\mathfrak p$ de $K\otimes_k L$~; como $K\otimes_k L$ é um
+anel de frações de $A\otimes_k B$, o isomorfismo dos anéis
+$(A\otimes_k B)_{\mathfrak q}$ e $(K\otimes_k L)_{\mathfrak p}$ resulta de
+$(\mathbf{0}_{\mathrm I},\EGALink{0.1.2.5}{1.2.5})$.
+
+Enfim, se, por exemplo, $R(Y)$ é separável sobre $k$,
+sabe-se que o anel $R(X)\otimes_k R(Y)$ é reduzido (Bourbaki,
+\emph{Alg.}, cap.~VIII, \S~7, n\textsuperscript{o}~3, teorema~1)~; portanto,
+o mesmo vale para os anéis locais dos pontos maximais de $X\times_k Y$.
+Deduz-se daí que $X\times_k Y$ é reduzido (\EGALink{IV.3.2.1}{3.2.1}).
+\end{proof}
+
+%
+%
+\begin{proposition}[4.2.5]
+\label{IV.2.4.2.5-fr}
+Sejam $k$ um corpo, $X$ e $Y$ $k$-pré-esquemas localmente noetherianos,
+$\mathcal F$ \textup{(resp. $\mathcal G$)} um $\mathcal O_X$-Módulo \textup{(resp.} um
+$\mathcal O_Y$-Módulo\textup{)} quase-coerente. Seja $(Z'_\lambda)$ \textup{(resp.
+$(Z''_\mu)$)} a família dos ciclos primos associados a $\mathcal F$ \textup{(resp.
+$\mathcal G$)}, e denotemos ainda por $Z'_\lambda$ \textup{(resp. $Z''_\mu$)} o
+subpré-esquema reduzido de $X$ \textup{(resp. $Y$)} com espaço subjacente
+$Z'_\lambda$ \textup{(resp. $Z''_\mu$)}. Então, se $Z'_\lambda\times_k Z''_\mu$
+é localmente noetheriano, as componentes irredutíveis $Z_{\lambda\mu\nu}$
+de $Z'_\lambda\times_k Z''_\mu$ dominam $Z'_\lambda$ e $Z''_\mu$, e
+$(Z_{\lambda\mu\nu})$ é a família dos ciclos primos distintos associados a
+$\mathcal F\otimes_k\mathcal G$.
+\end{proposition}
+
+\begin{proof}
+Basta aplicar (\EGALink{IV.4.2.4}{4.2.4}) ao produto
+$\operatorname{Spec}(\boldsymbol{k}(x))\times_k\operatorname{Spec}(\boldsymbol{k}(y))$.
+\end{proof}
+
+Em particular~:
+
+\begin{corollary}[4.2.6]
+\label{IV.2.4.2.6-fr}
+Sejam $k$ um corpo e $X$, $Y$ dois $k$-pré-esquemas localmente noetherianos
+tais que $X\times_k Y$ seja localmente noetheriano. Seja $(Z'_\lambda)$ \textup{(resp.
+$(Z''_\mu)$)} a família dos subpré-esquemas reduzidos de $X$ \textup{(resp. $Y$)}
+cujos espaços subjacentes são as componentes irredutíveis de $X$ \textup{(resp. $Y$)}.
+Então as componentes irredutíveis $Z_{\lambda\mu\nu}$ de
+$Z'_\lambda\times_k Z''_\mu$ dominam $Z'_\lambda$ e $Z''_\mu$, e
+$(Z_{\lambda\mu\nu})$ é a família das componentes irredutíveis de
+$X\times_k Y$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, pode-se limitar ao caso em que $X$ e $Y$ são reduzidos
+(\textbf{I}, \EGALink{I.5.1.8}{5.1.8})~; as componentes irredutíveis de $X$ (resp. $Y$) são então os
+ciclos primos associados a $\mathcal O_X$ (resp. $\mathcal O_Y$) (\EGALink{IV.3.2.1}{3.2.1}).
+Apliquemos (\EGALink{IV.4.2.5}{4.2.5}) a $\mathcal F=\mathcal O_X$ e $\mathcal G=\mathcal O_Y$,
+observando que, por definição,
+$\mathcal O_X\otimes_k\mathcal O_Y=\mathcal O_{X\times_k Y}$~; o corolário
+resulta do fato de que $\mathcal O_X\otimes_k\mathcal O_Y$ não tem ciclos
+primos associados imersos, pois o mesmo vale para $\mathcal O_X$ e
+$\mathcal O_Y$ por hipótese (\EGALink{IV.4.2.3}{4.2.3}).
+\end{proof}
+
+%
+%
+Apliquemos os resultados precedentes ao caso em que $Y$ é o espectro de uma
+\emph{extensão} $K$ de $k$~:
+
+\begin{proposition}[4.2.7]
+\label{IV.2.4.2.7-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema, $K$ uma extensão de $k$ tal que
+$X\otimes_k K$ seja localmente noetheriano, $\mathcal F$ um
+$\mathcal O_X$-Módulo quase-coerente, $x'$ um ponto de $X\otimes_k K$ e $x$
+sua imagem em $X$.
+\begin{enumerate}
+\item[\textup{(i)}] Seja $(Z_\lambda)$ a família dos subpré-esquemas reduzidos de $X$
+cujos espaços subjacentes são os ciclos primos associados a $\mathcal F$~;
+então as componentes irredutíveis $Z_{\lambda\mu}$ dos
+$Z_\lambda\otimes_k K$ são os ciclos primos associados a
+$\mathcal F\otimes_k K$, e $Z_{\lambda\mu}$ domina $Z_\lambda$~; além disso,
+para que um $Z_{\lambda\mu}$ seja imerso, é necessário e suficiente que $Z_\lambda$
+o seja.
+\item[\textup{(ii)}] Para que $x$ pertença a um ciclo primo associado imerso de
+$\mathcal F$, é necessário e suficiente que $x'$ pertença a um ciclo primo
+associado imerso de $\mathcal F\otimes_k K$~; para que $\mathcal F$ não tenha
+ciclo primo associado imerso, é necessário e suficiente que o mesmo valha
+para $\mathcal F\otimes_k K$.
+
+\oldpage[IV-2]{57}
+
+\item[\textup{(iii)}] Os índices $\lambda$ tais que $x\in Z_\lambda$ são os mesmos
+para os quais existe um índice $\mu$ tal que
+$x'\in Z_{\lambda\mu}$. Em particular, se $x'$ pertence a um único
+ciclo primo associado a $\mathcal F\otimes_k K$, então $x$ pertence a um
+único ciclo primo associado a $\mathcal F$.
+\item[\textup{(iv)}] Se $X$ é localmente de tipo finito sobre $k$, tem-se
+$\dim(Z_{\lambda\mu})=\dim(Z_\lambda)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Note-se que a hipótese implica que o próprio $X$ é localmente noetheriano
+(\EGALink{IV.2.2.13}{2.2.13} e \EGALink{IV.2.2.14}{2.2.14})~; a afirmação (i) resulta de (\EGALink{IV.4.2.5}{4.2.5}) e da demonstração
+de (\EGALink{IV.4.2.3}{4.2.3}), para $\mathcal G=\mathcal O_Y$, com
+$Y=\operatorname{Spec}(K)$~; (ii) e (iii) resultam de (i) e de (\EGALink{IV.2.3.5}{2.3.5})~;
+enfim, (iv) é um caso particular de (\EGALink{IV.4.2.4}{4.2.4}, (iii)).
+\end{proof}
+
+\begin{corollary}[4.2.8]
+\label{IV.2.4.2.8-fr}
+Se $X$ é localmente de tipo finito sobre $k$, o conjunto das dimensões dos
+ciclos primos associados é o mesmo para $\mathcal F$ e
+$\mathcal F\otimes_k K$~; o conjunto das dimensões das componentes
+irredutíveis é o mesmo para $X$ e $X\otimes_k K$.
+\end{corollary}
+
+%
+%
+\begin{proposition}[4.2.9]
+\label{IV.2.4.2.9-fr}
+Suponhamos satisfeitas as hipóteses de \textup{(\EGALink{IV.4.2.5}{4.2.5})} e suponhamos ainda que
+$\mathcal F$ e $\mathcal G$ sejam coerentes. Sejam
+$(\mathcal F_\lambda)_{\lambda\in L}$ e
+$(\mathcal G_\mu)_{\mu\in M}$ decomposições irredondantes de
+$\mathcal F$ e $\mathcal G$, respectivamente~; para todo par
+$(\lambda,\mu)\in L\times M$, seja
+$(\mathcal H_{\lambda\mu\nu})_{\nu\in S(\lambda,\mu)}$ uma decomposição
+irredondante reduzida de $\mathcal F_\lambda\otimes_k\mathcal G_\mu$, onde
+$S(\lambda,\mu)=\operatorname{Ass}(\mathcal F_\lambda\otimes_k\mathcal G_\mu)$
+\textup{(\EGALink{IV.3.2.5}{3.2.5})}. Então $(\mathcal H_{\lambda\mu\nu})$ \textup{(}para todas as triplas
+$(\lambda,\mu,\nu)$\textup{)} é uma decomposição irredondante de
+$\mathcal F\otimes_k\mathcal G$~; ela é reduzida se
+$(\mathcal F_\lambda)$ e $(\mathcal G_\mu)$ o são.
+\end{proposition}
+
+\begin{proof}
+Observemos que $\mathcal F\otimes_k\mathcal G$ e cada um dos
+$\mathcal F_\lambda\otimes_k\mathcal G_\mu$ são coerentes, e que cada um dos
+$\mathcal F_\lambda\otimes_k\mathcal G_\mu$ se identifica com um quociente de
+$\mathcal F\otimes_k\mathcal G$~; cada um dos $\mathcal H_{\lambda\mu\nu}$
+se identifica por definição com um quociente coerente de
+$\mathcal F_\lambda\otimes_k\mathcal G_\mu$, logo também com um quociente
+coerente de $\mathcal F\otimes_k\mathcal G$. A família dos suportes dos
+$\mathcal H_{\lambda\mu\nu}$ é localmente finita, pois
+$\operatorname{Supp}(\mathcal F_\lambda\otimes_k\mathcal G_\mu)$ está contido
+no espaço subjacente a
+$\operatorname{Supp}(\mathcal F_\lambda)\times_k
+\operatorname{Supp}(\mathcal G_\mu)$ (onde
+$\operatorname{Supp}(\mathcal F_\lambda)$ e
+$\operatorname{Supp}(\mathcal G_\mu)$ denotam os subpré-esquemas fechados
+reduzidos correspondentes), e, para $\lambda$ e $\mu$ dados, a família dos
+suportes dos $\mathcal H_{\lambda\mu\nu}$ é localmente finita por hipótese~;
+nossa afirmação resulta, portanto, do fato de que as famílias
+$(\operatorname{Supp}(\mathcal F_\lambda))$ e
+$(\operatorname{Supp}(\mathcal G_\mu))$ são localmente finitas. Para demonstrar
+que $(\mathcal H_{\lambda\mu\nu})$ é uma decomposição irredondante de
+$\mathcal F\otimes_k\mathcal G$, basta, portanto, provar que
+o homomorfismo canônico
+$\mathcal F\otimes_k\mathcal G
+\longrightarrow\bigoplus_{\lambda,\mu,\nu}\mathcal H_{\lambda\mu\nu}$
+é injetivo~; ora, ele é o composto dos homomorfismos
+$\mathcal F\otimes_k\mathcal G
+\longrightarrow\bigoplus_{\lambda,\mu}(\mathcal F_\lambda\otimes_k\mathcal G_\mu)
+\longrightarrow\bigoplus_{\lambda,\mu,\nu}\mathcal H_{\lambda\mu\nu}$~;
+o segundo desses homomorfismos é injetivo por definição, e o mesmo vale para o
+primeiro, que é o produto tensorial dos homomorfismos
+canônicos injetivos
+$\mathcal F\to\bigoplus_\lambda\mathcal F_\lambda$,
+$\mathcal G\to\bigoplus_\mu\mathcal G_\mu$ (lembre-se que
+$\mathcal F$ e $\mathcal G$ são \emph{planos} sobre $k$). Enfim, se
+$(\mathcal F_\lambda)$ e $(\mathcal G_\mu)$ são reduzidas, pode-se supor
+que $L=\operatorname{Ass}(\mathcal F)$ e
+$M=\operatorname{Ass}(\mathcal G)$~; o fato de que os
+$\mathcal H_{\lambda\mu\nu}$ formam então uma decomposição reduzida resulta
+de que os $\operatorname{Ass}(\mathcal F_\lambda\otimes_k
+\mathcal G_\mu)$ formam uma partição de
+$\operatorname{Ass}(\mathcal F\otimes\mathcal G)$ em virtude de (\EGALink{IV.4.2.2}{4.2.2})
+(cf. (\EGALink{IV.3.2.5}{3.2.5})).
+\end{proof}
+
+\begin{corollary}[4.2.10]
+\label{IV.2.4.2.10-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.4.2.7}{4.2.7})}, suponhamos ainda $\mathcal F$ coerente, e
+seja $(\mathcal F_\lambda)_{\lambda\in L}$ uma decomposição irredondante de
+$\mathcal F$~; para todo $\lambda\in L$, seja
+$(\mathcal F_{\lambda\mu})_{\mu\in
+\operatorname{Ass}(\mathcal F_\lambda\otimes_k K)}$ uma decomposição
+irredondante reduzida de $\mathcal F_\lambda\otimes_k K$. Então
+$(\mathcal F_{\lambda\mu})$ é uma decomposição irredondante de
+$\mathcal F\otimes_k K$~; ela é reduzida se $(\mathcal F_\lambda)$ o é.
+\end{corollary}
+
+\begin{proof}
+Aplica-se (\EGALink{IV.4.2.9}{4.2.9}) com $Y=\operatorname{Spec}(K)$,
+$\mathcal G=\mathcal O_Y=K$, e $M$ reduzido a um único elemento.
+\end{proof}
+
+%
+%
+\oldpage[IV-2]{58}
+
+\subsection{Recordações sobre os produtos tensoriais de corpos.}
+\label{subsection:IV.2.4.3-fr}
+
+Para comodidade do leitor, recordamos aqui algumas propriedades dos
+produtos tensoriais de corpos que usaremos nos números seguintes~;
+para as demonstrações, remetemos a [1].
+
+\begin{env}[4.3.1]
+\label{IV.2.4.3.1-fr}
+Recordemos que uma extensão $L$ de um corpo $k$ é dita \emph{primária} se a
+maior extensão algébrica separável de $k$ contida em $L$ é
+o próprio $k$.
+\end{env}
+
+\begin{proposition}[4.3.2]
+\label{IV.2.4.3.2-fr}
+Sejam $K$, $L$ duas extensões de um corpo $k$. Se $L$ é uma extensão
+primária de $k$, então $\operatorname{Spec}(L\otimes_k K)$ é irredutível
+e, se $\xi$ é seu ponto genérico, $\boldsymbol{k}(\xi)$ é uma extensão primária de
+$K$. Reciprocamente, se, para toda extensão finita separável $K$ de $k$,
+$\operatorname{Spec}(L\otimes_k K)$ é irredutível, então $L$ é uma extensão
+primária de $k$.
+\end{proposition}
+
+\begin{proof}
+Veja-se a demonstração em [1], pp.~14-03 a 14-06.
+\end{proof}
+
+\begin{corollary}[4.3.3]
+\label{IV.2.4.3.3-fr}
+Se $k$ é separavelmente fechado \textup{(isto é,} se seu fecho algébrico é
+radicial sobre $k$\textup{)}, então, para quaisquer duas extensões $K$, $L$ de $k$,
+$\operatorname{Spec}(L\otimes_k K)$ é irredutível, e reciprocamente.
+\end{corollary}
+
+\begin{proof}
+Isso decorre imediatamente de (\EGALink{IV.4.3.2}{4.3.2}).
+\end{proof}
+
+\begin{corollary}[4.3.4]
+\label{IV.2.4.3.4-fr}
+Sejam $L$ uma extensão de um corpo $k$ e $L_s$ a maior extensão
+algébrica separável de $k$ contida em $L$ \textup{(às vezes chamada de
+\emph{fecho algébrico separável} de $k$ em $L$)}~; suponhamos que $L_s$ seja de
+grau finito sobre $k$ e seja $K$ uma extensão galoisiana de $k$ que contém
+$L_s$. Então $\operatorname{Spec}(L\otimes_k K)$ tem $[L_s:k]$ componentes
+irredutíveis, das quais é a soma, e os corpos residuais nos pontos genéricos
+dessas componentes são extensões primárias de $K$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, tem-se $L\otimes_k K=L\otimes_{L_s}(L_s\otimes_k K)$ e sabe-se que
+$L_s\otimes_k K$ é isomorfo a um produto de $[L_s:k]$ corpos isomorfos a
+$K$ (Bourbaki, \emph{Alg.}, cap.~VIII, \S~7, n\textsuperscript{o}~3,
+cor.~2 do teorema~1)~; logo $L\otimes_k K$ é isomorfo a um produto de
+$[L_s:k]$ anéis isomorfos a $L\otimes_{L_s}K$~; como $L$ é uma extensão
+primária de $L_s$, a conclusão resulta de (\EGALink{IV.4.3.2}{4.3.2}).
+\end{proof}
+
+%
+%
+\begin{proposition}[4.3.5]
+\label{IV.2.4.3.5-fr}
+Sejam $K$, $L$ duas extensões de um corpo $k$. Se $L$ é uma extensão
+separável de $k$, o anel $L\otimes_k K$ é reduzido. Reciprocamente, se, para
+toda extensão finita radicial $K$ de $k$, o anel $L\otimes_k K$ é
+reduzido, então $L$ é uma extensão separável de $k$.
+\end{proposition}
+
+\begin{proof}
+Para a demonstração, veja-se Bourbaki, \emph{Alg.}, cap.~VIII, \S~7,
+n\textsuperscript{o}~3, teorema~1.
+\end{proof}
+
+\begin{corollary}[4.3.6]
+\label{IV.2.4.3.6-fr}
+Se $k$ é perfeito, então, para quaisquer duas extensões $K$, $L$ de $k$,
+$K\otimes_k L$ é reduzido, e reciprocamente.
+\end{corollary}
+
+\begin{proof}
+Isso resulta imediatamente de (\EGALink{IV.4.3.5}{4.3.5}).
+\end{proof}
+
+\begin{corollary}[4.3.7]
+\label{IV.2.4.3.7-fr}
+Seja $L$ uma extensão separável de $k$ e seja $K$ uma extensão de $k$ tal
+que $K$ ou $L$ seja finita sobre $k$~; então os corpos residuais do anel
+semilocal $L\otimes_k K$ são extensões separáveis de $K$.
+\end{corollary}
+
+\begin{proof}
+Sabe-se, com efeito, que $L\otimes_k K$ é o produto direto desses corpos
+residuais $E_i$~; para toda extensão $K'$ de $K$, portanto, $L\otimes_k K'$ é
+isomorfo ao produto direto dos anéis $E_i\otimes_K K'$~; como $L\otimes_k K'$
+é reduzido, os $E_i$ são separáveis sobre $K$ em virtude de (\EGALink{IV.4.3.5}{4.3.5}).
+\end{proof}
+
+\begin{corollary}[4.3.8]
+\label{IV.2.4.3.8-fr}
+Se $K$ e $L$ são duas extensões finitas separáveis de $k$, então $K\otimes_k L$
+é produto de um número finito de extensões separáveis de $k$.
+\end{corollary}
+
+\oldpage[IV-2]{59}
+
+\begin{proposition}[4.3.9]
+\label{IV.2.4.3.9-fr}
+Se $k$ é algebricamente fechado, então, para quaisquer duas extensões $K$,
+$L$ de $k$, $L\otimes_k K$ é íntegro, e reciprocamente.
+\end{proposition}
+
+\begin{proof}
+É uma consequência de (\EGALink{IV.4.3.3}{4.3.3}) e (\EGALink{IV.4.3.6}{4.3.6}), pois um corpo perfeito e separavelmente
+fechado é algebricamente fechado.
+\end{proof}
+
+%
+%
+\subsection{Pré-esquemas irredutíveis e pré-esquemas conexos sobre um corpo
+algebricamente fechado.}
+\label{subsection:IV.2.4.4-fr}
+
+\begin{env}[4.4.1]
+\label{IV.2.4.4.1-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema e $K$ uma extensão de $k$. Como o
+morfismo $\operatorname{Spec}(K)\to\operatorname{Spec}(k)$ é fielmente
+plano, quase-compacto e universalmente aberto (\EGALink{IV.2.4.9}{2.4.9}), o mesmo vale para
+o morfismo projeção $p:X\otimes_k K\to X$ (\EGALink{IV.2.2.13}{2.2.13}). Resulta, portanto, de
+(\EGALink{IV.2.3.5}{2.3.5}) que toda componente irredutível de $X\otimes_k K$ \emph{domina} uma
+componente irredutível de $X$ e que (como $p$ é sobrejetivo) toda componente
+irredutível de $X$ é dominada por uma componente irredutível de
+$X\otimes_k K$~; deduz-se assim de $p$ uma aplicação \emph{sobrejetiva} do
+conjunto das componentes irredutíveis de $X\otimes_k K$ no conjunto das
+componentes irredutíveis de $X$. Do mesmo modo, do fato de $p$ ser
+contínuo e sobrejetivo resulta que toda componente conexa de $X$ é imagem por $p$
+de uma reunião de componentes conexas de $X\otimes_k K$, donde uma aplicação
+\emph{sobrejetiva} do conjunto das componentes conexas de $X\otimes_k K$
+no conjunto das componentes conexas de $X$. Conclui-se daí que toda
+componente irredutível (resp. conexa) $Z'$ de $X\otimes_k K$ está contida
+em um \emph{único} conjunto da forma $p^{-1}(Z)$, onde $Z$ é uma
+componente irredutível (resp. conexa) de $X$~; para todo subpré-esquema de
+$X$ com espaço subjacente $Z$ (e ainda denotado por $Z$), $Z'$ é uma
+componente irredutível (resp. conexa) de $Z\otimes_k K$. Em particular, se
+$X\otimes_k K$ tem um número finito $n$ (resp. $n'$) de componentes irredutíveis
+(resp. conexas) (o que ocorre quando $X$ é \emph{de tipo finito} sobre
+$k$, pois então $X\otimes_k K$ é de tipo finito sobre $K$, logo noetheriano), o
+número de componentes irredutíveis (resp. conexas) de $X$ é $\leqslant n$
+(resp. $\leqslant n'$)~; dizer que é igual a $n$ (resp. $n'$) significa que,
+para todo subpré-esquema reduzido $Z$ de $X$ que tem por espaço subjacente uma
+componente irredutível (resp. conexa) de $X$, $Z\otimes_k K$ é
+irredutível (resp. conexo) (\textbf{I}, \EGALink{I.5.1.8}{5.1.8})~; o número de componentes
+irredutíveis (resp. conexas) de $X\otimes_k K$ é, portanto, independente de $K$
+se e somente se, para toda componente irredutível (resp. conexa) $Z$ de
+$X$, $Z\otimes_k K$ é irredutível (resp. conexo) para \emph{toda}
+extensão $K$ de $k$.
+
+Em particular, se $X\otimes_k K$ é irredutível (resp. conexo), o mesmo vale
+para $X$ (o que já decorre do fato de $p$ ser sobrejetivo). Do mesmo modo, se
+$X\otimes_k K$ é \emph{reduzido} (resp. \emph{íntegro}), o mesmo vale para
+$X$, pois $p$ é fielmente plano (\EGALink{IV.2.1.13}{2.1.13}).
+
+Neste número e no seguinte, examinaremos mais de perto o que se pode
+dizer das componentes irredutíveis (resp. conexas) de $X\otimes_k K$ quando
+$K$ varia~; o que precede já nos mostra que o número dessas componentes
+é uma função \emph{crescente} de $K$.
+\end{env}
+
+\begin{lemma}[4.4.2]
+\EGAReaderTarget{ega4.c04.lem.4-4-2}{IV.2.4.4.2-fr}
+Sejam $X'$, $X$ dois espaços topológicos e $f:X'\to X$ uma aplicação
+contínua. Supõe-se que as condições seguintes são satisfeitas~:
+\begin{enumerate}
+\item[\textup{(i)}] $f$ é sobrejetiva e aberta \textup{(resp.} tal que o espaço topológico
+$X$ se identifica canonicamente com o quociente de $X'$ pela relação de equivalência
+definida por $f$\textup{)}.
+
+\oldpage[IV-2]{60}
+
+\item[\textup{(ii)}] Para todo $x\in X$, $f^{-1}(x)$ é irredutível \textup{(resp.} conexo\textup{)}.
+\end{enumerate}
+Então, para que $X'$ seja irredutível \textup{(resp.} conexo\textup{)}, é necessário e suficiente
+que $X$ o seja.
+\end{lemma}
+
+\begin{proof}
+A afirmação relativa à conexidade é precisamente a de Bourbaki,
+\emph{Top. gén.}, cap.~I\textsuperscript{o}, 3\textsuperscript{a} ed.,
+\S~11, n\textsuperscript{o}~3, prop.~7. Provemos a afirmação relativa à
+irredutibilidade~; como a condição é trivialmente necessária, pois $f$
+é sobrejetiva, provemos que é suficiente. Sejam então $X'_1$, $X'_2$
+dois subconjuntos fechados de $X'$ tais que $X'=X'_1\cup X'_2$, e denotemos por
+$X_i$ $(i=1,2)$ o conjunto dos $x\in X$ tais que $f^{-1}(x)\subset X'_i$~;
+tem-se então $X_i=X\setmin f(X'\setmin X'_i)$ e, como $f$ é aberta, conclui-se que $X_i$
+é um subconjunto \emph{fechado} de $X$ $(i=1,2)$. Por outro lado, para todo
+$x\in X$, $f^{-1}(x)$ é irredutível por hipótese e é a reunião dos dois
+subconjuntos fechados $X'_1\cap f^{-1}(x)$ e $X'_2\cap f^{-1}(x)$~; um desses
+dois subconjuntos deve, portanto, ser igual a $f^{-1}(x)$, o que significa que
+deve-se ter $x\in X_1$ ou $x\in X_2$~; tem-se então $X=X_1\cup X_2$, e, como $X$ é
+irredutível por hipótese, deduz-se que $X=X_1$ ou $X=X_2$, logo
+$X'=X'_1$ ou $X'=X'_2$.
+\end{proof}
+
+%
+%
+\begin{remark}[4.4.3]
+\label{IV.2.4.4.3-fr}
+Se a topologia de $X$ não é o quociente da de $X'$ pela relação
+de equivalência definida por $f$, pode ocorrer que $X$ e todas as fibras
+$f^{-1}(x)$ sejam irredutíveis sem que $X'$ seja conexo~: tem-se um
+exemplo tomando para $X$ um esquema irredutível (por exemplo, a reta
+afim $\operatorname{Spec}(k[T])$ sobre um corpo $k$ algebricamente fechado),
+considerando um ponto fechado $x_0$ de $X$ e tomando para $X'$ o espaço
+\emph{soma} de $\{x_0\}$ e do subespaço aberto $X\setmin\{x_0\}$ de $X$.
+Do mesmo modo, se se substitui a hipótese «~$f$ aberta~» por «~$f$ fechada~»
+(e mesmo «~$f$ própria~») (o que implica, contudo, que a topologia de $X$ é
+então o quociente da de $X'$ pela relação definida por $f$), pode ocorrer
+que $X$ e todas as fibras $f^{-1}(x)$ sejam irredutíveis sem que $X'$ o
+seja. Tomemos novamente para $X$ a reta afim sobre $k$, denotemos por $S$ o
+produto $X\times_k P$, onde $P$ é a reta projetiva sobre
+$k$~; se $x_0$ é um ponto fechado de $X$, $t_0$ um ponto fechado de $P$,
+$p:S\to X$, $q:S\to P$ as projeções, denotemos por $X'$ o
+subpré-esquema reduzido com espaço subjacente igual ao conjunto fechado
+$p^{-1}(x_0)\cup q^{-1}(t_0)$ e tomemos para $f$ a restrição a $X'$ de
+$p$~; $f$ é própria, mas $X'$ não é irredutível.
+\end{remark}
+
+\begin{theorem}[4.4.4]
+\label{IV.2.4.4.4-fr}
+Sejam $k$ um corpo algebricamente fechado e $X$ um $k$-pré-esquema. Se $X$ é
+irredutível \textup{(resp.} conexo\textup{)}, o mesmo vale para $X\otimes_k K$ para toda
+extensão $K$ de $k$.
+\end{theorem}
+
+\begin{proof}
+Viu-se, com efeito, em (\EGALink{IV.4.4.1}{4.4.1}) que o morfismo $p:X\otimes_k K\to X$ é
+fielmente plano e aberto~; para aplicar o lema (\EGALink{IV.4.4.2}{4.4.2}), basta
+verificar que as fibras $p^{-1}(x)$ são irredutíveis para todo
+$x\in X$. Mas o $\boldsymbol{k}(x)$-pré-esquema $p^{-1}(x)$ é isomorfo a
+$\operatorname{Spec}(\boldsymbol{k}(x)\otimes_k K)$ (\textbf{I}, \EGALink{I.3.6.2}{3.6.2}), logo íntegro em virtude
+da hipótese sobre $k$ e de (\EGALink{IV.4.3.9}{4.3.9}).
+\end{proof}
+
+\begin{corollary}[4.4.5]
+\label{IV.2.4.4.5-fr}
+Sejam $k$ um corpo algebricamente fechado, $X$ um $k$-pré-esquema, $K$ uma
+extensão de $k$ e $p:X\otimes_k K\to X$ a projeção canônica. Se $Z$ é
+um subconjunto irredutível \textup{(resp.} conexo\textup{)} de $X$, $p^{-1}(Z)$ é irredutível
+\textup{(resp.} conexo\textup{)}~; em particular, se $X_0$ é uma componente irredutível
+\textup{(resp.} a componente conexa\textup{)} de $X$ que contém $Z$, $p^{-1}(X_0)$ é uma
+componente irredutível \textup{(resp.} conexa\textup{)} de $X\otimes_k K$ que contém
+$p^{-1}(Z)$.
+\end{corollary}
+
+\begin{proof}
+A segunda afirmação resulta de (\EGALink{IV.4.4.1}{4.4.1}) e da primeira aplicada com $Z$
+substituído por $X_0$~; para provar a primeira, sejam $X'$ o espaço
+subjacente a $X\otimes_k K$ e $Z'=p^{-1}(Z)$~; a
+\oldpage[IV-2]{61}
+relação de equivalência $R$ definida por $p$ em $X'$ é aberta, logo o mesmo vale
+para a relação $R_{Z'}$ que ela induz no subconjunto saturado $Z'$, e
+$Z$ identifica-se com o espaço quociente $Z'/R_{Z'}$ (Bourbaki,
+\emph{Top. gén.}, cap.~I\textsuperscript{o}, 3\textsuperscript{a} ed.,
+\S~5, n\textsuperscript{o}~2, prop.~4)~; pode-se, portanto, aplicar a $Z$ e a $Z'$
+o lema (\EGALink{IV.4.4.2}{4.4.2}), donde a primeira afirmação de (\EGALink{IV.4.4.5}{4.4.5}).
+\end{proof}
+
+\begin{corollary}[4.4.6]
+\label{IV.2.4.4.6-fr}
+Sendo as hipóteses e notações as de \textup{(\EGALink{IV.4.4.5}{4.4.5})}, a aplicação
+$Z\leadsto p^{-1}(Z)$ é uma bijeção do conjunto das componentes
+irredutíveis \textup{(resp.} conexas\textup{)} de $X$ sobre o conjunto das componentes
+irredutíveis \textup{(resp.} conexas\textup{)} de $X\otimes_k K$, cuja bijeção inversa
+é $Z'\leadsto p(Z')$.
+\end{corollary}
+
+%
+%
+\subsection{Pré-esquemas geometricamente irredutíveis e geometricamente
+conexos.}
+\label{subsection:IV.2.4.5-fr}
+
+\begin{proposition}[4.5.1]
+\label{IV.2.4.5.1-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema e $\Omega$ uma extensão
+algebricamente fechada de $k$. Seja $n$ \textup{(resp.} $n'$\textup{)} o cardinal do conjunto
+das componentes irredutíveis \textup{(resp.} das componentes conexas\textup{)} de
+$X\otimes_k\Omega$~; esse número independe da extensão algebricamente
+fechada $\Omega$ escolhida. Além disso, para toda extensão $K$ de $k$, o cardinal
+do conjunto das componentes irredutíveis \textup{(resp.} das componentes conexas\textup{)}
+de $X\otimes_k K$ é $\leqslant n$ \textup{(resp.} $\leqslant n'$\textup{)}.
+\end{proposition}
+
+\begin{proof}
+Com efeito, duas extensões algebricamente fechadas $\Omega$, $\Omega'$ de $k$
+sempre podem ser consideradas como subextensões de uma mesma
+extensão $E$ de $k$~; basta então aplicar (\EGALink{IV.4.4.6}{4.4.6}) a
+$X\otimes_k\Omega$ e $X\otimes_k\Omega'$ e à extensão comum $E$ de
+$\Omega$ e $\Omega'$ para demonstrar a primeira afirmação. A segunda
+obtém-se tomando para $\Omega$ uma extensão algebricamente fechada de $K$
+e usando (\EGALink{IV.4.4.1}{4.4.1}).
+\end{proof}
+
+\begin{definition}[4.5.2]
+\label{IV.2.4.5.2-fr}
+O cardinal $n$ \textup{(resp.} $n'$\textup{)} de \textup{(\EGALink{IV.4.5.1}{4.5.1})} chama-se número geométrico
+de componentes irredutíveis \textup{(resp.} de componentes conexas\textup{)} de $X$
+(relativamente a $k$). Se $n=1$ \textup{(resp.} $n'\leqslant1$\textup{)}, diz-se que $X$ é um
+$k$-pré-esquema geometricamente irredutível \textup{(resp.} geometricamente
+conexo\textup{)}.
+\end{definition}
+
+Recupera-se assim uma definição dada para um caso particular em
+(\textbf{III}, \EGALink{III.4.3.4}{4.3.4}). Em virtude de (\EGALink{IV.4.5.1}{4.5.1}), as propriedades seguintes são
+equivalentes~:
+\begin{enumerate}
+\item[$a)$] $X$ é geometricamente irredutível (resp. geometricamente
+conexo).
+\item[$b)$] Para uma extensão algebricamente fechada $\Omega$ de $k$,
+$X\otimes_k\Omega$ é irredutível (resp. conexo).
+\item[$c)$] Para toda extensão $K$ de $k$, $X\otimes_k K$ é irredutível
+(resp. conexo).
+\end{enumerate}
+
+\begin{env}[4.5.3]
+\label{IV.2.4.5.3-fr}
+Sejam $X$ um $k$-pré-esquema e $Z$ um subconjunto localmente fechado de $X$.
+Se se denota ainda por $Z$ qualquer um dos subpré-esquemas de $X$ com
+espaço subjacente $Z$ (\textbf{I}, \EGALink{I.5.2.1}{5.2.1}), resulta de (\textbf{I}, \EGALink{I.5.1.8}{5.1.8}) que, para uma extensão
+$K$ de $k$, o número de componentes irredutíveis (resp. conexas) de
+$Z\otimes_k K$ independe do subpré-esquema de espaço subjacente $Z$ que
+se escolheu~; define-se, portanto, o número geométrico de componentes
+irredutíveis (resp. de componentes conexas) de $Z$ como o de qualquer
+subpré-esquema de $X$ com espaço subjacente $Z$.
+\end{env}
+
+\begin{proposition}[4.5.4]
+\label{IV.2.4.5.4-fr}
+Sejam $X$, $Y$ dois $k$-pré-esquemas e $f:X\to Y$ um $k$-morfismo sobrejetivo.
+Se $X$ é geometricamente irredutível \textup{(resp.} geometricamente conexo\textup{)}, o mesmo
+vale para $Y$.
+\end{proposition}
+
+\oldpage[IV-2]{62}
+
+\begin{proof}
+Com efeito, para toda extensão $K$ de $k$, $f_{(K)}:X_{(K)}\to Y_{(K)}$ é
+sobrejetivo (\textbf{I}, \EGALink{I.3.5.2}{3.5.2}) e, como $X_{(K)}$ é irredutível (resp. conexo) por
+hipótese, o mesmo vale para $Y_{(K)}$.
+\end{proof}
+
+%
+%
+\begin{definition}[4.5.5]
+\label{IV.2.4.5.5-fr}
+Diz-se que um morfismo $f:X\to Y$ de pré-esquemas é irredutível
+\textup{(resp.} conexo\textup{)}, se, para todo $y\in Y$, o $\boldsymbol{k}(y)$-pré-esquema
+$f^{-1}(y)$ é geometricamente irredutível \textup{(resp.} geometricamente conexo\textup{)}.
+\end{definition}
+
+\begin{proposition}[4.5.6]
+\label{IV.2.4.5.6-fr}
+\begin{enumerate}
+\item[\textup{(i)}] Sejam $X$ um $k$-pré-esquema, $K$ uma extensão de $k$. Então o
+número geométrico de componentes irredutíveis \textup{(resp.} conexas\textup{)} de $X_{(K)}$
+relativamente a $K$ é igual ao número geométrico de componentes irredutíveis
+\textup{(resp.} conexas\textup{)} de $X$ relativamente a $k$. Em particular, para que o
+$K$-pré-esquema $X_{(K)}$ seja geometricamente irredutível \textup{(resp.}
+geometricamente conexo\textup{)}, é necessário e suficiente que o $k$-pré-esquema $X$ o
+seja.
+\item[\textup{(ii)}] Sejam $f:X\to Y$, $g:Y'\to Y$ dois morfismos, e ponhamos
+$X'=X_{(Y')}=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$. Se $f$ é irredutível
+\textup{(resp.} conexo\textup{)}, o mesmo vale para $f'$. A recíproca é verdadeira se $g$ é
+sobrejetivo.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Se $\Omega$ é uma extensão algebricamente fechada de $K$, tem-se
+$X\otimes_k\Omega=X_{(K)}\otimes_K\Omega$, donde a afirmação.
+
+(ii) Para todo $y'\in Y'$, pondo-se $y=g(y')$, tem-se
+$f'^{-1}(y')=f^{-1}(y)\otimes_{\mathbf{k}(y)}\boldsymbol{k}(y')$ (\textbf{I}, \EGALink{I.3.6.4}{3.6.4}), logo as duas afirmações
+resultam de (i).
+\end{proof}
+
+\begin{proposition}[4.5.7]
+\label{IV.2.4.5.7-fr}
+Sejam $f:X\to Y$ um morfismo sobrejetivo irredutível \textup{(resp.} conexo\textup{)},
+$g:Y'\to Y$ um morfismo, e ponhamos $X'=X\times_Y Y'$. Se, além disso, $Y'$ é
+irredutível \textup{(resp.} conexo\textup{)}, e $f$ universalmente aberto \textup{(resp.} plano e
+quase-compacto, ou universalmente aberto, ou universalmente fechado\textup{)}, então
+$X'$ é irredutível \textup{(resp.} conexo\textup{)}.
+\end{proposition}
+
+\begin{proof}
+Sendo todas as propriedades de $f$ que se consideram estáveis por mudança
+de base, pode-se limitar ao caso em que $Y'=Y$~; basta então aplicar
+(\EGALink{IV.4.4.2}{4.4.2}) (levando em conta (\EGALink{IV.2.3.12}{2.3.12})).
+\end{proof}
+
+\begin{corollary}[4.5.8]
+\label{IV.2.4.5.8-fr}
+Sejam $X$, $Y$ dois $k$-pré-esquemas.
+\begin{enumerate}
+\item[\textup{(i)}] Se $X$ é geometricamente irredutível \textup{(resp.} geometricamente
+conexo\textup{)} e $Y$ irredutível \textup{(resp.} conexo\textup{)}, então $X\times_k Y$ é
+irredutível \textup{(resp.} conexo\textup{)}.
+\item[\textup{(ii)}] Se $X$ e $Y$ são geometricamente irredutíveis \textup{(resp.}
+geometricamente conexos\textup{)}, o mesmo vale para $X\times_k Y$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(i) O morfismo estrutural $X\to\operatorname{Spec}(k)$ é sobrejetivo e
+universalmente aberto (\EGALink{IV.2.4.9}{2.4.9}) e, além disso, irredutível (resp. conexo)~; basta,
+portanto, aplicar (\EGALink{IV.4.5.7}{4.5.7}).
+
+(ii) Se $\Omega$ é uma extensão algebricamente fechada de $k$, tem-se
+$(X\times_k Y)_{(\Omega)}=X_{(\Omega)}\times_\Omega Y_{(\Omega)}$
+(\textbf{I}, \EGALink{I.3.3.10}{3.3.10})~; por hipótese, $X_{(\Omega)}$ e $Y_{(\Omega)}$ são
+$\Omega$-pré-esquemas geometricamente irredutíveis (resp. geometricamente
+conexos) (\EGALink{IV.4.5.6}{4.5.6}) e basta, portanto, aplicar (i).
+\end{proof}
+
+\begin{proposition}[4.5.9]
+\label{IV.2.4.5.9-fr}
+Seja $X$ um $k$-pré-esquema. As condições seguintes são equivalentes~:
+\begin{enumerate}
+\item[\textup{a)}] $X$ é geometricamente irredutível \textup{(em outras palavras, para \emph{toda}
+extensão $K$ de $k$, $X\otimes_k K$ é irredutível)}.
+\item[\textup{b)}] Para toda extensão finita separável $K$ de $k$, $X\otimes_k K$
+é irredutível.
+\item[\textup{c)}] $X$ é irredutível e, se $x$ é seu ponto genérico, $\boldsymbol{k}(x)$
+é uma extensão primária de $k$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+É claro que $a)$ implica $b)$. Para ver que $b)$ implica $c)$,
+consideremos uma extensão finita separável $K$ de $k$~; se
+$p:X\otimes_k K\to X$ é a projeção canônica, os
+\oldpage[IV-2]{63}
+pontos maximais de $X\otimes_k K$ são os da fibra
+$p^{-1}(x)=\operatorname{Spec}(\boldsymbol{k}(x)\otimes_k K)$ ((\EGALink{IV.2.3.4}{2.3.4}) e
+$(\mathbf{0}_{\mathrm I},\EGALink{0.2.1.8}{2.1.8})$)~; dizer que essa fibra é irredutível para toda
+extensão finita separável $K$ de $k$ equivale a dizer que $\boldsymbol{k}(x)$ é uma
+extensão primária de $k$, em virtude de (\EGALink{IV.4.3.2}{4.3.2}). Inversamente, se $c)$ é
+verificada, o mesmo raciocínio (levando em conta (\EGALink{IV.4.3.2}{4.3.2})) mostra que, para \emph{toda}
+extensão $K$ de $k$, $X\otimes_k K$ é irredutível, logo $c)$ implica
+$a)$.
+\end{proof}
+
+\begin{corollary}[4.5.10]
+\label{IV.2.4.5.10-fr}
+Sejam $X$ um $k$-pré-esquema irredutível, $x$ seu ponto genérico, $k'$ o
+fecho algébrico separável de $k$ em $\boldsymbol{k}(x)$, $k''$ uma extensão
+galoisiana de $k$ (de grau finito ou não) contendo $k'$. Supõe-se $k'$ finito
+sobre $k$~; então as componentes irredutíveis de $X\otimes_k k''$ são
+geometricamente irredutíveis~; seu número é igual a $[k':k]$ e é também o
+número geométrico de componentes irredutíveis de $X$.
+\end{corollary}
+
+\begin{proof}
+Como em (\EGALink{IV.4.5.9}{4.5.9}), reduz-se a considerar os pontos maximais da fibra
+$\operatorname{Spec}(\boldsymbol{k}(x)\otimes_k k'')$~; em virtude de (\EGALink{IV.4.3.4}{4.3.4}), eles são em
+número de $[k':k]$ e os corpos residuais nesses pontos (que são também os de
+$X\otimes_k k''$) são extensões primárias de $k''$, o que, levando em conta
+(\EGALink{IV.4.5.9}{4.5.9}), prova o corolário.
+\end{proof}
+
+\begin{corollary}[4.5.11]
+\EGAReaderTarget{ega4.c04.cor.4-5-11}{IV.2.4.5.11-fr}
+Seja $X$ um $k$-pré-esquema~; suponhamos que $X$ tenha apenas um número finito de
+pontos maximais $x_i$ $(1\leqslant i\leqslant r)$ e que, para cada $i$, o
+fecho algébrico separável $k'_i$ de $k$ em $\boldsymbol{k}(x_i)$ seja de grau finito
+sobre $k$. Então existe uma extensão finita separável $L$ de $k$ tal que as
+componentes irredutíveis de $X\otimes_k L$ sejam geometricamente
+irredutíveis~; seu número, igual a $\sum_i[k'_i:k]$, é o número geométrico
+das componentes irredutíveis de $X$.
+\end{corollary}
+
+\begin{proof}
+Os pontos maximais de $X\otimes_k L$ são os das diversas fibras
+$\operatorname{Spec}(\boldsymbol{k}(x_i)\otimes_k L)$ em virtude de (\EGALink{IV.2.3.4}{2.3.4}) e
+$(\mathbf{0}_{\mathrm I},\EGALink{0.2.1.8}{2.1.8})$ aplicado às componentes irredutíveis de $X$ e às
+suas imagens inversas em $X\otimes_k L$. Basta, portanto, tomar para
+$L$ uma extensão galoisiana finita de $k$ contendo todos os $k'_i$ e
+aplicar (\EGALink{IV.4.5.10}{4.5.10}).
+\end{proof}
+
+Note-se que (\EGALink{IV.4.5.11}{4.5.11}) se aplica em particular a todo $k$-pré-esquema $X$ \emph{de
+tipo finito sobre $k$}, pois $X$ é então noetheriano, logo tem apenas um número finito de
+componentes irredutíveis, e cada um dos $\boldsymbol{k}(x_i)$ é uma extensão de tipo
+finito de $k$, logo o mesmo vale para o fecho algébrico de $k$ em
+$\boldsymbol{k}(x_i)$ ([1], p.~6-06, lema~5).
+
+\begin{remarks}[4.5.12]
+\label{IV.2.4.5.12-fr}
+\begin{enumerate}
+\item[(i)] As noções definidas em (\EGALink{IV.4.5.2}{4.5.2}) dependem do corpo de base $k$.
+Para abreviar, e quando for necessário mencionar o corpo de base, poder-se-á
+dizer «~$k$-irredutível~» (resp. «~$k$-conexo~») em vez de
+«~geometricamente irredutível (resp. conexo) relativamente a $k$~». Note-se
+que essa terminologia, inteiramente natural no contexto dos esquemas,
+é exatamente oposta à de Weil~: nesse autor,
+«~$k$-irredutível~» (resp. «~$k$-conexo~», «~$k$-normal~», etc.) designa uma
+propriedade \emph{intrínseca} de um pré-esquema $X$, independente do corpo $k$ tomado
+como «~corpo de base~» (em outras palavras, do morfismo
+$X\to\operatorname{Spec}(k)$ escolhido)~; exprimimos essas propriedades dizendo
+simplesmente que $X$ é irredutível (resp. conexo, normal, etc.). Weil diz,
+por outro lado, «~\emph{absolutamente irredutível}~», «~\emph{absolutamente conexo}~», «~\emph{absolutamente
+normal}~», etc., para as noções correspondentes relativas ao pré-esquema
+$X\otimes_k\Omega$, onde $\Omega$ é uma extensão algebricamente fechada
+conveniente de $k$. Essa terminologia explica-se pelo ponto de vista diferente
+em que se coloca esse autor~: para ele, uma «~variedade algébrica~» $V$ é
+dada \emph{primeiro} como um objeto
+\oldpage[IV-2]{64}
+geométrico sobre um corpo \emph{algebricamente fechado} $\Omega$~; o dado de um
+«~corpo de definição~» $k$ menor (isto é, de um esquema sobre $k$ definindo
+$V$ por extensão do corpo de base a $\Omega$) é para ele uma estrutura
+suplementar e, em certa medida, secundária, de modo que sua
+qualificação de «~absoluto~» ou «~intrínseco~», de um lado, «~relativo a $k$~», de
+outro, é oposta à nossa\footnote{O ponto de vista de Zariski já é
+mais próximo do nosso, e sua terminologia em geral não está em conflito
+com a introduzida aqui.}. Evitaremos, portanto, daqui em diante utilizar o
+qualificativo «~absoluto~», que pode dar margem a confusão, e, quando
+utilizarmos a terminologia abreviada introduzida acima (em conflito com a
+terminologia corrente), remeteremos a (\EGALink{IV.4.5.12}{4.5.12}) para evitar qualquer ambiguidade.
+
+\item[(ii)] A proposição (\EGALink{IV.4.5.9}{4.5.9}) dá um critério «~birracional~» (em outras
+palavras, que depende apenas do corpo residual no ponto genérico) para que um
+$k$-pré-esquema $X$ seja geometricamente irredutível. Não há critério
+análogo para que $X$ seja geometricamente conexo. Por exemplo, tomemos
+$X=\operatorname{Spec}(\mathbf R[[T,U]]/(T^2+U^2))$ ($T,U$ indeterminadas)~;
+$X$ é um $\mathbf R$-esquema íntegro, e seu corpo de funções racionais
+$\boldsymbol{k}(x)$ é $\mathbf C((T))$, como se verifica facilmente~; $X\otimes_{\mathbf
+R}\mathbf C$ decompõe-se em duas componentes irredutíveis (as duas
+«~retas isotrópicas~») que têm um ponto comum (o ideal maximal imagem em
+$\mathbf C[[T,U]]/(T^2+U^2)$ do ideal maximal $(T)+(U)$ de
+$\mathbf C[[T,U]]$)~; portanto, $X\otimes_{\mathbf R}\mathbf C$ é conexo. Seja
+$X'$ o complementar (aberto) do ponto fechado de $X$ correspondente ao ideal
+maximal $(T)+(U)$ de $\mathbf R[[T,U]]$~; então $X'\otimes_{\mathbf R}\mathbf C$
+não é conexo, embora $X$ e $X'$ tenham o mesmo corpo de funções
+racionais.
+\end{enumerate}
+\end{remarks}
+
+\begin{proposition}[4.5.13]
+\label{IV.2.4.5.13-fr}
+Sejam $X$, $Y$ dois $k$-pré-esquemas, $f:Y\to X$ um $k$-morfismo. Suponhamos
+$Y$ geometricamente conexo e não vazio, e $X$ conexo. Então $X$ é
+geometricamente conexo.
+\end{proposition}
+
+\begin{proof}
+Sejam $\Omega$ um fecho algébrico de $k$, $X'=X_{(\Omega)}$,
+$Y'=Y_{(\Omega)}$, $f'=f_{(\Omega)}:Y'\to X'$~; é preciso mostrar que $X'$ é
+conexo. Seja $U'$ uma parte aberta e fechada não vazia de $X'$~; notemos que
+os morfismos $p:X'\to X$ e $q:Y'\to Y$ são \emph{abertos} (\EGALink{IV.2.4.10}{2.4.10}) e
+\emph{fechados}, pois $\Omega$ é extensão algébrica de $k$ (\textbf{II}, \EGALink{II.6.1.10}{6.1.10}).
+Logo $U=p(U')$ é aberto e fechado não vazio em $X$, e, portanto, igual a $X$.
+Como $Y$ é não vazio, conclui-se (\textbf{I}, \EGALink{I.3.4.7}{3.4.7}) que
+$V'=f'^{-1}(U')$ não é vazio~; além disso, é uma parte aberta e
+fechada de $Y'$, e esse último espaço é conexo por hipótese~; logo $V'=Y'$.
+Deduz-se que $U'=X'$, pois, caso contrário, o mesmo raciocínio aplicado ao conjunto
+aberto e fechado $X'\setmin U'$ mostraria que $f'^{-1}(X'\setmin U')=Y'$, o que é absurdo,
+pois $Y'$ não é vazio.
+\end{proof}
+
+\begin{corollary}[4.5.13.1]
+\label{IV.2.4.5.13.1-fr}
+\begin{enumerate}
+\item[\textup{(i)}] Sejam $X$, $Y$ dois $k$-pré-esquemas, $f:Y\to X$ um $k$-morfismo.
+Se $Y$ é geometricamente conexo e não vazio, a componente conexa $X_0$ de
+$X$ contendo $f(Y)$ é geometricamente conexa.
+\item[\textup{(ii)}] Seja $X$ um $k$-pré-esquema. Se $Y$ é uma componente irredutível
+de $X$ que é geometricamente irredutível, então a componente conexa $X_0$
+de $X$ contendo $Y$ é geometricamente conexa.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(i) Pode-se supor $Y$ reduzido, de modo que $f$ se fatora em
+$f:Y\xrightarrow{g}X_0\xrightarrow{j}X$, $X_0$
+\oldpage[IV-2]{65}
+designando o subpré-esquema reduzido de $X$ que tem $X_0$ como espaço subjacente
+(\textbf{I}, \EGALink{I.5.2.2}{5.2.2})~; basta aplicar (\EGALink{IV.4.5.13}{4.5.13}) a $g$.
+
+(ii) Considerando um pré-esquema que tem $Y$ como espaço subjacente, e
+observando que $Y$ é \emph{a fortiori} geometricamente conexo, basta
+aplicar (i) à injeção canônica $Y\to X$.
+\end{proof}
+
+\begin{corollary}[4.5.14]
+\label{IV.2.4.5.14-fr}
+Seja $X$ um $k$-pré-esquema. Se $x$ é um ponto de $X$ tal que $\boldsymbol{k}(x)$ seja uma
+extensão primária de $k$ \textup{(em particular, se $x$ é um \emph{ponto racional} de
+$X$)}, a componente conexa de $x$ em $X$ é geometricamente conexa.
+\end{corollary}
+
+\begin{proof}
+Basta aplicar (\EGALink{IV.4.5.13.1}{4.5.13.1}) a $Y=\operatorname{Spec}(\boldsymbol{k}(x))$ e ao
+morfismo canônico $Y\to X$, levando em conta (\EGALink{IV.4.5.9}{4.5.9}), que implica que
+$Y$ é geometricamente irredutível.
+\end{proof}
+
+\begin{proposition}[4.5.15]
+\label{IV.2.4.5.15-fr}
+Sejam $X$ um $k$-pré-esquema, $x$ um ponto de $X$, $k'$ o fecho algébrico
+separável de $k$ em $\boldsymbol{k}(x)$. Supõem-se verificadas as condições seguintes~:
+\begin{enumerate}
+\item[\textup{(i)}] $X$ é conexo.
+\item[\textup{(ii)}] $k'$ é uma extensão finita de $k$.
+\end{enumerate}
+Então o número geométrico das componentes conexas de $X$ é
+$\leqslant[k':k]$, e, se $k''$ é uma extensão galoisiana finita de $k$
+contendo $k'$, as componentes conexas de $X\otimes_k k''$ são
+geometricamente conexas.
+\end{proposition}
+
+Note-se que a condição (ii) é verificada se $X$ é \emph{localmente de
+tipo finito sobre} $k$.
+
+\begin{proof}
+Existem extensões galoisianas finitas $k''$ de $k$ contendo $k'$ em
+virtude da condição (ii). Ponhamos $X''=X\otimes_k k''$~; o morfismo
+projeção $p:X''\to X$ é fielmente plano e finito, logo fechado (\textbf{II}, \EGALink{II.6.1.10}{6.1.10}) e,
+portanto, (\EGALink{IV.2.3.6}{2.3.6}, (ii)) a imagem por $p$ de toda componente conexa $X''_\alpha$
+de $X''$ é igual a $X$~; $X''_\alpha$ contém, portanto, um ponto
+$x''_\alpha\in p^{-1}(x)$. Mas $p^{-1}(x)$ tem um número de pontos igual ao
+número das componentes irredutíveis de
+$\operatorname{Spec}(\boldsymbol{k}(x)\otimes_k k'')$ (\textbf{I}, \EGALink{I.3.4.9}{3.4.9}), isto é, a $[k':k]$
+(\EGALink{IV.4.3.4}{4.3.4}), e \emph{a fortiori} o número das componentes conexas de $X''$ é
+$\leqslant[k':k]$. Para todo $x''_\alpha\in p^{-1}(x)$, $\boldsymbol{k}(x''_\alpha)$ é uma
+extensão primária de $k''$ em virtude de (\EGALink{IV.4.3.5}{4.3.5}) e de (\textbf{I}, \EGALink{I.3.4.9}{3.4.9}). Pode-se, portanto,
+aplicar a $x''_\alpha$ e $X''$ o corolário (\EGALink{IV.4.5.14}{4.5.14}), que prova que todas
+as componentes conexas de $X''$ são geometricamente conexas.
+\end{proof}
+
+\begin{corollary}[4.5.16]
+\label{IV.2.4.5.16-fr}
+Sejam $X$ um $k$-pré-esquema, $(X_\alpha)$ a família de suas componentes
+conexas, e, para todo $\alpha$, seja $x_\alpha\in X_\alpha$. Supõem-se
+verificadas as condições seguintes~:
+\begin{enumerate}
+\item[\textup{(i)}] A família $(X_\alpha)$ é finita.
+\item[\textup{(ii)}] Para todo $\alpha$, o fecho algébrico separável $k'_\alpha$
+de $k$ em $\boldsymbol{k}(x_\alpha)$ é uma extensão finita de $k$.
+\end{enumerate}
+Então o número geométrico de componentes conexas de $X$ é no máximo
+$\sum_\alpha[k'_\alpha:k]$, e existe uma extensão finita separável $k''$ de
+$k$ tal que todas as componentes conexas de $X\otimes_k k''$ sejam
+geometricamente conexas.
+\end{corollary}
+
+\begin{proof}
+Notando que as componentes conexas de $X$ são abertas em virtude da
+condição (i), basta aplicar a cada um dos subpré-esquemas de $X$ induzidos
+nos abertos $X_\alpha$ o resultado de (\EGALink{IV.4.5.15}{4.5.15})~; para obter uma extensão
+$k''$ que responda à questão, basta tomar uma extensão galoisiana
+finita de $k$ contendo todos os $k'_\alpha$.
+\end{proof}
+
+\oldpage[IV-2]{66}
+
+\begin{corollary}[4.5.17]
+\label{IV.2.4.5.17-fr}
+Suponhamos que o $k$-pré-esquema $X$ contenha um ponto $x$ tal que o fecho
+algébrico separável de $k$ em $\boldsymbol{k}(x)$ seja finito sobre $k$. Para que $X$ seja
+geometricamente conexo, é necessário e suficiente que, para toda extensão finita
+separável $K$ de $k$, $X\otimes_k K$ seja conexo.
+\end{corollary}
+
+\begin{remark}[4.5.18]
+\label{IV.2.4.5.18-fr}
+Veremos no \S~8 (\EGALink{IV.8.4.5}{8.4.5}) que a conclusão de (\EGALink{IV.4.5.17}{4.5.17}) ainda é válida
+se, em vez de se supor verificada a condição do enunciado, se supõe que $X$
+é \emph{quase-compacto}.
+\end{remark}
+
+\begin{proposition}[4.5.19]
+\EGAReaderTarget{ega4.c04.prop.4-5-19}{IV.2.4.5.19-fr}
+Sejam $X$ um $k$-pré-esquema, $Z$ uma parte de $X$, $k'$ uma extensão
+algebricamente fechada de $k$, $X'=X\otimes_k k'$, $p:X'\to X$ a projeção
+canônica. Supõe-se que $Z'=p^{-1}(Z)$ esteja contido em \textup{uma única} componente
+irredutível $X'_0$ de $X'$. Então tem-se $X'_0=p^{-1}(X_0)$, onde
+$X_0=p(X'_0)$ é uma componente irredutível de $X$ contendo $Z$, e, além disso,
+$X_0$ é geometricamente irredutível. Se, ademais, $X'_0$ é a única
+componente irredutível de $X'$ que \textup{encontra} $Z'$, então $X_0$ é a única
+componente irredutível de $X$ que encontra $Z$.\NotaEdicao{A Lista~3 acrescenta o corolário (\EGALink{IV.4.5.19.3}{4.5.19.3}): se $X$ é um $k$-pré-esquema de tipo finito, irredutível mas não geometricamente irredutível, existe uma parte fechada de interior vazio que contém todos os pontos $x$ tais que $\boldsymbol{k}(x)$ seja radicial sobre $k$, em particular os pontos racionais. A demonstração acompanha o enunciado no adendo. Ver \EGALink{errata3-B20}{Lista~3, B, 20}.}
+\end{proposition}
+
+Para mostrar que $X'_0=p^{-1}(X_0)$, vamos aplicar o
+
+\begin{lemma}[4.5.19.1]
+\label{IV.2.4.5.19.1-fr}
+Sejam $T$, $T'$ dois pré-esquemas, $p:T'\to T$ um morfismo~; consideremos o
+pré-esquema $T''=T'\times_T T'$, e sejam $p_1:T''\to T'$, $p_2:T''\to T'$ as
+projeções canônicas. Para que uma parte $U'$ de $T'$ seja da forma
+$p^{-1}(U)$, onde $U\subset T$, é necessário e suficiente que se tenha
+$p_1^{-1}(U')=p_2^{-1}(U')$.
+\end{lemma}
+
+\begin{proof}
+O morfismo estrutural $q:T''\to T$ é igual a $p\circ p_1$ e a
+$p\circ p_2$ por definição, logo a relação é necessária. Inversamente,
+suponhamo-la verificada~; sejam $u'$ um ponto de $U'$, $t'$ um ponto de
+$p^{-1}(p(u'))$~; como $p(t')=p(u')$, existe um ponto $t''\in T''$ tal que
+$p_1(t'')=u'$, $p_2(t'')=t'$ (\textbf{I}, \EGALink{I.3.4.7}{3.4.7})~; logo
+$t''\in p_1^{-1}(U')=p_2^{-1}(U')$ por hipótese, e, portanto,
+$t'=p_2(t'')\in U'$, o que prova o lema.
+\end{proof}
+
+\begin{proof}
+Estabelecido esse lema, para demonstrar que $X'_0=p^{-1}(X_0)$, formemos, portanto, o
+produto $X''=X'\times_X X'$ (relativo ao morfismo $p:X'\to X$)~; se $p_1$ e
+$p_2$ são as projeções canônicas de $X''$ em $X'$, trata-se, portanto, de
+mostrar que $p_1^{-1}(X'_0)=p_2^{-1}(X'_0)$. Ora, se pusermos
+$S=\operatorname{Spec}(k)$, $S'=\operatorname{Spec}(k')$, observemos que, se
+$S''=S'\times_S S'=\operatorname{Spec}(k'\otimes_k k')$, pode-se também escrever
+$X''=X'\times_{S'}S''$. Se $\varphi'':X''\to S''$ é o morfismo estrutural,
+basta provar que, para todo $s''\in S''$, tem-se
+$p_1^{-1}(X'_0)\cap\varphi''^{-1}(s'')
+=p_2^{-1}(X'_0)\cap\varphi''^{-1}(s'')$.
+Se pusermos $T=\operatorname{Spec}(\boldsymbol{k}(s''))$,
+$U=X''\times_{S''}T=\varphi''^{-1}(s'')$, e se $v:U\to X''$ é a projeção
+canônica, trata-se, portanto, de provar que
+$U_1=v^{-1}(p_1^{-1}(X'_0))$ e $U_2=v^{-1}(p_2^{-1}(X'_0))$, que são
+componentes irredutíveis de $U$ (\EGALink{IV.4.4.5}{4.4.5}), são idênticas. Tem-se o diagrama
+\begin{equation}
+\tag{4.5.19.2}
+\label{IV.2.4.5.19.2-fr}
+\xymatrix@C=3.2em@R=3.0em{
+X\ar[d]
+  & X'\ar[l]_p\ar[d]
+  & X''\ar@<.55ex>[l]^{p_2}\ar@<-.55ex>[l]_{p_1}
+       \ar[d]^{\varphi''}
+  & U\ar[l]_v\ar[d]
+\\
+S
+  & S'\ar[l]
+  & S''\ar@<.55ex>[l]\ar@<-.55ex>[l]
+  & T\ar[l]
+}
+\end{equation}
+Por construção, $U_1$ e $U_2$ contêm ambas o conjunto
+$w^{-1}(Z)$, onde
+\[
+w=p\circ p_1\circ v=p\circ p_2\circ v.
+\]
+\oldpage[IV-2]{67}
+Ora, existe um corpo $K$, extensão comum de $k'$ e de $\boldsymbol{k}(s'')$, de modo
+que, pondo-se $P=\operatorname{Spec}(K)$, o diagrama
+\[
+\xymatrix@C=3.5em@R=3em{
+S'\ar[d] & P\ar[l]\ar[d]\\
+S & T\ar[l]
+}
+\]
+seja comutativo~; pondo-se $Q=X\otimes_k K$, o diagrama
+\[
+\xymatrix@C=3.5em@R=3em{
+X'\ar[d]_p & Q\ar[l]_q\ar[d]^r\\
+X & U\ar[l]^w
+}
+\]
+é, portanto, também comutativo, e as duas componentes irredutíveis
+$r^{-1}(U_1)$ e $r^{-1}(U_2)$ de $Q$ (\EGALink{IV.4.4.5}{4.4.5}) contêm, por conseguinte,
+$q^{-1}(Z')$. Ora, em virtude de (\EGALink{IV.4.4.5}{4.4.5}), as imagens
+$q(r^{-1}(U_1))$ e $q(r^{-1}(U_2))$ são componentes irredutíveis de $X'$
+contendo $Z'$~; são, portanto, ambas iguais a $X'_0$, logo
+$r^{-1}(U_1)=r^{-1}(U_2)$ em virtude de (\EGALink{IV.4.4.5}{4.4.5}), e, finalmente, $U_1=U_2$.
+
+Como $p$ é sobrejetivo e $X'_0$ domina uma componente irredutível de
+$X$, $X_0=p(X'_0)$ é uma componente irredutível de $X$ contendo $Z$, e,
+como $p^{-1}(X_0)$ é uma componente irredutível de $X'$, $X_0$ é
+geometricamente irredutível.
+
+Para provar a última afirmação, seja $X_1$ uma segunda componente
+irredutível de $X$ encontrando $Z$. Tomando $z\in Z\cap X_1$, vê-se que
+existe uma componente irredutível de $X'$ encontrando $Z'$ e dominando $X_1$
+(\EGALink{IV.2.3.5}{2.3.5})~; mas, como $X'_0$ é por hipótese a única componente irredutível
+de $X'$ encontrando $Z'$, tem-se necessariamente $X_1=X_0$.
+\end{proof}
+
+\begin{remark}[4.5.20]
+\label{IV.2.4.5.20-fr}
+O fato de $Z'$ estar contido em uma única componente irredutível $X'_0$ de
+$X'$ \emph{não implica} que $X_0=p(X'_0)$ seja a única componente
+irredutível de $X$ contendo $Z$. Tomemos, com efeito, $k=\mathbf R$,
+$k'=\mathbf C$, e para $X$ o $k$-esquema obtido por colagem\footnote{A
+técnica de «~colagem~» de pré-esquemas será desenvolvida em detalhe no
+cap.~V~; para o caso considerado aqui (em que se trata de curvas algébricas), pode-se
+consultar [38], p.~68--71.} em um ponto (não genérico) de
+$X_1=\operatorname{Spec}(\mathbf R[S,T]/(S^2+T^2+1))$ e de
+$X_2=\operatorname{Spec}(\mathbf C[T])$ (os anéis locais dessas duas curvas
+em cada um de seus pontos fechados tendo o mesmo corpo residual isomorfo a
+$\mathbf C$)~; $X_1$ e $X_2$ identificam-se às duas componentes irredutíveis
+de $X$~; se $x$ é seu ponto comum, $p^{-1}(x)$ é formado por dois pontos
+distintos $y'$, $z'$, $p^{-1}(X_1)$ é irredutível, e $p^{-1}(X_2)$ é soma
+de duas componentes irredutíveis $Y'$, $Z'$ de $X'$ tais que $y'\in Y'$ e
+$z'\in Z'$, de modo que $p^{-1}(x)$ está contido em apenas uma
+componente irredutível de $X'$.
+\end{remark}
+
+\begin{proposition}[4.5.21]
+\label{IV.2.4.5.21-fr}
+Seja $k$ um corpo separavelmente fechado, e seja $k'$ um fecho algébrico de
+$k$. Para todo $k$-pré-esquema $X$, a projeção canônica
+$X\otimes_k k'\to X$ é um homeomorfismo universal.
+\oldpage[IV-2]{68}
+Em particular, as componentes irredutíveis \textup{(resp.} conexas\textup{)} de $X$ são
+geometricamente irredutíveis \textup{(resp.} geometricamente conexas\textup{)}.
+\end{proposition}
+
+\begin{proof}
+Por definição, $k'$ é uma extensão radicial de $k$~; o morfismo
+$\operatorname{Spec}(k')\to\operatorname{Spec}(k)$ é inteiro, sobrejetivo e
+radicial, logo a primeira afirmação resulta de (\EGALink{IV.2.4.5}{2.4.5}, (i))~; a segunda resulta dela,
+em vista de (\EGALink{IV.4.5.1}{4.5.1}).
+\end{proof}
+
+
+%
+%
+\subsection{Pré-esquemas algébricos geometricamente reduzidos.}
+\label{subsection:IV.2.4.6-fr}
+
+\begin{proposition}[4.6.1]
+\label{IV.2.4.6.1-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema, $\Omega$ uma extensão perfeita de
+$k$. As condições seguintes são equivalentes~:
+\begin{enumerate}
+\item[\textup{a)}] Para todo $k$-pré-esquema reduzido $S$, $X\times_k S$ é reduzido.
+\item[\textup{b)}] Para toda extensão $K$ de $k$, $X\otimes_k K$ é reduzido.
+\item[\textup{c)}] $X\otimes_k\Omega$ é reduzido.
+\item[\textup{d)}] Para toda extensão radicial finita $k'$ de $k$, $X\otimes_k k'$ é
+reduzido.
+\item[\textup{e)}] $X$ é reduzido e, para toda componente irredutível $X_\alpha$ de
+$X$, de ponto genérico $x_\alpha$, $\boldsymbol{k}(x_\alpha)$ é uma extensão separável de
+$k$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+É trivial que \emph{a)} $\Rightarrow$ \emph{b)} $\Rightarrow$ \emph{c)}~; como $k'$ pode ser
+considerada como subextensão de $\Omega$, viu-se (\EGALink{IV.4.4.1}{4.4.1}) que \emph{c)} implica
+\emph{d)}. Mostremos que \emph{d)} implica \emph{e)}. Tomando $k'=k$, vê-se primeiro que $X$
+é reduzido~; para provar que $\boldsymbol{k}(x_\alpha)$ é separável sobre $k$, basta
+mostrar que $\boldsymbol{k}(x_\alpha)\otimes_k k'$ é um anel reduzido para toda extensão
+finita radicial $k'$ de $k$ (\EGALink{IV.4.3.5}{4.3.5}). Pode-se limitar ao caso em que
+$X=\operatorname{Spec}(A)$ é afim, sendo $A$ uma $k$-álgebra reduzida~; então,
+por hipótese, o anel $A\otimes_k k'$ é reduzido (\textbf{I}, \EGALink{I.5.1.4}{5.1.4}) e
+$\boldsymbol{k}(x_\alpha)\otimes_k k'$ é um anel de frações desse anel, logo é
+reduzido $(\mathbf{0}_{\mathrm I},\EGALink{0.1.2.8}{1.2.8})$. Finalmente, para provar que \emph{e)} implica \emph{a)}, pode-se
+limitar ao caso em que $X=\operatorname{Spec}(A)$, $S=\operatorname{Spec}(B)$ são
+afins, sendo $A$ e $B$ $k$-álgebras. Os $\boldsymbol{k}(x_\alpha)$ são os corpos de
+frações dos anéis quocientes $A/\mathfrak p_\alpha$, onde
+$\mathfrak p_\alpha=\mathfrak j_{x_\alpha}$ são os ideais primos minimais de
+$A$~; como, por hipótese, $\bigcap_\alpha\mathfrak p_\alpha=0$, $A$ está contido
+no produto $\prod_\alpha A/\mathfrak p_\alpha$, logo em
+$\prod_\alpha \boldsymbol{k}(x_\alpha)$~; pode-se da mesma forma considerar $B$ como uma
+subálgebra de um produto $\prod_\beta L_\beta$ de extensões de $k$. Resulta
+que $A\otimes_k B$ se identifica a uma subálgebra de
+$\left(\prod_\alpha \boldsymbol{k}(x_\alpha)\right)\otimes_k
+\left(\prod_\beta L_\beta\right)$,
+e esse produto tensorial identifica-se, por sua vez, a uma subálgebra de
+$\prod_{\alpha,\beta}\bigl(\boldsymbol{k}(x_\alpha)\otimes_k L_\beta\bigr)$
+(Bourbaki, \emph{Alg.}, cap.~II, 3\textsuperscript{a} ed., \S~7,
+n\textsuperscript{o}~7, prop.~15). Ora, por hipótese, os
+$\boldsymbol{k}(x_\alpha)\otimes_k L_\beta$ são reduzidos (\EGALink{IV.4.3.5}{4.3.5}), logo o mesmo vale para
+$A\otimes_k B$.
+\end{proof}
+
+\begin{definition}[4.6.2]
+\label{IV.2.4.6.2-fr}
+Se as condições equivalentes \textup{a)} a \textup{e)} da proposição \textup{(\EGALink{IV.4.6.1}{4.6.1})} são
+satisfeitas, diz-se que $X$ é \emph{separável} (ou \emph{geometricamente reduzido},
+ou \emph{universalmente reduzido}) \textup{sobre} $k$. Diz-se que um $k$-pré-esquema $X$ é
+\emph{geometricamente íntegro sobre} $k$ se, para toda extensão $K$ de $k$,
+$X\otimes_k K$ é íntegro~; equivale (em virtude de \textup{(\EGALink{IV.4.6.1}{4.6.1})}) a dizer
+que $X$ é separável e geometricamente irredutível sobre $k$.
+\end{definition}
+
+Dir-se-á que uma $k$-álgebra $A$ (comutativa) é \emph{separável} se
+$\operatorname{Spec}(A)$ é separável sobre $k$~; isso significa, portanto, que, para
+toda extensão $K$ de $k$, o anel $A_{(K)}=A\otimes_k K$ é reduzido.
+Note-se que essa definição coincide com a de Bourbaki, \emph{Alg.},
+cap.~VIII,
+\oldpage[IV-2]{69}
+\S~7, n\textsuperscript{o}~5, def.~1, quando $A$ é de posto \emph{finito} sobre
+$k$ (\emph{loc. cit.}, cor. da prop.~7), mas não em geral, podendo uma $k$-álgebra
+ter um radical $\neq0$ mesmo que seja íntegra.
+
+\begin{corollary}[4.6.3]
+\label{IV.2.4.6.3-fr}
+Seja $X$ um $k$-pré-esquema íntegro~; para que $X$ seja geometricamente reduzido
+\textup{(resp.} geometricamente íntegro\textup{)} sobre $k$, é necessário e suficiente que seu corpo de
+funções racionais $\mathrm R(X)$ seja uma extensão separável \textup{(resp.}
+separável e primária\textup{)} de $k$.
+\end{corollary}
+
+\begin{proof}
+Isso resulta imediatamente de (\EGALink{IV.4.5.9}{4.5.9}) e (\EGALink{IV.4.6.1}{4.6.1}).
+\end{proof}
+
+\begin{corollary}[4.6.4]
+\label{IV.2.4.6.4-fr}
+Seja $X$ um $k$-pré-esquema reduzido. Então, para toda extensão separável $k'$ de
+$k$, $X'=X\otimes_k k'$ é reduzido.
+\end{corollary}
+
+\begin{proof}
+Basta aplicar a equivalência de \emph{a)} e \emph{e)} em (\EGALink{IV.4.6.1}{4.6.1}), substituindo
+$X$ por $\operatorname{Spec}(k')$ e $S$ por $X$.
+\end{proof}
+
+\begin{proposition}[4.6.5]
+\label{IV.2.4.6.5-fr}
+\begin{enumerate}
+\item[\textup{(i)}] Sejam $X$ um $k$-pré-esquema, $K$ uma extensão de $k$. Para que $X$
+seja geometricamente reduzido \textup{(resp.} geometricamente íntegro\textup{)} sobre $k$, é necessário e
+suficiente que $X\otimes_k K$ seja geometricamente reduzido \textup{(resp.} geometricamente
+íntegro\textup{)} sobre $K$.
+\item[\textup{(ii)}] Sejam $X$, $Y$ dois $k$-pré-esquemas. Se $X$ e $Y$ são
+geometricamente reduzidos \textup{(resp.} geometricamente íntegros\textup{)} sobre $k$, o mesmo
+vale para $X\times_k Y$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A afirmação (i) é consequência trivial das definições e de (\EGALink{IV.4.4.1}{4.4.1}). Para
+demonstrar a parte da afirmação de (ii) relativa à separabilidade, observa-se
+que, se $\Omega$ é uma extensão algebricamente fechada de $k$, tem-se
+$(X\times_k Y)\otimes_k\Omega=X\times_k(Y\otimes_k\Omega)$~;
+como $Y\otimes_k\Omega$ é reduzido, o mesmo vale para
+$X\times_k(Y\otimes_k\Omega)$ em virtude de (\EGALink{IV.4.6.1}{4.6.1}, \emph{a)}). O restante da afirmação
+(ii) resulta do que precede e de (\EGALink{IV.4.5.8}{4.5.8}, (ii)).
+\end{proof}
+
+\begin{proposition}[4.6.6]
+\label{IV.2.4.6.6-fr}
+Seja $X$ um $k$-pré-esquema de tipo finito. Existe uma extensão radicial finita
+$k'$ de $k$ tal que $(X_{(k')})_{\mathrm{red}}$ seja geometricamente reduzido
+sobre $k'$.
+\end{proposition}
+
+\begin{proof}
+Como $X$ pode ser coberto por um número finito de abertos afins $U_i$, pode-se
+limitar ao caso em que $X$ é afim~: com efeito, se, para cada $i$, $k_i$
+é uma extensão radicial finita de $k$ tal que
+$(U_i\otimes_k k_i)_{\mathrm{red}}$ seja geometricamente reduzido sobre $k_i$, pode-se
+supor que os $k_i$ estejam contidos em uma mesma extensão radicial
+finita $k'$ de $k$~; $(U_i\otimes_k k')_{\mathrm{red}}$ identifica-se a
+$(U_i\otimes_k k_i)_{\mathrm{red}}\otimes_{k_i}k'$
+em virtude de (\textbf{I}, \EGALink{I.5.1.8}{5.1.8}), logo é geometricamente reduzido sobre $k'$ por hipótese,
+e o mesmo vale, portanto, para $(X\otimes_k k')_{\mathrm{red}}$. Suponhamos, pois,
+que $X=\operatorname{Spec}(A)$, onde $A$ é uma $k$-álgebra de tipo finito, e
+seja $\Omega$ um fecho algébrico de $k$. Designemos por $\mathfrak N'$ o
+nilradical de $A\otimes_k\Omega$~; como $A\otimes_k\Omega$ é um anel
+noetheriano, $\mathfrak N'$ é um ideal gerado por um número finito de elementos
+da forma
+$y_i=\sum_j x_{ij}\otimes\xi_{ij}$ onde $x_{ij}\in A$, $\xi_{ij}\in\Omega$.
+Sejam $K$ uma subextensão finita de $\Omega$ contendo os $\xi_{ij}$, e
+$\mathfrak N$ o ideal de $A\otimes_k K$ gerado pelos $y_i$
+($A\otimes_k K$ sendo identificado a um subanel de $A\otimes_k\Omega$)~; é
+claro que os $y_i$ são nilpotentes em $A\otimes_k K$~; por outro lado,
+como $\mathfrak N\otimes_K\Omega=\mathfrak N'$ (e, portanto,
+$\mathfrak N'\cap(A\otimes_k K)=\mathfrak N$), $\mathfrak N$ contém o
+nilradical de $A\otimes_k K$, logo é igual a esse nilradical. Como
+$(A\otimes_k\Omega)/\mathfrak N'
+=\bigl((A\otimes_k K)/\mathfrak N\bigr)\otimes_K\Omega$,
+vê-se que $(X\otimes_k K)_{\mathrm{red}}\otimes_K\Omega$ é reduzido e, por
+conseguinte (\EGALink{IV.4.6.1}{4.6.1}), $(X_{(K)})_{\mathrm{red}}$ é geometricamente reduzido sobre $K$.
+Substituindo $K$ pela extensão quase-galoisiana sobre $k$ que ele gera em
+$\Omega$, vê-se por (\textbf{I}, \EGALink{I.5.1.8}{5.1.8}) que se pode supor, além disso, $K$
+quase-galoisiana sobre $k$, logo extensão separável de uma extensão radicial
+finita $k'$ de $k$ (Bourbaki, \emph{Alg.}, cap.~V, \S~10,
+n\textsuperscript{o}~9, prop.~14). Em virtude
+\oldpage[IV-2]{70}
+de (\textbf{I}, \EGALink{I.5.1.8}{5.1.8}), $(X_{(k')})_{\mathrm{red}}\otimes_{k'}K$ é isomorfo a
+$(X_{(K)})_{\mathrm{red}}$, logo é geometricamente reduzido~; o mesmo vale então
+para $(X_{(k')})_{\mathrm{red}}$ em virtude de (\EGALink{IV.4.6.5}{4.6.5}, (i)).
+\end{proof}
+
+\begin{corollary}[4.6.7]
+\label{IV.2.4.6.7-fr}
+Se $K$ é uma extensão de tipo finito de $k$, existe uma extensão radicial
+finita $k'$ de $k$ tal que os corpos residuais do anel semilocal
+$K\otimes_k k'$ sejam separáveis sobre $k'$.
+\end{corollary}
+
+\begin{proof}
+Basta aplicar (\EGALink{IV.4.6.6}{4.6.6}) a $X=\operatorname{Spec}(A)$, onde $A$ é uma
+$k$-álgebra de tipo finito cujo corpo de frações é $K$.
+\end{proof}
+
+\begin{corollary}[4.6.8]
+\label{IV.2.4.6.8-fr}
+Seja $X$ um $k$-pré-esquema de tipo finito. Existe uma extensão finita $k'$ de
+$k$ tal que $(X_{(k')})_{\mathrm{red}}$ seja geometricamente reduzido sobre $k'$
+e que as componentes irredutíveis de $X_{(k')}$ sejam geometricamente
+irredutíveis e as componentes conexas de $X_{(k')}$ geometricamente
+conexas.
+\end{corollary}
+
+\begin{proof}
+Isso resulta imediatamente de (\EGALink{IV.4.6.6}{4.6.6}), de (\EGALink{IV.4.5.10}{4.5.10}) e (\EGALink{IV.4.5.15}{4.5.15}).
+\end{proof}
+
+\begin{definition}[4.6.9]
+\label{IV.2.4.6.9-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema, $x$ um ponto de $X$. Diz-se que $X$
+é \emph{geometricamente reduzido} (ou \emph{separável}) \textup{(resp.}
+\emph{geometricamente pontualmente íntegro}) no ponto $x$ sobre $k$ se, para
+toda extensão $k'$ de $k$ e todo ponto $x'$ de
+$X'=X\otimes_k k'$ sobre $x$, $X'$ é reduzido \textup{(resp.} íntegro) em $x'$
+\textup{(isto é,} $\mathcal O_{X',x'}$ é reduzido \textup{(resp.} íntegro)). Diz-se que $X$ é
+\emph{geometricamente pontualmente íntegro} se $X$ é geometricamente
+pontualmente íntegro em todos os seus pontos, em outras palavras, se, para toda
+extensão $k'$ de $k$, todos os anéis locais de $X\otimes_k k'$ são íntegros
+\textup{(caso em que também se diz que $X\otimes_k k'$ é} pontualmente íntegro\textup{)}.
+\end{definition}
+
+Notemos que, para que $X$ seja geometricamente reduzido sobre $k$ (\EGALink{IV.4.6.2}{4.6.2}), é necessário
+e suficiente que seja geometricamente reduzido sobre $k$ em todo ponto $x\in X$.
+
+\begin{proposition}[4.6.10]
+\label{IV.2.4.6.10-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema, $k'$ uma extensão de $k$, $x'$ um
+ponto de $X'=X\otimes_k k'$, $x$ sua imagem em $X$. Para que $X$ seja
+geometricamente reduzido \textup{(resp.} geometricamente pontualmente íntegro) em $x$
+sobre $k$, é necessário e suficiente que $X'$ o seja em $x'$ sobre $k'$. Em particular,
+para que $X$ seja geometricamente pontualmente íntegro sobre $k$, é necessário e
+suficiente que $X'$ seja geometricamente pontualmente íntegro sobre $k'$.
+\end{proposition}
+
+\begin{proof}
+Basta provar a primeira afirmação. Sendo a condição evidentemente
+necessária, provemos que é suficiente. Suponhamos, portanto, $X'$
+geometricamente reduzido (resp. geometricamente pontualmente íntegro) no ponto
+$x'$ sobre $k'$ e provemos que $X$ o é no ponto $x$ sobre $k$, em outras palavras, que,
+para toda extensão $k''$ de $k$ e todo ponto $x''$ de
+$X''=X\otimes_k k''$ sobre $x$, $\mathcal O_{X'',x''}$ é reduzido (resp.
+íntegro). Para isso, notemos que existe um ponto $z$ de $X'\times_X X''$ que
+se projeta em $x'$ e $x''$ (\textbf{I}, \EGALink{I.3.4.7}{3.4.7}). Seja $s$ o ponto de
+$\operatorname{Spec}(k'\otimes_k k'')$ imagem de $z$ (\textbf{I}, \EGALink{I.3.4.9}{3.4.9})~; ponhamos
+$K=\boldsymbol{k}(s)$, $Z=X\otimes_k K$, de modo que $K$ pode ser considerado como
+extensão composta de $k'$ e $k''$, e $z$ como um ponto de $Z$ cuja imagem
+em $X'$ (resp. $X''$) é $x'$ (resp. $x''$). Como $X'$ é
+geometricamente reduzido (resp. geometricamente pontualmente íntegro) no ponto
+$x'$ sobre $k'$, o anel $\mathcal O_{Z,z}$ é reduzido (resp. íntegro), e, como
+$\mathcal O_{Z,z}$ é um $\mathcal O_{X'',x''}$-módulo fielmente plano,
+segue-se que $\mathcal O_{X'',x''}$ é reduzido (resp. íntegro)
+$(\mathbf{0}_{\mathrm I},\EGALink{0.6.5.1}{6.5.1})$.
+\end{proof}
+
+\begin{corollary}[4.6.11]
+\label{IV.2.4.6.11-fr}
+Suponhamos $k$ perfeito \textup{(resp.} algebricamente fechado). Para que $X$ seja
+geometricamente reduzido \textup{(resp.} geometricamente pontualmente íntegro) no ponto
+$x$ sobre $k$, é necessário e suficiente que $\mathcal O_{X,x}$ seja reduzido \textup{(resp.}
+íntegro).
+\end{corollary}
+
+\begin{proof}
+Isso é evidentemente necessário. Inversamente, se essa condição é satisfeita,
+então, para toda extensão $k'$ de $k$,
+$\operatorname{Spec}(\mathcal O_{X,x})\otimes_k k'$ é reduzido (\EGALink{IV.4.6.4}{4.6.4}) (resp.
+íntegro (\EGALink{IV.4.4.4}{4.4.4}))~;
+\oldpage[IV-2]{71}
+logo, para todo ponto $x'$ de $X'=X\otimes_k k'$ sobre $x$,
+$\mathcal O_{X',x'}$, que é isomorfo a um anel local de
+$\operatorname{Spec}(\mathcal O_{X,x})\otimes_k k'$, é reduzido (resp.
+íntegro).
+\end{proof}
+
+\begin{proposition}[4.6.12]
+\label{IV.2.4.6.12-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema, $x$ um ponto de $X$, $\Omega$ uma
+extensão perfeita de $k$. As condições seguintes são equivalentes~:
+\begin{enumerate}
+\item[\textup{a)}] $X$ é geometricamente reduzido sobre $k$ no ponto $x$, em outras palavras,
+para toda extensão $k'$ de $k$ e todo ponto $x'$ de
+$X'=X\otimes_k k'$ sobre $x$, $\mathcal O_{X',x'}$ é reduzido.
+\item[\textup{b)}] O pré-esquema $X\otimes_k\Omega$ é reduzido em um ponto sobre
+$x$.
+\item[\textup{c)}] Para toda extensão finita radicial $k'$ de $k$,
+$X'=X\otimes_k k'$ é reduzido no único ponto sobre $x$.
+\item[\textup{d)}] $\operatorname{Spec}(\mathcal O_{X,x})$ é geometricamente reduzido
+sobre $k$.
+\item[\textup{e)}] $\mathcal O_{X,x}$ é reduzido e, para toda componente irredutível
+$Z$ de $X$ contendo $x$, de ponto genérico $z$, $\boldsymbol{k}(z)$ é uma extensão
+\emph{separável} de $k$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+As implicações \emph{d)} $\Rightarrow$ \emph{a)} $\Rightarrow$ \emph{b)} $\Rightarrow$ \emph{c)} são
+imediatas, levando em conta, para a última, (\EGALink{IV.4.6.10}{4.6.10}), (\EGALink{IV.4.6.11}{4.6.11}) e o fato de
+que toda extensão radicial de $k$ é isomorfa a uma subextensão de
+$\Omega$. Provemos que \emph{c)} implica \emph{d)}. Basta mostrar que, para toda
+extensão radicial finita $k'$ de $k$, $\mathcal O_{X,x}\otimes_k k'$ é
+reduzido (\EGALink{IV.4.6.1}{4.6.1})~; ora, esse anel é o anel local de $X'=X\otimes_k k'$ no
+único ponto $x'$ de $X'$ sobre $x$ (\textbf{I}, \EGALink{I.3.5.8}{3.5.8} e \EGALink{I.3.5.7}{3.5.7})~; é, portanto,
+reduzido em virtude da hipótese \emph{c)}. Finalmente, a equivalência de \emph{d)} e de \emph{e)}
+resulta da equivalência de \emph{b)} e \emph{e)} em (\EGALink{IV.4.6.1}{4.6.1}), pois as componentes
+irredutíveis de $X$ contendo $x$ correspondem biunivocamente às componentes
+irredutíveis de $\operatorname{Spec}(\mathcal O_{X,x})$ (\textbf{I}, \EGALink{I.2.4.2}{2.4.2}).
+\end{proof}
+
+\begin{corollary}[4.6.13]
+\label{IV.2.4.6.13-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.4.6.12}{4.6.12})}, suponhamos, além disso, que $X$ seja localmente
+noetheriano. Então as condições a) a e) de \textup{(\EGALink{IV.4.6.12}{4.6.12})} equivalem também à
+seguinte~:
+\begin{enumerate}
+\item[\textup{f)}] Existe uma vizinhança aberta $U$ de $x$ que é geometricamente
+reduzida sobre $k$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Com efeito, essa condição implica trivialmente que $X$ é geometricamente
+reduzido no ponto $x$ sobre $k$. Inversamente, se isso ocorre, como o anel
+$\mathcal O_{X,x}$ é reduzido, existe uma vizinhança aberta $U$ de $x$ em
+$X$ que é reduzida (\textbf{I}, \EGALink{I.6.1.13}{6.1.13})~; tomando $U$ suficientemente pequeno, pode-se, além disso,
+supor que $U$ não encontre nenhuma das componentes irredutíveis de $X$ que não
+contêm $x$. Então o critério (\EGALink{IV.4.6.12}{4.6.12}, \emph{e)}) prova que $U$ é
+geometricamente reduzido sobre $k$, levando em conta o critério (\EGALink{IV.4.6.1}{4.6.1}, \emph{e)}).
+\end{proof}
+
+Resulta de (\EGALink{IV.4.6.13}{4.6.13}) que, quando $X$ é localmente noetheriano, o conjunto
+dos $x\in X$ em que $X$ é geometricamente reduzido sobre $k$ é \emph{aberto}, e
+é o maior aberto de $X$ que é geometricamente reduzido sobre $k$.
+
+\begin{env}[4.6.14]
+\label{IV.2.4.6.14-fr}
+Resulta de (\EGALink{IV.4.6.10}{4.6.10}) e (\EGALink{IV.4.6.11}{4.6.11}) que, se $\Omega$ é uma extensão
+algebricamente fechada de $k$, equivale a dizer que $X$ é
+geometricamente pontualmente íntegro no ponto $x$, ou que $X\otimes_k\Omega$
+é íntegro em \emph{um} ponto sobre $x$.
+
+Para que $X$ seja geometricamente pontualmente íntegro no ponto $x$, é
+necessário que $X$ seja íntegro no ponto $x$ e que, se $z$ é o ponto
+genérico da única componente irredutível de $X$ contendo $x$, $\boldsymbol{k}(z)$ seja
+uma extensão separável de $k$~; isso resulta de (\EGALink{IV.4.6.10}{4.6.10}). Mas essas condições
+\emph{não são suficientes}, como resulta do exemplo (\EGALink{IV.4.5.12}{4.5.12}, (ii)).
+Uma condição suficiente, mas não necessária, é que $X$ seja geometricamente
+reduzido no ponto $x$ e pertença a uma única componente irredutível de
+$X$, que
+\oldpage[IV-2]{72}
+se supõe, além disso, \emph{geometricamente irredutível}~; se, ademais, $X$ é
+localmente noetheriano, há então uma vizinhança aberta de $x$ em $X$ que é
+\emph{geometricamente íntegra}.
+\end{env}
+
+Recordemos que, se um pré-esquema \emph{localmente noetheriano} é pontualmente íntegro,
+é \emph{localmente íntegro} (\textbf{I}, \EGALink{I.6.1.13}{6.1.13}). Se um $k$-pré-esquema $X$, localmente de
+tipo finito sobre $k$, é geometricamente pontualmente íntegro sobre $k$,
+resulta, portanto, dessa observação que, para toda extensão $k'$ de $k$,
+$X\otimes_k k'$ é \emph{localmente íntegro} (diz-se ainda, nesse caso, que
+$X$ é \emph{geometricamente localmente íntegro}).
+
+\begin{proposition}[4.6.15]
+\label{IV.2.4.6.15-fr}
+\begin{enumerate}
+\item[\textup{(i)}] Sejam $k$ um corpo, $X$ um $k$-pré-esquema de tipo finito. Para que $X$
+seja geometricamente pontualmente íntegro, é necessário e suficiente que seja
+geometricamente reduzido e que o número geométrico de suas componentes
+irredutíveis seja igual ao número geométrico de suas componentes conexas.
+\item[\textup{(ii)}] Seja $X$ um pré-esquema localmente de tipo finito sobre $k$. Se $X$ é
+geometricamente pontualmente íntegro em um ponto $x$, existe uma vizinhança
+aberta $U$ de $x$ que é geometricamente pontualmente íntegra. Em outras
+palavras, o conjunto dos $x\in X$ em que $X$ é geometricamente pontualmente
+íntegro é aberto em $X$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\begin{enumerate}
+\item[(i)] Dada uma extensão algebricamente fechada $\Omega$ de $k$,
+$X_{(\Omega)}$ é pontualmente íntegro (ou localmente íntegro, o que
+equivale, pois $X_{(\Omega)}$ é noetheriano) se e somente se é
+reduzido e se o número de suas componentes conexas é igual ao número de suas
+componentes irredutíveis (\textbf{I}, \EGALink{I.6.1.10}{6.1.10}). Basta então aplicar (\EGALink{IV.4.5.1}{4.5.1}),
+(\EGALink{IV.4.6.1}{4.6.1}) e a primeira observação de (\EGALink{IV.4.6.14}{4.6.14}).
+
+\item[(ii)] Sendo a questão local em $X$, pode-se limitar ao caso em que $X$
+é um pré-esquema de tipo finito sobre $k$. Além disso, sabe-se que há uma vizinhança
+aberta de $x$ em $X$ que é geometricamente reduzida (\EGALink{IV.4.6.13}{4.6.13}), logo se pode
+supor $X$ geometricamente reduzido. Existe então uma extensão finita $k'$
+de $k$ tal que $X'=X\otimes_k k'$ seja reduzido e suas componentes
+irredutíveis sejam geometricamente irredutíveis (\EGALink{IV.4.6.8}{4.6.8}). Seja
+$p:X'\to X$ a projeção canônica, que é um morfismo finito sobrejetivo, e
+sejam $x'_j$ ($1\leqslant j\leqslant r$) os pontos de $p^{-1}(x)$~; por
+hipótese, $X'$ é íntegro em cada um dos $x'_j$, logo cada $x'_j$ tem uma
+vizinhança aberta $V'_j$ em $X'$ que é íntegra. Como $p$ é fechado
+(\textbf{II}, \EGALink{II.6.1.10}{6.1.10}), cada um dos $p(V'_j)$ é uma vizinhança de $x$, logo existe uma
+vizinhança aberta $U$ de $x$ tal que $p^{-1}(U)$ esteja contido na união
+dos $V'_j$ e seja, portanto, íntegro em cada um de seus pontos, logo localmente
+íntegro. As componentes irredutíveis de $p^{-1}(U)$ são, portanto, abertas e
+duas a duas disjuntas, e, como são geometricamente irredutíveis
+(\EGALink{IV.4.5.9}{4.5.9}), $p^{-1}(U)=U\otimes_k k'$ é geometricamente pontualmente íntegro
+em virtude de (i), e o mesmo vale, portanto, para $U$ por definição.
+\end{enumerate}
+\end{proof}
+
+\begin{proposition}[4.6.16]
+\label{IV.2.4.6.16-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema localmente noetheriano, $\mathscr F$
+um $\mathcal O_X$-Módulo coerente. As condições seguintes são
+equivalentes~:
+\begin{enumerate}
+\item[\textup{a)}] Para toda extensão de tipo finito $k'$ de $k$, pondo-se
+$X'=X\otimes_k k'$, então $\mathscr F'=\mathscr F\otimes_k k'$ é um
+$\mathcal O_{X'}$-Módulo reduzido \textup{(\EGALink{IV.3.2.2}{3.2.2})}.
+\item[\textup{b)}] Para toda extensão finita radicial $k'$ de $k$, $\mathscr F'$ é
+um $\mathcal O_{X'}$-Módulo reduzido.
+\item[\textup{c)}] $\mathscr F$ é reduzido e, se $\mathscr J$ é o Ideal de
+$\mathcal O_X$ anulador de $\mathscr F$, o subpré-esquema fechado definido por
+$\mathscr J$ é geometricamente reduzido sobre $k$.
+\end{enumerate}
+
+\oldpage[IV-2]{73}
+
+Além disso, se $X$ é localmente de tipo finito sobre $k$, essas condições são também
+equivalentes à seguinte~:
+\begin{enumerate}
+\item[\textup{d)}] Para toda extensão $k'$ de $k$ \textup{(ou} para \emph{uma} extensão
+algebricamente fechada $k'$ de $k$), $\mathscr F'$ é um
+$\mathcal O_{X'}$-Módulo reduzido.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+É claro que \emph{a)} implica \emph{b)}. A condição \emph{b)} implica primeiro que
+$\mathscr F$ é reduzido~: isso significa (\EGALink{IV.3.2.3}{3.2.3}) que, se $Y$ é o
+subpré-esquema fechado de $X$ definido pelo Ideal coerente $\mathscr J$ de
+$\mathcal O_X$, anulador de $\mathscr F$, $Y$ é \emph{reduzido}, e há um
+$\mathcal O_Y$-Módulo coerente livre de torção $\mathscr G$ de posto~1 sobre toda
+componente irredutível de $Y$, tal que $j_*(\mathscr G)=\mathscr F$,
+sendo $j:Y\to X$ a injeção canônica. Ora, para \emph{toda} extensão $k'$ de $k$,
+o anulador de $\mathscr F'$ é $\mathscr J'=\mathscr J\otimes_k k'$, sendo
+plano o morfismo projeção $X'\to X$ (\EGALink{IV.2.1.11}{2.1.11})~; o subpré-esquema fechado de
+$X'$ definido por $\mathscr J'$ é $Y'=Y\otimes_k k'$, e, se
+$j':Y'\to X'$ é a injeção canônica, e
+$\mathscr G'=\mathscr G\otimes_k k'$, tem-se $\mathscr F'=j'_*(\mathscr G')$.
+Notemos também que, para toda extensão $k'$ de $k$ tal que $X'$ seja
+localmente noetheriano, $\mathscr F'$ não tem ciclo primo associado imerso
+(\EGALink{IV.4.2.7}{4.2.7}). Além disso, todo ponto maximal $y'$ de $Y'$ está sobre um ponto
+maximal $y$ de $Y$~; como $\mathscr G_y$ é isomorfo a
+$\mathcal O_{Y,y}$, $\mathscr G'_{y'}$ é isomorfo a
+$\mathcal O_{Y',y'}$. Vê-se, portanto (por (\EGALink{IV.3.2.3}{3.2.3})), que equivale a dizer
+que $\mathscr F'$ é reduzido ou que o pré-esquema $Y'$ é reduzido, quando $X'$
+é \emph{localmente noetheriano}. O fato de \emph{b)} implicar \emph{c)} e de \emph{c)} implicar
+\emph{a)} é, portanto, consequência de (\EGALink{IV.4.6.1}{4.6.1}, \emph{d)} e \emph{b)})~; em \emph{a)}, a hipótese de que
+$k'$ é uma extensão de tipo finito de $k$ é feita apenas para assegurar que
+$X'$ é localmente noetheriano. Quando $X$ é localmente de tipo finito, $X'$
+é localmente noetheriano para toda extensão $k'$ de $k$, o que prova, nesse
+caso, a equivalência de \emph{d)} e das outras condições.
+\end{proof}
+
+\begin{definition}[4.6.17]
+\label{IV.2.4.6.17-fr}
+Quando $\mathscr F$ verifica as condições equivalentes de \textup{(\EGALink{IV.4.6.16}{4.6.16})}, diz-se
+que $\mathscr F$ é geometricamente reduzido sobre $k$, ou separável
+sobre $k$.
+\end{definition}
+
+\begin{proposition}[4.6.18]
+\label{IV.2.4.6.18-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema localmente noetheriano, $\mathscr F$
+um $\mathcal O_X$-Módulo coerente. As condições seguintes são
+equivalentes~:
+\begin{enumerate}
+\item[\textup{a)}] Para toda extensão de tipo finito $k'$ de $k$, pondo-se
+$X'=X\otimes_k k'$, então $\mathscr F'=\mathscr F\otimes_k k'$ é um
+$\mathcal O_{X'}$-Módulo íntegro \textup{(\EGALink{IV.3.2.4}{3.2.4})}.
+\item[\textup{b)}] Para toda extensão finita $k'$ de $k$, $\mathscr F'$ é um
+$\mathcal O_{X'}$-Módulo íntegro.
+\item[\textup{c)}] $\mathscr F$ é reduzido (ou íntegro) e, se $\mathscr J$ é
+o Ideal de $\mathcal O_X$ anulador de $\mathscr F$, o subpré-esquema fechado
+definido por $\mathscr J$ é geometricamente íntegro.
+\end{enumerate}
+Além disso, se $X$ é localmente de tipo finito sobre $k$, essas condições são também
+equivalentes à seguinte~:
+\begin{enumerate}
+\item[\textup{d)}] Para toda extensão $k'$ de $k$ \textup{(ou} para \emph{uma} extensão
+algebricamente fechada $k'$ de $k$), $\mathscr F'$ é um
+$\mathcal O_{X'}$-Módulo íntegro.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+As condições \emph{a)}, \emph{b)} e \emph{c)} implicam que $\mathscr F$ é íntegro, logo
+$\operatorname{Ass}(\mathscr F)$ se reduz a um único ponto $x$, que é o ponto
+genérico de $\operatorname{Supp}(\mathscr F)$. Para \emph{toda} extensão $k'$ de
+$k$ para a qual $X'$ é localmente noetheriano, os ciclos primos associados
+a $\mathscr F'$ são, portanto, não imersos e são os pontos maximais de
+$\operatorname{Supp}(\mathscr F')$, que estão todos sobre $x$. Por outro
+lado, em virtude de (\EGALink{IV.4.6.16}{4.6.16}), cada uma das condições \emph{a)}, \emph{b)}, \emph{c)} implica que
+$\mathscr F$ é geometricamente reduzido~; é trivial que \emph{a)} implica \emph{b)},
+e \emph{b)} implica que $\operatorname{Supp}(\mathscr F)$ é geometricamente
+irredutível (\EGALink{IV.4.5.9}{4.5.9}), logo \emph{c)}, pois o subpré-esquema $Y$ definido
+\oldpage[IV-2]{74}
+por $\mathscr J$ é então geometricamente reduzido e geometricamente
+irredutível, logo geometricamente íntegro. Inversamente, se $Y$ é
+geometricamente íntegro, para \emph{toda} extensão $k'$ de $k$,
+$\operatorname{Supp}(\mathscr F')$ é irredutível, logo, se $X'$ é
+localmente noetheriano, $\mathscr F'$ é íntegro~; isso mostra que \emph{c)} implica
+\emph{a)}, e que \emph{c)} implica \emph{d)} quando $X$ é localmente de tipo finito sobre $k$.
+\end{proof}
+
+\begin{definition}[4.6.19]
+\label{IV.2.4.6.19-fr}
+Quando $\mathscr F$ verifica as condições equivalentes de \textup{(\EGALink{IV.4.6.18}{4.6.18})}, diz-se
+que $\mathscr F$ é geometricamente íntegro sobre $k$.
+\end{definition}
+
+\begin{proposition}[4.6.20]
+\label{IV.2.4.6.20-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema localmente noetheriano, $\mathscr F$
+um $\mathcal O_X$-Módulo coerente. Seja $K$ uma extensão de $k$ tal que
+$X\otimes_k K$ seja localmente noetheriano. Então, se $\mathscr F$ é
+geometricamente reduzido \textup{(resp.} geometricamente íntegro) sobre $k$,
+$\mathscr F\otimes_k K$ é geometricamente reduzido \textup{(resp.} geometricamente
+íntegro) sobre $K$.
+\end{proposition}
+
+\begin{proof}
+Com efeito, para toda extensão finita $K'$ de $K$,
+$(X\otimes_k K)\otimes_K K'=X\otimes_k K'$
+é localmente noetheriano, e viu-se nas demonstrações de (\EGALink{IV.4.6.16}{4.6.16}) e
+(\EGALink{IV.4.6.18}{4.6.18}) que a hipótese sobre $\mathscr F$ implica que
+$\mathscr F\otimes_k K'$ é reduzido (resp. íntegro), donde a conclusão.
+\end{proof}
+
+\begin{proposition}[4.6.21]
+\label{IV.2.4.6.21-fr}
+Sejam $k$ um corpo, $X$, $Y$ dois $k$-pré-esquemas localmente noetherianos tais
+que $X\times_k Y$ seja localmente noetheriano. Sejam $\mathscr F$ um
+$\mathcal O_X$-Módulo coerente, $\mathscr G$ um $\mathcal O_Y$-Módulo coerente.
+\begin{enumerate}
+\item[\textup{(i)}] Se $\mathscr F$ é geometricamente reduzido \textup{(resp.} geometricamente
+íntegro) e $\mathscr G$ reduzido \textup{(resp.} íntegro), então
+$\mathscr F\otimes_k\mathscr G$ é reduzido \textup{(resp.} íntegro).
+\item[\textup{(ii)}] Se $\mathscr F$ e $\mathscr G$ são geometricamente reduzidos \textup{(resp.}
+geometricamente íntegros), o mesmo vale para
+$\mathscr F\otimes_k\mathscr G$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\begin{enumerate}
+\item[(i)] Utilizando (\EGALink{IV.3.2.3}{3.2.3}), (\EGALink{IV.4.6.16}{4.6.16}) e (\EGALink{IV.4.6.18}{4.6.18}), pode-se limitar ao caso em que
+$\operatorname{Supp}(\mathscr F)=X$, $\operatorname{Supp}(\mathscr G)=Y$, sendo $X$
+geometricamente reduzido (resp. geometricamente íntegro), $Y$ reduzido
+(resp. íntegro), $\mathscr F$ e $\mathscr G$ sem ciclos primos associados
+imersos, e $\mathscr F_x$ isomorfo a $\mathcal O_x$ em todo ponto
+maximal $x$ de $X$, $\mathscr G_y$ isomorfo a $\mathcal O_y$ em todo ponto
+maximal $y$ de $Y$. Sabe-se então (\EGALink{IV.4.2.3}{4.2.3}) que
+$\mathscr F\otimes_k\mathscr G$ não tem ciclo primo associado imerso e que
+os ciclos primos associados a $\mathscr F\otimes_k\mathscr G$ são exatamente
+as componentes irredutíveis de $X\times_k Y$ (\EGALink{IV.4.2.5}{4.2.5}). Pode-se, portanto, limitar
+ao caso em que $X$ e $Y$ são irredutíveis~; então, se $X$ é geometricamente
+reduzido e $Y$ reduzido, sabe-se (\EGALink{IV.4.2.4}{4.2.4}, (ii)) que $X\times_k Y$ é reduzido~; se
+$X$ é geometricamente íntegro e $Y$ íntegro, sabe-se que $X\times_k Y$ é,
+além disso, irredutível (\EGALink{IV.4.5.8}{4.5.8}, (i)), logo íntegro. Finalmente, todo ponto maximal $z$
+de $X\times_k Y$ está sobre $x$ e sobre $y$, logo as hipóteses sobre
+$\mathscr F$ e $\mathscr G$ implicam, em virtude de (\textbf{I}, \EGALink{I.9.1.12}{9.1.12}), que
+$(\mathscr F\otimes_k\mathscr G)_z$ é isomorfo a $\mathcal O_z$, o que
+conclui a demonstração nesse caso.
+
+\item[(ii)] O raciocínio é análogo, mas aqui (após redução ao caso em que
+$X=\operatorname{Supp}(\mathscr F)$, $Y=\operatorname{Supp}(\mathscr G)$),
+$X\times_k Y$ é geometricamente reduzido (resp. geometricamente íntegro) em
+virtude de (\EGALink{IV.4.6.5}{4.6.5}, (ii)).
+\end{enumerate}
+\end{proof}
+
+As definições (\EGALink{IV.4.6.17}{4.6.17}) e (\EGALink{IV.4.6.19}{4.6.19}) localizam-se~:
+
+\begin{definition}[4.6.22]
+\label{IV.2.4.6.22-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema localmente noetheriano, $\mathscr F$
+um $\mathcal O_X$-Módulo coerente. Diz-se que $\mathscr F$ é
+\emph{geometricamente reduzido} ou \emph{separável} \textup{(resp. geometricamente
+pontualmente íntegro)} em um ponto $x\in X$ se, para toda extensão finita
+radicial \textup{(resp.} finita) $k'$ de $k$, $\mathscr F\otimes_k k'$ é reduzido
+\textup{(resp.} íntegro) em cada um dos pontos $x'$ de $X\otimes_k k'$ sobre $x$
+\textup{(cf. (\EGALink{IV.3.2.2}{3.2.2}) e (\EGALink{IV.3.2.4}{3.2.4}))}.
+\end{definition}
+
+\oldpage[IV-2]{75}
+
+Se $\mathscr F$ é reduzido em $x$, há uma vizinhança aberta $U$ de $x$ tal
+que $\mathscr F|U$ seja reduzido (\EGALink{IV.3.2.2}{3.2.2}). Raciocinando como em (\EGALink{IV.4.6.16}{4.6.16}),
+vê-se que dizer que $\mathscr F$ é geometricamente reduzido no ponto $x$
+equivale a dizer que $\mathscr F$ é reduzido no ponto $x$ e que o
+subpré-esquema fechado $Y$ definido pelo anulador $\mathscr J$ de $\mathscr F$
+é \emph{geometricamente reduzido no ponto} $x$; resulta que há uma vizinhança
+aberta $U$ de $x$ tal que $\mathscr F|U$ seja \emph{geometricamente reduzido} (\EGALink{IV.4.6.13}{4.6.13}).
+Os raciocínios de (\EGALink{IV.4.6.16}{4.6.16}) e (\EGALink{IV.4.6.18}{4.6.18}) mostram também que, se $X$ é
+localmente de tipo finito sobre $k$, dizer que $\mathscr F$ é geometricamente
+pontualmente íntegro no ponto $x$ equivale a dizer que $\mathscr F$ é
+reduzido no ponto $x$ e que o subpré-esquema $Y$ é \emph{geometricamente
+pontualmente íntegro no ponto} $x$.
+
+
+%
+%
+\subsection{Multiplicidades na decomposição primária sobre um pré-esquema
+algébrico.}
+\label{subsection:IV.4.7-fr}
+
+\begin{lemma}[4.7.1]
+\label{IV.2.4.7.1-fr}
+Sejam $A$, $B$ dois anéis locais, $\mathfrak m$ o ideal maximal de $A$,
+$\rho:A\to B$ um homomorfismo local. Supõe-se que $B$ seja um $A$-módulo
+plano, e $B/\mathfrak mB$ um $B$-módulo de comprimento finito. Então, para que um
+$A$-módulo $M$ seja de comprimento finito, é necessário e suficiente que $M_{(B)}$ seja
+um $B$-módulo de comprimento finito, e tem-se
+\begin{equation}
+\operatorname{long}_B(M_{(B)})
+=\operatorname{long}_A(M).\operatorname{long}_B(B/\mathfrak mB).
+\tag{4.7.1.1}
+\label{IV.2.4.7.1.1-fr}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+É um caso particular de (\EGALink{IV.2.5.5.2}{2.5.5.2}).
+\end{proof}
+
+
+\begin{corollary}[4.7.2]
+\label{IV.2.4.7.2-fr}
+Sejam $A$, $B$ dois anéis noetherianos, $\rho:A\to B$ um homomorfismo
+de anéis tal que $B$ seja um $A$-módulo plano. Sejam $\mathfrak q$ um ideal
+primo minimal de $B$, $\mathfrak p=\rho^{-1}(\mathfrak q)$, $M$ um
+$A$-módulo de tipo finito; então $\mathfrak p$ é um ideal primo minimal de
+$A$, $M_{\mathfrak p}$ é um $A_{\mathfrak p}$-módulo de comprimento finito e
+tem-se
+\begin{equation}
+\operatorname{long}_{B_{\mathfrak q}}(M_{(B)})_{\mathfrak q}
+=(\operatorname{long}_{A_{\mathfrak p}}(M_{\mathfrak p}))
+ (\operatorname{long}_{B_{\mathfrak q}}
+ (B_{\mathfrak q}/\mathfrak pB_{\mathfrak q})).
+\tag{4.7.2.1}
+\label{IV.2.4.7.2.1-fr}
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Com efeito, $B_{\mathfrak q}$ é um $A_{\mathfrak p}$-módulo plano
+$(\mathbf{0}_{\mathrm I},\EGALink{0.6.3.2}{6.3.2})$ e o homomorfismo
+$A_{\mathfrak p}\to B_{\mathfrak q}$ é local, logo $B_{\mathfrak q}$ é
+um $A_{\mathfrak p}$-módulo fielmente plano $(\mathbf{0}_{\mathrm I},\EGALink{0.6.6.2}{6.6.2})$; o fato
+de $\mathfrak p$ ser minimal em $A$ resulta de (\EGALink{IV.2.3.5}{2.3.5}). Além disso,
+$A_{\mathfrak p}$ é então um anel artiniano (Bourbaki, \emph{Alg. comm.},
+cap.~IV, \S~2, n\textsuperscript{o}~5, prop.~9) e $M_{\mathfrak p}$ é, portanto,
+um $A_{\mathfrak p}$-módulo de comprimento finito; a fórmula (\EGALink{IV.4.7.2.1}{4.7.2.1}) é, pois,
+um caso particular de (\EGALink{IV.4.7.1.1}{4.7.1.1}).
+\end{proof}
+
+\begin{proposition}[4.7.3]
+\EGAReaderTarget{ega4.c04.prop.4-7-3}{IV.2.4.7.3-fr}
+Sejam $k$ um corpo de expoente característico $p$, $X$ um pré-esquema íntegro
+localmente noetheriano, $K=\mathrm R(X)$ o corpo das funções racionais
+sobre $X$. Sejam $k'$ uma extensão de $k$, $(X'_\alpha)$ a família das
+componentes irredutíveis de $X'=X_{(k')}$, $x'_\alpha$ o ponto genérico de
+$X'_\alpha$.
+\begin{enumerate}
+\item[\textup{(i)}] Supõe-se que $X'$ seja localmente noetheriano \textup{(o que ocorre se
+$X$ é \emph{localmente de tipo finito sobre} $k$, ou se $k'$ é uma extensão \emph{de tipo
+finito} de $k$)}. Sejam então $k''$ uma extensão qualquer de $k'$,
+$X''=X\otimes_k k''$, $(X''_\beta)$ a família das componentes irredutíveis
+de $X''$, $x''_\beta$ o ponto genérico de $X''_\beta$. Se $x''_\beta$ está
+sobre $x'_\alpha$, tem-se
+\begin{equation}
+\operatorname{long}(\mathcal O_{x''_\beta})
+=\operatorname{long}(\mathcal O_{x'_\alpha})
+ .\operatorname{long}(\mathcal O_{Z'',x''_\beta})
+\tag{4.7.3.1}
+\label{IV.2.4.7.3.1-fr}
+\end{equation}
+onde se pôs $Z''=(X'_{\mathrm{red}})\otimes_{k'}k''$. Em particular, se
+$k''$ é uma extensão \emph{separável} de $k'$ tal que $Z''$ seja localmente
+noetheriano, tem-se
+$\operatorname{long}(\mathcal O_{x''_\beta})
+=\operatorname{long}(\mathcal O_{x'_\alpha})$.
+
+\oldpage[IV-2]{76}
+
+\item[\textup{(ii)}] Se $X$ é localmente de tipo finito sobre $k$, ou se $k'$ é uma
+extensão de tipo finito de $k$, os números
+$\operatorname{long}(\mathcal O_{x'_\alpha})$ são potências de $p$.
+
+\item[\textup{(iii)}] Supõe-se que $X$ seja localmente de tipo finito sobre $k$. Então,
+se $k'$ é perfeito, todos os números
+$\operatorname{long}(\mathcal O_{x'_\alpha})$ são iguais e dependem apenas
+da extensão $K$ de $k$ \textup{(e não da extensão perfeita particular $k'$
+de $k$ considerada)}. Além disso, existe uma extensão radicial finita $k_1$
+de $k$ tal que, se $x_1$ é o ponto genérico de
+$X_1=X\otimes_k k_1$ (que é irredutível), tem-se
+$\operatorname{long}(\mathcal O_{x'_\alpha})
+=\operatorname{long}(\mathcal O_{x_1})$ para todo $\alpha$.
+\end{enumerate}\NotaEdicao{Na hipótese inicial, a Lista~3 manda ler ``$k$-pré-esquema'' em lugar de ``pré-esquema''. Ver \EGALink{errata3-A35}{Lista~3, A, IV 4.7.3}.}
+\end{proposition}
+
+\begin{proof}
+\begin{enumerate}
+\item[(i)] Recordemos (\EGALink{IV.4.2.4}{4.2.4}) que as componentes irredutíveis $X'_\alpha$,
+que são em número finito, correspondem biunivocamente aos ideais primos
+minimais $\mathfrak p_\alpha$ de $K\otimes_k k'$, e que
+$\mathcal O_{x'_\alpha}$ é um anel \emph{artiniano}, isomorfo a
+$(K\otimes_k k')_{\mathfrak p_\alpha}$; esses anéis dependem, portanto, apenas das
+extensões $K$ e $k'$ de $k$ (e são, por conseguinte, os mesmos ($k'$ estando fixado)
+para todos os $k$-pré-esquemas íntegros que têm o mesmo corpo $K$ de funções
+racionais). A fórmula (\EGALink{IV.4.7.3.1}{4.7.3.1}) resulta de (\EGALink{IV.4.7.2.1}{4.7.2.1}) aplicada ao anel
+noetheriano $A$ de uma vizinhança afim de $x'_\alpha$ em $X'$, e ao anel
+$B$ de uma vizinhança afim suficientemente pequena de $x''_\beta$ em $X''$, sendo $\mathfrak p$
+e $\mathfrak q$ os ideais primos minimais correspondentes a
+$x'_\alpha$ e $x''_\beta$, respectivamente, e tomando $M=A$: note-se que
+$A/\mathfrak p$ é o anel de uma vizinhança afim de $x'_\alpha$ em
+$X'_{\mathrm{red}}$, e que $B=A\otimes_{k'}k''$; se
+$\mathfrak q'=\mathfrak q/\mathfrak pB$, ideal primo minimal de
+$B/\mathfrak pB$, tem-se
+$\mathcal O_{Z'',x''_\beta}
+=(B/\mathfrak pB)_{\mathfrak q'}
+=B_{\mathfrak q}/\mathfrak pB_{\mathfrak q}$,
+donde (\EGALink{IV.4.7.3.1}{4.7.3.1}). A última afirmação de (i) resulta do fato de que, nesse caso,
+$Z''$ é reduzido (\EGALink{IV.4.2.4}{4.2.4}), logo
+$\mathfrak pB_{\mathfrak q}=\mathfrak qB_{\mathfrak q}$.
+
+\item[(ii)] Se $k'$ é uma extensão de tipo finito de $k$, há uma
+extensão transcendente pura $k'_0$ de $k$ tal que $k'$ seja uma extensão
+finita de $k'_0$; como $k'_0$ é separável sobre $k$, resulta de (i),
+aplicado substituindo $k'$ e $k''$ por $k$ e $k'_0$, respectivamente, que
+se pode substituir $X$ por $X\otimes_k k'_0$, em outras palavras, supor que
+$k'$ é uma extensão \emph{finita} de $k$. Há então uma extensão finita
+quase-galoisiana $k''$ de $k$ contendo $k'$, e a fórmula (\EGALink{IV.4.7.3.1}{4.7.3.1}) mostra
+que basta provar a afirmação para $k''$. Mas $k''$ é uma extensão
+\emph{separável} de uma extensão radicial finita $k_1$ de $k$, logo, em virtude de
+(i), reduz-se, nesse caso, a provar a afirmação quando $k'=k_1$ é,
+além disso, \emph{radicial}. Sabe-se então que $K\otimes_k k_1$ é um anel artiniano
+que tem apenas um ideal primo minimal (\EGALink{IV.4.3.2}{4.3.2}); se $\overline K$ é um
+fecho algébrico de $K$, o comprimento de $K\otimes_k k_1$ divide o do
+anel artiniano $\overline K\otimes_k k_1$ em virtude de (\EGALink{IV.4.7.1.1}{4.7.1.1}). Mas
+$\overline K\otimes_k k_1$ é uma $\overline K$-álgebra artiniana que tem
+apenas um ideal primo (necessariamente maximal), e seu quociente por esse
+ideal é uma extensão finita de $\overline K$, logo necessariamente igual a
+$\overline K$; o comprimento de $\overline K\otimes_k k_1$ é, portanto, igual ao seu
+posto sobre $\overline K$, isto é, a $[k_1:k]$, que é uma potência de
+$p$.
+
+Suponhamos em seguida que $X$ seja localmente de tipo finito sobre $k$; então $X''$
+é localmente noetheriano para toda extensão $k''$ de $k'$. Tomando para
+$k''$ uma extensão algebricamente fechada de $k'$, reduz-se, em virtude de
+(\EGALink{IV.4.7.3.1}{4.7.3.1}), a provar a afirmação quando $k'$ é \emph{algebricamente fechado}. Como
+$k'$ é então uma extensão \emph{separável} do fecho algébrico $\overline k$
+de $k$, resulta ainda de (i) que se reduz ao caso em que
+$k'=\overline k$. Ora, sabe-se (substituindo $X$ por um aberto afim de tipo
+finito sobre $k$) que há uma extensão radicial
+\oldpage[IV-2]{77}
+finita $k_1$ de $k$ tal que
+$(X\otimes_k k_1)_{\mathrm{red}}$ seja separável sobre $k_1$ (\EGALink{IV.4.6.6}{4.6.6}); logo
+$(X\otimes_k k_1)_{\mathrm{red}}\otimes_{k_1}\overline k$ é reduzido
+(\EGALink{IV.4.6.4}{4.6.4}). Em virtude de (\EGALink{IV.4.7.3.1}{4.7.3.1}), reduz-se, portanto, novamente ao caso em que $k'$
+é uma extensão finita radicial de $k$, e conclui-se como acima.
+
+\item[(iii)] Notemos que duas extensões $k'$, $k''$ de $k$ estão contidas
+em uma mesma extensão algebricamente fechada de $k$; para mostrar que
+o conjunto dos números $\operatorname{long}(\mathcal O_{x'_\alpha})$, para
+$k'$ \emph{perfeito}, não depende da escolha de $k'$, pode-se, portanto, limitar a
+comparar esses números para $k'$ e para uma extensão algebricamente fechada
+$k''$ de $k'$; nesse caso, a afirmação resulta de (i), pois $k''$ é
+\emph{separável} sobre $k'$. Para mostrar que todos os números
+$\operatorname{long}(\mathcal O_{x'_\alpha})$ são iguais, pode-se, portanto,
+limitar ao caso em que $k'=\overline k$, fecho algébrico de $k$. Ora, sendo a extensão
+radicial finita $k_1$ de $k$ então determinada como em (ii), os
+$x'_\alpha$ estão todos sobre o único ponto genérico de
+$X_1=X\otimes_k k_1$, e a relação
+$\operatorname{long}(\mathcal O_{x'_\alpha})=
+\operatorname{long}(\mathcal O_{x_1})$ para todo $\alpha$ resulta ainda de
+(\EGALink{IV.4.7.3.1}{4.7.3.1}), em vista da escolha de $k_1$.
+\end{enumerate}
+\end{proof}
+
+\begin{definition}[4.7.4]
+\label{IV.2.4.7.4-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema íntegro, $K$ o corpo das funções
+racionais sobre $X$. Chama-se \emph{multiplicidade radicial} de $K$ (ou de
+$X$) sobre $k$ o supremo dos comprimentos dos anéis artinianos
+$K\otimes_k k_1$, quando $k_1$ percorre o conjunto das extensões
+radiciais finitas de $k$. Chama-se \emph{multiplicidade separável} de $K$ (ou
+de $X$) sobre $k$ o número geométrico das componentes irredutíveis de $X$ se
+esse número é finito, e $+\infty$ no caso contrário. Finalmente, chama-se
+\emph{multiplicidade total} de $K$ (ou de $X$) sobre $k$ o produto da
+multiplicidade radicial pela multiplicidade separável de $K$ sobre $k$.
+\end{definition}
+
+Note-se que, se $p$ é o expoente característico de $k$ e se a
+multiplicidade radicial de $K$ sobre $k$ é finita, é uma potência $q=p^f$
+de $p$, como resulta de (\EGALink{IV.4.7.3}{4.7.3}, (ii)); quando $p\ne1$, $f$ está bem
+determinado e é chamado o \emph{expoente de inseparabilidade} de $K$ sobre $k$;
+quando $p=1$, a multiplicidade radicial é sempre igual a $1$.
+
+Dizer que a multiplicidade radicial (resp. separável, resp. total) de $X$ sobre
+$k$ é $1$ significa que $X$ é geometricamente reduzido (resp.
+geometricamente irredutível, resp. geometricamente íntegro) sobre $k$.
+
+Quando $X$ é localmente de tipo finito, a multiplicidade radicial de $X$ sobre
+$k$ é ainda o comprimento comum dos anéis locais $A_i$ nos ideais
+primos minimais do anel total de frações $A$ de $K\otimes_k k'$, para
+toda extensão perfeita $k'$ de $k$; a multiplicidade separável de $X$
+sobre $k$ é o número de ideais primos minimais de $A=K\otimes_k\Omega$ para
+toda extensão algebricamente fechada $\Omega$ de $k$, e, finalmente, a multiplicidade
+total é a soma dos comprimentos dos anéis locais $A_i$ de
+$A=K\otimes_k\Omega$ em seus ideais primos minimais; esses três números são
+\emph{finitos} nesse caso.
+
+\begin{definition}[4.7.5]
+\label{IV.2.4.7.5-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema localmente de tipo finito sobre $k$,
+$\mathscr F$ um $\mathcal O_X$-Módulo coerente, $x$ um ponto de $X$ tal que
+$\mathscr F_x$ seja um $\mathcal O_x$-módulo de comprimento finito. Chama-se
+\emph{comprimento geométrico} de $\mathscr F$ em $x$ (relativo a $k$), ou
+\emph{multiplicidade radicial} de $x$ para $\mathscr F$ o produto
+$\lambda_x(\mathscr F)
+=(\operatorname{long}_{\mathcal O_x}(\mathscr F_x))\mu_i(\boldsymbol{k}(x)\mid k)$,
+onde $\mu_i(\boldsymbol{k}(x)\mid k)$ designa a multiplicidade radicial de $\boldsymbol{k}(x)$ sobre $k$.
+\end{definition}
+
+Quando $X$ é \emph{íntegro}, e $x$ o ponto genérico de $X$, tem-se
+$\operatorname{long}(\mathcal O_x)=1$, logo a multiplicidade radicial de $x$
+para $\mathcal O_X$ é precisamente a multiplicidade radicial de $X$ sobre $k$,
+definida em (\EGALink{IV.4.7.4}{4.7.4}).
+
+\oldpage[IV-2]{78}
+
+\begin{proposition}[4.7.6]
+\label{IV.2.4.7.6-fr}
+Seja
+$0\longrightarrow\mathscr F'\longrightarrow\mathscr F
+\longrightarrow\mathscr F''\longrightarrow0$
+uma sequência exata de $\mathcal O_X$-Módulos coerentes. Se, em um ponto $x\in X$,
+o comprimento geométrico $\lambda_x(\mathscr F)$ de $\mathscr F$ nesse ponto
+está definido, o mesmo vale para os comprimentos geométricos
+$\lambda_x(\mathscr F')$ e $\lambda_x(\mathscr F'')$, de $\mathscr F'$ e
+$\mathscr F''$ no ponto $x$, e reciprocamente; além disso, tem-se
+\begin{equation}
+\lambda_x(\mathscr F)=\lambda_x(\mathscr F')+\lambda_x(\mathscr F'')
+\tag{4.7.6.1}
+\label{IV.2.4.7.6.1-fr}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+A proposição resulta imediatamente da definição, pois
+$\operatorname{long}(\mathscr F_x)$ é finito se e somente se
+$\operatorname{long}(\mathscr F'_x)$ e
+$\operatorname{long}(\mathscr F''_x)$ são finitos, e tem-se
+$\operatorname{long}(\mathscr F_x)
+=\operatorname{long}(\mathscr F'_x)+\operatorname{long}(\mathscr F''_x)$.
+\end{proof}
+
+\begin{env}[4.7.7]
+\label{IV.2.4.7.7-fr}
+Sob as hipóteses de (\EGALink{IV.4.7.5}{4.7.5}), os únicos pontos $x\in X$ tais que
+$\mathscr F_x$ seja um $\mathcal O_x$-módulo de comprimento finito \emph{não nulo} são
+(em virtude de (\EGALink{IV.3.1.2}{3.1.2})) \emph{os pontos maximais de}
+$\operatorname{Supp}(\mathscr F)$, como resulta de Bourbaki,
+\emph{Alg. comm.}, cap.~IV, \S~2, n\textsuperscript{o}~5, cor.~2 da
+prop.~7, sendo a questão local em $X$. Sabe-se que existe um
+subpré-esquema fechado $Y$ que tem $\operatorname{Supp}(\mathscr F)$ como espaço
+subjacente, e um $\mathcal O_Y$-Módulo coerente $\mathscr G$ tal que
+$\mathscr F=j_*(\mathscr G)$, sendo $j:Y\to X$ a injeção canônica. Se $x$
+é ponto maximal de $Y$, vê-se que os comprimentos geométricos de
+$\mathscr F$ e de $\mathscr G$ em $x$ são \emph{iguais}, tendo $\mathcal O_{X,x}$ e
+$\mathcal O_{Y,x}$ os mesmos corpos residuais. Deduz-se a seguinte caracterização
+do comprimento geométrico:
+\end{env}
+
+\begin{proposition}[4.7.8]
+\label{IV.2.4.7.8-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.4.7.5}{4.7.5})}, seja $x$ um ponto maximal de
+$\operatorname{Supp}(\mathscr F)$. Seja $k'$ uma extensão perfeita de $k$;
+ponhamos $X'=X\otimes_k k'$, $\mathscr F'=\mathscr F\otimes_k k'$; então o
+comprimento geométrico $\lambda_x(\mathscr F)$ de $\mathscr F$ em $x$ é igual
+ao comprimento do $\mathcal O_{x'}$-módulo $\mathscr F'_{x'}$, em todo ponto
+maximal $x'$ de $\operatorname{Supp}(\mathscr F')$ sobre $x$. Além disso,
+existe uma extensão radicial finita $k_1$ de $k$ tal que, pondo-se
+$X_1=X\otimes_k k_1$, $\mathscr F_1=\mathscr F\otimes_k k_1$,
+$\lambda_x(\mathscr F)$ seja igual ao comprimento do
+$\mathcal O_{x_1}$-módulo $(\mathscr F_1)_{x_1}$ em todo ponto maximal $x_1$
+de $\operatorname{Supp}(\mathscr F_1)$ sobre $x$.
+\end{proposition}
+
+\begin{proof}
+A observação de (\EGALink{IV.4.7.7}{4.7.7}) mostra que se pode limitar ao caso em que $x$ é ponto
+maximal de $X$. Além disso, a questão é local em $X$ e pode-se, portanto,
+supor $X=\operatorname{Spec}(A)$ afim noetheriano,
+$\mathscr F=\widetilde M$, onde $M$ é um $A$-módulo de tipo finito; sejam
+$B=A\otimes_k k'$, $\mathfrak p$ (resp. $\mathfrak q$) o ideal primo
+minimal de $A$ (resp. $B$) correspondente a $x$ (resp. $x'$). Tem-se então,
+aplicando a fórmula (\EGALink{IV.4.7.2.1}{4.7.2.1}),
+\[
+\operatorname{long}_{\mathcal O_{x'}}(\mathscr F'_{x'})
+=\operatorname{long}_{\mathcal O_x}(\mathscr F_x)
+ .\operatorname{long}_{B_{\mathfrak q}}
+ (B_{\mathfrak q}/\mathfrak pB_{\mathfrak q}).
+\]
+Mas, como $\boldsymbol{k}(x)=A_{\mathfrak p}/\mathfrak pA_{\mathfrak p}$, o mesmo
+raciocínio que em (\EGALink{IV.4.7.3}{4.7.3}) mostra que
+$\operatorname{long}_{B_{\mathfrak q}}
+(B_{\mathfrak q}/\mathfrak pB_{\mathfrak q})$ é igual ao comprimento do
+anel local $(B/\mathfrak pB)_{\mathfrak q'}$, onde
+$\mathfrak q'=\mathfrak q/\mathfrak pB$. O anel
+$(B/\mathfrak pB)_{\mathfrak q'}$ é um anel local de
+$(A/\mathfrak p)\otimes_k k'$ para um ideal primo minimal desse anel,
+logo também um anel local do anel total de frações de
+$\boldsymbol{k}(x)\otimes_k k'$, e o comprimento de tal anel é, por definição,
+$\mu_i(\boldsymbol{k}(x)\mid k)$, donde a primeira afirmação. A segunda demonstra-se da
+mesma forma, substituindo $k'$ por $k_1$ e utilizando (\EGALink{IV.4.7.3}{4.7.3}, (iii)).
+\end{proof}
+
+Diz-se ainda, no caso em que $x$ é ponto maximal de
+$\operatorname{Supp}(\mathscr F)$, que o comprimento geométrico de $\mathscr F$
+em $x$ é a \emph{multiplicidade radicial do ciclo primo maximal}
+$\overline{\{x\}}$ associado a $\mathscr F$.
+
+\begin{corollary}[4.7.9]
+\label{IV.2.4.7.9-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.4.7.5}{4.7.5})}, sejam $k'$ uma extensão de $k$,
+$X'=X\otimes_k k'$, $\mathscr F'=\mathscr F\otimes_k k'$; sejam $Z$ uma
+componente irredutível de $\operatorname{Supp}(\mathscr F)$, e $Z'$ uma
+componente irredutível de $\operatorname{Supp}(\mathscr F')$ que domina $Z$
+\textup{(\EGALink{IV.4.2.7}{4.2.7})}. Então as multiplicidades radiciais de $Z$ em relação a
+$\mathscr F$ e de $Z'$ em relação a $\mathscr F'$ são as mesmas.
+\end{corollary}
+
+\oldpage[IV-2]{79}
+
+\begin{proof}
+Basta considerar uma extensão perfeita $k''$ de $k'$ e, pondo
+$X''=X\otimes_k k''$, $\mathscr F''=\mathscr F\otimes_k k''$, um ponto
+maximal $x''$ de $\operatorname{Supp}(\mathscr F'')$ que está sobre o
+ponto genérico de $Z'$; então resulta de (\EGALink{IV.4.7.8}{4.7.8}) que
+$\operatorname{long}(\mathscr F''_{x''})$ é igual às multiplicidades de $Z$ e
+de $Z'$.
+\end{proof}
+
+\begin{proposition}[4.7.10]
+\label{IV.2.4.7.10-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema localmente de tipo finito sobre $k$,
+$\mathscr F$ um $\mathcal O_X$-Módulo coerente, $x$ um ponto de $X$, $z_i$
+os pontos genéricos das componentes irredutíveis de
+$\operatorname{Supp}(\mathscr F)$ que contêm $x$. Para que $\mathscr F$
+seja geometricamente reduzido no ponto $x$ \textup{(\EGALink{IV.4.6.22}{4.6.22})}, é necessário e suficiente que
+$x$ não pertença a nenhum ciclo primo associado imerso de $\mathscr F$ e
+que, para todo $i$, o comprimento geométrico $\lambda_{z_i}(\mathscr F)$ de
+$\mathscr F$ no ponto $z_i$ seja igual a $1$.
+\end{proposition}
+
+\begin{proof}
+Mostremos primeiro que as condições do enunciado são suficientes. Com efeito, se
+$k'$ é uma extensão finita de $k$, $x'$ um ponto de
+$X'=X\otimes_k k'$ sobre $x$, e
+$\mathscr F'=\mathscr F\otimes_k k'$, $x'$ não pertence a nenhum ciclo primo
+associado imerso de $\mathscr F'$ em virtude de (\EGALink{IV.4.2.7}{4.2.7}); além disso, em virtude de
+(\EGALink{IV.4.7.8}{4.7.8}), o comprimento geométrico de $\mathscr F'$ é igual a $1$ em todo
+ponto genérico $z'_j$ de uma componente irredutível de
+$\operatorname{Supp}(\mathscr F')$ contendo $x'$, estando tal ponto
+sobre um dos $z_i$ em virtude de (\EGALink{IV.2.3.4}{2.3.4}); \emph{a fortiori} tem-se
+$\operatorname{long}(\mathscr F'_{z'_j})=1$, o que prova que $\mathscr F'$
+é reduzido no ponto $x'$.
+
+Inversamente, resulta primeiro de (\EGALink{IV.4.2.7}{4.2.7}) que, se, para \emph{uma} extensão finita
+$k'$ de $k$, $\mathscr F'$ é reduzido em todos os pontos $x'$ de $X'$
+sobre $x$, então $x$ não pertence a nenhum ciclo primo associado imerso
+de $\mathscr F$. Além disso, tomando para $k'$ o corpo $k_1$ do enunciado de
+(\EGALink{IV.4.7.8}{4.7.8}) (onde $x$ é substituído por um dos $z_i$), a hipótese de que $\mathscr F$
+é geometricamente reduzido no ponto $x$ implica que
+$\lambda_{z_i}(\mathscr F)=1$.
+\end{proof}
+
+\begin{proposition}[4.7.11]
+\label{IV.2.4.7.11-fr}
+Sejam $k$ um corpo, $X$ um pré-esquema localmente de tipo finito sobre $k$,
+$\mathscr F$ um $\mathcal O_X$-Módulo coerente, $k'$ uma extensão de $k$,
+$X'=X\otimes_k k'$, $\mathscr F'=\mathscr F\otimes_k k'$, $x$ um ponto de
+$X$, $x'$ um ponto de $X'$ sobre $x$. Para que $\mathscr F$ seja
+geometricamente reduzido \textup{(resp.} geometricamente pontualmente íntegro\textup{)} no ponto
+$x$, é necessário e suficiente que $\mathscr F'$ seja geometricamente reduzido \textup{(resp.}
+geometricamente pontualmente íntegro\textup{)} no ponto $x'$.
+\end{proposition}
+
+\begin{proof}
+As componentes irredutíveis de $\operatorname{Supp}(\mathscr F')$ contendo
+$x'$ dominam cada uma uma componente irredutível de
+$\operatorname{Supp}(\mathscr F)$ contendo $x$, e, inversamente, cada uma
+dessas últimas é dominada por uma componente irredutível de
+$\operatorname{Supp}(\mathscr F')$ contendo $x'$ ((\EGALink{IV.4.2.7}{4.2.7}, (i)) e (\EGALink{IV.2.3.4}{2.3.4})).
+A afirmação relativa à propriedade de separabilidade resulta, portanto, de (\EGALink{IV.4.2.7}{4.2.7},
+(ii)), (\EGALink{IV.4.7.9}{4.7.9}) e (\EGALink{IV.4.7.10}{4.7.10}). Seja $Y$ o subpré-esquema fechado de $X$ definido
+pelo Ideal $\mathscr J$ anulador de $\mathscr F$, de modo que
+$Y'=Y\otimes_k k'$ é o subpré-esquema fechado de $X'$ definido pelo Ideal
+$\mathscr J'=\mathscr J\otimes_k k'$ anulador de $\mathscr F'$; dizer que
+$\mathscr F$ (resp. $\mathscr F'$) é geometricamente pontualmente íntegro
+no ponto $x$ (resp. $x'$) equivale a dizer que $\mathscr F$ (resp.
+$\mathscr F'$) é geometricamente reduzido no ponto $x$ (resp. $x'$) e que
+$Y$ (resp. $Y'$) é geometricamente pontualmente íntegro no ponto $x$
+(resp. $x'$). Em virtude da afirmação do enunciado relativa à separabilidade,
+a hipótese de que $\mathscr F$ é geometricamente pontualmente íntegro no
+ponto $x$, ou a hipótese de que $\mathscr F'$ é geometricamente pontualmente
+íntegro no ponto $x'$, implicam ambas que existe em $Y$ uma
+vizinhança de $x$ que é separável, e a conclusão resulta de (\EGALink{IV.4.6.10}{4.6.10}).
+\end{proof}
+
+\begin{definition}[4.7.12]
+\label{IV.2.4.7.12-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema localmente de tipo finito sobre $k$,
+$\mathscr F$ um $\mathcal O_X$-Módulo coerente, $x$ um ponto maximal do
+suporte de $\mathscr F$. Chama-se multiplicidade
+\oldpage[IV-2]{80}
+total de $x$ (ou do
+ciclo primo $\overline{\{x\}}$) para $\mathscr F$ (relativa a $k$) o
+produto da multiplicidade radicial de $x$ para $\mathscr F$ pela
+multiplicidade separável de $\boldsymbol{k}(x)$ sobre $k$.
+\end{definition}
+
+Equivale a dizer que a multiplicidade total de $x$ para $\mathscr F$
+é o produto do \emph{comprimento}
+$\operatorname{long}_{\mathcal O_x}(\mathscr F_x)$ pela multiplicidade total
+de $\boldsymbol{k}(x)$ sobre $k$ (\EGALink{IV.4.7.4}{4.7.4}). Com as notações de (\EGALink{IV.4.7.11}{4.7.11}), a multiplicidade
+total de $x$ para $\mathscr F$ é igual à \emph{soma} das multiplicidades totais
+para $\mathscr F'$ dos pontos maximais $x'_i$ de
+$\operatorname{Supp}(\mathscr F')$ que estão sobre $x$; além disso,
+existe uma extensão \emph{finita} $k'$ de $k$ tal que a multiplicidade total de
+$x$ para $\mathscr F$ seja \emph{igual a}
+$\sum_i\operatorname{long}(\mathscr F'_{x'_i})$.
+
+\begin{proposition}[4.7.13]
+\label{IV.2.4.7.13-fr}
+Sendo as hipóteses e as notações as de \textup{(\EGALink{IV.4.7.10}{4.7.10})}, para que
+$\mathscr F$ seja geometricamente pontualmente íntegro no ponto $x$,
+basta que $x$ pertença a um único ciclo primo associado
+(necessariamente não imerso) de $\mathscr F$ e que a multiplicidade total
+para $\mathscr F$ do ponto genérico $z$ desse ciclo seja igual a $1$.
+\end{proposition}
+
+\begin{proof}
+Com efeito, se $k'$ é uma extensão finita de $k$, $x'$ um ponto de
+$X'=X\otimes_k k'$ sobre $x$ e
+$\mathscr F'=\mathscr F\otimes_k k'$, $x'$ só pode pertencer a um único
+ciclo primo associado a $\mathscr F'$, pois há apenas um ponto
+maximal de $\operatorname{Supp}(\mathscr F')$ sobre $z$ por hipótese;
+além disso, $\mathscr F$ é geometricamente reduzido segundo (\EGALink{IV.4.7.10}{4.7.10}), donde a
+conclusão.
+\end{proof}
+
+%
+%
+\subsection{Corpos de definição.}
+\label{subsection:IV.4.8-fr}
+
+\begin{env}[4.8.1]
+\label{IV.2.4.8.1-fr}
+Dado um pré-esquema $X$, designaremos, neste número, por
+$\mathfrak S(X)$ o conjunto dos subpré-esquemas de $X$, e, como de costume,
+por $\mathfrak P(X)$ o conjunto das partes do espaço subjacente a $X$;
+para todo $\mathcal O_X$-Módulo quase-coerente $\mathscr F$, designaremos
+por $\Phi(\mathscr F)$ o conjunto dos sub-$\mathcal O_X$-Módulos
+quase-coerentes de $\mathscr F$.
+\end{env}
+
+\begin{env}[4.8.2]
+\label{IV.2.4.8.2-fr}
+Sejam $k$ um corpo, $X$, $Y$ dois $k$-pré-esquemas, $\mathscr F$, $\mathscr G$
+dois $\mathcal O_X$-Módulos quase-coerentes, $K$, $K'$ duas extensões de $k$
+tais que $K'\subset K$. Tem-se então, correspondendo ao morfismo
+$\operatorname{Spec}(K)\to\operatorname{Spec}(K')$, aplicações
+canônicas
+\begin{align}
+\Phi(\mathscr F\otimes_kK')
+&\longrightarrow\Phi(\mathscr F\otimes_kK)
+\tag{4.8.2.1}
+\label{IV.2.4.8.2.1-fr}\\
+\operatorname{Hom}(\mathscr F\otimes_kK',\mathscr G\otimes_kK')
+&\longrightarrow
+\operatorname{Hom}(\mathscr F\otimes_kK,\mathscr G\otimes_kK)
+\tag{4.8.2.2}
+\label{IV.2.4.8.2.2-fr}\\
+\mathfrak S(X_{(K')})&\longrightarrow\mathfrak S(X_{(K)})
+\tag{4.8.2.3}
+\label{IV.2.4.8.2.3-fr}\\
+\operatorname{Hom}_{K'}(X_{(K')},Y_{(K')})
+&\longrightarrow\operatorname{Hom}_K(X_{(K)},Y_{(K)})
+\tag{4.8.2.4}
+\label{IV.2.4.8.2.4-fr}\\
+\mathfrak P(X_{(K')})&\longrightarrow\mathfrak P(X_{(K)})
+\tag{4.8.2.5}
+\label{IV.2.4.8.2.5-fr}
+\end{align}
+Se $p_X:X_{(K)}\to X_{(K')}$ é a projeção canônica, a aplicação
+(\EGALink{IV.4.8.2.5}{4.8.2.5}) é $M\leadsto p_X^{-1}(M)$, e, da mesma forma, (\EGALink{IV.4.8.2.3}{4.8.2.3}) é
+$Z\leadsto p_X^{-1}(Z)=Z\otimes_{K'}K$ (\textbf{I}, \EGALink{I.4.4.1}{4.4.1}). A aplicação (\EGALink{IV.4.8.2.1}{4.8.2.1})
+é
+$\mathscr H\leadsto p_X^*(\mathscr H)
+=\mathscr H\otimes_{\mathcal O_{X_{(K')}}}\mathcal O_{X_{(K)}}$;
+(\EGALink{IV.4.8.2.2}{4.8.2.2}) é $u\leadsto p_X^*(u)$ e, finalmente, (\EGALink{IV.4.8.2.4}{4.8.2.4}) é a aplicação
+$f\leadsto f_{(K)}$.
+
+Se se designa por $\varepsilon_{K,K'}$ uma qualquer dessas aplicações
+canônicas, é claro que, se $K''$, $K'$, $K$ são três extensões de $k$
+tais que $K''\subset K'\subset K$, tem-se
+\begin{equation}
+\varepsilon_{K,K''}=\varepsilon_{K,K'}\circ\varepsilon_{K',K''}.
+\tag{4.8.2.6}
+\label{IV.2.4.8.2.6-fr}
+\end{equation}
+\end{env}
+
+\oldpage[IV-2]{81}
+
+\begin{proposition}[4.8.3]
+\label{IV.2.4.8.3-fr}
+As aplicações canônicas \textup{(\EGALink{IV.4.8.2.1}{4.8.2.1})} a \textup{(\EGALink{IV.4.8.2.5}{4.8.2.5})} são injetivas.
+\end{proposition}
+
+\begin{proof}
+Sabe-se, com efeito, que $p_X$ é \emph{fielmente plano} e \emph{quase-compacto}; o fato de
+(\EGALink{IV.4.8.2.5}{4.8.2.5}) ser injetiva resulta, portanto, de $p_X$ ser sobrejetivo.
+A injetividade de (\EGALink{IV.4.8.2.1}{4.8.2.1}) resulta de (\EGALink{IV.2.2.2}{2.2.2}), a de (\EGALink{IV.4.8.2.2}{4.8.2.2}) de (\EGALink{IV.2.2.7}{2.2.7}),
+a de (\EGALink{IV.4.8.2.3}{4.8.2.3}) de (\EGALink{IV.2.2.15}{2.2.15}) e, finalmente, a de (\EGALink{IV.4.8.2.4}{4.8.2.4}) de (\EGALink{IV.2.2.16}{2.2.16}).
+\end{proof}
+
+\begin{definition}[4.8.4]
+\label{IV.2.4.8.4-fr}
+Sendo as notações as de \textup{(\EGALink{IV.4.8.2}{4.8.2})}, diz-se que um
+sub-$\mathcal O_{X_{(K)}}$-Módulo quase-coerente de
+$\mathscr F\otimes_kK$ \textup{(resp.} um homomorfismo
+$\mathscr F\otimes_kK\to\mathscr G\otimes_kK$, \textup{resp.} um subpré-esquema de
+$X_{(K)}$, \textup{resp.} um $K$-morfismo $X_{(K)}\to Y_{(K)}$, \textup{resp.} um
+subconjunto de $X_{(K)}$\textup{)} é \emph{definido sobre $K'$} se pertence à
+imagem da aplicação \textup{(\EGALink{IV.4.8.2.1}{4.8.2.1}) (resp. (\EGALink{IV.4.8.2.2}{4.8.2.2}), resp. (\EGALink{IV.4.8.2.3}{4.8.2.3}), resp.
+(\EGALink{IV.4.8.2.4}{4.8.2.4}), resp. (\EGALink{IV.4.8.2.5}{4.8.2.5}))}. Diz-se então que $K'$ é um corpo de
+definição do objeto considerado.
+\end{definition}
+
+É claro que o próprio $K$ é corpo de definição de um elemento de qualquer
+um dos cinco conjuntos de chegada das aplicações (\EGALink{IV.4.8.2.1}{4.8.2.1}) a
+(\EGALink{IV.4.8.2.5}{4.8.2.5}). Note-se, contudo, que, para um $K$-pré-esquema $Z$, dizer, por exemplo,
+que um $\mathcal O_Z$-Módulo quase-coerente $\mathscr H$ é «~definido sobre um
+subcorpo $K'$ de $K$~» só tem sentido se $Z$ \emph{foi dado} sob a
+forma $X_{(K)}$ para um pré-esquema $X$ sobre um subcorpo $k$ de $K$, e se
+$\mathscr H$ é um sub-$\mathcal O_Z$-Módulo de um $\mathcal O_Z$-Módulo que
+\emph{foi dado} sob a forma $\mathscr F\otimes_kK$, onde $\mathscr F$ é
+um $\mathcal O_X$-Módulo quase-coerente; têm-se observações análogas para as
+outras noções. Resulta de (\EGALink{IV.4.8.2.6}{4.8.2.6}) que, se um elemento de um dos conjuntos
+de chegada das aplicações de (\EGALink{IV.4.8.2}{4.8.2}) é \emph{definido sobre} $K'$, é também definido
+sobre todo corpo $K''$ tal que $K'\subset K''\subset K$. Finalmente, com as
+notações de (\EGALink{IV.4.8.2.6}{4.8.2.6}), se $K_1$ é uma extensão de $K$, para que um elemento
+do conjunto de chegada de $\varepsilon_{K,K'}$ seja definido sobre $K'$, é
+necessário e suficiente que sua imagem por $\varepsilon_{K_1,K}$ seja definida sobre
+$K'$, em virtude da relação
+$\varepsilon_{K_1,K'}=\varepsilon_{K_1,K}\circ\varepsilon_{K,K'}$.
+
+\begin{proposition}[4.8.5]
+\label{IV.2.4.8.5-fr}
+Com as notações de \textup{(\EGALink{IV.4.8.2}{4.8.2})}, seja $(X_\alpha)$ uma cobertura aberta de
+$X$. Para que um elemento $\mathscr H\in\Phi(\mathscr F\otimes_kK)$ \textup{(resp.}
+$u\in\operatorname{Hom}(\mathscr F\otimes_kK,\mathscr G\otimes_kK)$, \textup{resp.}
+$Z\in\mathfrak S(X_{(K)})$, \textup{resp.} $M\in\mathfrak P(X_{(K)})$\textup{)} seja definido sobre
+$K'$, é necessário e suficiente que, para todo $\alpha$,
+$\mathscr H|(X_\alpha)_{(K)}$ \textup{(resp.} $u|(X_\alpha)_{(K)}$,
+$Z\cap(X_\alpha)_{(K)}$, $M\cap(X_\alpha)_{(K)}$\textup{)} seja definido sobre $K'$.
+\end{proposition}
+
+\begin{proof}
+Isso resulta imediatamente da injetividade das aplicações (\EGALink{IV.4.8.2.1}{4.8.2.1}), (\EGALink{IV.4.8.2.2}{4.8.2.2}),
+(\EGALink{IV.4.8.2.3}{4.8.2.3}) e (\EGALink{IV.4.8.2.5}{4.8.2.5}): por exemplo, se, para todo $\alpha$, há um
+sub-$\mathcal O_{(X_\alpha)_{(K')}}$-Módulo quase-coerente
+$\mathscr H'_\alpha$ de $(\mathscr F|X_\alpha)\otimes_kK'$ tal que
+$\mathscr H|(X_\alpha)_{(K)}=\mathscr H'_\alpha\otimes_{K'}K$, para dois
+índices $\alpha$, $\beta$ quaisquer, ter-se-á
+$\mathscr H|(X_\alpha\cap X_\beta)_{(K)}
+=\bigl(\mathscr H'_\alpha|(X_\alpha\cap X_\beta)_{(K')}\bigr)
+ \otimes_{K'}K
+=\bigl(\mathscr H'_\beta|(X_\alpha\cap X_\beta)_{(K')}\bigr)
+ \otimes_{K'}K$,
+logo necessariamente
+$\mathscr H'_\alpha|(X_\alpha\cap X_\beta)_{(K')}
+=\mathscr H'_\beta|(X_\alpha\cap X_\beta)_{(K')}$ quaisquer que sejam
+$\alpha$ e $\beta$, e há, por conseguinte, um sub-$\mathcal O_{X_{(K')}}$-Módulo
+quase-coerente $\mathscr H'$ de $\mathscr F\otimes_kK'$ tal que
+$\mathscr H'|(X_\alpha)_{(K')}=\mathscr H'_\alpha$ para todo $\alpha$, logo
+$\mathscr H=\mathscr H'\otimes_{K'}K$. Raciocina-se da mesma forma nos outros
+casos.
+\end{proof}
+
+\begin{lemma}[4.8.6]
+\label{IV.2.4.8.6-fr}
+Sejam $k$ um corpo, $K$ uma extensão de $k$, $A$ uma $k$-álgebra, $M$ um
+$A$-módulo, $\overline N$ um sub-$A_{(K)}$-módulo de $M_{(K)}$, $K'$ uma
+subextensão de $K$. As condições seguintes são equivalentes:
+\begin{enumerate}
+\item[\textup{a)}] $\overline N$ é da forma $N'\otimes_{K'}K$, onde $N'$ é um
+sub-$A_{(K')}$-módulo de $M_{(K')}$.
+\item[\textup{b)}] Se $X=\operatorname{Spec}(A)$, o
+$\mathcal O_{X_{(K)}}$-Módulo quase-coerente $(\overline N)^{\sim}$ sobre
+$X_{(K)}=\operatorname{Spec}(A_{(K)})$ é definido sobre $K'$.
+\item[\textup{c)}] $\overline N$ é da forma $N'\otimes_{K'}K$, onde $N'$ é um
+sub-$K'$-espaço vetorial de $M_{(K')}$.
+\end{enumerate}
+\end{lemma}
+
+\oldpage[IV-2]{82}
+
+\begin{proof}
+A equivalência de \emph{a)} e \emph{b)} resulta trivialmente de (\textbf{I}, \EGALink{I.1.6.5}{1.6.5}); é claro,
+por outro lado, que \emph{a)} implica \emph{c)}. Inversamente, se \emph{c)} é verificada, sabe-se que
+se pode escrever (a menos de identificação canônica)
+$N'=\overline N\cap M_{(K')}$. Como $\overline N$ e $M_{(K')}$ são, por
+hipótese, $A_{(K')}$-módulos, o mesmo vale para $N'$.
+\end{proof}
+
+\begin{corollary}[4.8.7]
+\label{IV.2.4.8.7-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.4.8.6}{4.8.6})}, existe um menor subcorpo $K'$ de $K$
+contendo $k$ tal que as condições equivalentes de \textup{(\EGALink{IV.4.8.6}{4.8.6})} sejam verificadas.
+\end{corollary}
+
+\begin{proof}
+Basta vê-lo para a condição \emph{c)}, em que isso resulta de Bourbaki,
+\emph{Alg.}, cap.~II, 3\textsuperscript{a} ed., \S~8,
+n\textsuperscript{o}~6, prop.~6.
+\end{proof}
+
+\begin{lemma}[4.8.8]
+\label{IV.2.4.8.8-fr}
+Sendo as notações as de \textup{(\EGALink{IV.4.8.2}{4.8.2})}:
+\begin{enumerate}
+\item[\textup{(i)}] Seja
+$\overline u:\mathscr F\otimes_kK\to\mathscr G\otimes_kK$ um
+$\mathcal O_{X_{(K)}}$-homomorfismo, e seja
+$\overline{\mathscr H}\subset
+(\mathscr F\otimes_kK)\oplus(\mathscr G\otimes_kK)$ seu gráfico. Para que
+$\overline u$ seja definido sobre $K'$, é necessário e suficiente que
+$\overline{\mathscr H}$ o seja.
+\item[\textup{(ii)}] Seja $\overline Z$ um subpré-esquema fechado de $X_{(K)}$, e seja
+$\overline{\mathscr J}$ o Ideal quase-coerente de $\mathcal O_{X_{(K)}}$
+definindo $\overline Z$. Para que $\overline Z$ seja definido sobre $K'$, é
+necessário e suficiente que $\overline{\mathscr J}$ o seja.
+\item[\textup{(iii)}] Seja $\overline f$ um $K$-morfismo:
+$X_{(K)}\to Y_{(K)}$ e seja $\overline Z$ o subpré-esquema de
+$X_{(K)}\times_KY_{(K)}$, gráfico de $\overline f$ \textup{(\textbf{I}, \EGALink{I.5.3.11}{5.3.11})}; para que
+$\overline f$ seja definido sobre $K'$, é necessário e suficiente que $\overline Z$ o
+seja.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+A afirmação (ii) resulta imediatamente de (\textbf{I}, \EGALink{I.4.4.5}{4.4.5}). A necessidade na afirmação
+(iii) é evidente; suponhamos reciprocamente que se tenha
+$\overline Z=Z'_{(K)}$, onde $Z'$ é um subpré-esquema de
+$(X\times_kY)_{(K')}$; se $p':Z'\to X_{(K')}$ é a restrição a $Z'$ da
+primeira projeção, sabe-se que $p'_{(K)}$ é um isomorfismo de pré-esquemas,
+logo o mesmo vale para $p'$ (\EGALink{IV.2.7.1}{2.7.1}, (viii)); mas isso significa (\textbf{I}, \EGALink{I.5.3.11}{5.3.11})
+que $Z'$ é o gráfico de um $K'$-morfismo
+$f':X_{(K')}\to Y_{(K')}$, e tem-se então
+$\overline f=f'_{(K)}$ (\textbf{I}, \EGALink{I.5.3.12}{5.3.12}).
+
+Finalmente, para provar (i), pode-se, em virtude de (\EGALink{IV.4.8.5}{4.8.5}), supor que
+$X=\operatorname{Spec}(A)$ é afim, $\mathscr F=\widetilde M$,
+$\mathscr G=\widetilde N$, onde $M$ e $N$ são $A$-módulos, e
+$\overline u=(\overline v)^{\sim}$, onde
+$\overline v:M_{(K)}\to N_{(K)}$ é um $A_{(K)}$-homomorfismo. Suponhamos
+que o gráfico de $\overline v$ seja da forma $P'_{(K)}$, onde $P'$ é um
+sub-$A_{(K')}$-módulo de $M_{(K')}\oplus N_{(K')}$; se
+$p':P'\to M_{(K')}$ é a restrição a $P'$ da primeira projeção,
+sabe-se que $p'\otimes1_K$ é um isomorfismo de $A_{(K)}$-módulos, logo, por
+fiel planicidade $(\mathbf{0}_{\mathrm I},\EGALink{0.6.4.1}{6.4.1})$, $p'$ é um isomorfismo de
+$A_{(K')}$-módulos, o que prova que $P'$ é o gráfico de um
+$A_{(K')}$-homomorfismo $v':M_{(K')}\to N_{(K')}$ e tem-se evidentemente
+$\overline v=v'\otimes1_K$.
+\end{proof}
+
+\begin{proposition}[4.8.9]
+\label{IV.2.4.8.9-fr}
+Sejam $k$ um corpo, $K$ uma extensão de $k$, $X$ um $k$-pré-esquema,
+$\mathscr F$ um $\mathcal O_X$-Módulo quase-coerente. Seja $\overline{\mathscr H}$ um
+sub-$\mathcal O_{X_{(K)}}$-Módulo quase-coerente de
+$\mathscr F\otimes_kK$. Então existe um menor corpo de definição de
+$\overline{\mathscr H}$.
+\end{proposition}
+
+\begin{proof}
+Quando $X$ é afim, a afirmação é precisamente (\EGALink{IV.4.8.7}{4.8.7}). No caso
+geral, consideremos uma cobertura $(X_\alpha)$ de $X$ por abertos
+afins; em virtude do que precede, existe, para todo $\alpha$, um menor
+subcorpo $K'_\alpha$ de $K$ contendo $k$ e tal que
+$\overline{\mathscr H}|(X_\alpha)_{(K)}$ seja definido sobre $K'_\alpha$. Em virtude de
+(\EGALink{IV.4.8.5}{4.8.5}), o subcorpo de $K$ gerado pelos $K'_\alpha$ é o menor
+corpo de definição de $\overline{\mathscr H}$.
+\end{proof}
+
+\begin{corollary}[4.8.10]
+\label{IV.2.4.8.10-fr}
+Sendo as notações as de \textup{(\EGALink{IV.4.8.9}{4.8.9})}, seja $\mathscr G$ um segundo
+$\mathcal O_X$-Módulo quase-coerente, e seja
+$\overline u:\mathscr F\otimes_kK\to\mathscr G\otimes_kK$ um
+$\mathcal O_{X_{(K)}}$-homomorfismo; então existe um menor corpo de
+definição de $\overline u$.
+\end{corollary}
+
+\oldpage[IV-2]{83}
+
+\begin{proof}
+Com efeito, resulta de (\EGALink{IV.4.8.8}{4.8.8}) que tal corpo é também um menor corpo
+de definição do gráfico de $\overline u$, e a existência deste último resulta
+de (\EGALink{IV.4.8.9}{4.8.9}).
+\end{proof}
+
+\begin{corollary}[4.8.11]
+\label{IV.2.4.8.11-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema, $K$ uma extensão de $k$,
+$\overline Z$ um subpré-esquema fechado de $X_{(K)}$; então existe um menor
+corpo de definição de $\overline Z$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, se $\overline{\mathscr J}$ é o Ideal quase-coerente de
+$\mathcal O_{X_{(K)}}$ definindo $\overline Z$, resulta de (\EGALink{IV.4.8.8}{4.8.8}) que
+isso equivale à existência de um menor corpo de definição de
+$\overline{\mathscr J}$, que resulta de (\EGALink{IV.4.8.9}{4.8.9}).
+\end{proof}
+
+\begin{corollary}[4.8.12]
+\label{IV.2.4.8.12-fr}
+Sejam $k$ um corpo, $X$, $Y$ dois $k$-pré-esquemas, sendo $Y$ suposto separado,
+$K$ uma extensão de $k$, $\overline f:X_{(K)}\to Y_{(K)}$ um $K$-morfismo.
+Existe então um menor corpo de definição de $\overline f$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, a existência de tal corpo, em virtude de (\EGALink{IV.4.8.8}{4.8.8}), equivale à
+de um menor corpo de definição do gráfico $\overline Z$ de $\overline f$;
+mas, como $\overline Z$ é um subpré-esquema \emph{fechado} de
+$(X\times_kY)_{(K)}$ (\textbf{I}, \EGALink{I.5.4.3}{5.4.3}), a existência de um menor corpo de
+definição de $\overline Z$ resulta de (\EGALink{IV.4.8.11}{4.8.11}).
+\end{proof}
+
+\begin{proposition}[4.8.13]
+\label{IV.2.4.8.13-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.4.8.11}{4.8.11}) (resp. (\EGALink{IV.4.8.9}{4.8.9}), (\EGALink{IV.4.8.10}{4.8.10}), (\EGALink{IV.4.8.12}{4.8.12}))},
+suponhamos, além disso, que $X$ seja de tipo finito sobre $k$ \textup{(resp.} que $X$ seja de
+tipo finito sobre $k$ e $\mathscr F$ coerente, \textup{resp.} que $X$ seja de tipo finito
+sobre $k$ e $\mathscr F$ e $\mathscr G$ coerentes, \textup{resp.} que $X$ e $Y$
+sejam de tipo finito sobre $k$\textup{)}. Então o menor corpo de definição de
+$\overline Z$ \textup{(resp.} de $\overline{\mathscr H}$, de $\overline u$, de $\overline f$\textup{)} é
+uma extensão de tipo finito de $k$.
+\end{proposition}
+
+\begin{proof}
+Pode-se limitar a tratar o caso de (\EGALink{IV.4.8.9}{4.8.9}), e supor $X$ afim, pois
+$X$ é união finita de abertos afins de tipo finito sobre $k$. Com as
+notações de (\EGALink{IV.4.8.6}{4.8.6}), tudo se reduz a mostrar que, se $A$ é uma álgebra de
+tipo finito sobre $k$ e $M$ um $A$-módulo de tipo finito, há uma subextensão
+$K'$ de $K$ verificando as condições \emph{a)}, \emph{b)} ou \emph{c)} e que seja de tipo finito sobre
+$k$ (sendo toda subextensão de uma extensão de tipo finito de tipo finito).
+Ora, seja $(m_i)_{1\leq i\leq n}$ um sistema de geradores do $A$-módulo $M$;
+como $A$ é noetheriano, o mesmo vale para $A_{(K)}$, logo $\overline N$
+é um $A_{(K)}$-módulo de tipo finito, admitindo um sistema finito de geradores
+$n_j$ ($1\leq j\leq r$) tais que
+$n_j=\sum_i(m_i\otimes1)b_{ij}$,
+onde $b_{ij}\in A_{(K)}$;
+cada $b_{ij}$ se escreve, além disso,
+$b_{ij}=\sum_h a_{ijh}\otimes c_{ijh}$,
+onde $a_{ijh}\in A$ e $c_{ijh}\in K$;
+é claro que a extensão $K'$ de $k$ gerada pelos $c_{ijh}$ responde à
+questão.
+\end{proof}
+
+\begin{proposition}[4.8.14]
+\label{IV.2.4.8.14-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema de tipo finito, $K$ uma extensão de
+$k$ contendo uma extensão perfeita de $k$. Então o menor corpo de
+definição do subpré-esquema fechado $(X_{(K)})_{\mathrm{red}}$ de $X_{(K)}$
+é uma extensão finita radicial de $k$.
+\end{proposition}
+
+\begin{proof}
+Se $p$ é o expoente característico de $k$, a hipótese implica que
+$k'=k^{p^{-\infty}}$ está contido em $K$; sabe-se que
+$(X_{(k')})_{\mathrm{red}}$ é geometricamente reduzido sobre $k'$ (\EGALink{IV.4.6.1}{4.6.1}), logo
+$(X_{(k')})_{\mathrm{red}}\otimes_{k'}K$ é reduzido e, portanto, igual a
+$(X_{(K)})_{\mathrm{red}}$ (\textbf{I}, \EGALink{I.5.1.8}{5.1.8}); em outras palavras, $k'$ é um corpo
+de definição de $(X_{(K)})_{\mathrm{red}}$. Como $k'$ é uma extensão
+algébrica de $k$, a conclusão resulta de (\EGALink{IV.4.8.13}{4.8.13}).
+\end{proof}
+
+\begin{remarks}[4.8.15]
+\label{IV.2.4.8.15-fr}
+\begin{enumerate}
+\item[(i)] A conclusão de (\EGALink{IV.4.8.14}{4.8.14}) já não subsiste necessariamente se não
+se supõe que $K$ contém uma extensão perfeita de $k$. Por exemplo,
+sejam $k_0$
+\oldpage[IV-2]{84}
+um corpo de característica $p>0$, $k$ o corpo das frações
+racionais $k_0(s,t)$ em $2$ indeterminadas, $L$ o corpo
+$k(s^{1/p},t^{1/p})$ e $X=\operatorname{Spec}(L)$. Sejam, por outro lado, $u$
+uma terceira indeterminada e seja $K$ o corpo
+$k(u,s^{1/p}+ut^{1/p})$; verifica-se facilmente que $k$ é algebricamente fechado
+em $K$ e que $L\otimes_kK$ tem um nilradical não nulo, logo $X_{(K)}$ não é
+reduzido; mas, como $(X_{(K)})_{\mathrm{red}}$ não é definido sobre $k$,
+e $K$ não contém nenhuma subextensão de grau finito sobre $k$ distinta de
+$k$, o menor corpo de definição de $(X_{(K)})_{\mathrm{red}}$ não pode
+ser finito sobre $k$.
+
+\item[(ii)] Dado um elemento de um dos conjuntos de chegada das
+aplicações (\EGALink{IV.4.8.2}{4.8.2}), e uma extensão $K_1$ de $K$, é equivalente dizer
+que o objeto considerado admite um menor corpo de definição ou que sua imagem
+por $\varepsilon_{K_1,K}$ admite um menor subcorpo de definição (sendo os
+dois subcorpos necessariamente os mesmos), como se viu em
+(\EGALink{IV.4.8.4}{4.8.4}).
+\end{enumerate}
+\end{remarks}
+
+%
+%
+\subsection{Corpos de definição de uma parte de um pré-esquema.}\EGAAddedLabel{editorial.IV.4.9}
+
+\begin{proposition}[4.9.1]
+\label{IV.2.4.9.1-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema, $K$ uma extensão de $k$,
+$\overline T$ uma parte fechada de $X_{(K)}$, $K'$ uma subextensão de $K$.
+As condições seguintes são equivalentes:
+\begin{enumerate}
+\item[\textup{a)}] $\overline T$ é definida sobre $K'$.
+\item[\textup{b)}] A parte aberta $\overline U=X_{(K)}\setmin\overline T$ de $X_{(K)}$
+é definida sobre $K'$.
+\item[\textup{b')}] O subpré-esquema de $X_{(K)}$ induzido no aberto $\overline U$
+é definido sobre $K'$.
+\item[\textup{c)}] Existe um subpré-esquema fechado $\overline Z$ de $X_{(K)}$ que tem
+$\overline T$ como espaço subjacente, e é definido sobre $K'$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Se $g:X_{(K)}\to X_{(K')}$ é a projeção canônica, dizer que
+$\overline T$ é definida sobre $K'$ significa que existe uma parte fechada
+$T'$ de $X_{(K')}$ tal que $\overline T=g^{-1}(T')$; como
+$g^{-1}(X_{(K')}\setmin T')=X_{(K)}\setmin g^{-1}(T')$ para toda parte $T'$ de
+$X_{(K')}$, \emph{a)}, \emph{b)} e \emph{b')} são equivalentes. Se $\overline Z$, que tem
+$\overline T$ como espaço subjacente, é definido sobre $K'$, tem-se
+$\overline Z=Z'\otimes_{K'}K$, onde $Z'$ é um subpré-esquema fechado de
+$X_{(K')}$, e, se $T'$ é o subespaço subjacente a $Z'$, sabe-se que
+$\overline T=g^{-1}(T')$ (\textbf{I}, \EGALink{I.4.4.1}{4.4.1}), logo $\overline T$ é definida sobre
+$K'$. Inversamente, para ver que \emph{a)} implica \emph{c)}, basta considerar um
+subpré-esquema fechado $Z'$ de $X_{(K')}$ que tem como espaço subjacente $T'$
+(\textbf{I}, \EGALink{I.5.2.1}{5.2.1}) e tomar $\overline Z=Z'\otimes_{K'}K$.
+\end{proof}
+
+\begin{corollary}[4.9.2]
+\label{IV.2.4.9.2-fr}
+Com as notações de \textup{(\EGALink{IV.4.9.1}{4.9.1})}, suponhamos que $K'$ seja um corpo de definição
+de $\overline T$; toda extensão $K''\subset K'$ de $k$, tal que $K'$ seja
+extensão radicial de $K''$, é também um corpo de definição de
+$\overline T$.
+\end{corollary}
+
+\begin{proof}
+Basta observar que a projeção canônica
+$g:X_{(K')}\to X_{(K'')}$ é um morfismo inteiro, sobrejetivo e radicial,
+logo um homeomorfismo (\EGALink{IV.2.4.5}{2.4.5}).
+\end{proof}
+
+\begin{remark}[4.9.3]
+\label{IV.2.4.9.3-fr}
+Resulta de (\EGALink{IV.4.9.2}{4.9.2}) que uma parte fechada $\overline T$ de $X_{(K)}$ não admite
+necessariamente um \emph{menor} corpo de definição. Por exemplo, se
+$K=k(t)$, onde $t$ é uma indeterminada e $k$ um corpo perfeito de
+característica $p>0$, uma parte fechada $\overline F$ de $X_{(K)}$ só pode
+ter um menor corpo de definição se já é definida sobre $k$:
+com efeito, para todo subcorpo $K'$ de $K$ contendo $k$ e $\ne k$, tem-se
+$K'^p\ne K'$, $K'^p$ contém $k$ e $K'$
+\oldpage[IV-2]{85}
+é uma extensão radicial de $K'^p$, logo, se $K'$ é corpo de definição
+de $\overline F$, o mesmo vale para $K'^p$. Contudo:
+\end{remark}
+
+\begin{proposition}[4.9.4]
+\label{IV.2.4.9.4-fr}
+Com as notações de \textup{(\EGALink{IV.4.9.1}{4.9.1})}, suponhamos que $K$ seja uma extensão separável
+de $K'$; para que $K'$ seja um corpo de definição de $\overline T$, é necessário
+e suficiente que $K'$ seja um corpo de definição do subpré-esquema reduzido de
+$X_{(K)}$ que tem $\overline T$ como espaço subjacente.
+\end{proposition}
+
+\begin{proof}
+A condição é evidentemente suficiente em virtude de (\EGALink{IV.4.9.1}{4.9.1}); para ver que
+é necessária, notemos que, se $\overline T=g^{-1}(T')$, onde $T'$ é uma
+parte fechada de $X_{(K')}$, e se $Z'$ é o subpré-esquema reduzido de
+$X_{(K')}$ que tem $T'$ como espaço subjacente, então
+$\overline Z=Z'\otimes_{K'}K=\operatorname{Spec}(K)\times_{K'}Z'$ é reduzido
+em virtude do critério (\EGALink{IV.4.6.1}{4.6.1}, \emph{e)}) e da hipótese sobre $K$ e tem como espaço
+subjacente $\overline T$.
+\end{proof}
+
+\begin{corollary}[4.9.5]
+\label{IV.2.4.9.5-fr}
+Suponhamos verificada uma das hipóteses seguintes:
+\begin{enumerate}
+\item[\textup{a)}] $k$ é de característica $0$.
+\item[\textup{b)}] $K$ é uma extensão algébrica de $k$ e $X$ é de tipo finito sobre
+$k$.
+\end{enumerate}
+Então toda parte fechada $\overline T$ de $X_{(K)}$ possui um menor
+corpo de definição, que é uma extensão separável de $k$ (e finita sobre $k$
+na hipótese \textup{b))}.
+\end{corollary}
+
+\begin{proof}
+Na hipótese \emph{a)}, $K$ é separável sobre cada um de seus subcorpos, e
+resulta, portanto, de (\EGALink{IV.4.9.4}{4.9.4}) que os corpos de definição de $\overline T$ são os
+mesmos que os do subpré-esquema reduzido de $X_{(K)}$ que tem $\overline T$ como
+espaço subjacente. O corolário resulta então de (\EGALink{IV.4.8.11}{4.8.11}). Na hipótese
+\emph{b)}, sabe-se que $K$ é uma extensão radicial de uma extensão separável
+$K_1$ de $k$. Então, para toda subextensão $K'$ de $K$, $K'$ é
+radicial sobre $K'\cap K_1$, logo, em virtude de (\EGALink{IV.4.9.2}{4.9.2}), $K'$ é um corpo de
+definição de $\overline T$ se e somente se $K'\cap K_1$ o é. Isso nos
+reduz ao caso em que $K=K_1$, logo ao caso em que $K'$ é uma extensão \emph{algébrica
+separável} de $k$, e conclui-se o raciocínio como no caso \emph{a)}.
+\end{proof}
+
+\begin{proposition}[4.9.6]
+\label{IV.2.4.9.6-fr}
+Sejam $k$ um corpo, $X$ um $k$-pré-esquema, $K$ uma extensão de $k$,
+$\overline U$ uma parte simultaneamente aberta e fechada de $X_{(K)}$,
+$\overline V$ seu complementar. Seja $K'$ uma subextensão de $K$;
+então as condições seguintes são equivalentes:
+\begin{enumerate}
+\item[\textup{a)}] $K'$ é um corpo de definição da parte $\overline U$ de
+$X_{(K)}$.
+\item[\textup{a')}] $K'$ é um corpo de definição do subpré-esquema fechado de
+$X_{(K)}$ induzido no aberto $\overline U$.
+\item[\textup{b)}] $K'$ é um corpo de definição da parte $\overline V$ de
+$X_{(K)}$.
+\item[\textup{b')}] $K'$ é um corpo de definição do subpré-esquema fechado de
+$X_{(K)}$ induzido no aberto $\overline V$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+É claro que \emph{a')} implica \emph{a)}, e \emph{a)} implica \emph{b')} em virtude de (\EGALink{IV.4.9.1}{4.9.1}).
+Como $\overline U$ e $\overline V$ desempenham papéis simétricos, \emph{b')}
+implica \emph{b)} e \emph{b)} implica \emph{a')}, o que conclui a demonstração.
+\end{proof}
+
+\begin{corollary}[4.9.7]
+\label{IV.2.4.9.7-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.4.9.6}{4.9.6})}, existe um menor corpo de definição
+$K'$ para a parte $\overline U$ de $X_{(K)}$, e $K'$ é também o menor
+corpo de definição da parte $\overline V$ de $X_{(K)}$ e dos
+subpré-esquemas fechados de $X_{(K)}$ induzidos nos abertos $\overline U$ e
+$\overline V$. Se, além disso, $X$ é de tipo finito sobre $k$, $K'$ é uma
+extensão finita separável de $k$.
+\end{corollary}
+
+\begin{proof}
+Levando em conta (\EGALink{IV.4.9.6}{4.9.6}) e (\EGALink{IV.4.8.11}{4.8.11}), só resta demonstrar a última
+afirmação. Em virtude de (\EGALink{IV.4.8.15}{4.8.15}, (ii)), pode-se limitar ao caso em que $K$ é
+algebricamente fechado. Seja então $\overline k$ o fecho algébrico de $k$
+contido em $K$, e designemos por $W_i$ as componentes
+\oldpage[IV-2]{86}
+conexas de $X_{(\overline k)}$ ($1\leq i\leq m$); se
+$p:X_{(K)}\to X_{(\overline k)}$ é a projeção canônica, sabe-se que os
+$p^{-1}(W_i)$ são as componentes conexas de $X_{(K)}$ (\EGALink{IV.4.4.6}{4.4.6}), logo
+$\overline U$ é uma união de certo número dessas componentes e é,
+portanto, definido sobre $\overline k$; a conclusão resulta, por conseguinte, de
+(\EGALink{IV.4.9.5}{4.9.5}, \emph{b)}).
+\end{proof}
+
+%
+%

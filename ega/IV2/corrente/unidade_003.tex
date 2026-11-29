@@ -1,0 +1,1416 @@
+\section{Ciclos primos associados e decomposições primárias}
+
+Neste parágrafo, damos sobretudo a tradução dos resultados sobre os módulos
+expostos em Bourbaki, \emph{Alg. comm.}, cap.~IV, que seguimos muito de perto.
+As noções que seguem parecem ter pouco interesse salvo no caso de pré-esquemas
+\emph{localmente noetherianos}.
+
+\subsection{Ciclos primos associados a um Módulo.}\EGAAddedLabel{editorial.IV.3.1}
+
+\begin{definition}[3.1.1]
+\label{IV.2.3.1.1-def-fr}
+Sejam $X$ um pré-esquema e $\mathcal F$ um $\mathcal O_X$-Módulo
+quase-coerente. Diz-se que um ponto $x\in X$ é associado a $\mathcal F$ se o
+ideal maximal $\mathfrak m_x$ de $\mathcal O_x$ é associado ao
+$\mathcal O_x$-Módulo $\mathcal F_x$ \textup{(em outras palavras, se $\mathfrak m_x$
+é o \emph{anulador} de um elemento de $\mathcal F_x$)}. Denota-se por
+$\operatorname{Ass}(\mathcal F)$ o conjunto dos $x\in X$ associados a
+$\mathcal F$. Diz-se que um subconjunto fechado irredutível $Z$ de $X$ é um
+ciclo primo associado a $\mathcal F$ se seu ponto genérico é associado
+a $\mathcal F$. Quando $\mathcal F=\mathcal O_X$, diz-se também que os pontos
+\textup{(resp.} ciclos primos) associados a $\mathcal F$ são associados ao
+pré-esquema $X$.
+\end{definition}
+
+Diz-se que um ciclo primo associado a $\mathcal F$ (resp. $X$) é
+\emph{imerso} se está contido em um \emph{outro} ciclo primo associado a
+$\mathcal F$ (resp. $X$) (em outras palavras, se não é \emph{maximal} no
+conjunto desses ciclos).
+
+Se $X$ é localmente noetheriano, as \emph{componentes irredutíveis} de $X$
+não são outras senão os ciclos primos \emph{maximais} (ou \emph{não imersos})
+associados a $X$.
+
+É claro que, se $x\in\operatorname{Ass}(\mathcal F)$, tem-se
+$\mathcal F_x\ne0$, em outras palavras,
+
+\begin{env}[3.1.1.1]
+\label{IV.2.3.1.1.1-fr}
+\[
+\operatorname{Ass}(\mathcal F)\subset\operatorname{Supp}(\mathcal F).
+\]
+\end{env}
+
+Se $x\in X$ é associado a $\mathcal F$, ele é evidentemente associado a
+$\mathcal F|U$ para toda vizinhança aberta $U$ de $x$ e, reciprocamente, se é
+associado a $\mathcal F|U$ para uma dessas vizinhanças, é associado a
+$\mathcal F$.
+
+Observa-se, enfim, que, para um $\mathcal O_X$-Módulo quase-coerente
+$\mathcal F$, a existência de ciclos primos associados imersos é uma questão
+\emph{local}, pois, se $y$ e $z$ são dois pontos de
+$\operatorname{Ass}(\mathcal F)$ tais que $y\in\overline{\{z\}}$, toda
+vizinhança de $y$ contém $z$.
+
+\begin{proposition}[3.1.2]
+\label{IV.2.3.1.2-fr}
+Sejam $A$ um anel noetheriano, $M$ um $A$-módulo,
+$X=\operatorname{Spec}(A)$, $\mathcal F=\widetilde M$~; para que um ponto
+$x\in X$ seja associado a $\mathcal F$, é necessário e suficiente que o ideal
+primo $\mathfrak j_x$ de $A$ seja associado ao módulo $M$ \textup{(em outras palavras,
+seja o \emph{anulador} de um elemento $f\in M$)}.
+\end{proposition}
+
+Isto resulta da definição (\EGALink{IV.3.1.1}{3.1.1}) e de Bourbaki, \emph{loc. cit.},
+\S~1, n\textsuperscript{o}~2, cor. da prop.~5, aplicado a
+$S=A\setmin\mathfrak j_x$.
+
+%
+%
+\begin{proposition}[3.1.3]
+\label{IV.2.3.1.3-fr}
+Sejam $X$ um pré-esquema localmente noetheriano, $\mathcal F$ um
+$\mathcal O_X$-Módulo quase-coerente, $x$ um ponto de $X$, e $Z$ o
+subpré-esquema fechado reduzido de $X$ que tem $\overline{\{x\}}$ como espaço
+subjacente \textup{(\textbf I, \EGALink{I.5.2.1}{5.2.1})}. As condições seguintes são equivalentes~:
+\begin{enumerate}
+\item[\emph{a)}] $x\in\operatorname{Ass}(\mathcal F)$.
+
+\oldpage[IV-2]{37}
+\item[\emph{b)}] Existem uma vizinhança aberta $U$ de $x$ e uma seção
+$f\in\Gamma(U,\mathcal F)$ tais que $U\cap Z$ seja igual a
+$\operatorname{Supp}(\mathcal O_U.f)$.
+\item[\emph{b$'$)}] Existem uma vizinhança aberta $U$ de $x$ e uma seção
+$f\in\Gamma(U,\mathcal F)$ tais que $U\cap Z$ seja uma componente irredutível
+de $\operatorname{Supp}(\mathcal O_U.f)$.
+\item[\emph{c)}] Existem uma vizinhança aberta $U$ de $x$ e um sub-Módulo de
+$\mathcal F|U$ isomorfo a $\mathcal O_Z|U$ \textup{(identificando-se $\mathcal O_Z$
+com um quociente de $\mathcal O_X$)}.
+\item[\emph{c$'$)}] Existem uma vizinhança aberta $U$ de $x$ e um sub-Módulo
+coerente $\mathcal G$ de $\mathcal F|U$ tais que $U\cap Z$ seja uma componente
+irredutível de $\operatorname{Supp}(\mathcal G)$.
+\end{enumerate}
+\end{proposition}
+
+É claro que \emph{c)} implica \emph{b)}, pois basta tomar para $f$ o elemento
+de $\Gamma(U,\mathcal F)$ que corresponde à seção unidade de
+$\mathcal O_Z|U$. Como $U\cap Z$ é irredutível ($\mathbf{0}_{\mathrm I}$, \EGALink{0.2.1.6}{2.1.6}),
+\emph{b)} implica \emph{b$'$)} e \emph{b$'$)} implica \emph{c$'$)}, pois
+$\mathcal O_X$ é coerente ($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.3.4}{5.3.4}). Para ver que
+\emph{c$'$)} implica \emph{a)}, pode-se limitar ao caso em que
+$U=X=\operatorname{Spec}(A)$ é afim, sendo então $A$ noetheriano, e em que
+$\mathcal F=\widetilde M$, onde $M$ é um $A$-módulo, e
+$\mathcal G=\widetilde N$, onde $N$ é um submódulo de $M$, de tipo finito.
+Sabe-se então que os elementos minimais de $\operatorname{Supp}(\mathcal G)$
+são os pontos maximais de $V(\operatorname{Ann}(N))$
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.7.4}{1.7.4}), e são também os elementos minimais de
+$\operatorname{Ass}(N)$ (Bourbaki, \emph{Alg. comm.}, cap.~IV, \S~1,
+n\textsuperscript{o}~3, cor.~1 da prop.~7)~; como
+$\operatorname{Ass}(N)\subset\operatorname{Ass}(M)
+=\operatorname{Ass}(\mathcal F)$, vê-se que \emph{c$'$)} implica
+\emph{a)}. Enfim, \emph{a)} implica \emph{c)} em virtude de (\EGALink{IV.3.1.2}{3.1.2}), tomando
+novamente $X$ afim, $\mathcal F=\widetilde M$, e $Z$ definido pelo ideal
+$\mathfrak j_x$ (com as notações de (\EGALink{IV.3.1.2}{3.1.2})).
+
+%
+%
+\begin{corollary}[3.1.4]
+\label{IV.2.3.1.4-fr}
+Sejam $X$ um pré-esquema localmente noetheriano e $\mathcal F$ um
+$\mathcal O_X$-Módulo coerente. Então os ciclos primos maximais associados a
+$\mathcal F$ são as componentes irredutíveis de $\operatorname{Supp}(\mathcal F)$,
+e os pontos genéricos dessas componentes são os pontos $x\in X$ tais que
+$\mathcal F_x$ seja um $\mathcal O_x$-Módulo de comprimento finito e $\ne0$.
+\end{corollary}
+
+Com efeito, se $x$ é o ponto genérico de uma das componentes irredutíveis
+$Z$ de $\operatorname{Supp}(\mathcal F)$, resulta da equivalência entre
+\emph{a)} e \emph{c$'$)} em (\EGALink{IV.3.1.3}{3.1.3}) que $x$ pertence a
+$\operatorname{Ass}(\mathcal F)$, e $Z$ é um ciclo primo associado a
+$\mathcal F$, necessariamente maximal em virtude de (\EGALink{IV.3.1.1.1}{3.1.1.1})~; a recíproca
+resulta trivialmente de (\EGALink{IV.3.1.1.1}{3.1.1.1})~; enfim, a última afirmação, por ser
+evidentemente local, resulta de Bourbaki, \emph{Alg. comm.}, cap.~IV, \S~2,
+n\textsuperscript{o}~5, cor.~2 da prop.~7.
+
+\begin{corollary}[3.1.5]
+\EGAReaderTarget{ega4.c04.cor.3-1-5}{IV.2.3.1.5-fr}
+Sejam $X$ um pré-esquema localmente noetheriano e $\mathcal F$ um
+$\mathcal O_X$-Módulo quase-coerente. Para que $\mathcal F=0$, é necessário
+e suficiente que $\operatorname{Ass}(\mathcal F)=\varnothing$.
+\end{corollary}
+
+Como a questão é local, fica-se reduzido ao caso em que $X$ é afim, e a
+conclusão resulta imediatamente de (\EGALink{IV.3.1.2}{3.1.2}) e de Bourbaki, \emph{Alg. comm.},
+cap.~IV, \S~1, n\textsuperscript{o}~1, cor.~1 da prop.~2.
+
+\begin{proposition}[3.1.6]
+\label{IV.2.3.1.6-fr}
+Sejam $X$ um pré-esquema localmente noetheriano e $\mathcal F$ um
+$\mathcal O_X$-Módulo coerente~; então $\operatorname{Ass}(\mathcal F)$ é
+localmente finito \textup{(isto é, todo ponto de $X$ admite uma vizinhança
+cuja interseção com $\operatorname{Ass}(\mathcal F)$ é finita)}.
+\end{proposition}
+
+Basta considerar o caso em que $X$ é afim, logo noetheriano, e então a
+proposição resulta de (\EGALink{IV.3.1.2}{3.1.2}) e de Bourbaki, \emph{Alg. comm.}, cap.~IV,
+\S~1, n\textsuperscript{o}~4, cor. do teorema~2.
+
+%
+%
+\oldpage[IV-2]{38}
+\begin{proposition}[3.1.7]
+\EGAReaderTarget{ega4.c04.prop.3-1-7}{IV.2.3.1.7-fr}
+Seja $X$ um pré-esquema.
+\begin{enumerate}
+\item[\emph{(i)}] Seja $0\to\mathcal F'\to\mathcal F\to\mathcal F''\to0$
+uma sequência exata de $\mathcal O_X$-Módulos quase-coerentes. Então
+$\operatorname{Ass}(\mathcal F')\subset\operatorname{Ass}(\mathcal F)
+\subset\operatorname{Ass}(\mathcal F')\cup\operatorname{Ass}(\mathcal F'')$.
+\item[\emph{(ii)}] Sejam $\mathcal F$ um $\mathcal O_X$-Módulo
+quase-coerente e $(\mathcal F_\alpha)$ uma família de sub-$\mathcal O_X$-Módulos
+quase-coerentes de $\mathcal F$ tal que $\mathcal F$ seja a união dos
+$\mathcal F_\alpha$. Então
+$\operatorname{Ass}(\mathcal F)=\bigcup_\alpha\operatorname{Ass}(\mathcal F_\alpha)$.
+\item[\emph{(iii)}] Para toda família $(\mathcal F_\alpha)$ de
+$\mathcal O_X$-Módulos quase-coerentes, tem-se
+$\operatorname{Ass}(\bigoplus_\alpha\mathcal F_\alpha)
+=\bigcup_\alpha\operatorname{Ass}(\mathcal F_\alpha)$.
+\end{enumerate}
+\end{proposition}
+
+Fica-se imediatamente reduzido às proposições correspondentes para módulos
+(Bourbaki, \emph{loc. cit.}, \S~1, n\textsuperscript{o}~1, fórmula (1), prop.~3
+e cor.~1 da prop.~3).
+
+\begin{proposition}[3.1.8]
+\label{IV.2.3.1.8-fr}
+Sejam $X$ um pré-esquema localmente noetheriano, $\mathcal F$ um
+$\mathcal O_X$-Módulo quase-coerente, $U$ um aberto de $X$ e $\mathcal J$ um
+Ideal coerente de $\mathcal O_X$ que define um subpré-esquema fechado de $X$
+com espaço subjacente $X\setmin U$. As condições seguintes são
+equivalentes~:
+\begin{enumerate}
+\item[\emph{a)}] $\operatorname{Ass}(\mathcal F)\subset U$.
+\item[\emph{b)}] Para todo aberto afim $V$, toda seção de $\mathcal F$
+sobre $V$ cuja restrição a $V\cap U$ é nula é igual a $0$.
+\item[\emph{c)}] O homomorfismo canônico
+$\mathcal F\to\mathcal Hom_{\mathcal O_X}(\mathcal J,\mathcal F)$ é
+injetivo.
+\end{enumerate}
+\end{proposition}
+
+Como a questão é local, pode-se supor que $X=\operatorname{Spec}(A)$ seja afim,
+sendo $A$ um anel noetheriano, que $\mathcal F=\widetilde M$, onde $M$ é um
+$A$-módulo, e que $\mathcal J=\widetilde{\mathfrak J}$, onde $\mathfrak J$ é um
+ideal de $A$. O homomorfismo $M\to\operatorname{Hom}_A(\mathfrak J,M)$ faz
+corresponder a $m\in M$ o homomorfismo $x\leadsto xm$ de $\mathfrak J$ em
+$M$~; dizer que ele não é injetivo significa que existe um $m\ne0$ em
+$M$ tal que $\mathfrak Jm=0$.
+
+Mostremos primeiro que \emph{c)} implica \emph{a)}~: com efeito, se
+$\operatorname{Ass}(\mathcal F)$ encontrasse $X\setmin U$, haveria um
+ideal primo $\mathfrak p\in\operatorname{Ass}(M)$ contendo $\mathfrak J$,
+portanto um elemento $m\ne0$ de $M$ tal que $\mathfrak Jm=0$. Em segundo lugar,
+\emph{b)} implica \emph{c)}~: com efeito, se se tivesse
+$\mathfrak Jm=0$ para um $m\ne0$ em $M$, para todo ideal primo
+$\mathfrak q\not\supset\mathfrak J$ existe um $a\in\mathfrak J$ que não
+pertence a $\mathfrak q$, de modo que a relação $am=0$ implica que a imagem
+canônica de $m$ em $M_\mathfrak q$ é $0$; em outras palavras, $m$ seria uma seção
+$\ne0$ de $\mathcal F$ sobre $X$ cuja restrição a $U$ seria nula.
+Enfim, \emph{a)} implica \emph{b)}. Para ver isso, observemos que o
+homomorfismo canônico
+$M\longrightarrow\prod_{\mathfrak p\in\operatorname{Ass}(M)}M_\mathfrak p$
+é \emph{injetivo}~: com efeito, se $N$ é o núcleo desse homomorfismo, tem-se
+$\operatorname{Ass}(N)\subset\operatorname{Ass}(M)$~; se existisse um
+$\mathfrak p\in\operatorname{Ass}(N)$, haveria um elemento $n\in N$ do qual
+$\mathfrak p$ seria o anulador~; mas, pela definição de $N$, há um
+elemento $s\notin\mathfrak p$ tal que $sn=0$, o que é absurdo~; conclui-se
+que $\operatorname{Ass}(N)=\varnothing$, donde $N=0$. Ora, a condição
+\emph{a)} implica que, se $m\in M$ é uma seção de $\mathcal F$ cuja
+restrição a $U$ é nula, a imagem canônica de $m$ em $M_\mathfrak p$ é
+nula para todo $\mathfrak p\in\operatorname{Ass}(M)$, logo $m=0$. C.Q.D.
+
+\begin{corollary}[3.1.9]
+\label{IV.2.3.1.9-fr}
+Sejam $X$ um pré-esquema localmente noetheriano, $\mathcal F$ um
+$\mathcal O_X$-Módulo quase-coerente e $f$ uma seção de $\mathcal O_X$
+sobre $X$. Para que $f$ seja $\mathcal F$-regular
+\textup{(\textbf{0}, \EGALink{0.15.2.2}{15.2.2})}, é necessário e suficiente que
+$\operatorname{Ass}(\mathcal F)\subset X_f$.
+\end{corollary}
+
+Com efeito, é imediato que dizer que $f$ é $\mathcal F$-regular significa
+que o homomorfismo canônico
+$\mathcal F\to\mathcal Hom_{\mathcal O_X}(f\mathcal O_X,\mathcal F)$ é
+injetivo, e basta aplicar (\EGALink{IV.3.1.8}{3.1.8}) ao Ideal
+$\mathcal J=f\mathcal O_X$.
+
+%
+%
+\oldpage[IV-2]{39}
+\begin{proposition}[3.1.10]
+\label{IV.2.3.1.10-fr}
+Sejam $X$, $Y$ pré-esquemas localmente noetherianos e $f:X\to Y$ um
+morfismo inteiro. Então, para todo $\mathcal O_X$-Módulo quase-coerente
+$\mathcal F$, tem-se
+$f(\operatorname{Ass}(\mathcal F))=\operatorname{Ass}(f_*(\mathcal F))$.\NotaEdicao{A Lista~3 acrescenta as observações (\EGALink{IV.3.1.10.2}{3.1.10.2})--(\EGALink{IV.3.1.10.5}{3.1.10.5}): para $f$ quase-compacto e quase-separado e $\mathcal F$ quase-coerente, $\operatorname{Ass}(f_*\mathcal F)\subset f(X)$; se $X$ é localmente noetheriano, tem-se ainda $\operatorname{Ass}(f_*\mathcal F)\subset f(\operatorname{Ass}\mathcal F)$. A lista dá a demonstração e o contraexemplo que acompanha as observações, integralmente traduzidos no adendo. Ver \EGALink{errata3-B17}{Lista~3, B, 17}.}
+\end{proposition}
+
+Como a questão é local em $Y$ e o morfismo $f$ é afim,
+fica-se imediatamente reduzido ao caso em que $Y$ é afim, isto é, ao
+
+\begin{lemma}[3.1.10.1]
+\label{IV.2.3.1.10.1-fr}
+Sejam $A$, $B$ dois anéis noetherianos, $\rho:A\to B$ um homomorfismo
+de anéis que faz de $B$ uma $A$-álgebra inteira e $M$ um $B$-módulo.
+Então os ideais primos $\mathfrak p\in\operatorname{Ass}(M_{[\rho]})$ são as
+imagens inversas por $\rho$ dos ideais primos
+$\mathfrak q\in\operatorname{Ass}(M)$.
+\end{lemma}
+
+Com efeito, se $\mathfrak q\in\operatorname{Ass}(M)$, então $\mathfrak q$ é
+o anulador em $B$ de um elemento $x\in M$, logo
+$\rho^{-1}(\mathfrak q)$ é o anulador em $A$ de $x$. Reciprocamente, seja
+$\mathfrak p\in\operatorname{Ass}(M_{[\rho]})$, de modo que $\mathfrak p$
+é a imagem inversa por $\rho$ do anulador $\mathfrak b$ em $B$ de um
+elemento $x\in M$~; resulta, portanto, do primeiro teorema de Cohen-Seidenberg
+que existe um ideal primo $\mathfrak q$ de $B$ que contém $\mathfrak b$ e
+cuja imagem inversa é $\mathfrak p$ (Bourbaki, \emph{Alg. comm.},
+cap.~V, \S~2, n\textsuperscript{o}~1, cor.~2 do teorema~1)~; considerando um
+dos ideais primos minimais entre os que estão contidos em $\mathfrak q$ e
+contêm $\mathfrak b$, pode-se evidentemente supor que o próprio $\mathfrak q$
+seja um desses ideais minimais. Mas, como $B.x\subset M$ é
+isomorfo a $B/\mathfrak b$, sabe-se que então
+$\mathfrak q\in\operatorname{Ass}(B/\mathfrak b)\subset\operatorname{Ass}(M)$
+(Bourbaki, \emph{Alg. comm.}, cap.~IV, \S~1, n\textsuperscript{o}~4,
+teorema~2).
+
+\begin{corollary}[3.1.11]
+\label{IV.2.3.1.11-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.3.1.10}{3.1.10})}, para que $\mathcal F$ não tenha ciclo
+primo associado imerso, basta que o mesmo valha para $f_*(\mathcal F)$.
+\end{corollary}
+
+Suponhamos, com efeito, que $f_*(\mathcal F)$ não tenha ciclo primo associado
+imerso. Observemos que, se $A$ é uma álgebra inteira sobre um corpo $k$,
+todos os ideais primos de $A$ são maximais (Bourbaki, \emph{Alg. comm.},
+cap.~V, \S~2, n\textsuperscript{o}~1, prop.~1)~; resulta, portanto, de
+(\textbf{I}, \EGALink{I.6.2.2}{6.2.2}) que as fibras de $f$ são espaços \emph{discretos}~; se
+$x$, $x'$ são dois pontos distintos de $\operatorname{Ass}(\mathcal F)$,
+nenhum deles pode, portanto, pertencer ao fecho do outro se $f(x)=f(x')$~;
+e, se $f(x)\ne f(x')$, (\EGALink{IV.3.1.10}{3.1.10}) e a hipótese implicam que nenhum dos dois
+pontos $f(x)$, $f(x')$ pode pertencer ao fecho do outro, logo o mesmo vale
+para $x$ e $x'$.
+
+\begin{remark}[3.1.12]
+\label{IV.2.3.1.12-fr}
+Sob as hipóteses de (\EGALink{IV.3.1.10}{3.1.10}), pode ocorrer, por outro lado, que $\mathcal F$
+não tenha ciclo primo associado imerso, mas que $f_*(\mathcal F)$ tenha.
+Tomemos, por exemplo, $Y=\operatorname{Spec}(k[T])$, onde $k$ é um corpo
+(«~reta afim~»), e $X$ a \emph{soma} de $X_1=Y$ e de $X_2=\operatorname{Spec}(k)$,
+sendo o morfismo $X_2\to Y$ o correspondente ao homomorfismo canônico
+$k[T]\to k[T]/\mathfrak m$, onde $\mathfrak m$ é o ideal maximal $(T)$.
+É claro que o morfismo $f:X\to Y$ é finito~; se se toma
+$\mathcal F=\mathcal O_X$, então $\mathcal F$ não tem ciclo primo associado
+imerso, mas $f_*(\mathcal F)=\widetilde M$, onde $M$ é o $k[T]$-módulo
+soma direta de $k[T]$ e de $k$, logo $\operatorname{Ass}(M)$ é formado
+pelo ponto genérico $(0)$ de $Y$ e pelo ponto $\mathfrak m$.
+\end{remark}
+
+\begin{proposition}[3.1.13]
+\label{IV.2.3.1.13-fr}
+Sejam $X$ um pré-esquema localmente noetheriano, $U$ um aberto de $X$
+e $i:U\to X$ a injeção canônica. Para todo $\mathcal O_U$-Módulo
+quase-coerente $\mathcal F$, tem-se
+$\operatorname{Ass}(i_*(\mathcal F))=\operatorname{Ass}(\mathcal F)$.
+\end{proposition}
+
+Lembremos que $i_*(\mathcal F)$ é um $\mathcal O_X$-Módulo quase-coerente
+(\EGALink{IV.1.2.2}{1.2.2} e \EGALink{IV.1.7.4}{1.7.4})~; como $i_*(\mathcal F)|U=\mathcal F$, tem-se
+$(\operatorname{Ass}(i_*(\mathcal F)))\cap U=\operatorname{Ass}(\mathcal F)$,
+e resta, portanto, provar que $\operatorname{Ass}(i_*(\mathcal F))\subset U$.
+Mas, por (\EGALink{IV.3.1.8}{3.1.8}), essa relação significa que, para todo aberto afim $V$
+de $X$, toda seção de $i_*(\mathcal F)$ sobre $V$ que é nula
+em $U\cap V$ é nula, condição trivialmente satisfeita, pois
+$\Gamma(V,i_*(\mathcal F))=\Gamma(U\cap V,\mathcal F)
+=\Gamma(U\cap V,i_*(\mathcal F))$.
+
+%
+%
+\oldpage[IV-2]{40}
+\subsection{Decomposições irredondantes.}\EGAAddedLabel{editorial.IV.3.2}
+
+\begin{proposition}[3.2.1]
+\label{IV.2.3.2.1-fr}
+Sejam $X$ um pré-esquema localmente noetheriano e $U$ um aberto denso em $X$.
+As condições seguintes são equivalentes~:
+\begin{enumerate}
+\item[\emph{a)}] $X$ é reduzido.
+\item[\emph{b)}] O subpré-esquema induzido sobre $U$ é reduzido e $X$ não tem
+ciclo primo imerso.
+\item[\emph{c)}] $X$ não tem ciclo primo imerso e, para todo ponto
+genérico $x$ de uma componente irredutível de $X$, tem-se
+$\operatorname{long}(\mathcal O_x)=1$.
+\end{enumerate}
+Os ciclos primos associados a $X$ são então as componentes irredutíveis
+de $X$.
+\end{proposition}
+
+É claro que, se $X$ é reduzido, o mesmo vale para o subpré-esquema
+induzido sobre $U$. Além disso, como a existência de ciclos primos
+imersos é local, pode-se limitar ao caso em que
+$X=\operatorname{Spec}(A)$ é afim, sendo $A$ noetheriano. Se $A$ é
+reduzido, sabe-se que os ideais primos minimais de $A$ formam uma
+decomposição primária reduzida de $(0)$
+(Bourbaki, \emph{Alg. comm.}, cap.~IV, \S~2, n\textsuperscript{o}~5,
+prop.~10) e são os elementos de $\operatorname{Ass}(A)$, logo não
+há ideais primos imersos associados a $A$, o que mostra que \emph{a)}
+implica \emph{b)}. É imediato que \emph{b)} implica \emph{c)}, pois um
+ponto genérico $x$ de uma componente irredutível de $X$ pertence a $U$,
+logo $\mathcal O_x$ é um corpo. Enfim, \emph{c)} implica \emph{a)}~:
+com efeito, basta observar que, se $\mathcal N$ é o Nilradical
+de $\mathcal O_X$, que é um Ideal coerente, $\operatorname{Supp}(\mathcal N)$
+não pode conter nenhum dos pontos genéricos das componentes irredutíveis
+de $X$, por hipótese~; se $\operatorname{Supp}(\mathcal N)$ não fosse vazio
+e se $x$ fosse um dos pontos maximais desse conjunto fechado, o critério
+(\EGALink{IV.3.1.3}{3.1.3}, \emph{c$'$)}) mostraria que $x\in\operatorname{Ass}(\mathcal O_X)$,
+e $\overline{\{x\}}$ seria, portanto, um ciclo primo \emph{imerso} de $X$,
+contrariando a hipótese~; logo $\mathcal N=0$.
+
+\begin{definition}[3.2.2]
+\label{IV.2.3.2.2-fr}
+Sejam $X$ um pré-esquema localmente noetheriano e $\mathcal F$ um
+$\mathcal O_X$-Módulo coerente. Diz-se que $\mathcal F$ é reduzido
+se satisfaz as duas condições seguintes~: 1\textsuperscript{o}
+$\mathcal F$ não tem ciclo primo associado imerso~; 2\textsuperscript{o}
+para todo ponto maximal $x$ de $\operatorname{Supp}(\mathcal F)$, tem-se
+$\operatorname{long}(\mathcal F_x)=1$.
+\end{definition}
+
+A condição 1\textsuperscript{o} significa que os ciclos primos associados a
+$\mathcal F$ são as componentes irredutíveis de
+$\operatorname{Supp}(\mathcal F)$ (\EGALink{IV.3.1.4}{3.1.4}), e a condição
+2\textsuperscript{o} significa que, para todo ponto genérico $x$ de uma tal
+componente, tem-se $\operatorname{long}(\mathcal F_x)=1$.
+
+Para um esquema afim $X$, essa definição dá, em particular, a noção de
+\emph{módulo reduzido} sobre um anel noetheriano $A$~; um $A$-módulo de tipo
+finito $M$ é dito \emph{reduzido} se não tem ideais primos associados
+imersos e se, para todo $\mathfrak p\in\operatorname{Ass}(M)$,
+$\operatorname{long}_{A_\mathfrak p}(M_\mathfrak p)=1$. Voltando ao caso de
+um pré-esquema localmente noetheriano $X$ e de um $\mathcal O_X$-Módulo
+coerente $\mathcal F$, diz-se que $\mathcal F$ é \emph{reduzido em um ponto}
+$x\in X$ se $\mathcal F_x$ é um $\mathcal O_x$-\emph{módulo reduzido}~;
+isso significa ainda que, sobre o esquema local $\operatorname{Spec}(\mathcal O_x)$,
+$\widetilde{\mathcal F}_x$ é reduzido~; equivale, portanto, a dizer
+\emph{que $x$ não pertence a nenhum ciclo primo associado imerso de
+$\mathcal F$ e que $\operatorname{long}(\mathcal F_z)=1$ para todos os
+pontos maximais $z$ de $\operatorname{Supp}(\mathcal F)$ tais que
+$x\in\overline{\{z\}}$}. É claro que, se $\mathcal F$ é um
+$\mathcal O_X$-Módulo coerente reduzido, é reduzido em cada ponto de $X$~;
+reciprocamente, se $\mathcal F$ é \emph{reduzido no ponto} $x$, existe uma
+vizinhança aberta $U$ de $x$ tal que $\mathcal F|U$ seja um
+$\mathcal O_U$-Módulo \emph{reduzido}~: com efeito, basta tomar $U$ de
+modo que não encontre nenhum ciclo primo associado imerso de $\mathcal F$
+(existe uma tal vizinhança, pois esses ciclos formam um conjunto localmente
+finito de subconjuntos
+\oldpage[IV-2]{41}
+fechados de $X$). Dizer que $\mathcal O_X$ é reduzido em um ponto $x$ equivale
+a dizer que $X$ é \emph{reduzido} no ponto $x$.
+
+%
+%
+\begin{proposition}[3.2.3]
+\label{IV.2.3.2.3-fr}
+Sejam $X$ um pré-esquema localmente noetheriano, $U$ um aberto de $X$ e
+$\mathcal F$ um $\mathcal O_X$-Módulo coerente tal que
+$U\cap\operatorname{Supp}(\mathcal F)$ seja denso em
+$\operatorname{Supp}(\mathcal F)$. As condições seguintes são
+equivalentes~:
+\begin{enumerate}
+\item[\emph{a)}] $\mathcal F$ é reduzido.
+\item[\emph{b)}] $\mathcal F|U$ é reduzido e $\mathcal F$ não tem ciclo
+primo associado imerso.
+\item[\emph{c)}] Existem um subpré-esquema fechado reduzido $X'$ de $X$ e um
+$\mathcal O_{X'}$-Módulo coerente $\mathcal F'$ livre de torção e de posto $1$
+sobre cada componente irredutível de $X'$, tais que, se $j:X'\to X$ é
+a injeção canônica, tem-se $j_*(\mathcal F')=\mathcal F$.
+\end{enumerate}
+Além disso, quando essas condições se verificam, o subpré-esquema $X'$ é
+definido pelo Ideal $\mathcal J$ de $\mathcal O_X$ anulador de $\mathcal F$.
+\end{proposition}
+
+Para ver que \emph{c)} implica \emph{a)}, pode-se, em virtude de (\EGALink{IV.3.1.3}{3.1.3}),
+limitar ao caso em que $X'=X$ é íntegro, de ponto genérico $x$, e
+pode-se ainda supor que $X=\operatorname{Spec}(A)$ seja afim e
+$\mathcal F=\widetilde M$, onde $A$ é, portanto, íntegro e $M$ é um $A$-módulo
+livre de torção de posto $1$~; como o anulador de todo elemento de $M$ se reduz
+então a $0$, tem-se $\operatorname{Ass}(\mathcal F)=\{x\}$ e
+$\mathcal F_x$ é isomorfo a $\mathcal O_x$, corpo de frações de $A$,
+logo as condições da definição (\EGALink{IV.3.2.2}{3.2.2}) são satisfeitas. Como a existência de
+ciclos primos associados imersos é local, é claro que, se $\mathcal F$ não
+tem tais ciclos e se $U\cap\operatorname{Supp}(\mathcal F)$ é denso em
+$\operatorname{Supp}(\mathcal F)$, tem-se
+$\operatorname{Ass}(\mathcal F)=\operatorname{Ass}(\mathcal F|U)$, logo
+\emph{a)} e \emph{b)} são equivalentes. Se \emph{a)} é satisfeita,
+tomemos para $X'$ o subpré-esquema fechado reduzido de $X$ cujo espaço
+subjacente é $\operatorname{Supp}(\mathcal F)$ (\textbf{I}, \EGALink{I.5.2.1}{5.2.1}), e seja
+$\mathcal F'=j^*(\mathcal F)$~; um ponto $x$ de
+$\operatorname{Ass}(\mathcal F)$ é necessariamente um ponto maximal de $X'$
+e, como $\operatorname{long}(\mathcal F_x)=1$, $\mathcal F'_x$ é isomorfo a
+$\mathcal F_x$, logo ao corpo $\boldsymbol{k}(x)=\mathcal O_{X',x}$, o que
+prova que $\mathcal F'$ é livre de torção e de posto $1$
+(\textbf{I}, \EGALink{I.7.4.6}{7.4.6} e \EGALink{I.7.4.2}{7.4.2}). Enfim, a última afirmação é trivial, pois,
+para todo $y\in X'$, o anulador do
+$\mathcal O_{X',y}$-Módulo $\mathcal F'_y$ é nulo.
+
+\begin{definition}[3.2.4]
+\label{IV.2.3.2.4-fr}
+Sejam $X$ um pré-esquema localmente noetheriano e $\mathcal F$ um
+$\mathcal O_X$-Módulo quase-coerente. Diz-se que $\mathcal F$ é
+irredondante se $\operatorname{Ass}(\mathcal F)$ se reduz a um único
+elemento $x$~; se $\mathcal F$ é de tipo finito, diz-se que $\mathcal F$ é
+íntegro se, além disso, $\mathcal F$ é reduzido \textup{(em outras palavras, se
+$\operatorname{long}(\mathcal F_x)=1$)}. Diz-se que um sub-$\mathcal O_X$-Módulo
+quase-coerente $\mathcal G$ de um $\mathcal O_X$-Módulo quase-coerente
+$\mathcal F$ é primário em $\mathcal F$ se
+$\mathcal F/\mathcal G$ é irredondante.
+\end{definition}
+
+Para um esquema afim $X$, essa definição dá, em particular, a noção de
+\emph{módulo íntegro} sobre um anel noetheriano $A$~; um $A$-módulo $M$ é dito
+\emph{íntegro} se é de tipo finito, se $M$ é \emph{primário} (isto é,
+se $\operatorname{Ass}(M)$ se reduz a um único ideal primo
+$\mathfrak p$) e se, além disso,
+$\operatorname{long}_{A_\mathfrak p}(M_\mathfrak p)=1$. Voltando ao caso de
+um pré-esquema localmente noetheriano qualquer $X$ e de um
+$\mathcal O_X$-Módulo coerente $\mathcal F$, diz-se que $\mathcal F$ é
+\emph{íntegro em um ponto} $x\in X$ se $\mathcal F_x$ é um
+$\mathcal O_x$-\emph{módulo íntegro}~: isso significa ainda que $x$
+\emph{pertence a um único ciclo primo associado a $\mathcal F$
+(necessariamente não imerso) e que $\operatorname{long}(\mathcal F_z)=1$ no ponto genérico
+$z$ desse ciclo}. É claro que, se $\mathcal F$ é um
+$\mathcal O_X$-Módulo coerente íntegro, é íntegro em todo ponto de $X$~;
+reciprocamente, se $\mathcal F$ é \emph{íntegro em um ponto} $x$, existe
+uma vizinhança aberta $U$ de $x$ tal que $\mathcal F|U$
+\oldpage[IV-2]{42}
+seja um $\mathcal O_U$-Módulo \emph{íntegro}~: com efeito, basta tomar
+$U$ tal que $\mathcal F|U$ seja um $\mathcal O_U$-Módulo reduzido (\EGALink{IV.3.2.2}{3.2.2}).
+
+Diz-se que o pré-esquema localmente noetheriano $X$ é \emph{irredondante}
+se $\mathcal O_X$ é irredondante (o que implica que $X$ é
+\emph{irredutível})~; para que $X$ seja \emph{íntegro}, é necessário e
+suficiente que o $\mathcal O_X$-Módulo $\mathcal O_X$ seja íntegro
+((\textbf{I}, \EGALink{I.2.1.8}{2.1.8}) e (\EGALink{IV.3.2.1}{3.2.1})). Se $\mathcal O_X$ é íntegro em um ponto
+$x$, isto é, se o anel $\mathcal O_x$ é íntegro, diz-se que $X$ é
+\emph{íntegro no ponto $x$}. Diz-se que um subpré-esquema fechado $Y$ de $X$ é
+\emph{primário} em $X$ se o Ideal $\mathcal J$ de $\mathcal O_X$ que define
+$Y$ é primário em $\mathcal O_X$.
+
+%
+%
+\begin{definition}[3.2.5]
+\label{IV.2.3.2.5-fr}
+Sejam $X$ um pré-esquema localmente noetheriano e $\mathcal F$ um
+$\mathcal O_X$-Módulo coerente. Chama-se decomposição irredondante de
+$\mathcal F$ uma família $(\mathcal F_\alpha)_{\alpha\in I}$ de
+$\mathcal O_X$-Módulos quocientes de $\mathcal F$ tal que os
+$\mathcal F_\alpha$ sejam irredondantes, que a família
+$(\operatorname{Supp}(\mathcal F_\alpha))$ seja localmente finita e que
+o homomorfismo canônico
+$\mathcal F\to\bigoplus_{\alpha\in I}\mathcal F_\alpha$ seja injetivo. Diz-se
+que uma tal decomposição é reduzida se os conjuntos
+$\operatorname{Ass}(\mathcal F_\alpha)$ são dois a dois distintos e se
+não existe nenhum subconjunto $J\ne I$ tal que a subfamília
+$(\mathcal F_\alpha)_{\alpha\in J}$ seja uma decomposição irredondante de
+$\mathcal F$.
+\end{definition}
+
+Se $(\mathcal F_\alpha)_{\alpha\in I}$ é uma decomposição irredondante
+(resp. irredondante reduzida) de $\mathcal F$ e se se põe
+$\mathcal F_\alpha=\mathcal F/\mathcal G_\alpha$, diz-se também que a
+família $(\mathcal G_\alpha)_{\alpha\in I}$ de sub-$\mathcal O_X$-Módulos de
+$\mathcal F$ é uma \emph{decomposição primária de $0$ em $\mathcal F$}~;
+observa-se que a hipótese de injetividade do homomorfismo canônico
+$\mathcal F\to\bigoplus_{\alpha\in I}\mathcal F_\alpha$ equivale à
+condição $\bigcap_{\alpha\in I}\mathcal G_\alpha=0$.
+
+Se $(\mathcal F_\alpha)$ é uma decomposição irredondante de $\mathcal F$,
+dizer que ela é \emph{reduzida} equivale a dizer que os
+$\operatorname{Ass}(\mathcal F_\alpha)$ são dois a dois distintos e estão
+contidos em $\operatorname{Ass}(\mathcal F)$~; se
+$\operatorname{Ass}(\mathcal F_\alpha)=\{x_\alpha\}$ para todo $\alpha\in I$,
+$\alpha\leadsto x_\alpha$ é uma \emph{bijeção} de $I$ sobre
+$\operatorname{Ass}(\mathcal F)$~: com efeito, essas propriedades são
+locais e resultam, portanto, de Bourbaki, \emph{Alg. comm.}, cap.~IV, \S~2,
+n\textsuperscript{o}~3, prop.~4.
+
+\begin{proposition}[3.2.6]
+\label{IV.2.3.2.6-fr}
+Sejam $X$ um pré-esquema localmente noetheriano e $\mathcal F$ um
+$\mathcal O_X$-Módulo coerente. Então existe uma decomposição irredondante
+reduzida $(\mathcal F^{(x)})_{x\in\operatorname{Ass}(\mathcal F)}$, formada
+por $\mathcal O_X$-Módulos coerentes tais que, para todo
+$x\in\operatorname{Ass}(\mathcal F)$, se tenha
+$\operatorname{Ass}(\mathcal F^{(x)})=\{x\}$. Para todo
+$x\in\operatorname{Ass}(\mathcal F)$ tal que $\overline{\{x\}}$ não seja
+imerso, $\mathcal F^{(x)}$ é determinado de maneira única como a imagem do
+homomorfismo canônico $\mathcal F\to i_*(i^*(\mathcal F))$, onde $i$ é o
+morfismo canônico $\operatorname{Spec}(\boldsymbol{k}(x))\to X$.
+\end{proposition}
+
+Para todo $x\in\operatorname{Ass}(\mathcal F)$, seja $U$ uma vizinhança
+aberta afim de $x$, de anel $A$, e seja $\mathcal F|U=\widetilde M$, onde
+$M$ é um $A$-módulo de tipo finito. Sabe-se (Bourbaki, \emph{Alg. comm.},
+cap.~IV, \S~1, n\textsuperscript{o}~1, prop.~4) que existe um submódulo $N$
+de $M$ tal que, se se põe $P=M/N$, se tenha
+$\operatorname{Ass}(P)=\{x\}$ e
+$\operatorname{Ass}(N)=\operatorname{Ass}(M)\setmin\{x\}$. Seja
+$\mathcal G=\widetilde P$, que é um $\mathcal O_U$-Módulo quase-coerente, e
+seja $j$ a injeção canônica $U\to X$~; seja
+$u:j^*(\mathcal F)\to\mathcal G$ o homomorfismo sobrejetivo correspondente
+ao homomorfismo $M\to P$~; deduz-se daí um homomorfismo
+$j_*(u):j_*(j^*(\mathcal F))\to j_*(\mathcal G)$, de onde, por composição,
+um homomorfismo
+\[
+v:\mathcal F\xrightarrow{\rho_{\mathcal F}}j_*(j^*(\mathcal F))
+\xrightarrow{j_*(u)}j_*(\mathcal G)
+\]
+do qual $u$ é a restrição a $U$~; denotaremos por
+$\mathcal F^{(x)}$ a imagem de $\mathcal F$ por esse homomorfismo, que é um
+$\mathcal O_X$-Módulo coerente (\textbf{I}, \EGALink{I.6.1.1}{6.1.1}). Tem-se
+$\operatorname{Ass}(j_*(\mathcal G))=\{x\}$ em virtude de (\EGALink{IV.3.1.13}{3.1.13}), e
+\emph{a fortiori} (\EGALink{IV.3.1.7}{3.1.7})
+$\operatorname{Ass}(\mathcal F^{(x)})=\{x\}$, pois
+$\mathcal F^{(x)}\ne0$. Além disso, se
+\oldpage[IV-2]{43}
+$\mathcal N^{(x)}=\operatorname{Ker}(v)$, tem-se
+$\mathcal N^{(x)}|U=\widetilde N$, logo
+$x\notin\operatorname{Ass}(\mathcal N^{(x)})$. Disso resulta que o
+homomorfismo
+$\mathcal F\to\bigoplus_{x\in\operatorname{Ass}(\mathcal F)}
+\mathcal F^{(x)}$ é injetivo, pois seu núcleo $\mathcal H$ está contido em
+todos os $\mathcal N^{(x)}$, logo $\operatorname{Ass}(\mathcal H)$ está
+contido na interseção dos $\operatorname{Ass}(\mathcal N^{(x)})$, que é
+vazia~; portanto (\EGALink{IV.3.1.5}{3.1.5}), $\mathcal H=0$. Levando em conta que
+$\operatorname{Ass}(\mathcal F)$ é localmente finito (\EGALink{IV.3.1.6}{3.1.6}), é claro que
+$(\mathcal F^{(x)})_{x\in\operatorname{Ass}(\mathcal F)}$ é uma
+decomposição irredondante reduzida de $\mathcal F$ que satisfaz as condições
+do enunciado. A caracterização de $\mathcal F^{(x)}$ quando
+$\overline{\{x\}}$ não é imerso resulta de Bourbaki,
+\emph{Alg. comm.}, cap.~IV, \S~2, n\textsuperscript{o}~3, prop.~5, pois a
+questão é local, e levando em conta (\textbf{I}, \EGALink{I.1.6.7}{1.6.7}).
+
+\begin{corollary}[3.2.7]
+\label{IV.2.3.2.7-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.3.2.6}{3.2.6})}, se $\mathcal F$ não tem ciclo primo
+associado imerso, existe uma única decomposição irredondante reduzida de
+$\mathcal F$.
+\end{corollary}
+
+\begin{corollary}[3.2.8]
+\label{IV.2.3.2.8-fr}
+Sejam $X$ um pré-esquema noetheriano e $\mathcal F$ um $\mathcal O_X$-Módulo
+coerente. Existe uma filtração finita $(\mathcal F_i)_{0\le i\le n}$ de
+$\mathcal F$ tal que $\mathcal F_0=\mathcal F$, $\mathcal F_n=0$, formada por
+$\mathcal O_X$-Módulos coerentes e tal que os quocientes
+$\mathcal F_i/\mathcal F_{i+1}$ sejam nulos ou irredondantes, e
+$\operatorname{Ass}(\mathcal F_i/\mathcal F_{i+1})
+\subset\operatorname{Ass}(\mathcal F)$.\NotaEdicao{Após (\EGALink{IV.3.2.8}{3.2.8}), a Lista~3 acrescenta a observação (\EGALink{IV.3.2.9}{3.2.9}), relativa aos módulos $(i_s)_*G(s)$ e à construção, para uma família discreta de pontos, de um quociente coerente com os módulos residuais prescritos. O enunciado completo, as hipóteses de comprimento finito e a aplicação à decomposição irredondante encontram-se no adendo integral. Ver \EGALink{errata3-B18}{Lista~3, B, 18}.}
+\end{corollary}
+
+Com efeito, $\mathcal F$ é isomorfo a um sub-$\mathcal O_X$-Módulo de
+uma soma direta finita $\bigoplus_{j=1}^n\mathcal G_j$, onde os
+$\mathcal G_j$ são irredondantes e coerentes (\EGALink{IV.3.2.6}{3.2.6})~; como todo
+sub-$\mathcal O_X$-Módulo quase-coerente de $\mathcal G_j$ é nulo ou
+irredondante (\EGALink{IV.3.1.7}{3.1.7}), os
+$\mathcal F_i=\mathcal F\cap(\bigoplus_{j=1}^{n-i}\mathcal G_j)$ satisfazem
+as condições, sendo $\mathcal F_i/\mathcal F_{i+1}$ isomorfo a um
+sub-$\mathcal O_X$-Módulo coerente de $\mathcal G_{n-i}$.
+
+%
+%
+\subsection{Relações com a planicidade.}\EGAAddedLabel{editorial.IV.3.3}
+
+\begin{proposition}[3.3.1]
+\EGAReaderTarget{ega4.c04.prop.3-3-1}{IV.2.3.3.1-fr}
+Sejam $f:X\to Y$ um morfismo, $\mathcal F$ um $\mathcal O_X$-Módulo
+quase-coerente e $f$-plano e $\mathcal E$ um $\mathcal O_Y$-Módulo
+quase-coerente. Se, para todo $y\in Y$, se põe
+$\mathcal F_y=\mathcal F\otimes_{\mathcal O_Y}\boldsymbol{k}(y)$, tem-se
+\end{proposition}
+
+\begin{env}[3.3.1.1]
+\label{IV.2.3.3.1.1-fr}
+\[
+\operatorname{Ass}(\mathcal E\otimes_{\mathcal O_Y}\mathcal F)
+\supset\bigcup_{y\in\operatorname{Ass}(\mathcal E)}
+\operatorname{Ass}(\mathcal F_y)
+\]
+\end{env}
+
+\emph{e os dois membros são iguais se $Y$ é localmente noetheriano.}
+
+(Naturalmente, $\mathcal F_y$ é um feixe sobre a fibra $f^{-1}(y)$, e
+identifica-se essa fibra com um subespaço de $X$ (\textbf{I}, \EGALink{I.3.6.1}{3.6.1}).)
+Como a questão é local em $X$ e em $Y$, fica-se reduzido ao caso em que $X$ e
+$Y$ são afins, e a proposição é então demonstrada em Bourbaki,
+\emph{Alg. comm.}, cap.~IV, \S~2, n\textsuperscript{o}~6, teorema~2.
+
+\begin{corollary}[3.3.2]
+\label{IV.2.3.3.2-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano sem ciclos primos associados
+imersos, $f:X\to Y$ um morfismo e $\mathcal F$ um $\mathcal O_X$-Módulo
+quase-coerente e $f$-plano. Então, para todo
+$x\in\operatorname{Ass}(\mathcal F)$, $f(x)$ é um ponto maximal de $Y$.
+\end{corollary}
+
+Basta aplicar (\EGALink{IV.3.3.1}{3.3.1}) com $\mathcal E=\mathcal O_Y$, pois,
+por hipótese, $\operatorname{Ass}(\mathcal O_Y)$ é o conjunto dos pontos
+maximais de $Y$.
+
+\begin{corollary}[3.3.3]
+\label{IV.2.3.3.3-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.3.3.1}{3.3.1})}, suponhamos ainda que $X$ e $Y$ sejam
+localmente noetherianos e $\mathcal E$ e $\mathcal F$ sejam coerentes.
+Então as condições seguintes são equivalentes~:
+\begin{enumerate}
+\item[\emph{a)}] $\mathcal E\otimes_Y\mathcal F$ não tem ciclo primo
+associado imerso.
+\item[\emph{b)}] Para todo ponto
+$y\in\operatorname{Ass}(\mathcal E)\cap f(\operatorname{Supp}(\mathcal F))$,
+$\overline{\{y\}}$ é um ciclo primo associado não imerso de $\mathcal E$ e
+$\mathcal F_y$ não tem ciclo primo associado imerso.
+\end{enumerate}
+\end{corollary}
+
+\oldpage[IV-2]{44}
+Suponhamos que se verifique \emph{a)}. As hipóteses implicam que
+$\mathcal E\otimes_Y\mathcal F$ é um $\mathcal O_X$-Módulo coerente
+$(\mathbf{0}_{\mathrm I},\EGALink{0.5.3.11}{5.3.11}\text{ e }\EGALink{0.5.3.5}{5.3.5})$~; seus ciclos primos associados
+são, portanto, as componentes irredutíveis de
+$\operatorname{Supp}(\mathcal E\otimes_Y\mathcal F)$ (\EGALink{IV.3.1.4}{3.1.4}) e, para todo
+ponto maximal $x$ de $\operatorname{Supp}(\mathcal E\otimes_Y\mathcal F)$,
+$f(x)=y$ é um ponto maximal de $\operatorname{Supp}(\mathcal E)$ e $x$ é
+um ponto maximal de $\operatorname{Supp}(\mathcal F_y)$ (\EGALink{IV.2.5.5}{2.5.5}). Como, em
+virtude de (\EGALink{IV.3.3.1}{3.3.1}) e do fato de que a relação
+$y\in f(\operatorname{Supp}(\mathcal F))$ implica $\mathcal F_y\ne0$
+(\textbf{I}, \EGALink{I.9.1.13}{9.1.13}), todo ponto de
+$\operatorname{Ass}(\mathcal E)\cap f(\operatorname{Supp}(\mathcal F))$ é a
+imagem por $f$ de um ponto maximal de
+$\operatorname{Supp}(\mathcal E\otimes_Y\mathcal F)$, vê-se que se verifica a
+condição \emph{b)}.
+
+Reciprocamente, suponhamos que se verifique \emph{b)} e mostremos que, se
+$z$, $z'$ são dois pontos distintos de
+$\operatorname{Ass}(\mathcal E\otimes_Y\mathcal F)$, nenhum deles pode
+pertencer ao fecho do outro. Primeiro, se $f(z)=f(z')=y$, tem-se
+$y\in\operatorname{Ass}(\mathcal E)$ e $z$ e $z'$ pertencem a
+$\operatorname{Ass}(\mathcal F_y)$ por (\EGALink{IV.3.3.1}{3.3.1}), donde
+$y\in f(\operatorname{Supp}(\mathcal F))$~; como, por hipótese, nenhum dos
+dois pontos $z$, $z'$ pertence ao fecho do outro \emph{em} $f^{-1}(y)$, nenhum
+deles pode pertencer ao fecho do outro \emph{em} $X$. Se $y=f(z)$ e
+$y'=f(z')$ são distintos, pertencem a
+$\operatorname{Ass}(\mathcal E)\cap f(\operatorname{Supp}(\mathcal F))$, logo
+nenhum deles pode pertencer ao fecho do outro em $Y$~; da continuidade de $f$
+resulta que nenhum dos pontos $z$, $z'$ pode pertencer ao fecho do outro em $X$.
+
+%
+%
+\begin{proposition}[3.3.4]
+\label{IV.2.3.3.4-fr}
+Sejam $X$, $Y$ dois pré-esquemas localmente noetherianos, $f:X\to Y$ um
+morfismo, $\mathcal E$ um $\mathcal O_Y$-Módulo coerente e $\mathcal F$ um
+$\mathcal O_X$-Módulo coerente e $f$-plano. Então as condições seguintes
+são equivalentes~:
+\begin{enumerate}
+\item[\emph{a)}] $\mathcal E\otimes_Y\mathcal F$ é reduzido \textup{(\EGALink{IV.3.2.2}{3.2.2})}.
+\item[\emph{b)}] Para todo ponto
+$y\in\operatorname{Ass}(\mathcal E)\cap f(\operatorname{Supp}(\mathcal F))$,
+$\overline{\{y\}}$ é um ciclo primo associado não imerso de $\mathcal E$,
+$\operatorname{long}(\mathcal E_y)=1$ e $\mathcal F_y$ é reduzido.
+\end{enumerate}
+\end{proposition}
+
+Suponhamos que se verifique \emph{a)}. Já se sabe (\EGALink{IV.3.3.3}{3.3.3}) que, para todo
+$y\in\operatorname{Ass}(\mathcal E)\cap f(\operatorname{Supp}(\mathcal F))$,
+$\overline{\{y\}}$ é um ciclo primo associado não imerso de $\mathcal E$ e
+$\mathcal F_y$ não tem ciclo primo associado imerso. Além disso, por (\EGALink{IV.2.5.5}{2.5.5}),
+para todo $x\in\operatorname{Ass}(\mathcal E\otimes_Y\mathcal F)\cap f^{-1}(y)$,
+tem-se
+$1=\operatorname{long}((\mathcal E\otimes_Y\mathcal F)_x)
+=\operatorname{long}(\mathcal E_y).\operatorname{long}((\mathcal F_y)_x)$,
+logo $\operatorname{long}(\mathcal E_y)
+=\operatorname{long}((\mathcal F_y)_x)=1$, o que prova \emph{b)}.
+
+Reciprocamente, suponhamos que se verifique \emph{b)}~; já se sabe que todo
+ponto $x\in\operatorname{Ass}(\mathcal E\otimes_Y\mathcal F)$ é um ponto
+maximal de $\operatorname{Supp}(\mathcal E\otimes_Y\mathcal F)$, que
+$y=f(x)$ é um ponto maximal de $\operatorname{Supp}(\mathcal E)$ e $x$ um
+ponto maximal de $\operatorname{Supp}(\mathcal F_y)$ (\EGALink{IV.3.3.1}{3.3.1} e \EGALink{IV.3.3.3}{3.3.3})~;
+além disso, da hipótese e de (\EGALink{IV.2.5.5}{2.5.5}) resulta que
+$\operatorname{long}((\mathcal E\otimes_Y\mathcal F)_x)=1$, o que prova
+\emph{a)}.
+
+\begin{corollary}[3.3.5]
+\label{IV.2.3.3.5-fr}
+Sejam $X$, $Y$ dois pré-esquemas localmente noetherianos e $f:X\to Y$ um
+morfismo plano~; se $Y$ é reduzido nos pontos de $f(X)$ e se $f^{-1}(y)$ é
+um $\boldsymbol{k}(y)$-pré-esquema reduzido para todo $y\in f(X)$, então
+$X$ é reduzido.
+\end{corollary}
+
+Como o Nilradical $\mathcal N_Y$ é coerente, o conjunto dos pontos em que
+$Y$ é reduzido é \emph{aberto} $(\mathbf{0}_{\mathrm I},\EGALink{0.5.2.2}{5.2.2})$, e pode-se
+limitar ao caso em que $Y$ é reduzido. Basta então aplicar (\EGALink{IV.3.3.4}{3.3.4}) a
+$\mathcal E=\mathcal O_Y$ e $\mathcal F=\mathcal O_X$.
+
+%
+%
+\begin{proposition}[3.3.6]
+\label{IV.2.3.3.6-fr}
+Sejam $f:X\to S$, $g:Y\to S$ dois morfismos, $\mathcal F$ um
+$\mathcal O_X$-Módulo quase-coerente e $\mathcal G$ um $\mathcal O_Y$-Módulo
+quase-coerente. Supõe-se que~: 1\textsuperscript{o} $\mathcal G$ é
+$g$-plano~; 2\textsuperscript{o} $X$ é localmente noetheriano e, para todo
+$s\in S$, $g^{-1}(s)$ é localmente noetheriano (o que ocorre se $Y$ também é
+localmente noetheriano). Seja $Z=X\times_S Y$~; para todo par $(x,y)$
+tal que $x\in X$, $y\in Y$ e
+\oldpage[IV-2]{45}
+$f(x)=g(y)=s$, seja $T_{x,y}$ o pré-esquema
+$\operatorname{Spec}(\boldsymbol{k}(x)\otimes_{\mathbf{k}(s)}\boldsymbol{k}(y))$,
+e seja $I_{x,y}$ a imagem de $\operatorname{Ass}(\mathcal O_{T_{x,y}})$
+pelo monomorfismo canônico $T_{x,y}\to Z$ \textup{(\textbf{I}, \EGALink{I.3.4.9}{3.4.9})}.
+Tem-se então
+\end{proposition}
+
+\begin{env}[3.3.6.1]
+\label{IV.2.3.3.6.1-fr}
+\[
+\operatorname{Ass}(\mathcal F\otimes_S\mathcal G)
+=\bigcup_{x\in\operatorname{Ass}(\mathcal F)}
+\left(\bigcup_{y\in\operatorname{Ass}(\mathcal G_{f(x)})}I_{x,y}\right)
+\]
+\end{env}
+
+\textit{onde, para todo} $s\in S$, $\mathcal G_s=\mathcal G\otimes_{\mathcal O_S}\boldsymbol{k}(s)$.
+
+Sejam $p:Z\to X$, $q:Z\to Y$ as projeções canônicas, de modo que se tem
+o diagrama comutativo
+\[
+\xymatrix{
+X \ar[d]_f & Z \ar[l]_p \ar[d]^q \\
+S & Y \ar[l]^g
+}
+\]
+
+Ponhamos $\mathcal G'=q^*(\mathcal G)$, de modo que
+$\mathcal F\otimes_S\mathcal G=\mathcal F\otimes_X\mathcal G'$~; como
+$\mathcal G'$ é $p$-plano (\EGALink{IV.2.1.4}{2.1.4}), de (\EGALink{IV.3.3.1}{3.3.1}) resulta que se tem
+
+\begin{env}[3.3.6.2]
+\label{IV.2.3.3.6.2-fr}
+\[
+\operatorname{Ass}(\mathcal F\otimes_S\mathcal G)
+=\bigcup_{x\in\operatorname{Ass}(\mathcal F)}
+\operatorname{Ass}(\mathcal G'_x)
+\]
+\end{env}
+
+com $\mathcal G'_x=\mathcal G'\otimes_{\mathcal O_X}\boldsymbol{k}(x)$.
+Se $s=f(x)$, tem-se
+$\mathcal G'_x=\mathcal G_s\otimes_{\mathbf{k}(s)}\boldsymbol{k}(x)$ e
+$p^{-1}(x)=g^{-1}(s)\otimes_{\mathbf{k}(s)}\boldsymbol{k}(x)$~; além disso,
+como o corpo $\boldsymbol{k}(x)$ é um $\boldsymbol{k}(s)$-módulo plano,
+o morfismo $p^{-1}(x)\to g^{-1}(s)$ é plano (\EGALink{IV.2.1.4}{2.1.4})~; aplicando (\EGALink{IV.3.3.1}{3.3.1})
+a esse morfismo, obtém-se
+
+\begin{env}[3.3.6.3]
+\label{IV.2.3.3.6.3-fr}
+\[
+\operatorname{Ass}(\mathcal G'_x)
+=\bigcup_{y\in\operatorname{Ass}(\mathcal G_s)}
+\operatorname{Ass}(\mathcal O_{T_{x,y}})
+\]
+\end{env}
+
+donde a proposição.
+
+Observa-se que, se se suprime do enunciado a hipótese 2\textsuperscript{o},
+ainda se pode deduzir, em virtude de (\EGALink{IV.3.3.1}{3.3.1}), a relação
+
+\begin{env}[3.3.6.4]
+\label{IV.2.3.3.6.4-fr}
+\[
+\operatorname{Ass}(\mathcal F\otimes_S\mathcal G)
+\supset\bigcup_{x\in\operatorname{Ass}(\mathcal F)}
+\left(\bigcup_{y\in\operatorname{Ass}(\mathcal G_{f(x)})}I_{x,y}\right).
+\]
+\end{env}
+
+\begin{corollary}[3.3.7]
+\label{IV.2.3.3.7-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.3.3.6}{3.3.6})}, suponhamos ainda que $S$ seja localmente
+noetheriano e que
+$f(\operatorname{Ass}(\mathcal F))\subset\operatorname{Ass}(\mathcal O_S)$.
+Então tem-se
+\end{corollary}
+
+\begin{env}[3.3.7.1]
+\label{IV.2.3.3.7.1-fr}
+\[
+\operatorname{Ass}(\mathcal F\otimes_S\mathcal G)
+=\bigcup_{(x,y)\in C}I_{x,y}
+\]
+\end{env}
+
+\textit{onde $C$ é o conjunto dos pares $(x,y)$ tais que
+$x\in\operatorname{Ass}(\mathcal F)$, $y\in\operatorname{Ass}(\mathcal G)$ e
+$f(x)=g(y)$.}
+
+Como $\mathcal G$ é $g$-plano, resulta, com efeito, de (\EGALink{IV.3.3.1}{3.3.1}) que a relação
+«~$s\in\operatorname{Ass}(\mathcal O_S)$ e
+$y\in\operatorname{Ass}(\mathcal G_s)$~» equivale a
+$y\in\operatorname{Ass}(\mathcal G)$~: a conclusão resulta de (\EGALink{IV.3.3.6.1}{3.3.6.1}).
+
+\begin{remarks}[3.3.8]
+\label{IV.2.3.3.8-fr}
+Veremos adiante (\EGALink{IV.4.2.2}{4.2.2}) que, sob as hipóteses de (\EGALink{IV.3.3.6}{3.3.6}),
+$T_{x,y}$ é um pré-esquema \emph{sem ciclo primo associado imerso}~; daí
+resultará que, se $\mathcal F$ e os $\mathcal G_s$ não têm ciclo primo
+associado imerso, o mesmo vale para $\mathcal F\otimes_S\mathcal G$.
+\end{remarks}
+
+\begin{corollary}[3.3.9]
+\label{IV.2.3.3.9-fr}
+Sob as condições de \textup{(\EGALink{IV.3.3.7}{3.3.7})}, tem-se
+\end{corollary}
+
+\begin{env}[3.3.9.1]
+\label{IV.2.3.3.9.1-fr}
+\[
+q(\operatorname{Ass}(\mathcal F\otimes_S\mathcal G))
+\subset\operatorname{Ass}(\mathcal G)
+\]
+\end{env}
+
+\textit{(onde $q:X\times_S Y\to Y$ é a projeção canônica).}
+
+Com efeito, se $(x,y)\in Z$, tem-se
+$q(I_{x,y})=\{y\}\subset\operatorname{Ass}(\mathcal G)$.
+
+%
+%
+\oldpage[IV-2]{46}
+
+\subsection{\texorpdfstring{Propriedades dos feixes $\mathcal F/t\mathcal F$.}{Propriedades dos feixes F/tF}}\EGAAddedLabel{editorial.IV.3.4}
+
+\begin{proposition}[3.4.1]
+\label{IV.2.3.4.1-fr}
+Sejam $X$ um pré-esquema localmente noetheriano, $t$ uma seção de
+$\mathcal O_X$ sobre $X$ e $Y$ o subpré-esquema fechado de $X$ definido
+pelo Ideal $t\mathcal O_X$ de $\mathcal O_X$. Sejam $\mathcal F$ um
+$\mathcal O_X$-Módulo coerente, $S$ o subpré-esquema fechado reduzido de $X$
+com espaço subjacente $\operatorname{Supp}(\mathcal F)$ e $(S_i)$ a família
+dos subpré-esquemas fechados reduzidos de $X$ cujos espaços subjacentes são as
+componentes irredutíveis de $S$~; denota-se por $s_i$ o ponto genérico de
+$S_i$. Enfim, sejam $Z$ uma componente irredutível de
+$\operatorname{Supp}(\mathcal F/t\mathcal F)=S\cap Y$ e $z$ seu ponto
+genérico.
+\begin{enumerate}
+\item[\textup{(i)}] Para todo $i$ tal que $Z\subset S_i$, $Z$ é uma componente
+irredutível de $S_i\cap Y$.
+\item[\textup{(ii)}] Se $Z$ não é igual a nenhum dos $S_i$, tem-se
+\end{enumerate}
+\end{proposition}
+
+\begin{env}[3.4.1.1]
+\label{IV.2.3.4.1.1-fr}
+\[
+\operatorname{long}((\mathcal F/t\mathcal F)_z)
+\geqslant\sum_i\operatorname{long}(\mathcal F_{s_i})
+\]
+\end{env}
+
+\textit{onde a soma do segundo membro se estende a todos os $i$ tais que
+$Z\subset S_i$.}
+
+\begin{enumerate}
+\item[(iii)] \textit{Suponhamos que $Z$ não seja igual a nenhum dos $S_i$.
+Para que os dois membros de} (\EGALink{IV.3.4.1.1}{3.4.1.1}) \textit{sejam iguais, é necessário e
+suficiente que se verifiquem as duas condições seguintes~:}
+\begin{enumerate}
+\item[$\alpha$)] \textit{$t_z$ é $\mathcal F_z$-regular} $(\mathbf{0},\EGALink{0.15.1.4}{15.1.4})$.
+\item[$\beta$)] \textit{Para todo $i$ tal que $Z\subset S_i$, a imagem canônica
+do germe $t_z$ em $\mathcal O_{S_i,z}$ gera o ideal maximal desse anel}
+(o que implica que $\mathcal O_{S_i,z}$ é um \emph{anel de valoração discreta}
+e que a imagem de $t_z$ é um \emph{uniformizante} desse anel).
+\end{enumerate}
+\end{enumerate}
+
+\begin{proof}
+(i) Se $j:Y\to X$ é a injeção canônica, tem-se
+$\mathcal F/t\mathcal F=\mathcal F\otimes_{\mathcal O_X}\mathcal O_Y=j^*(\mathcal F)$, logo
+$\operatorname{Supp}(\mathcal F/t\mathcal F)=j^{-1}(S)=S\cap Y$ (\textbf{I}, \EGALink{I.9.1.13}{9.1.13}),
+donde a afirmação.
+
+(ii) e (iii). Como os $s_i$ tais que $Z\subset S_i$ são os que
+pertencem a $\operatorname{Spec}(\mathcal O_z)$, para demonstrar (ii) e
+(iii) pode-se substituir $X$ por $\operatorname{Spec}(\mathcal O_z)$~; e, se
+$M=\mathcal F_z$, pode-se então supor que $\mathcal F=\widetilde M$, donde
+$\mathcal F_{s_i}=M_{\mathfrak p_i}$, denotando por $\mathfrak p_i$ os
+ideais minimais de $\mathcal O_z$. Além disso, como $M$ é um
+$\mathcal O_z$-módulo de tipo finito, tem-se $S=S'_{\mathrm{red}}$, com
+$S'=\operatorname{Spec}(\mathcal O_z/\mathfrak a)$, onde $\mathfrak a$ é
+o anulador de $M$ em $\mathcal O_z$ $(\mathbf{0}_{\mathrm I},\EGALink{0.1.7.4}{1.7.4})$, e os dois
+membros de (\EGALink{IV.3.4.1.1}{3.4.1.1}) conservam os mesmos valores, quer se considere $M$ como
+$\mathcal O_z$-módulo, quer como $(\mathcal O_z/\mathfrak a)$-módulo~; vê-se,
+portanto, que se pode finalmente substituir $X$ por $S'=\operatorname{Spec}(A)$,
+onde $A$ é um anel local noetheriano e $M$ é um $A$-módulo \emph{fiel}~;
+como $Z$ é fechado em $S$, a hipótese de que $Z\neq S_i$ para todo $i$
+significa que $s_i\notin Z$, logo que $\dim(A)>0$~; enfim, dizer que $z$
+é ponto genérico de $Z$, componente irredutível de $S_i\cap V(t)$, significa
+que $A/tA$ tem dimensão $0$ (em outras palavras, é um anel local
+\emph{artiniano}). Assim, fica-se reduzido a provar o enunciado seguinte~:
+\end{proof}
+
+\begin{lemma}[3.4.1.2]
+\label{IV.2.3.4.1.2-fr}
+Sejam $A$ um anel local noetheriano de dimensão $>0$, $\mathfrak p_i$ os
+ideais primos minimais de $A$, $\mathfrak m$ seu ideal maximal e $t$ um
+elemento de $\mathfrak m$ tal que $A/tA$ seja artiniano. Então, para todo
+$A$-módulo de tipo finito $M$, tem-se
+\end{lemma}
+
+\begin{env}[3.4.1.3]
+\label{IV.2.3.4.1.3-fr}
+\[
+\operatorname{long}(M/tM)
+\geqslant\sum_i\operatorname{long}(M_{\mathfrak p_i})~;
+\]
+\end{env}
+
+\textit{além disso, para que os dois membros de} (\EGALink{IV.3.4.1.3}{3.4.1.3}) \textit{sejam iguais,
+é necessário e suficiente que se verifiquem as condições seguintes~:}
+
+\oldpage[IV-2]{47}
+
+\begin{enumerate}
+\item[$\alpha$)] \textit{$t$ é $M$-regular~;}
+\item[$\beta$)] \textit{para todo $i$ tal que $M_{\mathfrak p_i}\neq0$, a imagem
+de $t$ em $A/\mathfrak p_i$ gera o ideal maximal desse anel} (o que implica
+que $A/\mathfrak p_i$ é um \emph{anel de valoração discreta}).
+\end{enumerate}
+
+\begin{proof}
+Como $A$ não tem dimensão $0$ e $A/tA$ é artiniano, tem-se necessariamente
+$\dim(A)=1$ $(\mathbf{0},\EGALink{0.16.3.4}{16.3.4})$ e $t\notin\mathfrak p_i$ para todo $i$~:
+o ideal principal $(t)$ é, portanto, um ideal de definição de $A$ e, por
+conseguinte, contém uma potência de seu ideal maximal $\mathfrak m$.
+Seja $N$ o submódulo dos elementos de $M$ anulados por uma potência de $t$
+(ou por uma potência de $\mathfrak m$, o que dá no mesmo, como se acaba de
+ver)~; se se põe $P=M/N$, então $t$ é $P$-\emph{regular}, pois a relação
+$tx\in N$ para um $x\in M$ implica $t^k(tx)=0$ para algum inteiro $k$,
+logo $x\in N$. Isso posto, tem-se o
+
+\begin{lemma}[3.4.1.4]
+\label{IV.2.3.4.1.4-fr}
+Sejam $A$ um anel,
+\[
+0\longrightarrow M'\longrightarrow M\longrightarrow M''\longrightarrow0
+\]
+uma sequência exata de $A$-módulos. Se $t\in A$ é $M''$-regular, a sequência
+\[
+0\longrightarrow M'/tM'\longrightarrow M/tM
+\longrightarrow M''/tM''\longrightarrow0
+\]
+é exata.
+\end{lemma}
+
+\begin{proof}
+Como $M/tM=M\otimes_A(A/tA)$, basta provar a exatidão em $M'/tM'$~; ora,
+se a imagem $x\in M$ de um elemento $x'$ de $M'$ é tal que $x=ty$ com
+$y\in M$, deduz-se, para as imagens $x''$, $y''$ de $x$, $y$ em $M''$,
+que $x''=ty''$~; mas, como $x''=0$, a hipótese implica $y''=0$, logo $y$ é
+a imagem de um elemento $y'\in M'$, e a relação $x=ty$ implica $x'=ty'$
+pois $M'\to M$ é injetivo.
+\end{proof}
+
+Estabelecido esse lema, deduz-se dele a relação
+\end{proof}
+
+\begin{env}[3.4.1.5]
+\label{IV.2.3.4.1.5-fr}
+\[
+\operatorname{long}(M/tM)
+=\operatorname{long}(N/tN)+\operatorname{long}(P/tP).
+\]
+\end{env}
+
+Por outro lado, para todo $i$, tem-se $N_{\mathfrak p_i}=0$, pois
+$t\notin\mathfrak p_i$~; logo $M_{\mathfrak p_i}=P_{\mathfrak p_i}$~; para
+provar (\EGALink{IV.3.4.1.3}{3.4.1.3}), basta, portanto, fazê-lo substituindo ali $M$ por $P$~;
+por outro lado, se os dois membros de (\EGALink{IV.3.4.1.3}{3.4.1.3}) são iguais, da mesma
+desigualdade para $P$ e de (\EGALink{IV.3.4.1.5}{3.4.1.5}) resulta que se tem necessariamente
+$\operatorname{long}(N/tN)=0$, logo $N/tN=0$ e finalmente $N=0$, pelo lema
+de Nakayama, pois $N$ é de tipo finito~; ora, $N=0$ significa que $t$ é
+$M$-regular. Pode-se, portanto, reduzir ao caso em que $M=P$, isto é,
+supor desde já que $t$ é $M$-\emph{regular}. Observemos que isso implica
+$\mathfrak m\notin\operatorname{Ass}(M)$, pois $t$ não pode anular um
+elemento $\neq0$ de $M$. Como $A$ tem dimensão $1$, tem-se então
+necessariamente
+$\operatorname{Ass}(M)\subset\bigcup_i\{\mathfrak p_i\}$.
+
+Procedamos então por indução sobre
+$n=\sum_i\operatorname{long}(M_{\mathfrak p_i})$. Se $n=0$, tem-se
+necessariamente $M_{\mathfrak p_i}=0$ para todo $i$, logo $M=0$, pois
+nenhum dos $\mathfrak p_i$ pertence a $\operatorname{Ass}(M)$~; os dois
+membros de (\EGALink{IV.3.4.1.3}{3.4.1.3}) são então nulos, e a afirmação $\beta$) de (\EGALink{IV.3.4.1.2}{3.4.1.2})
+é trivial. Se $n>0$, o raciocínio do início da demonstração de (\EGALink{IV.3.4.1}{3.4.1})
+permite supor ainda que o $A$-módulo $M$ é \emph{fiel}~: isso implica
+$M_{\mathfrak p_i}\neq0$ para todo $i$ (Bourbaki, \emph{Alg. comm.},
+cap.~II, \S~2, n\textsuperscript{o}~2, cor.~2 da prop.~4) e, por conseguinte,
+$\operatorname{Ass}(M)=\bigcup_i\{\mathfrak p_i\}$.
+
+Suponhamos primeiro que $n=1$~; então há um único ideal primo minimal
+$\mathfrak p$ de $A$,
+\oldpage[IV-2]{48}
+e dizer que $M_{\mathfrak p}$ tem comprimento $1$
+significa que $M_{\mathfrak p}$ é isomorfo ao corpo residual
+$k=A_{\mathfrak p}/\mathfrak pA_{\mathfrak p}$ como
+$A_{\mathfrak p}$-módulo. Por conseguinte, $M_{\mathfrak p}$ é anulado por
+$\mathfrak pA_{\mathfrak p}$, logo $\mathfrak p$ é o anulador de $M$
+(Bourbaki, \emph{Alg. comm.}, cap.~II, \S~2, n\textsuperscript{o}~4,
+fórmula~(9)), o que implica $\mathfrak p=0$, pois $M$ é suposto fiel~;
+o anel $A$ é, portanto, íntegro. Isso posto, a hipótese $M\neq0$ implica
+$M/tM\neq0$ pelo lema de Nakayama e, por conseguinte,
+$\operatorname{long}(M/tM)\geqslant1$, o que demonstra (\EGALink{IV.3.4.1.3}{3.4.1.3}) nesse caso.
+Além disso, se $\operatorname{long}(M/tM)=1$, $M$ é necessariamente
+\emph{monógeno} (Bourbaki, \emph{Alg. comm.}, cap.~II, \S~3,
+n\textsuperscript{o}~2, cor.~2 da prop.~4), logo é isomorfo a um quociente
+$A/\mathfrak b$~; como é fiel, tem-se necessariamente $\mathfrak b=0$ e $M$
+é isomorfo a $A$~; como $\operatorname{long}(A/tA)=1$, $tA$ é
+necessariamente igual ao ideal maximal $\mathfrak m$ e, como $A$ é um
+anel local íntegro noetheriano, isso prova que $A$ é um anel de valoração
+discreta (Bourbaki, \emph{Alg. comm.}, cap.~VI, \S~3, n\textsuperscript{o}~6,
+prop.~9), do qual $t$ é o uniformizante. Reciprocamente, se $A$ é um anel
+de valoração discreta, $t$ seu uniformizante, $\operatorname{long}(M_{\mathfrak p})=1$
+e se $t$ é $M$-regular, então $M$ é livre de torção, logo isomorfo a um submódulo
+de $A$ (pois $M$ é de tipo finito) e, por conseguinte, isomorfo ao próprio
+$A$, donde $\operatorname{long}(M/tM)=\operatorname{long}(A/tA)=1$.
+
+Suponhamos agora que $n\geqslant2$~; existe então uma sequência exata
+\[
+0\longrightarrow M'\longrightarrow M\longrightarrow M''\longrightarrow0
+\]
+com $M'\neq0$, $M''\neq0$ e
+$\operatorname{Ass}(M)=\operatorname{Ass}(M')\cup\operatorname{Ass}(M'')$~;
+com efeito, se $\operatorname{Ass}(M)$ não se reduz a um único elemento,
+isso resulta de Bourbaki, \emph{Alg. comm.}, cap.~IV, \S~1,
+n\textsuperscript{o}~1, prop.~4~; se, ao contrário, $\operatorname{Ass}(M)$
+se reduz a um único ideal primo, este é necessariamente o único ideal
+primo minimal $\mathfrak p$ de $A$~; a hipótese implica então
+$\operatorname{long}(M_{\mathfrak p})\geqslant2$, e basta tomar para
+$M'$ a imagem inversa de um submódulo de $M_{\mathfrak p}$ distinto de $0$
+e de $M_{\mathfrak p}$. Como $t$ é $M$-regular, $t$ não pertence a nenhum
+dos ideais primos de $\operatorname{Ass}(M)$ (Bourbaki,
+\emph{Alg. comm.}, cap.~IV, \S~1, n\textsuperscript{o}~1, cor.~2 da
+prop.~2), logo, pela mesma razão, $t$ é $M'$-\emph{regular} e
+$M''$-\emph{regular}. Essa última propriedade implica, por (\EGALink{IV.3.4.1.4}{3.4.1.4}), que
+a sequência
+\[
+0\longrightarrow M'/tM'\longrightarrow M/tM
+\longrightarrow M''/tM''\longrightarrow0
+\]
+é exata~; como, além disso, o mesmo vale para a sequência
+\[
+0\longrightarrow M'_{\mathfrak p_i}\longrightarrow M_{\mathfrak p_i}
+\longrightarrow M''_{\mathfrak p_i}\longrightarrow0
+\]
+para todo $i$, tem-se
+\[
+\begin{aligned}
+\operatorname{long}(M/tM)
+&=\operatorname{long}(M'/tM')+\operatorname{long}(M''/tM'')\\
+\operatorname{long}(M_{\mathfrak p_i})
+&=\operatorname{long}(M'_{\mathfrak p_i})
+ +\operatorname{long}(M''_{\mathfrak p_i})
+\end{aligned}
+\]
+e a hipótese de indução implica, portanto, a desigualdade (\EGALink{IV.3.4.1.3}{3.4.1.3}).
+Além disso, os dois membros só podem ser iguais se as desigualdades
+análogas para $M'$ e $M''$ também forem igualdades. Em virtude da hipótese
+de indução, isso equivale à propriedade $\beta$) para os $\mathfrak p_i$
+tais que $M'_{\mathfrak p_i}\neq0$ ou $M''_{\mathfrak p_i}\neq0$~; mas
+esses ideais são precisamente aqueles para os quais
+$M_{\mathfrak p_i}\neq0$. C.Q.D.
+
+%
+%
+\oldpage[IV-2]{49}
+
+\begin{corollary}[3.4.2]
+\label{IV.2.3.4.2-fr}
+Sob as hipóteses gerais de \textup{(\EGALink{IV.3.4.1}{3.4.1})}, suponhamos que $Z$ não seja igual
+a nenhum dos $S_i$ e que
+$\operatorname{long}((\mathcal F/t\mathcal F)_z)=1$. Então existe um único
+dos $S_i$ que contém $Z$ e, para esse valor de $i$, tem-se
+$\operatorname{long}(\mathcal F_{s_i})=1$~; além disso,
+$\mathcal O_{S,z}$ é um anel de valoração discreta do qual $t_z$ é um
+uniformizante, e $t_z$ é $\mathcal F_z$-regular.
+\end{corollary}
+
+\begin{proof}
+Isso resulta de (\EGALink{IV.3.4.1}{3.4.1}), pois os dois membros de (\EGALink{IV.3.4.1.1}{3.4.1.1}) são então iguais.
+\end{proof}
+
+\begin{proposition}[3.4.3]
+\label{IV.2.3.4.3-fr}
+Sejam $X$ um pré-esquema localmente noetheriano, $t$ uma seção de
+$\mathcal O_X$ sobre $X$ e $Y$ o subpré-esquema fechado de $X$ definido
+pelo Ideal $t\mathcal O_X$ de $\mathcal O_X$. Sejam $\mathcal F$ um
+$\mathcal O_X$-Módulo coerente, $T$ um ciclo primo associado a $\mathcal F$,
+$T'$ uma componente irredutível de $T\cap Y$ e $x$ o ponto genérico de
+$T'$. Suponhamos que $t_x$ seja $\mathcal F_x$-regular~; então tem-se
+$x\in\operatorname{Ass}(\mathcal F/t\mathcal F)$.
+\end{proposition}
+
+\begin{proof}
+Como na demonstração de (\EGALink{IV.3.4.1}{3.4.1}), pode-se reduzir ao caso em que
+$X=\operatorname{Spec}(\mathcal O_x)$~; a proposição é então, levando em conta
+(\EGALink{IV.3.1.2}{3.1.2}), consequência de $(\mathbf{0},\EGALink{0.16.4.6.3}{16.4.6.3})$.
+\end{proof}
+
+\begin{proposition}[3.4.4]
+\label{IV.2.3.4.4-fr}
+Sejam $X$ um pré-esquema localmente noetheriano, $t$ uma seção de
+$\mathcal O_X$ sobre $X$ e $Y$ o subpré-esquema fechado de $X$ definido
+pelo Ideal $t\mathcal O_X$ de $\mathcal O_X$. Sejam $\mathcal F$ um
+$\mathcal O_X$-Módulo coerente e $(S_i)$ a família das componentes
+irredutíveis de $\operatorname{Supp}(\mathcal F)$. Seja $y$ um ponto de $Y$
+tal que $t_y$ seja $\mathcal F_y$-regular e que nenhum dos ciclos primos
+associados imersos de $\mathcal F/t\mathcal F$ contenha $y$. Então as
+componentes irredutíveis de $\operatorname{Supp}(\mathcal F/t\mathcal F)$ que
+contêm $y$ são exatamente as componentes irredutíveis dos $S_i\cap Y$ que
+contêm $y$, e os ciclos primos associados a $\mathcal F$ que contêm $y$
+são não imersos.
+\end{proposition}
+
+\begin{proof}
+Provemos primeiro a última afirmação. Sejam $T\supset T_1$ dois ciclos
+primos associados a $\mathcal F$ que contêm $y$~; se $x$ é o ponto genérico
+de uma componente irredutível de $T\cap Y$ que contém $y$, então $x$ é
+uma generalização de $y$, logo pertence a toda vizinhança de $y$, e a
+hipótese de que $t_y$ é $\mathcal F_y$-regular implica que $t_x$ é
+$\mathcal F_x$-regular $(\mathbf{0},\EGALink{0.15.2.4}{15.2.4})$, logo, em virtude de (\EGALink{IV.3.4.3}{3.4.3}),
+tem-se $x\in\operatorname{Ass}(\mathcal F/t\mathcal F)$. Seja $x_1$ o ponto
+genérico de uma componente irredutível de $T_1\cap Y$ que contém $y$, e seja
+$x$ o ponto genérico de uma componente irredutível de $T\cap Y$ que contém
+$x_1$~; do que precede resulta que $x_1$ e $x$ pertencem ambos a
+$\operatorname{Ass}(\mathcal F/t\mathcal F)$ e, como
+$x_1\in\overline{\{x\}}$, a hipótese implica que $x_1=x$. Denotemos ainda
+por $T$ e $T_1$ os subpré-esquemas fechados íntegros de $X$ que têm $T$ e
+$T_1$ como espaços subjacentes respectivos, e ponhamos
+$A=\mathcal O_{T,x}$, $A_1=\mathcal O_{T_1,x}$~; tem-se, portanto,
+$A_1=A/\mathfrak p$, onde $\mathfrak p$ é um ideal primo de $A$. Pela
+definição de $x$ e $x_1$, $A/tA$ e $A_1/tA_1$ são anéis \emph{artinianos}~;
+por outro lado, viu-se acima que $t_x$ é $\mathcal F_x$-regular, logo
+$x$ não pode pertencer a $\operatorname{Ass}(\mathcal F)$ e, por conseguinte,
+$A_1$ não é artiniano. Tem-se então $\dim A=\dim A_1=1$~; mas isso implica
+$\mathfrak p=0$ e $A=A_1$ $(\mathbf{0},\EGALink{0.16.1.2.2}{16.1.2.2})$~; como
+$\operatorname{Spec}(A)$ e $\operatorname{Spec}(A_1)$ são respectivamente
+densos em $T$ e $T_1$, tem-se $T=T_1$.
+
+Os $S_i$ que contêm $y$ são, portanto, todos os ciclos primos associados a
+$\mathcal F$ que contêm $y$~; se $x$ é o ponto genérico de uma componente
+irredutível de $S_i\cap Y$ que contém $y$, deduz-se ainda de
+$(\mathbf{0},\EGALink{0.15.2.4}{15.2.4})$ que $t_x$ é $\mathcal F_x$-regular, logo, por (\EGALink{IV.3.4.3}{3.4.3}),
+que $x\in\operatorname{Ass}(\mathcal F/t\mathcal F)$~; isso demonstra a
+primeira afirmação de (\EGALink{IV.3.4.4}{3.4.4}).
+\end{proof}
+
+%
+%
+\begin{proposition}[3.4.5]
+\label{IV.2.3.4.5-fr}
+Sejam $X$ um pré-esquema localmente noetheriano, $t$ uma seção de
+$\mathcal O_X$ sobre $X$ e $Y$ o subpré-esquema fechado de $X$ definido
+pelo Ideal $t\mathcal O_X$ de $\mathcal O_X$. Sejam $\mathcal F$
+
+\oldpage[IV-2]{50}
+um $\mathcal O_X$-Módulo coerente e $y$ um ponto de $Y$~; suponhamos que $t_y$
+seja $\mathcal F_y$-regular e que $\mathcal F/t\mathcal F$ seja íntegro no
+ponto $y$ \textup{(\EGALink{IV.3.2.4}{3.2.4})}. Então $\mathcal F$ é íntegro no ponto $y$.
+\end{proposition}
+
+\begin{proof}
+Levando em conta (\EGALink{IV.3.4.4}{3.4.4}), basta provar que $y$ está contido em \emph{uma
+única} componente irredutível de $\operatorname{Supp}(\mathcal F)$ e que,
+se $s$ é o ponto genérico dessa componente, tem-se
+$\operatorname{long}(\mathcal F_s)=1$. Ora, por hipótese, $y$ pertence a
+uma única componente irredutível de
+$\operatorname{Supp}(\mathcal F/t\mathcal F)$ e, se $z$ é o ponto genérico
+dessa componente, tem-se
+$\operatorname{long}((\mathcal F/t\mathcal F)_z)=1$~; a conclusão resulta,
+portanto, de (\EGALink{IV.3.4.2}{3.4.2}).
+\end{proof}
+
+\begin{proposition}[3.4.6]
+\label{IV.2.3.4.6-fr}
+Sob as hipóteses de \textup{(\EGALink{IV.3.4.1}{3.4.1})}, seja $x$ um ponto de $Y$. Suponhamos
+que $Y$ não contenha nenhum dos $S_i$ que contêm $x$ e que
+$\mathcal F/t\mathcal F$ seja reduzido no ponto $x$ \textup{(\EGALink{IV.3.2.2}{3.2.2})}. Então $t_x$
+é $\mathcal F_x$-regular e $\mathcal F$ é reduzido no ponto $x$. Além disso,
+se $z_j$ é o ponto genérico de uma componente irredutível de
+$\operatorname{Supp}(\mathcal F/t\mathcal F)$ que contém $x$, então $z_j$
+está contido em um único dos $S_i$, e $\mathcal O_{S,z_j}$ é um anel de
+valoração discreta do qual $t_{z_j}$ é um uniformizante.
+\end{proposition}
+
+\begin{proof}
+O fato de $t_x$ ser $\mathcal F_x$-regular resulta do lema seguinte, aplicado
+ao anel $\mathcal O_x$~:
+
+\begin{lemma}[3.4.6.1]
+\label{IV.2.3.4.6.1-fr}
+Sejam $A$ um anel noetheriano, $M$ um $A$-módulo de tipo finito,
+$\mathfrak p_i$ os elementos minimais de $\operatorname{Supp}(M)$ e $t$ um
+elemento de $A$. Supõe-se que $t$ não pertença a nenhum dos $\mathfrak p_i$
+e que $M/tM$ seja um $A$-módulo reduzido \textup{(\EGALink{IV.3.2.2}{3.2.2})}. Então $t$ é $M$-regular.
+\end{lemma}
+
+\begin{proof}
+Todo ideal primo $\mathfrak p\in\operatorname{Supp}(M)$ contém um dos
+$\mathfrak p_i$~; como $t$ não pertence a nenhum dos $\mathfrak p_i$,
+a homotetia de razão $t$ em $M_{\mathfrak p}$ não é nilpotente
+(Bourbaki, \emph{Alg. comm.}, cap.~IV, \S~1, n\textsuperscript{o}~4, cor. da
+prop.~9). Denotemos por $N$ o submódulo de $M$ formado pelos elementos
+anulados por uma potência de $t$ e ponhamos $P=M/N$~; vamos mostrar que
+$N=0$. Como $t$ é $P$-regular, tem-se uma sequência exata (\EGALink{IV.3.4.1.4}{3.4.1.4})
+\[
+0\longrightarrow N/tN\longrightarrow M/tM\longrightarrow P/tP
+\longrightarrow0.
+\]
+
+Como $N$ é de tipo finito, é anulado por uma potência de $t$, e basta,
+portanto, mostrar que $N/tN=0$. Como $N/tN$ é um submódulo de
+$M/tM$, basta provar que $(N/tN)_{\mathfrak p}=0$ para todo
+$\mathfrak p\in\operatorname{Ass}(M/tM)$, ou ainda que o homomorfismo
+$u_{\mathfrak p}:(M/tM)_{\mathfrak p}\longrightarrow(P/tP)_{\mathfrak p}$
+é bijetivo para todo $\mathfrak p\in\operatorname{Ass}(M/tM)$. Ora, tem-se
+$(P/tP)_{\mathfrak p}\neq0$~; com efeito, como
+$\mathfrak p\in\operatorname{Supp}(M/tM)
+=\operatorname{Supp}(M)\cap V(t)$ $(\mathbf{0}_{\mathrm I},\EGALink{0.1.7.5}{1.7.5})$, a imagem de $t$ em
+$A_{\mathfrak p}$ está contida no ideal maximal
+$\mathfrak pA_{\mathfrak p}$, logo a hipótese
+$P_{\mathfrak p}=tP_{\mathfrak p}$ implicaria $P_{\mathfrak p}=0$ pelo
+lema de Nakayama~; ter-se-ia, portanto, $M_{\mathfrak p}=N_{\mathfrak p}$ e
+a homotetia de razão $t$ em $M_{\mathfrak p}$ seria nilpotente~; mas isso
+contradiz a observação feita no início, pois
+$\mathfrak p\in\operatorname{Supp}(M)$. Isso posto, a hipótese de que $M/tM$ é
+reduzido implica $\operatorname{long}((M/tM)_{\mathfrak p})=1$, e, como
+$(P/tP)_{\mathfrak p}\neq0$, $u_{\mathfrak p}$ é necessariamente bijetivo,
+o que prova o lema.
+\end{proof}
+
+Por hipótese, nenhum dos ciclos primos associados imersos de
+$\mathcal F/t\mathcal F$ contém $x$, logo nenhum dos ciclos primos
+associados imersos de $\mathcal F$ contém $x$, em virtude de (\EGALink{IV.3.4.4}{3.4.4}).
+Por outro lado, aplicando (\EGALink{IV.3.4.2}{3.4.2}) a uma componente irredutível de
+$\operatorname{Supp}(\mathcal F/t\mathcal F)$ que contém $x$, vê-se que
+$\operatorname{long}(\mathcal F_{s_i})=1$ para todo $S_i$ que contém $x$,
+o que termina de mostrar que $\mathcal F_x$ é reduzido~; enfim, as últimas
+afirmações também são consequências de (\EGALink{IV.3.4.2}{3.4.2}).
+\end{proof}
+
+%
+%
+\begin{corollary}[3.4.7]
+\label{IV.2.3.4.7-fr}
+Sejam $A$ um anel local noetheriano, $\mathfrak m$ seu ideal maximal, $M$ um
+$A$-módulo de tipo finito e $(x_i)_{1\leqslant i\leqslant k}$ uma família
+de elementos de $\mathfrak m$ que fazem parte de um sistema de
+\oldpage[IV-2]{51}
+parâmetros para $M$ $(\mathbf{0},\EGALink{0.16.3.6}{16.3.6})$. Se o $A$-módulo
+$N=M/(\sum_{i=1}^k x_iM)$
+é íntegro \textup{(\EGALink{IV.3.2.4}{3.2.4})}, então $M$ é íntegro e a sequência
+$(x_i)_{1\leqslant i\leqslant k}$ é $M$-regular.
+\end{corollary}
+
+\begin{proof}
+Por indução sobre $k$, fica-se imediatamente reduzido ao caso $k=1$~; escreveremos
+$x$ em lugar de $x_1$~; a hipótese de que $x$ faz parte de um sistema de
+parâmetros para $M$ implica que
+$\dim(N)=\dim(M)\setmin 1$ $(\mathbf{0},\EGALink{0.16.3.7}{16.3.7})$. Ponhamos $n=\dim(N)$~; existe,
+portanto, um elemento minimal $\mathfrak p$ de $\operatorname{Supp}(M)$ tal que
+$\dim(M/\mathfrak pM)=n+1$ $(\mathbf{0},\EGALink{0.16.3.4}{16.3.4})$ e, para todo inteiro $j>0$, tem-se então
+também $\dim(M/\mathfrak p^jM)=n+1$ $(\mathbf{0},\EGALink{0.16.3.5}{16.3.5})$~; além disso, $x$ faz parte de
+um sistema de parâmetros para $M/\mathfrak p^jM$ $(\mathbf{0},\EGALink{0.16.3.5}{16.3.5})$, logo,
+se se põe $M'=M/\mathfrak p^jM$ e $N'=M'/xM'$, tem-se $\dim(N')=n$. É
+claro que se tem um homomorfismo sobrejetivo $v:N\to N'$~; mostremos que $v$ é
+\emph{bijetivo}. Com efeito, se $P=\operatorname{Ker}(v)$, tem-se
+$\operatorname{Ass}(P)\subset\operatorname{Ass}(N)$ e, como $N$ é
+íntegro, a hipótese $P\neq0$ implicaria que $\operatorname{Ass}(P)$ e
+$\operatorname{Ass}(N)$ se reduziriam ambos ao único ponto
+$\mathfrak q$ de
+$\operatorname{Ass}(N)=\operatorname{Supp}(N)$~; mas, como
+$\dim(N')=\dim(N)$, tem-se $N'_{\mathfrak q}\neq0$, e a hipótese
+$\operatorname{long}(N_{\mathfrak q})=1$ implica
+$\operatorname{long}(N'_{\mathfrak q})=1$, pois
+$N_{\mathfrak q}\to N'_{\mathfrak q}$ é sobrejetivo. Ter-se-ia, portanto,
+$P_{\mathfrak q}=0$, contrariando a hipótese, donde nossa afirmação.
+Mas então $N'$, sendo isomorfo a $N$, é íntegro~; além disso, o suporte de
+$N'$ (igual à interseção de $\operatorname{Supp}(M)$ e de $V(x)$) não
+pode conter $\operatorname{Supp}(M')$, e este último conjunto é
+irredutível por construção. A hipótese de que $M'/xM'$ é íntegro (logo
+reduzido) implica então que $x$ é $M'$-regular em virtude de (\EGALink{IV.3.4.6}{3.4.6}).
+Conclui-se daí que o núcleo da homotetia $z\to xz$ em $M$ está contido em
+$\mathfrak p^jM\subset\mathfrak m^jM$ para todo inteiro $j$, e esse núcleo se
+reduz, portanto, a $0$ $(\mathbf{0}_{\mathrm I},\EGALink{0.7.3.5}{7.3.5})$, o que prova que $x$ é
+$M$-regular. Pode-se então aplicar (\EGALink{IV.3.4.5}{3.4.5}), o que prova que $M$ é íntegro.
+\end{proof}
+
+\begin{remark}[3.4.8]
+\label{IV.2.3.4.8-fr}
+A proposição análoga a (\EGALink{IV.3.4.7}{3.4.7}), em que se substitui «~íntegro~» por
+«~reduzido~», deixa de ser necessariamente verdadeira. Consideremos, por
+exemplo, o anel de polinômios $C=K[X,Y,Z]$ sobre um corpo $K$ e o anel
+quociente $B=C/\mathfrak p\mathfrak q$, onde $\mathfrak p=CZ$,
+$\mathfrak q=CX^2+CY$~; seja $A$ o anel local de $B$ correspondente ao ideal
+maximal imagem de $CX+CY+CZ$ em $B$. Se $x$, $z$ são as imagens canônicas
+de $X$, $Z$ em $A$, é claro que $xz\neq0$, mas $x^2z^2=0$~; por outro
+lado, como $A/xA$ é isomorfo a $K[Y,Z]/(YZ)$, tem-se
+$\dim(A/xA)=1$, ao passo que $\dim(A)=2$, logo $x$ pertence a um sistema de
+parâmetros de $A$ $(\mathbf{0},\EGALink{0.16.3.4}{16.3.4})$, $A/xA$ é reduzido, mas $A$ não é.
+\end{remark}
+
+\begin{proposition}[3.4.9]
+\label{IV.2.3.4.9-fr}
+Sejam $A$ um anel noetheriano, $M$ um $A$-módulo de tipo finito e $f$ um
+elemento $M$-regular de $A$ tal que $M/fM$ não tenha ideais primos
+associados imersos. Se $\mathfrak p_i$ $(1\leqslant i\leqslant m)$ são os
+ideais primos associados a $M/fM$, então, para todo inteiro $n>0$, $f^nM$ é
+a interseção das imagens inversas dos $f^nM_{\mathfrak p_i}$ pelas
+aplicações canônicas $M\to M_{\mathfrak p_i}$ $(1\leqslant i\leqslant m)$.
+\end{proposition}
+
+\begin{proof}
+Tudo se reduz a mostrar que os $\mathfrak p_i$ também são os ideais primos
+associados a $M/f^nM$, pois então os saturados de $f^nM$ em relação aos
+$\mathfrak p_i$ são os submódulos da decomposição primária reduzida
+(necessariamente única) de $f^nM$ em $M$. Ora, tem-se
+\[
+\operatorname{Ass}(f^{n-1}M/f^nM)
+\subset\operatorname{Ass}(M/f^nM)
+\subset\operatorname{Ass}(M/f^{n-1}M)
+\cup\operatorname{Ass}(f^{n-1}M/f^nM)
+\]
+por (\EGALink{IV.3.1.7}{3.1.7}) e, como $f$ é $M$-regular,
+$f^{n-1}M/f^nM$ é isomorfo a $M/fM$~; basta então raciocinar por indução
+sobre $n$.
+\end{proof}
+
+%
+%
+\oldpage[IV-2]{52}
+

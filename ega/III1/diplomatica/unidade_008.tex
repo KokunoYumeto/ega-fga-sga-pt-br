@@ -1,0 +1,1168 @@
+\section{Cohomologia dos esquemas afins}
+\label{section:III.1-fr}
+
+\subsection{Revisão do complexo da álgebra exterior}
+\label{subsection:III.1.1-fr}
+
+\begin{env}[1.1.1]
+\label{III.1.1.1-fr}
+Sejam $A$ um anel, $\mathbf f=(f_i)_{1\leq i\leq r}$ um sistema de $r$
+elementos de $A$. O \emph{complexo da álgebra exterior
+$K_\bullet(\mathbf f)$} correspondente a $\mathbf f$ é um complexo de cadeias
+(G, I, 2.2) que se define da seguinte maneira~: o $A$-módulo graduado
+$K_\bullet(\mathbf f)$ é igual à \emph{álgebra exterior
+$\bigwedge(A^r)$}, graduada da maneira usual, e o operador bordo é a
+\emph{multiplicação interior $i_{\mathbf f}$} por $\mathbf f$ considerado
+como elemento do dual $(A^r)\check{}$~; recorde-se que $i_{\mathbf f}$ é uma
+\emph{antiderivação} de grau $-1$ de $\bigwedge(A^r)$, e que, se
+$(\mathbf e_i)_{1\leq i\leq r}$ é a base canônica de $A^r$, tem-se
+$i_{\mathbf f}(\mathbf e_i)=f_i$~; a verificação da condição
+$i_{\mathbf f}\circ i_{\mathbf f}=0$ é imediata.
+
+Uma definição equivalente é a seguinte~: para cada $i$, considera-se
+um complexo de cadeias $K_\bullet(f_i)$ definido como segue~:
+$K_0(f_i)=K_1(f_i)=A$, $K_n(f_i)=0$ para $n\neq0,1$~: o operador bordo é
+definido pela condição de que $d_1:A\to A$ é a \emph{multiplicação por
+$f_i$}. Toma-se então como $K_\bullet(\mathbf f)$ o \emph{produto tensorial
+$K_\bullet(f_1)\otimes K_\bullet(f_2)\otimes\ldots\otimes K_\bullet(f_r)$}
+(G, I, 2.7) munido de seu grau total~; a verificação do isomorfismo desse
+complexo com o complexo definido acima é imediata.
+\end{env}
+
+\begin{env}[1.1.2]
+\label{III.1.1.2-fr}
+Para todo $A$-módulo $M$, define-se o \emph{complexo de cadeias}
+\begin{equation}
+\label{III.1.1.2.1-fr}
+\tag{1.1.2.1}
+K_\bullet(\mathbf f,M)=K_\bullet(\mathbf f)\otimes_A M
+\end{equation}
+e o \emph{complexo de cocadeias} (G, I, 2.2)
+\begin{equation}
+\label{III.1.1.2.2-fr}
+\tag{1.1.2.2}
+K^\bullet(\mathbf f,M)=\operatorname{Hom}_A(K_\bullet(\mathbf f),M).
+\end{equation}
+Se $g$ é uma $k$-cocadeia deste último complexo, e se se põe
+\[
+g(i_1,\ldots,i_k)=g(\mathbf e_{i_1}\wedge\ldots\wedge\mathbf e_{i_k}),
+\]
+$g$ identifica-se com uma aplicação \emph{alternada} de $[1,r]^k$ em $M$, e
+resulta das definições precedentes que se tem
+\begin{equation}
+\label{III.1.1.2.3-fr}
+\tag{1.1.2.3}
+d^kg(i_1,i_2,\ldots,i_{k+1})=
+\sum_{h=1}^{k+1}(-1)^{h-1}f_{i_h}
+g(i_1,\ldots,\widehat{i}_h,\ldots,i_{k+1}).
+\end{equation}
+\end{env}
+
+\oldpage[III]{83}
+\begin{env}[1.1.3]
+\label{III.1.1.3-fr}
+Dos complexos precedentes, deduzem-se, como de costume, os \emph{$A$-módulos
+de homologia e de cohomologia} (G, I, 2.2)
+\begin{align}
+\label{III.1.1.3.1-fr}
+\tag{1.1.3.1}
+H_\bullet(\mathbf f,M)&=H_\bullet(K_\bullet(\mathbf f,M))\\
+\label{III.1.1.3.2-fr}
+\tag{1.1.3.2}
+H^\bullet(\mathbf f,M)&=H^\bullet(K^\bullet(\mathbf f,M)).
+\end{align}
+Define-se, aliás, um $A$-\emph{isomorfismo}
+$K_\bullet(\mathbf f,M)\xrightarrow{\sim}K^\bullet(\mathbf f,M)$ fazendo
+corresponder a toda cadeia
+$z=\sum(\mathbf e_{i_1}\wedge\ldots\wedge\mathbf e_{i_k})\otimes
+z_{i_1\ldots i_k}$ a cocadeia $g_z$ tal que
+$g_z(j_1,\ldots,j_{r-k})=\varepsilon z_{i_1\ldots i_k}$, onde
+$(j_h)_{1\leq h\leq r-k}$ é a sequência estritamente crescente complementar
+à sequência estritamente crescente $(i_h)_{1\leq h\leq k}$ em $[1,r]$ e
+$\varepsilon=(-1)^\nu$, sendo $\nu$ o número de inversões da permutação
+$i_1,\ldots,i_k,j_1,\ldots,j_{r-k}$ de $[1,r]$. Verifica-se que
+$g_{dz}=d(g_z)$, o que dá um isomorfismo
+\begin{equation}
+\label{III.1.1.3.3-fr}
+\tag{1.1.3.3}
+H^i(\mathbf f,M)\xrightarrow{\sim}H_{r-i}(\mathbf f,M)
+\qquad\text{para }0\leq i\leq r.
+\end{equation}
+Neste capítulo, teremos sobretudo de considerar os módulos de cohomologia
+$H^\bullet(\mathbf f,M)$.
+
+Para um $\mathbf f$ dado, é imediato (G, I, 2.1) que
+$M\leadsto H^\bullet(\mathbf f,M)$ é um \emph{funtor cohomológico}
+(T, II, 2.1), da categoria dos $A$-módulos na dos $A$-módulos
+graduados, nulo para os graus $<0$ e $>r$. Além disso, tem-se
+\begin{equation}
+\label{III.1.1.3.4-fr}
+\tag{1.1.3.4}
+H^0(\mathbf f,M)=\operatorname{Hom}_A(A/(\mathbf f),M)
+\end{equation}
+designando por $(\mathbf f)$ o ideal de $A$ gerado por
+$f_1,\ldots,f_r$~; isso resulta imediatamente de
+(\hyperref[III.1.1.2.3-fr]{1.1.2.3}), e é claro que
+$H^0(\mathbf f,M)$ identifica-se com o submódulo de $M$ \emph{anulado por
+$(\mathbf f)$}. Do mesmo modo, tem-se, segundo
+(\hyperref[III.1.1.2.3-fr]{1.1.2.3}),
+\begin{equation}
+\label{III.1.1.3.5-fr}
+\tag{1.1.3.5}
+H^r(\mathbf f,M)=M/\Bigl(\sum_{i=1}^r f_iM\Bigr)
+=(A/(\mathbf f))\otimes_A M.
+\end{equation}
+Utilizaremos o seguinte resultado conhecido, do qual recordaremos uma
+demonstração para sermos completos~:
+\end{env}
+
+\begin{proposition}[1.1.4]
+\label{III.1.1.4-fr}
+Sejam $A$ um anel, $\mathbf f=(f_i)_{1\leq i\leq r}$ uma família finita
+de elementos de $A$, $M$ um $A$-módulo. Se, para $1\leq i\leq r$, a homotetia
+$z\leadsto f_i.z$ em $M_{i-1}=M/(f_1M+\ldots+f_{i-1}M)$ é injetiva, tem-se
+$H^i(\mathbf f,M)=0$ para $i\neq r$.
+\end{proposition}
+
+\begin{proof}
+Basta, com efeito, provar que $H_i(\mathbf f,M)=0$ para todo $i>0$ em
+virtude de (\hyperref[III.1.1.3.3-fr]{1.1.3.3}). Raciocinemos por indução em
+$r$, sendo trivial o caso $r=0$. Ponhamos
+$\mathbf f'=(f_i)_{1\leq i\leq r-1}$~; essa família verifica as condições do
+enunciado, logo, se se põe $L_\bullet=K_\bullet(\mathbf f',M)$, tem-se
+$H_i(L_\bullet)=0$ para $i>0$ por hipótese, e
+$H_0(L_\bullet)=M_{r-1}$ em virtude de
+(\hyperref[III.1.1.3.3-fr]{1.1.3.3}) e
+(\hyperref[III.1.1.3.5-fr]{1.1.3.5}). Ponhamos, para abreviar,
+$K_\bullet=K_\bullet(f_r)=K_0\oplus K_1$, com $K_0=K_1=A$,
+sendo $d_1:K_1\to K_0$ a multiplicação por $f_r$~; tem-se, por definição,
+(\hyperref[III.1.1.1-fr]{1.1.1})
+$K_\bullet(\mathbf f,M)=K_\bullet\otimes_A L_\bullet$. Ora, tem-se o seguinte
+lema~:
+
+\begin{lemma}[1.1.4.1]
+\label{III.1.1.4.1-fr}
+Seja $K_\bullet$ um complexo de cadeias formado de $A$-módulos livres, nulos salvo
+em dimensões $0$ e $1$. Para todo complexo de cadeias $L_\bullet$ formado de
+$A$-módulos, tem-se uma sequência exata
+\[
+0\longrightarrow H_0(K_\bullet\otimes H_p(L_\bullet))
+\longrightarrow H_p(K_\bullet\otimes L_\bullet)
+\longrightarrow H_1(K_\bullet\otimes H_{p-1}(L_\bullet))
+\longrightarrow0
+\]
+para todo índice $p$.
+\end{lemma}
+
+\oldpage[III]{84}
+É um caso particular de uma sequência exata de termos de grau baixo da
+sequência espectral de Künneth (M, XVII, 5.2 \emph{a)} e G, I, 5.5.2)~; pode-se
+demonstrá-lo diretamente da seguinte maneira. Consideremos $K_0$ e $K_1$ como
+complexos de cadeias (nulos em dimensões $\neq0$ e $\neq1$
+respectivamente)~; tem-se então uma sequência exata de complexos
+\[
+0\longrightarrow K_0\otimes L_\bullet
+\longrightarrow K_\bullet\otimes L_\bullet
+\longrightarrow K_1\otimes L_\bullet\longrightarrow0
+\]
+à qual podemos aplicar a sequência exata de homologia
+\[
+\ldots\longrightarrow H_{p+1}(K_1\otimes L_\bullet)
+\xrightarrow{\partial}H_p(K_0\otimes L_\bullet)
+\longrightarrow H_p(K_\bullet\otimes L_\bullet)
+\longrightarrow H_p(K_1\otimes L_\bullet)
+\xrightarrow{\partial}H_{p-1}(K_0\otimes L_\bullet)
+\longrightarrow\ldots
+\]
+Mas é evidente que
+$H_p(K_0\otimes L_\bullet)=K_0\otimes H_p(L_\bullet)$ e
+$H_p(K_1\otimes L_\bullet)=K_1\otimes H_{v-1}(L_\bullet)$ para todo $p$~; além
+disso, verifica-se imediatamente que o operador
+$\partial:K_1\otimes H_p(L_\bullet)\to K_0\otimes H_p(L_\bullet)$ é precisamente
+$d_1\otimes1$~; o lema resulta, portanto, da sequência exata precedente e da
+definição de $H_0(K\otimes H_p(L_\bullet))$ e de
+$H_1(K_\bullet\otimes H_{p-1}(L_\bullet))$.
+
+Estabelecido esse lema, o fim da demonstração de
+(\hyperref[III.1.1.4-fr]{1.1.4}) é imediato~: a hipótese de indução
+desse lema (\hyperref[III.1.1.4.1-fr]{1.1.4.1}) dão
+$H_p(K_\bullet\otimes L_\bullet)=0$ para $p\geq2$~; além disso, se se prova que
+$H_1(K_\bullet,H_0(L_\bullet))=0$, também se deduzirá
+$H_1(K_\bullet\otimes L_\bullet)=0$ do lema
+(\hyperref[III.1.1.4.1-fr]{1.1.4.1})~; mas, por definição,
+$H_1(K_\bullet,H_0(L_\bullet))$ é precisamente o núcleo da homotetia
+$z\leadsto f_r.z$ em $M_{r-1}$, e, como por hipótese esse núcleo é nulo, isso
+termina a demonstração.
+\end{proof}
+
+\begin{env}[1.1.5]
+\label{III.1.1.5-fr}
+Seja $\mathbf g=(g_i)_{1\leq i\leq r}$ uma segunda sequência de $r$ elementos de
+$A$, e ponhamos $\mathbf f\mathbf g=(f_ig_i)_{1\leq i\leq r}$. Pode-se definir
+um homomorfismo canônico de complexos
+\begin{equation}
+\label{III.1.1.5.1-fr}
+\tag{1.1.5.1}
+\varphi_{\mathbf g}:K_\bullet(\mathbf f\mathbf g)\longrightarrow
+K_\bullet(\mathbf f)
+\end{equation}
+como a extensão canônica à álgebra exterior $\bigwedge(A^r)$ da
+aplicação $A$-linear
+$(x_1,\ldots,x_r)\leadsto(g_1x_1,\ldots,g_rx_r)$ de $A^r$ em si mesmo. Para
+ver que se tem de fato um homomorfismo de complexos, basta observar, de
+maneira geral, que, se $u:E\to F$ é uma aplicação $A$-linear,
+$\mathbf x\in\check F$ e $\mathbf y={}^tu(\mathbf x)\in\check E$, então se tem
+a fórmula
+\begin{equation}
+\label{III.1.1.5.2-fr}
+\tag{1.1.5.2}
+(\bigwedge u)\circ i_{\mathbf y}=i_{\mathbf x}\circ(\bigwedge u)~;
+\end{equation}
+com efeito, os dois membros são antiderivações de $\bigwedge F$, e
+basta verificar que coincidem em $F$, o que resulta imediatamente das
+definições.
+
+Quando se identifica $K_\bullet(\mathbf f)$ com o produto tensorial dos
+$K_\bullet(f_i)$ (\hyperref[III.1.1.1-fr]{1.1.1}), $\varphi_{\mathbf g}$ é
+o produto tensorial dos $\varphi_{g_i}$, onde $\varphi_{g_i}$ se reduz à
+identidade em grau $0$ e à multiplicação por $g_i$ em grau $1$.
+\end{env}
+
+\begin{env}[1.1.6]
+\label{III.1.1.6-fr}
+Em particular, para todo par de inteiros $m,n$ tais que $0\leq n\leq m$,
+tem-se homomorfismos de complexos
+\begin{equation}
+\label{III.1.1.6.1-fr}
+\tag{1.1.6.1}
+\varphi_{\mathbf f^{m-n}}:K_\bullet(\mathbf f^m)\longrightarrow
+K_\bullet(\mathbf f^n)
+\end{equation}
+e, por conseguinte, homomorfismos
+\begin{align}
+\label{III.1.1.6.2-fr}
+\tag{1.1.6.2}
+\varphi_{\mathbf f^{m-n}} &:K^\bullet(\mathbf f^n,M)\longrightarrow
+K^\bullet(\mathbf f^m,M)\\
+\label{III.1.1.6.3-fr}
+\tag{1.1.6.3}
+\varphi_{\mathbf f^{m-n}} &:H^\bullet(\mathbf f^n,M)\longrightarrow
+H^\bullet(\mathbf f^m,M).
+\end{align}
+
+\oldpage[III]{85}
+Estes últimos verificam evidentemente a condição de transitividade
+$\varphi_{\mathbf f^{m-p}}=
+\varphi_{\mathbf f^{m-n}}\circ\varphi_{\mathbf f^{n-p}}$ para $p\leq n\leq m$~;
+eles definem, portanto, dois \emph{sistemas indutivos} de $A$-módulos~; pôr-se-á
+\begin{align}
+\label{III.1.1.6.4-fr}
+\tag{1.1.6.4}
+C^\bullet((\mathbf f),M)&=\varinjlim_n K^\bullet(\mathbf f^n,M)\\
+\label{III.1.1.6.5-fr}
+\tag{1.1.6.5}
+H^\bullet((\mathbf f),M)&=H^\bullet(C^\bullet((\mathbf f),M))
+=\varinjlim_n H^\bullet(\mathbf f^n,M)
+\end{align}
+a última igualdade provém do fato de que a passagem ao limite indutivo
+comuta com o funtor $H^\bullet$ (G, I, 2.1). Ver-se-á posteriormente
+(\hyperref[III.1.4.3-fr]{1.4.3}) que $H^\bullet((\mathbf f),M)$ depende, de
+fato, apenas do \emph{ideal $(\mathbf f)$} em $A$ (e mesmo da topologia
+$(\mathbf f)$-pré-ádica sobre $A$), o que justifica as notações.
+
+É claro que $M\leadsto C^\bullet((\mathbf f),M)$ é um funtor
+$A$-linear exato, e $M\leadsto H^\bullet((\mathbf f),M)$ um funtor
+cohomológico.
+\end{env}
+
+\begin{env}[1.1.7]
+\label{III.1.1.7-fr}
+Sejam $\mathbf f=(f_i)\in A^r$, $\mathbf g=(g_i)\in A^r$~; designemos por
+$e_{\mathbf g}$ a multiplicação à esquerda pelo vetor
+$\mathbf g\in A^r$ na álgebra exterior $\bigwedge(A^r)$~; sabe-se que
+se tem a \emph{fórmula de homotopia}
+\begin{equation}
+\label{III.1.1.7.1-fr}
+\tag{1.1.7.1}
+i_{\mathbf f}e_{\mathbf g}+e_{\mathbf g}i_{\mathbf f}
+=\langle\mathbf g,\mathbf f\rangle 1
+\end{equation}
+no $A$-módulo $A^r$ (designando $1$ o automorfismo identidade de
+$A^r$)~;
+essa relação significa também que, \emph{no complexo
+$K_\bullet(\mathbf f)$}, tem-se
+\begin{equation}
+\label{III.1.1.7.2-fr}
+\tag{1.1.7.2}
+de_{\mathbf g}+e_{\mathbf g}d=\langle\mathbf g,\mathbf f\rangle 1.
+\end{equation}
+Se o ideal $(\mathbf f)$ é igual a $A$, existe $\mathbf g\in A^r$ tal que
+$\langle\mathbf g,\mathbf f\rangle=\sum_{i=1}^r g_if_i=1$. Por conseguinte
+(G, I, 2.4)~:
+\end{env}
+
+\begin{proposition}[1.1.8]
+\label{III.1.1.8-fr}
+Suponhamos que o ideal $(\mathbf f)$ gerado pelos $f_i$ seja igual a $A$.
+Então o complexo $K_\bullet(\mathbf f)$ é homotopicamente trivial, e, portanto,
+ocorre o mesmo com os complexos $K_\bullet(\mathbf f,M)$ e
+$K^\bullet(\mathbf f,M)$ para todo $A$-módulo $M$.
+\end{proposition}
+
+\begin{corollary}[1.1.9]
+\label{III.1.1.9-fr}
+Se $(\mathbf f)=A$, tem-se $H^\bullet(\mathbf f,M)=0$ e
+$H^\bullet((\mathbf f),M)=0$ para todo $A$-módulo $M$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, tem-se então $(\mathbf f^n)=A$ para todo $n$.
+\end{proof}
+
+\begin{remark}[1.1.10]
+\label{III.1.1.10-fr}
+Com as mesmas notações de acima, sejam $X=\operatorname{Spec}(A)$,
+$Y$ o subesquema fechado de $X$ definido pelo ideal $(\mathbf f)$.
+Provaremos no \S~9 que $H^\bullet((\mathbf f),M)$ é isomorfo à
+cohomologia $H_Y^\bullet(X,\widetilde M)$ correspondente ao antifiltro $\Phi$
+dos subconjuntos fechados de $Y$ (T, 3.2). Mostraremos também que a prop.
+(\hyperref[III.1.2.3-fr]{1.2.3}) aplicada a $X$ e a
+$\mathcal F=\widetilde M$ é um caso particular de uma sequência exata de
+cohomologia
+\[
+\ldots\longrightarrow H_Y^p(X,\mathcal F)\longrightarrow H^p(X,\mathcal F)
+\longrightarrow H^p(X\setmin Y,\mathcal F)\longrightarrow H_Y^{p+1}(X,\mathcal F)
+\longrightarrow\ldots
+\]
+\end{remark}
+
+
+\subsection{Cohomologia de Čech de uma cobertura aberta}
+\label{subsection:III.1.2-fr}
+
+\begin{notation}[1.2.1]
+\label{III.1.2.1-fr}
+Neste número, denotar-se-á por~:
+\begin{itemize}
+\item $X$ um pré-esquema~;
+\item $\mathcal F$ um $\mathcal O_X$-Módulo quase-coerente~;
+\oldpage[III]{86}
+\item $A=\Gamma(X,\mathcal O_X)$, $M=\Gamma(X,\mathcal F)$~;
+\item $\mathbf f=(f_i)_{1\leq i\leq r}$ um sistema finito de elementos de $A$~;
+\item $U_i=X_{f_i}$ o conjunto aberto
+(\hyperref[0.5.5.2-fr]{\textbf{0}\textsubscript{I}, 5.5.2}) dos $x\in X$ tais que
+$f_i(x)\neq0$~;
+\item $U=\bigcup_{i=1}^r U_i$~;
+\item $\mathfrak U$ a cobertura $(U_i)_{1\leq i\leq r}$ de $U$.
+\end{itemize}
+\end{notation}
+
+\begin{env}[1.2.2]
+\label{III.1.2.2-fr}
+Suponhamos que $X$ seja ou um pré-esquema cujo espaço subjacente é
+\emph{noetheriano}, ou um \emph{esquema} cujo espaço subjacente seja
+\emph{quase-compacto}. Sabe-se então (\hyperref[I.9.3.3-fr]{\textbf{I}, 9.3.3}) que
+se tem $\Gamma(U_i,\mathcal F)=M_{f_i}$. Poremos
+\[
+U_{i_0i_1\ldots i_p}=\bigcap_{k=0}^p U_{i_k}
+=X_{f_{i_0}f_{i_1}\ldots f_{i_p}}
+\]
+(\hyperref[0.5.5.3-fr]{\textbf{0}\textsubscript{I}, 5.5.3})~; tem-se, portanto, também
+\begin{equation}
+\label{III.1.2.2.1-fr}
+\tag{1.2.2.1}
+\Gamma(U_{i_0i_1\ldots i_p},\mathcal F)=M_{f_{i_0}f_{i_1}\ldots f_{i_p}}
+\end{equation}
+Ora (\hyperref[0.1.6.1-fr]{\textbf{0}\textsubscript{I}, 1.6.1}),
+$M_{f_{i_0}f_{i_1}\ldots f_{i_p}}$ identifica-se com o limite indutivo
+$\varinjlim_n M_{i_0i_1\ldots i_p}^{(n)}$, onde o sistema indutivo é formado
+pelos $M_{i_0i_1\ldots i_p}^{(n)}=M$, sendo o homomorfismo
+$\varphi_{nm}:M_{i_0i_1\ldots i_p}^{(m)}\to
+M_{i_0i_1\ldots i_p}^{(n)}$ a multiplicação por
+$(f_{i_0}f_{i_1}\ldots f_{i_p})^{n-m}$ para $m\leq n$. Designemos por
+$C_n^p(M)$ o conjunto das aplicações \emph{alternadas} de $[1,r]^{p+1}$
+em $M$ (para todo $n$)~; esses $A$-módulos formam ainda um sistema indutivo
+para os $\varphi_{nm}$. Se $C^p(\mathfrak U,\mathcal F)$ é o grupo das
+$p$-cocadeias \emph{alternadas} de Čech relativo à cobertura $\mathfrak U$,
+com coeficientes em $\mathcal F$ (G, II, 5.1), resulta do que precede
+que se pode escrever
+\begin{equation}
+\label{III.1.2.2.2-fr}
+\tag{1.2.2.2}
+C^p(\mathfrak U,\mathcal F)=\varinjlim_n C_n^p(M).
+\end{equation}
+Ora, com as notações de (\hyperref[III.1.1.2-fr]{1.1.2}), $C_n^p(M)$
+identifica-se com $K^{p+1}(\mathbf f^n,M)$, e a aplicação $\varphi_{nm}$
+identifica-se com a aplicação $\varphi_{\mathbf f^{n-m}}$ definida em
+(\hyperref[III.1.1.6-fr]{1.1.6}). Tem-se, portanto, para todo $p\geq0$, um
+isomorfismo canônico funtorial em $\mathcal F$
+\begin{equation}
+\label{III.1.2.2.3-fr}
+\tag{1.2.2.3}
+C^p(\mathfrak U,\mathcal F)\xrightarrow{\sim}C^{p+1}((\mathbf f),M).
+\end{equation}
+Além disso, a fórmula (\hyperref[III.1.1.2.3-fr]{1.1.2.3}) e a definição da
+cohomologia de uma cobertura (G, II, 5.1) mostram que os isomorfismos
+(\hyperref[III.1.2.2.3-fr]{1.2.2.3}) são compatíveis com os operadores
+cobordo.
+\end{env}
+
+\begin{proposition}[1.2.3]
+\label{III.1.2.3-fr}
+Se $X$ é um pré-esquema cujo espaço subjacente é noetheriano, ou um
+esquema cujo espaço subjacente é quase-compacto, existe um isomorfismo
+canônico funtorial em $\mathcal F$
+\begin{equation}
+\label{III.1.2.3.1-fr}
+\tag{1.2.3.1}
+H^p(\mathfrak U,\mathcal F)\xrightarrow{\sim}H^{p+1}((\mathbf f),M)
+\qquad\text{para todo }p\geq1.
+\end{equation}
+Tem-se, além disso, uma sequência exata funtorial em $\mathcal F$
+\begin{equation}
+\label{III.1.2.3.2-fr}
+\tag{1.2.3.2}
+0\longrightarrow H^0((\mathbf f),M)\longrightarrow M
+\longrightarrow H^0(\mathfrak U,\mathcal F)
+\longrightarrow H^1((\mathbf f),M)\longrightarrow0.
+\end{equation}
+\end{proposition}
+
+\oldpage[III]{87}
+\begin{proof}
+As relações (\hyperref[III.1.2.3.1-fr]{1.2.3.1}) são, com efeito, consequências
+imediatas do que se viu em (\hyperref[III.1.2.2-fr]{1.2.2}). Por outro
+lado, tem-se
+$C^0(\mathfrak U,\mathcal F)=C^1((\mathbf f),M)$~;
+$H^0(\mathfrak U,\mathcal F)$ identifica-se, por conseguinte, com o subgrupo dos
+$1$-cociclos de $C^1((\mathbf f),M)$~; como
+$M=C^0((\mathbf f),M)$, a sequência exata
+(\hyperref[III.1.2.3.2-fr]{1.2.3.2}) é precisamente a que resulta da
+definição dos grupos de cohomologia $H^0((\mathbf f),M)$ e
+$H^1((\mathbf f),M)$.
+\end{proof}
+
+\begin{corollary}[1.2.4]
+\label{III.1.2.4-fr}
+Suponhamos que os $X_{f_i}$ sejam quase-compactos e que existam
+$g_i\in\Gamma(U,\mathcal F)$ tais que
+$\sum_i g_i(f_i\vert U)=1\vert U$. Então, para todo
+$(\mathcal O_X\vert U)$-Módulo quase-coerente $\mathcal G$, tem-se
+$H^p(\mathfrak U,\mathcal G)=0$ para $p>0$~; se, além disso, $U=X$,
+o homomorfismo canônico \textup{(\hyperref[III.1.2.3.2-fr]{1.2.3.2})}
+$M\to H^0(\mathfrak U,\mathcal F)$ é bijetivo.
+\end{corollary}
+
+\begin{proof}
+Como, por hipótese, os $U_i=X_{f_i}$ são quase-compactos, ocorre o mesmo
+com $U$, e pode-se, portanto, limitar ao caso em que $U=X$~; a hipótese implica então
+$H^p((\mathbf f),M)=0$ para todo $p\geq0$
+(\hyperref[III.1.1.9-fr]{1.1.9}). O corolário resulta então imediatamente de
+(\hyperref[III.1.2.3.1-fr]{1.2.3.1}) e
+(\hyperref[III.1.2.3.2-fr]{1.2.3.2}).
+\end{proof}
+
+Observe-se que, como
+$H^0(\mathfrak U,\mathcal F)=H^0(U,\mathcal F)$ (G, II, 5.2.2), demonstrou-se assim
+novamente (\textbf{I}, \EGALink{I.1.3.7}{1.3.7}) como caso particular.
+
+\begin{remark}[1.2.5]
+\label{III.1.2.5-fr}
+Suponhamos que $X$ seja um \emph{esquema afim}~; então os
+$U_i=X_{f_i}=D(f_i)$ são abertos afins, assim como os
+$U_{i_0i_1\ldots i_p}$ (mas $U$ não é necessariamente afim). Nesse
+caso, os funtores $\Gamma(X,\mathcal F)$ e
+$\Gamma(U_{i_0i_1\ldots i_p},\mathcal F)$ são exatos em $\mathcal F$
+(\textbf{I}, \EGALink{I.1.3.11}{1.3.11}). Se se tem uma sequência exata
+$0\to\mathcal F'\to\mathcal F\to\mathcal F''\to0$ de
+$\mathcal O_X$-Módulos quase-coerentes, a sequência dos complexos
+\[
+0\longrightarrow C^\bullet(\mathfrak U,\mathcal F')
+\longrightarrow C^\bullet(\mathfrak U,\mathcal F)
+\longrightarrow C^\bullet(\mathfrak U,\mathcal F'')
+\longrightarrow0
+\]
+é exata, e dá, portanto, uma sequência exata de cohomologia
+\[
+\ldots\longrightarrow H^p(\mathfrak U,\mathcal F')
+\longrightarrow H^p(\mathfrak U,\mathcal F)
+\longrightarrow H^p(\mathfrak U,\mathcal F'')
+\xrightarrow{\partial}H^{p+1}(\mathfrak U,\mathcal F')
+\longrightarrow\ldots
+\]
+Por outro lado, se se põe $M'=\Gamma(X,\mathcal F')$,
+$M''=\Gamma(X,\mathcal F'')$, a sequência
+$0\to M'\to M\to M''\to0$ é exata~; como
+$C^\bullet((\mathbf f),M)$ é um funtor exato em $M$, tem-se também a sequência
+exata de cohomologia
+\[
+\ldots\longrightarrow H^p((\mathbf f),M')
+\longrightarrow H^p((\mathbf f),M)
+\longrightarrow H^p((\mathbf f),M'')
+\xrightarrow{\partial}H^{p+1}((\mathbf f),M')
+\longrightarrow\ldots
+\]
+Dito isso, como o diagrama
+\[
+\xymatrix{
+0\ar[r]&C^\bullet(\mathfrak U,\mathcal F')\ar[r]\ar[d]
+&C^\bullet(\mathfrak U,\mathcal F)\ar[r]\ar[d]
+&C^\bullet(\mathfrak U,\mathcal F'')\ar[r]\ar[d]&0\\
+0\ar[r]&C^\bullet((\mathbf f),M')\ar[r]
+&C^\bullet((\mathbf f),M)\ar[r]
+&C^\bullet((\mathbf f),M'')\ar[r]&0
+}
+\]
+\oldpage[III]{88}
+é comutativo, conclui-se daí que os diagramas
+\begin{equation}
+\label{III.1.2.5.1-fr}
+\tag{1.2.5.1}
+\xymatrix{
+H^p(\mathfrak U,\mathcal F'')\ar[r]^{\partial}\ar[d]
+&H^{p+1}(\mathfrak U,\mathcal F')\ar[d]\\
+H^{p+1}((\mathbf f),M'')\ar[r]_{\partial}
+&H^{p+2}((\mathbf f),M')
+}
+\end{equation}
+são comutativos para todo $p$ (G, I, 2.1.1).
+\end{remark}
+
+\subsection{Cohomologia de um esquema afim}
+\label{subsection:III.1.3-fr}
+
+\begin{theorem}[1.3.1]
+\label{III.1.3.1-fr}
+Seja $X$ um esquema afim. Para todo $\mathcal O_X$-Módulo quase-coerente
+$\mathcal F$, tem-se $H^p(X,\mathcal F)=0$ para todo $p>0$.
+\end{theorem}
+
+\begin{proof}
+Seja $\mathfrak U$ uma cobertura finita de $X$ por abertos afins
+$X_{f_i}=D(f_i)$ ($1\leq i\leq r$)~; sabe-se que então o ideal gerado em
+$A=\Gamma(X,\mathcal O_X)$ pelos $f_i$ é igual a $A$. Conclui-se, portanto, de
+(\hyperref[III.1.2.4-fr]{1.2.4}) que se tem
+$H^p(\mathfrak U,\mathcal F)=0$ para $p>0$. Como há coberturas
+finitas de $X$ por abertos afins arbitrariamente finas (\textbf{I}, \EGALink{I.1.1.10}{1.1.10}),
+a definição da cohomologia de Čech (G, II, 5.8) mostra que se tem também
+$\check H^p(X,\mathcal F)=0$ para $p>0$. Mas isso se aplica também a todo
+pré-esquema $X_f$ para $f\in A$ (\textbf{I}, \EGALink{I.1.3.6}{1.3.6}), logo
+$\check H^p(X_f,\mathcal F)=0$ para $p>0$. Como se tem
+$X_f\cap X_g=X_{fg}$, deduz-se daí que se tem também
+$H^p(X,\mathcal F)=0$ para todo $p>0$, em virtude de (G, II, 5.9.2).
+\end{proof}
+
+\begin{corollary}[1.3.2]
+\label{III.1.3.2-fr}
+Sejam $Y$ um pré-esquema, $f:X\to Y$ um morfismo afim \textup{(\textbf{II}, \EGALink{II.1.6.1}{1.6.1})}. Para
+todo $\mathcal O_X$-Módulo quase-coerente $\mathcal F$, tem-se
+$R^qf_*(\mathcal F)=0$ para $q>0$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, por definição, $R^qf_*(\mathcal F)$ é o $\mathcal O_Y$-Módulo
+associado ao pré-feixe $U\leadsto H^q(f^{-1}(U),\mathcal F)$, percorrendo $U$
+os abertos de $Y$. Mas os abertos afins formam uma base de $Y$, e, para
+um tal aberto $U$, $f^{-1}(U)$ é afim (\textbf{II}, \EGALink{II.1.3.2}{1.3.2}), logo
+$H^q(f^{-1}(U),\mathcal F)=0$ por
+(\hyperref[III.1.3.1-fr]{1.3.1}), o que demonstra o corolário.
+\end{proof}
+
+\begin{corollary}[1.3.3]
+\label{III.1.3.3-fr}
+Sejam $Y$ um pré-esquema, $f:X\to Y$ um morfismo afim. Para todo
+$\mathcal O_X$-Módulo quase-coerente $\mathcal F$, o homomorfismo canônico
+$H^p(Y,f_*(\mathcal F))\to H^p(X,\mathcal F)$ \textup{(\textbf{0}, \EGALink{0.12.1.3.1}{12.1.3.1})} é bijetivo
+para todo $p$.
+\end{corollary}
+
+\begin{proof}
+Com efeito, basta (em virtude de (\textbf{0}, \EGALink{0.12.1.7}{12.1.7})) mostrar que os
+homomorfismos de borda
+$''E_2^{p0}=H^p(Y,f_*(\mathcal F))\to H^p(X,\mathcal F)$ da segunda sequência
+espectral do funtor composto $\Gamma f_*$ são bijetivos. Mas o termo
+$E_2$ dessa sequência é dado por
+$''E_2^{pq}=H^p(Y,R^qf_*(\mathcal F))$ (G, II, 4.17.1), logo resulta de
+(\hyperref[III.1.3.2-fr]{1.3.2}) que $''E_2^{pq}=0$ para $q>0$, e a sequência
+espectral degenera~; donde nossa afirmação (\textbf{0}, \EGALink{0.11.1.6}{11.1.6}).
+\end{proof}
+
+\begin{corollary}[1.3.4]
+\label{III.1.3.4-fr}
+Sejam $f:X\to Y$ um morfismo afim, $g:Y\to Z$ um morfismo.
+\oldpage[III]{89}
+Para todo $\mathcal O_X$-Módulo quase-coerente $\mathcal F$,
+o homomorfismo canônico
+$R^pg_*(f_*(\mathcal F))\to R^p(g\circ f)_*(\mathcal F)$ \textup{(\textbf{0}, \EGALink{0.12.2.5.1}{12.2.5.1})}
+é bijetivo para todo $p$.
+\end{corollary}
+
+\begin{proof}
+Basta observar que, segundo
+(\hyperref[III.1.3.3-fr]{1.3.3}), para todo aberto afim $W$ de $Z$,
+o homomorfismo canônico
+$H^p(g^{-1}(W),f_*(\mathcal F))\to
+H^p(f^{-1}(g^{-1}(W)),\mathcal F)$ é bijetivo~; isso prova que
+o homomorfismo de pré-feixes que define o homomorfismo canônico
+$R^pg_*(f_*(\mathcal F))\to R^p(g\circ f)_*(\mathcal F)$ é bijetivo
+(\textbf{0}, \EGALink{0.12.2.5}{12.2.5}).
+\end{proof}
+
+\subsection{Aplicação à cohomologia dos pré-esquemas quaisquer}
+\label{subsection:III.1.4-fr}
+
+\begin{proposition}[1.4.1]
+\label{III.1.4.1-fr}
+Sejam $X$ um esquema, $\mathfrak U=(U_\alpha)$ uma cobertura de $X$ por
+abertos afins. Para todo $\mathcal O_X$-Módulo quase-coerente
+$\mathcal F$, os módulos de cohomologia $H^\bullet(X,\mathcal F)$ e
+$H^\bullet(\mathfrak U,\mathcal F)$ (sobre $\Gamma(X,\mathcal O_X)$) são
+canonicamente isomorfos.
+\end{proposition}
+
+\begin{proof}
+Com efeito, como $X$ é um esquema, toda interseção finita $V$ de abertos da
+cobertura $\mathfrak U$ é afim (\textbf{I}, \EGALink{I.5.5.6}{5.5.6}), logo
+$H^q(V,\mathcal F)=0$ para $q\geq1$ em virtude de
+(\hyperref[III.1.3.1-fr]{1.3.1}). A proposição resulta então do teorema de
+Leray (G, II, 5.4.1).
+\end{proof}
+
+\begin{remark}[1.4.2]
+\label{III.1.4.2-fr}
+Note-se que a conclusão de (\hyperref[III.1.4.1-fr]{1.4.1}) continua
+válida quando as interseções finitas dos conjuntos $U_\alpha$ são
+afins, mesmo quando não se supõe necessariamente que $X$ seja um
+esquema.
+\end{remark}
+
+\begin{corollary}[1.4.3]
+\label{III.1.4.3-fr}
+Sejam. $X$ um esquema cujo espaço subjacente é quase-compacto,
+$A=\Gamma(X,\mathcal O_X)$, $\mathbf f=(f_i)_{1\leq i\leq r}$ uma sequência
+finita de elementos de $A$ tais que os $X_{f_i}$ (notações de
+\textup{(\hyperref[III.1.2.1-fr]{1.2.1})}) sejam afins. Então (com as notações
+de \textup{(\hyperref[III.1.2.1-fr]{1.2.1})}), para todo $\mathcal O_X$-Módulo
+quase-coerente $\mathcal F$, tem-se um isomorfismo canônico funtorial em
+$\mathcal F$
+\begin{equation}
+\label{III.1.4.3.1-fr}
+\tag{1.4.3.1}
+H^q(U,\mathcal F)\xrightarrow{\sim}H^{q+1}((\mathbf f),M)
+\qquad\text{para }q\geq1
+\end{equation}
+e uma sequência exata funtorial em $\mathcal F$
+\begin{equation}
+\label{III.1.4.3.2-fr}
+\tag{1.4.3.2}
+0\longrightarrow H^0((\mathbf f),M)\longrightarrow M
+\longrightarrow H^0(U,\mathcal F)
+\longrightarrow H^1((\mathbf f),M)\longrightarrow0.
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Isso resulta, com efeito, imediatamente de
+(\hyperref[III.1.4.1-fr]{1.4.1}) e
+(\hyperref[III.1.2.3-fr]{1.2.3}).
+\end{proof}
+
+\begin{env}[1.4.4]
+\label{III.1.4.4-fr}
+Se $X$ é um \emph{esquema afim}, resulta de
+(\hyperref[III.1.2.5-fr]{1.2.5}) e
+(\hyperref[III.1.4.1-fr]{1.4.1}) que, para todo $q\geq0$, os diagramas
+\begin{equation}
+\label{III.1.4.4.1-fr}
+\tag{1.4.4.1}
+\xymatrix{
+H^q(U,\mathcal F'')\ar[r]^{\partial}\ar[d]
+&H^{q+1}(U,\mathcal F')\ar[d]\\
+H^{q+1}((\mathbf f),M'')\ar[r]_{\partial}
+&H^{q+2}((\mathbf f),M')
+}
+\end{equation}
+correspondentes a uma sequência exata
+$0\to\mathcal F'\to\mathcal F\to\mathcal F''\to0$ de
+$\mathcal O_X$-Módulos quase-coerentes (com as notações de
+(\hyperref[III.1.2.5-fr]{1.2.5})) são comutativos.
+\end{env}
+
+\oldpage[III]{90}
+\begin{proposition}[1.4.5]
+\label{III.1.4.5-fr}
+Sejam $X$ um esquema quase-compacto, $\mathcal L$ um $\mathcal O_X$-Módulo
+invertível, e consideremos o anel graduado
+$A_*=\Gamma_*(\mathcal L)$ \textup{(\textbf{0}\textsubscript{I}, \EGALink{0.5.4.6}{5.4.6})}~; então
+$H^\bullet(\mathcal F,\mathcal L)
+=\bigoplus_{n\in\mathbb Z}H^\bullet(X,\mathcal F\otimes\mathcal L^{\otimes n})$
+é um $A_*$-módulo graduado, e, para todo $f\in A_n$, tem-se um
+isomorfismo canônico
+\begin{equation}
+\label{III.1.4.5.1-fr}
+\tag{1.4.5.1}
+H^\bullet(X_f,\mathcal F)
+\xrightarrow{\sim}(H^\bullet(\mathcal F,\mathcal L))_{(f)}
+\end{equation}
+de $(A_*)_{(f)}$-módulos.
+\end{proposition}
+
+\begin{proof}
+Como $X$ é um esquema quase-compacto, pode-se calcular a cohomologia de
+todos os $\mathcal O_X$-Módulos
+$\mathcal F\otimes\mathcal L^{\otimes n}$ por meio de uma mesma cobertura
+finita $\mathfrak U=(U_i)$ por abertos afins tais que a restrição
+$\mathcal L\vert U_i$ seja isomorfa a $\mathcal O_X\vert U_i$ para cada
+$i$ (\hyperref[III.1.4.1-fr]{1.4.1}). É então imediato que os
+$U_i\cap X_f$ são abertos afins (\textbf{I}, \EGALink{I.1.3.6}{1.3.6}), e pode-se, portanto, também
+calcular a cohomologia
+$H^\bullet(X_f,\mathcal F\otimes\mathcal L^{\otimes n})$ por meio da
+cobertura $\mathfrak U\vert X_f=(U_i\cap X_f)$
+(\hyperref[III.1.4.1-fr]{1.4.1}). É imediato que, para todo $f\in A_n$,
+a multiplicação por $f$ define um homomorfismo
+$C^\bullet(\mathfrak U,\mathcal F\otimes\mathcal L^{\otimes m})
+\longrightarrow
+C^\bullet(\mathfrak U,\mathcal F\otimes\mathcal L^{\otimes(m+n)})$,
+donde um homomorfismo
+$H^\bullet(\mathfrak U,\mathcal F\otimes\mathcal L^{\otimes m})
+\longrightarrow
+H^\bullet(\mathfrak U,\mathcal F\otimes\mathcal L^{\otimes(m+n)})$,
+o que estabelece a primeira afirmação. Por outro lado, para $f\in A_n$ dado,
+resulta de (\textbf{I}, \EGALink{I.9.3.2}{9.3.2}) que se tem um isomorfismo de complexos de
+$(A_*)_{(f)}$-módulos
+\[
+C^\bullet(\mathfrak U\vert X_f,\mathcal F)
+\xrightarrow{\sim}
+\left(C^\bullet\left(\mathfrak U,
+\bigoplus_{n\in\mathbb Z}\mathcal F\otimes\mathcal L^{\otimes n}
+\right)\right)_{(f)}
+\]
+levando em conta (\textbf{I}, \EGALink{I.1.3.9}{1.3.9}, (ii)). Passando à cohomologia desses dois
+complexos, deduz-se o isomorfismo
+(\hyperref[III.1.4.5.1-fr]{1.4.5.1}), recordando que o funtor
+$M\leadsto M_{(f)}$ é exato na categoria dos $A_*$-módulos
+graduados.
+\end{proof}
+
+\begin{corollary}[1.4.6]
+\label{III.1.4.6-fr}
+Supõem-se satisfeitas as hipóteses de
+\textup{(\hyperref[III.1.4.5-fr]{1.4.5})} e supõe-se, além disso, que
+$\mathcal L=\mathcal O_X$. Se se põe $A=\Gamma(X,\mathcal O_X)$, então,
+para todo $f\in A$, tem-se um isomorfismo canônico
+$H^\bullet(X_f,\mathcal F)
+\xrightarrow{\sim}(H^\bullet(X,\mathcal F))_f$
+de $A_f$-módulos.
+\end{corollary}
+
+\begin{corollary}[1.4.7]
+\label{III.1.4.7-fr}
+Sejam $X$ um esquema quase-compacto, $f$ um elemento de
+$\Gamma(X,\mathcal O_X)$.
+\begin{enumerate}
+\item[\textup{(i)}] Suponhamos o aberto $X_f$ afim. Então, para todo
+$\mathcal O_X$-Módulo quase-coerente $\mathcal F$, todo $i>0$ e todo
+$\xi\in H^i(X,\mathcal F)$, existe um inteiro $n>0$ tal que $f^n\xi=0$.
+\item[\textup{(ii)}] Inversamente, suponhamos que $X_f$ seja quase-compacto e que, para
+todo feixe quase-coerente $\mathcal J$ de ideais de $\mathcal O_X$ e todo
+$\zeta\in H^1(X,\mathcal J)$, exista $n>0$ tal que $f^n\zeta=0$. Então
+$X_f$ é afim.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\begin{enumerate}
+\item[(i)] Se $X_f$ é afim, tem-se $H^i(X_f,\mathcal F)=0$ para todo
+$i>0$ (\hyperref[III.1.3.1-fr]{1.3.1}), logo a afirmação resulta diretamente
+de (\hyperref[III.1.4.6-fr]{1.4.6}).
+\item[(ii)] Em virtude do critério de Serre (\textbf{II}, \EGALink{II.5.2.1}{5.2.1}), basta provar
+que, para todo Ideal quase-coerente $\mathcal K$ de
+$\mathcal O_X\vert X_f$, se tem $H^1(X_f,\mathcal K)=0$. Como $X_f$ é um
+aberto quase-compacto num esquema quase-compacto $X$, existe um Ideal
+quase-coerente $\mathcal J$ de $\mathcal O_X$ tal que
+$\mathcal K=\mathcal J\vert X_f$ (\textbf{I}, \EGALink{I.9.4.2}{9.4.2}). Em virtude de
+(\hyperref[III.1.4.6-fr]{1.4.6}), tem-se
+$H^1(X_f,\mathcal K)=(H^1(X,\mathcal J))_f$, e a hipótese implica que o
+segundo membro é nulo, donde a conclusão.
+\end{enumerate}
+\end{proof}
+
+\begin{remark}[1.4.8]
+\label{III.1.4.8-fr}
+Note-se que (\hyperref[III.1.4.7-fr]{1.4.7}, (i)) fornece novamente uma
+demonstração mais simples da relação (\textbf{II}, \EGALink{II.4.5.13.2}{4.5.13.2}).
+\end{remark}
+
+\oldpage[III]{91}
+\begin{lemma}[1.4.9]
+\label{III.1.4.9-fr}
+Sejam $X$ um esquema quase-compacto,
+$\mathfrak U=(U_i)_{1\leq i\leq n}$ uma cobertura finita de $X$ por
+abertos afins, $\mathcal F$ um $\mathcal O_X$-Módulo quase-coerente. O
+complexo de feixes $\mathcal C^\bullet(\mathfrak U,\mathcal F)$ definido
+pela cobertura $\mathfrak U$ \textup{(G, II, 5.2)} é então um
+$\mathcal O_X$-Módulo quase-coerente.
+\end{lemma}
+
+\begin{proof}
+Resulta das definições (G, II, 5.2) que
+$\mathcal C^p(\mathfrak U,\mathcal F)$ é soma direta dos feixes
+imagens diretas dos $\mathcal F\vert U_{i_0\ldots i_p}$ pela injeção
+canônica $U_{i_0\ldots i_p}\to X$. Ora, a hipótese de que $X$ é um esquema
+implica que essas injeções são morfismos afins (\textbf{I}, \EGALink{I.5.5.6}{5.5.6}), logo os
+$\mathcal C^p(\mathfrak U,\mathcal F)$ são quase-coerentes (\textbf{II}, \EGALink{II.1.2.6}{1.2.6}).
+\end{proof}
+
+\begin{proposition}[1.4.10]
+\label{III.1.4.10-fr}
+Seja $u:X\to Y$ um morfismo separado e quase-compacto. Para todo
+$\mathcal O_X$-Módulo quase-coerente $\mathcal F$, os
+$R^qu_*(\mathcal F)$ são $\mathcal O_Y$-Módulos quase-coerentes.
+\end{proposition}
+
+\begin{proof}
+Sendo a questão local sobre $Y$, pode-se supor $Y$ afim. Então $X$ é
+união finita de abertos afins $U_i$ ($1\leq i\leq n$)~; seja
+$\mathfrak U$ a cobertura $(U_i)$. Além disso, como $Y$ é um esquema,
+resulta de (\textbf{I}, \EGALink{I.5.5.10}{5.5.10}) que, para todo aberto afim $V\subset Y$,
+a injeção canônica $u^{-1}(V)\to X$ é um morfismo afim~; conclui-se daí
+((\hyperref[III.1.4.1-fr]{1.4.1}) e (G, II, 5.2)) que se tem um
+isomorfismo canônico
+\begin{equation}
+\label{III.1.4.10.1-fr}
+\tag{1.4.10.1}
+H^\bullet(u^{-1}(V),\mathcal F)
+\xrightarrow{\sim}H^\bullet(\Gamma(V,\mathcal K^\bullet))
+\end{equation}
+onde se pôs
+$\mathcal K^\bullet=u_*(\mathcal C^\bullet(\mathfrak U,\mathcal F))$. Em
+virtude de (\hyperref[III.1.4.9-fr]{1.4.9}) e (\textbf{I}, \EGALink{I.9.2.2}{9.2.2}),
+$\mathcal K^\bullet$ é um $\mathcal O_Y$-Módulo quase-coerente~; por
+outro lado, constitui um \emph{complexo de feixes}, pois assim ocorre
+com $\mathcal C^\bullet(\mathfrak U,\mathcal F)$. Resulta então da
+definição da cohomologia
+$\mathcal H^\bullet(\mathcal K^\bullet)$ (G, II, 4.1) que esta última é
+formada de $\mathcal O_Y$-Módulos quase-coerentes (\textbf{I}, \EGALink{I.4.1.1}{4.1.1}). Como (para $V$
+afim em $Y$) o funtor $\Gamma(V,\mathcal G)$ é exato em
+$\mathcal G$ na categoria dos $\mathcal O_Y$-Módulos quase-coerentes,
+tem-se (G, II, 4.1)
+\begin{equation}
+\label{III.1.4.10.2-fr}
+\tag{1.4.10.2}
+H^\bullet(\Gamma(V,\mathcal K^\bullet))
+=\Gamma(V,\mathcal H^\bullet(\mathcal K^\bullet)).
+\end{equation}
+
+Observemos, por fim, que resulta da definição do homomorfismo canônico
+\[
+H^\bullet(\mathfrak U,\mathcal F)\longrightarrow H^\bullet(X,\mathcal F)
+\]
+dada em (G, II, 5.2) que, se $V'\subset V$ é um segundo aberto afim
+de $Y$, o diagrama
+\[
+\xymatrix{
+H^\bullet(u^{-1}(V),\mathcal F)\ar[r]^{\sim}\ar[d]
+&H^\bullet(\Gamma(V,\mathcal K^\bullet))\ar[d]\\
+H^\bullet(u^{-1}(V'),\mathcal F)\ar[r]^{\sim}
+&H^\bullet(\Gamma(V',\mathcal K^\bullet))
+}
+\]
+é comutativo. Conclui-se, portanto, do que precede que os isomorfismos
+(\hyperref[III.1.4.10.1-fr]{1.4.10.1}) definem um isomorfismo de
+$\mathcal O_Y$-Módulos
+\begin{equation}
+\label{III.1.4.10.3-fr}
+\tag{1.4.10.3}
+R^\bullet u_*(\mathcal F)
+\xrightarrow{\sim}\mathcal H^\bullet(\mathcal K^\bullet)
+\end{equation}
+\oldpage[III]{92}
+e, por conseguinte, $R^\bullet u_*(\mathcal F)$ é quase-coerente.
+Resulta, além disso, de (\hyperref[III.1.4.10.3-fr]{1.4.10.3}),
+(\hyperref[III.1.4.10.2-fr]{1.4.10.2}) e
+(\hyperref[III.1.4.10.1-fr]{1.4.10.1}) que~:
+\end{proof}
+
+\begin{corollary}[1.4.11]
+\label{III.1.4.11-fr}
+Sob as hipóteses de \textup{(\hyperref[III.1.4.10-fr]{1.4.10})}, para todo aberto
+afim $V$ de $Y$, o homomorfismo canônico
+\begin{equation}
+\label{III.1.4.11.1-fr}
+\tag{1.4.11.1}
+H^q(u^{-1}(V),\mathcal F)\longrightarrow
+\Gamma(V,R^qu_*(\mathcal F))
+\end{equation}
+é um isomorfismo para todo $q\geq0$.
+\end{corollary}
+
+\begin{corollary}[1.4.12]
+\label{III.1.4.12-fr}
+Suponhamos satisfeitas as hipóteses de
+\textup{(\hyperref[III.1.4.10-fr]{1.4.10})} e suponhamos, além disso, que $Y$ seja
+quase-compacto. Então existe um inteiro $r>0$ tal que, para todo
+$\mathcal O_X$-Módulo quase-coerente $\mathcal F$ e todo inteiro $q>r$, se
+tenha $R^qu_*(\mathcal F)=0$. Se $Y$ é afim, pode-se tomar como $r$ um
+inteiro tal que exista uma cobertura de $X$ formada de $r$ abertos afins.
+\end{corollary}
+
+\begin{proof}
+Como se pode cobrir $Y$ por um número finito de abertos afins, fica-se
+reduzido a demonstrar a segunda afirmação, em virtude de
+(\hyperref[III.1.4.11-fr]{1.4.11}). Ora, se $\mathfrak U$ é uma
+cobertura de $X$ por $r$ abertos afins, tem-se
+$H^q(\mathfrak U,\mathcal F)=0$ para $q>r$, pois as cocadeias de
+$C^q(\mathfrak U,\mathcal F)$ são alternadas~; a conclusão resulta, portanto, de
+(\hyperref[III.1.4.1-fr]{1.4.1}).
+\end{proof}
+
+\begin{corollary}[1.4.13]
+\label{III.1.4.13-fr}
+Suponhamos satisfeitas as hipóteses de
+\textup{(\hyperref[III.1.4.10-fr]{1.4.10})} e suponhamos, além disso, que
+$Y=\operatorname{Spec}(A)$ seja afim. Então, para todo
+$\mathcal O_X$-Módulo quase-coerente $\mathcal F$ e todo $f\in A$, tem-se
+\[
+\Gamma(Y_f,R^qu_*(\mathcal F))
+=(\Gamma(Y,R^qu_*(\mathcal F)))_f
+\]
+a menos de um isomorfismo canônico.
+\end{corollary}
+
+\begin{proof}
+Com efeito, isso resulta de que $R^qu_*(\mathcal F)$ é um
+$\mathcal O_Y$-Módulo quase-coerente (\textbf{I}, \EGALink{I.1.3.7}{1.3.7}).
+\end{proof}
+
+\begin{proposition}[1.4.14]
+\label{III.1.4.14-fr}
+Sejam $f:X\to Y$ um morfismo separado quase-compacto, $g:Y\to Z$ um
+morfismo afim. Para todo $\mathcal O_X$-Módulo quase-coerente
+$\mathcal F$, o homomorfismo canônico
+$R^p(g\circ f)_*(\mathcal F)\to g_*(R^pf_*(\mathcal F))$ \textup{(\textbf{0}, \EGALink{0.12.2.5.2}{12.2.5.2})} é
+bijetivo para todo $p$.
+\end{proposition}
+
+\begin{proof}
+Com efeito, para todo aberto afim $W$ de $Z$, $g^{-1}(W)$ é um aberto
+afim de $Y$. O homomorfismo de pré-feixes que define o homomorfismo
+canônico
+\[
+R^p(g\circ f)_*(\mathcal F)\longrightarrow g_*(R^pf_*(\mathcal F))
+\]
+(\textbf{0}, \EGALink{0.12.2.5}{12.2.5}) é, portanto, bijetivo em virtude de
+(\hyperref[III.1.4.11-fr]{1.4.11}).
+\end{proof}
+
+\begin{proposition}[1.4.15]
+\label{III.1.4.15-fr}
+Sejam $u:X\to Y$ um morfismo separado de tipo finito, $v:Y'\to Y$ um
+morfismo plano de pré-esquemas \textup{(\textbf{0}\textsubscript{I}, \EGALink{0.6.7.1}{6.7.1})}~; seja
+$u'=u_{(Y')}$, de modo que se tem o diagrama comutativo
+\begin{equation}
+\label{III.1.4.15.1-fr}
+\tag{1.4.15.1}
+\xymatrix{
+X\ar[d]_u & X'=X_{(Y')}\ar[l]_{v'}\ar[d]^{u'}\\
+Y & Y'\ar[l]^v
+}\quad.
+\end{equation}
+Então, para todo $\mathcal O_X$-Módulo quase-coerente $\mathcal F$,
+$R^qu_*'(\mathcal F')$, onde
+$\mathcal F'=v'^*(\mathcal F)=\mathcal F\otimes_{\mathcal O_Y}\mathcal O_{Y'}$,
+é canonicamente isomorfo a
+$R^qu_*(\mathcal F)\otimes_{\mathcal O_Y}\mathcal O_{Y'}
+=v^*(R^qu_*(\mathcal F))$ para todo $q\geq0$.
+\end{proposition}
+
+\oldpage[III]{93}
+\begin{proof}
+O homomorfismo canônico
+$\rho:\mathcal F\to v_*'(v'^*(\mathcal F))$ (\textbf{0}\textsubscript{I}, \EGALink{0.4.4.3.2}{4.4.3.2})
+define, por funtorialidade, um homomorfismo
+\begin{equation}
+\label{III.1.4.15.2-fr}
+\tag{1.4.15.2}
+R^qu_*(\mathcal F)\longrightarrow R^qu_*(v_*'(\mathcal F')).
+\end{equation}
+
+Por outro lado, tem-se, pondo $w=u\circ v'=v\circ u'$, os homomorfismos
+canônicos (\textbf{0}, \EGALink{0.12.2.5.1}{12.2.5.1} e \EGALink{0.12.2.5.2}{12.2.5.2})
+\begin{equation}
+\label{III.1.4.15.3-fr}
+\tag{1.4.15.3}
+R^qu_*(v_*'(\mathcal F'))\longrightarrow R^qw_*(\mathcal F')
+\longrightarrow v_*(R^qu_*'(\mathcal F')).
+\end{equation}
+
+Compondo (\hyperref[III.1.4.15.3-fr]{1.4.15.3}) e
+(\hyperref[III.1.4.15.2-fr]{1.4.15.2}), tem-se um homomorfismo
+\[
+\psi:R^qu_*(\mathcal F)\longrightarrow v_*(R^qu_*'(\mathcal F'))
+\]
+e, por fim, deduz-se daí o homomorfismo canônico (cuja definição não
+faz intervir \emph{nenhuma hipótese} sobre $v$)
+\begin{equation}
+\label{III.1.4.15.4-fr}
+\tag{1.4.15.4}
+\psi^\sharp:v^*(R^qu_*(\mathcal F))\longrightarrow R^qu_*'(\mathcal F')
+\end{equation}
+do qual se trata de provar que é um isomorfismo quando $v$ é
+\emph{plano}. É claro que a questão é local sobre $Y$ e $Y'$ e
+pode-se, portanto, supor que $Y=\operatorname{Spec}(A)$,
+$Y'=\operatorname{Spec}(B)$~; utilizaremos, além disso, o
+
+\begin{lemma}[1.4.15.5]
+\label{III.1.4.15.5-fr}
+Sejam $\varphi:A\to B$ um homomorfismo de anéis,
+$Y=\operatorname{Spec}(A)$, $X=\operatorname{Spec}(B)$,
+$f:X\to Y$ o morfismo correspondente a $\varphi$, $M$ um $B$-módulo. Para
+que o $\mathcal O_X$-Módulo $\widetilde M$ seja $f$-plano
+\textup{(\textbf{0}\textsubscript{I}, \EGALink{0.6.7.1}{6.7.1})}, é necessário e suficiente que $M$ seja um $A$-módulo
+plano. Em particular, para que o morfismo $f$ seja plano, é necessário e
+suficiente que $B$ seja um $A$-módulo plano.
+\end{lemma}
+
+Com efeito, isso resulta da definição (\textbf{0}\textsubscript{I}, \EGALink{0.6.7.1}{6.7.1}) e de
+(\textbf{0}\textsubscript{I}, \EGALink{0.6.3.3}{6.3.3}), levando em conta (\textbf{I}, \EGALink{I.1.3.4}{1.3.4}).
+
+Dito isso, resulta de
+(\hyperref[III.1.4.11.1-fr]{1.4.11.1}) e das definições dos
+homomorfismos (\hyperref[III.1.4.15.3-fr]{1.4.15.3})
+(cf. \textbf{0}, \EGALink{0.12.2.5}{12.2.5}) que $\psi$ corresponde então ao morfismo composto
+\[
+H^q(X,\mathcal F)\xrightarrow{\rho_q}
+H^q(X,v_*'(v'^*(\mathcal F)))\xrightarrow{\theta_q}
+H^q(X',v'^*(v_*'(v'^*(\mathcal F))))\xrightarrow{\sigma_q}
+H^q(X',v'^*(\mathcal F))
+\]
+onde $\rho_q$ e $\sigma_q$ são os homomorfismos que correspondem na
+cohomologia aos morfismos canônicos $\rho$ e
+$\sigma:v'^*(v_*'(\mathcal G'))\to\mathcal G'$, e $\theta_q$ é o
+$\varphi$-morfismo (\textbf{0}, \EGALink{0.12.1.3.1}{12.1.3.1}) relativo ao $\mathcal O_X$-Módulo
+$v_*'(v'^*(\mathcal F))$. Mas, por funtorialidade de $\theta_q$, tem-se o
+diagrama comutativo
+\[
+\xymatrix{
+H^q(X,\mathcal F)\ar[rr]^{\rho_q}\ar[dd]_{\theta_q}
+&&H^q(X,v_*'(v'^*(\mathcal F)))\ar[dd]^{\theta_q}\\\\
+H^q(X',v'^*(\mathcal F))\ar[rr]_{v'^*(\rho_q)}
+&&H^q(X',v'^*(v_*'(v'^*(\mathcal F))))
+}
+\]
+\oldpage[III]{94}
+e, como, por definição (\textbf{0}\textsubscript{I}, \EGALink{0.4.4.3}{4.4.3}), $v'^*(\rho)$ é
+o inverso de $\sigma$, vê-se que o morfismo composto considerado acima
+é finalmente precisamente $\theta_q$~; $\psi^\sharp$ é, por conseguinte, o
+$B$-homomorfismo associado
+$H^q(X,\mathcal F)\otimes_A B\to H^q(X',\mathcal F')$.
+Como $u$ é de tipo finito, $X$ é união finita de abertos afins $U_i$
+($1\leq i\leq r$)~; seja $\mathfrak U$ a cobertura $(U_i)$. Aliás,
+$v$ é um morfismo afim, logo ocorre o mesmo com $v'$ (\textbf{II}, \EGALink{II.1.6.2}{1.6.2},
+(iii)), e os $U_i'=v'^{-1}(U_i)$ formam, por conseguinte, uma cobertura aberta
+afim $\mathfrak U'$ de $X'$. Sabe-se então (\textbf{0}, \EGALink{0.12.1.4.2}{12.1.4.2}) que o diagrama
+\[
+\xymatrix{
+H^q(\mathfrak U,\mathcal F)\ar[r]^{\theta_q}\ar[d]
+&H^q(\mathfrak U',\mathcal F')\ar[d]\\
+H^q(X,\mathcal F)\ar[r]_{\theta_q}&H^q(X',\mathcal F')
+}
+\]
+é comutativo, e as setas verticais são isomorfismos, pois
+$X$ e $X'$ são esquemas (\hyperref[III.1.4.1-fr]{1.4.1}). Basta, por
+conseguinte, provar que o $\varphi$-morfismo canônico
+$\theta_q:H^q(\mathfrak U,\mathcal F)\to H^q(\mathfrak U',\mathcal F')$
+é tal que o $B$-homomorfismo associado~:
+\[
+H^q(\mathfrak U,\mathcal F)\otimes_A B
+\longrightarrow H^q(\mathfrak U',\mathcal F')
+\]
+seja um isomorfismo. Para toda sequência
+$\mathbf s=(i_k)_{0\leq k\leq p}$ de $p+1$ índices de $[1,r]$, ponhamos
+$U_{\mathbf s}=\bigcap\limits_{k=0}^pU_{i_k}$,\quad
+$U_{\mathbf s}'=\bigcap\limits_{k=0}^{\boldsymbol{p}}U_{i_k}'=v'^{-1}(U_{\mathbf s})$,\quad
+$M_{\mathbf s}=\Gamma(U_{\mathbf s},\mathcal F)$,\quad
+$M_{\mathbf s}'=\Gamma(U_{\mathbf s}',\mathcal F')$.
+A aplicação canônica
+$M_{\mathbf s}\otimes_A B\to M_{\mathbf s}'$ é um isomorfismo
+(\textbf{I}, \EGALink{I.1.6.5}{1.6.5}), logo a aplicação canônica
+$C^p(\mathfrak U,\mathcal F)\otimes_A B\to
+C^p(\mathfrak U',\mathcal F')$ é um isomorfismo, pelo qual
+$d\otimes1$ se identifica com o operador cobordo
+$C^p(\mathfrak U',\mathcal F')\to C^{p+1}(\mathfrak U',\mathcal F')$.
+Como $B$ é um $A$-módulo \emph{plano}, resulta imediatamente da definição
+dos módulos de cohomologia que a aplicação canônica
+$H^q(\mathfrak U,\mathcal F)\otimes_A B\to
+H^q(\mathfrak U',\mathcal F')$ é um isomorfismo
+(\textbf{0}\textsubscript{I}, \EGALink{0.6.1.1}{6.1.1}). Esse resultado será generalizado mais tarde (\S~6).
+\end{proof}
+
+\begin{corollary}[1.4.16]
+\label{III.1.4.16-fr}
+Sejam $A$ um anel, $X$ um $A$-esquema de tipo finito, $B$ uma $A$-álgebra
+fielmente plana sobre $A$. Para que $X$ seja afim, é necessário e suficiente que
+$X\otimes_A B$ o seja.
+\end{corollary}
+
+\begin{proof}
+A condição é evidentemente necessária (\textbf{I}, \EGALink{I.3.2.2}{3.2.2})~; mostremos que é
+suficiente. Como $X$ é separado sobre $A$ e o morfismo
+$\operatorname{Spec}(B)\to\operatorname{Spec}(A)$ é plano, resulta de
+(\EGALink{III.1.4.1}{1.4.1}) que se tem
+\begin{equation}
+\label{III.1.4.16.1-fr}
+\tag{1.4.16.1}
+H^i(X\otimes_A B,\mathcal F\otimes_A B)
+=H^i(X,\mathcal F)\otimes_A B
+\end{equation}
+para todo $i\geq0$ e todo $\mathcal O_X$-Módulo quase-coerente $\mathcal F$.
+Se $X\otimes_A B$ é afim, o primeiro membro de
+(\hyperref[III.1.4.16.1-fr]{1.4.16.1}) é nulo para $i=1$, logo ocorre o
+mesmo com $H^1(X,\mathcal F)$, pois $B$ é um $A$-módulo fielmente plano.
+Como $X$ é um esquema quase-compacto, conclui-se pelo critério de Serre
+(\textbf{II}, \EGALink{II.5.2.1}{5.2.1}).
+\end{proof}
+
+\begin{proposition}[1.4.17]
+\label{III.1.4.17-fr}
+Sejam $X$ um pré-esquema,
+$0\to\mathcal F\xrightarrow{u}\mathcal G\xrightarrow{v}\mathcal H\to0$
+uma sequência exata de $\mathcal O_X$-Módulos. Se $\mathcal F$ e $\mathcal H$
+são quase-coerentes, ocorre o mesmo com $\mathcal G$.
+\end{proposition}
+
+\oldpage[III]{95}
+\begin{proof}
+Sendo a questão local sobre $X$, pode-se supor
+$X=\operatorname{Spec}(A)$ afim e basta então provar que
+$\mathcal G$ verifica as condições \textit{d}\,1) e \textit{d}\,2) de (\textbf{I}, \EGALink{I.1.4.1}{1.4.1}) (com
+$V=X$). A verificação de \textit{d}\,2) é imediata, pois, se
+$t\in\Gamma(X,\mathcal G)$ tem restrição nula a $D(f)$, ocorre o
+mesmo com sua imagem $v(t)\in\Gamma(X,\mathcal H)$~; há, portanto, $m>0$ tal que
+$f^mv(t)=v(f^mt)=0$ (\textbf{I}, \EGALink{I.1.4.1}{1.4.1}), e, como $\Gamma$ é exato à esquerda,
+$f^mt=u(s)$, onde $s\in\Gamma(X,\mathcal F)$~; como $u$ é injetivo, a
+restrição de $s$ a $D(f)$ é nula, donde (\textbf{I}, \EGALink{I.1.4.1}{1.4.1}) a existência de um
+inteiro $n>0$ tal que $f^ns=0$~; deduz-se daí finalmente
+$f^{m+n}t=u(f^ns)=0$.
+
+Verifiquemos agora \textit{d}\,2), e seja $t'\in\Gamma(D(f),\mathcal G)$~; como
+$\mathcal H$ é quase-coerente, existe um inteiro $m$ tal que
+$f^mv(t')=v(f^mt')$ se prolonga a uma seção
+$z\in\Gamma(X,\mathcal H)$ (\textbf{I}, \EGALink{I.1.4.1}{1.4.1}). Mas, em virtude de
+(\hyperref[III.1.3.1-fr]{1.3.1}) (ou de (\textbf{I}, \EGALink{I.5.1.9.2}{5.1.9.2})) aplicado ao
+$\mathcal O_X$-Módulo quase-coerente $\mathcal F$, a sequência
+$\Gamma(X,\mathcal G)\to\Gamma(X,\mathcal H)\to0$ é exata, logo existe
+$t\in\Gamma(X,\mathcal G)$ tal que $z=v(t)$~; vê-se, portanto, que
+$v(f^mt'\setmin t'')=0$, designando por $t''$ a restrição de $t$ a $D(f)$~;
+tem-se, portanto, $f^mt'\setmin t''=u(s')$, onde $s'\in\Gamma(D(f),\mathcal F)$. Mas, como
+$\mathcal F$ é quase-coerente, existe um inteiro $n>0$ tal que $f^ns'$
+se prolonga a uma seção $s\in\Gamma(X,\mathcal F)$~; como
+$f^{m+n}t'\setmin f^nt''=u(f^ns')$, vê-se que $f^{m+n}t'$ é a restrição a
+$D(f)$ da seção $f^nt+u(f^ns)\in\Gamma(X,\mathcal G)$, o que termina
+a demonstração.
+\end{proof}
+
+
+%
+
+%

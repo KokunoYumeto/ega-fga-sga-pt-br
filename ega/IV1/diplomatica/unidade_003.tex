@@ -1,0 +1,803 @@
+\section{Sequências \texorpdfstring{$M$}{M}-regulares e sequências
+\texorpdfstring{$\mathscr F$}{F}-regulares}
+\label{section:0.15-fr}
+
+\subsection{Sequências \texorpdfstring{$M$}{M}-regulares e sequências
+\texorpdfstring{$M$}{M}-quase-regulares.}
+\label{subsection:0.15.1-fr}
+\label{0.15.1-fr}
+
+\begin{env}[15.1.1]
+\label{0.15.1.1-fr}
+Sejam $A$ um anel, $N$ um $A$-módulo~; no que segue, denotaremos
+por $N[T_1,\ldots,T_n]$, para abreviar, o $A$-módulo graduado
+$N\otimes_A A[T_1,\ldots,T_n]$ ($T_i$ indeterminadas), onde $N$ é graduado pela
+graduação trivial e $A[T_1,\ldots,T_n]$ pelo grau total.
+Sejam $M$ um $A$-módulo, $f_i$ ($1\leq i\leq n$) elementos de $A$,
+$\mathfrak{J}=\sum_{i=1}^n f_iA$ o ideal de $A$ gerado pelos $f_i$, e
+munamos $M$ da filtração $\mathfrak{J}$-pré-ádica~; define-se então um
+\emph{homomorfismo graduado sobrejetivo de $A$-módulos graduados}, de grau $0$,
+\[
+  \varphi : (\gr_0(M))[T_1,\ldots,T_n]\longrightarrow\gr_\bullet(M)
+  \tag{15.1.1.1}\label{0.15.1.1.1-fr}
+\]
+da seguinte maneira~: se $\xi\in\gr_0(M)$ é a classe mod.
+$\mathfrak{J}M$ de um elemento $x\in M$, ao par formado por $\xi$ e por um
+polinômio $P[T_1,\ldots,T_n]$ homogêneo de grau $k$, faz-se corresponder a
+classe mod. $\mathfrak{J}^{k+1}M$ de $P(f_1,\ldots,f_n)x$~; é imediato
+que essa classe
+\oldpage[0\textsubscript{IV-1}]{13}
+depende apenas de $\xi$ e de $P$, e, se $S_k$ é o conjunto dos polinômios
+homogêneos de grau $k$ em $A[T_1,\ldots,T_n]$, definiu-se assim uma
+aplicação $A$-linear
+\[
+  \varphi_k:\gr_0(M)\otimes_A S_k\longrightarrow\gr_k(M),
+\]
+que é sobrejetiva pela definição de $\mathfrak{J}^kM$.
+
+Diremos no que segue que um elemento $f\in A$ \emph{não é divisor de
+zero em um $A$-módulo $M$} se a homotetia $f_M:x\leadsto fx$ de $M$ é
+\emph{injetiva}.
+\end{env}
+
+\begin{lemma}[15.1.2]
+\label{0.15.1.2-fr}
+Sejam $M$ um $A$-módulo, $f$ um elemento de $A$, e munamos $M$ da
+filtração $(fA)$-pré-ádica. Se $f$ não é divisor de zero em $M$,
+o homomorfismo canônico definido em (\EGALink{0.15.1.1}{15.1.1})~:
+\[
+  \varphi:(M/fM)[T]\longrightarrow\gr_\bullet(M)
+  \tag{15.1.2.1}\label{0.15.1.2.1-fr}
+\]
+é bijetivo. A recíproca é verdadeira se $M$ é separado para a topologia
+$(fA)$-pré-ádica.
+\end{lemma}
+
+\begin{proof}
+Tem-se aqui $\gr_k(M)=f^kM/f^{k+1}M$~; dizer que $\varphi$ é injetiva significa
+que, para todo $x\in M$ e todo $k$, a relação $f^kx\in f^{k+1}M$ implica
+$x\in fM$~; é claro que isso ocorre se $f$ não é divisor de
+zero em $M$. Inversamente, observemos que a homotetia
+$f_M:x\leadsto fx$ define, por passagem aos quocientes, homomorfismos
+$\gr_k(M)\to\gr_{k+1}(M)$, logo um homomorfismo graduado $g$ de grau $1$ de
+$\gr_\bullet(M)$ em si mesmo~; e dizer que $\varphi$ é injetivo exprime
+ainda que $g$ é injetivo. Se se supõe a filtração de $M$ separada, disso
+resulta que $f_M$ é injetiva (Bourbaki, \emph{Alg.~comm.}, cap.~III,
+\S~2, n\textsuperscript{o}~8, cor.~1 do teorema~1).
+\end{proof}
+
+\begin{corollary}[15.1.3]
+\label{0.15.1.3-fr}
+Sejam $A$ um anel noetheriano, $M$ um $A$-módulo de tipo finito. Para que $f$
+não seja divisor de zero em $M$, é necessário e suficiente que $\varphi$ seja
+bijetivo.
+\end{corollary}
+
+\begin{proof}
+Deve-se apenas demonstrar que a condição é suficiente~; para provar
+que $f_M$ é injetiva, basta mostrar que, para todo ideal primo
+$\mathfrak p$ de $A$, a homotetia de razão
+$f'=f/1\in A'=A_{\mathfrak p}$ no $A_{\mathfrak p}$-módulo
+$M_{\mathfrak p}=M'$ é injetiva (Bourbaki, \emph{Alg.~comm.}, cap.~II,
+\S~3, n\textsuperscript{o}~4, teorema~1). Ora, tem-se
+$f'^kM'/f'^{k+1}M'=(f^kM/f^{k+1}M)\otimes_A A'$, e é imediato que
+o homomorfismo canônico
+$\varphi':(M'/f'M')[T]\to\gr_\bullet(M')$ é igual a
+$\varphi\otimes 1_{A'}$~; se $\varphi$ é injetivo, o mesmo ocorre, portanto, com
+$\varphi'$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.3.2}{1.3.2}). Reduz-se, assim, ao caso em que $A$ é um
+anel noetheriano \emph{local}, cujo ideal maximal denotaremos por $\mathfrak m$.
+Se $f\notin\mathfrak m$, então $f$ é invertível e nada há
+a demonstrar. Se $f\in\mathfrak m$, sabe-se que $M$ é separado para a
+topologia $(fA)$-pré-ádica ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.5}{7.3.5}), e basta, portanto,
+aplicar (\EGALink{0.15.1.2}{15.1.2}).
+\end{proof}
+
+\begin{definition}[15.1.4]
+\label{0.15.1.4-fr}
+Sejam $A$ um anel, $M$ um $A$-módulo. Diz-se que um elemento $f\in A$ é
+$M$-regular (\textup{resp.} $M$-quase-regular) se $f$ não é divisor
+de zero em $M$ (\textup{resp.} se o homomorfismo (\EGALink{0.15.1.2.1}{15.1.2.1}) é bijetivo).
+\end{definition}
+
+Acabamos, portanto, de demonstrar que todo elemento $M$-regular é
+$M$-quase-regular, e que a recíproca é verdadeira se $A$ é noetheriano e
+$M$ um $A$-módulo de tipo finito. Quando já não se supõe $M$ de tipo finito,
+essa recíproca pode falhar~: por exemplo, se $A$ é um anel
+principal que não é um corpo, $K$ seu corpo de frações e $M$ o
+$A$-módulo $K/A$, tem-se $fM=M$ para todo $f\neq0$ em $A$, logo os dois
+membros de (\EGALink{0.15.1.2.1}{15.1.2.1}) reduzem-se a $0$, mas $f$ é então divisor de zero
+em $M$.
+
+\oldpage[0\textsubscript{IV-1}]{14}
+\begin{env}[15.1.5]
+\label{0.15.1.5-fr}
+Suponhamos agora $M$ munido de uma \emph{filtração} $(M_k)$ tal que
+$M_0=M$, e denotemos por
+$\gr_\bullet(M)=\bigoplus_{k\geq0}M_k/M_{k+1}$ o $A$-módulo graduado associado.
+Sendo as notações as de (\EGALink{0.15.1.1}{15.1.1}), ponhamos, para todo $k\geq0$,
+\[
+  M'_k=M_k+\mathfrak{J}M_{k-1}+\ldots+
+  \mathfrak{J}^{k-1}M_1+\mathfrak{J}^kM_0.
+  \tag{15.1.5.1}\label{0.15.1.5.1-fr}
+\]
+É claro que $(M'_k)$ é uma filtração em $M$. Quando
+$M_k=\mathfrak{L}^kM$, onde $\mathfrak L$ é um ideal de $A$, a filtração
+$(M'_k)$ não é outra senão a filtração
+$(\mathfrak{J}+\mathfrak{L})$-pré-ádica. Denotaremos por
+$\gr'_\bullet(M)$ o $A$-módulo graduado associado a $(M'_k)$. Denotemos ainda por
+$(\gr_\bullet(M)\otimes_A(A/\mathfrak{J}))[T_1,\ldots,T_n]$
+o produto tensorial de $A$-módulos graduados (\textbf{II}, \EGALink{II.2.1.2}{2.1.2})
+$(\gr_\bullet(M)\otimes_A(A/\mathfrak{J}))\otimes_A A[T_1,\ldots,T_n]$.
+Define-se um \emph{homomorfismo graduado sobrejetivo de $A$-módulos graduados}, de
+grau $0$,
+\[
+  \psi:(\gr_\bullet(M)\otimes_A(A/\mathfrak{J}))[T_1,\ldots,T_n]
+  \longrightarrow\gr'_\bullet(M)
+  \tag{15.1.5.2}\label{0.15.1.5.2-fr}
+\]
+da seguinte maneira~: se $\alpha\in A/\mathfrak{J}$ é a classe de um
+elemento $a\in A$, $\xi\in M_k/M_{k+1}$ a classe de um elemento $x\in M_k$ e
+$P[T_1,\ldots,T_n]$ um polinômio homogêneo de grau $h$, faz-se corresponder à
+terna $(\alpha,\xi,P)$ a classe mod. $M'_{h+k+1}$ de
+$P(f_1,\ldots,f_n)ax$~; verifica-se ainda imediatamente que esse elemento depende
+apenas de $\xi$, $\alpha$ e $P$, e isso define o homomorfismo graduado
+(\EGALink{0.15.1.5.2}{15.1.5.2}), que é sobrejetivo em virtude da definição (\EGALink{0.15.1.5.1}{15.1.5.1}).
+Obtém-se novamente o homomorfismo (\EGALink{0.15.1.1.1}{15.1.1.1}) considerando a filtração em $M$ tal
+que $M_1=0$.
+\end{env}
+
+\begin{lemma}[15.1.6]
+\label{0.15.1.6-fr}
+Conservam-se as notações de (\EGALink{0.15.1.5}{15.1.5}) e supõe-se $n=1$, pondo $f=f_1$. Se
+$f$ é $\gr_\bullet(M)$-regular, o homomorfismo (\EGALink{0.15.1.5.2}{15.1.5.2}) é bijetivo.
+\end{lemma}
+
+\begin{proof}
+Seja $Q_k$ (resp. $Q'_k$) o sub-$A$-módulo dos termos de grau $k$ no
+primeiro (resp. segundo) membro de (\EGALink{0.15.1.5.2}{15.1.5.2}). Munamos $Q_k$ da filtração
+\[
+  (Q_k)_i=\sum_{j\leq k-i}
+  (\gr_{k-j}(M)\otimes_A(A/fA))T^j
+  \tag{15.1.6.1}\label{0.15.1.6.1-fr}
+\]
+de modo que $(Q_k)_0=Q_k$ e $(Q_k)_{k+1}=0$, e, para essa filtração, tem-se
+\[
+  \gr_i(Q_k)=(\gr_i(M)\otimes_A(A/fA))T^{k-1}.
+\]
+Munamos $Q'_k$ da filtração formada pelos
+$\psi((Q_k)_i)=(Q'_k)_i$. Como essas filtrações são \emph{finitas}, basta
+provar que os homomorfismos
+$\psi_{ki}:\gr_i(Q_k)\to\gr_i(Q'_k)$ deduzidos de $\psi_k$ são injetivos
+(Bourbaki, \emph{Alg.~comm.}, cap.~III, \S~3, n\textsuperscript{o}~8, cor.~1 do teorema~1). Ora,
+tem-se $\gr_i(Q_k)=((M_i/M_{i+1})\otimes_A(A/fA))T^{k-i}=(M_i/(fM_i+M_{i+1}))T^{k-i}$~;
+por outro lado, $(Q'_k)_{i+1}$ é a imagem de
+\[
+  M_k+fM_{k-1}+\ldots+f^{k-i-1}M_{i+1}
+\]
+em $M'_k/M'_{k+1}$. Reduz-se, portanto, a escrever que, para $x\in M_i$, a
+relação
+\[
+  f^{k-i}x\in M_k+fM_{k-1}+\ldots+
+  f^{k-i-1}M_{i+1}+M'_{k+1}
+  \tag{15.1.6.2}\label{0.15.1.6.2-fr}
+\]
+implica $x\in fM_i+M_{i+1}$. Ora, o segundo membro de (\EGALink{0.15.1.6.2}{15.1.6.2}) está contido
+em $M_{i+1}+M'_{k+1}$, e, em virtude de (\EGALink{0.15.1.5.1}{15.1.5.1}), $M'_{k+1}$ está contido
+em $M_{i+1}+f^{k+1-i}M$. A hipótese sobre $f$ implica que $f$ não é
+divisor de zero em $M/M_h$ para todo $h$ (Bourbaki, \emph{loc.~cit.}). A
+relação $f^{k-i}x\in f^{k+1-i}M+M_{i+1}$ implica, portanto (raciocinando
+\oldpage[0\textsubscript{IV-1}]{15}
+em $M/M_{i+1}$), a existência de um $y\in M$ tal que $x-fy\in M_{i+1}$, e, como
+$x\in M_i$, tem-se $fy\in M_i$, donde (raciocinando em $M/M_i$), $y\in M_i$,
+e, finalmente, $x\in fM_i+M_{i+1}$. C.Q.D.
+\end{proof}
+
+\begin{definition}[15.1.7]
+\label{0.15.1.7-fr}
+Seja $(f_i)_{1\leq i\leq n}$ uma sequência de elementos de $A$. Diz-se que ela é
+$M$-regular se, para $1\leq i\leq n$, $f_i$ é
+$\left(M/(\sum_{1\leq j\leq i-1}f_jM)\right)$-regular. Diz-se que a sequência
+$(f_i)$ é $M$-quase-regular se
+o homomorfismo canônico $\varphi$ definido em (\EGALink{0.15.1.1.1}{15.1.1.1}) é bijetivo.
+\end{definition}
+
+Quando $M=A$, diz-se simplesmente «~sequência regular~» e
+«~sequência quase-regular~».
+
+\begin{proposition}[15.1.8]
+\label{0.15.1.8-fr}
+Sendo as notações as de (\EGALink{0.15.1.5}{15.1.5}), supõe-se que a sequência
+$(f_i)_{1\leq i\leq n}$ é $\gr_\bullet(M)$-regular. Então,
+o homomorfismo canônico (\EGALink{0.15.1.5.2}{15.1.5.2}) é bijetivo.
+\end{proposition}
+
+\begin{proof}
+A proposição não é outra senão (\EGALink{0.15.1.6}{15.1.6}) para $n=1$~; raciocinemos por indução
+sobre $n$. Ponhamos
+$\mathfrak{J}''=\sum_{i=1}^{n-1}f_iA$,
+de modo que $\mathfrak{J}=\mathfrak{J}''+f_nA$, e seja
+\[
+  M''_k=M_k+\mathfrak{J}''M_{k-1}+\ldots+
+  \mathfrak{J}''^{k-1}M_1+\mathfrak{J}''^kM_0~;
+\]
+pode-se, portanto, escrever
+\[
+  M'_k=M''_k+f_nM''_{k-1}+\ldots+f_n^{k-1}M''_1+f_n^kM''_0.
+\]
+
+Denotemos por $\gr''_\bullet(M)$ o $A$-módulo graduado associado à filtração
+$(M''_k)$ de $M$. Pode-se escrever, a menos de isomorfismos canônicos,
+\[
+  (\gr_\bullet(M)\otimes(A/\mathfrak{J}))\otimes A[T_1,\ldots,T_n]
+  =
+  (\gr_\bullet(M)\otimes(A/\mathfrak{J}''))[T_1,\ldots,T_{n-1}]
+  \otimes(A/f_nA)\otimes A[T_n]
+\]
+e, por conseguinte, (\EGALink{0.15.1.5.2}{15.1.5.2}) se fatora em
+\[
+  (\gr''_\bullet(M)\otimes(A/fA))[T_n]\longrightarrow\gr'_\bullet(M)
+  \tag{15.1.8.1}\label{0.15.1.8.1-fr}
+\]
+e
+\[
+  ((\gr_\bullet(M)\otimes(A/\mathfrak{J}''))[T_1,\ldots,T_{n-1}])
+  \otimes(A/f_nA)\otimes A[T_n]
+  \xrightarrow{\psi'\otimes1}
+  \gr''_\bullet(M)\otimes(A/f_nA)\otimes A[T_n]
+\]
+sendo $\psi'$ a aplicação (\EGALink{0.15.1.5.2}{15.1.5.2}) na qual se substituem $n$ por $n-1$,
+$\mathfrak{J}$ por $\mathfrak{J}''$ e $\gr'_\bullet(M)$ por
+$\gr''_\bullet(M)$. A hipótese de indução implica que $\psi'$ é
+bijetiva e resta, portanto, ver que o mesmo ocorre com (\EGALink{0.15.1.8.1}{15.1.8.1}).
+Aplicando (\EGALink{0.15.1.6}{15.1.6}), basta mostrar que $f_n$ é
+$\gr''_\bullet(M)$-regular. Mas $\gr''_\bullet(M)$ identifica-se a
+$(\gr_\bullet(M)\otimes(A/\mathfrak{J}''))[T_1,\ldots,T_{n-1}]$~;
+por hipótese, a homotetia de razão $f_n$ em
+$\gr_\bullet(M)\otimes(A/\mathfrak{J}'')$ é bijetiva~; por conseguinte, o mesmo ocorre
+com a homotetia de razão $f_n$ em $\gr''_\bullet(M)$, pois
+$A[T_1,\ldots,T_{n-1}]$ é um $A$-módulo livre.
+\end{proof}
+
+\begin{proposition}[15.1.9]
+\label{0.15.1.9-fr}
+Sejam $M$ um $A$-módulo, $(f_i)_{1\leq i\leq n}$ uma sequência de elementos de $A$.
+Se a sequência $(f_i)$ é $M$-regular, ela é $M$-quase-regular. A
+recíproca é verdadeira quando se supõe, além disso, que os $A$-módulos
+$M$, $M/f_1M$, \ldots, $M/\left(\sum_{1\leq j\leq n-1}f_jM\right)$
+são separados para a topologia $\mathfrak{J}$-pré-ádica (onde
+$\mathfrak{J}=\sum_{i=1}^n f_iA$).
+\end{proposition}
+
+\begin{proof}
+A primeira afirmação resulta de (\EGALink{0.15.1.8}{15.1.8}), onde se toma $M_1=0$, e, por conseguinte,
+o homomorfismo (\EGALink{0.15.1.5.2}{15.1.5.2}) se reduz a (\EGALink{0.15.1.1.1}{15.1.1.1}). Inversamente, suponhamos que
+o homomorfismo $\varphi$ de (\EGALink{0.15.1.1.1}{15.1.1.1}) seja bijetivo. Observemos que, se se põe
+$\mathfrak{J}''=\sum_{i=1}^{n-1}f_iA$,
+\oldpage[0\textsubscript{IV-1}]{16}
+e se denota por $\gr''_\bullet(M)$ o $A$-módulo graduado associado a $M$
+filtrado pela filtração $\mathfrak{J}''$-pré-ádica, $\varphi$ se fatora em
+\[
+  (\gr''_\bullet(M)\otimes(A/f_nA))[T_n]\longrightarrow\gr_\bullet(M)
+  \tag{15.1.9.1}\label{0.15.1.9.1-fr}
+\]
+e em $\varphi'\otimes1$, onde $\varphi'$ é o homomorfismo canônico
+\[
+  (\gr''_0(M))[T_1,\ldots,T_{n-1}]
+  \longrightarrow\gr''_\bullet(M).
+\]
+Como esses dois homomorfismos são sobrejetivos, são bijetivos se
+$\varphi$ é suposto bijetivo, logo $\varphi'$ é necessariamente injetivo,
+e, por conseguinte, bijetivo, pois é sobrejetivo. Pode-se então raciocinar por
+indução sobre $n$ (o caso $n=1$ resultando de (\EGALink{0.15.1.2}{15.1.2})), pois, em
+$M$, $M/f_1M$, \ldots, $M/(\sum_{j=1}^{n-2}f_jM)$,
+a topologia $\mathfrak{J}''$-pré-ádica é mais fina que a topologia
+$\mathfrak{J}$-pré-ádica e, por conseguinte, é separada. Vê-se, portanto, que a sequência
+$(f_i)_{1\leq i\leq n-1}$ é $M$-regular. Por outro lado, mostremos que
+a hipótese implica que, se $y\in M/\mathfrak{J}''M$ é tal que
+$f_n^ky\in f_n^{k+1}(M/\mathfrak{J}''M)$,
+então se tem $y\in f_n(M/\mathfrak{J}''M)$. Com efeito, se $x$ é um representante
+de $y$, mostremos que se tem $f_n^kx\in\mathfrak{J}^{k+1}M$~; nossa afirmação
+resultará então do fato de que (\EGALink{0.15.1.9.1}{15.1.9.1}) é injetivo. A hipótese implica
+$f_n^kx\in f_n^{k+1}M+\mathfrak{J}''M\subset\mathfrak{J}M$,
+donde, como $\varphi$ é injetivo,
+$f_n^{k-1}x\in\mathfrak{J}M$~; por indução, obtém-se assim
+$x\in\mathfrak{J}M$, donde, finalmente,
+$f_n^kx\in\mathfrak{J}^{k+1}M$. Conclui-se o raciocínio como em
+(\EGALink{0.15.1.2}{15.1.2})~: em $M/\mathfrak{J}''M$, a filtração
+$\mathfrak{J}$-pré-ádica é idêntica à filtração
+$(f_nA)$-pré-ádica, logo é separada por hipótese, e conclui-se que
+a homotetia de razão $f_n$ em $M/\mathfrak{J}''M$ é injetiva, o que
+conclui a demonstração de que a sequência $(f_i)_{1\leq i\leq n}$ é $M$-regular.
+\end{proof}
+
+\begin{corollary}[15.1.10]
+\label{0.15.1.10-fr}
+Com as notações de \textup{(\EGALink{0.15.1.9}{15.1.9})}, suponhamos que, para todo $A$-módulo $N$ de tipo
+finito, $M\otimes_A N$ seja separado para a topologia
+$\mathfrak{J}$-pré-ádica. Então, para que a sequência $(f_i)$ seja
+$M$-regular, é necessário e suficiente que seja $M$-quase-regular.
+\end{corollary}
+
+Observe-se que a hipótese de (\EGALink{0.15.1.10}{15.1.10}) implica que, se a sequência
+$(f_i)_{1\leq i\leq n}$ é $M$-regular, o mesmo ocorre com a sequência
+$(f_{\sigma(i)})$ para toda permutação $\sigma$ do intervalo $[1,n]$.
+
+\begin{corollary}[15.1.11]
+\label{0.15.1.11-fr}
+Sejam $A$ um anel noetheriano, $M$ um $A$-módulo de tipo finito,
+$(f_i)_{1\leq i\leq n}$ uma sequência finita de elementos contidos no \textup{radical} de
+$A$. Então, para que a sequência $(f_i)$ seja $M$-regular, é necessário e suficiente
+que seja $M$-quase-regular.
+\end{corollary}
+
+\begin{proof}
+É um caso particular de (\EGALink{0.15.1.10}{15.1.10}), pois todo $A$-módulo de tipo finito
+é então separado para a topologia $\mathfrak{J}$-pré-ádica
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.5}{7.3.5}).
+\end{proof}
+
+\begin{remarks}[15.1.12]
+\label{0.15.1.12-fr}
+\mbox{}
+\begin{enumerate}
+  \item[(i)] Quando $A$ é um anel local noetheriano, $M$ um $A$-módulo de
+  tipo finito, e quando os $f_i$ estão contidos no ideal maximal de $A$,
+  a noção de sequência $M$-regular foi introduzida por J.-P.~Serre sob o
+  nome de $M$-\emph{sequência} [17].
+  \item[(ii)] Mesmo se $A$ é noetheriano e $M=A$, uma sequência $(f,g)$ de dois
+  elementos de $A$ que é quase-regular não é necessariamente regular.
+  Por exemplo, a sequência $(0,1)$ é quase-regular, pois então
+  $\mathfrak{J}=fA+gA=A$, logo $\gr_\bullet(A)=0$~; mas, se $A\neq0$, ela
+  não é regular~; observe-se, contudo, que, nesse caso, a sequência $(1,0)$
+  é regular, pois $1$ não é divisor de $0$ em $A$, e, como
+  $A/A=0$, $0$ não é divisor de zero nesse módulo (cf. (\EGALink{0.15.1.1}{15.1.1})).
+  \oldpage[0\textsubscript{IV-1}]{17}
+  \item[(iii)]
+  Em (\EGALink{0.15.1.6}{15.1.6}), não se pode, em geral, substituir a hipótese de que $f$ é
+  $\gr_\bullet(M)$-regular pela hipótese de que é
+  $\gr_\bullet(M)$-quase-regular. Para vê-lo, retomemos o exemplo (\EGALink{0.15.1.4}{15.1.4})
+  no qual $A$ é um anel principal de corpo de frações $K\neq A$ e tomemos
+  $M=K$, sendo a filtração $(M_k)$ de $M$ definida por
+  $M_0=M=K$, $M_1=A$, $M_k=0$ para $k\geq2$, donde
+  $\gr_0(M)=K/A$, $\gr_1(M)=A$, $\gr_k(M)=0$ para $k\geq2$. Se $f\neq0$ em
+  $A$, viu-se que $f$ não é $\gr_\bullet(M)$-regular, mas, como se tem
+  $f^k\gr_\bullet(M)/f^{k+1}\gr_\bullet(M)=f^kA/f^{k+1}A$,
+  é imediato que o homomorfismo (\EGALink{0.15.1.2.1}{15.1.2.1}) (no qual $M$ é substituído por
+  $\gr_\bullet(M)$) é injetivo, logo $f$ é
+  $\gr_\bullet(M)$-quase-regular. Mas, com as notações de (\EGALink{0.15.1.6}{15.1.6}), tem-se
+  então $M'_k=K$ para todo $k\geq0$, logo $\gr'_\bullet(M)=0$, enquanto o
+  primeiro membro de (\EGALink{0.15.1.5.2}{15.1.5.2}) não se reduz a $0$.
+\end{enumerate}
+\end{remarks}
+
+\begin{proposition}[15.1.13]
+\label{0.15.1.13-fr}
+Sejam $A$ um anel, $M$, $N$ dois $A$-módulos, $(f_i)_{1\leq i\leq n}$ uma
+sequência de elementos de $A$. Se a sequência $(f_i)$ é $M$-regular e se $N$ é
+um $A$-módulo plano, então a sequência $(f_i)$ é
+$M\otimes_A N$-regular. A recíproca é verdadeira se $N$ é um $A$-módulo
+fielmente plano.
+\end{proposition}
+
+\begin{proof}
+Com efeito (sem hipótese sobre $N$),
+$(M\otimes_A N)/(\sum_{j=1}^{i-1}f_j(M\otimes_A N))$
+é isomorfo a
+$(M/(\sum_{j=1}^{i-1}f_jM))\otimes_A N$~;
+basta então aplicar ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.1.1}{6.1.1}) e
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.4.1}{6.4.1}) à homotetia de razão $f_i$ em
+$M/(\sum_{j=1}^{i-1}f_jM)$.
+\end{proof}
+
+\begin{corollary}[15.1.14]
+\label{0.15.1.14-fr}
+Sejam $A$ um anel, $M$ um $A$-módulo, $(f_i)_{1\leq i\leq n}$ uma sequência
+finita de elementos de $A$. Sejam $\rho:A\to B$ um homomorfismo de anéis,
+$M'=M_{(B)}=M\otimes_A B$, $f'_i=\rho(f_i)$ para $1\leq i\leq n$. Se $B$ é
+um $A$-módulo plano e se a sequência $(f_i)$ é $M$-regular, então a sequência
+$(f'_i)$ é $M'$-regular~; a recíproca é verdadeira se $B$ é um
+$A$-módulo fielmente plano.
+\end{corollary}
+
+\begin{proof}
+Com efeito,
+$M'/(\sum_{j=1}^{i-1}f'_jM')$
+identifica-se a
+$(M/(\sum_{j=1}^{i-1}f_jM))\otimes_A B$,
+e a homotetia de razão $f'_i$ no $B$-módulo
+$M'/(\sum_{j=1}^{i-1}f'_jM')$ à homotetia de razão $f_i$ no
+$A$-módulo
+$(M/(\sum_{j=1}^{i-1}f_jM))\otimes_A B$~;
+a afirmação resulta, portanto, de (\EGALink{0.15.1.13}{15.1.13}).
+\end{proof}
+
+\begin{proposition}[15.1.15]
+\label{0.15.1.15-fr}
+Sejam $A$ um anel, $B$ uma $A$-álgebra comutativa,
+$(f_i)_{1\leq i\leq n}$ uma sequência finita de elementos de $B$, $M$ um
+$B$-módulo. Suponhamos que a sequência $(f_i)$ seja $M$-regular e que cada
+um dos $A$-módulos
+$M/(\sum_{j=1}^{i-1}f_jM)$ $(1\leq i\leq n)$
+seja plano. Então, para todo homomorfismo de anéis $\rho:A\to A'$, se se
+põe $B'=B\otimes_A A'$, $M'=M\otimes_A A'$ e $f'_i=f_i\otimes1$
+\textup{($1\leq i\leq n$)}, a sequência $(f'_i)$ é $M'$-regular e os
+$A'$-módulos
+$M'/(\sum_{j=1}^{i-1}f'_jM')$ $(1\leq i\leq n)$
+são planos.
+\end{proposition}
+
+\begin{proof}
+Consideremos a sequência (exata por hipótese)
+\[
+  0\longrightarrow M\xrightarrow{f_1}M\longrightarrow M/f_1M
+  \longrightarrow0
+\]
+(sendo a seta $M\xrightarrow{f_1}M$ a homotetia de razão $f_1$ em
+$M$). A hipótese de que $M/f_1M$ é $A$-plano implica que a sequência
+\[
+  0\longrightarrow M\otimes_A A'
+  \xrightarrow{f_1\otimes1}M\otimes_A A'
+  \longrightarrow(M/f_1M)\otimes_A A'\longrightarrow0
+\]
+\oldpage[0\textsubscript{IV-1}]{18}
+é exata ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.1.2}{6.1.2}). Isso mostra que a homotetia de razão
+$f'_1$ em $M'$ é injetiva.
+Ponhamos em seguida, para $1\leq i\leq n-1$,
+$M_i=M/(\sum_{j=1}^i f_jM)$, $M'_i=M'/(\sum_{j=1}^i f'_jM')$~;
+tem-se $M'_i=M_i\otimes_A A'$, $M_i/f_{i+1}M_i=M_{i+1}$,
+$M'_i/f'_{i+1}M'_i=M'_{i+1}$~; basta substituir, no raciocínio
+precedente, $M$ e $f_1$ por $M_i$ e $f_{i+1}$ para concluir que a homotetia
+de razão $f'_{i+1}$ em $M'_i$ é injetiva, em razão da planicidade de
+$M_i/f_{i+1}M_i$. A última afirmação resulta de ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.2.1}{6.2.1}).
+\end{proof}
+
+\begin{proposition}[15.1.16]
+\label{0.15.1.16-fr}
+Sejam $A$, $B$ dois anéis locais noetherianos, $k$ o corpo residual de
+$A$, $\varphi:A\to B$ um homomorfismo local, $M$ um $B$-módulo de tipo finito.
+Seja $(f_i)_{1\leq i\leq n}$ uma sequência de elementos do ideal maximal de $B$,
+e, para todo $i$, seja $g_i$ a imagem de $f_i$ em $B\otimes_A k$. As
+condições seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] A sequência $(f_i)$ é $M$-regular e os quocientes
+  $M_i=M/(\sum_{j=1}^i f_jM)$
+  são $A$-módulos planos para $1\leq i\leq n$.
+  \item[\textup{b)}] A sequência $(f_i)$ é $M$-regular e o $A$-módulo $M_n$ é
+  plano.
+  \item[\textup{c)}] O $A$-módulo $M$ é plano e a sequência
+  $(g_i)_{1\leq i\leq n}$ é $(M\otimes_A k)$-regular.
+  \item[\textup{d)}] O $A$-módulo $M$ é plano, e, para todo homomorfismo
+  de anéis $\rho:A\to A'$, se se põe $B'=B\otimes_A A'$,
+  $M'=M\otimes_A A'$, $f'_i=f_i\otimes1$ \textup{($1\leq i\leq n$)}, a sequência
+  $(f'_i)$ é $M'$-regular.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+É claro que \emph{a)} implica \emph{b)}~; para mostrar que \emph{b)} implica \emph{d)}, basta,
+em virtude de (\EGALink{0.15.1.15}{15.1.15}), mostrar que \emph{b)} implica que os $M_i$ são
+$A$-módulos planos para $0\leq i\leq n-1$ (pondo $M_0=M$). Como
+$M_{i+1}=M_i/f_{i+1}M_i$, reduz-se, por indução descendente, a provar
+que, se $h$ é um elemento do ideal maximal de $B$ tal que a homotetia de
+razão $h$ em $M$ seja injetiva e que $M/hM$ seja um $A$-módulo plano,
+então $M$ é um $A$-módulo plano~; mas isso não é outra coisa senão
+($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.10.2.7}{10.2.7}). É claro que \emph{c)} é o caso particular de
+\emph{d)} obtido tomando $A'=k$. Resta, portanto, provar que \emph{c)} implica \emph{a)}. Como
+$M$ é um $A$-módulo plano e um $B$-módulo de tipo finito, resulta de \emph{c)} e
+de ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.10.2.4}{10.2.4}) que a homotetia de razão $f_1$ em $M$
+é injetiva e que seu conúcleo $M/f_1M=M_1$ é um $A$-módulo plano.
+Raciocinemos por indução sobre $i$ e suponhamos demonstrado que $M_i$ é um
+$A$-módulo plano~; como a homotetia de razão $g_{i+1}$ em
+$M_i\otimes_A k$ é injetiva por hipótese, resulta ainda de
+($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.10.2.4}{10.2.4}) que a homotetia de razão $f_{i+1}$ em
+$M_i$ é injetiva e que $M_i/f_{i+1}M_i=M_{i+1}$ é um $A$-módulo plano,
+o que conclui a demonstração. Observe-se que a demonstração do fato de que \emph{c)}
+implica \emph{a)} não utiliza o fato de que os $f_i$ pertencem ao ideal
+maximal de $B$.
+\end{proof}
+
+\begin{corollary}[15.1.17]
+\label{0.15.1.17-fr}
+Sendo as hipóteses sobre $A$ e $B$ as de \textup{(\EGALink{0.15.1.16}{15.1.16})}, sejam $M$ um
+$B$-módulo de tipo finito, plano sobre $A$, $R$ um sub-$B$-módulo de $M$ tal que
+$N=M/R$ seja um $A$-módulo plano. Seja $(f_i)_{1\leq i\leq n}$ uma sequência
+de elementos do ideal maximal de $B$ com as seguintes propriedades~:
+\begin{enumerate}
+  \item[\textup{(i)}] $f_iM\subset R$ para $1\leq i\leq n$.
+  \item[\textup{(ii)}] Se $g_i$ é a imagem de $f_i$ em $B\otimes_A k$, a sequência
+  $(g_i)_{1\leq i\leq n}$ é $(M\otimes_A k)$-regular.
+  \item[\textup{(iii)}] A soma dos sub-$(B\otimes_A k)$-módulos
+  $g_i(M\otimes_A k)$ de $M\otimes_A k$ é a imagem canônica de
+  $R\otimes_A k$ em $M\otimes_A k$ (igual ao núcleo do homomorfismo
+  canônico $M\otimes_A k\to N\otimes_A k$).
+\end{enumerate}
+
+Então, a sequência $(f_i)$ é $M$-regular e tem-se
+$R=\sum_{i=1}^n f_iM$.
+\end{corollary}
+
+\begin{proof}
+\oldpage[0\textsubscript{IV-1}]{19}
+Como $N$ é um $A$-módulo plano, resulta da exatidão da sequência
+$0\to R\to M\to N\to0$ que a sequência
+$0\to R\otimes_A k\to M\otimes_A k\to N\otimes_A k\to0$
+é exata ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.1.2}{6.1.2})~; tem-se, portanto,
+$R\otimes_A k=\sum_i g_i(M\otimes_A k)$. Como $M$ é um $B$-módulo de tipo
+finito e $B$ é noetheriano, $R$ também é um $B$-módulo de tipo finito,
+donde $R=\sum_i f_iM$ em virtude do lema de Nakayama, pois os $f_i$ pertencem
+ao ideal maximal de $B$.
+\end{proof}
+
+\begin{lemma}[15.1.18]
+\label{0.15.1.18-fr}
+Sejam $A$ um anel, $M$ um $A$-módulo munido de uma filtração separada e
+exaustiva $(M_k)_{k\geq0}$, e seja $f\in A$ um elemento
+$\gr_\bullet(M)$-regular. Então~:
+\begin{enumerate}
+  \item[\textup{(i)}] $f$ é $M$-regular.
+  \item[\textup{(ii)}] Para todo $k$, tem-se $M_k\cap fM=fM_k$, e a imagem canônica
+  $M'_k$ de $M_k$ em $M'=M/fM$ é, portanto, canonicamente isomorfa a
+  $M_k/fM_k$.
+  \item[\textup{(iii)}] A sequência
+  \[
+    0\longrightarrow M_{k+1}/fM_{k+1}\longrightarrow M_k/fM_k
+    \longrightarrow\gr_k(M)/f\cdot\gr_k(M)\longrightarrow0
+  \]
+  é exata, e, se se mune $M'$ da filtração quociente $(M'_k)$,
+  $\gr_\bullet(M')$ é, portanto, canonicamente isomorfo a
+  $\gr_\bullet(M)/f\cdot\gr_\bullet(M)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+A afirmação (i) resulta da hipótese sobre $f$ e de Bourbaki,
+\emph{Alg.~comm.}, cap.~III, \S~2, n\textsuperscript{o}~8, cor.~1 do teorema~1. Como
+$\gr_\bullet(M/M_k)$ é fator direto de $\gr_\bullet(M)$, $f$ é
+$\gr_\bullet(M/M_k)$-regular para todo $k$, logo $(M/M_k)$-regular por
+(i), o que estabelece (ii). Para provar (iii), basta ver que
+a aplicação $M_{k+1}/fM_{k+1}\to M_k/fM_k$ é injetiva~: ora, se
+$x\in M_{k+1}$ é tal que $x\in fM_k$, resulta de (ii) que
+$x\in fM_{k+1}$, o que conclui a demonstração do lema.
+\end{proof}
+
+\begin{proposition}[15.1.19]
+\label{0.15.1.19-fr}
+Sejam $A$ um anel, $M$ um $A$-módulo munido de uma filtração
+$(M_k)_{k\geq0}$ tal que $M_0=M$, $(f_i)_{1\leq i\leq n}$ uma sequência
+$\gr_\bullet(M)$-regular de elementos de $A$. Suponhamos, além disso, que, para
+$0\leq i\leq n-1$, a filtração quociente de $(M_k)$ em
+$M/(\sum_{j\leq i}f_jM)$
+seja separada. Então, a sequência $(f_i)$ é $M$-regular, e, se se põe
+$M'=M/(\sum_{i\leq n}f_iM)$
+e se mune $M'$ da filtração quociente de $(M_k)$,
+$\gr_\bullet(M')$ é canonicamente isomorfo a
+$\gr_\bullet(M)/(\sum_{i\leq n}f_i\gr_\bullet(M))$.
+\end{proposition}
+
+\begin{proof}
+Para $n=1$, a proposição resulta do lema (\EGALink{0.15.1.18}{15.1.18}). Raciocinemos por
+indução sobre $n$, pondo
+$N=M/(\sum_{i\leq n-1}f_iM)$
+e denotando por $(N_k)$ a filtração quociente de $(M_k)$ em $N$, que
+é separada por hipótese~; além disso, $\gr_\bullet(N)$ é isomorfo a
+\[
+  \gr_\bullet(M)/
+  \left(\sum_{i\leq n-1}f_i\gr_\bullet(M)\right).
+\]
+Por hipótese, $f_n$ é, portanto, $\gr_\bullet(N)$-regular, e resulta, portanto, do
+lema (\EGALink{0.15.1.18}{15.1.18}), aplicado a $N$, que $f_n$ é $N$-regular e
+$\gr_\bullet(M')$ isomorfo a
+$\gr_\bullet(N)/f_n\gr_\bullet(N)$, o que demonstra a proposição.
+\end{proof}
+
+A proposição (\EGALink{0.15.1.19}{15.1.19}) aplicar-se-á, em particular, às filtrações
+que verificam uma ou outra das hipóteses seguintes~:
+\begin{enumerate}
+  \item[$1^\circ$] \emph{A filtração $(M_k)$ é finita e separada} (pois isso
+  implica $M_k=0$ para $k$ suficientemente grande)~;
+  \item[$2^\circ$] \emph{$A$ é um anel noetheriano, $\mathfrak{J}$ um ideal
+  contido no radical de $A$, $M$ um $A$-módulo de tipo finito e $(M_k)$
+  a filtração $\mathfrak{J}$-pré-ádica} ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.5}{7.3.5}).
+\end{enumerate}
+
+\oldpage[0\textsubscript{IV-1}]{20}
+\begin{corollary}[15.1.20]
+\label{0.15.1.20-fr}
+Sejam $A$ um anel, $M$ um $A$-módulo, $(f_i)_{1\leq i\leq n}$ uma sequência
+$M$-regular de elementos de $A$. Então, quaisquer que sejam os inteiros
+$\nu_i\geq1$, a sequência $(f_i^{\nu_i})$ é $M$-regular e
+$M/(\sum_{i\leq n}f_i^{\nu_i}M)$ tem uma sequência de composição cujos
+quocientes são isomorfos a $M/(\sum_{i\leq n}f_iM)$.
+\end{corollary}
+
+\begin{proof}
+Raciocinemos por indução sobre $n$~; para $n=1$, as afirmações são imediatas,
+pois $f^jM/f^{j+1}M$ é isomorfo a $M/fM$, sendo a homotetia de razão $f$
+em $M$ injetiva por hipótese. Ponhamos então
+$N=M/(\sum_{i\leq n-1}f_i^{\nu_i}M)$~;
+pela hipótese de indução, $N$ admite uma filtração \emph{finita} $(N_k)$ para
+a qual os $\gr_k(N)$ são isomorfos a
+$M/(\sum_{i\leq n-1}f_iM)$~; por hipótese, $f_n$ é, portanto,
+$\gr_\bullet(N)$-regular~; resulta, por conseguinte, de (\EGALink{0.15.1.19}{15.1.19}) que $f_n$ é
+$N$-regular. Aplicando o caso $n=1$ demonstrado no início, conclui-se que
+$f_n^{\nu_n}$ é $N$-regular e que $N/f_n^{\nu_n}N$ admite uma sequência de
+composição cujos quocientes são isomorfos a $N/f_nN$~; mas, para a
+filtração de $N/f_nN$ quociente da filtração $(N_k)$,
+$\gr_k(N/f_nN)$ é isomorfo a $\gr_k(N)/f_n\gr_k(N)$ por (\EGALink{0.15.1.19}{15.1.19}), para
+todo $k$, logo a $M/(\sum_{i\leq n}f_iM)$, o que prova o corolário.
+\end{proof}
+
+\begin{proposition}[15.1.21]
+\label{0.15.1.21-fr}
+Sejam $A$, $B$ dois anéis locais noetherianos, $\varphi:A\to B$ um
+homomorfismo local, $M$ um $B$-módulo de tipo finito, $(f_i)_{1\leq i\leq n}$
+uma sequência $A$-regular formada de elementos do ideal maximal de $A$. As
+propriedades seguintes são equivalentes~:
+\begin{enumerate}
+  \item[\textup{a)}] $M$ é um $A$-módulo plano.
+  \item[\textup{b)}] Se $\mathfrak{J}$ é o ideal $\sum_{i\leq n}f_iA$,
+  $M/\mathfrak{J}M$ é um $A/\mathfrak{J}$-módulo plano e a sequência $(f_i)$
+  é $M$-regular.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+O fato de que \emph{a)} implica \emph{b)} resulta de (\EGALink{0.15.1.13}{15.1.13}) e de
+($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.10.2.2}{10.2.2}). Inversamente, se a sequência $(f_i)$ é
+$M$-regular, ela é $M$-quase-regular (\EGALink{0.15.1.9}{15.1.9}), logo o homomorfismo
+(\EGALink{0.15.1.1.1}{15.1.1.1}) é bijetivo. Mas, como a sequência $(f_i)_{1\leq i\leq n}$ também é
+suposta $A$-regular, ela é $A$-quase-regular (\EGALink{0.15.1.9}{15.1.9}), e
+o homomorfismo canônico (\EGALink{0.15.1.1.1}{15.1.1.1}) correspondente
+$(A/\mathfrak{J})[T_1,\ldots,T_n]\to\gr_\bullet(A)$ é bijetivo.
+Conclui-se que o homomorfismo canônico ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.10.1.1.2}{10.1.1.2})
+\[
+  \gr_0(M)\otimes_{A/\mathfrak{J}}\gr_\bullet(A)
+  \longrightarrow\gr_\bullet(M)
+\]
+é bijetivo. A conclusão resulta então de ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.10.2.2}{10.2.2}),
+sendo os $f_i$ elementos do ideal maximal de $A$ e sendo o homomorfismo $\varphi$
+local.
+\end{proof}
+
+\subsection{Sequências \texorpdfstring{$\mathscr{F}$}{F}-regulares.}
+\label{subsection:0.15.2-fr}
+
+\begin{env}[15.2.1]
+\label{0.15.2.1-fr}
+Sejam $X$ um \emph{espaço anelado}, $\mathscr{F}$ um $\mathcal{O}_X$-Módulo,
+$f_i$ ($1\leq i\leq n$) uma sequência de seções de $\mathcal{O}_X$ sobre
+$X$, $\mathscr{J}$ o Ideal de $\mathcal{O}_X$ gerado pelos $f_i$
+(imagem de $\mathcal{O}_X^n$ pelo homomorfismo
+$\mathcal{O}_X^n\to\mathcal{O}_X$ definido canonicamente pelos $f_i$
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.1.1}{5.1.1})). Os sub-$\mathcal{O}_X$-Módulos
+$\mathscr{J}^k\mathscr{F}$ definem em $\mathscr{F}$ uma \emph{filtração}, e
+põe-se ainda
+$\gr_k(\mathscr{F})=\mathscr{J}^k\mathscr{F}/\mathscr{J}^{k+1}\mathscr{F}$~;
+se $S_k$ é o conjunto dos polinômios homogêneos de grau total $k$ no
+anel $\mathbb{Z}[T_1,\ldots,T_n]$, $S_k$ pode ser considerado um
+feixe simples em $X$, e define-se, como em (\EGALink{0.15.1.1}{15.1.1}), um \emph{homomorfismo
+canônico}
+\[
+\label{0.15.2.1.1-fr}
+  \varphi_k:\gr_0(\mathscr{F})\otimes_{\mathbb Z}S_k
+  \longrightarrow\gr_k(\mathscr{F})
+\tag{15.2.1.1}
+\]
+\oldpage[0\textsubscript{IV-1}]{21}
+da seguinte maneira~: para todo aberto $U$ de $X$ (ou de uma base da
+topologia de $X$), considera-se o homomorfismo (\EGALink{0.15.1.1.1}{15.1.1.1})
+\[
+  \varphi_{k,U}:\gr_0(\Gamma(U,\mathscr{F}))\otimes_{\mathbb Z}S_k
+  \longrightarrow\gr_k(\Gamma(U,\mathscr{F}))
+\]
+definido pelas $n$ seções $f_i|U\in\Gamma(U,\mathcal{O}_X)$, sendo o
+$\Gamma(U,\mathcal{O}_X)$-módulo $\Gamma(U,\mathscr{F})$ filtrado pelos
+submódulos $(\Gamma(U,\mathscr{J}))^k\Gamma(U,\mathscr{F})$. Sendo o
+$\mathcal{O}_X$-Módulo $\gr_k(\mathscr{F})$ associado ao pré-feixe
+$U\leadsto\gr_k(\Gamma(U,\mathscr{F}))$ para todo $k$, os $\varphi_{k,U}$
+definem um homomorfismo de $\mathcal{O}_X$-Módulos (\EGALink{0.15.2.1.1}{15.2.1.1}). Em virtude
+das propriedades de exatidão dos limites indutivos de módulos e de sua
+comutação com os produtos tensoriais, resulta do que precede que, para
+todo $x\in X$, o homomorfismo $(\varphi_k)_x$ dos talos dos dois membros de
+(\EGALink{0.15.2.1.1}{15.2.1.1}) no ponto $x$ identifica-se ao homomorfismo de (\EGALink{0.15.1.1}{15.1.1})
+\[
+\label{0.15.2.1.2-fr}
+  \gr_0(\mathscr{F}_x)\otimes_{\mathbb Z}S_k
+  \longrightarrow\gr_k(\mathscr{F}_x)
+\tag{15.2.1.2}
+\]
+definido pela sequência $((f_i)_x)_{1\leq i\leq n}$ de elementos de
+$\mathcal{O}_x$.
+\end{env}
+
+\begin{env}[15.2.2]
+\label{0.15.2.2-fr}
+Sendo as notações as de (\EGALink{0.15.2.1}{15.2.1}), diremos que a sequência
+$(f_i)_{1\leq i\leq n}$ é \emph{$\mathscr{F}$-regular} se, denotando por
+$f_j\mathscr{F}$ o sub-$\mathcal{O}_X$-Módulo de $\mathscr{F}$ imagem do
+endomorfismo de $\mathscr{F}$ definido por $f_j$, o endomorfismo de
+$\mathscr{F}/(\sum_{j=1}^{i-1}f_j\mathscr{F})$ definido por $f_i$ é \emph{injetivo}
+para $1\leq i\leq n$~; diremos que a sequência $(f_i)$ é
+\emph{$\mathscr{F}$-quase-regular} se os homomorfismos (\EGALink{0.15.2.1.1}{15.2.1.1}) são \emph{injetivos}.
+Resulta dessas definições e das observações de (\EGALink{0.15.2.1}{15.2.1}) que, para que a
+sequência $(f_i)$ seja $\mathscr{F}$-regular (resp.
+$\mathscr{F}$-quase-regular), é necessário e suficiente que, para todo $x\in X$,
+a sequência $((f_i)_x)_{1\leq i\leq n}$ seja \emph{$\mathscr{F}_x$-regular} (resp.
+\emph{$\mathscr{F}_x$-quase-regular}). Toda sequência $\mathscr{F}$-regular é, portanto,
+$\mathscr{F}$-quase-regular (\EGALink{0.15.1.9}{15.1.9})~; a recíproca é verdadeira se
+$\mathscr{F}$ é um $\mathcal{O}_X$-Módulo \emph{de tipo finito}, se os
+$\mathcal{O}_x$ são anéis \emph{noetherianos} para todo $x\in X$ e se, além disso,
+os $(f_i)_x$ pertencem ao \emph{radical} de $\mathcal{O}_x$ para todo $x\in X$
+(\EGALink{0.15.1.11}{15.1.11}).
+
+Se $X=\operatorname{Spec}(A)$ é um esquema afim, e
+$\mathscr{F}=\widetilde{M}$,
+resulta de (\textbf{I}, \EGALink{I.1.3}{1.3}) que, para que a sequência $(f_i)$ seja
+$\mathscr{F}$-regular (resp. $\mathscr{F}$-quase-regular), é necessário e
+suficiente que seja $M$-regular (resp. $M$-quase-regular).
+
+Quando $\mathscr{F}=\mathcal{O}_X$, suprimir-se-á a menção de
+$\mathscr{F}$ nas definições precedentes.
+\end{env}
+
+\begin{remark}[15.2.3]
+\label{0.15.2.3-fr}
+Quando $X=\operatorname{Spec}(A)$ e
+$\mathfrak{J}=\sum_{i=1}^n f_iA$, a sequência $(f_j)$ é
+quase-regular para \emph{todo} $A$-módulo $M$ em todo aberto $U$ \emph{que não intersecta}
+$V(\mathfrak{J})$, pois, em todo ponto $x\in U$, tem-se
+$\mathfrak{J}_x=\mathcal{O}_x$ e os dois membros de (\EGALink{0.15.2.1.2}{15.2.1.2}) são nulos. A
+noção de sequência $\widetilde{M}$-regular só tem interesse, portanto, na vizinhança
+dos pontos de $V(\mathfrak{J})$.
+\end{remark}
+
+\begin{proposition}[15.2.4]
+\label{0.15.2.4-fr}
+Sejam $X$ um espaço anelado, $\mathscr{F}$ um $\mathcal{O}_X$-Módulo coerente,
+$x$ um ponto de $X$, $(f_i)_{1\leq i\leq n}$ uma sequência de elementos de
+$\Gamma(X,\mathcal{O}_X)$. Se a sequência $((f_i)_x)_{1\leq i\leq n}$ é
+$\mathscr{F}_x$-regular, existe uma vizinhança aberta $U$ de $x$ tal que a
+sequência $(f_i|U)_{1\leq i\leq n}$ seja $(\mathscr{F}|U)$-regular.
+\end{proposition}
+
+\begin{proof}
+Com efeito, para $1\leq i\leq n$, o $\mathcal{O}_X$-Módulo
+$\mathscr{F}/(\sum_{j=1}^{i-1}f_j\mathscr{F})$ é coerente
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.3.4}{5.3.4}), logo o mesmo ocorre com o núcleo do
+endomorfismo desse $\mathcal{O}_X$-Módulo definido por $f_i$
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.3.4}{5.3.4})~; como o talo no ponto $x$ desse núcleo é nulo,
+o mesmo ocorre com sua restrição a uma vizinhança de $x$
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.2.2}{5.2.2}).
+\end{proof}
+
+\oldpage[0\textsubscript{IV-1}]{22}
+\begin{proposition}[15.2.5]
+\label{0.15.2.5-fr}
+Seja $u=(\psi,\theta):X\to Y$ um morfismo plano de espaços anelados
+\textup{($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.7.1}{6.7.1})}~; sejam $\mathscr{F}$ um
+$\mathcal{O}_Y$-Módulo, $\mathscr{G}=u^*(\mathscr{F})$,
+$(f_i)_{1\leq i\leq n}$ uma sequência de elementos de
+$\Gamma(Y,\mathcal{O}_Y)$, $(g_i)_{1\leq i\leq n}$ a sequência de suas imagens
+$g_i=\theta(f_i)\in\Gamma(Y,u_*(\mathcal{O}_X))=\Gamma(X,\mathcal{O}_X)$. Se
+a sequência $(f_i)$ é $\mathscr{F}$-regular, a sequência $(g_i)$ é
+$\mathscr{G}$-regular. A recíproca é verdadeira se $u$ é um morfismo
+fielmente plano \textup{($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.7.8}{6.7.8})}.
+\end{proposition}
+
+\begin{proof}
+Sejam $x$ um ponto de $X$, $y=u(x)=\psi(x)$~; tem-se
+\[
+  \mathscr{G}_x=\psi_x^*(\mathscr{F}_y)
+  \otimes_{\psi_x^*(\mathcal{O}_y)}\mathcal{O}_x,
+  \qquad\text{e}\qquad
+  (g_i)_x=\theta_x^\sharp(\psi_x^*((f_i)_y))~;
+\]
+como, por hipótese,
+$\theta_x^\sharp:\psi_x^*(\mathcal{O}_y)\to\mathcal{O}_x$ faz de
+$\mathcal{O}_x$ um $\psi_x^*(\mathcal{O}_y)$-módulo plano, e o funtor
+$\psi^*$ é exato, a primeira afirmação resulta da afirmação correspondente
+de (\EGALink{0.15.1.14}{15.1.14})~; o mesmo ocorre com a segunda, levando em conta que
+a hipótese de que $u$ é fielmente plano significa que $\psi$ é sobrejetivo e
+que $\theta_x^\sharp$ faz de $\mathcal{O}_x$ um
+$\psi_x^*(\mathcal{O}_y)$-módulo fielmente plano.
+\end{proof}

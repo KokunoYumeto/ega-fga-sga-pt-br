@@ -1,0 +1,1643 @@
+\section{Imersões regulares e planicidade normal}
+\label{section:IV.19}
+
+Esta seção é dedicada, por um lado, ao estudo das \emph{imersões regulares} (\EGALink{IV.16.9.2}{16.9.2}) $Y\to X$ de pré-esquemas, especialmente quando $X$ e $Y$ são planos sobre um mesmo pré-esquema $S$; por outro lado, apresenta complementos sobre as sequências $M$-regulares e a planicidade normal, generalizando, em particular, resultados de planicidade estabelecidos por H. Hironaka em sua teoria da resolução de singularidades [35].
+
+%
+
+%
+\subsection{Propriedades das imersões regulares.}
+\EGAReaderTarget{ega4.c04.subsec.19-1}{subsection:IV.19.1}
+
+\begin{proposition}[19.1.1]
+\label{IV.19.1.1}
+Sejam $X$ um pré-esquema localmente noetheriano, $j:Y\to X$ uma imersão e $y$ um ponto regular de $Y$. Para que $j$ seja uma imersão regular no ponto $y$, é necessário e suficiente que $X$ seja regular no ponto $j(y)$.
+\end{proposition}
+
+Levando em conta (\EGALink{IV.16.9.10}{16.9.10}), basta demonstrar o
+
+\begin{corollary}[19.1.2]
+\EGAReaderTarget{ega4.c04.cor.19-1-2}{IV.19.1.2}
+Sejam $A$ um anel local noetheriano e $\mathfrak J$ um ideal de $A$; supõe-se que o anel quociente $B=A/\mathfrak J$ seja regular. Para que $A$ seja regular, é necessário e suficiente que o ideal $\mathfrak J$ seja regular.
+\end{corollary}
+
+Com efeito, se $A$ é regular, sabe-se (\textbf{0}, \EGALink{0.17.1.9}{17.1.9}) que $\mathfrak J$ é gerado por uma parte de um sistema regular de parâmetros de $A$, logo $\mathfrak J$ é regular. Reciprocamente, se $\mathfrak J$ é regular e $(x_i)_{1\leq i\leq r}$ é uma sequência $A$-regular que gera $\mathfrak J$, então $(x_i)$ faz parte de um sistema de parâmetros de $A$ (\textbf{0}, \EGALink{0.16.4.1}{16.4.1}), e deduz-se de (\textbf{0}, \EGALink{0.17.1.7}{17.1.7}) que $A$ é regular.
+
+\begin{definition}[19.1.3]
+\EGAReaderTarget{ega4.c04.def.19-1-3}{IV.19.1.3}
+Sejam $X$ um pré-esquema, $Y$ um subpré-esquema de $X$ e $U$ um aberto de $X$ que contém $Y$ e tal que $Y$ seja definido por um Ideal $\mathscr J$ de $\sh{O}_U$; supõe-se que $\mathscr J/\mathscr J^2$ seja um $\sh{O}_U/\mathscr J$-módulo localmente livre \textup{(como ocorre se $Y$ está imerso quase-regularmente em $X$)}. Para todo $y\in Y$, chama-se codimensão transversal de $Y$ em $X$ no ponto $y$, e denota-se por $\operatorname{codim}_y^*(Y,X)$, o posto do $(\sh{O}_y/\mathfrak J_y)$-módulo livre $\mathscr J_y/\mathscr J_y^2$. Se $f:Z\to X$ é uma imersão de imagem $Y$, chama-se igualmente codimensão transversal de $f$ no ponto $z\in Z$ a codimensão tranversal em $X$, no ponto $f(z)$, do subpré-esquema $Y$.
+\end{definition}
+
+\begin{proposition}[19.1.4]
+\label{IV.19.1.4}
+Sejam $X$ um pré-esquema localmente noetheriano e $Y$ um subpré-esquema de $X$ imerso regularmente; então, para todo $y\in Y$, tem-se
+\begin{equation}
+  \operatorname{codim}_y^*(Y,X)=\operatorname{codim}_y(Y,X).
+  \tag{19.1.4.1}\label{IV.19.1.4.1}
+\end{equation}
+\end{proposition}
+
+Em virtude de (\EGALink{IV.5.1.3.2}{5.1.3.2}), $\operatorname{codim}_y(Y,X)$ é igual ao menor valor das dimensões dos anéis locais $A=\sh{O}_{X,z}$, onde $z$ é um ponto genérico de uma componente
+\oldpage[IV-4]{186}
+
+irredutível de $Y$ que contém $y$; como tal ponto $z$ pertence a toda vizinhança de $y$ em $X$, $\mathscr J_z/\mathscr J_z^2$ é um $A$-módulo livre de posto $n=\operatorname{codim}_y^*(Y,X)$; basta, pois, verificar que $\dim(A)=n$. Ora, como $z$ é um ponto maximal do subpré-esquema $Y$ definido por $\mathscr J$, tem-se $\dim(\sh{O}_{X,z}/\mathscr J_z)=0$, de modo que $\mathscr J_z$ é um \emph{ideal de definição} do anel local noetheriano $A$; além disso, a hipótese de que $\mathscr J$ é quase-regular implica que $\mathscr J_z^m/\mathscr J_z^{m+1}$ é um $(A/\mathscr J_z)$-módulo livre de posto $\binom{m+n\setmin 1}{n\setmin 1}$; se $r$ é o comprimento do anel artiniano $A/\mathscr J_z$, o comprimento de $\mathscr J_z^m/\mathscr J_z^{m+1}$ é, portanto, $r\binom{m+n\setmin 1}{n\setmin 1}$; o polinômio de Hilbert--Samuel de $A$ para a filtração $\mathscr J_z$-pré-ádica é então de grau $n$, o que demonstra a proposição (\textbf{0}, \EGALink{0.16.2.3}{16.2.3}).
+
+Em virtude de (\EGALink{IV.19.1.4}{19.1.4}), diz-se doravante «codimensão» em vez de «codimensão transversal» quando se tratar de um subpré-esquema $Y$ imerso regularmente em $X$ (\emph{mesmo} quando $X$ não é localmente noetheriano).
+
+\begin{proposition}[19.1.5]
+\label{IV.19.1.5}
+\begin{enumerate}
+  \item[\textup{(i)}] Para que uma imersão $j:Y\to X$ seja aberta, é necessário e suficiente que seja regular e de codimensão $0$ em todo ponto.
+  \item[\textup{(ii)}] Sejam $f:Y\to X$ uma imersão regular \textup{(resp.} quase-regular\textup{)} $g:X'\to X$ um morfismo plano e $Y'=Y\times_X X'$; então o morfismo $f'=f_{(X')}:Y'\to X'$ é uma imersão regular \textup{(resp.} quase-regular\textup{)}, e para todo $y'\in Y'$, se $y$ é a projeção de $y'$ em $Y$, a codimensão de $f'$ no ponto $y'$ é igual à codimensão de $f$ no ponto $y$. Reciprocamente, se $f$ é uma imersão e $g:X'\to X$ um morfismo fielmente plano e quase-compacto, então, se $f'$ é uma imersão quase-regular, o mesmo vale para $f$.
+  \item[\textup{(iii)}] Se $f:Y\to X$ e $g:Z\to Y$ são imersões regulares, então $f\circ g:Z\to X$ é uma imersão regular, e para todo $z\in Z$, a codimensão de $f\circ g$ no ponto $z$ é a soma da codimensão de $g$ no ponto $z$ e da codimensão de $f$ no ponto $g(z)$. Além disso, a sequência de homomorfismos canônicos \textup{(\EGALink{IV.16.2.7.1}{16.2.7.1})}
+\begin{equation}
+  0\longrightarrow g^*(\sh{N}_{Y/X})\longrightarrow\sh{N}_{Z/X}\longrightarrow\sh{N}_{Z/Y}\longrightarrow0
+  \tag{19.1.5.1}\label{IV.19.1.5.1}
+\end{equation}
+é exata, e para todo $z\in Z$ existe uma vizinhança de $z$ em $Z$ na qual as restrições dos homomorfismos dessa sequência formam uma sequência cindida.
+  \item[\textup{(iv)}] Sejam $X$ um pré-esquema localmente noetheriano, $f:Y\to X$ e $g:Z\to Y$ duas imersões, e $z$ um ponto de $Z$. As condições seguintes são equivalentes:
+  \begin{enumerate}
+    \item[\textup{a)}] $g$ é uma imersão regular no ponto $z$ e $f$ uma imersão regular no ponto $g(z)$.
+    \item[\textup{b)}] $g$ e $f\circ g$ são imersões regulares no ponto $z$.
+    \item[\textup{c)}] $f\circ g$ é uma imersão regular no ponto $z$, $f$ é uma imersão regular no ponto $g(z)$, e a sequência de homomorfismos canônicos \textup{(\EGALink{IV.19.1.5.1}{19.1.5.1})}, restrita a uma vizinhança aberta suficientemente pequena de $z$ em $Z$, é exata e cindida.
+  \end{enumerate}
+  \item[\textup{(v)}] Sejam $X$ um pré-esquema localmente noetheriano, $f:Y\to X$ e $g:Z\to Y$ duas imersões, e $z$ um ponto de $Z$; suponhamos que $y=g(z)$ seja um ponto regular de $Y$ e que $x=f(g(z))$ seja um ponto regular
+
+
+
+de $X$ \textup{(o que implica, por (\EGALink{IV.19.1.1}{19.1.1}), que $f$ é uma \emph{imersão regular} no ponto $g(z)$)}; então, 
+\oldpage[IV-4]{187}
+para que $f\circ g$ seja uma imersão regular no ponto $z$, é necessário e suficiente que $g$ seja uma imersão regular no ponto $z$.
+\end{enumerate}
+\end{proposition}
+
+A afirmação (i) é outra maneira de expressar (\EGALink{IV.16.1.10}{16.1.10}). Para demonstrar a primeira afirmação de (ii), pode-se limitar ao caso em que $Y$ é um subpré-esquema fechado de $X$ definido por um ideal regular (resp. quase-regular) $\mathscr J$; então $Y'$ é o subpré-esquema fechado de $X'$ definido pelo ideal $g^*(\mathscr J)\sh{O}_{X'}$ (\textbf{I}, \EGALink{I.4.4.5}{4.4.5}), que se identifica aqui com $g^*(\mathscr J)$, pois $g$ é plano; substituindo $X$ por um aberto afim suficientemente pequeno, pode-se supor que $\mathscr J$ admite uma sequência regular (resp. quase-regular) de geradores $f_i$ (seções de $\sh{O}_X$ sobre $X$). Se a sequência $(f_i)$ é regular, o mesmo vale para a sequência $(f_i\otimes1)$ (que gera $g^*(\mathscr J)\sh{O}_X$), em virtude de (\textbf{0}, \EGALink{0.15.2.5}{15.2.5}); o resultado análogo para as sequências quase-regulares decorre imediatamente da planicidade de $g$ e do critério (\EGALink{IV.16.9.4}{16.9.4}). Do mesmo modo, se $g$ é fielmente plano e quase-compacto, e se $g^*(\mathscr J)$ é quase-regular, $\mathscr J$ é de tipo finito em virtude de (\EGALink{IV.2.5.2}{2.5.2}); por planicidade, tem-se $g^*(\mathscr J)/g^*(\mathscr J)^2=g^*(\mathscr J/\mathscr J^2)$, de modo que, como $g^*(\mathscr J/\mathscr J^2)$ é localmente livre por hipótese (\EGALink{IV.16.9.4}{16.9.4}), o mesmo vale para $\mathscr J/\mathscr J^2$ (\EGALink{IV.2.5.2}{2.5.2}). Por fim, a condição (iii) de (\EGALink{IV.16.9.4}{16.9.4}) relativa a $g^*(\mathscr J)$ implica a mesma condição para $\mathscr J$ em virtude da planicidade fiel de $g$ (\EGALink{IV.2.2.7}{2.2.7}). Conclui-se, portanto, de (\EGALink{IV.16.9.4}{16.9.4}) que $\mathscr J$ é quase-regular.
+
+Para demonstrar (iii), pode-se igualmente supor que $Y$ e $Z$ são subpré-esquemas fechados de $X$, definidos respectivamente por ideais $\mathscr J$, $\mathscr K$ de $\sh{O}_X$ tais que $\mathscr J\subset\mathscr K$; além disso, pode-se supor que existem seções $f_i$ ($1\leq i\leq m$) de $\mathscr J$ sobre $X$ que geram $\mathscr J$ e tais que, para $1\leq i\leq m$, o endomorfismo de $\sh{O}_X/(\sum_{j=1}^{i-1}f_j\sh{O}_X)$ definido por $f_i$ seja injetivo, e seções $\overline f_i$ ($m+1\leq i\leq n$) de $\mathscr K/\mathscr J$ sobre $X$ que geram $\mathscr K/\mathscr J$ e tais que, para $m+1\leq i\leq n$, o endomorfismo de
+$(\sh{O}_X/\mathscr J)/(\sum_{j=m+1}^{i-1}\overline f_i(\sh{O}_X/\mathscr J))$
+definido por $\overline f_i$ seja injetivo. Para todo $z\in Z$, seja $U$ uma vizinhança aberta de $z$ em $X$ tal que exista uma seção $f_i$ de $\mathscr K$ sobre $U$, tal que $\overline f_i|U$ seja sua classe em $\Gamma(U,\mathscr K/\mathscr J)$ para $m+1\leq i\leq n$; então
+$(\sh{O}_X/\mathscr J)/(\sum_{j=m+1}^{i-1}(\sh{O}_X/\mathscr J))$
+restrito a $U$ é isomorfo a
+$\sh{O}_U/((\mathscr J|U)+\sum_{j=m+1}^{i-1}f_j\sh{O}_U)=\sh{O}_U/(\sum_{j=1}^{i-1}f_j\sh{O}_U)$
+e vê-se, portanto, que a sequência $(f_i)_{1\leq i\leq n}$ é regular em $\sh{O}_U$; como ela gera $\mathscr K|U$, isso demonstra a primeira afirmação de (iii). Para demonstrar a última afirmação de (iii), pode-se limitar (com as mesmas notações) ao caso em que as imagens $t_i$ dos $f_i$ em $\mathscr K/\mathscr K^2$ (para $1\leq i\leq n$) formem uma base desse $\sh{O}_X/\mathscr K$-módulo (\EGALink{IV.16.9.5}{16.9.5}); pela mesma razão, pode-se supor que os $t_i$ tais que $1\leq i\leq m$ são as imagens canônicas dos elementos de uma base do $\sh{O}_X/\mathscr K$-módulo $g^*(\mathscr J/\mathscr J^2)$, e que as imagens canônicas $\overline t_i$ dos $t_i$ em $(\mathscr K/\mathscr J)/(\mathscr K/\mathscr J)^2$, para $m+1\leq i\leq n$, formam uma base desse $\sh{O}_X$-$\mathscr K$-módulo. Isso conclui a demonstração de (iii).
+
+Passemos à demonstração de (iv). O fato de que \emph{a)} implica \emph{c)} resulta de (iii). Demonstremos que \emph{c)} implica \emph{a)}. Ponhamos novamente $A=\sh{O}_{X,f(g(z))}$, de modo que $\sh{O}_{Y,g(z)}=A/\mathfrak J$,
+
+\oldpage[IV-4]{188}
+
+$\sh{O}_{Z,z}=A/\mathfrak K$ com $\mathfrak J\subset\mathfrak K$. Por hipótese, $\mathfrak J$ e $\mathfrak K$ são ideais regulares de $A$ e tem-se uma sequência exata cindida
+\[
+  0\longrightarrow\mathfrak J/\mathfrak J\mathfrak K\longrightarrow\mathfrak K/\mathfrak K^2\longrightarrow(\mathfrak K/\mathfrak J)/(\mathfrak K/\mathfrak J)^2\longrightarrow0
+\]
+(cf. (\EGALink{IV.16.2.7}{16.2.7})). Isso implica que existem elementos $f_j$ ($1\leq j\leq r+s$) de $\mathfrak K$ cujas imagens $f'_j$ em $\mathfrak K/\mathfrak K^2$ formam uma base desse $(A/\mathfrak K)$-módulo, e tais, além disso, que os $f_j$ de índice $j\leq r$ pertencem a $\mathfrak J$ e suas imagens em $\mathfrak J/\mathfrak J\mathfrak K$ formam uma base desse $(A/\mathfrak K)$-módulo. Os $f_j$ para $1\leq j\leq r+s$ geram, portanto, $\mathfrak K$, e os $f_j$ para $1\leq j\leq r$ geram $\mathfrak J$ porque $A$ é noetheriano (Bourbaki, \emph{Alg. comm.}, cap. II, \textsection~3, n\textsuperscript{o}~2, prop. 5); como $\mathfrak K$ é um ideal regular, deduz-se de (\EGALink{IV.16.9.5}{16.9.5}) que a sequência $(f_j)_{1\leq j\leq r+s}$ é regular. Por definição, as imagens de $f_{r+1},\ldots,f_{r+s}$ em $\mathfrak K/\mathfrak J$ formam, portanto, uma sequência regular nesse $(A/\mathfrak J)$-módulo, o que conclui a demonstração de que \emph{c)} implica \emph{a)} em (iv).
+
+Por fim, levando em conta (\EGALink{IV.16.9.10}{16.9.10}), é imediato que (v), assim como a equivalência de \emph{a)} e \emph{b)} em (iv), decorrem do
+
+\begin{corollary}[19.1.6]
+\label{IV.19.1.6}
+Sejam $A$ um anel local noetheriano, $\mathfrak J$, $\mathfrak K$ dois ideais de $A$ contidos em seu ideal maximal $\mathfrak m$ e tais que $\mathfrak J\subset\mathfrak K$, $A'=A/\mathfrak J$, $\mathfrak K'=\mathfrak K/\mathfrak J$. Então:
+\begin{enumerate}
+  \item[\textup{(i)}] Se $\mathfrak J$ e $\mathfrak K'$ são ideais regulares, o mesmo vale para $\mathfrak K$.
+  \item[\textup{(ii)}] Se $\mathfrak K$ e $\mathfrak K'$ são ideais regulares, o mesmo vale para $\mathfrak J$.
+  \item[\textup{(iii)}] Suponhamos que os anéis $A$ e $A'=A/\mathfrak J$ sejam regulares. Para que o ideal $\mathfrak K$ seja regular, é necessário e suficiente que $\mathfrak K'$ o seja.
+\end{enumerate}
+\end{corollary}
+
+A afirmação (i) é um caso particular de (\EGALink{IV.19.1.5}{19.1.5}, (iii)). Para demonstrar (ii), consideremos o homomorfismo sobrejetivo canônico $u:\mathfrak K/\mathfrak K^2\to\mathfrak K'/\mathfrak K'^2=\mathfrak K/(\mathfrak K^2+\mathfrak J)$. Como, por hipótese, $\mathfrak K/\mathfrak K^2$ e $\mathfrak K'/\mathfrak K'^2$ são $(A/\mathfrak K)$-módulos livres, cujos postos respectivos denotaremos por $p+q$ e $q$, o núcleo de $u$ é um $(A/\mathfrak K)$-módulo \emph{projetivo} (Bourbaki, \emph{Alg.}, cap. II, 3\textsuperscript{a} ed., \textsection~2, n\textsuperscript{o}~2, prop. 4), e portanto \emph{livre} de posto $p$, pois $A/\mathfrak K$ é um anel local noetheriano ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.10.1.3}{10.1.3}); em outras palavras, existe uma base de $\mathfrak K/\mathfrak K^2$ cujos $p$ primeiros elementos formam uma base de $(\mathfrak K^2+\mathfrak J)/\mathfrak K^2$. Isso significa também (em virtude do lema de Nakayama) que existe um sistema de geradores $(f_i)_{1\leq i\leq p+q}$ de $\mathfrak K$, formando uma sequência regular em $A$, tal que a sequência $(f_i)_{1\leq i\leq p}$ é formada por elementos de $\mathfrak J$; trata-se de demonstrar que essa última sequência gera $\mathfrak J$. Para isso, denotemos por $\mathfrak J'\subset\mathfrak J$ o ideal que ela gera; considerando o anel $A/\mathfrak J'$, vê-se que se reduz a demonstrar o lema seguinte:
+
+\begin{lemma}[19.1.6.1]
+\label{IV.19.1.6.1}
+Sejam $B$ um anel local noetheriano de ideal maximal $\mathfrak n$, $(g_j)_{1\leq j\leq q}$ uma sequência regular em $B$ de elementos de $\mathfrak n$, $\mathfrak b$ o ideal que ela gera, e $\mathfrak c\subset\mathfrak b$ um ideal tal que as imagens canônicas dos $g_j$ em $B/\mathfrak c$ continuem formando uma sequência regular nesse anel. Então $\mathfrak c=0$.
+\end{lemma}
+
+Como o lema é trivial para $q=0$, raciocinemos por indução sobre $q$. A hipótese de indução, aplicada ao anel $B/g_1B$ e às imagens canônicas dos $g_j$ ($2\leq j\leq q$)
+
+\oldpage[IV-4]{189}
+
+e de $\mathfrak c$ nesse anel quociente, mostra que $\mathfrak c\subset g_1B$. Seja $\mathfrak d$ o ideal de $B$ formado pelos $x\in B$ tais que $g_1x\in\mathfrak c$; tem-se então $\mathfrak c=g_1\mathfrak d$; mas, como por hipótese $g_1$ é regular em $B/\mathfrak c$, tem-se necessariamente $\mathfrak d=\mathfrak c$, e portanto $\mathfrak c=g_1\mathfrak c$. Como $\mathfrak c$ é de tipo finito e $g_1$ está contido no radical de $B$, o lema de Nakayama mostra que $\mathfrak c=0$.
+
+Demonstremos, por fim, a afirmação (iii) de (\EGALink{IV.19.1.6}{19.1.6}). Em virtude de (i) e de (\EGALink{IV.19.1.2}{19.1.2}), basta verificar que, se $\mathfrak K$ é regular, o mesmo vale para $\mathfrak K'$. Observemos que $\mathfrak J$ é regular (\EGALink{IV.19.1.2}{19.1.2}), e raciocinemos por indução sobre o posto $q$ do $(A/\mathfrak J)$-módulo livre $\mathfrak J/\mathfrak J^2$. Se $q=0$, tem-se $\mathfrak J=0$ pelo lema de Nakayama e a afirmação é trivial. Como $A$ e $A/\mathfrak J$ são regulares, sabe-se (\textbf{0}, \EGALink{0.17.1.9}{17.1.9}) que $\mathfrak J$ é gerado por uma parte com $q$ elementos de um sistema regular de parâmetros de $A$; portanto, se $f$ é um dos elementos desse sistema de geradores de $\mathfrak J$, $A_1=A/fA$ é regular e $f\notin\mathfrak m^2$ (\textbf{0}, \EGALink{0.17.1.8}{17.1.8}). Sejam $\mathfrak J_1$, $\mathfrak K_1$ as imagens canônicas de $\mathfrak J$, $\mathfrak K$ em $A_1$; tem-se $\mathfrak J_1\subset\mathfrak K_1$, $A_1/\mathfrak J_1=A/\mathfrak J$, logo $A_1/\mathfrak J_1$ é regular e, por conseguinte, $\mathfrak J_1$ é um ideal regular (\EGALink{IV.19.1.2}{19.1.2}). Demonstremos que $\mathfrak K_1$ é um ideal regular em $A_1$; como $\mathfrak K$ é um ideal regular em $A$, basta demonstrar que $f$ faz parte de um sistema regular de geradores de $\mathfrak K$, e para isso (\EGALink{IV.16.9.5}{16.9.5}) basta demonstrar que a imagem de $f$ em $\mathfrak K/(\mathfrak K^2+\mathfrak m\mathfrak K)=\mathfrak K/\mathfrak m\mathfrak K$ faz parte de uma base desse $(A/\mathfrak m)$-espaço vetorial; em outras palavras, que $f\notin\mathfrak m\mathfrak K$, o que decorre, de fato, de $f\notin\mathfrak m^2$. Então, como $\mathfrak J_1/\mathfrak J_1^2$ é um $(A_1/\mathfrak J_1)$-módulo livre de posto $q\setmin 1$, a hipótese de indução mostra que $\mathfrak K'_1=\mathfrak K_1/\mathfrak J_1$ é um ideal regular de $A_1/\mathfrak J_1$; e como $\mathfrak K'$ se identifica com $\mathfrak K'_1$ no isomorfismo canônico entre $A/\mathfrak J$ e $A_1/\mathfrak J_1$, $\mathfrak K'$ é regular. C.Q.D.
+
+\begin{remarks}[19.1.7]
+\label{IV.19.1.7}
+\begin{enumerate}
+  \item[(i)] Não sabemos se a composta de duas imersões quase-regulares é quase-regular.
+  \item[(ii)] Num espaço anelado em anéis locais $X$, para todo ideal $\mathscr J$ de $\sh{O}_X$, $\sh{O}_X/\mathscr J$ é de tipo finito e tem, portanto, suporte fechado em $X$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.2.2}{5.2.2}). Podem-se então definir, como em (\textbf{I}, \EGALink{I.4.1.3}{4.1.3} e \EGALink{I.4.2.1}{4.2.1}), as noções de subespaço anelado (localmente fechado) de $X$ definido por um ideal $\mathscr J$ de um feixe $\sh{O}_U$, onde $U$ é um aberto de $X$, e a noção de imersão. As definições de imersões quase-regulares e regulares e de codimensão transversal aplicam-se então sem modificação, e os resultados de (\EGALink{IV.19.1.4}{19.1.4}, (i) a (iv)) continuam válidos, supondo na segunda afirmação de (i) e em (iv) que o feixe $\sh{O}_X$ seja coerente e os anéis locais $\sh{O}_{X,x}$ noetherianos; quanto a (ii), é preciso \emph{definir} $Y'$ como o subespaço anelado definido pelo $\sh{O}_{X'}$-ideal $g^*(\mathscr J)$; as demonstrações permanecem inalteradas.
+\end{enumerate}
+\end{remarks}
+
+\begin{env}[19.1.8]
+\label{IV.19.1.8}
+Já assinalamos (em particular em (\EGALink{IV.16.9.6}{16.9.6}, (ii))) que, nos anéis não noetherianos, a noção de «sequência regular» de elementos do anel não possui as propriedades que a tornariam utilizável. Pesquisas recentes parecem mostrar que a noção que, nesse caso, deve substituir a de sequência regular é a de uma sequência $\mathbf f=(f_1,\ldots,f_n)$ com a propriedade de que o complexo da álgebra exterior $\mathrm K_0(\mathbf f,M)$ (\textbf{III}, \EGALink{III.1.1.3}{1.1.3}) tenha \emph{sua homologia nula em graus $>0$} (cf. (\textbf{III}, \EGALink{III.1.1.4}{1.1.4})); veja-se em particular A. Grothendieck, Séminaire de géométrie algébrique, 1966, de próxima publicação.
+\end{env}
+
+%
+
+%
+\subsection{Imersões transversalmente regulares}
+\EGAReaderTarget{ega4.c04.subsec.19-2}{subsection:IV.19.2}
+
+\oldpage[IV-4]{190}
+
+\begin{definition}[19.2.1]
+\EGAReaderTarget{ega4.c04.def.19-2-1}{IV.19.2.1}
+Sejam $u:X\to S$ um morfismo de pré-esquemas e $\mathscr F$ um $\sh{O}_X$-módulo quase-coerente. Diz-se que uma sequência $(f_i)_{1\leq i\leq n}$ de seções de $\mathscr F$ sobre $X$ é \emph{transversalmente $\mathscr F$-regular relativamente a $S$ (\emph{ou} relativamente a $u$)} se a sequência $(f_i)$ é $\mathscr F$-regular e os $\sh{O}_X$-módulos
+$\mathscr F/(\sum_{j\leq i}f_j\mathscr F)$
+são planos sobre $S$ para $0\leq i\leq n$. Diz-se que um ideal quase-coerente $\mathscr J$ de $\sh{O}_X$ é \emph{transversalmente regular relativamente a $S$ (\emph{ou} relativamente a $u$) num ponto} $x\in\operatorname{Supp}(\sh{O}_X/\mathscr J)$ se existe uma vizinhança aberta $U$ de $x$ e uma sequência finita $(f_i)$ de seções de $\mathscr J$ sobre $U$ que é transversalmente $\sh{O}_U$-regular relativamente a $S$ e gera $\mathscr J|U$.
+
+
+\end{definition}
+
+Numa $A$-álgebra $B$, diz-se que um ideal $\mathfrak J$ é \emph{transversalmente regular} relativamente a $A$ se $\mathscr J=\widetilde{\mathfrak J}$ é transversalmente regular relativamente a $S=\Spec(A)$ em todo ponto de $V(\mathfrak J)$ em $\Spec(B)$.
+
+
+\begin{definition}[19.2.2]
+\EGAReaderTarget{ega4.c04.def.19-2-2}{IV.19.2.2}
+Sejam $S$ um pré-esquema, $X$, $Y$ dois $S$-pré-esquemas e $u:Y\to X$ um $S$-morfismo que é uma imersão. Diz-se que $u$ é uma imersão \emph{transversalmente regular relativamente a $S$} num ponto $y\in Y$ se existe uma vizinhança $V$ de $u(y)$ em $X$ tal que o subpré-esquema induzido sobre $u(Y)\cap V$ pelo subpré-esquema de $X$ associado a $u$ seja definido por um ideal de $\sh{O}_U$ transversalmente regular relativamente a $S$ no ponto $u(y)$.
+
+
+\end{definition}
+
+É claro que o conjunto dos pontos de $Y$ nos quais uma imersão é transversalmente regular relativamente a $S$ é \emph{aberto} em $Y$; se ele é igual a $Y$, diz-se simplesmente que $u$ é uma \emph{imersão transversalmente regular relativamente a $S$}.
+
+Se $S\to T$ é um morfismo \emph{plano}, então, se $\mathscr J$ é um ideal de $\sh{O}_X$ transversalmente regular relativamente a $S$ em $x\in X$, ele também o é relativamente a $T$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.2.1}{6.2.1}). Uma $S$-imersão $Y\to X$ transversalmente regular num ponto $y\in Y$ relativamente a $S$ é, portanto, também uma $T$-imersão transversalmente regular relativamente a $T$ nesse ponto.
+
+
+\begin{proposition}[19.2.3]
+\label{IV.19.2.3}
+Sejam $S$ um pré-esquema, $X$, $Y$ dois $S$-pré-esquemas e $u:Y\to X$ um $S$-morfismo que é uma imersão transversalmente regular relativamente a $S$ num ponto $y\in Y$. Então, para toda mudança de base $S'\to S$, se se põe $X'=X\times_S S'$, $Y'=Y\times_S S'$, a imersão $u'=u_{(S')}:Y'\to X'$ é transversalmente regular relativamente a $S'$ em todo ponto $y'\in Y'$ sobre $y$.
+\end{proposition}
+
+Isso resulta imediatamente da definição e de (\textbf{0}, \EGALink{0.15.1.15}{15.1.15}).
+
+\begin{proposition}[19.2.4]
+\label{IV.19.2.4}
+Sejam $S$ um pré-esquema, $X$, $Y$ dois $S$-pré-esquemas e $u:Y\to X$ um $S$-morfismo que é uma imersão. Supõe-se \textup{ou} que $S$ e $X$ sejam localmente noetherianos, \textup{ou} que os morfismos estruturais $g:X\to S$, $h:Y\to S$ sejam localmente de apresentação finita. Sejam $y$ um ponto de $Y$ e $s$ sua imagem em $S$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $u$ é transversalmente regular relativamente a $S$ no ponto $y$.
+  \item[\textup{b)}] Os morfismos $g$ e $h$ são planos em vizinhanças dos pontos $u(y)$ e $y$, respectivamente, e, se se põe $X_s=g^{-1}(s)$, $Y_s=h^{-1}(s)$, a imersão $u_s:Y_s\to X_s$ é regular no ponto $y$.
+  \item[\textup{b$'$)}] Os morfismos $g$ e $h$ são planos em vizinhanças dos pontos $u(y)$ e $y$, respectivamente, e, para toda mudança de base $S'\to S$, se se põe $X'=X\times_S S'$, $Y'=Y\times_S S'$, a imersão $u'=u_{(S')}:Y'\to X'$ é regular em todo ponto de $Y'$ sobre $y$.
+  \item[\textup{c)}] O morfismo $h$ é plano numa vizinhança do ponto $y$, e a imersão $u$ é regular numa vizinhança do ponto $y$.
+
+\oldpage[IV-4]{191}
+
+  \item[\textup{c$'$)}] O morfismo $h$ é plano numa vizinhança do ponto $y$, e a imersão $u$ é quase-regular numa vizinhança do ponto $y$.
+\end{enumerate}
+\end{proposition}
+
+Já se demonstrou em (\EGALink{IV.19.2.3}{19.2.3}) que \emph{a)} implica \emph{b$'$)} sem hipótese de finitude, e é trivial que \emph{b$'$)} implica \emph{b)}. Demonstremos que \emph{b)} implica \emph{c)}. Para isso, como a questão é local sobre $X$ e sobre $S$, pode-se supor que $Y$ é um subpré-esquema fechado de $X$ definido por um ideal quase-coerente $\mathscr J$ de $\sh{O}_X$, e que $u$ é a injeção canônica. A hipótese de que $\sh{O}_X/\mathscr J$ é $g$-plano implica que a sequência
+\[
+  0\longrightarrow\mathscr J\otimes_{\sh{O}_s}\boldsymbol{k}(s)\longrightarrow\sh{O}_X\otimes_{\sh{O}_s}\boldsymbol{k}(s)\longrightarrow(\sh{O}_X/\mathscr J)\otimes_{\sh{O}_s}\boldsymbol{k}(s)\longrightarrow0
+\]
+é exata ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.1.2}{6.1.2}); portanto, $Y_s$ é o subpré-esquema fechado de $X_s$ definido pelo ideal $\mathscr J_s$ de $\sh{O}_{X_s}=\sh{O}_X\otimes_{\sh{O}_s}\boldsymbol{k}(s)$, que se identifica com $\mathscr J\otimes_{\sh{O}_s}\boldsymbol{k}(s)=\mathscr J/\mathfrak m_s\mathscr J$. Consideremos uma sequência finita $(f_i)$ de seções de $\mathscr J$ sobre uma vizinhança de $y$ em $X$, cujas imagens em
+$\mathscr J_y/(\mathfrak m_s\mathscr J_y+\mathscr J_y^2)$
+formam uma base desse $(\sh{O}_{X,y}/(\mathfrak m_s\sh{O}_{X,y}+\mathscr J_y))$-módulo (que é livre em virtude da hipótese \emph{b)}). Como $X_s$ é localmente noetheriano, deduz-se de (\EGALink{IV.16.9.11}{16.9.11}), (\EGALink{IV.16.9.5}{16.9.5}) e da hipótese \emph{b)} que as imagens $(f_i)_s=f_i\otimes1$, seções de $\mathscr J_s=\mathscr J\otimes_{\sh{O}_s}\boldsymbol{k}(s)$ sobre uma vizinhança de $y$ em $X_s$, formam uma sequência regular que gera a restrição de $\mathscr J_s$ a essa vizinhança. Como $\mathfrak m_s\sh{O}_{X,y}$ está contido no radical de $\sh{O}_{X,y}$, e como nos dois casos considerados $\mathscr J_y$ é um ideal de tipo finito de $\sh{O}_{X,y}$, deduz-se do lema de Nakayama que os $(f_i)_y$ também geram $\mathscr J_y$; como $\mathscr J$ é um ideal de tipo finito de $\sh{O}_X$ nos dois casos considerados, existe uma vizinhança $U$ de $y$ em $X$ tal que os $f_i|U$ geram $\mathscr J|U$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.2.2}{5.2.2}). O fato de que \emph{b)} implica \emph{c)} é então consequência de (\textbf{0}, \EGALink{0.15.1.16}{15.1.16}) quando $S$ e $X$ são localmente noetherianos, e de (\EGALink{IV.11.3.8}{11.3.8}) quando $g$ e $h$ são localmente de apresentação finita; neste último caso, (\EGALink{IV.11.3.8}{11.3.8}) demonstra também a equivalência de \emph{c)} e \emph{c$'$)} (que é trivial quando $X$ e $S$ são localmente noetherianos (\textbf{0}, \EGALink{0.15.1.11}{15.1.11})). Por fim, se \emph{c)} se verifica, para demonstrar \emph{a)} pode-se novamente limitar ao caso em que $Y$ é um subpré-esquema fechado de $X$ definido por $\mathscr J$; por hipótese, existe uma sequência regular $(f_i)$ de seções de $\mathscr J$ sobre uma vizinhança de $y$ em $X$ tal que os $f_i$ geram $\mathscr J|U$ e $h$ é plano em $U$; para ver que \emph{c)} implica \emph{a)}, basta aplicar novamente (\textbf{0}, \EGALink{0.15.1.6}{15.1.6}) quando $S$ e $X$ são localmente noetherianos, e (\EGALink{IV.11.3.8}{11.3.8}) quando $g$ e $h$ são localmente de apresentação finita.
+
+\begin{remarks}[19.2.5]
+\label{IV.19.2.5}
+\begin{enumerate}
+  \item[(i)] Se, na condição \emph{b)}, se suprime a hipótese de que $h$ é plano numa vizinhança de $y$, a condição assim modificada já não implica \emph{a)}. Basta tomar para $S$ o espectro de um anel local que não seja um corpo, para $s$ o ponto fechado de $S$, e pôr $Y=X_s$.
+  \item[(ii)] Suponhamos que $Y$ seja um subpré-esquema fechado de $X$ definido por um ideal quase-coerente $\mathscr J$ de $\sh{O}_X$. No decorrer da demonstração de (\EGALink{IV.19.2.4}{19.2.4}), provou-se que, quando as condições equivalentes dessa proposição são satisfeitas, para todo sistema $(f_i)$ de seções de $\mathscr J$ sobre uma vizinhança de $y$ em $X$, tal que as imagens dos $f_i$ em $\mathscr J_y/(\mathfrak m_s\mathscr J_y+\mathscr J_y^2)$ formem uma base desse $(\sh{O}_{X,y}/(\mathfrak m_s\sh{O}_{X,y}+\mathscr J_y))$-módulo, existe uma vizinhança aberta $U$ de $y$ em $X$ tal que os $f_i|U$ satisfazem as condições da definição (\EGALink{IV.19.2.1}{19.2.1}).
+\end{enumerate}
+\end{remarks}
+
+\oldpage[IV-4]{192}
+
+\begin{corollary}[19.2.6]
+\label{IV.19.2.6}
+Suponhamos \textup{ou} que $S$ e $X$ sejam localmente noetherianos, \textup{ou} que $g$ e $h$ sejam localmente de apresentação finita. Suponhamos, além disso, que as fibras $X_s$ e $Y_s$ sejam pré-esquemas regulares nos pontos $u(y)$ e $y$, respectivamente, e que os morfismos $g$ e $h$ sejam planos em vizinhanças de $u(y)$ e $y$, respectivamente. Então a imersão $Y\to X$ é transversalmente regular no ponto $x$.
+\end{corollary}
+
+Com efeito, deduz-se de (\EGALink{IV.19.1.1}{19.1.1}) que a imersão $Y_s\to X_s$ é regular no ponto $x$, e basta aplicar (\EGALink{IV.19.2.4}{19.2.4}, \emph{b)}).
+
+\begin{proposition}[19.2.7]
+\label{IV.19.2.7}
+\begin{enumerate}
+  \item[\textup{(i)}] Toda $S$-imersão aberta é transversalmente regular relativamente a $S$.
+  \item[\textup{(ii)}] Sejam $f:Y\to X$ uma $S$-imersão e $g:S'\to S$ um morfismo, e ponhamos $X'=X_{(S')}$, $Y'=Y_{(S')}$, $f'=f_{(S')}:Y'\to X'$. Se $f$ é uma imersão transversalmente regular relativamente a $S$, então $f'$ é uma imersão transversalmente regular relativamente a $S'$. A recíproca é verdadeira se $g$ é fielmente plano e, além disso, $X$ e $Y$ são localmente de apresentação finita sobre $S$.
+  \item[\textup{(iii)}] Se $f:Y\to X$ e $g:Z\to Y$ são imersões transversalmente regulares relativamente a $S$, o mesmo vale para $f\circ g:Z\to X$.
+  \item[\textup{(iv)}] Sejam $X$ um $S$-pré-esquema e $f:Y\to X$, $g:Z\to Y$ duas $S$-imersões. Supõe-se ou que $S$ e $X$ sejam localmente noetherianos, ou que $X$, $Y$ e $Z$ sejam localmente de apresentação finita sobre $S$. Então, se $g$ e $f\circ g$ são transversalmente regulares no ponto $z\in Z$ relativamente a $S$, $f$ é transversalmente regular no ponto $g(z)$ relativamente a $S$.
+  \item[\textup{(v)}] Sob as condições gerais de \textup{(iv)}, suponhamos que $X$ e $Y$ sejam planos sobre $S$, que $Y_s$ seja regular no ponto $g(z)$ e que $X_s$ seja regular no ponto $g(z)$; então, se $f\circ g$ é transversalmente regular no ponto $z$, o mesmo vale para $g$.
+\end{enumerate}
+\end{proposition}
+
+A afirmação (i) é imediata, e a primeira afirmação de (ii) resulta imediatamente de (\EGALink{IV.19.2.3}{19.2.3}). Para demonstrar a segunda afirmação de (ii), apliquemos (\EGALink{IV.19.2.4}{19.2.4}): como $X'$ e $Y'$ são localmente de apresentação finita sobre $S'$, esse critério mostra primeiro que $X'$ e $Y'$ são planos sobre $S'$, e portanto que $X$ e $Y$ são planos sobre $S$ (\EGALink{IV.2.5.1}{2.5.1}); por outro lado, para todo $s\in S$, se $s'\in S'$ é um ponto sobre $s$, $Y'_{s'}\to X'_{s'}$ é, por hipótese, uma imersão regular, e deduz-se então de (\EGALink{IV.19.1.5}{19.1.5}, (ii)) que o mesmo ocorre com $Y_s\to X_s$, pois esses pré-esquemas são localmente noetherianos e, nesse caso, dizer que a imersão $Y_s\to X_s$ é regular equivale a dizer que ela é quase-regular. Para demonstrar (iii), reduz-se ao caso em que $Z$ é um subpré-esquema fechado de $Y$ e $Y$ um subpré-esquema fechado de $X$, e forma-se, como em (\EGALink{IV.19.1.5}{19.1.5}, (iii)), um sistema de geradores do ideal de $\sh{O}_X$ que define $Z$. Para demonstrar (iv), observa-se que a hipótese, juntamente com (\EGALink{IV.19.2.4}{19.2.4}), mostra primeiro que $X$, $Y$ e $Z$ são planos sobre $S$ numa vizinhança de $z$; além disso, se $s$ é a imagem de $z$ em $S$, basta demonstrar que a imersão $f_s:Y_s\to X_s$ é regular no ponto $z$, sabendo-se que o mesmo ocorre com $g_s:Z_s\to Y_s$ e $f_s\circ g_s$; mas isso resulta de (\EGALink{IV.19.1.5}{19.1.5}, (iv)). Por fim, para (v), raciocina-se do mesmo modo que para (iv); a hipótese sobre $f\circ g$ já implica, por (\EGALink{IV.19.2.4}{19.2.4}, \emph{b)}), que $Z$ é plano sobre $S$ numa vizinhança de $z$, e o mesmo ocorre com $X$ e $Y$ por hipótese; reduz-se então a demonstrar que $g_s$ é regular no ponto $z$, sabendo-se que $f_s\circ g_s$ o é, o que se deduz de (\EGALink{IV.19.1.5}{19.1.5}, (v)), dadas as hipóteses formuladas sobre $X_s$ e $Y_s$.
+
+\oldpage[IV-4]{193}
+
+\begin{proposition}[19.2.8]
+\label{IV.19.2.8}
+Sejam $X$ um $S$-pré-esquema, $Y$ um subpré-esquema fechado de $X$ definido por um ideal quase-coerente $\mathscr J$ de $\sh{O}_X$, e $u:Y\to X$ a injeção canônica. Se $u$ é transversalmente regular relativamente a $S$, os $\sh{O}_X$-módulos $\mathscr J^n$ e $\mathscr J^n/\mathscr J^m$ \textup{(}$0\leq n<m$\textup{)} são planos sobre $S$ nos pontos de $Y$. Para toda mudança de base $S'\to S$, se $X'=X_{(S')}$, $Y'=Y_{(S')}$ e $u'=u_{(S')}$, tem-se
+$\sh{G}r_n(u')=\sh{G}r_n(u)\otimes_{\sh{O}_S}\sh{O}_{S'}$
+a menos de isomorfismo para todo $n>0$.
+\end{proposition}
+
+Com efeito, $\sh{O}_X$ e $\sh{O}_X/\mathscr J$ são, por hipótese, planos sobre $S$ nos pontos de $Y$, e $\mathscr J^n/\mathscr J^{n+1}$ é um $(\sh{O}_X/\mathscr J)$-módulo localmente livre (\EGALink{IV.16.9.3}{16.9.3}), logo é plano sobre $S$ nos pontos de $Y$. A primeira afirmação resulta então de ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.1.2}{6.1.2}), e a segunda de (\EGALink{IV.11.2.9.2}{11.2.9.2}).
+
+A proposição seguinte generaliza e precisa (\EGALink{IV.17.16.1}{17.16.1}):
+
+\begin{proposition}[19.2.9]
+\label{IV.19.2.9}
+Sejam $f:X\to S$ um morfismo, $x$ um ponto de $X$ e $s=f(x)$. Suponhamos que $f$ seja de apresentação finita no ponto $x$ e que seja um morfismo de Cohen--Macaulay no ponto $x$ \textup{(\EGALink{IV.6.8.1}{6.8.1})}. Então existe um subpré-esquema $Y$ de $X$ que contém $x$ e possui as propriedades seguintes:
+\begin{enumerate}
+  \item[\textup{(i)}] A injeção canônica $j:Y\to X$ é transversalmente regular relativamente a $S$.
+  \item[\textup{(ii)}] O morfismo $g=f\circ j:Y\to S$ é de Cohen--Macaulay \textup{(o que equivale a dizer, levando em conta (i), que todas as fibras $g^{-1}(g(y))$ de $g$ são pré-esquemas de Cohen--Macaulay)}.
+  \item[\textup{(iii)}] O ponto $x$ é um ponto maximal de $Y_s=g^{-1}(s)$.
+\end{enumerate}
+\end{proposition}
+
+Ponhamos $X_s=f^{-1}(s)$; por hipótese, o anel $\sh{O}_{X_s,x}$ é de Cohen--Macaulay; seja $(t_i)_{1\leq i\leq n}$ um sistema de parâmetros desse anel, que é, portanto, uma sequência regular (\textbf{0}, \EGALink{0.16.5.7}{16.5.7}). Existe uma vizinhança aberta $U$ de $x$ em $X$ e seções $h_i$ ($1\leq i\leq n$) de $\sh{O}_X$ sobre $U$ tais que os $t_i$ são as imagens canônicas dos $(h_i)_x$ no anel quociente $\sh{O}_{X_s,x}$ de $\sh{O}_{X,x}$. Seja $\mathscr J$ o ideal de $\sh{O}_U$ gerado pelos $h_i$, e tomemos para $Y$ o subpré-esquema fechado de $U$ definido por $\mathscr J$. Pode-se supor que $f|U$ é localmente de apresentação finita, e então o mesmo vale para $g$ pela definição de $Y$; deduz-se da equivalência de \emph{c)} e \emph{a)} em (\EGALink{IV.11.3.8}{11.3.8}) que a sequência $((h_i)_x)$ é regular em $\sh{O}_{X,x}$ e que $\sh{O}_{Y,x}$ é plano sobre $\sh{O}_{S,s}$; em virtude de (\EGALink{IV.11.3.1}{11.3.1}), $f$ e $g$ são, portanto, planos numa vizinhança de $x$, e deduz-se de (\EGALink{IV.19.2.4}{19.2.4}) que $j$ é uma imersão transversalmente regular relativamente a $S$ (substituindo, se necessário, $Y$ por $Y\cap V$, onde $V$ é uma vizinhança aberta de $x$ em $X$). Assim fica demonstrado (i), e vê-se que se pode supor que $g:Y\to S$ é um morfismo \emph{plano}. Como $\sh{O}_{Y_s,x}$, quociente de $\sh{O}_{X_s,x}$ pelo ideal gerado pelos $t_i$, é artiniano por construção (\textbf{0}, \EGALink{0.16.3.6}{16.3.6}), $x$ é um ponto maximal de $Y_s$. Por fim, como o anel $\sh{O}_{Y_s,x}$, é artiniano, ele é um anel de Cohen--Macaulay (\textbf{0}, \EGALink{0.16.5.1}{16.5.1}); portanto, substituindo, se necessário, $Y$ por sua interseção com uma vizinhança aberta de $x$ em $X$, pode-se supor que $g$ é um morfismo de Cohen--Macaulay, em virtude de (\EGALink{IV.12.1.7}{12.1.7}, (iii)).
+
+Em particular, recupera-se a existência de «quasisseções» \emph{planas} $Y$ de um morfismo $f:X\to S$ num ponto $x\in X_s$ que é \emph{fechado} em $X_s$, tal que $f$ é plano no ponto $x$ e $\sh{O}_{X_s,x}$ é um anel de Cohen--Macaulay (\EGALink{IV.17.16.1}{17.16.1}); vê-se, além disso, que a imersão $Y\to X$ é \emph{transversalmente regular} relativamente a $S$. Este último complemento também vale para a quasisseção étale definida em (\EGALink{IV.17.16.3}{17.16.3}, (i)).
+
+%
+
+%
+\subsection{Interseções completas relativas (caso plano).}
+\EGAReaderTarget{ega4.c04.subsec.19-3}{subsection:IV.19.3}
+
+\oldpage[IV-4]{194}
+
+\begin{definition}[19.3.1]
+\EGAReaderTarget{ega4.c04.def.19-3-1}{IV.19.3.1}
+Seja $A$ um anel local noetheriano. Diz-se que $A$ é um \emph{anel de interseção completa} (ou ainda um anel de interseção completa \emph{absoluta}, se houver risco de confusão) se o completamento $\widehat A$ for isomorfo ao quociente de um anel local noetheriano completo \textup{regular} $B$ por um ideal \textup{regular (isto é, (\EGALink{IV.16.9.7}{16.9.7})}, um ideal gerado por uma sequência regular de elementos de $B$\textup{)}.
+
+
+\end{definition}
+
+Todo anel local regular é um anel de interseção completa.
+
+Diz-se que um pré-esquema localmente noetheriano $X$ é uma \emph{interseção completa} (absoluta) \emph{no ponto} $x\in X$ se o anel $\sh{O}_{X,x}$ é um anel de interseção completa.
+
+
+\begin{proposition}[19.3.2]
+\label{IV.19.3.2}
+Sejam $B$ um anel local noetheriano regular e $\mathfrak J$ um ideal de $B$. Para que $A=B/\mathfrak J$ seja um anel de interseção completa, é necessário e suficiente que o ideal $\mathfrak J$ seja regular \textup{(isto é, (\EGALink{IV.16.9.7}{16.9.7})}, que seja gerado por uma sequência regular de elementos de $B$\textup{)}.
+\end{proposition}
+
+Pode-se escrever $\widehat A=\widehat B/\mathfrak J\widehat B$ e, como $\widehat B$ é um $B$-módulo fielmente plano e $B$ é noetheriano, $\mathfrak J\widehat B$ é regular se e somente se $\mathfrak J$ o é (\EGALink{IV.19.1.5}{19.1.5}, (ii)). Isso mostra (em virtude de (\textbf{0}, \EGALink{0.17.1.5}{17.1.5})), por um lado, que a condição do enunciado é suficiente e, por outro, que, para demonstrar que ela é necessária, pode-se limitar ao caso em que $A$ e $B$ são \emph{completos}. Por hipótese, existe então um anel local noetheriano completo \emph{regular} $B'$ tal que $A$ é isomorfo a um quociente $B'/\mathfrak J'$, onde $\mathfrak J'$ é um ideal \emph{regular} de $B'$. Consideremos então o \emph{produto fibrado} $B\times_A B'=B''$ para os homomorfismos sobrejetivos $B\to A$, $B'\to A$ (\textbf{0}, \EGALink{0.18.1.2}{18.1.2}); demonstraremos primeiro o lema seguinte:
+
+\begin{lemma}[19.3.2.1]
+\label{IV.19.3.2.1}
+Sejam $A$, $E$, $F$ três anéis, $f:E\to A$, $g:F\to A$ dois homomorfismos, e ponhamos $G=E\times_A F$ \textup{(\textbf{0}, \EGALink{0.18.1.2}{18.1.2})}.
+\begin{enumerate}
+  \item[\textup{(i)}] Se $f$ é sobrejetivo e $E$ e $F$ são anéis noetherianos, o mesmo ocorre com $G$.
+  \item[\textup{(ii)}] Se $A$, $E$ e $F$ são anéis locais e $f$ e $g$ são homomorfismos locais, $G$ é um anel local e os homomorfismos canônicos $G\to E$, $G\to F$ são locais.
+  \item[\textup{(iii)}] Se as condições de \textup{(i)} e \textup{(ii)} se verificam, se $g$ é sobrejetivo e se $E$ e $F$ são anéis locais noetherianos completos, o mesmo ocorre com $G$.
+\end{enumerate}
+\end{lemma}
+
+\begin{enumerate}
+  \item[(i)] Tendo em conta (\textbf{0}, \EGALink{0.18.1.3}{18.1.3} e \EGALink{0.18.1.5}{18.1.5}), $G$ é um $A$-anel aumentado sobre $F$, cujo ideal de aumentação $\mathfrak J'$ se identifica canonicamente com o núcleo $\mathfrak J$ de $f$, e a estrutura de $G$-módulo sobre $\mathfrak J'$ se identifica com a de $E$-módulo sobre $\mathfrak J$ por meio do homomorfismo canônico $G\to E$. Se $\mathfrak a$ é um ideal qualquer de $G$, $\mathfrak a/(\mathfrak a\cap\mathfrak J')$ é isomorfo a $(\mathfrak a+\mathfrak J')/\mathfrak J'$, e portanto a um ideal de $F$, de modo que é de tipo finito; por outro lado, $\mathfrak a\cap\mathfrak J'$ é isomorfo a um ideal de $E$ contido em $\mathfrak J$, e portanto é também de tipo finito, o que demonstra que $\mathfrak a$ é de tipo finito e, por conseguinte, que $G$ é noetheriano.
+  \item[(ii)] Sejam $\mathfrak r$, $\mathfrak s$ os ideais maximais de $E$ e $F$, respectivamente; o conjunto $\mathfrak m=\mathfrak r\times_A\mathfrak s$ é evidentemente um ideal de $G$, imagem inversa de $\mathfrak r$ pela projeção $G\to E$ e de $\mathfrak s$ pela projeção $G\to F$. Deduz-se imediatamente que os elementos de $\mathfrak m$ não são invertíveis em $G$. Por outro lado, se $(x,y)\notin\mathfrak m$ e, por exemplo, $x\notin\mathfrak r$, $f(x)$ não pertence ao ideal maximal de $A$; portanto, como $g(y)=f(x)$ e $g$ é local, tem-se também $y\notin\mathfrak s$; conclui-se
+
+\oldpage[IV-4]{195}
+
+que $x$ e $y$ são invertíveis, e portanto também o é $(x,y)$, o que conclui a demonstração de (ii).
+  \item[(iii)] A imagem de $\mathfrak m$ pelo homomorfismo sobrejetivo $G\to E$ é o ideal maximal $\mathfrak r$ de $E$, portanto a imagem de $\mathfrak m^n\cap\mathfrak J'$ é $\mathfrak r^n\cap\mathfrak J$; como $\mathfrak J$ é fechado (e portanto completo) para a topologia induzida pela topologia $\mathfrak r$-ádica de $E$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.5}{7.3.5}), $\mathfrak J'$ é completo para a topologia induzida pela topologia $\mathfrak m$-pré-ádica de $G$. Por outro lado, $G/\mathfrak J'$, munido da topologia $\mathfrak m$-pré-ádica, é isomorfo a $F$ munido da topologia $\mathfrak s$-ádica e é, portanto, completo para a topologia quociente da topologia $\mathfrak m$-pré-ádica de $G$. Deduz-se imediatamente que $G$ é completo para a topologia $\mathfrak m$-pré-ádica.
+\end{enumerate}
+
+Estabelecido este lema, resulta do teorema de Cohen (\textbf{0}, \EGALink{0.19.8.8}{19.8.8}) que $B''$ é isomorfo a um quociente de um anel local noetheriano completo \emph{regular} $C$. Deduz-se então de (\EGALink{IV.19.1.2}{19.1.2}) que a imersão $\Spec(B')\to\Spec(C)$ é regular; como, por hipótese, o mesmo ocorre com a imersão $\Spec(A)\to\Spec(B')$, conclui-se de (\EGALink{IV.19.1.5}{19.1.5}, (iii)) que a imersão $\Spec(A)\to\Spec(C)$ é regular; mas essa imersão também se escreve como a composta $\Spec(A)\to\Spec(B)\to\Spec(C)$. Ora, como $B$ é regular por hipótese, a imersão $\Spec(B)\to\Spec(C)$ é regular (\EGALink{IV.19.1.2}{19.1.2}); portanto, o mesmo ocorre com $\Spec(A)\to\Spec(B)$ por (\EGALink{IV.19.1.5}{19.1.5}, (iv)).
+
+\begin{corollary}[19.3.3]
+\label{IV.19.3.3}
+Seja $X$ um pré-esquema localmente noetheriano localmente imersível em um pré-esquema regular. Então o conjunto dos $x\in X$ nos quais $X$ é uma interseção completa é aberto em $X$ e contém o conjunto dos pontos regulares de $X$.
+\end{corollary}
+
+Com efeito, pode-se limitar ao caso em que $X=\Spec(B/\mathfrak J)$, onde $B$ é um anel regular e $\mathfrak J$ um ideal de $B$. O conjunto dos $\mathfrak p\supset\mathfrak J$ de $\Spec(B)$ tais que $\mathfrak J_{\mathfrak p}$ é regular em $B_{\mathfrak p}$ é então aberto (\EGALink{IV.16.9.5}{16.9.5}), e é o conjunto dos pontos de $\Spec(B)$ nos quais $X$ é uma interseção completa em virtude de (\EGALink{IV.19.3.2}{19.3.2}).
+
+\begin{corollary}[19.3.4]
+\label{IV.19.3.4}
+Sejam $k$ um corpo, $X$ um pré-esquema localmente de tipo finito sobre $k$, $k'$ uma extensão de $k$ e $X'=X\otimes_k k'$. Sejam $x'$ um ponto de $X'$ e $x$ sua projeção em $X$. Para que $X$ seja uma interseção completa em $x$, é necessário e suficiente que $X'$ seja uma interseção completa em $x'$.
+\end{corollary}
+
+Como a questão é local em $X$, pode-se supor que $X=\Spec(A)$, onde $A$ é uma $k$-álgebra de tipo finito e, portanto, quociente de uma álgebra de polinômios $k[T_1,\ldots,T_n]$, de modo que $X$ é um subpré-esquema fechado do esquema regular $Y=\Spec(k[T_1,\ldots,T_n])$ (\textbf{0}, \EGALink{0.17.3.7}{17.3.7}). Se se puser $Y'=Y\otimes_k k'=\Spec(k'[T_1,\ldots,T_n])$, $Y'$ também é um esquema regular. Ora, como $\Spec(k')$ é fielmente plano sobre $\Spec(k)$, deduz-se de (\EGALink{IV.19.1.5}{19.1.5}, (ii)) e do fato de que se trata de pré-esquemas noetherianos que a imersão $Y\to X$ é regular no ponto $x$ se e somente se a imersão $Y'\to X'$ o é no ponto $x'$. A conclusão decorre, portanto, do critério (\EGALink{IV.19.3.2}{19.3.2}).
+
+\begin{corollary}[19.3.5]
+\label{IV.19.3.5}
+Sejam $A$, $C$ dois anéis locais noetherianos, $\rho:A\to C$ um homomorfismo local, $B=C/\mathfrak J$ um anel quociente de $C$ e $k$ o corpo residual de $A$. Suponha-se que $\rho$ torne $C$ um $A$-módulo plano e que o anel $C\otimes_A k$ seja regular. Então as condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] O ideal $\mathfrak J$ é transversalmente regular relativamente a $A$.
+  \item[\textup{b)}] $B$ é um $A$-módulo plano e $B\otimes_A k$ é um anel de interseção completa.
+\end{enumerate}
+\end{corollary}
+
+\oldpage[IV-4]{196}
+
+Em virtude de (\EGALink{IV.19.2.4}{19.2.4}), a condição \emph{a)} equivale a dizer que $B$ é um $A$-módulo plano e que $\mathfrak J\otimes_A k$ (que se identifica com um ideal de $C\otimes_A k$ em virtude da planicidade de $B$ sobre $A$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.1.2}{6.1.2})) é regular nesse anel. Como o anel $C\otimes_A k$ é regular, em virtude de (\EGALink{IV.19.3.2}{19.3.2}), isso equivale a dizer (quando $B$ é um $A$-módulo plano) que $\mathfrak J\otimes_A k$ é um ideal regular de $C\otimes_A k$, ou que $B\otimes_A k=(C\otimes_A k)/(\mathfrak J\otimes_A k)$ é um anel de interseção completa; daí o corolário.
+
+\begin{definition}[19.3.6]
+\EGAReaderTarget{ega4.c04.def.19-3-6}{IV.19.3.6}
+Seja $f:X\to S$ um morfismo \textup{plano} localmente de apresentação finita. Diz-se que $X$ é uma \emph{interseção completa relativamente a $S$} num ponto $x$ se a fibra $f^{-1}(f(x))$ é uma interseção completa (absoluta) no ponto $x$. Diz-se que $X$ é uma interseção completa relativamente a $S$, ou que o morfismo $f$ é um morfismo de interseção completa, se $X$ é uma interseção completa relativamente a $S$ em cada um de seus pontos.
+\end{definition}
+
+\begin{proposition}[19.3.7]
+\label{IV.19.3.7}
+Sejam $g:X\to S$, $h:Y\to S$ dois morfismos planos localmente de apresentação finita, $f:Y\to X$ uma $S$-imersão, $y$ um ponto de $Y$, $x=f(y)$ e $s=g(x)=h(y)$. Suponha-se que a fibra $X_s=g^{-1}(s)$ seja regular no ponto $x$. Então, para que $f$ seja uma imersão transversalmente regular no ponto $y$, é necessário e suficiente que $Y$ seja uma interseção completa relativamente a $S$ no ponto $y$.
+\end{proposition}
+
+Dizer que $f$ é transversalmente regular no ponto $y$ equivale, em virtude de (\EGALink{IV.19.2.4}{19.2.4}), a dizer que $f_s:Y_s\to X_s$ é uma imersão regular no ponto $y$. Mas, como $X_s$ é regular no ponto $x=f(y)$, isso equivale, em virtude de (\EGALink{IV.19.3.2}{19.3.2}), a dizer que $Y_s$ é uma interseção completa (absoluta) no ponto $y$; daí a proposição.
+
+\begin{corollary}[19.3.8]
+\label{IV.19.3.8}
+Seja $f:X\to S$ um morfismo plano localmente de apresentação finita. O conjunto $U$ dos $x\in X$ nos quais $X$ é uma interseção completa relativamente a $S$ é aberto em $X$. Se, além disso, $f$ é próprio, o conjunto $E$ dos $s\in S$ tais que $X_s=f^{-1}(s)$ é uma interseção completa em cada um de seus pontos é uma parte aberta de $S$.
+\end{corollary}
+
+Como $E=Y\setmin f(X\setmin U)$, a segunda afirmação decorre da primeira e do fato de que $f$ é uma aplicação fechada. A primeira afirmação é local sobre $X$, de modo que se pode supor que $X$ é um subpré-esquema fechado de um pré-esquema da forma $Z=S[T_1,\ldots,T_n]$ ($T_i$ indeterminadas). Como este último é suave sobre $S$ (\EGALink{IV.17.3.8}{17.3.8}), suas fibras $Z_s$ são regulares e, portanto, em virtude de (\EGALink{IV.19.3.7}{19.3.7}), dizer que $x\in U$ equivale a dizer que a imersão $X\to Z$ é transversalmente regular no ponto $x$; conclui-se, pois, o corolário por (\EGALink{IV.19.2.2}{19.2.2}).
+
+\begin{proposition}[19.3.9]
+\label{IV.19.3.9}
+\begin{enumerate}
+  \item[\textup{(i)}] Toda imersão aberta é um morfismo de interseção completa.
+  \item[\textup{(ii)}] Seja $f:X\to S$ um morfismo plano e localmente de apresentação finita que é um morfismo de interseção completa. Para toda mudança de base $g:S'\to S$, $f'=f_{(S')}:X_{(S')}\to S'$ é um morfismo de interseção completa. O recíproco é verdadeiro se $g$ é fielmente plano e quase-compacto.
+  \item[\textup{(iii)}] Se $f:X\to Y$ e $g:Y\to Z$ são dois morfismos planos localmente de apresentação finita que são morfismos de interseção completa, o mesmo ocorre com $g\circ f:X\to Z$.
+\end{enumerate}
+\end{proposition}
+
+A afirmação (i) decorre imediatamente da definição (\EGALink{IV.19.3.1}{19.3.1}). Para demonstrar (ii), observemos primeiro que, se $f$ é plano e localmente de apresentação finita, o mesmo ocorre
+
+\oldpage[IV-4]{197}
+
+com $f'$ (\EGALink{IV.2.1.4}{2.1.4}), sendo a recíproca verdadeira se $g$ é fielmente plano ((\EGALink{IV.2.5.1}{2.5.1}) e (\EGALink{IV.2.7.1}{2.7.1})); além disso, para todo $s'\in S'$, se $s=g(s')$, dizer que $f^{-1}(s)$ é uma interseção completa equivale a dizer que $f'^{-1}(s')$ é uma interseção completa (\EGALink{IV.19.3.4}{19.3.4}); daí resulta (ii), tendo em conta que $g$ é sobrejetivo quando é fielmente plano.
+
+Por fim, sob as hipóteses de (iii), $g\circ f$ é plano e localmente de apresentação finita. Por definição (\EGALink{IV.19.3.6}{19.3.6}), reduz-se, portanto, ao caso em que $Z$ é o espectro de um corpo e a demonstrar então que os anéis locais $\sh{O}_{X,x}$ são anéis de interseção completa, o que está contido no resultado mais geral seguinte:
+
+\begin{corollary}[19.3.10]
+\label{IV.19.3.10}
+Sejam $f:X\to S$ um morfismo plano localmente de apresentação finita que seja um morfismo de interseção completa, $x$ um ponto de $X$ e $s=f(x)$. Se $\sh{O}_{S,s}$ é um anel noetheriano de interseção completa, o mesmo ocorre com $\sh{O}_{X,x}$.
+\end{corollary}
+
+Pode-se evidentemente restringir ao caso em que $S=\Spec(A)$, com $A=\sh{O}_{S,s}$. Mostremos, além disso, que se pode restringir ao caso em que o anel local $A$ é \emph{completo}. Com efeito, ponhamos $A'=\widehat A$, $X'=X\otimes_A A'$, e seja $s'$ o único ponto fechado de $S'=\Spec(A')$, que é o único ponto de $S'$ sobre $s$; se $f'=f_{(S')}:X'\to S'$, a fibra $f'^{-1}(s')$ é canonicamente isomorfa a $f^{-1}(s)$, pois $A$ e $A'$ têm o mesmo corpo residual (\textbf{I}, \EGALink{I.3.6.4}{3.6.4}); há, portanto, um único ponto $x'\in X'$ sobre $x$ e $s'$, e, por conseguinte, tem-se $\sh{O}_{X',x'}=\sh{O}_{X,x}\otimes_A A'$. Deduz-se daí que os anéis locais $\sh{O}_{X,x}$ e $\sh{O}_{X',x'}$ têm \emph{completamentos isomorfos}, pois, em geral, se $E$ é um anel local que é uma $A$-álgebra (sendo local o homomorfismo $A\to E$), o completamento separado $(E\otimes_A\widehat A)^{\widehat{\,}}$ do anel $E\otimes_A\widehat A$ munido da topologia produto tensorial é isomorfo ao completamento separado de $\widehat E\otimes_{\widehat A}\widehat A\cong\widehat E$ e, portanto, ao completamento separado $\widehat E$ de $E$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.7.1}{7.7.1}). Em virtude da definição (\EGALink{IV.19.3.1}{19.3.1}), equivale, portanto, dizer que $\sh{O}_{X,x}$ é um anel de interseção completa ou que $\sh{O}_{X',x'}$ é um anel de interseção completa.
+
+Suponhamos, portanto, que $A$ seja \emph{completo}; pode-se ainda supor que $X=\Spec(B)$, sendo $B$ quociente de uma álgebra de polinômios $C=A[T_1,\ldots,T_r]$. Como os anéis de polinômios sobre um corpo são anéis regulares (\textbf{0}, \EGALink{0.17.3.7}{17.3.7}), decorre de (\EGALink{IV.19.3.7}{19.3.7}) que se pode supor que a imersão $X\to Z=\Spec(C)$ seja transversalmente regular relativamente a $S$; portanto, pode-se supor que $B=C/\mathfrak J$, onde $\mathfrak J$ é gerado por uma sequência regular $(g_i)_{1\leq i\leq n}$ de elementos de $C$. Por outro lado, como $A$ é completo, pode-se, por hipótese, escrevê-lo como $A'/\mathfrak K$, onde $A'$ é um anel local regular e $\mathfrak K$ um ideal de $A'$ (\textbf{0}, \EGALink{0.19.8.8}{19.8.8}), e a hipótese de que $A$ é um anel de interseção completa implica que $\mathfrak K$ é gerado por uma sequência regular $(f_j)_{1\leq j\leq m}$ (\EGALink{IV.19.3.2}{19.3.2}). No anel de polinômios $C'=A'[T_1,\ldots,T_r]$, os elementos $f_j$ ($1\leq j\leq m$) continuam formando uma sequência regular que gera o ideal $\mathfrak K'=\mathfrak K[T_1,\ldots,T_r]$ (\textbf{0}, \EGALink{0.15.1.4}{15.1.4}); como $C'/\mathfrak K'=C$, vê-se que, se, para cada $i$, $g'_i$ é um elemento de $C'$ com imagem $g_i$ em $C$, a sequência formada pelos $f_j$ ($1\leq j\leq m$) e pelos $g'_i$ ($1\leq i\leq n$) é regular em $C'$; se $\mathfrak J'$ é o ideal de $C'$ que ela gera, tem-se $B=C'/\mathfrak J'$, donde resulta a conclusão em virtude de (\EGALink{IV.19.3.2}{19.3.2}), pois $C'$ é um anel regular (\textbf{0}, \EGALink{0.17.3.7}{17.3.7}).
+
+%
+
+%
+\subsection{Aplicação: critérios para que os pré-esquemas obtidos por explosão sejam regulares ou suaves.}
+\EGAReaderTarget{ega4.c04.subsec.19-4}{subsection:IV.19.4}
+
+\oldpage[IV-4]{198}
+
+\begin{env}[19.4.1]
+\label{IV.19.4.1}
+Sejam $X$ um pré-esquema e $Y$ um subpré-esquema fechado de $X$, definido por um ideal quase-coerente $\mathscr J$ de $\sh{O}_X$. Recordemos (\textbf{II}, \EGALink{II.8.1.3}{8.1.3}) que o $X$-esquema $X'$ obtido pela explosão de $Y$ é o pré-esquema
+\[
+  X'=\operatorname{Proj}(\mathscr S),\qquad\text{onde}\qquad \mathscr S=\bigoplus_{n\geq0}\mathscr J^n.
+\]
+Se $\mathscr J$ é de tipo finito, o morfismo estrutural $f:X'\to X$ é projetivo. Sem nenhuma hipótese sobre $\mathscr J$, o subpré-esquema fechado
+\[
+  Y'=f^{-1}(Y)
+\]
+de $X'$ é definido pelo ideal quase-coerente $\mathscr J\sh{O}_{X'}$ de $\sh{O}_{X'}$, canonicamente isomorfo a $\sh{O}_{X'}(1)$; mais precisamente, tem-se uma sequência exata
+\begin{equation}
+  0\longrightarrow\sh{O}_{X'}(1)\xrightarrow{\widetilde u_0}\sh{O}_{X'}\longrightarrow\sh{O}_{Y'}\longrightarrow0
+  \tag{19.4.1.1}\label{IV.19.4.1.1}
+\end{equation}
+onde $\mathscr J\sh{O}_{X'}$ é a imagem de $\widetilde u_0$ (\textbf{II}, \EGALink{II.8.1.7}{8.1.7} e \EGALink{II.8.1.8}{8.1.8}). Como, em uma vizinhança de um ponto de $X'$, o $\sh{O}_{X'}$-módulo $\sh{O}_{X'}(1)$ é livre de posto $1$, $\mathscr J\sh{O}_{X'}$ é gerado em tal vizinhança por uma seção invertível de $\sh{O}_{X'}$ e, por conseguinte, $\mathscr J\sh{O}_{X'}/\mathscr J^2\sh{O}_{X'}$ é um $\sh{O}_{X'}/\mathscr J\sh{O}_{X'}$-módulo livre de posto $1$. Isso demonstra a primeira afirmação do lema seguinte:
+\end{env}
+
+\begin{lemma}[19.4.2]
+\label{IV.19.4.2}
+A imersão canônica $Y'\to X'$ é regular e de codimensão $1$, e $Y'$ é canonicamente isomorfo ao $Y$-esquema $\operatorname{Proj}(\operatorname{gr}_{\mathscr J}^\bullet(\sh{O}_X))$.
+\end{lemma}
+
+A segunda afirmação decorre de (\textbf{II}, \EGALink{II.3.3.3}{3.3.3}) aplicado à injeção canônica $Y\to X$, levando em conta que $\mathscr S\otimes_{\sh{O}_X}\sh{O}_Y=\operatorname{gr}_{\mathscr J}^\bullet(\sh{O}_X)$ por definição, pois $\sh{O}_Y$ é isomorfo a $\sh{O}_X/\mathscr J$ e $\mathscr J^n\otimes_{\sh{O}_X}(\sh{O}_X/\mathscr J)$ a $\mathscr J^n/\mathscr J^{n+1}$.
+
+\begin{corollary}[19.4.3]
+\label{IV.19.4.3}
+Se a imersão canônica $Y\to X$ é quase-regular, a restrição $g:Y'\to Y$ do morfismo $f$ é suave.
+\end{corollary}
+
+Com efeito, $\sh{N}_{Y/X}=\mathscr J/\mathscr J^2$ é então um $\sh{O}_Y$-módulo localmente livre de posto finito e $\operatorname{gr}_{\mathscr J}^\bullet(\sh{O}_X)$ é isomorfo a $\mathbf S_{\sh{O}_Y}^\bullet(\sh{N}_{Y/X})$ (\EGALink{IV.16.9.8}{16.9.8}); portanto, $Y'$ é $Y$-isomorfo a $\mathbf P(\sh{N}_{Y/X})$ e, por conseguinte, é suave sobre $Y$ (\EGALink{IV.17.3.9}{17.3.9}).
+
+Veremos mais adiante (cap. V) que $g$ continua suave quando a imersão $Y\to X$ «apresenta apenas singularidades ordinárias».
+
+\begin{proposition}[19.4.4]
+\label{IV.19.4.4}
+Com as notações de \textup{(\EGALink{IV.19.4.1}{19.4.1})}, suponhamos que $X$ seja localmente noetheriano e que o morfismo $g:Y'\to Y$, restrição de $f$, seja suave. Sejam $x'$ um ponto de $Y'$ e $x=g(x')$. Para que $Y$ seja regular no ponto $x$, é necessário e suficiente que $Y'$ seja regular no ponto $x'$; quando isso ocorre, $X'$ é então regular no ponto $x'$.
+\end{proposition}
+
+A primeira afirmação decorre de (\EGALink{IV.17.5.8}{17.5.8}), e a segunda, de (\EGALink{IV.19.1.1}{19.1.1}) e (\EGALink{IV.19.4.2}{19.4.2}).
+
+\begin{corollary}[19.4.5]
+\label{IV.19.4.5}
+Sob as hipóteses gerais de \textup{(\EGALink{IV.19.4.4}{19.4.4})}, suponhamos que $Y$ seja regular no ponto $x$. Então, para toda generalização $x_1$ de $x$ em $X$ que não pertença a $Y$, $X$ é regular no ponto $x_1$. Se $\operatorname{Reg}(X)$ é aberto \textup{((\EGALink{IV.6.12}{6.12}), por exemplo, se $X$ é \emph{excelente} (\EGALink{IV.7.8.6}{7.8.6}, (iii)))}
+
+\oldpage[IV-4]{199}
+
+e, se $Y$ for regular, então existe uma vizinhança aberta $U$ de $Y$ em $X$ tal que $X$ é regular nos pontos de $U\setmin Y$.
+\end{corollary}
+
+Para demonstrar a primeira afirmação, pode-se restringir ao caso em que $X$ é um pré-esquema local de ponto fechado $\boldsymbol{x}$; a hipótese implica então que $Y$ é regular (\textbf{0}, \EGALink{0.17.3.2}{17.3.2}), e, por (\EGALink{IV.19.4.4}{19.4.4}), o mesmo ocorre com $Y'$. Observemos agora que o morfismo $f:X'\to X$ é projetivo e, portanto, próprio; consequentemente (\textbf{II}, \EGALink{II.7.2.1}{7.2.1}), se se considerar o único ponto $x'_1$ de $X'$ acima de $x_1$ (\textbf{II}, \EGALink{II.8.1.3}{8.1.3}), existe uma especialização de $x'_1$ que pertence a $Y'$; aplicando (\EGALink{IV.19.4.4}{19.4.4}) a essa especialização e utilizando (\textbf{0}, \EGALink{0.17.3.2}{17.3.2}), conclui-se que $X'$ é regular no ponto $x'_1$ e, portanto, que $X$ é regular no ponto $x_1$, pois $X'\setmin Y'$ é isomorfo a $X\setmin Y$ (\textbf{II}, \EGALink{II.8.1.3}{8.1.3}). Se $Y$ for regular, todo ponto de $X\setmin Y$ que seja uma generalização de um ponto de $Y$ pertence, portanto, a $\operatorname{Reg}(X)$; se $\operatorname{Reg}(X)$ for aberto, $U=Y\cup\operatorname{Reg}(X)$ é então localmente construtível e estável por generalização e, portanto, aberto ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.9.2.5}{9.2.5}), e responde à questão.
+
+\begin{proposition}[19.4.6]
+\label{IV.19.4.6}
+Sejam $g:X\to S$ um morfismo, $Y$ um subpré-esquema fechado de $X$ definido por um ideal quase-coerente $\mathscr J$, $X'$ o $X$-esquema obtido pela explosão de $Y$ e $Y'$ a imagem inversa de $Y$ em $X'$.
+\begin{enumerate}
+  \item[\textup{(i)}] As condições seguintes são equivalentes:
+  \begin{enumerate}
+    \item[\textup{a)}] $\operatorname{gr}_{\mathscr J}^\bullet(\sh{O}_X)$ é uma $\sh{O}_X$-álgebra $g$-plana.
+    \item[\textup{b)}] Para todo $n\geq0$, o $\sh{O}_X$-módulo $\sh{O}_X/\mathscr J^{n+1}$ é $g$-plano \textup{(em outras palavras, a \emph{$n$-ésima vizinhança infinitesimal} $Y^{(n)}$ de $Y$ em $X$ (\EGALink{IV.16.1.2}{16.1.2}) é $S$-\emph{plana})}.
+    \item[\textup{c)}] Para toda mudança de base $S_1\to S$ e todo inteiro $n\geq1$, se se puser $X_1=X\times_S S_1$, o homomorfismo canônico $\mathscr J^n\otimes_{\sh{O}_S}\sh{O}_{S_1}\to\mathscr J^n\sh{O}_{X_1}$ é bijetivo.
+  \end{enumerate}
+  Quando isso ocorre, $Y'$ é $S$-plano e, para toda mudança de base $S_1\to S$, se $Y_1$ for a imagem inversa de $Y$ em $X_1$, o pré-esquema $X'_1$ obtido pela explosão de $Y_1$ em $X_1$ é canonicamente isomorfo a $X'\times_S S_1$.
+  \item[\textup{(ii)}] Suponhamos que se satisfaçam as condições equivalentes de \textup{(i)} e, além disso, que os morfismos $X\to S$ e $Y\to S$ sejam localmente de apresentação finita. Então $\mathscr S=\bigoplus_{n\geq0}\mathscr J^n$ é uma $\sh{O}_X$-álgebra de apresentação finita, o morfismo $X'\to X$ é de apresentação finita, a imersão canônica $Y'\to X'$ é transversalmente regular de codimensão $1$ relativamente a $S$, e o conjunto dos pontos de $X$ \textup{(resp. $X'$)} nos quais $X$ \textup{(resp. $X'$)} é $S$-plano é uma vizinhança de $Y$ \textup{(resp. $Y'$)}.
+\end{enumerate}
+\end{proposition}
+
+\begin{enumerate}
+  \item[(i)] A equivalência de \emph{a)} e \emph{b)} decorre imediatamente de ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.1.2}{6.1.2}); para demonstrar a equivalência de \emph{b)} e \emph{c)}, pode-se restringir ao caso em que $S=\Spec(A)$ e $X=\Spec(B)$ são afins, com $\mathscr J=\widetilde{\mathfrak J}$, onde $\mathfrak J$ é um ideal de $B$; a sequência exata dos Tor mostra então que a condição \emph{c)} implica que $\operatorname{Tor}_1^A(B/\mathfrak J^{n+1},A')=0$ para todo inteiro $n\geq0$ e toda $A$-álgebra $A'$; tomando como $A'$ uma álgebra soma direta $A\oplus M$, onde $M$ é um $A$-módulo qualquer e a multiplicação é definida por $(a,m)(a',m')=(aa',am'+a'm)$, vê-se que a condição anterior equivale a $\operatorname{Tor}_1^A(B/\mathfrak J^{n+1},M)=0$ e, portanto, a que $B/\mathfrak J^{n+1}$ seja um $A$-módulo plano. Se se puser $\mathscr J_1=\mathscr J\otimes_{\sh{O}_S}\sh{O}_{S_1}$, tem-se então $\bigoplus_{n\geq0}\mathscr J_1^n=(\bigoplus_{n\geq0}\mathscr J^n)\otimes_{\sh{O}_S}\sh{O}_{S_1}$, de onde decorre imediatamente a afirmação relativa ao pré-esquema obtido por explosão $X'_1$. Por fim, para demonstrar que $Y'$ é $S$-plano, pode-se restringir também ao caso em que $S$ e $X$ são afins; se se puser $C=\operatorname{gr}_{\mathfrak J}^\bullet(B)$, todo ponto de $Y'$ admite então, em virtude de (\EGALink{IV.19.4.2}{19.4.2}) e de (\textbf{II}, \EGALink{II.2.3.6}{2.3.6}), um
+
+\oldpage[IV-4]{200}
+
+vizinhança aberta afim cujo anel é da forma $C_{(t)}$, onde $t$ é um elemento homogêneo de grau $1$ de $C$; como, por hipótese, $C$ é um $A$-módulo plano, o mesmo ocorre com seu anel de frações $C_t$ e com a componente de grau $0$, $C_{(t)}$, desse $A$-módulo graduado, donde nossa afirmação.
+  \item[(ii)] Pode-se sempre limitar ao caso em que $S$ e $X$ são afins, sendo então $B$ uma $A$-álgebra de apresentação finita e $\mathfrak J$ um ideal de tipo finito de $B$. Em virtude de (\EGALink{IV.8.9.1}{8.9.1}), (\EGALink{IV.8.6.3}{8.6.3}) e (\EGALink{IV.11.2.9}{11.2.9}), existem um subanel noetheriano $A_0$ de $A$, uma $A_0$-álgebra de tipo finito $B_0$ e um ideal $\mathfrak J_0$ de $B_0$ tais que $B=B_0\otimes_{A_0}A$, $\mathfrak J=\mathfrak J_0B$, $\operatorname{gr}_{\mathfrak J_0}^\bullet(B_0)$ é um $A_0$-módulo \emph{plano} e $\operatorname{gr}_{\mathfrak J}^\bullet(B)=\operatorname{gr}_{\mathfrak J_0}^\bullet(B_0)\otimes_{A_0}A$. Em virtude de (i), tem-se então $\bigoplus_{n\geq0}\mathfrak J^n=(\bigoplus_{n\geq0}\mathfrak J_0^n)\otimes_{A_0}A=(\bigoplus_{n\geq0}\mathfrak J_0^n)\otimes_{B_0}B$; como $\bigoplus_{n\geq0}\mathfrak J_0^n$ é uma $B_0$-álgebra gerada pelo ideal de tipo finito $\mathfrak J_0$ de $B_0$ e, portanto, uma $B_0$-álgebra de tipo finito, é de apresentação finita, já que $B_0$ é noetheriano; deduz-se que $\bigoplus_{n\geq0}\mathfrak J^n$ é uma $B$-álgebra de apresentação finita. Do mesmo modo, o morfismo $\operatorname{Proj}(\bigoplus_{n\geq0}\mathfrak J^n)\to\Spec(B_0)$ é de tipo finito (\textbf{II}, \EGALink{II.2.7.1}{2.7.1}) e, portanto, de apresentação finita; assim, o morfismo $X'\to X$, que dele se deduz por mudança de base, é de apresentação finita. Já se sabe por (\EGALink{IV.19.4.2}{19.4.2}) que a imersão canônica $Y'\to X'$ é regular; como $Y'$ é $S$-plano, conforme visto em (i), deduz-se de (\EGALink{IV.19.2.4}{19.2.4}) que a imersão $Y'\to X'$ é transversalmente regular relativamente a $S$ e que $X'$ é $S$-plano nos pontos de $Y'$ e, portanto (\EGALink{IV.11.3.1}{11.3.1}), em uma vizinhança aberta de $Y'$. Por outro lado, o fato de que $\operatorname{gr}_{\mathscr J}^\bullet(\sh{O}_X)$ é uma $\sh{O}_X$-álgebra $S$-plana implica, por (\EGALink{IV.11.3.4}{11.3.4}), que $X$ é $S$-plano nos pontos de $Y$ e, portanto (\EGALink{IV.11.3.1}{11.3.1}), em uma vizinhança de $Y$.
+\end{enumerate}
+
+\begin{corollary}[19.4.7]
+\label{IV.19.4.7}
+Sejam $g:X\to S$ um morfismo localmente de apresentação finita e $Y$ um subpré-esquema fechado de $X$ tal que o morfismo composto $Y\to X\to S$ seja localmente de apresentação finita; suponhamos, além disso, que $Y$ seja $S$-plano e que $\sh{O}_X$ seja normalmente plano ao longo de $Y$ \textup{(\EGALink{IV.11.3.4}{11.3.4})}. Então \textup{(com as notações de (\EGALink{IV.19.4.1}{19.4.1}))}, o morfismo $X'\to X$ é de apresentação finita, a imersão canônica $Y'\to X'$ é transversalmente regular de codimensão $1$ relativamente a $S$, $Y'$ é $Y$-plano (e, portanto, $S$-plano), e o conjunto dos pontos de $X$ \textup{(resp. $X'$)} nos quais $X$ \textup{(resp. $X'$)} é $S$-plano é uma vizinhança de $Y$ \textup{(resp. $Y'$)}.
+\end{corollary}
+
+Com efeito, por hipótese, $\operatorname{gr}_{\mathscr J}^\bullet(\sh{O}_X)$ é um $(\sh{O}_X/\mathscr J)$-módulo plano e, portanto, é $S$-plano, visto que se supõe que $Y$ seja $S$-plano. Podem-se, por conseguinte, aplicar os resultados de (\EGALink{IV.19.4.6}{19.4.6}, (i) e (ii)). Como $Y'$ é $Y$-isomorfo a $\operatorname{Proj}(\operatorname{gr}_{\mathscr J}^\bullet(\sh{O}_X))$ (\EGALink{IV.19.4.2}{19.4.2}), o mesmo raciocínio que em (\EGALink{IV.19.4.6}{19.4.6}) mostra que $Y'$ é $Y$-\emph{plano}.
+
+\begin{proposition}[19.4.8]
+\label{IV.19.4.8}
+Suponhamos que se satisfaçam as hipóteses de \textup{(\EGALink{IV.19.4.7}{19.4.7})} e, além disso, que o morfismo $Y'\to Y$ seja suave. Sejam $x'$ um ponto de $Y'$ e $x$ sua imagem em $Y$. Para que $Y$ seja suave sobre $S$ no ponto $x$, é necessário e suficiente que $Y'$ seja suave sobre $S$ no ponto $x'$; quando isso ocorre, $X'$ é então suave sobre $S$ no ponto $x'$.
+
+As conclusões precedentes verificam-se, em particular, quando o morfismo $X\to S$ é localmente de apresentação finita e a imersão $Y\to X$ é transversalmente regular relativamente a $S$.
+\end{proposition}
+
+Tendo em conta a compatibilidade da formação de um pré-esquema obtido por explosão com as mudanças de base no caso considerado (\EGALink{IV.19.4.6}{19.4.6}, (i)), bem como (\EGALink{IV.17.5.1}{17.5.1}) e (\EGALink{IV.17.7.1}{17.7.1}),
+
+\oldpage[IV-4]{201}
+
+basta considerar o caso em que $S$ é o espectro de um corpo algebricamente fechado. Mas então equivale a dizer que um $S$-pré-esquema localmente de tipo finito é suave sobre $S$ em um ponto ou que é regular nesse ponto (\EGALink{IV.17.15.1}{17.15.1}); as conclusões decorrem, portanto, de (\EGALink{IV.19.4.4}{19.4.4}).
+
+Quando $X\to S$ é localmente de apresentação finita e a imersão canônica $Y\to X$ é quase-regular, essa imersão é, por definição, de apresentação finita, pois o ideal que define $Y$ é de tipo finito; portanto, o morfismo composto $Y\to X\to S$ é localmente de apresentação finita. Já se viu em (\EGALink{IV.19.4.3}{19.4.3}) que, nessas condições, o morfismo $Y'\to Y$ é suave; além disso, sabe-se então que $\sh{N}_{Y/X}$ é um $\sh{O}_Y$-módulo localmente livre e que $\operatorname{gr}_{\mathscr J}^\bullet(\sh{O}_X)$ é isomorfo a $\mathbf S_{\sh{O}_Y}^\bullet(\sh{N}_{Y/X})$ e, portanto, é um $\sh{O}_Y$-módulo plano. Assim, todas as hipóteses de (\EGALink{IV.19.4.7}{19.4.7}) são satisfeitas e podem-se aplicar as conclusões do enunciado de (\EGALink{IV.19.4.8}{19.4.8}).
+
+\begin{corollary}[19.4.9]
+\label{IV.19.4.9}
+Sob as hipóteses gerais de \textup{(\EGALink{IV.19.4.8}{19.4.8})}, suponhamos, além disso, que $Y$ seja suave sobre $S$ no ponto $x$. Então, para toda generalização $x_1$ de $x$ em $X$ que não pertença a $Y$, $X$ é suave sobre $S$ no ponto $x_1$. Se $Y$ é suave sobre $S$, existe então uma vizinhança aberta $U$ de $Y$ em $X$ tal que $X$ é suave sobre $S$ nos pontos de $U\setmin Y$.
+\end{corollary}
+
+Para a primeira afirmação, pode-se limitar ao caso em que $X$ é um esquema local de ponto fechado $x$, e a hipótese implica então que $Y$ é suave sobre $S$, pois toda vizinhança do ponto fechado de $Y$ em $Y$ é necessariamente o próprio $Y$; conclui-se, portanto, pelo mesmo raciocínio que em (\EGALink{IV.19.4.5}{19.4.5}), utilizando o fato de que o conjunto dos pontos nos quais $X'$ é suave sobre $S$ é aberto em $X'$. Para demonstrar a segunda afirmação, pode-se reduzir ao caso em que $S$ é noetheriano e $X$ de tipo finito sobre $S$, graças a (\EGALink{IV.8.9.1}{8.9.1}), (\EGALink{IV.8.6.3}{8.6.3}), (\EGALink{IV.11.2.9}{11.2.9}) e (\EGALink{IV.17.7.6}{17.7.6}); conclui-se então como em (\EGALink{IV.19.4.5}{19.4.5}), utilizando o fato de que o conjunto dos pontos nos quais $X$ é suave sobre $S$ é aberto em $X$.
+
+\begin{remark}[19.4.10]
+\label{IV.19.4.10}
+Em (\EGALink{IV.19.4.6}{19.4.6}, (ii)), substituamos a hipótese de que $X$ e $Y$ são localmente de apresentação finita sobre $S$ pela de que $S$ e $X$ (e, portanto, também $Y$) são \emph{localmente noetherianos}. Então é claro que $\bigoplus_{n\geq0}\mathscr J^n$ é uma $\sh{O}_X$-álgebra de tipo finito, que o morfismo $X'\to X$ é de tipo finito, e resulta ainda de (\EGALink{IV.19.2.4}{19.2.4}), aplicado aos pré-esquemas localmente noetherianos, que a imersão $Y'\to X'$ é transversalmente regular relativamente a $S$ e que $X'$ é $S$-plano nos pontos de $Y'$.
+\end{remark}
+
+\begin{proposition}[19.4.11]
+\EGAReaderTarget{ega4.c04.prop.19-4-11}{IV.19.4.11}
+Sejam $X$ um pré-esquema, $\mathscr E$ um $\sh{O}_X$-módulo quase-coerente, $u:\mathscr E\to\sh{O}_X$ um homomorfismo de $\sh{O}_X$-módulos, $\mathscr J=u(\mathscr E)$ o ideal quase-coerente de $\sh{O}_{\mathbf X}$ imagem de $u$, e $Y$ o subpré-esquema fechado de $X$ definido por $\mathscr J$. Seja $X'$ o $X$-esquema obtido pela explosão de $Y$. Por outro lado, sejam $P=\mathbf P(\mathscr E)$ o fibrado projetivo sobre $X$ definido por $\mathscr E$ \textup{(\textbf{II}, \EGALink{II.4.1.1}{4.1.1})}, $p:P\to X$ o morfismo estrutural, $\alpha_1^{\sharp}:p^*(\mathscr E)\to\sh{O}_P(1)$ o homomorfismo canônico \textup{(\textbf{II}, \EGALink{II.4.1.5.1}{4.1.5.1})} e $\mathscr H$ seu núcleo, de modo que se tem a sequência exata
+\[
+  0\longrightarrow\mathscr H\longrightarrow p^*(\mathscr E)\xrightarrow{\alpha_1^{\sharp}}\sh{O}_P(1)\longrightarrow0.
+\]
+Por fim, seja $\mathscr K$ o ideal quase-coerente de $\sh{O}_P$ imagem da restrição $v:\mathscr H\to\sh{O}_P$ de $p^*(u)$, e seja $Z$ o subpré-esquema fechado de $P$ definido por $\mathscr K$.
+
+\oldpage[IV-4]{202}
+
+\begin{enumerate}
+  \item[\textup{(i)}] A imagem de $X'$ pela imersão fechada $j:X'\to\mathbf P(\mathscr E)$ correspondente ao homomorfismo sobrejetivo de $\sh{O}_X$-álgebras graduadas $\mathbf S_{\sh{O}_X}(\mathscr E)\to\mathbf S_{\sh{O}_X}(\mathscr J)\to\bigoplus_{n\geq0}\mathscr J^n$ \textup{(\textbf{II}, \EGALink{II.3.6.2}{3.6.2})} é um subpré-esquema fechado de $Z$.
+  \item[\textup{(ii)}] Se $\mathscr E$ é um $\sh{O}_X$-módulo localmente livre de posto $m$, $\mathscr H$ é um $\sh{O}_P$-módulo localmente livre de posto $m\setmin 1$.
+  \item[\textup{(iii)}] Suponha-se que $X$ seja localmente noetheriano, que $\mathscr E$ seja localmente livre de tipo finito, que o subpré-esquema $Y$ seja regular e que, em todo ponto $x\in Y$, a imersão canônica $i:Y\to X$ seja regular e de codimensão igual a $\operatorname{rg}_{\sh{O}_x}(\mathscr E_x)$ \textup{(o que exprimiremos dizendo que o homomorfismo $u$ é \emph{regular} no ponto $x$ (cf. cap. V))}. Então a imagem de $X'$ pela imersão fechada $j:X'\to P$ é o subpré-esquema fechado $Z$ de $P$; em todos os pontos de $X'\setmin Y'$ \textup{(}$Y'$ é a imagem inversa de $Y$ em $X'$\textup{)}, a imersão $j$ é transversalmente regular relativamente a $X$; por fim, em todos os pontos $x'$ de $Y'$, $X'$ é regular, a imersão $j$ é regular e de codimensão $\operatorname{rg}_{\sh{O}_P}(\mathscr H_z)$, onde $z=j(x')$ \textup{(em outras palavras, o homomorfismo $v:\mathscr H\to\sh{O}_P$ é \emph{regular} em $z$)}.
+\end{enumerate}
+\end{proposition}
+
+Como todas as questões são locais sobre $X$, pode-se restringir ao caso em que $X=\Spec(A)$ é afim e $\mathscr E=\widetilde E$, onde $E$ é um $A$-módulo. Para verificar (i), pode-se, além disso, examinar unicamente o que ocorre em um aberto afim de $P$ da forma $D_+(t)$, onde $t\in E=\mathbf S_A^1(E)$ (\textbf{II}, \EGALink{II.2.3.14}{2.3.14}). Se se põe $S=\mathbf S_A(E)$, tem-se então $\Gamma(D_+(t),\sh{O}_P)=S_{(t)}$ (\textbf{II}, \EGALink{II.2.4.1}{2.4.1}), e $p^*(\mathscr E)|D_+(t)=(E\otimes_A S_{(t)})^\sim$. Remetendo à definição de $\alpha_1^{\sharp}$ (\textbf{II}, \EGALink{II.2.6.2.2}{2.6.2.2}), vê-se que a todo elemento
+$a=\sum_i x^{(i)}\otimes((x_1^{(i)}x_2^{(i)}\ldots x_n^{(i)})/t^n)$
+de $E\otimes_A S_{(t)}$ (onde $x^{(i)}$ e os $x_j^{(i)}$ pertencem a $E$), $\alpha_1^{\sharp}$ faz corresponder o elemento
+$\sum_i(x^{(i)}x_1^{(i)}\ldots x_n^{(i)})/t^n$
+de $(S(1))_{(t)}$. Trata-se (para demonstrar (i)) de provar que, se este último elemento é nulo, o mesmo ocorre com a imagem de
+$a'=v(a)=\sum_i u(x^{(i)})(x_1^{(i)}\mathinner{\ldotp\ldotp}x_n^{(i)})/t^n$
+pelo homomorfismo canônico $S_{(t)}\to(u(E))^n_{(t)}$ (\textbf{II}, \EGALink{II.3.6.2}{3.6.2}). Ora, essa imagem não é senão
+$\sum_i u(x^{(i)})u(x_1^{(i)})\ldots u(x_n^{(i)})/(u(t))^n$
+no anel $A_{u(t)}$, isto é, o produto do elemento $u(t)$ pela imagem canônica de $\sum_i(x^{(i)}x_1^{(i)}\ldots x_n^{(i)})/t^{n+1}$ pelo homomorfismo de álgebras que estende canonicamente a $S_{(t)}$ o homomorfismo $u:E\to A$ de $A$-módulos. Isso demonstra (i).
+
+Para estabelecer (ii), observemos que se pode supor que $E$ é um $A$-módulo livre de posto $m$; como $\alpha_1^{\sharp}:E\otimes_A S_{(t)}\to(S(1))_{(t)}$ é sobrejetivo e $(S(1))_{(t)}$ é um $S_{(t)}$-módulo livre de posto $1$, a sequência exata
+\[
+  0\longrightarrow H_{(t)}\longrightarrow E\otimes_A S_{(t)}\xrightarrow{\alpha_1^{\sharp}}(S(1))_{(t)}\longrightarrow0
+\]
+é \emph{cindida}, e $H_{(t)}$ é, portanto, um $S_{(t)}$-módulo projetivo de posto $m\setmin 1$, de onde resulta (ii).
+
+Para demonstrar (iii), examinemos primeiro o que ocorre sobre um ponto $x\in X\setmin Y$. Então $u:\mathscr E\to\sh{O}_X$, restrito a uma vizinhança de $x$, é \emph{sobrejetivo}, de modo que se pode restringir ao caso em que $\mathscr J=\sh{O}_X$, caso no qual $X'$ se identifica canonicamente com $X$. Para ver então que o subpré-esquema fechado de $P$ imagem de $X'$ se identifica com $Z$, pode-se restringir, como no início, ao caso em que $X=\Spec(A)$ é afim e, além disso, $E=A^m$, de modo que $S=A[T_0,\ldots,T_{m-1}]$. Com as notações do início, pode-se supor também que $u(t)\ne0$ (pois os valores de $t\in E$
+
+\oldpage[IV-4]{203}
+
+que verificam essa condição geram a álgebra simétrica $\mathbf S_A(E)$); mudando, se necessário, a base de $E$, pode-se, portanto, supor que $t=T_0$ e $u(T_i)=0$ para $1\leq i\leq m\setmin 1$, de modo que $S_{(t)}$ se identifica canonicamente com $A[T_1,\ldots,T_{m-1}]$. Os elementos de $H$ são então os elementos da forma
+$\sum_\alpha L_\alpha(\mathbf T)\otimes\mathbf T^\alpha$
+de $E\otimes_A A[T_1,\ldots,T_{m-1}]$, em que os $L_\alpha(\mathbf T)=\lambda_{\alpha0}+\lambda_{\alpha1}T_1+\ldots+\lambda_{\alpha,m-1}T_{m-1}$ devem ser tais que $\sum_\alpha L_\alpha(\mathbf T)\mathbf T^\alpha=0$ em $A[T_1,\ldots,T_{m-1}]$. Verifica-se facilmente que, quando a condição $\lambda_{00}=0$ é satisfeita, os valores dos $\lambda_{\alpha0}$ podem ser escolhidos \emph{arbitrariamente} para $|\boldsymbol{\alpha}|\geq1$, e sempre se podem então determinar os $\lambda_{\alpha i}$ para $i\geq1$ de modo que se verifique a condição $\sum_\alpha L_\alpha(\mathbf T)\mathbf T^\alpha=0$. Os elementos correspondentes do ideal $\mathfrak K$ são então os polinômios $\sum_\alpha\lambda_{\alpha0}\mathbf T^\alpha$ \emph{sem termo constante}, e, como $(\mathbf S_A(A))_{(t)}$ se identifica com $A$, esses polinômios são exatamente os elementos do núcleo do homomorfismo $(\mathbf S_A(E))_{(t)}\to(\mathbf S_A(A))_{(t)}$. Demonstrou-se assim, por (\EGALink{IV.19.2.1}{19.2.1}), que a imersão $j:X'\to P$ é \emph{transversalmente regular} relativamente a $X$ em todos os pontos de $X'\setmin Y'$ e que $j(X')=Z$ nesses pontos.
+
+Resta examinar o que ocorre sobre um ponto $x\in Y$. A hipótese de «regularidade» de $u$ nesse ponto, formulada em (iii), equivale (em virtude de (\EGALink{IV.19.1.1}{19.1.1}) e de (\textbf{0}, \EGALink{0.17.1.7}{17.1.7})) a dizer que $X$ é \emph{regular} no ponto $x$ e que o homomorfismo
+$u_X\otimes1:\mathscr E_X\otimes_{\sh{O}_{X,x}}\boldsymbol{k}(x)\to\mathfrak m_x/\mathfrak m_x^2$
+é \emph{injetivo}. Isso posto, como o morfismo $p:P\to X$ é suave (\EGALink{IV.17.3.9}{17.3.9}), para todo $z\in P$ sobre $x$, $P$ é \emph{regular} no ponto $z$ (\EGALink{IV.17.5.8}{17.5.8}); além disso (\textbf{0}, \EGALink{0.17.3.3}{17.3.3}), o homomorfismo canônico
+\begin{equation}
+  (\mathfrak m_x/\mathfrak m_x^2)\otimes_{\mathbf k(x)}\boldsymbol{k}(z)\longrightarrow\mathfrak m_z/\mathfrak m_z^2
+  \tag{19.4.11.1}\label{IV.19.4.11.1}
+\end{equation}
+é \emph{injetivo}. Deduz-se daí que o homomorfismo
+\[
+  (\mathscr E_x\otimes_{\sh{O}_{X,x}}\sh{O}_{P,z})\otimes_{\sh{O}_{P,z}}\boldsymbol{k}(z)\longrightarrow\mathfrak m_z/\mathfrak m_z^2
+\]
+deduzido de $p^*(u)$ é também injetivo, pois se escreve como o composto
+\[
+  (\mathscr E_x\otimes_{\sh{O}_{X,x}}\boldsymbol{k}(x))\otimes_{\mathbf k(x)}\boldsymbol{k}(z)\longrightarrow(\mathfrak m_x/\mathfrak m_x^2)\otimes_{\mathbf k(x)}\boldsymbol{k}(z)\longrightarrow\mathfrak m_z/\mathfrak m_z^2
+\]
+em que a primeira seta é injetiva por planicidade e a segunda é o homomorfismo injetivo (\EGALink{IV.19.4.11.1}{19.4.11.1}). Como $\mathscr H$ é (em uma vizinhança de $z$ em $P$) um fator direto de $\mathscr E\otimes_{\sh{O}_X}\sh{O}_P=p^*(\mathscr E)$, o homomorfismo $v_z\otimes1:\mathscr H_z\otimes_{\sh{O}_{P,z}}\boldsymbol{k}(z)\to\mathfrak m_z/\mathfrak m_z^2$ é também injetivo, o que estabelece a «regularidade» do homomorfismo $v$ no ponto $z$. Resta ver que a imagem por $j$ de $X'$ é idêntica ao subpré-esquema fechado $Z$. Para isso, bastará demonstrar, por um lado, que as imagens por $j$ dos pontos de $q^{-1}(x)$ (em que $q:X'\to X$ é o morfismo estrutural) são exatamente os pontos de $Z\cap p^{-1}(x)$ e, por outro, que, em cada um desses pontos $z=j(x')$, o homomorfismo sobrejetivo $\sh{O}_{Z,z}\to\sh{O}_{X',x'}$ é bijetivo. Mas, levando em conta a hipótese e (\EGALink{IV.19.4.3}{19.4.3}), a restrição $Y'\to Y$ de $q$ é suave e, como $\sh{O}_{Y,x}$ se supõe regular, o mesmo ocorre com $\sh{O}_{Y',x'}$ (\EGALink{IV.17.5.8}{17.5.8}); além disso, a imersão $Y'\to X'$ é regular (\EGALink{IV.19.4.2}{19.4.2}), de modo que $\sh{O}_{X',x'}$ é também um anel regular (\EGALink{IV.19.1.1}{19.1.1}). Para demonstrar que o homomorfismo $\sh{O}_{Z,z}\to\sh{O}_{X',x'}$ é bijetivo, basta então provar que as
+
+\oldpage[IV-4]{204}
+
+dimensões desses dois anéis regulares são iguais (\textbf{0}, \EGALink{0.17.1.9}{17.1.9}). Mas, em virtude de (\textbf{0}, \EGALink{0.17.3.3}{17.3.3}), isso equivale também à igualdade das dimensões dos dois anéis $\sh{O}_{Z,z}\otimes_{\sh{O}_{X,x}}\boldsymbol{k}(x)$ e $\sh{O}_{X',x'}\otimes_{\sh{O}_{X,x}}\boldsymbol{k}(x)$, de modo que, finalmente, se podem substituir $X'$ e $Z$ pelas \emph{fibras} $q^{-1}(x)$ e $Z\cap p^{-1}(x)$, respectivamente, e reduzir-se a demonstrar que o morfismo $q^{-1}(x)\to Z\cap p^{-1}(x)$ deduzido de $j$ é um \emph{isomorfismo}. Ora, aqui se pode restringir ao caso em que $X=\Spec(B)$ com $B=\sh{O}_{X,x}$ e $E=B^m$, de onde $S=B[T_1,\ldots,T_m]$; além disso, a hipótese significa que existe um sistema regular de parâmetros $(t_j)_{1\leq j\leq n}$ de $B$ tal que $u(T_i)=t_i$ para $1\leq i\leq m$ (\textbf{0}, \EGALink{0.17.1.7}{17.1.7}); seja $\mathfrak J$ a imagem de $u$; se $\mathfrak m$ é o ideal maximal de $B$, tem-se $\mathfrak J^n\otimes_B(B/\mathfrak m)=\mathfrak J^n/\mathfrak m\mathfrak J^n=(\mathfrak J^n/\mathfrak J^{n+1})\otimes_B(B/\mathfrak m)$ e, por conseguinte (\EGALink{IV.16.9.4.1}{16.9.4.1}), $(\bigoplus_{n\geq0}\mathfrak J^n)\otimes_B\boldsymbol{k}(x)$ se identifica com $\boldsymbol{k}(x)[T_1,\ldots,T_m]$, de onde se deduz que a imersão $q^{-1}(x)\to p^{-1}(x)$ é aqui um \emph{isomorfismo}; isso implica \emph{a fortiori} que o subpré-esquema fechado $Z\cap p^{-1}(x)$ é idêntico à fibra $p^{-1}(x)$, e termina a demonstração de (\EGALink{IV.19.4.11}{19.4.11}).
+
+%
+
+%
+\subsection{Critérios de M-regularidade.}
+\EGAReaderTarget{ega4.c04.subsec.19-5}{subsection:IV.19.5}
+
+Retomamos aqui, completando-os, os critérios para que uma sequência de elementos de um anel $A$ seja M-regular ou M-quase-regular (sendo $M$ um $A$-módulo), já \textbf{e}studados em (\textbf{0}, \EGALink{0.15.1}{15.1}).
+
+\begin{theorem}[19.5.1]
+\label{IV.19.5.1}
+Sejam $A$ um anel, $\mathbf f=(f_i)_{1\leq i\leq n}$ uma sequência de elementos de $A$ e $M$ um $A$-módulo. Consideremos as seguintes propriedades:
+\begin{enumerate}
+  \item[\textup{a)}] A sequência $\mathbf f$ é M-regular.
+  \item[\textup{b)}] Tem-se $\operatorname{H}_i(\mathbf f,M)=0$ para todo $i>0$ \textup{(\textbf{III}, \EGALink{III.1.1.3}{1.1.3})}.
+  \item[\textup{b$'$)}] Tem-se $\operatorname{H}_1(\mathbf f,M)=0$.
+  \item[\textup{c)}] A sequência $\mathbf f$ é M-quase-regular.
+\end{enumerate}
+Então, têm-se as implicações
+\[
+  \textit{a)}\Rightarrow\textit{b)}\Rightarrow\textit{b$'$)}\qquad\text{e}\qquad\textit{a)}\Rightarrow\textit{c)}.
+\]
+Ponhamos $\mathfrak J=\sum_{i=1}^n f_iA$. Se os módulos $M_i=M/(\sum_{j=1}^i f_jM)$ forem separados para a topologia $\mathfrak J$-pré-ádica \textup{(resp.} se todo módulo quociente de um submódulo de $M$ for separado para a topologia $\mathfrak J$-pré-ádica), tem-se também a implicação \textup{c)}$\Rightarrow$\textup{a)} \textup{(resp. b$'$)}$\Rightarrow$\textup{a))}.
+\end{theorem}
+
+As implicações \emph{a)}$\Rightarrow$\emph{c)} e \emph{c)}$\Rightarrow$\emph{a)} quando os $M_i$ são separados para a topologia $\mathfrak J$-pré-ádica já foram demonstradas em (\textbf{0}, \EGALink{0.15.1.9}{15.1.9}), e são recordadas unicamente por completude. Também foi demonstrado (\textbf{III}, \EGALink{III.1.1.4}{1.1.4} e \EGALink{III.1.1.3.3}{1.1.3.3}) que \emph{a)} implica \emph{b)}, e \emph{b)} implica trivialmente \emph{b$'$)}. Resta, portanto, ver que, quando todo módulo quociente de um submódulo de $M$ é separado para a topologia $\mathfrak J$-pré-ádica, \emph{b$'$)} implica \emph{a)}. Procedamos por indução sobre $n$. Para $n=1$, a afirmação decorre trivialmente das definições, pois então $\operatorname{H}_1(\mathbf f,M)$ não é senão o núcleo da homotetia $z\leadsto f_1z$ em $M$ (\textbf{III}, \EGALink{III.1.1.1}{1.1.1} e \EGALink{III.1.1.2}{1.1.2}). Suponhamos, portanto, que $n\geq2$, e ponhamos $\mathbf f'=(f_i)_{1\leq i\leq n-1}$; com as notações de (\textbf{III}, \EGALink{III.1.1.2}{1.1.2}), tem-se $\operatorname{K}_\bullet(\mathbf f,M)=\operatorname{K}_\bullet(f_n)\otimes_A\operatorname{K}_\bullet(\mathbf f',M)$. Tem-se então (\textbf{III}, \EGALink{III.1.1.4.1}{1.1.4.1}) a sequência exata
+\begin{equation}
+  0\longrightarrow\operatorname{H}_0(f_n,\operatorname{H}_1(\mathbf f',M))\longrightarrow\operatorname{H}_1(\mathbf f,M)\longrightarrow\operatorname{H}_1(f_n,\operatorname{H}_0(\mathbf f',M))\longrightarrow0.
+  \tag{19.5.1.1}\label{IV.19.5.1.1}
+\end{equation}
+
+\oldpage[IV-4]{205}
+
+A relação $\operatorname{H}_1(\mathbf f,M)=0$ implica, pois, $\operatorname{H}_0(f_n,\operatorname{H}_1(\mathbf f',M))=0$ e $\operatorname{H}_1(f_n,\operatorname{H}_0(\mathbf f',M))=0$. A primeira dessas duas relações significa que $f_n\operatorname{H}_1(\mathbf f',M)=\operatorname{H}_1(\mathbf f',M)$ (\textbf{III}, \EGALink{III.1.1.3.5}{1.1.3.5}). Ora, por definição (\textbf{III}, \EGALink{III.1.1.1}{1.1.1}), $\operatorname{H}_1(\mathbf f',M)$ é isomorfo a um quociente de um submódulo $N$ de $M^{n-1}$; tomando em $M^{n-1}$ a filtração pelos $M^j$ para $j\leq n\setmin 1$, em $N$ a filtração induzida e em $\operatorname{H}_1(\mathbf f',M)$ a filtração quociente daquela de $N$, obtém-se em $\operatorname{H}_1(\mathbf f',M)$ uma filtração finita cujos quocientes são isomorfos a quocientes de submódulos de $M$ e, portanto, são separados para a topologia $\mathfrak J$-pré-ádica por hipótese. Como a relação $f_n\operatorname{H}_1(\mathbf f',M)=\operatorname{H}_1(\mathbf f',M)$ implica \emph{a fortiori} $\mathfrak J\operatorname{H}_1(\mathbf f',M)=\operatorname{H}_1(\mathbf f',M)$, deduz-se da hipótese e das observações anteriores que $\operatorname{H}_1(\mathbf f',M)=0$. A hipótese de indução mostra então que a sequência $\mathbf f'$ é M-regular. Por outro lado, a relação $\operatorname{H}_1(f_n,\operatorname{H}_0(\mathbf f',M))=0$ significa que $f_n$ é $(M/(\sum_{i=1}^{n-1}f_iM))$-regular; portanto, a sequência $\mathbf f$ é M-regular.
+
+\begin{corollary}[19.5.2]
+\label{IV.19.5.2}
+Suponhamos que $A$ seja um anel noetheriano, que os $f_i$ \textup{($1\leq i\leq n$)} pertençam ao radical de $A$ e que $M$ seja um $A$-módulo de tipo finito. Então, as quatro condições \textup{a), b), b$'$), c)} de \textup{(\EGALink{IV.19.5.1}{19.5.1})} são equivalentes.
+\end{corollary}
+
+Com efeito, sabe-se então ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.5}{7.3.5}) que todo $A$-módulo de tipo finito é separado para a topologia $\mathfrak J$-pré-ádica.
+
+\begin{proposition}[19.5.3]
+\label{IV.19.5.3}
+Sejam
+\[
+  0\longrightarrow M'\longrightarrow M\longrightarrow M''\longrightarrow0
+\]
+uma sequência exata de $A$-módulos, $\mathbf f=(f_i)_{1\leq i\leq n}$ uma sequência M-regular e $\mathfrak J=\sum_{i=1}^n f_iA$. Consideremos as seguintes propriedades:
+\begin{enumerate}
+  \item[\textup{a)}] A sequência $\mathbf f$ é $M''$-regular.
+  \item[\textup{b)}] A filtração $\mathfrak J$-pré-ádica de $M'$ é induzida em $M'$ pela filtração $\mathfrak J$-pré-ádica de $M$ \textup{(em outras palavras, o homomorfismo canônico $\operatorname{gr}_{\mathfrak J}^\bullet(M')\to\operatorname{gr}_{\mathfrak J}^\bullet(M)$ é \emph{injetivo})}.
+  \item[\textup{c)}] O homomorfismo canônico $M'/(\sum_{i=1}^n f_iM')\to M/(\sum_{i=1}^n f_iM)$ é injetivo.
+\end{enumerate}
+Então, têm-se as implicações \textup{a)}$\Rightarrow$\textup{b)}$\Rightarrow$\textup{c)}, e \textup{a)} implica, além disso, que a sequência $\mathbf f$ é $M'$-regular. Se todo quociente de um submódulo de $M''$ for separado para a topologia $\mathfrak J$-pré-ádica, as condições \textup{a)}, \textup{b)} e \textup{c)} são equivalentes.
+\end{proposition}
+
+É claro que \emph{c)} é consequência de \emph{b)}. Mostremos que, sob as hipóteses da última afirmação, \emph{c)} implica \emph{a)}: como $\mathbf f$ é M-regular, tem-se, por (\EGALink{IV.19.5.1}{19.5.1}), $\operatorname{H}_1(\mathbf f,M)=0$, de onde se obtém uma sequência exata, parte da sequência exata de homologia
+\[
+  0\longrightarrow\operatorname{H}_1(\mathbf f,M'')\longrightarrow\operatorname{H}_0(\mathbf f,M')\longrightarrow\operatorname{H}_0(\mathbf f,M).
+\]
+Ora, a condição \emph{c)} expressa que o homomorfismo $\operatorname{H}_0(\mathbf f,M')\to\operatorname{H}_0(\mathbf f,M)$ é injetivo (\textbf{III}, \EGALink{III.1.1.3.5}{1.1.3.5}); equivale, portanto, a $\operatorname{H}_1(\mathbf f,M'')=0$, de onde, em virtude da hipótese de separação e de (\EGALink{IV.19.5.1}{19.5.1}), segue-se que $\mathbf f$ é $M''$-regular.
+
+Mostremos, em seguida, que \emph{a)} implica \emph{c)} e que $\mathbf f$ é $M'$-regular, procedendo por indução sobre $n$. Para $n=1$, como $f_1$ é M-regular, também é $M'$-regular, e a propriedade \emph{c)} não é senão o lema (\EGALink{IV.3.4.1.4}{3.4.1.4}). Para $n>1$, a hipótese de indução mostra que
+
+\oldpage[IV-4]{206}
+
+se se puser $\mathbf f'=(f_1,\ldots,f_{n-1})$, a sequência $\mathbf f'$ é $M'$-regular e tem-se, em virtude de \emph{c)} aplicada a $\mathbf f'$, uma sequência exata
+\[
+  0\longrightarrow M'/(\textstyle\sum_{i=1}^{n-1}f_iM')\longrightarrow M/(\textstyle\sum_{i=1}^{n-1}f_iM)\longrightarrow M''/(\textstyle\sum_{i=1}^{n-1}f_iM'')\longrightarrow0.
+\]
+Por hipótese, $f_n$ é $(M/(\sum_{i=1}^{n-1}f_iM))$-regular e $(M''/(\sum_{i=1}^{n-1}f_iM''))$-regular; o mesmo raciocínio mostra, por um lado, que $f_n$ é $(M'/(\sum_{i=1}^{n-1}f_iM'))$-regular e, por outro, em virtude de (\EGALink{IV.3.4.1.4}{3.4.1.4}), que a sequência
+\[
+  0\longrightarrow M'/(\textstyle\sum_{i=1}^{n}f_iM')\longrightarrow M/(\textstyle\sum_{i=1}^{n}f_iM)\longrightarrow M''/(\textstyle\sum_{i=1}^{n}f_iM'')\longrightarrow0
+\]
+é exata, de onde se segue \emph{c)}.
+
+Mostremos, por fim, que \emph{a)} implica \emph{b)}. Como a sequência $\mathbf f$ é então M-regular e $M'$-regular e, portanto, M-quase-regular e $M'$-quase-regular, têm-se isomorfismos canônicos
+\[
+  \operatorname{gr}_{\mathfrak J}^\bullet(M')\xrightarrow{\sim}\operatorname{gr}_{\mathfrak J}^0(M')[T_1,\ldots,T_n],
+  \qquad
+  \operatorname{gr}_{\mathfrak J}^\bullet(M)\xrightarrow{\sim}\operatorname{gr}_{\mathfrak J}^0(M)[T_1,\ldots,T_n]
+\]
+(\textbf{0}, \EGALink{0.15.1.7}{15.1.7}), e, como se viu anteriormente que $\operatorname{gr}_{\mathfrak J}^0(M')\to\operatorname{gr}_{\mathfrak J}^0(M)$ é injetivo, o mesmo ocorre com $\operatorname{gr}_{\mathfrak J}^\bullet(M')\to\operatorname{gr}_{\mathfrak J}^\bullet(M)$.
+
+Observe-se também que a equivalência das condições \emph{a)}, \emph{b)}, \emph{c)} de (\EGALink{IV.19.5.3}{19.5.3}) é válida, em particular, quando $A$ \emph{é noetheriano}, $M''$ é \emph{um $A$-módulo de tipo finito e os $f_i$ pertencem ao radical de} $A$.
+
+\begin{env}[19.5.4]
+\label{IV.19.5.4}
+No que segue neste número, conservamos as notações $A$, $\mathbf f$, $M$, $\mathfrak J$ de (\EGALink{IV.19.5.1}{19.5.1}), e supomos, além disso, que $M$ está munido de uma filtração decrescente $(M_k)$ formada por sub-$A$-módulos, tal que $M_0=M$. Recordemos (\textbf{0}, \EGALink{0.15.1.5}{15.1.5}) que se define então em $M$ uma segunda filtração decrescente formada pelos submódulos
+\[
+  M_k'=M_k+\mathfrak JM_{k-1}+\ldots+\mathfrak J^{k-1}M_1+\mathfrak J^kM_0
+\]
+e que, se $\operatorname{gr}_\bullet(M)$ e $\operatorname{gr}_\bullet'(M)$ são os $A$-módulos graduados associados às filtrações $(M_k)$ e $(M_k')$, respectivamente, define-se um homomorfismo graduado sobrejetivo de grau $0$ (\textbf{0}, \EGALink{0.15.1.5.2}{15.1.5.2})
+\[
+  \psi_M:(\operatorname{gr}_\bullet(M)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]\longrightarrow\operatorname{gr}_\bullet'(M)
+\]
+Recordemos também que se tem o homomorfismo canônico sobrejetivo (\textbf{0}, \EGALink{0.15.1.1.1}{15.1.1.1})
+\[
+  \varphi_{\operatorname{gr}_\bullet(M)}:(\operatorname{gr}_\bullet(M)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]\longrightarrow\operatorname{gr}_{\mathfrak J}^\bullet(\operatorname{gr}_\bullet(M))
+\]
+\end{env}
+
+\begin{theorem}[19.5.5]
+\label{IV.19.5.5}
+Com as notações de \textup{(\EGALink{IV.19.5.4}{19.5.4})}, consideremos as seguintes propriedades:
+\begin{enumerate}
+  \item[\textup{a)}] A sequência $\mathbf f$ é $\operatorname{gr}_\bullet(M)$-regular.
+  \item[\textup{b)}] O homomorfismo canônico $\psi_M$ é bijetivo.
+  \item[\textup{c)}] O homomorfismo canônico $\varphi_{\operatorname{gr}_\bullet(M)}$ é bijetivo \textup{(em outras palavras (\textbf{0}, \EGALink{0.15.1.7}{15.1.7}), a sequência $\mathbf f$ é $\operatorname{gr}_\bullet(M)$\emph{-quase-regular})}.
+\end{enumerate}
+
+\oldpage[IV-4]{207}
+
+Têm-se então as implicações\footnote{A implicação \emph{b)}$\Rightarrow$\emph{c)}, sem hipótese de separação sobre os $\operatorname{gr}_k(M)$, deve-se a P. Deligne, cuja demonstração reproduzimos a seguir.}
+\[
+  \textup{a)}\Rightarrow\textup{b)}\Rightarrow\textup{c)}.
+\]
+Além disso, se, para todo inteiro $k\geq0$, os módulos quocientes dos submódulos de $\operatorname{gr}_k(M)$ forem separados para a topologia $\mathfrak J$-pré-ádica \textup{(o que ocorre quando $A$ é noetheriano, os $f_i$ pertencem ao radical de $A$ e os $\operatorname{gr}_k(M)$ são $A$-módulos de tipo finito)}, as condições \textup{a)}, \textup{b)} e \textup{c)} são equivalentes.
+\end{theorem}
+
+A implicação \emph{a)}$\Rightarrow$\emph{b)} foi demonstrada em (\textbf{0}, \EGALink{0.15.1.8}{15.1.8}); a implicação \emph{c)}$\Rightarrow$\emph{a)} sob a hipótese de separação é um caso particular de (\textbf{0}, \EGALink{0.15.1.9}{15.1.9}). Resta demonstrar que \emph{b)} implica \emph{c)}, o que será feito em várias etapas.
+
+Denotaremos por $\mathfrak J$ o ideal $\sum_{i=1}^n f_iA$ gerado pelos $f_i$; para toda sequência $\mathbf q=(q_1,\ldots,q_n)$ de $n$ inteiros $\geq0$, põe-se $|\mathbf q|=\sum_{i=1}^nq_i$ e $\mathbf f^{\mathbf q}=f_1^{q_1}f_2^{q_2}\ldots f_n^{q_n}$.
+
+\begin{env}[19.5.5.1]
+\label{IV.19.5.5.1}
+\emph{Para que a aplicação $\psi_M$ seja injetiva (e, portanto, bijetiva), é necessário e suficiente que, para $p\geq0$ e $q\geq0$, se verifique a seguinte condição:}
+
+$(\mathrm I_{q,p})$ \emph{Para toda família $(x_{\mathbf q}^p)_{|\mathbf q|=q}$ de elementos de $M_p$, a relação}
+\[
+  \sum_{|\mathbf q|=q}\mathbf f^{\mathbf q}x_{\mathbf q}^p\in\sum_{i=1}^q\mathfrak J^{q-i}M_{p-i}+M_{p+q+1}'
+\]
+\emph{implica $x_{\mathbf q}^p\in M_{p+1}+\mathfrak JM_p$ para todo $\mathbf q$ tal que $|\mathbf q|=q$.}
+
+Procede-se como em (\textbf{0}, \EGALink{0.15.1.6}{15.1.6}), considerando o sub-$A$-módulo $Q_k$ (resp. $Q_k'$) dos termos de grau $k$ do primeiro (resp. segundo) membro de (\textbf{0}, \EGALink{0.15.1.5.2}{15.1.5.2}). Dota-se $Q_k$ da filtração
+\[
+  (Q_k)_i=\sum_{j\leq k-i}\left(\sum_{|\mathbf j|=j}(\operatorname{gr}_{k-j}(M)\otimes_A(A/\mathfrak J))\mathbf T^{\mathbf j}\right)
+\]
+e $Q_k'$ da filtração imagem formada pelos $\psi_M((Q_k)_i)=(Q_k')_i$; basta novamente demonstrar que os homomorfismos $(\psi_M)_{ki}:\operatorname{gr}_i(Q_k)\to\operatorname{gr}_i(Q_k')$ são injetivos. Ora, tem-se
+\[
+  \operatorname{gr}_i(Q_k)=\sum_{|\mathbf j|=k-i}((M_i/M_{i+1})\otimes_A(A/\mathfrak J))\mathbf T^{\mathbf j}
+  =\sum_{|\mathbf j|=k-i}(M_i/(\mathfrak JM_i+M_{i+1}))\mathbf T^{\mathbf j};
+\]
+
+
+
+por outro lado, $(Q_k')_{i+1}$ é a imagem de $\sum_{h=0}^{k-i-1}\mathfrak J^{k-i-h-1}M_{i+h+1}$ em $M_k'/M_{k+1}'$. Dizer que $(\psi_M)_{ki}$ é injetivo equivale, portanto, a formular a condição $(\mathrm I_{k-i,i})$; daí se segue nossa afirmação.
+\end{env}
+
+\begin{env}[19.5.5.2]
+\label{IV.19.5.5.2}
+\emph{Para que a sequência $\mathbf f$ seja $\operatorname{gr}_\bullet(M)$-quase-regular, basta que, para $p\geq0$ e $q\geq0$, se verifique a seguinte condição:}
+
+$(\mathrm S_{q,p})$ \emph{Para toda família $(x_{\mathbf q}^p)_{|\mathbf q|=q}$ de elementos de $M_p$, a relação
+$\sum_{|\mathbf q|=q}\mathbf f^{\mathbf q}x_{\mathbf q}^p\in M_{p+1}$
+implica $x_{\mathbf q}^p\in M_{p+1}+\mathfrak JM_p$ para todo $\mathbf q$ tal que $|\mathbf q|=q$.}
+
+Por definição, dizer que $\mathbf f$ é $\operatorname{gr}_\bullet(M)$-quase-regular significa que, para todo $p\geq0$ e todo $q\geq0$, uma relação
+\[
+  \sum_{|\mathbf q|=q}\mathbf f^{\mathbf q}x_{\mathbf q}^p\in M_{p+1}+\mathfrak J^{q+1}M_p
+\]
+
+\oldpage[IV-4]{208}
+para uma família $(x_{\mathbf q}^p)_{|\mathbf q|=q}$ de elementos de $M_p$ implica $x_{\mathbf q}^p\in M_{p+1}+\mathfrak JM_p$ para todo $\mathbf q$ tal que $|\mathbf q|=q$. Ora, a hipótese sobre a família $(x_{\mathbf q}^p)$ significa que existe uma família $(y_{\mathbf q}^p)_{|\mathbf q|=q}$ de elementos de $\mathfrak JM_p$ tal que $\sum_{|\mathbf q|=q}\mathbf f^{\mathbf q}(x_{\mathbf q}^p\setmin y_{\mathbf q}^p)\in M_{p+1}$. A condição $(\mathrm S_{q,p})$ implica então $x_{\mathbf q}^p\setmin y_{\mathbf q}^p\in M_{p+1}+\mathfrak JM_p$ para todo $\mathbf q$ tal que $|\mathbf q|=q$, de onde $x_{\mathbf q}^p\in M_{p+1}+\mathfrak JM_p$; vê-se, portanto, que as condições $(\mathrm S_{q,p})$ implicam que a sequência $\mathbf f$ é $\operatorname{gr}_\bullet(M)$-quase-regular.
+\end{env}
+
+Basta, portanto, demonstrar a seguinte proposição:
+
+\begin{env}[19.5.5.3]
+\label{IV.19.5.5.3}
+\emph{Para todo $r\geq0$, se as condições $(\mathrm I_{q,p})$ se verificarem para $p+q<r$, então as condições $(\mathrm S_{q,p})$ se verificam para $p+q<r$.}
+
+Introduzamos as condições
+
+$(\mathrm A_{q,p})$ \emph{Para toda família $(x_{\mathbf q}^p)_{|\mathbf q|=q}$ de elementos de $M_p$, a relação
+$\sum_{|\mathbf q|=q}\mathbf f^{\mathbf q}x_{\mathbf q}^p\in M_{p+1}$
+implica
+$\sum_{|\mathbf q|=q}\mathbf f^{\mathbf q}x_{\mathbf q}^p\in\sum_{i=1}^q\mathfrak J^{q-i}M_{p+i}$.}
+
+É claro que a conjunção de $(\mathrm A_{q,p})$ e $(\mathrm I_{q,p})$ implica $(\mathrm S_{q,p})$. Por outro lado, as condições $(\mathrm A_{1,p})$ e $(\mathrm S_{0,p})$ são triviais. Por conseguinte, (\EGALink{IV.19.5.5.3}{19.5.5.3}) decorrerá da seguinte proposição:
+\end{env}
+
+\begin{env}[19.5.5.4]
+\label{IV.19.5.5.4}
+\emph{Para quaisquer $p\geq0$ e $q\geq1$, a condição $(\mathrm A_{q+1,p})$ é consequência da conjunção das condições $(\mathrm A_{q,p})$, $(\mathrm I_{q-1,p+1})$, $(\mathrm I_{q-2,p+2})$, $\ldots$, $(\mathrm I_{0,p+q})$.}
+
+Com efeito, uma vez demonstrada esta proposição, as condições $(\mathrm I_{q,p})$ que se supõem verificadas para $p+q<r$ implicarão, para cada $p\leq r$, a condição $(\mathrm A_{q,p})$ para $1\leq q<r\setmin p$, por indução sobre $q$.
+
+Mostremos, portanto, (\EGALink{IV.19.5.5.4}{19.5.5.4}). Observemos que a condição $(\mathrm A_{q,p})$ também equivale a
+
+
+\begin{equation}
+  \mathfrak J^qM_p\cap M_{p+1}\subset\sum_{i=1}^q\mathfrak J^{q-i}M_{p+i}.
+  \tag{19.5.5.5}\label{IV.19.5.5.5}
+\end{equation}
+
+Seja, portanto, $m\in\mathfrak J^{q+1}M_p\cap M_{p+1}\subset\mathfrak J^qM_p\cap M_{p+1}$. Aplicando a condição $(\mathrm A_{q,p})$, vê-se que existe, para cada $i$ tal que $1\leq i\leq q$, uma família $(y_{\mathbf q}^{p+i})_{|\mathbf q|=q-i}$ de elementos de $M_{p+i}$ tal que
+\[
+  m=\sum_{i=1}^q\left(\sum_{|\mathbf q|=q-i}\mathbf f^{\mathbf q}y_{\mathbf q}^{p+i}\right).
+\]
+Suponhamos que, para $1\leq i<j$ ($j\geq1$), se tenha demonstrado que
+\[
+  y_{\mathbf q}^{p+i}\in\mathfrak JM_{p+i}+M_{p+i+1}\qquad(\text{para }|\mathbf q|=q\setmin i).
+\]
+Daqui se deduz, por definição (\EGALink{IV.19.5.4}{19.5.4}),
+\[
+  m\setmin\sum_{i<j}\left(\sum_{|\mathbf q|=q-i}\mathbf f^{\mathbf q}y_{\mathbf q}^{p+i}\right)\in M_{p+q+1}',
+\]
+Visto que, por hipótese, se verifica $(\mathrm I_{q-j,p+j})$, deduz-se
+\[
+  y_{\mathbf q}^{p+j}\in\mathfrak JM_{p+j}+M_{p+j+1}
+\]
+
+\oldpage[IV-4]{209}
+
+e, por indução sobre $j$, vê-se que essa condição se verifica para \emph{todo} $j$ tal que $1\leq j\leq q$. Tem-se, portanto,
+\[
+  m\in\sum_{i=1}^q\mathfrak J^{q-i}(\mathfrak JM_{p+i}+M_{p+i+1})=\sum_{i=1}^{q+1}\mathfrak J^{q-i+1}M_{p+i}
+\]
+e assim se demonstrou $(\mathrm A_{q+1,p})$ e se concluiu a demonstração de (\EGALink{IV.19.5.5}{19.5.5}).
+\end{env}
+
+
+\begin{remarks}[19.5.6]
+\label{IV.19.5.6}
+\begin{enumerate}
+  \item[(i)] Os resultados deste número conservam sentido e são válidos quando, em lugar de um $A$-módulo $M$ e de elementos $f_i\in A$, se toma um objeto $M$ de uma categoria abeliana qualquer e $n$ endomorfismos $f_i$ de $M$ que comutam dois a dois; as demonstrações se adaptam sem dificuldade a esse caso mais geral. A hipótese de separação de um $A$-módulo $N$ para a topologia $\mathfrak J$-pré-ádica deve ser substituída aqui pela hipótese de que todo subobjeto de $N$ contido em todos os $\sum_i f_i^r(N)$ ($r$ inteiro arbitrário) é necessariamente nulo. A mesma observação se aplica aos resultados de \EGALink{IV.19.7}{19.7}.
+  \item[(ii)] Suponhamos que $A$ seja um anel \emph{graduado} em graus $\geq0$. Se $M$ (resp. cada $\operatorname{gr}_p(M)$) for um $A$-módulo graduado em graus limitados inferiormente e se os $f_i$ não contiverem nenhuma componente homogênea de grau $0$, a hipótese de separação de (\textbf{0}, \EGALink{0.15.1.9}{15.1.9}) verifica-se \emph{ipso facto} para $M$ (resp. cada $\operatorname{gr}_p(M)$), e vê-se, portanto, que nesse caso vale a implicação \emph{c)}$\Rightarrow$\emph{a)} em (\EGALink{IV.19.5.1}{19.5.1}) (resp. (\EGALink{IV.19.5.5}{19.5.5})).
+  \item[(iii)] Recordemos que, sem hipótese de separação, a implicação \emph{c)}$\Rightarrow$\emph{b)} deixa de ser válida mesmo para $n=1$ (\textbf{0}, \EGALink{0.15.1.12}{15.1.12}, (iii)).
+\end{enumerate}
+\end{remarks}
+
+%
+
+%
+\subsection{Sequências regulares relativamente a um módulo filtrado quociente.}
+\EGAReaderTarget{ega4.c04.subsec.19-6}{subsection:IV.19.6}
+
+\begin{env}[19.6.1]\unskip\textbf{.}\ %
+\label{IV.19.6.1}
+Sejam $A$ um anel, $\mathbf f=(f_1,\ldots,f_n)$ uma sequência finita de elementos de $A$, $\mathfrak J=f_1A+\ldots+f_nA$ o ideal que ela gera, e consideremos uma sequência exata de $A$-módulos
+\[
+  0\longrightarrow R\xrightarrow{j}N\xrightarrow{p}M\longrightarrow0
+\]
+onde se supõe que $N$ esteja munido de uma filtração decrescente $(N_k)$ formada por sub-$A$-módulos, com $N_0=N$. Põe-se $R_k=R\cap N_k$ (filtração induzida por $(N_k)$), $M_k=p(N_k)$ (filtração quociente de $(N_k)$), e denota-se por $\operatorname{gr}_\bullet(N)$, $\operatorname{gr}_\bullet(R)$ e $\operatorname{gr}_\bullet(M)$ os $A$-módulos graduados associados a essas três filtrações. Põe-se, além disso, para todo $k$,
+\[
+  N_k'=N_k+\mathfrak JN_{k-1}+\ldots+\mathfrak J^{k-1}N_1+\mathfrak J^kN_0
+\]
+de modo que $M_k'=p(N_k')=M_k+\mathfrak JM_{k-1}+\ldots+\mathfrak J^{k-1}M_1+\mathfrak J^kM_0$; põe-se, além disso, $R_k'=R\cap N_k'$ (filtração \emph{induzida} por $(N_k')$), e denota-se por $\operatorname{gr}_\bullet'(N)$, $\operatorname{gr}_\bullet'(M)$ e $\operatorname{gr}_\bullet'(R)$ os $A$-módulos graduados associados a essas três filtrações; tem-se então um diagrama comutativo de sequências exatas
+\begin{equation}
+\xymatrix{
+  0 \ar[r] & \operatorname{gr}_\bullet(R) \ar[r]^-{\operatorname{gr}(j)} \ar[d] & \operatorname{gr}_\bullet(N) \ar[r]^-{\operatorname{gr}(p)} \ar[d] & \operatorname{gr}_\bullet(M) \ar[r] \ar[d] & 0 \\
+  0 \ar[r] & \operatorname{gr}_\bullet'(R) \ar[r]_-{\operatorname{gr}'(j)} & \operatorname{gr}_\bullet'(N) \ar[r]_-{\operatorname{gr}'(p)} & \operatorname{gr}_\bullet'(M) \ar[r] & 0
+}
+\tag{19.6.1.1}\label{IV.19.6.1.1}
+\end{equation}
+
+\oldpage[IV-4]{210}
+
+onde as setas verticais são os homomorfismos canônicos de um módulo graduado associado a uma filtração no módulo graduado associado a uma filtração menos fina.
+
+Observe-se que, se se puser
+\[
+  R_k''=R_k+\mathfrak JR_{k-1}+\ldots+\mathfrak J^{k-1}R_1+\mathfrak J^kR_0
+\]
+tem-se evidentemente $R_k''\subset R_k'$, mas as filtrações $(R_k'')$ e $(R_k')$ são em geral distintas; denota-se por $\operatorname{gr}_\bullet''(R)$ o $A$-módulo graduado associado à filtração $(R_k'')$.
+\end{env}
+
+\begin{env}[19.6.2]
+\label{IV.19.6.2}
+Em (\textbf{0}, \EGALink{0.15.1.5.2}{15.1.5.2}) foram definidos os homomorfismos graduados sobrejetivos de grau $0$
+\begin{align*}
+  \psi_N&:(\operatorname{gr}_\bullet(N)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]\longrightarrow\operatorname{gr}_\bullet'(N)\\
+  \psi_M&:(\operatorname{gr}_\bullet(M)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]\longrightarrow\operatorname{gr}_\bullet'(M)\\
+  \psi_R&:(\operatorname{gr}_\bullet(R)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]\longrightarrow\operatorname{gr}_\bullet''(R)
+\end{align*}
+dos quais os dois primeiros se deduzem das duas últimas setas verticais de (\EGALink{IV.19.6.1.1}{19.6.1.1}).
+
+Como a filtração $(R_k'')$ é mais fina que $(R_k')$ sobre $R$, tem-se um homomorfismo canônico $\gamma:\operatorname{gr}_\bullet''(R)\to\operatorname{gr}_\bullet'(R)$; denotaremos por $\psi_R'$ o homomorfismo composto $\gamma\circ\psi_R$. Deduz-se então imediatamente das definições que se tem um diagrama comutativo
+\begin{equation}
+\xymatrix{
+  & 0 \ar[d] \\
+  (\operatorname{gr}_\bullet(R)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n] \ar[r]^-{\psi_R'} \ar[d]_{j'} & \operatorname{gr}_\bullet'(R) \ar[d]^{\operatorname{gr}'(j)} \\
+  (\operatorname{gr}_\bullet(N)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n] \ar[r]^-{\psi_N} \ar[d]_{p'} & \operatorname{gr}_\bullet'(N) \ar[d]^{\operatorname{gr}'(p)} \\
+  (\operatorname{gr}_\bullet(M)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n] \ar[r]^-{\psi_M} \ar[d] & \operatorname{gr}_\bullet'(M) \ar[d] \\
+  0 & 0
+}
+\tag{19.6.2.1}\label{IV.19.6.2.1}
+\end{equation}
+onde as colunas são exatas.
+\end{env}
+
+\begin{proposition}[19.6.3]
+\label{IV.19.6.3}
+Com as notações anteriores, suponhamos que a sequência $\mathbf f$ seja $\operatorname{gr}_\bullet(N)$-regular. Consideremos as seguintes propriedades:
+\begin{enumerate}
+  \item[\textup{a)}] $\mathbf f$ é $\operatorname{gr}_\bullet(M)$-regular.
+  \item[\textup{b)}] $\psi_M$ é bijetivo.
+  \item[\textup{c)}] $\psi_R'$ é sobrejetivo \textup{(dito de outro modo, $\operatorname{gr}_\bullet'(R)$ é gerado, como $\operatorname{gr}_{\mathfrak J}^\bullet(A)$-módulo, por $\operatorname{Im}(\operatorname{gr}_\bullet(R)\to\operatorname{gr}_\bullet'(R))$)}.
+  \item[\textup{d)}] $\psi_R'$ é injetivo.
+  \item[\textup{d$'$)}] O homomorfismo $(\psi_R')_0:\operatorname{gr}_\bullet(R)\otimes_A(A/\mathfrak J)\to\operatorname{gr}_\bullet'(R)$ obtido restringindo $\psi_R'$ aos polinômios de grau $0$ é injetivo.
+  \item[\textup{e)}] $\psi_R'$ é bijetivo.
+  \item[\textup{f)}] $j'$ é injetivo.
+
+\oldpage[IV-4]{211}
+
+  \item[\textup{f$'$)}] O homomorfismo $\operatorname{gr}_\bullet(R)\otimes_A(A/\mathfrak J)\to\operatorname{gr}_\bullet(N)\otimes_A(A/\mathfrak J)$ obtido restringindo $j'$ aos polinômios de grau $0$ é injetivo.
+  \item[\textup{g)}] A filtração $\mathfrak J$-pré-ádica de $\operatorname{gr}_\bullet(R)$ é induzida pela de $\operatorname{gr}_\bullet(N)$.
+  \item[\textup{h)}] As filtrações $(R_k')$ e $(R_k'')$ em $R$ são idênticas.
+\end{enumerate}
+Têm-se então as seguintes implicações:
+\[
+\xymatrix@C=2.4em@R=1.8em{
+  \textup{a)} \ar@{=>}[r] \ar@{=>}[dr] & \textup{e)} \ar@{=>}[r] \ar@{=>}[dr] & \textup{b)} \ar@{<=>}[r] & \textup{c)} \ar@{<=>}[r] & \textup{h)} \\
+  & \textup{g)} \ar@{=>}[r] & \textup{d)} \ar@{<=>}[r] & \textup{d$'$)} \ar@{<=>}[r] & \textup{f)} \ar@{<=>}[r] & \textup{f$'$)}
+}
+\]
+Além disso, quando todo módulo quociente de um submódulo de algum $\operatorname{gr}_k(M)$ é separado para a topologia $\mathfrak J$-pré-ádica \textup{(o que ocorre quando $A$ é noetheriano, os $f_i$ pertencem ao radical de $A$ e os $\operatorname{gr}_k(M)$ são $A$-módulos de tipo finito)}, as condições \textup{a)} a \textup{h)} são todas equivalentes.
+\end{proposition}
+
+Observemos que, segundo (\EGALink{IV.19.5.5}{19.5.5}), da hipótese de que $\mathbf f$ é $\operatorname{gr}_\bullet(N)$-regular resulta que $\psi_N$ é \emph{bijetivo}; como $\operatorname{gr}'(j)$ é injetivo, a equivalência de \emph{d)} e \emph{f)} resulta do diagrama (\EGALink{IV.19.6.2.1}{19.6.2.1}), assim como a de \emph{d$'$)} e \emph{f$'$)}; por outro lado, \emph{f)} e \emph{f$'$)} são trivialmente equivalentes, o que demonstra a equivalência de \emph{d)}, \emph{d$'$)}, \emph{f)} e \emph{f$'$)}.
+
+Como já se sabe que $\psi_M$ é sobrejetivo e $\psi_N$ bijetivo, a equivalência de \emph{b)} e \emph{c)} também decorre do diagrama (\EGALink{IV.19.6.2.1}{19.6.2.1}), por um caso particular do lema dos cinco.
+
+A relação $\psi_R'=\gamma\circ\psi_R$ (\EGALink{IV.19.6.2}{19.6.2}) e o fato de que $\psi_R$ é sobrejetivo mostram que a condição \emph{c)} equivale a dizer que $\gamma$ é sobrejetivo, o que equivale também à condição \emph{h)}; demonstrou-se, portanto, a equivalência de \emph{b)}, \emph{c)} e \emph{h)}.
+
+É trivial que \emph{e)} equivale à conjunção de \emph{c)} e \emph{d)}, e, portanto, também à de \emph{b)} e \emph{d)}. Observemos agora que \emph{a)} implica \emph{b)} e que \emph{b)} implica \emph{a)} sob a hipótese de separação (\EGALink{IV.19.5.5}{19.5.5}). Por outro lado, as implicações \emph{a)} $\Rightarrow$ \emph{g)} $\Rightarrow$ \emph{f$'$)}, e a implicação \emph{f$'$)} $\Rightarrow$ \emph{a)} sob a hipótese de separação, resultam de (\EGALink{IV.19.5.3}{19.5.3}). Demonstrou-se, portanto, que \emph{a)} implica \emph{e)} (equivalente à conjunção de \emph{b)} e \emph{f$'$)}), e também que todas as condições são equivalentes sob a hipótese de separação. C.Q.D.
+
+\begin{corollary}[19.6.4]
+\label{IV.19.6.4}
+Sejam $\mathfrak K$ um ideal de $A$ e $\mathfrak L=\mathfrak J+\mathfrak K$. Suponhamos que a filtração $(N_k)$ (e, portanto, também $(M_k)$) seja a filtração $\mathfrak K$-pré-ádica, de modo que as filtrações $(M_k')$ e $(N_k')$ sejam as filtrações $\mathfrak L$-pré-ádicas. Consideremos $\operatorname{gr}_\bullet(R)$ \textup{(resp. $\operatorname{gr}_\bullet'(R)$)} como um módulo graduado sobre $\operatorname{gr}_{\mathfrak K}^\bullet(A)$ \textup{(resp. $\operatorname{gr}_{\mathfrak L}^\bullet(A)$)}.
+\begin{enumerate}
+  \item[\textup{(i)}] Seja $S$ um subconjunto de $\operatorname{gr}_\bullet(R)$ que gera $\operatorname{gr}_\bullet(R)$ como $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-módulo. Então a condição \textup{c)} de \textup{(\EGALink{IV.19.6.3}{19.6.3})} equivale à seguinte condição:
+  \item[\textup{c$'$)}] A imagem de $S$ em $\operatorname{gr}_\bullet'(R)$ por $\psi_R'$ gera $\operatorname{gr}_\bullet'(R)$ como $\operatorname{gr}_{\mathfrak L}^\bullet(A)$-módulo.
+  \item[\textup{(ii)}] Suponhamos satisfeita a condição \textup{e)} de \textup{(\EGALink{IV.19.6.3}{19.6.3})}, e, além disso, que os módulos quocientes dos $\operatorname{gr}_k(R)$ sejam separados para a topologia $\mathfrak J$-pré-ádica \textup{(o que ocorre quando $A$ é noetheriano, os $f_i$ pertencem ao radical de $A$ e os $\operatorname{gr}_k(N)$ são $A$-módulos de tipo finito)}. Então, para que um subconjunto $S$ de $\operatorname{gr}_\bullet(R)$ formado por elementos homogêneos gere $\operatorname{gr}_\bullet(R)$ como $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-módulo, é necessário e suficiente que sua imagem por $\psi_R'$ gere $\operatorname{gr}_\bullet'(R)$ como $\operatorname{gr}_{\mathfrak L}^\bullet(A)$-módulo.
+\end{enumerate}
+\end{corollary}
+
+\oldpage[IV-4]{212}
+
+\begin{enumerate}
+  \item[(i)] Consideremos o homomorfismo de grau $0$
+  \[
+    \psi_A:(\operatorname{gr}_{\mathfrak K}^\bullet(A)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]\longrightarrow\operatorname{gr}_\bullet'(A)=\operatorname{gr}_{\mathfrak L}^\bullet(A)
+  \]
+  (\textbf{0}, \EGALink{0.15.1.5.2}{15.1.5.2}). O fato de esse homomorfismo ser \emph{sobrejetivo} implica que a $\operatorname{gr}_{\mathfrak L}^\bullet(A)$-subálgebra de $\operatorname{gr}_\bullet'(R)$ gerada por $S'=\psi_R'(S)$ não é outra senão $\operatorname{Im}(\psi_R')$, donde resulta a equivalência de \emph{c)} e \emph{c$'$)}.
+  \item[(ii)] Como \emph{e)} é satisfeita, \emph{c)} também o é, e, em virtude de (i), resta demonstrar a suficiência da condição do enunciado. Ora, como $\psi_R'$ é bijetivo, dizer que $S'$ gera $\operatorname{gr}_\bullet'(R)$ considerado como $\operatorname{gr}_{\mathfrak L}^\bullet(A)$-módulo equivale a dizer que $S$ gera $(\operatorname{gr}_\bullet(R)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]$ como $\operatorname{gr}_{\mathfrak L}^\bullet(A)$-módulo e, em virtude da sobrejetividade de $\psi_A$, pode-se substituir, nesse enunciado, o anel $\operatorname{gr}_{\mathfrak L}^\bullet(A)$ por $(\operatorname{gr}_{\mathfrak K}^\bullet(A)\otimes_A(A/\mathfrak J))[T_1,\ldots,T_n]$. Evidentemente, isso equivale a dizer que $S$ gera $\operatorname{gr}_\bullet(R)\otimes_A(A/\mathfrak J)$ como módulo sobre o anel $\operatorname{gr}_{\mathfrak K}^\bullet(A)\otimes_A(A/\mathfrak J)$, ou também como $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-módulo. Ora, se $T$ é o $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-submódulo graduado de $\operatorname{gr}_\bullet(R)$ gerado por $S$, e se se puser $T'=\operatorname{gr}_\bullet(R)/T$, tem-se, por hipótese, $T'/\mathfrak JT'=0$, ou $\mathfrak JT'=T'$; mas $T'$ é um módulo graduado, e cada $T_p'$ é um quociente de $\operatorname{gr}_p(R)$, portanto separado para a topologia $\mathfrak J$-pré-ádica; a hipótese $\mathfrak JT_p'=T_p'$ implica, portanto, $T_p'=0$ para todo inteiro $p$, e, por conseguinte, $T'=0$, o que conclui a demonstração do corolário.
+\end{enumerate}
+
+%
+
+%
+\subsection{Critério de planicidade normal de Hironaka.}
+\EGAReaderTarget{ega4.c04.subsec.19-7}{subsection:IV.19.7}
+\label{IV.19.7}
+
+\begin{theorem}[19.7.1]
+\label{IV.19.7.1}
+\textup{(Hironaka).} Sejam $A$ um anel, $\mathfrak K$ um ideal de $A$, $\mathbf f=(f_1,\ldots,f_n)$ uma sequência de elementos de $A$ que é $(A/\mathfrak K)$-regular, $\mathfrak J=f_1A+\ldots+f_nA$ o ideal gerado por $\mathbf f$, $\mathfrak L=\mathfrak J+\mathfrak K$ e $M$ um $A$-módulo.
+
+Nesse caso, tem-se
+$(\operatorname{gr}_{\mathfrak K}^\bullet(M))\otimes_A(A/\mathfrak J)=(\operatorname{gr}_{\mathfrak K}^\bullet(M))\otimes_A(A/\mathfrak L)=(\operatorname{gr}_{\mathfrak K}^\bullet(M))\otimes_{A/\mathfrak K}(A/\mathfrak L)$
+pois
+$(\mathfrak K^nM/\mathfrak K^{n+1}M)\otimes_A(A/\mathfrak J)=\mathfrak K^nM/(\mathfrak K^{n+1}+\mathfrak J\mathfrak K^n)M=\mathfrak K^nM/(\mathfrak K^{n+1}+\mathfrak L\mathfrak K^n)M$
+e a última igualdade decorre de \textup{Bourbaki, \emph{Alg.}, cap. II, 3\textsuperscript{a} ed., § 3, n\textsuperscript{o} 7, cor. 2 da prop. 6}.
+
+Consideremos as seguintes condições:
+\begin{enumerate}
+  \item[\textup{a)}] $\operatorname{gr}_{\mathfrak K}^\bullet(M)$ é um $(A/\mathfrak K)$-módulo plano.
+  \item[\textup{b)}] $\operatorname{gr}_{\mathfrak L}^\bullet(M)$ é um $(A/\mathfrak L)$-módulo plano e o homomorfismo canônico \textup{(\textbf{0}, \EGALink{0.15.1.5.2}{15.1.5.2})}
+  \[
+    \psi_M:((\operatorname{gr}_{\mathfrak K}^\bullet(M))\otimes_A(A/\mathfrak L))[T_1,\ldots,T_n]\longrightarrow\operatorname{gr}_{\mathfrak L}^\bullet(M)
+  \]
+  é bijetivo.
+  \item[\textup{c)}] $(\operatorname{gr}_{\mathfrak K}^\bullet(M))\otimes_{A/\mathfrak K}(A/\mathfrak L)$ é um $(A/\mathfrak L)$-módulo plano e a sequência $\mathbf f$ é $(\operatorname{gr}_{\mathfrak K}^\bullet(M))$-regular.
+  \item[\textup{d)}] $\operatorname{gr}_{\mathfrak L}^\bullet(M)$ é um $(A/\mathfrak L)$-módulo plano e, para todo $\mathfrak p\in\operatorname{Ass}_{A/\mathfrak K}(A/\mathfrak L)$, $(\operatorname{gr}_{\mathfrak K}^\bullet(M))_{\mathfrak p}$ é um $(A/\mathfrak K)_{\mathfrak p}$-módulo plano.
+\end{enumerate}
+Têm-se então as implicações
+\[
+\xymatrix@C=3em@R=1.6em{
+  \textup{a)} \ar@{=>}[r] \ar@{=>}[dr] & \textup{c)} \ar@{=>}[r] & \textup{b)} \\
+  & \textup{d)}
+}
+\]
+Quando todo quociente de um submódulo de algum $\operatorname{gr}_{\mathfrak K}^p(M)$ \textup{($p\geq0$)} é idealmente separado relativamente a $\mathfrak J$ \textup{(Bourbaki, \emph{Alg. comm.}, cap. III, § 5, n\textsuperscript{o} 1)}, as condições \textup{a)}, \textup{b)} e \textup{c)} são equivalentes.
+
+\oldpage[IV-4]{213}
+
+Por fim, quando $A$ é noetheriano, os $f_i$ pertencem ao radical de $A$, a sequência $\mathbf f$ é $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-regular e $M$ é um $A$-módulo de tipo finito, as condições \textup{a)}, \textup{b)}, \textup{c)} e \textup{d)} são equivalentes.
+\end{theorem}
+
+A implicação \emph{a)} $\Rightarrow$ \emph{c)} é imediata (\textbf{0}, \EGALink{0.15.1.13}{15.1.13}). Se \emph{c)} é satisfeita, resulta de (\EGALink{IV.19.5.5}{19.5.5}) que $\psi_M$ é bijetivo; além disso, $\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_A(A/\mathfrak L)=\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_{A/\mathfrak K}(A/\mathfrak L)$ é um $(A/\mathfrak L)$-módulo plano, logo o mesmo ocorre com $(\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_A(A/\mathfrak L))[T_1,\ldots,T_n]$ e, por conseguinte, com $\operatorname{gr}_{\mathfrak L}^\bullet(M)$, uma vez que $\psi_M$ é um $(A/\mathfrak L)$-isomorfismo; portanto, \emph{c)} implica \emph{b)}. O fato de \emph{a)} implicar \emph{b)} mostra imediatamente que \emph{a)} implica também \emph{d)}.
+
+Quando todo quociente de algum $\operatorname{gr}_{\mathfrak K}^p(M)$ é idealmente separado relativamente a $\mathfrak J$, resulta de (\EGALink{IV.19.5.5}{19.5.5}) que a condição \emph{b)} implica que $\mathbf f$ é $(\operatorname{gr}_{\mathfrak K}^\bullet(M))$-regular; além disso, como $(\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_{A/\mathfrak K}(A/\mathfrak L))[T_1,\ldots,T_n]$, isomorfo a $\operatorname{gr}_{\mathfrak L}^\bullet(M)$, é então um $(A/\mathfrak L)$-módulo plano, o mesmo ocorre com $\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_{A/\mathfrak K}(A/\mathfrak L)$, que é um somando direto daquele; demonstra-se, portanto, que \emph{b)} implica então \emph{c)}. Por outro lado, sob a mesma hipótese, \emph{c)} implica \emph{a)} em virtude de (\textbf{0}, \EGALink{0.15.1.21}{15.1.21}) (onde a hipótese noetheriana pode ser substituída pela hipótese de que $M$ é idealmente separado relativamente a $\mathfrak J$, em virtude de ($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.10.2.1}{10.2.1})).
+
+Resta, portanto, demonstrar que, quando $A$ é noetheriano, $M$ é de tipo finito e os $f_i$ pertencem ao radical de $A$, \emph{d)} implica \emph{a)}.
+
+Por hipótese, existe um $A$-módulo \emph{livre de tipo finito} $N$ e uma sequência exata $0\to R\to N\to M\to0$. Basta demonstrar que \emph{d)} implica \emph{b)}, pois todo quociente de um submódulo de algum $\operatorname{gr}_{\mathfrak K}^p(M)$ é então idealmente separado relativamente a $\mathfrak J$, em virtude de $\operatorname{gr}_{\mathfrak K}^p(M)$ ser um $A$-módulo de tipo finito, $\mathfrak J$ estar contido no radical de $A$ e $A$ ser noetheriano (Bourbaki, \emph{Alg. comm.}, cap. III, § 5, n\textsuperscript{o} 1); em outros termos, trata-se de ver que $\psi_M$ é \emph{bijetivo}.
+
+Como, por hipótese, a sequência $\mathbf f$ é $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-regular, ela também é $\operatorname{gr}_{\mathfrak K}^\bullet(N)$-regular; por conseguinte, pode-se aplicar (\EGALink{IV.19.6.3}{19.6.3}), pois todo módulo quociente de um submódulo de algum $\operatorname{gr}_{\mathfrak K}^k(M)$ é então separado para a topologia $\mathfrak J$-pré-ádica, já que os $f_i$ pertencem ao radical de $A$ por hipótese. O diagrama comutativo (\EGALink{IV.19.6.2.1}{19.6.2.1}) escreve-se aqui
+\begin{equation}
+\xymatrix{
+  & 0 \ar[d] \\
+  (\operatorname{gr}_{\mathfrak K}^\bullet(R,N)\otimes_{A/\mathfrak K}(A/\mathfrak L))[T_1,\ldots,T_n] \ar[r]^-{\psi_R'} \ar[d] & \operatorname{gr}_{\mathfrak L}^\bullet(R,N) \ar[d] \\
+  (\operatorname{gr}_{\mathfrak K}^\bullet(N)\otimes_{A/\mathfrak K}(A/\mathfrak L))[T_1,\ldots,T_n] \ar[r]^-{\psi_N} \ar[d] & \operatorname{gr}_{\mathfrak L}^\bullet(N) \ar[d] \\
+  (\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_{A/\mathfrak K}(A/\mathfrak L))[T_1,\ldots,T_n] \ar[r]^-{\psi_M} \ar[d] & \operatorname{gr}_{\mathfrak L}^\bullet(M) \ar[d] \\
+  0 & 0
+}
+\tag{19.7.1.1}\label{IV.19.7.1.1}
+\end{equation}
+onde $\operatorname{gr}_{\mathfrak K}^\bullet(R,N)$ (resp. $\operatorname{gr}_{\mathfrak L}^\bullet(R,N)$) é o graduado associado a $R$ para a filtração pelos $R\cap\mathfrak K^mN$ (resp. $R\cap\mathfrak L^mN$); recordemos que, nesse diagrama, as colunas são exatas e que $\psi_N$
+
+\oldpage[IV-4]{214}
+
+é \emph{bijetivo}. Trata-se, em virtude de (\EGALink{IV.19.6.3}{19.6.3}), de demonstrar que $\psi_R'$ é \emph{sobrejetivo}, o que será feito em várias etapas.
+
+\begin{env}[19.7.1.2]
+\label{IV.19.7.1.2}
+Ponhamos $B=\operatorname{gr}_{\mathfrak K}^\bullet A\otimes_{A/\mathfrak K}(A/\mathfrak L)$, $P=\operatorname{gr}_{\mathfrak K}^\bullet(N)\otimes_{A/\mathfrak K}(A/\mathfrak L)$ e $Q=\operatorname{gr}_{\mathfrak L}^\bullet(R,N)$; como $\psi_N$ é bijetivo, $P[T_1,\ldots,T_n]$ identifica-se com $\operatorname{gr}_{\mathfrak L}^\bullet(N)$, e $Q$ com um $B[T_1,\ldots,T_n]$-submódulo de $P[T_1,\ldots,T_n]$; vejamos primeiro que se tem
+
+
+\begin{equation}
+  Q=(Q\cap P)[T_1,\ldots,T_n].
+  \tag{19.7.1.3}\label{IV.19.7.1.3}
+\end{equation}
+\end{env}
+
+
+Para isso, ponhamos $Z=Q/((Q\cap P)[T_1,\ldots,T_n])$; trata-se de um $B[T_1,\ldots,T_n]$-submódulo de
+$P[T_1,\ldots,T_n]/((Q\cap P)[T_1,\ldots,T_n])=(P/(Q\cap P))[T_1,\ldots,T_n]$
+Como $(A/\mathfrak L)$-módulo, ele é, portanto, isomorfo a um submódulo de uma soma direta de $(A/\mathfrak L)$-módulos isomorfos a $P/(Q\cap P)=(P+Q)/Q$. Mas $(P+Q)/Q$ é um $(A/\mathfrak L)$-módulo isomorfo a um submódulo de $P[T_1,\ldots,T_n]/Q$, que nada mais é que $\operatorname{gr}_{\mathfrak L}^\bullet(M)$ em virtude do diagrama (\EGALink{IV.19.7.1.1}{19.7.1.1}). Portanto,
+\begin{equation}
+  \operatorname{Ass}_{A/\mathfrak L}(Z)\subset\operatorname{Ass}_{A/\mathfrak L}(\operatorname{gr}_{\mathfrak L}^\bullet(M)).
+  \tag{19.7.1.4}\label{IV.19.7.1.4}
+\end{equation}
+
+Mas cada $\operatorname{gr}_{\mathfrak L}^m(M)$ é, por hipótese, um $(A/\mathfrak L)$-módulo \emph{plano} de tipo finito, portanto projetivo, pois $A/\mathfrak L$ é noetheriano; tem-se, por conseguinte, $\operatorname{Ass}_{A/\mathfrak L}(\operatorname{gr}_{\mathfrak L}^\bullet(M))\subset\operatorname{Ass}_{A/\mathfrak L}(A/\mathfrak L)$. Para ver que $Z=0$, basta, portanto, (Bourbaki, \emph{Alg. comm.}, cap. IV, § 1, n\textsuperscript{o} 1, cor. 1 da prop. 2 e n\textsuperscript{o} 3, prop. 7) verificar que, para todo $\mathfrak q\in\operatorname{Ass}_{A/\mathfrak L}(A/\mathfrak L)$, tem-se $Z_{\mathfrak q}=0$. Ora, os ideais de $\operatorname{Ass}_{A/\mathfrak L}(A/\mathfrak L)$ são os ideais da forma $\mathfrak p/(\mathfrak L/\mathfrak K)$, onde $\mathfrak p\in\operatorname{Ass}_{A/\mathfrak K}(A/\mathfrak L)$, e equivale, portanto, a verificar que $Z_{\mathfrak p}=0$ para todo $\mathfrak p\in\operatorname{Ass}_{A/\mathfrak K}(A/\mathfrak L)$. Se $\mathfrak p=\mathfrak r/\mathfrak K$, onde $\mathfrak r$ é um ideal primo de $A$, tem-se $(\operatorname{gr}_{\mathfrak K}^\bullet(M))_{\mathfrak p}=\operatorname{gr}_{\mathfrak K_{\mathfrak r}}^\bullet(M_{\mathfrak r})$ e $(A/K)_{\mathfrak p}=A_{\mathfrak r}/K_{\mathfrak r}$, e as imagens dos $f_i$ em $A_{\mathfrak r}$ formam uma sequência $\operatorname{gr}_{\mathfrak K_{\mathfrak r}}^\bullet(A_{\mathfrak r})$-regular (\textbf{0}, \EGALink{0.15.1.14}{15.1.14}); aplicando a $A_{\mathfrak r}$, $\mathfrak K_{\mathfrak r}$ e $M_{\mathfrak r}$ a implicação \emph{a)} $\Rightarrow$ \emph{b)} do enunciado, vê-se que a hipótese \emph{d)} implica que $\psi_{M_{\mathfrak r}}$ é bijetivo, e portanto também $\psi_{R_{\mathfrak r}}'$ em virtude de (\EGALink{IV.19.6.3}{19.6.3}); em outros termos, $Q_{\mathfrak r}=Q_{\mathfrak r}'[T_1,\ldots,T_n]$, onde se pôs $Q'=\operatorname{gr}_{\mathfrak K}^\bullet(R,N)\otimes_{A/\mathfrak K}(A/\mathfrak L)$, que é aqui um $B$-submódulo de $P$; em particular, $Q_{\mathfrak r}'=Q_{\mathfrak r}\cap P_{\mathfrak r}$, de modo que finalmente se tem $Z_{\mathfrak r}=Z_{\mathfrak p}=0$, o que termina de demonstrar (\EGALink{IV.19.7.1.3}{19.7.1.3}).
+
+\begin{env}[19.7.1.5]
+\label{IV.19.7.1.5}
+Em virtude de (\EGALink{IV.19.7.1.3}{19.7.1.3}), para demonstrar que $\psi_R'$ é sobrejetivo, basta mostrar que todo elemento homogêneo de grau $m$ de $Q\cap P$ é a imagem de um elemento do mesmo grau de $\operatorname{gr}_{\mathfrak K}^\bullet(R,N)\otimes_{A/\mathfrak K}(A/\mathfrak L)$. Ora, os elementos de grau $m$ de $P$ identificam-se (por $\psi_N$) com os elementos de $\operatorname{gr}_{\mathfrak L}^m(N)$ que pertencem a $(\mathfrak K^mN+\mathfrak L^{m+1}N)/\mathfrak L^{m+1}N$; os que são imagens de elementos de $\operatorname{gr}_{\mathfrak K}^m(R,N)\otimes_{A/\mathfrak K}(A/\mathfrak L)$ identificam-se com os elementos de $\operatorname{gr}_{\mathfrak L}^m(N)$ pertencentes a $((R\cap\mathfrak K^mN)+\mathfrak L^{m+1}N)/\mathfrak L^{m+1}N$. Bastará, portanto, demonstrar finalmente, para todo inteiro $m>0$, a inclusão
+\[
+  ((R\cap\mathfrak L^mN)+\mathfrak L^{m+1}N)\cap(\mathfrak K^mN+\mathfrak L^{m+1}N)\subset(R\cap\mathfrak K^mN)+\mathfrak L^{m+1}N.
+\]
+Como $\mathfrak K\subset\mathfrak L$, verifica-se imediatamente que o primeiro membro dessa relação é igual a $(R\cap(\mathfrak K^mN+\mathfrak L^{m+1}N))+\mathfrak L^{m+1}N$, de modo que tudo se reduz a demonstrar
+
+
+\begin{equation}
+  R\cap(\mathfrak K^mN+\mathfrak L^{m+1}N)\subset(R\cap\mathfrak K^mN)+\mathfrak L^{m+1}N.
+  \tag{19.7.1.6}\label{IV.19.7.1.6}
+\end{equation}
+\end{env}
+
+
+\oldpage[IV-4]{215}
+
+Procederemos por \emph{indução sobre} $m$, supondo, portanto, que (\EGALink{IV.19.7.1.6}{19.7.1.6}) se verifica quando se substitui $m$ por um inteiro $m'<m$. Consideraremos, por outro lado, para $m$ fixado e um inteiro $d\geq0$, a relação
+\begin{equation}
+  R\cap(\mathfrak K^mN+\mathfrak L^{m+1}N)\subset(R\cap\mathfrak K^dN\cap\mathfrak L^mN)+\mathfrak L^{m+1}N.
+  \tag{$*_d$}
+\end{equation}
+
+É claro que basta demonstrar $(*_d)$ para $d=m$ e, por outro lado, $(*_0)$ é trivialmente verdadeira. Demonstraremos $(*_d)$ por \emph{indução sobre} $d$; em outros termos, supomos, para um $d\geq0$ fixado (com $d<m$), que $(*_d)$ é verdadeira, e queremos demonstrar
+\begin{equation}
+  R\cap(\mathfrak K^mN+\mathfrak L^{m+1}N)\subset(R\cap\mathfrak K^{d+1}N\cap\mathfrak L^mN)+\mathfrak L^{m+1}N.
+  \tag{$*_{d+1}$}
+\end{equation}
+
+Consideremos, para isso, para um $h\geq0$, a relação
+\begin{equation}
+  R\cap(\mathfrak K^mN+\mathfrak L^{m+1}N)\subset(R\cap(\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak L^hN)\cap\mathfrak L^mN)+\mathfrak L^{m+1}N
+  \tag{$**_{d+1,h}$}
+\end{equation}
+
+A hipótese $(*_d)$ implica que $(**_{d+1,0})$ é verdadeira. Demonstraremos por \emph{indução sobre} $h$ que $(**_{d+1,h})$ é verdadeira para \emph{todo} $h\geq0$. Mas tem-se o seguinte
+
+\begin{lemma}[19.7.1.7]
+\label{IV.19.7.1.7}
+Sejam $A$ um anel noetheriano, $N$ um $A$-módulo de tipo finito, $E$ e $F$ dois submódulos de $N$, e $\mathfrak L$ um ideal de $A$. Para todo $k>0$, existe $h>0$ tal que
+$E\cap(F+\mathfrak L^hN)\subset(E\cap F)+\mathfrak L^kN$
+\end{lemma}
+
+Com efeito, seja $\varphi:N\to N/(E\cap F)=N_1$ o homomorfismo canônico, e ponhamos $E_1=\varphi(E)$, $F_1=\varphi(F)$, de modo que $E_1\cap F_1=0$ e $\varphi(E\cap(F+\mathfrak L^hN))=E_1\cap(F_1+\mathfrak L^hN_1)$. Sabe-se ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.2}{7.3.2}) que existe $h$ tal que $(E_1+F_1)\cap\mathfrak L^hN_1\subset\mathfrak L^k(E_1+F_1)$; se $h$ é assim escolhido e $x_1\in E_1$ é tal que existe $y_1\in F_1$ para o qual $x_1\setmin y_1\in\mathfrak L^hN_1$, deduz-se do que precede que existem $u_1\in\mathfrak L^kE_1$ e $v_1\in\mathfrak L^kF_1$ tais que $x_1=u_1$ e $y_1=v_1$; portanto, $E_1\cap(F_1+\mathfrak L^hN_1)\subset\mathfrak L^kN_1$, o que demonstra o lema.
+
+Basta então aplicar esse lema com $E=R\cap\mathfrak L^mN$, $F=\mathfrak K^{d+1}N$ e tomar $k=m+1$ para deduzir que, com o valor correspondente de $h$, $(**_{d+1,h})$ implica $(*_{d+1})$.
+
+Supomos, portanto, em tudo o que segue, que $(**_{d+1,h})$ \emph{está verificada}.
+
+\begin{env}[19.7.1.8]
+\label{IV.19.7.1.8}
+\emph{Demonstração de} $(**_{d+1,h+1})$: \emph{Primeiro caso}: $h\leq m\setmin d$.
+\end{env}
+
+Partamos, portanto, de um elemento
+\begin{env}[19.7.1.9]
+\label{IV.19.7.1.9}
+\[
+  g\in R\cap(\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak L^hN)\cap\mathfrak L^mN
+\]
+\end{env}
+congruente módulo $\mathfrak L^{m+1}N$ a um elemento $g_1\in R\cap(\mathfrak K^mN+\mathfrak L^{m+1}N)$; tem-se então
+\begin{env}[19.7.1.10]
+\label{IV.19.7.1.10}
+\[
+  g\in\mathfrak K^mN+\mathfrak L^{m+1}N.
+\]
+\end{env}
+
+Bastará demonstrar que $g$ é também congruente módulo $\mathfrak L^{m+1}N$ a um elemento \[
+  g_2\in R\cap(\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak L^{h+1}N),
+\], pois isso implicará $g_2\in\mathfrak L^mN$, uma vez que se terá $g\in\mathfrak L^mN$ e $g_2\setmin g\in\mathfrak L^{m+1}N$. No caso $h\leq m\setmin d$ que consideramos, basta demonstrar a relação
+\begin{env}[19.7.1.11]
+\label{IV.19.7.1.11}
+\[
+  (\mathfrak K^mN+\mathfrak L^{m+1}N)\cap\mathfrak K^dN\subset\mathfrak L^{m-d+1}\mathfrak K^dN+\mathfrak K^{d+1}N
+\]
+\end{env}
+\oldpage[IV-4]{216}
+
+pois as relações (\EGALink{IV.19.7.1.9}{19.7.1.9}) e (\EGALink{IV.19.7.1.10}{19.7.1.10}) implicam que $g$ pertence ao primeiro membro de (\EGALink{IV.19.7.1.11}{19.7.1.11}) e, como $h\leq m\setmin d$, tem-se $\mathfrak L^{m-d+1}\subset\mathfrak L^{h+1}$, o que estabelecerá $(**_{d+1,h+1})$. Por outro lado, tem-se $\mathfrak K^mN\subset\mathfrak K^dN$, e a relação
+\begin{env}[19.7.1.12]
+\label{IV.19.7.1.12}
+\[
+  \mathfrak L^{m+1}N\cap\mathfrak K^dN\subset\mathfrak L^{m-d+1}\mathfrak K^dN
+\]
+\end{env}
+implicará (\EGALink{IV.19.7.1.11}{19.7.1.11}). Como $N$ é um $A$-módulo livre de tipo finito, vê-se que basta demonstrar
+\begin{env}[19.7.1.13]
+\label{IV.19.7.1.13}
+\[
+  \mathfrak L^{m+1}\cap\mathfrak K^d\subset\mathfrak L^{m-d+1}\mathfrak K^d.
+\]
+\end{env}
+
+Bastará demonstrar que, em geral, para $d<m$, tem-se
+\begin{env}[19.7.1.14]
+\label{IV.19.7.1.14}
+\[
+  \mathfrak L^{m+1}\cap\mathfrak K^d\subset\mathfrak L^{m-d+1}\mathfrak K^d+\mathfrak K^{d+1}.
+\]
+\end{env}
+Com efeito, como $\mathfrak K\subset\mathfrak L$ e, portanto, $\mathfrak L^{m-d+1}\mathfrak K^d\subset\mathfrak L^{m+1}$, a relação precedente implicará
+\[
+  \mathfrak L^{m+1}\cap\mathfrak K^d\subset\mathfrak L^{m-d+1}\mathfrak K^d+\mathfrak L^{m+1}\cap\mathfrak K^{d+1}
+\]
+e, por indução sobre $d<m$, concluir-se-á
+\[
+  \mathfrak L^{m+1}\cap\mathfrak K^d\subset\mathfrak L^{m-d+1}\mathfrak K^d+\mathfrak K^{m+1}
+\]
+de onde resulta (\EGALink{IV.19.7.1.13}{19.7.1.13}), pois $\mathfrak K^{m+1}\subset\mathfrak L^{m-d+1}\mathfrak K^d$.
+
+Como $\mathfrak L=\mathfrak J+\mathfrak K$, a relação (\EGALink{IV.19.7.1.14}{19.7.1.14}) escreve-se também
+\begin{env}[19.7.1.15]
+\label{IV.19.7.1.15}
+\[
+\begin{aligned}
+  &(\mathfrak J^{m+1}+\mathfrak J^m\mathfrak K+\ldots+\mathfrak J\mathfrak K^m+\mathfrak K^{m+1})\cap\mathfrak K^d\subset\\
+  &\quad\subset\mathfrak J^{m-d+1}\mathfrak K^d+\mathfrak J^{m-d}\mathfrak K^{d+1}+\ldots+\mathfrak J\mathfrak K^m+\mathfrak K^{m+1}+\mathfrak K^{d+1}\\
+  &\quad=\mathfrak J^{m-d+1}\mathfrak K^d+\mathfrak K^{d+1}.
+\end{aligned}
+\]
+\end{env}
+
+Vejamos que essa inclusão é, por sua vez, consequência de
+\begin{env}[19.7.1.16]
+\label{IV.19.7.1.16}
+\[
+  \mathfrak K^a\mathfrak J^b\cap\mathfrak K^{a+1}\subset\mathfrak K^{a+1}\mathfrak J^{b-1}
+\]
+\end{env}
+válida para $a\geq0$, $b\geq1$. Com efeito, para demonstrar (\EGALink{IV.19.7.1.15}{19.7.1.15}), basta mostrar que, para $0<q\leq d$, tem-se
+\begin{env}[19.7.1.17]
+\label{IV.19.7.1.17}
+\[
+\begin{aligned}
+  &(\mathfrak J^{m+1}+\mathfrak J^m\mathfrak K+\ldots+\mathfrak J\mathfrak K^m+\mathfrak K^{m+1})\cap\mathfrak K^d\subset\\
+  &\quad\subset(\mathfrak J^{m+1-q}\mathfrak K^q+\mathfrak J^{m-q}\mathfrak K^{q+1}+\ldots+\mathfrak K^{m+1})\cap\mathfrak K^d
+\end{aligned}
+\]
+\end{env}
+pois, para $q=d$, isso implicará (\EGALink{IV.19.7.1.15}{19.7.1.15}). Ora, para demonstrar (\EGALink{IV.19.7.1.17}{19.7.1.17}), basta proceder por indução sobre $q$, supondo verdadeira a relação para $q<d$; por hipótese, um elemento do primeiro membro escreve-se então $y+z$, com $y\in\mathfrak J^{m+1-q}\mathfrak K^q$ e $z\in\mathfrak J^{m-q}\mathfrak K^{q+1}+\ldots+\mathfrak K^{m+1}$; como $y+z\in\mathfrak K^d\subset\mathfrak K^{q+1}$, deduz-se $y\in\mathfrak K^{q+1}$, pois $z\in\mathfrak K^{q+1}$; tendo em conta (\EGALink{IV.19.7.1.16}{19.7.1.16}), tem-se $y\in\mathfrak J^{m-q}\mathfrak K^{q+1}$ e, portanto,
+\[
+  y+z\in\mathfrak J^{m-q}\mathfrak K^{q+1}+\ldots+\mathfrak K^{m+1},\qquad\text{e}\qquad y+z\in\mathfrak K^d
+\]
+por hipótese, o que demonstra (\EGALink{IV.19.7.1.17}{19.7.1.17}) com $q$ substituído por $q+1$.
+
+Resta, portanto, estabelecer (\EGALink{IV.19.7.1.16}{19.7.1.16}). Um elemento do primeiro membro escreve-se $a_1f_1+\ldots+a_nf_n$, onde os $a_i$ pertencem a $\mathfrak K^a\mathfrak J^{b-1}$; tendo em conta que a sequência $\mathbf f$ é $(\mathfrak K^a/\mathfrak K^{a+1})$-regular por hipótese e, portanto, também $(\mathfrak K^a/\mathfrak K^{a+1})$-quase-regular (\textbf{0}, \EGALink{0.15.1.9}{15.1.9}), resulta da definição (\textbf{0}, \EGALink{0.15.1.7}{15.1.7}) que a relação $a_1f_1+\ldots+a_nf_n\in\mathfrak K^{a+1}$, onde os $a_i\in\mathfrak K^a$, implica necessariamente $a_i\in\mathfrak K^{a+1}$ e, portanto, $a_i\in\mathfrak K^a\mathfrak J^{b-1}\cap\mathfrak K^{a+1}$; basta raciocinar por
+
+\oldpage[IV-4]{217}
+
+indução sobre $b$ para $b\geq1$ (sendo trivial o caso $b=1$) para concluir a demonstração de (\EGALink{IV.19.7.1.16}{19.7.1.16}) e, por conseguinte, também de $(**_{d+1,h+1})$ para $h\leq m\setmin d$.
+
+\begin{env}[19.7.1.18]
+\label{IV.19.7.1.18}
+\emph{Demonstração de} $(**_{d+1,h+1})$; \emph{segundo caso}: $h>m\setmin d$.
+\end{env}
+
+Demonstremos primeiro que, para \emph{todo} $h\geq0$, se tem
+\begin{env}[19.7.1.19]
+\label{IV.19.7.1.19}
+\[
+  R\cap(\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak L^hN)\subset\mathfrak L^h(R\cap\mathfrak K^dN)+\mathfrak L^{h+1}\mathfrak K^dN+\mathfrak K^{d+1}N.
+\]
+\end{env}
+
+Consideremos, para isso, um elemento $z$ do primeiro membro de (\EGALink{IV.19.7.1.19}{19.7.1.19}). Observemos que se tem $\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak L^hN=\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak J^hN$, pois $\mathfrak L=\mathfrak K+\mathfrak J$; consideraremos a classe $\bar z$ de $z$ em $\operatorname{gr}_{\mathfrak J}^h(\operatorname{gr}_{\mathfrak K}^d(N))$, que, em virtude de (\EGALink{IV.19.5.5}{19.5.5}) e da hipótese sobre $\mathbf f$, se identifica com um $(A/\mathfrak L)$-submódulo de $\operatorname{gr}_{\mathfrak L}^{h+d}(N)$. Do fato de que $z\in R$, mostraremos que se tem ainda (com a identificação precedente)
+\begin{env}[19.7.1.20]
+\label{IV.19.7.1.20}
+\[
+  \bar z\in\operatorname{gr}_{\mathfrak L}^{h+d}(R,N).
+\]
+\end{env}
+
+Com efeito, observou-se, na demonstração de (\EGALink{IV.19.7.1.3}{19.7.1.3}), que, para todo ideal primo $\mathfrak r$ de $A$ tal que $\mathfrak p=\mathfrak r/\mathfrak K\in\operatorname{Ass}_{A/\mathfrak K}(A/\mathfrak L)$, a aplicação $\psi_{R_{\mathfrak r}}'$ é bijetiva e, por conseguinte, a relação (\EGALink{IV.19.7.1.6}{19.7.1.6}), substituindo-se todos os módulos por suas localizações em $\mathfrak r$, é verdadeira. Como $z$ pertence a $R\cap(\mathfrak K^dN+\mathfrak L^{d+1}N)$, sua imagem $z/1$ em $R_{\mathfrak r}$ pertence a $(R_{\mathfrak r}\cap\mathfrak K_{\mathfrak r}^dN_{\mathfrak r})+\mathfrak L_{\mathfrak r}^{d+1}N_{\mathfrak r}$; portanto, a imagem $\bar z/1$ de $\bar z$ em $\operatorname{gr}_{\mathfrak L_{\mathfrak r}}^\bullet(N_{\mathfrak r})$ pertence a
+$\operatorname{gr}_{\mathfrak L_{\mathfrak r}}^\bullet(R_{\mathfrak r},N_{\mathfrak r})=(\operatorname{gr}_{\mathfrak L}^\bullet(R,N))_{\mathfrak r}=(\operatorname{gr}_{\mathfrak L}^\bullet(R,N))_{\mathfrak q}$
+onde $\mathfrak q=\mathfrak r/\mathfrak L$. Em outros termos, a imagem de $\bar z$ pela aplicação canônica
+$(\operatorname{gr}_{\mathfrak L}^\bullet(N))_{\mathfrak q}\longrightarrow(\operatorname{gr}_{\mathfrak L}^\bullet(M))_{\mathfrak q}$
+é nula para todo $\mathfrak q\in\operatorname{Ass}_{A/\mathfrak L}(A/\mathfrak L)$. Como se viu na demonstração de (\EGALink{IV.19.7.1.3}{19.7.1.3}) que
+$\operatorname{Ass}_{A/\mathfrak L}(\operatorname{gr}_{\mathfrak L}^\bullet(M))\subset\operatorname{Ass}_{A/\mathfrak L}(A/\mathfrak L)$
+deduz-se (Bourbaki, \emph{Alg. comm.}, cap. IV, § 1, n\textsuperscript{o} 1, cor. 1 da prop. 2 e n\textsuperscript{o} 3, prop. 7) que a imagem de $\bar z$ pela aplicação canônica $\operatorname{gr}_{\mathfrak L}^\bullet(N)\to\operatorname{gr}_{\mathfrak L}^\bullet(M)$ é nula, isto é, que se tem a relação (\EGALink{IV.19.7.1.20}{19.7.1.20}).
+
+Posto isso, por definição, pode-se escrever
+\begin{env}[19.7.1.21]
+\label{IV.19.7.1.21}
+\[
+  z\equiv\sum_{|\mathbf p|=h}c_{\mathbf p}\mathbf f^{\mathbf p}\ \mathrm{mod.}\,\mathfrak K^{d+1}N
+\]
+\end{env}
+onde se põe, como de costume, $\mathbf p=(p_1,\ldots,p_n)$, $\mathbf f^{\mathbf p}=f_1^{p_1}f_2^{p_2}\ldots f_n^{p_n}$, $|\mathbf p|=p_1+\ldots+p_n$, e onde $c_{\mathbf p}\in\mathfrak K^dN$. Além disso, como $\psi_N$ identifica $\operatorname{gr}_{\mathfrak L}^\bullet(N)$ com $(\operatorname{gr}_{\mathfrak K}(N)\otimes_{A/\mathfrak K}(A/\mathfrak L))[T_1,\ldots,T_n]$, os $c_{\mathbf p}$ são \emph{determinados} módulo $\mathfrak K^d\mathfrak LN$, e, se $\bar c_{\mathbf p}$ é a classe de $c_{\mathbf p}$ módulo $\mathfrak K^d\mathfrak LN$, tem-se, pela identificação precedente,
+\begin{env}[19.7.1.22]
+\label{IV.19.7.1.22}
+\[
+  \bar z=\sum_{|\mathbf p|=h}\bar c_{\mathbf p}\mathbf T^{\mathbf p}.
+\]
+\end{env}
+Utilizando (\EGALink{IV.19.7.1.3}{19.7.1.3}), deduz-se que se tem necessariamente, para todo $\mathbf p$ tal que $|\mathbf p|=h$ (identificando-se, desta vez, $\bar c_{\mathbf p}$ por $\psi_N$ com um elemento de $\operatorname{gr}_{\mathfrak L}^d(N)$),
+\begin{env}[19.7.1.23]
+\label{IV.19.7.1.23}
+\[
+  \bar c_{\mathbf p}\in\operatorname{gr}_{\mathfrak L}^d(R,N).
+\]
+\end{env}
+Mas, como $d<m$, a hipótese de que $(*_d)$ é verdadeira implica que $\bar c_{\mathbf p}$ pertence à imagem de $\psi_R'$, e, portanto, que se pode supor que $c_{\mathbf p}\in(R\cap\mathfrak K^dN)+\mathfrak K^d\mathfrak LN$. A relação (\EGALink{IV.19.7.1.21}{19.7.1.21}) fornece então
+\[
+  z\in\mathfrak J^h(R\cap\mathfrak K^dN)+\mathfrak J^h\mathfrak K^d\mathfrak LN+\mathfrak K^{d+1}N
+\]
+e, como $\mathfrak J\subset\mathfrak L$, isto demonstra (\EGALink{IV.19.7.1.19}{19.7.1.19}).
+
+\oldpage[IV-4]{218}
+
+Em particular, pode-se, portanto, escrever
+\[
+  g=t+g_2
+\]
+com $t\in\mathfrak L^h(R\cap\mathfrak K^dN)$ e $g_2\in\mathfrak K^{d+1}N+\mathfrak K^d\mathfrak L^hN$; além disso, como $t\in R$ e $g\in R$, tem-se $g_2\in R$. Por outro lado, utilizando a hipótese $h\geq m\setmin d+1$, vê-se que $t\in\mathfrak L^{m+1}N$. O elemento $g_2$ satisfaz, portanto, todas as condições enunciadas no início de (\EGALink{IV.19.7.1.8}{19.7.1.8}), o que conclui a demonstração de (\EGALink{IV.19.7.1}{19.7.1}).
+
+\begin{remarks}[19.7.2]
+\label{IV.19.7.2}
+\begin{enumerate}
+  \item[(i)] Quando se supõe que $\operatorname{gr}_{\mathfrak K}^\bullet(A)$ é um $(A/\mathfrak K)$-módulo \emph{plano}, a hipótese de que a sequência $f$ é $(A/\mathfrak K)$-regular implica que ela também é $\operatorname{gr}_{\mathfrak K}^\bullet(A)$-regular (\textbf{0}, \EGALink{0.15.1.14}{15.1.14}). Observe-se que esse será o caso quando $A$ \emph{e} $A/\mathfrak K$ \emph{são anéis regulares} (\textbf{0}, \EGALink{0.17.3.6}{17.3.6}): com efeito, $\mathfrak K$ é então um ideal regular de $A$ (\EGALink{IV.19.1.2}{19.1.2}) e, portanto, quase-regular; localizando nos ideais maximais de $A$ que contêm $\mathfrak K$ e utilizando (\textbf{0}, \EGALink{0.15.1.7}{15.1.7}), vê-se que $\operatorname{gr}_{\mathfrak K}^\bullet(A)$ é um $(A/\mathfrak K)$-módulo \emph{projetivo}.
+  \item[(ii)] Seria interessante poder demonstrar a última conclusão de (\EGALink{IV.19.7.1}{19.7.1}) supondo apenas que existe uma $A$-álgebra $B$ que é um anel noetheriano, para o qual $\mathfrak JB$ está contido no radical de $B$, e que $M$ é um $B$-\emph{módulo} de tipo finito.
+\end{enumerate}
+\end{remarks}
+
+\begin{corollary}[19.7.3]
+\label{IV.19.7.3}
+Sejam $A$ um anel local noetheriano, $\mathfrak m$ seu ideal maximal, $\mathfrak K$ um ideal de $A$ tal que o anel $A/\mathfrak K$ seja regular e de dimensão $n$, e $M$ um $A$-módulo de tipo finito. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $\operatorname{gr}_{\mathfrak K}^\bullet(M)$ é um $(A/\mathfrak K)$-módulo plano.
+  \item[\textup{b)}] Se $P(T)$ e $Q(T)$ são as séries de Poincaré dos $(A/\mathfrak m)$-módulos graduados $\operatorname{gr}_{\mathfrak m}^\bullet(M)$ e $\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_{A/\mathfrak K}(A/\mathfrak m)$, tem-se
+\end{enumerate}
+\begin{equation}
+  Q(T)=P(T)(1\setmin T)^n.
+  \tag{19.7.3.1}\label{IV.19.7.3.1}
+\end{equation}
+\end{corollary}
+
+
+
+Seja $\mathbf f=(f_1,\ldots,f_n)$ uma sequência de elementos de $A$ tal que as imagens dos $f_i$ em $A/\mathfrak K$ formem um sistema regular de parâmetros de $A/\mathfrak K$ (\textbf{0}, \EGALink{0.17.1.6}{17.1.6}), de modo que $\mathbf f$ é uma sequência $(A/\mathfrak K)$-regular; além disso, se $\mathfrak J$ é o ideal gerado por $\mathbf f$, tem-se $\mathfrak J+\mathfrak K=\mathfrak m$, e, como $A/\mathfrak m$ é um corpo, $\operatorname{gr}_{\mathfrak m}^\bullet(M)$ é um $(A/\mathfrak m)$-módulo plano. Como $A$ é noetheriano e $M$ um $A$-módulo de tipo finito, pode-se aplicar a equivalência de \emph{a)} e \emph{b)} em (\EGALink{IV.19.7.1}{19.7.1}). Além disso, como $A/\mathfrak m$ é um corpo e $\psi_M$ é sobrejetivo, o fato de $\psi_M$ ser bijetivo equivale a dizer que, para todo $h\geq0$, $\operatorname{gr}_{\mathfrak m}^h(M)$ e o submódulo dos elementos de grau $h$ de $(\operatorname{gr}_{\mathfrak K}^\bullet(M)\otimes_{A/\mathfrak K}(A/\mathfrak m))[T_1,\ldots,T_n]$ têm o mesmo posto sobre $A/\mathfrak m$; mas, para o segundo desses módulos, o posto em questão é evidentemente igual a
+$\sum_{r=0}^h\binom{r+n\setmin 1}{n\setmin 1}\operatorname{rg}(\operatorname{gr}_{\mathfrak K}^{h-r}(M)\otimes_{A/\mathfrak K}(A/\mathfrak m))$
+Como
+$(1\setmin T)^{-n}=\sum_{r=0}^{\infty}\binom{r+n\setmin 1}{n\setmin 1}T^r$
+isso demonstra que a relação (\EGALink{IV.19.7.3.1}{19.7.3.1}) é necessária e suficiente para que $\psi_M$ seja bijetivo.
+
+
+\begin{corollary}[19.7.4]
+\label{IV.19.7.4}
+Sejam $X$ um pré-esquema localmente noetheriano, $Y$ um subpré-esquema fechado de $X$, regular e conexo, e $\sh F$ um $\sh O_X$-módulo coerente normalmente plano \textup{(\EGALink{IV.6.10.1}{6.10.1})} ao longo de $Y$. Então existe uma série formal $R\in\mathbb{Q}[[T]]$ \textup{(independente de $x\in Y$)} tal que, para todo $x\in Y$, a série de Poincaré de $\operatorname{gr}_{\mathfrak m_x}^\bullet(\sh F_x)$ é dada pela fórmula
+\begin{equation}
+  P_x(\sh F)(T)=R(T)(1\setmin T)^{-n}\qquad\text{onde }n=\dim(\sh O_{Y,x}).
+  \tag{19.7.4.1}\label{IV.19.7.4.1}
+\end{equation}
+\end{corollary}
+
+
+
+\oldpage[IV-4]{219}
+
+Seja $\sh J$ o ideal coerente de $\sh O_X$ que define $Y$; a hipótese sobre $\sh F$ significa que $\operatorname{gr}_{\sh J}^\bullet(\sh F)$ é um $\sh O_Y$-módulo plano. Para todo $x\in Y$, pode-se, portanto, aplicar (\EGALink{IV.19.7.3}{19.7.3}) tomando $A=\sh O_{X,x}$, $\mathfrak K=\sh J_x$ e $M=\sh F_x$; como a condição \emph{a)} se cumpre por hipótese, a série de Poincaré $P_x(\sh F)(T)$ é então igual a $R_x(T)(1\setmin T)^{-n}$, onde $R_x(T)$ é a série de Poincaré de $\operatorname{gr}_{\sh J_x}^\bullet(\sh F_x)\otimes_{\sh O_{Y,x}}\boldsymbol{k}(x)$. Ora, cada um dos $\sh O_Y$-módulos $\sh J^h\sh F/\sh J^{h+1}\sh F$ é plano e coerente por hipótese e, portanto, localmente livre (\EGALink{IV.2.1.12}{2.1.12}); como se supõe que $Y$ é conexo, cada um dos $\sh J^h\sh F/\sh J^{h+1}\sh F$ tem posto constante em $Y$, o que demonstra que a série de Poincaré $R_x(T)$ é \emph{independente} de $x\in Y$.
+
+
+\begin{corollary}[19.7.5]
+\label{IV.19.7.5}
+Sejam $X$ um pré-esquema localmente noetheriano, $Y$ um subpré-esquema fechado de $X$ e $Z$ um subpré-esquema fechado de $Y$; supõe-se que $Y$ e $Z$ sejam regulares. Seja $\sh F$ um $\sh O_X$-módulo coerente.
+\begin{enumerate}
+  \item[\textup{(i)}] Se $\sh F$ é normalmente plano ao longo de $Y$ nos pontos de $Z$ \textup{(cf. (\EGALink{IV.11.3.4}{11.3.4}) para a definição da planicidade normal em um ponto)}, então $\sh F$ é normalmente plano ao longo de $Z$.
+  \item[\textup{(ii)}] Suponhamos, além disso, que $Z$ é conexo e que $\sh O_X$ é normalmente plano ao longo de $Y$ nos pontos de $Z$ \textup{(o que ocorre, em particular, se $X$ é \emph{regular} nos pontos de $Z$)}. Se $\sh F$ é normalmente plano ao longo de $Z$ e existe \textup{um} ponto $z\in Z$ tal que $\sh F$ é normalmente plano ao longo de $Y$ no ponto $z$, então $\sh F$ é normalmente plano ao longo de $Y$ nos pontos de $Z$.
+\end{enumerate}
+\end{corollary}
+
+Sejam $\sh K$ e $\sh L\supset\sh K$ os ideais coerentes de $\sh O_X$ que definem, respectivamente, $Y$ e $Z$. Para todo ponto $z\in Z$, a imersão canônica $Z\to Y$ é regular no ponto $z$, pois $Y$ e $Z$ são regulares nesse ponto (\EGALink{IV.19.1.1}{19.1.1}); em outros termos, existe uma sequência $(f_i)_{1\leq i\leq n}$ de elementos de $\sh O_{X,z}$ que é $\sh K_z$-regular e tal que $\sh L_z=\sh K_z+\sum_i f_i\sh O_{X,z}$.
+\begin{enumerate}
+  \item[(i)] A hipótese significa que $\operatorname{gr}_{\sh K_z}^\bullet(\sh F_z)$ é um $\sh O_{Y,z}$-módulo plano; implica, portanto, que $\operatorname{gr}_{\sh L_z}^\bullet(\sh F_z)$ é um $\sh O_{Z,z}$-módulo plano, em virtude de que, em (\EGALink{IV.19.7.1}{19.7.1}), \emph{a)} implica \emph{b)}.
+  \item[(ii)] A hipótese suplementar sobre $X$ implica que a sequência $(f_i)$ é $\operatorname{gr}_{\sh K_z}^\bullet(\sh F_z)$-regular em todo ponto $z\in Z$ (\EGALink{IV.19.7.2}{19.7.2}). Por outro lado, como $Z$ é regular e conexo, é íntegro; se $\operatorname{gr}_{\sh K_z}^\bullet(\sh F_z)$ é $\sh O_{Y,z}$-plano em um ponto $z\in Z$, então, como o ponto genérico $\zeta$ de $Z$ é uma generalização de $z$, conclui-se que $\operatorname{gr}_{\sh K_\zeta}^\bullet(\sh F_\zeta)$ é $\sh O_{Y,\zeta}$-plano ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.3.1}{6.3.1}). Deduz-se que, se em todo ponto $z'$ de $Z$, $\operatorname{gr}_{\sh L_{z'}}^\bullet(\sh F_{z'})$ é um $\sh O_{Z,z'}$-módulo plano, então $\operatorname{gr}_{\sh K_{z'}}^\bullet(\sh F_{z'})$ é um $\sh O_{Y,z'}$-módulo plano, pois se pode aplicar a equivalência de \emph{a)} e \emph{d)} em (\EGALink{IV.19.7.1}{19.7.1}).
+\end{enumerate}
+
+
+%
+
+%
+\subsection{Propriedades da passagem ao limite projetivo.}
+\EGAReaderTarget{ega4.c04.subsec.19-8}{subsection:IV.19.8}
+\label{IV.19.8}
+
+Neste número, as notações e convenções relativas aos limites projetivos são as de (\EGALink{IV.8.5.1}{8.5.1}) e (\EGALink{IV.8.8.1}{8.8.1}).
+
+\begin{proposition}[19.8.1]
+\label{IV.19.8.1}
+Suponhamos que os morfismos de transição $S_\mu\to S_\lambda$ $(\lambda\leq\mu)$ sejam planos e, além disso, que se verifique \textup{uma} das duas hipóteses seguintes:
+\begin{enumerate}
+  \item[$1^\circ$] Os pré-esquemas $S_\lambda$ são localmente noetherianos.
+  \item[$2^\circ$] Os morfismos de transição $S_\mu\to S_\lambda$ são sobrejetivos (e, portanto, fielmente planos).
+\end{enumerate}
+
+\oldpage[IV-4]{220}
+
+Sob essas condições:
+\begin{enumerate}
+  \item[\textup{(i)}] Suponhamos que $S_\alpha$ seja quase-compacto. Seja $\sh F_\alpha$ um $\sh O_{S_\alpha}$-módulo quase-coerente, que se supõe, além disso, de tipo finito quando se verifica a hipótese $1^\circ$. Seja $(f_{i\alpha})_{1\leq i\leq n}$ uma sequência finita de seções de $\sh F_\alpha$ sobre $S_\alpha$. Para que a sequência de seções $f_i$ do $\sh O_S$-módulo $\sh F$ sobre $S$, correspondente às $f_{i\alpha}$ $(1\leq i\leq n)$, seja $\sh F$-regular, é necessário e suficiente que exista $\lambda\geq\alpha$ tal que a sequência de seções $f_{i\lambda}$ de $\sh F_\lambda$ sobre $S_\lambda$ seja $\sh F_\lambda$-regular.
+  \item[\textup{(ii)}] Suponhamos que $X_\alpha$ seja quase-compacto e seja $j_\alpha:X_\alpha\to S_\alpha$ uma imersão, que se supõe localmente de apresentação finita quando se verifica a hipótese $2^\circ$. Então, para que a imersão correspondente $j:X\to S$ seja regular, é necessário e suficiente que exista $\lambda\geq\alpha$ tal que $j_\lambda:X_\lambda\to S_\lambda$ seja regular.
+\end{enumerate}
+\end{proposition}
+
+\begin{enumerate}
+  \item[(i)] Se $p_\lambda:S\to S_\lambda$ é a projeção canônica, tem-se
+  $\sh F/(\sum_{j=1}^{i-1}f_j\sh F)=p_\lambda^*(\sh F_\lambda/(\sum_{j=1}^{i-1}f_{j\lambda}\sh F_\lambda))$
+  portanto, reduz-se ao caso $n=1$, no qual se suprime o índice $i$. A suficiência da condição decorre do fato de $p_\lambda$ ser plano (\EGALink{IV.8.3.8}{8.3.8}) e de (\textbf{0}, \EGALink{0.15.1.5}{15.1.5}). No caso $2^\circ$, $p_\lambda$ é fielmente plano (\EGALink{IV.8.3.8}{8.3.8}), e a necessidade da condição decorre também de (\textbf{0}, \EGALink{0.15.2.5}{15.2.5}), com $\lambda=\alpha$. No caso $1^\circ$, denotemos por $\sh N_\lambda$ (resp. $\sh N$) o núcleo do endomorfismo $\sh F_\lambda\to\sh F_\lambda$ (resp. $\sh F\to\sh F$) dado pela multiplicação por $f_\lambda$ (resp. por $f$); como $\sh F_\lambda$ é coerente por hipótese, $\sh N_\lambda$ também o é, de modo que a hipótese $\sh N=0$ implica $\sh N_\lambda=0$ para algum $\lambda\geq\alpha$ em virtude de (\EGALink{IV.8.5.8}{8.5.8}, (ii)).
+  \item[(ii)] Como $p_\lambda$ é plano, a suficiência da condição decorre de (\EGALink{IV.19.1.5}{19.1.5}, (ii)). Para demonstrar sua necessidade, observemos que, como $j_\alpha(X_\alpha)$ é quase-compacto, está contido em um aberto quase-compacto de $S_\alpha$, e pode-se reduzir ao caso em que $S_\alpha$ também é quase-compacto e $j_\alpha$ uma imersão fechada; assim, a imagem de $X_\alpha$ é definida por um ideal quase-coerente $\sh J_\alpha$ de $\sh O_{S_\alpha}$, que se pode, além disso, supor de tipo finito nos casos $1^\circ$ e $2^\circ$ ($j_\alpha$ é localmente de apresentação finita no caso $2^\circ$); a imagem de $X_\lambda$ (resp. $X$) em $S_\lambda$ (resp. $S$) é então definida por $\sh J_\lambda=\sh J_\alpha\sh O_{S_\lambda}$ (resp. $\sh J=\sh J_\alpha\sh O_S$), que continua sendo de tipo finito. Além disso, levando em conta (\EGALink{IV.8.2.11}{8.2.11}), pode-se supor que $\sh J$ é gerado por uma sequência regular $(f_i)_{1\leq i\leq n}$ de seções sobre $S$, que definem, portanto, um homomorfismo sobrejetivo $u:\sh O_S^n\to\sh J$. Levando em conta (\EGALink{IV.8.5.2}{8.5.2}, (i)) e (\EGALink{IV.8.5.7}{8.5.7}), existem $\lambda\geq\alpha$ e um homomorfismo sobrejetivo $u_\lambda:\sh O_{S_\lambda}^n\to\sh J_\lambda$ tais que $u=p_\lambda^*(u_\lambda)$; portanto, os $f_i$ são as imagens canônicas de seções $f_{i\lambda}$ de $\sh J_\lambda$ sobre $S_\lambda$ que geram esse ideal. Em virtude de (i), existe então $\mu\geq\lambda$ para o qual a sequência $(f_{i\mu})$ é $\sh O_{S_\mu}$-regular e, portanto, a imersão $j_\mu$ é regular.
+\end{enumerate}
+
+\begin{proposition}[19.8.2]
+\label{IV.19.8.2}
+Seja $X_\alpha$ um $S_\alpha$-pré-esquema quase-compacto e localmente de apresentação finita.
+\begin{enumerate}
+  \item[\textup{(i)}] Sejam $\sh F_\alpha$ um $\sh O_{X_\alpha}$-módulo quase-coerente de apresentação finita e $(f_{i\alpha})_{1\leq i\leq n}$ uma sequência de seções de $\sh O_{X_\alpha}$ sobre $X_\alpha$. Para que a sequência de seções $f_i$ de $\sh O_X$ sobre $X$, correspondente às $f_{i\alpha}$, seja $\sh F$-transversalmente regular relativamente a $S$ \textup{(\EGALink{IV.19.2.1}{19.2.1})}, é necessário e suficiente que exista $\lambda\geq\alpha$ tal que a sequência de seções $f_{i\lambda}$ de $\sh O_{X_\lambda}$ sobre $X_\lambda$ seja $\sh F_\lambda$-transversalmente regular relativamente a $S_\lambda$.
+  \item[\textup{(ii)}] Seja $Y_\alpha$ um $S_\alpha$-pré-esquema quase-compacto e seja $j_\alpha:Y_\alpha\to X_\alpha$ uma $S_\alpha$-imersão localmente
+
+\oldpage[IV-4]{221}
+
+  de apresentação finita. Para que a $S$-imersão correspondente $j:Y\to X$ seja transversalmente regular relativamente a $S$, é necessário e suficiente que exista $\lambda\geq\alpha$ tal que $j_\lambda:Y_\lambda\to X_\lambda$ seja transversalmente regular relativamente a $S_\lambda$.
+\end{enumerate}
+\end{proposition}
+
+\begin{enumerate}
+  \item[(i)] A suficiência da condição decorre de (\textbf{0}, \EGALink{0.15.1.15}{15.1.15}). Para demonstrar que ela é necessária, bastará mostrar que todo ponto $x\in X$ possui uma vizinhança aberta $V(x)$ para a qual existem um índice $\lambda=\lambda(x)\geq\alpha$ e uma vizinhança aberta $V_\lambda$ da imagem $x_\lambda$ de $x$ em $X_\lambda$, tais que $V(x)$ seja a imagem inversa de $V_\lambda$ e a sequência das restrições a $V_\lambda$ dos $f_{i\lambda}$ seja $(\sh F_\lambda|V_\lambda)$-transversalmente regular relativamente a $S_\lambda$; de fato, bastará então aplicar (\EGALink{IV.8.3.4}{8.3.4}) ao aberto $U_\lambda$ de $X_\lambda$ definido como o maior aberto no qual as restrições a $U_\lambda$ dos $f_{i\lambda}$ formam uma sequência $(\sh F_\lambda|U_\lambda)$-transversalmente regular relativamente a $S_\lambda$.
+
+  Seja $s$ a imagem de $x$ em $S$, e, para todo $\lambda\geq\alpha$, seja $s_\lambda$ a imagem de $s$ em $S_\lambda$. Então a fibra $X_s$ é o limite projetivo das fibras $(X_\lambda)_{s_\lambda}$ e é localmente noetheriana, pois o morfismo $X\to S$ é localmente de apresentação finita; como, além disso, $(X_\alpha)_{s_\alpha}$ é quase-compacto e os morfismos de transição $(X_\mu)_{s_\mu}\to(X_\lambda)_{s_\lambda}$ são planos (pois também o é $\Spec(\boldsymbol{k}(s_\mu))\to\Spec(\boldsymbol{k}(s_\lambda))$), pode-se aplicar às seções $f_i\otimes1$ de $\sh F_s=\sh F\otimes_{\sh O_X}\boldsymbol{k}(s)$ sobre $X_s$ o resultado de (\EGALink{IV.19.8.1}{19.8.1}, (i)); daí se obtém um $\lambda\geq\alpha$ tal que as seções $f_{i\lambda}\otimes1$ de $(\sh F_\lambda)_{s_\lambda}=\sh F_\lambda\otimes_{\sh O_{X_\lambda}}\boldsymbol{k}(s_\lambda)$ sobre $(X_\lambda)_{s_\lambda}$ formam uma sequência $(\sh F_\lambda)_{s_\lambda}$-regular. Além disso, por (\EGALink{IV.11.2.6}{11.2.6}), pode-se supor que $\sh F_\lambda$ é $S_\lambda$-plano no ponto $x_\lambda$. Deduz-se então de (\EGALink{IV.11.3.8}{11.3.8}) que existe uma vizinhança aberta $V_\lambda$ de $x_\lambda$ em $X_\lambda$ que satisfaz as condições requeridas.
+
+  \item[(ii)] A suficiência da condição decorre de (\EGALink{IV.19.2.7}{19.2.7}, (ii)). Para demonstrar sua necessidade, basta ainda mostrar que todo ponto $x\in j(Y)$ admite uma vizinhança aberta $V(x)$ para a qual existem um índice $\lambda=\lambda(x)\geq\alpha$ e uma vizinhança aberta $V_\lambda$ da imagem $x_\lambda$ de $x$ em $X_\lambda$, tais que $V(x)$ seja a imagem inversa de $V_\lambda$ e a restrição $j_\lambda^{-1}(V_\lambda)\to V_\lambda$ de $j_\lambda$ seja transversalmente regular relativamente a $S_\lambda$. Seja $s$ a imagem de $x$ em $S$, e, para todo $\lambda\geq\alpha$, seja $s_\lambda$ a imagem de $s$ em $S_\lambda$. Como $X_s$ (resp. $Y_s$) é o limite projetivo das fibras $(X_\lambda)_{s_\lambda}$ (resp. $(Y_\lambda)_{s_\lambda}$), pode-se utilizar, como em (i), (\EGALink{IV.19.8.1}{19.8.1}, (ii)); e, como, por hipótese, a imersão $Y_s\to X_s$ é regular, existe um índice $\lambda(s)$ tal que, para $\lambda\geq\lambda(s)$, a imersão $(Y_\lambda)_{s_\lambda}\to(X_\lambda)_{s_\lambda}$ é regular. Além disso, em virtude de (\EGALink{IV.19.2.4}{19.2.4}), existe uma vizinhança aberta quase-compacta $W(x)$ de $x$ em $X$ tal que os morfismos estruturais $W(x)\to S$ e $Y\cap W(x)\to S$ são planos; aplicando (\EGALink{IV.11.2.6}{11.2.6}) e (\EGALink{IV.8.2.11}{8.2.11}), pode-se supor que existem $\lambda\geq\lambda(s)$ e uma vizinhança aberta quase-compacta $W(x_\lambda)$ de $x_\lambda$ em $X_\lambda$, tais que $W(x)$ seja a imagem inversa de $W(x_\lambda)$ e as restrições a $W(x_\lambda)$ e a $Y_\lambda\cap W(x_\lambda)$, respectivamente, dos morfismos estruturais $X_\lambda\to S_\lambda$ e $Y_\lambda\to S_\lambda$ sejam planas. Conclui-se, pois, de (\EGALink{IV.19.2.4}{19.2.4}) que existe uma vizinhança aberta $V_\lambda$ de $x_\lambda$ que satisfaz o requerido.
+\end{enumerate}
+
+\begin{remark}[19.8.3]
+\label{IV.19.8.3}
+As demonstrações precedentes mostram que os enunciados de (\EGALink{IV.19.8.1}{19.8.1}) e (\EGALink{IV.19.8.2}{19.8.2}) permanecem válidos quando se substituem as condições relativas à regularidade ou à regularidade transversal em todo $X$ (resp. $X_\lambda$) por essas condições em uma vizinhança de um ponto $x\in X$ (resp. em uma vizinhança de $x_\lambda$, projeção de $x$).
+\end{remark}
+
+%
+
+%
+
+\oldpage[IV-4]{222}
+\subsection{\texorpdfstring{Sequências $\sh F$-regulares e profundidade.}{Sequências F-regulares e profundidade.}}
+\EGAReaderTarget{ega4.c04.subsec.19-9}{subsection:IV.19.9}
+\label{IV.19.9}
+
+
+
+\begin{env}[19.9.1]
+\EGAReaderTarget{ega4.c04.statement.19-9-1}{IV.19.9.1}
+Recordemos que, se $X$ é um pré-esquema localmente noetheriano, $\sh F$ um
+$\sh O_X$-módulo coerente e $T$ uma parte de $X$, define-se (\EGALink{IV.5.10.1}{5.10.1})
+\begin{equation}
+  \operatorname{prof}_T(\sh F)=\inf_{x\in T}\operatorname{prof}(\sh F_x).
+  \tag{19.9.1.1}\label{IV.19.9.1.1}
+\end{equation}
+
+Do mesmo modo, para todo ponto $t\in T$, define-se
+\begin{equation}
+  \operatorname{prof}_{T,t}(\sh F)=\inf_{z\in T\cap\Spec(\sh O_{X,t})}\operatorname{prof}(\sh F_z),
+  \tag{19.9.1.2}\label{IV.19.9.1.2}
+\end{equation}
+e diz-se que $\operatorname{prof}_{T,t}(\sh F)$ é a
+\emph{$T$-profundidade de $\sh F$ no ponto $t$}; é claro que se tem
+\begin{equation}
+  \operatorname{prof}_T(\sh F)=\inf_{t\in T}\operatorname{prof}_{T,t}(\sh F).
+  \tag{19.9.1.3}\label{IV.19.9.1.3}
+\end{equation}
+\end{env}
+
+\begin{lemma}[19.9.2]
+\label{IV.19.9.2}
+Sejam $A$ um anel noetheriano, $M$ um $A$-módulo de tipo finito e
+$\mathfrak J$ um ideal de $A$. Para que, para todo ideal primo
+$\mathfrak p\supset\mathfrak J$, se tenha
+$\operatorname{prof}_{A_{\mathfrak p}}(M_{\mathfrak p})\geq r$, é necessário
+e suficiente que exista uma sequência $M$-regular de $r$ elementos
+pertencentes a $\mathfrak J$.
+\end{lemma}
+
+A suficiência da condição decorre imediatamente de (\textbf{0}, \EGALink{0.16.4.5}{16.4.5});
+provemos sua necessidade. Raciocinamos por indução sobre $r$ (não há nada a
+demonstrar se $r=0$): como
+$\operatorname{prof}_{A_{\mathfrak p}}(M_{\mathfrak p})\geq r\setmin 1$ para todo
+$\mathfrak p\supset\mathfrak J$, por hipótese existe uma sequência
+$M$-regular $(g_i)_{1\leq i\leq r-1}$ formada por elementos de $\mathfrak J$.
+Ponhamos $N=M/(g_1M+\ldots+g_{r-1}M)$; para todo
+$\mathfrak p\supset\mathfrak J$, as imagens dos $g_i$ em $A_{\mathfrak p}$
+pertencem, portanto, ao ideal maximal $\mathfrak pA_{\mathfrak p}$ e formam
+uma sequência $M_{\mathfrak p}$-regular (\textbf{0}, \EGALink{0.15.1.14}{15.1.14}); conclui-se então de
+(\textbf{0}, \EGALink{0.16.4.6}{16.4.6}) que
+$\operatorname{prof}_{A_{\mathfrak p}}(N_{\mathfrak p})=\operatorname{prof}_{A_{\mathfrak p}}(M_{\mathfrak p})\setmin(r\setmin 1)\geq1$, e vê-se
+que tudo se reduz a demonstrar o lema para $r=1$. Mas a hipótese significa
+então que, para todo $\mathfrak p\supset\mathfrak J$,
+$\mathfrak pA_{\mathfrak p}$ não está associado a $M_{\mathfrak p}$
+(\textbf{0}, \EGALink{0.16.4.6}{16.4.6}), de modo que (Bourbaki, \emph{Alg. comm.}, cap. IV, § 1,
+n\textsuperscript{o} 2, prop. 5), $\mathfrak p$ não está associado a $M$. Em
+outras palavras, $\mathfrak J$ não está contido em nenhum dos ideais
+primos de $\operatorname{Ass}(M)$ e, portanto, não está contido em sua união
+(Bourbaki, \emph{Alg. comm.}, cap. II, § 1, n\textsuperscript{o} 1, prop. 2).
+Mas, como essa união é o conjunto dos elementos que não são $M$-regulares
+(Bourbaki, \emph{Alg. comm.}, cap. IV, § 1, n\textsuperscript{o} 1, cor. 2 da
+prop. 2), fica demonstrado o lema.
+
+\begin{proposition}[19.9.3]
+\label{IV.19.9.3}
+Sejam $X$ um pré-esquema localmente noetheriano, $\sh F$ um
+$\sh O_X$-módulo coerente, $Y$ uma parte fechada de $X$, $y$ um ponto de
+$Y$ e $n$ um inteiro $>0$. As condições seguintes são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] Existe uma vizinhança aberta $U$ de $y$ em $X$ tal que
+  $\operatorname{prof}_{Y\cap U}(\sh F|U)\geq n$.
+  \item[\textup{b)}] Existe uma vizinhança aberta $U$ de $y$ em $X$ e uma sequência
+  $(\sh F|U)$-regular de $n$ seções $f_i$ de $\sh O_U$ sobre $U$, tais que
+  $f_i(x)=0$ \textup{($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.5.1}{5.5.1})} para $1\leq i\leq n$ em todo ponto
+  $x\in U\cap Y$.
+  \item[\textup{c)}] Tem-se $\operatorname{prof}_{Y,y}(\sh F)\geq n$.
+\end{enumerate}
+Além disso, o conjunto dos $y\in Y$ que verificam essas condições é aberto
+em $Y$.
+\end{proposition}
+
+A última afirmação decorre trivialmente de \emph{a)}. A equivalência de \emph{a)} e \emph{b)}
+decorre de (\EGALink{IV.19.9.2}{19.9.2}), aplicado a uma vizinhança aberta afim de $y$ em $X$, e
+de (\textbf{0}, \EGALink{0.15.1.14}{15.1.14}). É claro que \emph{a)} implica \emph{c)}, pois toda vizinhança aberta de
+$y$ em $X$ contém $\Spec(\sh O_{X,y})$; demonstremos reciprocamente que \emph{c)}
+implica \emph{b)}. De \emph{c)} e da definição (\EGALink{IV.19.9.1.1}{19.9.1.1}), decorre que se 
+\oldpage[IV-4]{223}
+pode aplicar
+(\EGALink{IV.19.9.2}{19.9.2}) ao anel $\sh O_{X,y}$, ao $\sh O_{X,y}$-módulo $\sh F_y$ e ao ideal
+$\sh J_y$ de $\sh O_{X,y}$, de modo que existe uma sequência $\sh F_y$-regular
+$(t_i)_{1\leq i\leq n}$ de $n$ elementos de $\sh J_y$. Existe então uma
+vizinhança aberta $U$ de $y$ em $X$ e uma sequência $(f_i)_{1\leq i\leq n}$ de
+seções de $\sh J$ sobre $U$ tais que os $t_i$ são os germes dos
+$f_i$ no ponto $y$; usando (\textbf{0}, \EGALink{0.15.2.4}{15.2.4}), deduz-se que existe uma
+vizinhança aberta $U'\subset U$ de $y$ em $X$ tal que os $f_i|U'$ formam uma
+sequência $(\sh F|U')$-regular.
+
+
+
+\begin{corollary}[19.9.4]
+\label{IV.19.9.4}
+Com as notações de \textup{(\EGALink{IV.19.9.3}{19.9.3})}, a função
+$y\leadsto\operatorname{prof}_{Y,y}(\sh F)$ é semicontínua inferiormente em
+$Y$.
+\end{corollary}
+
+\begin{proposition}[19.9.5]
+\label{IV.19.9.5}
+Com as notações de \textup{(\EGALink{IV.19.9.3}{19.9.3})}, sejam $X'$ um pré-esquema localmente noetheriano,
+$g:X'\to X$ um morfismo plano, $Y'=g^{-1}(Y)$ e $\sh F'=g^*(\sh F)$. Então,
+para todo ponto $y'\in Y'$ situado sobre $y$, tem-se
+$\operatorname{prof}_{Y',y'}(\sh F')=\operatorname{prof}_{Y,y}(\sh F)$.
+\end{proposition}
+
+Com efeito, para todo $z'\in\Spec(\sh O_{X',y'})$, deduz-se de (\EGALink{IV.6.3.1}{6.3.1}) que
+$\operatorname{prof}(\sh F'_{z'})\geq\operatorname{prof}(\sh F_{g(z')})$,
+e, se $z''$ é um ponto maximal da fibra $g^{-1}(g(z'))$, generalização de
+$z'$ (e, portanto, pertencente também a $\Spec(\sh O_{X',y'})$), tem-se
+\emph{(loc. cit.)}
+$\operatorname{prof}(\sh F'_{z''})=\operatorname{prof}(\sh F_{g(z')})$.
+A proposição resulta então de
+$g(\Spec(\sh O_{X',y'}))=\Spec(\sh O_{X,g(y)})$, pois $g$ é plano
+(\EGALink{IV.2.3.4}{2.3.4}).
+
+\begin{proposition}[19.9.6]
+\label{IV.19.9.6}
+Sejam $f:X\to S$ um morfismo localmente de apresentação finita, $Y$ uma parte
+fechada de $X$, $\sh F$ um $\sh O_X$-módulo de apresentação finita e
+$f$-plano, e $n$ um inteiro $>0$. Para todo ponto $y\in Y$, as condições
+seguintes são equivalentes \textup{(}denotando por $X_{f(y)}$ a fibra de $f$ no
+ponto $f(y)$, por $\sh F_{f(y)}$ a imagem inversa de $\sh F$ em
+$X_{f(y)}$, e pondo $Y_{f(y)}=X_{f(y)}\cap Y$\textup{)}:
+\begin{enumerate}
+  \item[\textup{a)}] Tem-se
+  $\operatorname{prof}_{Y_{f(y)},y}(\sh F_{f(y)})\geq n$.
+  \item[\textup{b)}] Existe uma vizinhança aberta $U$ de $y$ em $X$ e uma sequência
+  $(g_i)_{1\leq i\leq n}$ de $n$ seções de $\sh O_X$ sobre $U$ que é
+  transversalmente $\sh F$-regular relativamente a $S$ \textup{(cf. (\EGALink{IV.19.2.1}{19.2.1})} para a
+  terminologia\textup{)}, e tal que $g_i(x)=0$ para $1\leq i\leq n$ e para todo
+  $x\in U\cap Y$.
+\end{enumerate}
+O conjunto $V_n$ dos $y\in Y$ que satisfazem essas condições é aberto em
+$Y$; se, além disso, $Y$ é localmente construtível em $X$, $V_n$ é
+retrocompacto em $X$ \textup{($\mathbf{0}_{\mathrm{III}}$, \EGALink{0.9.1.1}{9.1.1})}.
+\end{proposition}
+
+Em virtude de (\EGALink{IV.19.9.3}{19.9.3}), a condição \emph{a)} equivale à existência de uma
+vizinhança aberta $U$ de $y$ em $X$ e de uma sequência
+$(\sh F_{f(y)}|(U\cap X_{f(y)}))$-regular $(h_i)_{1\leq i\leq n}$ de seções
+de $\sh O_{X_{f(y)}}$ sobre $U\cap X_{f(y)}$ tais que $h_i(z)=0$ para todo
+$z\in U\cap Y_{f(y)}$. Se ainda se denota por $Y$ um subpré-esquema fechado
+de $X$ cujo espaço subjacente seja $Y$, e por $\sh J$ o ideal quase-coerente
+de $\sh O_X$ que define $Y$, também se pode dizer que
+$h_i\in\sh J_{f(y)}$ para $1\leq i\leq n$. Como se pode substituir $U$ por
+uma vizinhança afim menor de $y$, pode-se supor que os $h_i$ são as
+imagens de uma sequência $(g_i)_{1\leq i\leq n}$ de seções de $\sh F$ sobre
+$U$, de modo que os germes $(g_i)_y$ pertencem ao ideal maximal
+$\mathfrak m_y$ de $\sh O_{X,y}$. A equivalência de \emph{a)} e \emph{b)} resulta então
+de (\EGALink{IV.11.3.8}{11.3.8}), que demonstra também que o conjunto $V_n$ é aberto em $Y$.
+
+Resta demonstrar a última afirmação; como ainda se trata de propriedades
+locais sobre $X$, pode-se supor que $S=\Spec(A)$ é afim e que $X$ é de
+apresentação finita sobre $S$; existe então um subanel noetheriano $A_0$
+de $A$, um pré-esquema $X_0$ de tipo finito sobre $S_0=\Spec(A_0)$ e um
+$\sh O_{X_0}$-módulo coerente $\sh F_0$ tais que
+$X=X_0\times_{S_0}S$ e
+$\sh F=\sh F_0\otimes_{\sh O_{X_0}}\sh O_X$ (\EGALink{IV.8.9.1}{8.9.1}); além disso, pode-se
+supor que, se $f_0:X_0\to S_0$ é o morfismo estrutural, $\sh F_0$ é
+$f_0$-plano (\EGALink{IV.11.2.6}{11.2.6}). Como $Y$ é construtível, pode-se ainda supor
+(\EGALink{IV.8.3.11}{8.3.11}) 
+\oldpage[IV-4]{224}
+que $Y=p^{-1}(Y_0)$, onde $p:X\to X_0$ é a projeção canônica.
+Então, para todo $y\in Y$, deduz-se de (\EGALink{IV.19.9.5}{19.9.5}) e da transitividade das
+fibras que
+\[
+  \operatorname{prof}_{Y_{f(y)},y}(\sh F_{f(y)})
+  =\operatorname{prof}_{(Y_0)_{f_0(y_0)},y_0}((\sh F_0)_{f_0(y_0)}),
+\]
+pondo $y_0=p(y)$; se $V_n^0$ é o conjunto dos $y_0\in Y_0$ para os quais
+o segundo membro dessa relação é $\geq n$, tem-se, portanto,
+$V_n=p^{-1}(V_n^0)$. Como $X_0$ é noetheriano, $V_n^0$ é um aberto
+retrocompacto em $X_0$ e, por conseguinte (cf. demonstração de (\EGALink{IV.1.8.2}{1.8.2})),
+$V_n$ é retrocompacto em $X$.
+
+
+
+\begin{corollary}[19.9.7]
+\label{IV.19.9.7}
+Sob as hipóteses gerais de \textup{(\EGALink{IV.19.9.6}{19.9.6})}, a função
+$y\leadsto\operatorname{prof}_{Y_{f(y)},y}(\sh F_{f(y)})$ é semicontínua
+inferiormente em $Y$. Se, além disso, $Y$ é localmente construtível, essa função
+é localmente construtível.
+\end{corollary}
+
+\begin{proposition}[19.9.8]
+\label{IV.19.9.8}
+Sejam $f:X\to S$ um morfismo localmente de apresentação finita, $Z$ uma parte
+fechada de $X$, $\sh F$ um $\sh O_X$-módulo de apresentação finita e
+$f$-plano, e $\sh G$ um $\sh O_S$-módulo quase-coerente. Suponhamos que, para
+todo $x\in Z$, se tenha
+$\operatorname{prof}((\sh F_{f(x)})_x)\geq1$
+\textup{(resp. $\operatorname{prof}((\sh F_{f(x)})_x)\geq2$)}. Então, se
+$j:X\setmin Z\to X$ é a injeção canônica e se põe
+$\sh H=\sh F\otimes_{\sh O_X}f^*(\sh G)$, o homomorfismo canônico
+$\rho_{\sh H}:\sh H\to j_*(j^*(\sh H))$ relativo a $j$ é injetivo \textup{(resp.}
+bijetivo\textup{)}.
+\end{proposition}
+
+A questão é evidentemente local sobre $X$ e $S$, e basta demonstrar a
+proposição numa vizinhança de um ponto $x\in Z$. Em outras palavras, pode-se
+restringir ao caso em que $X$ e $S$ são afins. Graças a (\EGALink{IV.19.9.6}{19.9.6}), pode-se
+supor que existe uma seção transversalmente $\sh F$-regular $g_1$ de
+$\sh O_X$ sobre $X$ relativamente a $S$ (resp. uma sequência transversalmente
+$\sh F$-regular $(g_1,g_2)$ de duas seções de $\sh O_X$ sobre $X$ relativamente
+a $S$) tal que, se $Z'$ é o conjunto dos $x'\in X$ para os quais
+$g_1(x')=0$ (resp. $g_1(x')=g_2(x')=0$), se tenha $Z\subset Z'$.
+
+Dito isso, voltemos à demonstração de (\EGALink{IV.19.9.8}{19.9.8}); por (\EGALink{IV.19.9.6}{19.9.6}) tem-se ainda
+$\operatorname{prof}((\sh F_{f(x)})_x)\geq1$
+(resp. $\operatorname{prof}((\sh F_{f(x)})_x)\geq2$) para todo $x\in Z'$.
+Se a proposição é demonstrada substituindo o par $(X,Z)$ por
+$(X,Z')$ e $(X\setmin Z,Z'\cap(X\setmin Z))$, é imediato que também o será para
+$(X,Z)$; pode-se, pois, restringir a demonstração ao caso de $X$ e $Z'$. Isto
+é, pode-se limitar a demonstrar (\EGALink{IV.19.9.8}{19.9.8}) quando
+$S=\Spec(A)$, $X=\Spec(B)$, onde $B$ é uma $A$-álgebra de apresentação
+finita, $Z=V(\mathfrak J)$, onde $\mathfrak J$ é um ideal \emph{de tipo finito} do
+anel $B$, $\sh F=\widetilde M$ e $\sh G=\widetilde N$, onde $N$ é um
+$A$-módulo e $M$ um $B$-módulo de apresentação finita que é um $A$-módulo
+\emph{plano}. Além disso, pode-se reduzir ao caso em que $N$ é um $A$-módulo \emph{de
+apresentação finita}. Com efeito, $N$ é limite indutivo de um sistema indutivo
+filtrante de $A$-módulos de apresentação finita $N_\alpha$ (por duplo limite
+indutivo); se se põe $\sh G_\alpha=\widetilde{N}_\alpha$, $\sh H$ é o
+limite indutivo dos $\sh H_\alpha=\sh F\otimes_{\sh O_X}f^*(\sh G_\alpha)$;
+como $j_*$ e $j^*$ comutam com os limites indutivos e
+$\varinjlim$ é um funtor exato na categoria dos módulos quase-coerentes, se
+a proposição é demonstrada para cada um dos $\sh H_\alpha$, também o será
+para $\sh H$.
+
+Basta, além disso, demonstrar que o homomorfismo canônico
+\[
+  \Gamma(X,\sh H)\longrightarrow\Gamma(X\setmin Z,\sh H)
+\]
+é injetivo (resp. bijetivo). Existe então um subanel noetheriano
+$A_0$ de $A$, uma $A_0$-álgebra de tipo finito $B_0$, um ideal
+$\mathfrak J_0$ de $B_0$ e um $B_0$-módulo de tipo finito $M_0$ que é um
+
+\oldpage[IV-4]{225}
+
+$A_0$-módulo plano e um $A_0$-módulo $N_0$, tais que
+$B=B_0\otimes_{A_0}A$, $\mathfrak J=\mathfrak J_0B$,
+$M=M_0\otimes_{A_0}A$ e $N=N_0\otimes_{A_0}A$ (\EGALink{IV.8.9.1}{8.9.1}, \EGALink{IV.8.5.11}{8.5.11} e \EGALink{IV.11.2.7}{11.2.7}).
+Além disso, seja $(A_\lambda)$ a família das sub-$A_0$-álgebras de tipo finito
+de $A$, de modo que $A=\varinjlim A_\lambda$; ponhamos
+$B_\lambda=B_0\otimes_{A_0}A_\lambda$, $\mathfrak J_\lambda=\mathfrak J_0B_\lambda$, $M_\lambda=M_0\otimes_{A_0}A_\lambda=M_0\otimes_{B_0}B_\lambda$, $N_\lambda=N_0\otimes_{A_0}A_\lambda$ e $S_\lambda=\Spec(A_\lambda)$, $X_\lambda=\Spec(B_\lambda)$, $Z_\lambda=V(\mathfrak J_\lambda)$;
+se $p_\lambda:X\to X_\lambda$ é a projeção canônica, tem-se
+$Z=p_\lambda^{-1}(Z_\lambda)$ e
+$X\setmin Z=p_\lambda^{-1}(X_\lambda\setmin Z_\lambda)$. Como
+$X_\lambda\setmin Z_\lambda$ é quase-compacto e quase-separado, deduz-se de (\EGALink{IV.8.5.2}{8.5.2})
+que, se se põe $\sh F_\lambda=\widetilde{M}_\lambda$ e
+$\sh H_\lambda=(M_\lambda\otimes_{A_\lambda}N_\lambda)^\sim$, os
+homomorfismos
+$\varinjlim\Gamma(X_\lambda,\sh H_\lambda)\to\Gamma(X,\sh H)$ e $\varinjlim\Gamma(X_\lambda\setmin Z_\lambda,\sh H_\lambda)\to\Gamma(X\setmin Z,\sh H)$
+são \emph{bijetivos}; pela exatidão do funtor $\varinjlim$, basta demonstrar que,
+para todo $\lambda$ suficientemente grande, o homomorfismo canônico
+$\Gamma(X_\lambda,\sh H_\lambda)\to\Gamma(X_\lambda\setmin Z_\lambda,\sh H_\lambda)$ é injetivo (resp. bijetivo).
+Mas, para todo $x\in Z$, se $x_\lambda$ é a projeção de $x$ em
+$Z_\lambda$, tem-se
+$\operatorname{prof}((\sh F_{f(x)})_x)=\operatorname{prof}(((\sh F_\lambda)_{f_\lambda(x_\lambda)})_{x_\lambda})$
+em virtude de (\EGALink{IV.4.2.7}{4.2.7}) e (\EGALink{IV.6.7.1}{6.7.1}); para se reduzir a demonstrar (\EGALink{IV.19.9.8}{19.9.8}) no caso em que $A$ é
+\emph{noetheriano}, é necessário demonstrar que, para $\lambda$ suficientemente grande,
+se tem
+$\operatorname{prof}(((\sh F_\lambda)_{f_\lambda(x_\lambda)})_{x_\lambda})\geq1$ (resp. $\geq2$) para \emph{todo} ponto $x_\lambda\in Z_\lambda$. Ora,
+denotemos por $Z_\lambda'$ o conjunto dos pontos $x_\lambda\in Z_\lambda$
+para os quais, para toda generalização $z_\lambda$ de $x_\lambda$ em
+$Z_\lambda\cap(X_\lambda)_{f_\lambda(x_\lambda)}$, se tem
+$\operatorname{prof}(((\sh F_\lambda)_{f_\lambda(x_\lambda)})_{z_\lambda})\geq1$; se $p_{\lambda\mu}:Z_\mu\to Z_\lambda$ é a projeção canônica
+para $\lambda\leq\mu$, deduz-se da hipótese e de (\EGALink{IV.19.9.5}{19.9.5}) que
+$Z_\mu'=p_{\lambda\mu}^{-1}(Z_\lambda')$ e
+$Z=p_\lambda^{-1}(Z_\lambda')$; por outro lado, deduz-se de (\EGALink{IV.19.9.6}{19.9.6}) que
+$Z_\lambda'$ é \emph{aberto} em $Z_\lambda$; portanto, nossa afirmação decorre
+de (\EGALink{IV.8.3.4}{8.3.4}).
+
+Para concluir a demonstração quando $A$ é noetheriano, observemos que, em
+virtude da hipótese de planicidade e de (\EGALink{IV.6.3.1}{6.3.1}), tem-se então
+$\operatorname{prof}_Z(\sh H)\geq1$
+(resp. $\operatorname{prof}_Z(\sh H)\geq2$); mas a conclusão de (\EGALink{IV.19.9.8}{19.9.8})
+decorre, nesse caso, de (\EGALink{IV.5.10.2}{5.10.2}) (resp. \EGALink{IV.5.10.4}{5.10.4})).
+
+\begin{remark}[19.9.9]
+\label{IV.19.9.9}
+A mesma demonstração, juntamente com os resultados da parte 3 do cap. III
+sobre a profundidade e a cohomologia local, permite estabelecer a seguinte
+generalização de (\EGALink{IV.19.9.8}{19.9.8}):
+
+\emph{Sob as condições gerais de \textup{(\EGALink{IV.19.9.8}{19.9.8})}, suponhamos que, para todo
+$x\in Z$, se tenha $\operatorname{prof}((\sh F_{f(x)})_x)\geq k$; então o
+homomorfismo canônico}
+\[
+  H^i(X,\sh H)\longrightarrow H^i(X\setmin Z,\sh H|(X\setmin Z))
+\]
+\emph{é bijetivo para $i\leq k\setmin 2$ e injetivo para $i=k\setmin 1$} (o que,
+expresso mediante a noção cohomológica geral de profundidade introduzida
+no cap. III, escreve-se também
+$\operatorname{prof}_Z(\sh H)\geq k$).
+\end{remark}
+
+%
+
+%

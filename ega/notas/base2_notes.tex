@@ -1,0 +1,158 @@
+\subsection{II: álgebras graduadas e graus}
+\label{note:base2-graded}
+A propriedade universal da álgebra simétrica em \EGANoteLink{II.1.7.4}{1.7.4} tem por
+contradomínio uma álgebra comutativa $B$. Em \EGANoteLink{II.2.3.2}{2.3.2}, $f^rx$ pertence
+ao ideal homogêneo $J$ para todo $r\geq0$; é a desigualdade
+$m+rd\geq n$ que exige $r$ suficientemente grande e autoriza então
+a passagem ao ideal primo. A soma de \EGANoteLink{II.3.1.8}{3.1.8} comporta
+$\mathcal O_Y$ em grau zero e os $S_n$ para $n>0$.
+Em \EGANoteLink{II.3.2.6}{3.2.6}, $\lambda,\mu$ são homomorfismos; a construção
+não dá, por si só, isomorfismos. O módulo de \EGANoteLink{II.3.3.2}{3.3.2}
+é $M$.
+
+A relação tensorial de \EGANoteLink{II.4.2.1}{4.2.1} é
+$(x/1)\otimes1=(f/1)\otimes\omega(x/f)$.
+As potências amplas de \EGANoteLink{II.4.4.1}{4.4.1} são potências de expoente
+estritamente positivo. Para a condição sobre os radicais de \EGANoteLink{II.8.2.10}{8.2.10}, ver a
+discussão da seção~\ref{note:base2-positive-radical}.
+O termo da álgebra $T$ em \EGANoteLink{II.8.2.14}{8.2.14} é $T_n$; a soma homogênea
+de \EGANoteLink{II.8.7.4}{8.7.4} utiliza $J_n$ em seu termo de índice $n$.
+O morfismo de séries formais em \EGANoteLink{II.8.10.1}{8.10.1} é determinado por
+$T\mapsto t$.
+Em \EGANoteLink{II.8.13.3}{8.13.3}, o feixe associado ao módulo $N$ é $\widetilde N$.
+Em \EGANoteLink{II.8.14.7}{8.14.7}, a componente do morfismo é
+$\alpha_{nd}(f^n)$: se $f$ é de grau $d$, sua potência
+$n$-ésima é de grau $nd$.
+
+\subsection{II, \EGANoteLink{II.8.2.10}{8.2.10}: radicais e graus positivos}
+\label{note:base2-positive-radical}
+
+Seja $S=\bigoplus_{d\geq0}S_d$ um anel graduado. Ponhamos
+$S_{[n]}=\bigoplus_{d\geq n}S_d$ e
+$S^\natural=\bigoplus_{n\geq0}S_{[n]}$; em particular,
+$(S^\natural)_0=S$. Para elementos homogêneos
+$f_\alpha\in S_+$, denotemos $I=(f_\alpha)\subset S$ e
+$J=(f_\alpha^\natural)\subset S^\natural$.
+A condição de II, \EGANoteLink{II.8.2.10}{8.2.10}(iv) pode se escrever
+\[
+ S_+\subseteq\sqrt I,
+ \qquad\text{e ela implica}\qquad
+ (S^\natural)_+\subseteq\sqrt J.
+\]
+Em outras palavras, a interseção de cada radical com a parte
+de grau estritamente positivo é essa parte inteira.
+É o sentido da raiz em $S_+$ definida em II, \EGANoteLink{II.2.1.10}{2.1.10}.
+O radical no anel total pode também conter elementos
+de grau zero.
+
+Para demonstrar a implicação, consideremos $g\in S_{k+h}$,
+com $k>0$ e $h\geq0$, como elemento de grau $k$ de
+$S^\natural$. Basta tratar esses elementos, que geram
+aditivamente $(S^\natural)_+$. A hipótese dá uma identidade
+$g^{m_0}=\sum_\alpha c_{\alpha,m_0}f_\alpha$ que comporta um
+número finito de índices. Multiplicando pelas potências de $g$,
+obtém-se, para todo $m\geq m_0$, uma expressão de $g^m$
+que utiliza os mesmos índices. Por projeção sobre a componente
+homogênea de grau $m(k+h)$, pode-se tomar
+\[
+ \deg(c_{\alpha,m})=m(k+h)-\deg(f_\alpha)
+\]
+para cada coeficiente não nulo. Escolhamos $m$ suficientemente grande
+para que $km>\deg(f_\alpha)$ para todos os índices considerados.
+Então $c_{\alpha,m}\in S_{[km-\deg(f_\alpha)]}$ pode ser
+considerado como um elemento de grau $km-\deg(f_\alpha)>0$
+de $S^\natural$. A mesma identidade exprime a $m$-ésima
+potência de $g$, colocado em grau $k$, como elemento de $J$.
+Sendo o radical de um ideal um ideal, o resultado se estende às
+somas finitas e dá a inclusão anunciada.
+
+Não se pode substituir essa inclusão pela igualdade com o
+radical total. Tomemos $S=k[e]/(e^2)$, em que $k$ é um corpo,
+$\deg(e)=1$ e $f=e$. Tem-se $S_+=(e)=\sqrt{(e)}$ em $S$.
+Mas
+\[
+ S^\natural\simeq k[e_0,e_1]/(e_0^2,e_0e_1,e_1^2),
+ \qquad \deg(e_0)=0,\quad\deg(e_1)=1.
+\]
+Assim, $f^\natural=e_1$, $(S^\natural)_+=(e_1)$ e
+$\sqrt{(e_1)}=(e_0,e_1)$. O elemento não nulo $e_0$, de quadrado
+nulo e de grau zero, pertence ao segundo ideal, mas não ao
+primeiro.
+
+\noindent\emph{Referência:} A. Grothendieck, com a colaboração
+de J. Dieudonné, \emph{Éléments de géométrie algébrique II},
+Publications Mathématiques de l'IHÉS 8 (1961), \EGANoteLink{II.2.1.10}{2.1.10},
+\EGANoteLink{II.8.2.6}{8.2.6} e \EGANoteLink{II.8.2.10}{8.2.10}, pp.~23 e 158--160.
+
+
+\subsection{II, 4--5: fibrados projetivos e finitude local}
+\label{note:base2-projective}
+Para a decomposição do grupo de Picard em \EGANoteLink{II.4.2.7}{4.2.7}, a base é
+conexa não vazia e o módulo localmente livre $\mathcal E$ tem
+posto pelo menos dois. Sobre cada fibra de dimensão positiva,
+$\mathcal O(m)$ determina o inteiro $m$; a conexidade o torna
+constante. Em posto um, $\mathbf P(\mathcal E)\simeq Y$ e
+$\mathcal O(1)$ já provém de $Y$, de modo que o inteiro não seria
+único. Sobre a base vazia, ele tampouco é determinado.
+
+Com $\mathcal L=p^*\mathcal L'\otimes\mathcal O(m)$,
+o cálculo de III, \EGANoteLink{III.2.1.15}{2.1.15} e a fórmula de projeção dão
+$p_*\mathcal L=\mathcal L'\otimes S_m(\mathcal E)$ para $m\geq0$,
+e zero para $m<0$. O morfismo adjunto $\psi^\sharp$ é um
+morfismo de módulos sobre $\mathbf P(\mathcal E)$.
+Em \EGANoteLink{II.4.4.6}{4.4.6} e \EGANoteLink{II.4.6.8}{4.6.8}, os prolongamentos utilizados são
+quase-coerentes de tipo finito; a coerência exigiria
+hipóteses suplementares sobre o anel de base.
+O esquema projetivo de \EGANoteLink{II.4.5.2}{4.5.2} é $P=\operatorname{Proj}(S)$.
+O aberto de \EGANoteLink{II.4.5.3}{4.5.3} é quase-compacto, o que permite uma escolha finita
+no argumento. Os abertos de \EGANoteLink{II.5.6.1}{5.6.1} levam o índice $U''_k$
+fixado por sua definição.
+
+\subsection{II, \EGANoteLink{II.5.6}{5.6} e \EGANoteLink{II.8.11}{8.11}: morfismos próprios e contração}
+\label{note:base2-proper}
+Em \EGANoteLink{II.5.6.3}{5.6.3}, a fatoração de $j$ é
+$j=q_2\circ(f\times1)\circ\Gamma_j$.
+O gráfico é uma imersão fechada porque $P$ é separado sobre
+$S$; essa fatoração permite utilizar as propriedades de
+estabilidade dos morfismos próprios.
+
+A proposição \EGANoteLink{II.8.11.7}{8.11.7} diz respeito a uma contração
+$q:\mathbf V(\mathcal L)\to C$ própria e que é um isomorfismo
+fora da seção nula, para $C-\varepsilon(Y)$.
+Essas condições são as que permitem comparar essa
+contração ao espectro da álgebra das seções das potências
+de $\mathcal L$. A mera comutatividade do diagrama não as
+substitui: ela permitiria, por exemplo, uma aplicação
+inteiramente contida na seção $\varepsilon(Y)$.
+
+\subsection{II, \EGANoteLink{II.8.3.9}{8.3.9}: soma direta de feixes}
+\label{note:base2-sheafsum}
+Uma seção de uma soma direta de feixes tem localmente um
+número finito de componentes não nulas. Essa finitude não deve
+ser imposta globalmente sobre um aberto arbitrário.
+Sobre a reunião disjunta de uma infinidade de pontos, pode-se
+tomar uma seção cuja $n$-ésima componente vale um no
+$n$-ésimo ponto e zero alhures. Na vizinhança de cada ponto
+intervém uma única componente, mas nenhuma família finita
+de índices basta sobre o espaço inteiro.
+A condição de \EGANoteLink{II.8.3.9}{8.3.9} se formula, portanto, após restrição a uma
+vizinhança de cada ponto de $U$.
+
+\subsection{II: domínios dos morfismos}
+\label{note:base2-domains}
+Em \EGANoteLink{II.7.2.1}{7.2.1}, os pontos correspondentes verificam $f(x')=y'$.
+O morfismo de cones em \EGANoteLink{II.8.7.4}{8.7.4} vai de $C_X$ para $C''_X$;
+as duas linhas do diagrama têm essa mesma direção.
+No adendo a I, \EGANoteLink{I.1.8.3}{1.8.3}, o morfismo é
+$Y\to\operatorname{Spec}(A)$. No índice de notações,
+$f$ é uma seção da $A$-álgebra $B$, o que fixa
+o anel no qual ela é avaliada.
+
+\subsection{II: remissões}
+\label{note:base2-refs}
+Os resultados invocados em \EGANoteLink{II.2.3.2}{2.3.2}, \EGANoteLink{II.3.1.7}{3.1.7} e \EGANoteLink{II.4.4.6}{4.4.6} são
+respectivamente \EGANoteLink{II.2.1.8}{2.1.8}, \EGANoteLink{II.3.1.4}{3.1.4} e I, \EGANoteLink{I.9.5.10}{9.5.10}.
+A fórmula de \EGANoteLink{II.8.3.9}{8.3.9} é \EGANoteLink{II.8.2.6.2}{8.2.6.2}; a remissão do adendo
+I, \EGANoteLink{I.1.8.10}{1.8.10} é \EGANoteLink{I.1.8.9.1}{1.8.9.1}. A entrada do índice sobre as álgebras
+graduadas se refere a \EGANoteLink{II.8.3.1}{8.3.1}.
+\par

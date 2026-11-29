@@ -1,0 +1,3337 @@
+\section{Estudo da mudança de base nos funtores homológicos covariantes de Módulos}
+\label{section:III.7.fr}
+
+\subsection{\texorpdfstring{Funtores de $A$-módulos.}{Funtores de A-módulos.}}
+\label{subsection:III.7.1.fr}
+
+\begin{env}[7.1.1]\EGAAddedLabel{editorial.III.7.1.1}
+Dado um anel $A$ (não necessariamente comutativo), denotaremos por
+$\boldsymbol{Ab}_A$ a categoria dos $A$-\emph{módulos à esquerda}, e denotaremos
+simplesmente por $\boldsymbol{Ab}$ a categoria dos $\mathbf Z$-módulos, idênticos aos
+grupos comutativos. Seja $T:\boldsymbol{Ab}_A\longrightarrow\boldsymbol{Ab}$
+um \emph{funtor covariante aditivo}, e seja $M$ um $(A,A)$-\emph{bimódulo}; $T(M)$ é
+então munido de maneira natural de uma estrutura de $A$-\emph{módulo à direita}. Com
+efeito, para todo $a\in A$, denotemos por $h_{a,M}$ (ou simplesmente $h_a$)
+o endomorfismo $x\to xa$ do $A$-módulo \emph{à esquerda} $M$. Por hipótese,
+$T(h_a)$ é um endomorfismo do $\mathbf Z$-\emph{módulo} $T(M)$; além disso, como
+$T$ é um funtor covariante aditivo, tem-se, para $a\in A$, $b\in A$,
+\[
+  T(h_{ab})
+  =
+  T(h_b\circ h_a)
+  =
+  T(h_b)\circ T(h_a)
+  \qquad\text{e}\qquad
+  T(h_{a+b})
+  =
+  T(h_a+h_b)
+  =
+  T(h_a)+T(h_b);
+\]
+isso prova que a aplicação $(a,y)\to T(h_a)(y)$
+é uma lei externa de $A$-módulo à direita em $T(M)$. Em particular,
+$T(A_s)$ é um $A$-\emph{módulo à direita}.
+\end{env}
+
+\begin{env}[7.1.2]\EGAAddedLabel{editorial.III.7.1.2}
+Quando $A$ é um anel \emph{comutativo}, resulta de (\EGALink{III.7.1.1}{7.1.1}) que, para todo
+$A$-módulo $M$, $T(M)$ é naturalmente munido de uma estrutura de $A$-módulo;
+além disso, se $u:M\to N$ é um homomorfismo de $A$-módulos, tem-se, para todo
+$a\in A$, $u\circ h_{a,M}=h_{a,N}\circ u$,
+donde $T(u)\circ T(h_{a,M})=T(h_{a,N})\circ T(u)$,
+o que prova que $T(u):T(M)\to T(N)$ é um homomorfismo de $A$-\emph{módulos}; vê-se,
+portanto, que $T$ pode ser considerado como um funtor covariante aditivo da
+categoria $\boldsymbol{Ab}_A$ em si mesma. De maneira precisa, definiu-se assim
+uma \emph{equivalência} canônica entre a categoria dos funtores covariantes
+aditivos $\boldsymbol{Ab}_A\to\boldsymbol{Ab}$ e a categoria dos funtores
+covariantes $A$-\emph{lineares}
+$T:\boldsymbol{Ab}_A\longrightarrow\boldsymbol{Ab}_A$,
+isto é, tais que
+$T(h_{a,M})=h_{a,T(M)}$ para todo $a\in A$.
+Como o funtor de inclusão $I:\boldsymbol{Ab}_A\longrightarrow\boldsymbol{Ab}$,
+que faz corresponder a todo $A$-módulo o $\mathbf Z$-módulo subjacente, é
+exato e fiel, as propriedades de exatidão dos dois funtores associados pela
+equivalência precedente são as mesmas.
+\end{env}
+
+\begin{env}[7.1.3]\EGAAddedLabel{editorial.III.7.1.3}
+O anel $A$ sendo ainda suposto comutativo, seja $B$ uma $A$-\emph{álgebra} (não
+necessariamente comutativa), e seja $\rho:A\to B$ o homomorfismo de anéis
+correspondente a essa estrutura de álgebra; esse homomorfismo define um
+funtor covariante
+\oldpage[III]{176}
+aditivo $\rho_*:M\leadsto M_{[\rho]}$
+da categoria $\boldsymbol{Ab}_B$ dos $B$-módulos à esquerda na categoria
+$\boldsymbol{Ab}_A$ dos $A$-módulos. Por composição, deduz-se daí um funtor $T_{(B)}:\boldsymbol{Ab}_B\xrightarrow{\rho_*}\boldsymbol{Ab}_A\xrightarrow{T}\boldsymbol{Ab}$,
+evidentemente covariante e aditivo, que denotaremos também por $T^{(B)}$ (por
+razões tipográficas) ou $T\otimes_A B$, e que diremos obtido a partir
+de $T$ por \emph{extensão dos escalares} de $A$ a $B$. Naturalmente, se $B$ é
+comutativa, pode-se considerar $T_{(B)}$ como um funtor de
+$\boldsymbol{Ab}_B$ em si mesma (\EGALink{III.7.1.2}{7.1.2}). Quando $B$ é comutativa, e $C$
+uma $B$-álgebra, vê-se imediatamente que $T_{(C)}=(T_{(B)})_{(C)}$;
+é imediato que a extensão dos escalares é \emph{funtorial} e \emph{aditiva} em
+$T$; além disso, quando $T$ comuta com os limites indutivos ou com as somas
+diretas (resp. é exato à esquerda, exato à direita, exato), o mesmo vale
+para $T_{(B)}$: com efeito, $\rho_*$ é exato e comuta com os limites indutivos
+e com as somas diretas.
+\end{env}
+
+\begin{env}[7.1.4]\EGAAddedLabel{editorial.III.7.1.4}
+Suponhamos ainda $A$ comutativo, e seja
+$T$ um funtor covariante aditivo
+$A$-linear $\boldsymbol{Ab}_A\to\boldsymbol{Ab}_A$, \emph{que comuta com os limites indutivos}. Então, para toda parte
+multiplicativa $S$ de $A$ e todo $A$-módulo $M$, tem-se um isomorfismo
+canônico funtorial de $A$-módulos
+\[
+  T(S^{-1}M)\xrightarrow{\sim}S^{-1}T(M).
+  \tag{7.1.4.1}\label{III.7.1.4.1.fr}
+\]
+
+Suponhamos, com efeito, primeiro que $S$ seja o conjunto das potências $f^n$
+$(n\geqslant0)$ de um elemento $f\in A$. Sabe-se então que $M_f=\varinjlim M_n$,
+onde $(M_n,\varphi_{nm})$ é o sistema indutivo dos $A$-módulos $M_n=M$,
+com $\varphi_{nm}:z\leadsto f^{\,n-m}z$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.6.1}{1.6.1});
+donde, nesse caso, o isomorfismo (\EGALink{III.7.1.4.1}{7.1.4.1}), em virtude da hipótese sobre $T$; se,
+em seguida, $S$ é qualquer, $S^{-1}M$ é limite indutivo dos $M_f$, para
+$f\in S$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.1.4.5}{1.4.5}), e conclui-se da mesma maneira. Além disso,
+a funtorialidade do isomorfismo (\EGALink{III.7.1.4.1}{7.1.4.1}) mostra que ele é um isomorfismo
+de $S^{-1}A$-\emph{módulos}, e que se pode, portanto, escrever, a menos de um isomorfismo canônico,
+\[
+  T_{(S^{-1}A)}(S^{-1}M)
+  =
+  S^{-1}T(M)
+  =
+  T(S^{-1}M).
+  \tag{7.1.4.2}\label{III.7.1.4.2.fr}
+\]
+
+Quando $S=A\setmin\mathfrak p$ é o complementar de um ideal primo
+$\mathfrak p$ de $A$, escreve-se $T_{\mathfrak p}$ em vez de
+$T_{(A_{\mathfrak p})}$.
+\end{env}
+
+\begin{proposition}[7.1.5]\EGAAddedLabel{editorial.III.7.1.5}
+Sob as hipóteses de (\EGALink{III.7.1.4}{7.1.4}), se $T_{\mathfrak m}$ é exato à esquerda
+\textup{(resp.} exato à direita, exato) para todo ideal maximal $\mathfrak m$ de $A$,
+$T$ é exato à esquerda \textup{(resp.} exato à direita, exato).
+\end{proposition}
+
+\begin{proof}
+Sabe-se, com efeito, que, quando dois submódulos $N$, $P$ de um $A$-módulo $M$
+são tais que $N_{\mathfrak m}=P_{\mathfrak m}$ para todo ideal maximal
+$\mathfrak m$ de $A$, tem-se $N=P$ (Bourbaki, \emph{Alg. comm.}, cap. II,
+\S~3, n\textsuperscript{o}~3, teorema~1).
+\end{proof}
+
+
+\subsection{Caracterizações do funtor produto tensorial.}
+\label{subsection:III.7.2.fr}
+
+\begin{env}[7.2.1]\EGAAddedLabel{editorial.III.7.2.1}
+Sejam $A$ um anel (não necessariamente comutativo), $M$ (resp. $N$) um
+$A$-módulo à esquerda (resp. à direita), $P$ um $\mathbf Z$-módulo. Recordemos
+que dar um $\mathbf Z$-homomorfismo $v:N\otimes_A M\longrightarrow P$
+equivale a dar uma aplicação $\mathbf Z$-bilinear $u:N\times M\longrightarrow P$
+tal que $u(ta,x)=u(t,ax)$ para $a\in A$, $t\in N$, $x\in M$,
+as duas aplicações estando relacionadas por $v(t\otimes x)=u(t,x)$. Por outro lado,
+dar $u$ equivale a dar um
+\oldpage[III]{177}
+$\mathbf Z$-\emph{homomorfismo} $x\to f_x$ de $M$ em
+$\operatorname{Hom}_{\mathbf Z}(N,P)$ tal que
+$f_{ax}(t)=f_x(ta)$ para $a\in A$, $t\in N$, $x\in M$,
+as duas aplicações estando relacionadas por $u(t,x)=f_x(t)$.
+\end{env}
+
+\begin{env}[7.2.2]\EGAAddedLabel{editorial.III.7.2.2}
+Seja $T:\boldsymbol{Ab}_A\to\boldsymbol{Ab}$ um funtor covariante aditivo. Vamos
+definir, para todo $A$-módulo à esquerda $M$, um \emph{homomorfismo canônico
+funtorial em} $M$, \emph{de} $\mathbf Z$-\emph{módulos}
+\[
+  t_M:T(A_s)\otimes_A M\longrightarrow T(M).
+  \tag{7.2.2.1}\label{III.7.2.2.1.fr}
+\]
+
+Para isso, bastará, em virtude de (\EGALink{III.7.2.1}{7.2.1}), definir um
+$\mathbf Z$-homomorfismo $x\leadsto t'_M(x)$ de $M$ em
+$\operatorname{Hom}_{\mathbf Z}(T(A_s),T(M))$, tal que se tenha
+$t'_M(ax)(y)=t'_M(x)(ya)$ para $a\in A$, $x\in M$ e $y\in T(A_s)$.
+Notemos, para isso, que
+$\operatorname{Hom}_{\mathbf Z}(T(A_s),T(M))$ é canonicamente munido de uma
+estrutura de $A$-módulo à esquerda proveniente da estrutura de $A$-módulo à
+direita de $T(A_s)$, a lei externa sendo tal que, se
+$a\in A$, $v\in\operatorname{Hom}_{\mathbf Z}(T(A_s),T(M))$,
+$(a.v)(y)=v(ya)$ para $y\in T(A_s)$.
+Assim sendo, definiremos $t'_M$ como composto dos dois homomorfismos
+canônicos
+\[
+  M\xrightarrow{\sim}\operatorname{Hom}_A(A_s,M)
+  \xrightarrow{T}
+  \operatorname{Hom}_{\mathbf Z}(T(A_s),T(M))
+\]
+a segunda seta sendo a aplicação $u\leadsto T(u)$, a primeira
+o isomorfismo canônico de $A$-módulos $x\leadsto\theta_x$ tal que
+$\theta_x(\xi)=\xi x$ para $\xi\in A$, $x\in M$. Tem-se
+$\theta_{ax}=\theta_x\circ h_a$, logo
+$T(\theta_{ax})=T(\theta_x\circ h_a)=T(\theta_x)\circ T(h_a)$
+e, por conseguinte, para $y\in T(A_s)$,
+\[
+  T(\theta_{ax})(y)
+  =
+  T(\theta_x)(T(h_a)(y))
+  =
+  T(\theta_x)(ya)
+\]
+por definição da lei externa em $T(A_s)$, o que prova a existência de
+$t_M$; é imediato verificar que esse homomorfismo é funtorial em
+$M$, isto é, que, para todo homomorfismo $w:M\to M'$ de $A$-módulos à
+esquerda, o diagrama
+\[
+\xymatrix@C=30pt@R=30pt{
+  T(A_s)\otimes_A M
+  \ar[r]^-{t_M}\ar[d]_{1\otimes w}
+  &
+  T(M)\ar[d]^{T(w)}
+  \\
+  T(A_s)\otimes_A M'
+  \ar[r]_-{t_{M'}}
+  &
+  T(M')
+}
+\tag{7.2.2.2}\label{III.7.2.2.2.fr}
+\]
+é comutativo.
+
+A funtorialidade do homomorfismo (\EGALink{III.7.2.2.1}{7.2.2.1}) mostra que, quando $A$ é
+\emph{comutativo}, ele é um homomorfismo de $A$-\emph{módulos} (cf. (\EGALink{III.7.1.2}{7.1.2})).
+\end{env}
+
+\begin{env}[7.2.3]\EGAAddedLabel{editorial.III.7.2.3}
+Quando $A$ é comutativo, pode-se, mais geralmente, definir um
+homomorfismo canônico de $A$-módulos
+\[
+  T(N)\otimes_A M\longrightarrow T(N\otimes_A M)
+  \tag{7.2.3.1}\label{III.7.2.3.1.fr}
+\]
+para todo $A$-módulo $N$; basta, na construção de (\EGALink{III.7.2.2}{7.2.2}),
+substituir o homomorfismo $\theta_x$ pelo homomorfismo de $A$-módulos
+$N\longrightarrow N\otimes_A M$
+que a todo $y\in N$ faz corresponder $y\otimes x$. É imediato que esse
+homomorfismo é \emph{funtorial em} $M$ \emph{e} $N$.
+\oldpage[III]{178}
+Em particular, se $B$ é uma $A$-álgebra (não necessariamente comutativa),
+tem-se um homomorfismo funtorial em $M$
+\[
+  (T(M))_{(B)}
+  =
+  T(M)\otimes_A B
+  \longrightarrow
+  T(M\otimes_A B)
+  =
+  T_{(B)}(M_{(B)})
+  \tag{7.2.3.2}\label{III.7.2.3.2.fr}
+\]
+que, em virtude da funtorialidade de (\EGALink{III.7.2.3.1}{7.2.3.1}) em $M$, é um homomorfismo
+de $B$-\emph{módulos}.
+
+Tem-se, além disso, o diagrama comutativo
+\[
+\xymatrix@C=30pt@R=30pt{
+  T(A)\otimes_A M
+  \ar[r]^-{t_M}\ar[d]
+  &
+  T(M)\ar[d]
+  \\
+  T_{(B)}(B_s)\otimes_B M_{(B)}
+  \ar[r]_-{t_{M_{(B)}}}
+  &
+  T_{(B)}(M_{(B)})
+}
+\tag{7.2.3.3}\label{III.7.2.3.3.fr}
+\]
+onde a seta vertical da direita é o homomorfismo composto
+\[
+  T(M)
+  \longrightarrow
+  T(M)\otimes_A B
+  \longrightarrow
+  T(M\otimes_A B)
+  =
+  T_{(B)}(M_{(B)})
+\]
+de (\EGALink{III.7.2.3.2}{7.2.3.2}) e do homomorfismo canônico; quanto à seta vertical da
+esquerda de (\EGALink{III.7.2.3.3}{7.2.3.3}), ela é o homomorfismo
+$T(A)\otimes_A M\longrightarrow T_{(B)}(B_s)\otimes_B(B\otimes_A M)=T_{(B)}(B_s)\otimes_A M$
+onde
+$T(A)\longrightarrow T_{(B)}(B_s)=T(B)$
+é $T(\rho)$, $\rho$ sendo considerado como homomorfismo de $A$-módulos
+$A\to B_{[\rho]}$.
+\end{env}
+
+\begin{lemma}[7.2.4]\EGAAddedLabel{editorial.III.7.2.4}
+Se $T$ é um funtor covariante aditivo de $\boldsymbol{Ab}_A$ em
+$\boldsymbol{Ab}$, que comuta com as somas diretas, o homomorfismo canônico
+$t_L$ \textup{(\EGALink{III.7.2.2.1}{7.2.2.1})} é um isomorfismo para todo $A$-módulo livre $L$.
+\end{lemma}
+
+\begin{proof}
+Com efeito, tem-se
+$L=\bigoplus_{\alpha\in I}L_\alpha$
+onde $L_\alpha$ é isomorfo a $A_s$ para todo $\alpha\in I$; a definição de
+$t_M$ dada em (\EGALink{III.7.2.2}{7.2.2}) mostra que
+$t_L=\bigoplus_{\alpha\in I}t_{L_\alpha}$,
+pois
+\[
+  T:
+  \operatorname{Hom}_A(A_s,L)
+  \longrightarrow
+  \operatorname{Hom}_{\mathbf Z}(T(A_s),T(L))
+\]
+é soma direta das aplicações $\mathbf Z$-lineares
+$T_\alpha:\operatorname{Hom}_A(A_s,L_\alpha)\longrightarrow\operatorname{Hom}_{\mathbf Z}(T(A_s),T(L_\alpha))$
+em virtude da hipótese sobre $T$. Fica-se, portanto, reduzido a provar o lema para
+$L=A_s$; mas $t_L$ não é então senão o isomorfismo canônico
+$T(A_s)\otimes_A A_s\xrightarrow{\sim}T(A_s)$
+válido para todo $A$-módulo à direita.
+\end{proof}
+
+\begin{proposition}[7.2.5]\EGAAddedLabel{editorial.III.7.2.5}
+Seja $T$ um funtor covariante aditivo de $\boldsymbol{Ab}_A$ em
+$\boldsymbol{Ab}$, que comuta com as somas diretas. As seguintes condições são
+equivalentes:
+\begin{enumerate}
+  \item[a)] $T$ é exato à direita.
+  \item[b)] O homomorfismo canônico $t_M$ \textup{(\EGALink{III.7.2.2.1}{7.2.2.1})} é um isomorfismo para
+    todo $A$-módulo à esquerda $M$.
+  \item[$b'$)] $T$ é semiexato e o homomorfismo $t_M$ é sobrejetivo para
+    todo $A$-módulo à esquerda $M$.
+  \item[c)] $T$ é isomorfo a um funtor em $M$ da forma
+    $N\otimes_A M$, onde $N$ é um $A$-módulo à direita.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+É claro que $b)$ implica $c)$ e que $c)$ implica $a)$; mostremos que
+$a)$ implica $b)$.
+\oldpage[III]{179}
+Ponhamos
+$T'(M)=T(A_s)\otimes_A M$
+para todo $A$-módulo à esquerda $M$. Existe uma sequência exata
+$L'\longrightarrow L\longrightarrow M\longrightarrow0$,
+onde $L$ e $L'$ são dois $A$-módulos à esquerda \emph{livres}; como $T$ e $T'$ são
+exatos à direita, tem-se, portanto, o diagrama comutativo
+\[
+\xymatrix@C=22pt@R=25pt{
+  T'(L')\ar[r]\ar[d]_{t_{L'}}
+  &
+  T'(L)\ar[r]\ar[d]_{t_L}
+  &
+  T'(M)\ar[r]\ar[d]_{t_M}
+  &
+  0
+  \\
+  T(L')\ar[r]
+  &
+  T(L)\ar[r]
+  &
+  T(M)\ar[r]
+  &
+  0
+}
+\]
+onde as duas linhas são exatas; como $t_L$ e $t_{L'}$ são
+isomorfismos em virtude de (\EGALink{III.7.2.4}{7.2.4}), o mesmo vale para $t_M$ pelo lema dos
+cinco. Finalmente, é claro que $b)$ implica $b')$. Para mostrar que $b')$
+implica $a)$, basta provar o
+\end{proof}
+
+\begin{lemma}[7.2.5.1]\EGAAddedLabel{editorial.III.7.2.5.1}
+Sejam $\boldsymbol{K}$, $\boldsymbol{K}'$ duas categorias abelianas, $F$, $G$ dois
+funtores covariantes aditivos de $\boldsymbol{K}$ em $\boldsymbol{K}'$,
+$f:F\to G$ um morfismo funtorial \textup{(T, I, 1.2)} tal que, para todo objeto $E$
+da categoria $\boldsymbol{K}$,
+$f_E:F(E)\longrightarrow G(E)$
+seja um epimorfismo. Então, se $F$ é exato à direita e $G$ semiexato,
+$G$ é exato à direita.
+\end{lemma}
+
+\begin{proof}
+Tudo se reduz, com efeito, a demonstrar que, para todo epimorfismo
+$v:E'\to E$ em $\boldsymbol{K}$,
+$G(v):G(E')\longrightarrow G(E)$
+é um epimorfismo; ora, tem-se o diagrama comutativo
+\[
+\xymatrix@C=35pt@R=30pt{
+  F(E')\ar[r]^{F(v)}\ar[d]_{f_{E'}}
+  &
+  F(E)\ar[d]^{f_E}
+  \\
+  G(E')\ar[r]_{G(v)}
+  &
+  G(E)
+}
+\]
+no qual $F(v)$, $f_{E'}$ e $f_E$ são epimorfismos; portanto, o mesmo vale
+para $G(v)$.
+\end{proof}
+
+\begin{remark}[7.2.6]\EGAAddedLabel{editorial.III.7.2.6}
+Para todo $A$-módulo à direita $N$, ponhamos
+$T_N(M)=N\otimes_A M$
+para todo $A$-módulo à esquerda $M$, de modo que $T_N$ é um funtor
+covariante aditivo de $\boldsymbol{Ab}_A$ em $\boldsymbol{Ab}$, exato à direita e
+que comuta com as somas diretas. Se se identifica canonicamente $T_N(A_s)$ a
+$N$, verifica-se imediatamente que o homomorfismo correspondente (\EGALink{III.7.2.2.1}{7.2.2.1}) se torna
+a identidade. Conclui-se daí que o $A$-módulo à direita $N$ do enunciado de
+(\EGALink{III.7.2.5}{7.2.5}, $c)$) é determinado a menos de um único isomorfismo e é
+canonicamente isomorfo a $T(A_s)$. Pode-se ainda dizer que os morfismos
+funtoriais
+$T\leadsto T(A_s)$ e $N\leadsto T_N$
+constituem uma \emph{equivalência} (T, I, 1.2) da categoria dos $A$-módulos à
+direita e da categoria dos funtores covariantes aditivos
+$\boldsymbol{Ab}_A\to\boldsymbol{Ab}$ que são exatos à direita e comutam com as
+somas diretas.
+\end{remark}
+
+\begin{proposition}[7.2.7]\EGAAddedLabel{editorial.III.7.2.7}
+Seja $A$ um anel artiniano à esquerda, cujo quociente por seu radical
+$\mathfrak m$ é um corpo $k$. Seja $T$ um funtor covariante aditivo de
+$\boldsymbol{Ab}_A$ em $\boldsymbol{Ab}$, que comuta com as somas diretas. As
+condições de \textup{(\EGALink{III.7.2.5}{7.2.5})} são então também equivalentes a
+\begin{enumerate}
+  \item[d)] $T$ é semiexato e o homomorfismo
+    $T(\varepsilon):T(A_s)\longrightarrow T(k)$
+    deduzido do homomorfismo canônico $\varepsilon:A_s\to k$ é sobrejetivo.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\oldpage[III]{180}
+É claro que a condição $b')$ de (\EGALink{III.7.2.5}{7.2.5}) implica $d)$; provemos que
+$d)$ implica $b')$.
+Existe um inteiro $n$ tal que $\mathfrak m^n=0$; ponhamos, para todo
+$A$-módulo $M$, $M_h=\mathfrak m^hM$; provaremos por indução
+descendente em $h$ que $t_{M_h}$ é sobrejetivo. A proposição é evidente
+para $h=n$; para $h<n$, tem-se uma sequência exata
+\[
+  0\longrightarrow M_{h+1}
+  \longrightarrow M_h
+  \longrightarrow M_h/M_{h+1}
+  \longrightarrow 0
+\]
+e a hipótese de indução implica que $t_{M_{h+1}}$ é sobrejetivo.
+Por outro lado, $M_h/M_{h+1}$ é anulado por $\mathfrak m$ e é, portanto, um
+$(A/\mathfrak m)$-módulo, em outras palavras, é soma direta de $A$-módulos
+isomorfos a $k$. Para provar que $t_{M_h/M_{h+1}}$ é sobrejetivo, basta,
+portanto, provar que $t_k$ o é, pois $T$ comuta com as somas diretas. Ora,
+em virtude da comutatividade do diagrama
+\[
+\xymatrix@C=35pt@R=30pt{
+  T(A_s)\otimes_A A_s
+  \ar[r]^-{t_{A_s}}\ar[d]_{1\otimes\varepsilon}
+  &
+  T(A_s)\ar[d]^{T(\varepsilon)}
+  \\
+  T(A_s)\otimes_A k
+  \ar[r]_-{t_k}
+  &
+  T(k)
+}
+\]
+e de (\EGALink{III.7.2.4}{7.2.4}), a hipótese $d)$ implica que $t_k$ é de fato sobrejetivo. Para
+terminar a demonstração, bastará provar que, se se tem uma sequência
+exata
+$0\longrightarrow M'\longrightarrow M\xrightarrow{v}M''\longrightarrow 0$
+de $A$-módulos, tal que $t_{M'}$ e $t_{M''}$ são sobrejetivos, então $t_M$
+é sobrejetivo. Ora, tem-se um diagrama comutativo
+\[
+\xymatrix@C=27pt@R=30pt{
+  T'(M')\ar[r]\ar[d]_{t_{M'}}
+  &
+  T'(M)\ar[r]\ar[d]_{t_M}
+  &
+  T'(M'')\ar[r]\ar[d]_{t_{M''}}
+  &
+  0\ar[d]
+  \\
+  T(M')\ar[r]
+  &
+  T(M)\ar[r]_-{T(v)}
+  &
+  T(M'')\ar[r]
+  &
+  \operatorname{Coker}(T(v))
+}
+\]
+no qual as duas linhas são exatas, em virtude da hipótese de que $T$ é
+semiexato. Como, pela hipótese de indução, $t_{M'}$ e $t_{M''}$ são
+epimorfismos e a última seta vertical é um monomorfismo,
+o lema dos cinco (M, I, 1.1) mostra que $t_M$ é um epimorfismo.
+\end{proof}
+
+
+\subsection{Critérios de exatidão dos funtores homológicos de módulos.}
+\label{subsection:III.7.3.fr}
+
+\begin{proposition}[7.3.1]\EGAAddedLabel{editorial.III.7.3.1}
+Sejam $A$ um anel (não necessariamente comutativo), $T_\bullet$ um funtor
+homológico covariante \textup{(T, II, 2.1)} da categoria $\boldsymbol{Ab}_A$ na
+categoria $\boldsymbol{Ab}$, que comuta com as somas diretas. Seja $p$ um inteiro tal
+que $T_p$ e $T_{p-1}$ estejam definidos. As seguintes condições são
+equivalentes:
+\begin{enumerate}
+  \item[a)] $T_p$ é exato à direita.
+  \item[b)] $T_{p-1}$ é exato à esquerda.
+  \oldpage[III]{181}
+  \item[c)] Para todo $A$-módulo à esquerda $M$, o homomorfismo funtorial
+    canônico \textup{(\EGALink{III.7.2.2.1}{7.2.2.1})}
+    \[
+      T_p(A_s)\otimes_A M\longrightarrow T_p(M)
+      \tag{7.3.1.1}\label{III.7.3.1.1.fr}
+    \]
+    é um isomorfismo.
+  \item[d)] Para todo $A$-módulo à esquerda $M$, o homomorfismo \textup{(\EGALink{III.7.3.1.1}{7.3.1.1})} é
+    um epimorfismo.
+  \item[e)] $T_p$ é isomorfo a um funtor
+    $M\leadsto N\otimes_A M$, onde $N$ é um $A$-módulo à direita.
+\end{enumerate}
+
+Se, além disso, as condições de \textup{(\EGALink{III.7.2.7}{7.2.7})} sobre $A$ e $\mathfrak m$ estão satisfeitas,
+as condições precedentes são também equivalentes a
+\begin{enumerate}
+  \item[f)] O homomorfismo canônico
+    $T_p(\varepsilon):T_p(A_s)\longrightarrow T_p(k)$
+    é um epimorfismo.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Como, por definição de um funtor homológico, $T_i$ é semiexato para todos
+os $i$ tais que $T_i$ esteja definido, e, para toda sequência exata
+$0\longrightarrow M'\xrightarrow{u}M\xrightarrow{v}M''\longrightarrow0$,
+tem-se
+$\operatorname{Ker}(T_{i-1}(u))=\operatorname{Coker}(T_i(v))$,
+é claro que $a)$ e $b)$ são equivalentes, e as outras afirmações
+resultam trivialmente de (\EGALink{III.7.2.5}{7.2.5}) e (\EGALink{III.7.2.7}{7.2.7}).
+\end{proof}
+
+\begin{corollary}[7.3.2]\EGAAddedLabel{editorial.III.7.3.2}
+Seja $A$ um anel comutativo. Com as notações de \textup{(\EGALink{III.7.3.1}{7.3.1})}, suponhamos $T_p$
+exato à direita. Se $f\in A$ não pertence ao anulador de nenhum elemento
+$\ne0$ de um $A$-módulo $M$, então $f$ não pertence ao anulador de nenhum
+elemento $\ne0$ de $T_{p-1}(M)$. Em particular, se $A$ é íntegro, o
+$A$-módulo $T_{p-1}(A)$ é sem torção.
+\end{corollary}
+
+\begin{proof}
+Com efeito, se $h_f$ denota a homotetia $x\to fx$ de $M$, a hipótese
+significa que $h_f$ é injetivo; portanto, o mesmo vale para $T_{p-1}(h_f)$ pela
+condição $b)$ de (\EGALink{III.7.3.1}{7.3.1}).
+\end{proof}
+
+\begin{proposition}[7.3.3]\EGAAddedLabel{editorial.III.7.3.3}
+Sejam $A$ um anel, $T_\bullet$ um funtor homológico covariante de
+$\boldsymbol{Ab}_A$ em $\boldsymbol{Ab}$, que comuta com as somas diretas. Seja $p$ um
+inteiro tal que $T_{p-1}$, $T_p$ e $T_{p+1}$ estejam definidos. As
+seguintes condições são equivalentes:
+\begin{enumerate}
+  \item[a)] $T_p$ é exato.
+  \item[b)] $T_{p+1}$ e $T_p$ são exatos à direita.
+  \item[c)] $T_p$ e $T_{p-1}$ são exatos à esquerda.
+  \item[d)] $T_{p+1}$ é exato à direita e $T_{p-1}$ é exato à esquerda.
+  \item[e)] Para todo $A$-módulo $M$, os homomorfismos canônicos
+    \[
+      T_i(A_s)\otimes_A M\longrightarrow T_i(M)
+      \tag{7.3.3.1}\label{III.7.3.3.1.fr}
+    \]
+    são isomorfismos para $i=p$ e $i=p+1$.
+  \item[$e'$)] Para todo $A$-módulo $M$, os homomorfismos canônicos
+    \textup{(\EGALink{III.7.3.3.1}{7.3.3.1})} são epimorfismos para $i=p$ e $i=p+1$.
+  \item[f)] Para todo $A$-módulo $M$, o homomorfismo \textup{(\EGALink{III.7.3.3.1}{7.3.3.1})} é um
+    isomorfismo para $i=p$ e $T_p(A_s)$ é um $A$-módulo à direita plano.
+  \item[$f'$)] Para todo $A$-módulo $M$, o homomorfismo \textup{(\EGALink{III.7.3.3.1}{7.3.3.1})} é um
+    epimorfismo para $i=p$ e $T_p(A_s)$ é um $A$-módulo à direita plano.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A equivalência das condições $a)$, $b)$, $c)$, $d)$ resulta da equivalência
+das condições $a)$ e $b)$ de (\EGALink{III.7.3.1}{7.3.1}). A equivalência de $b)$, $e)$ e $e')$
+resulta da equivalência de $a)$, $c)$ e $d)$ em (\EGALink{III.7.3.1}{7.3.1}). Finalmente, dizer que
+$T_p(A_s)$ é plano significa que o funtor
+$M\leadsto T_p(A_s)\otimes_A M$
+é exato à esquerda; a equivalência de $a)$, $f)$ e $f')$ resulta ainda da
+equivalência de $a)$, $c)$, $d)$ em (\EGALink{III.7.3.1}{7.3.1}).
+\end{proof}
+
+\oldpage[III]{182}
+
+\begin{corollary}[7.3.4]\EGAAddedLabel{editorial.III.7.3.4}
+Suponhamos $A$ comutativo, $T_p$ exato, e suponhamos, além disso, que $T_p(A)$ seja
+um $A$-módulo de apresentação finita. Então a função
+$x\leadsto\operatorname{rang}_{\mathbf{k}(x)}(T_p(\boldsymbol{k}(x)))$
+é localmente constante em $X=\operatorname{Spec}(A)$, portanto constante se
+$\operatorname{Spec}(A)$ é conexo.
+\end{corollary}
+
+\begin{proof}
+Com efeito, como $T_p(A)$ é um $A$-módulo plano em virtude de (\EGALink{III.7.3.3}{7.3.3}, $f)$), ele
+é projetivo de tipo finito, e $\bigl(T_p(A)\bigr)^{\sim}$ é, portanto, um
+$\mathscr O_X$-Módulo localmente livre (Bourbaki, \emph{Alg. comm.}, cap. II,
+\S 5, n\textsuperscript{o} 2, teorema 1); tem-se, além disso,
+$T_p(\boldsymbol{k}(x))=T_p(A)\otimes_A\boldsymbol{k}(x)$
+(\EGALink{III.7.3.3}{7.3.3}, $e)$), e sabe-se que o posto no ponto $x$ do $A$-módulo $T_p(A)$ é
+localmente constante \emph{(loc. cit.)}, donde o corolário.
+\end{proof}
+
+\begin{proposition}[7.3.5]\EGAAddedLabel{editorial.III.7.3.5}
+Suponhamos que $A$ seja um anel artiniano à esquerda cujo quociente por seu
+radical $\mathfrak m$ é um corpo $k$. Então as condições de \textup{(\EGALink{III.7.3.3}{7.3.3})} são
+ainda equivalentes a cada uma das seguintes:
+\begin{enumerate}
+  \item[g)] O homomorfismo canônico
+    $T_i(\varepsilon):T_i(A_s)\longrightarrow T_i(k)$
+    é um epimorfismo para $i=p$ e $i=p+1$.
+  \item[h)] $T_p(\varepsilon)$ é um epimorfismo e $T_p(A_s)$ é um
+    $A$-módulo à direita plano \textup{(ou, o que dá no mesmo (Bourbaki,
+    \emph{Alg. comm.}, cap. II, \S 3, n\textsuperscript{o} 2, cor. 2 da
+    prop. 5), um $A$-módulo} livre).
+\end{enumerate}
+Suponhamos, além disso, que $A$ seja comutativo e o $A$-módulo $T_p(k)$ de
+comprimento finito $d$. Então as condições precedentes equivalem também a
+cada uma das seguintes:
+\begin{enumerate}
+  \item[i)] Para todo $A$-módulo $M$ de comprimento finito, tem-se
+    \[
+      \operatorname{long}(T_p(M))=d\mathbin{.}\operatorname{long}(M).
+      \tag{7.3.5.1}\label{III.7.3.5.1.fr}
+    \]
+  \item[j)] Tem-se
+    \[
+      \operatorname{long}(T_p(A))=d\mathbin{.}\operatorname{long}(A).
+      \tag{7.3.5.2}\label{III.7.3.5.2.fr}
+    \]
+\end{enumerate}
+\end{proposition}
+
+A equivalência de $g)$ e $h)$ com as condições de (\EGALink{III.7.3.3}{7.3.3}) decorre imediatamente
+de (\EGALink{III.7.2.7}{7.2.7}). Para demonstrar as outras afirmações, utilizaremos o seguinte
+lema:
+
+\begin{lemma}[7.3.5.3]\EGAAddedLabel{editorial.III.7.3.5.3}
+Sejam $\boldsymbol{K}$, $\boldsymbol{K}'$ duas categorias abelianas,
+$F:\boldsymbol{K}\to\boldsymbol{K}'$ um funtor
+covariante aditivo; supõe-se que $F$ seja semiexato, e que, para todo objeto
+simples $S$ de $\boldsymbol{K}$, $F(S)$ seja um objeto de comprimento finito em
+$\boldsymbol{K}'$. Então, para todo objeto $E$ de comprimento finito em $\boldsymbol{K}$,
+$F(E)$ é de comprimento finito em $\boldsymbol{K}'$. Para toda sequência exata
+$0\longrightarrow E'\xrightarrow{u}E\xrightarrow{v}E''\longrightarrow0$
+de objetos de comprimento finito em $\boldsymbol{K}$, tem-se
+\[
+  \operatorname{long}F(E)
+  \leq
+  \operatorname{long}F(E')+\operatorname{long}F(E'')
+  \tag{7.3.5.4}\label{III.7.3.5.4.fr}
+\]
+e, para que os dois membros de \textup{(\EGALink{III.7.3.5.4}{7.3.5.4})} sejam iguais, é necessário e suficiente
+que a sequência
+\[
+  0\longrightarrow F(E')\longrightarrow F(E)\longrightarrow F(E'')
+  \longrightarrow0
+\]
+seja exata.
+\end{lemma}
+
+\begin{proof}
+Com efeito, a sequência
+$F(E')\xrightarrow{F(u)}F(E)\xrightarrow{F(v)}F(E'')$
+é exata por hipótese; se se supõem $F(E')$ e $F(E'')$ de comprimento
+finito, o mesmo vale para $\operatorname{Im}(F(u))$ e para
+$\operatorname{Im}(F(v))$, e, como
+$\operatorname{Ker}(F(v))=\operatorname{Im}(F(u))$, $F(E)$ é de comprimento
+finito, e tem-se
+\[
+  \operatorname{long}F(E)
+  =
+  \operatorname{long}\operatorname{Im}(F(u))
+  +
+  \operatorname{long}\operatorname{Im}(F(v))
+  \leq
+  \operatorname{long}F(E')+\operatorname{long}F(E'').
+  \tag{7.3.5.5}\label{III.7.3.5.5.fr}
+\]
+
+\oldpage[III]{183}
+Por indução no comprimento de $E$, isso já prova a primeira afirmação;
+além disso, os dois membros de (\EGALink{III.7.3.5.5}{7.3.5.5}) só podem ser iguais se
+$\operatorname{long}\operatorname{Im}(F(u))=\operatorname{long}F(E')$
+(o que equivale a
+$\operatorname{long}\operatorname{Ker}(F(u))=0$, ou
+$\operatorname{Ker}(F(u))=0$) e
+$\operatorname{long}\operatorname{Im}(F(v))=\operatorname{long}F(E'')$
+(o que equivale a
+$\operatorname{long}\operatorname{Coker}(F(v))=0$, ou
+$\operatorname{Coker}(F(v))=0$).
+\end{proof}
+
+Notemos agora que, se $M$ é um $A$-módulo de comprimento finito ($A$ sendo
+comutativo), os quocientes de uma sequência de Jordan-Hölder de $M$ são
+necessariamente isomorfos ao $A$-módulo $k$; deduz-se, portanto, de (\EGALink{III.7.3.5.4}{7.3.5.4}), por
+indução no comprimento de $M$,
+\[
+  \operatorname{long}T_p(M)\leq d\mathbin{.}\operatorname{long}(M).
+  \tag{7.3.5.6}\label{III.7.3.5.6.fr}
+\]
+
+Além disso, resulta de (\EGALink{III.7.3.5.3}{7.3.5.3}) que, se $T_p$ é exato, tem-se a igualdade
+(\EGALink{III.7.3.5.1}{7.3.5.1}); portanto, a condição $a)$ de (\EGALink{III.7.3.3}{7.3.3}) implica $i)$; é claro que
+$i)$ implica $j)$, e resta provar o
+
+\begin{lemma}[7.3.5.7]\EGAAddedLabel{editorial.III.7.3.5.7}
+A relação
+$\operatorname{long}T_p(A)=d\mathbin{.}\operatorname{long}A$
+implica que $T_p(\varepsilon)$ é um epimorfismo e que $T_p(A)$ é um
+$A$-módulo plano.
+\end{lemma}
+
+\begin{proof}
+Com efeito, partindo da sequência exata
+$0\longrightarrow\mathfrak m\longrightarrow A\longrightarrow k\longrightarrow0$,
+resulta de (\EGALink{III.7.3.5.4}{7.3.5.4}) e (\EGALink{III.7.3.5.6}{7.3.5.6}) que se tem
+\[
+  \operatorname{long}T_p(A)
+  \leq
+  \operatorname{long}T_p(\mathfrak m)+\operatorname{long}T_p(k)
+  \leq
+  d\bigl(\operatorname{long}\mathfrak m+\operatorname{long}k\bigr)
+  =d\mathbin{.}\operatorname{long}A
+\]
+e que a igualdade só pode ocorrer (\EGALink{III.7.3.5.3}{7.3.5.3}) se a sequência
+\[
+  0\longrightarrow T_p(\mathfrak m)\longrightarrow T_p(A)
+  \longrightarrow T_p(k)\longrightarrow0
+  \tag{7.3.5.8}\label{III.7.3.5.8.fr}
+\]
+é exata. Em virtude de (\EGALink{III.7.2.7}{7.2.7}) e (\EGALink{III.7.2.5}{7.2.5}), $T_p$ é isomorfo a um funtor
+$M\leadsto N\otimes_A M$, e a exatidão da sequência (\EGALink{III.7.3.5.8}{7.3.5.8}) mostra, em virtude
+da sequência exata dos $\operatorname{Tor}$, que se tem
+$\operatorname{Tor}_1^A(N,k)=0$. Conclui-se daí que $N=T_p(A)$ é um
+$A$-módulo plano (\textbf{0}, \EGALink{0.10.1.3}{10.1.3}).
+\end{proof}
+
+\begin{lemma}[7.3.6]\EGAAddedLabel{editorial.III.7.3.6}
+Sejam $A$ um anel, $T_\bullet$ um funtor homológico covariante de
+$\boldsymbol{Ab}_A$ em $\boldsymbol{Ab}$, que comuta com as somas diretas. Suponhamos
+$T_p$ e $T_{p+1}$ definidos, e $T_p$ exato à esquerda. Para que $T_{p+1}$ seja
+exato, é necessário e suficiente que $T_{p+1}(A_s)$ seja um $A$-módulo à direita
+plano.
+\end{lemma}
+
+\begin{proof}
+Com efeito, sabe-se, por (\EGALink{III.7.3.1}{7.3.1}), que o homomorfismo canônico
+\[
+  T_{p+1}(A_s)\otimes_A M\longrightarrow T_{p+1}(M)
+\]
+é um isomorfismo de funtores; basta aplicar a definição de um
+$A$-módulo plano.
+\end{proof}
+
+\begin{proposition}[7.3.7]\EGAAddedLabel{editorial.III.7.3.7}
+Sejam $A$ um anel, $T_\bullet$ um funtor homológico covariante de
+$\boldsymbol{Ab}_A$ em $\boldsymbol{Ab}$, que comuta com as somas diretas. Supõe-se
+que existe $i_0$ tal que $T_i$ seja exato para $i\leq i_0$. Então, para todo
+inteiro $p>i_0$, as seguintes condições são equivalentes:
+\begin{enumerate}
+  \item[a)] $T_q$ é exato para $q\leq p$;
+  \item[b)] $T_q(A_s)$ é um $A$-módulo à direita plano para $q\leq p$.
+  \item[c)] Para todo $A$-módulo $M$, o homomorfismo canônico
+    $T_q(A_s)\otimes_A M\longrightarrow T_q(M)$
+    é sobrejetivo para $q\leq p+1$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A equivalência de $a)$ e $b)$ resulta de (\EGALink{III.7.3.6}{7.3.6}), por indução em $q$,
+pois $T_{i_0}$ é exato por hipótese; a equivalência de $a)$ e $c)$
+resulta da equivalência das condições $a)$ e $e')$ em (\EGALink{III.7.3.3}{7.3.3}).
+\end{proof}
+
+\oldpage[III]{184}
+
+\begin{env}[7.3.8]\EGAAddedLabel{editorial.III.7.3.8}
+Se $A$ é um anel comutativo, $B$ uma $A$-álgebra (não necessariamente
+comutativa), $T_\bullet$ um funtor homológico covariante de
+$\boldsymbol{Ab}_A$ em $\boldsymbol{Ab}$, resulta das definições (\EGALink{III.7.1.3}{7.1.3}) que o
+funtor de $\boldsymbol{Ab}_B$ em $\boldsymbol{Ab}$ obtido por extensão dos
+escalares de $A$ a $B$, e que denotaremos por
+$T_\bullet^{(B)}=(T_i^{(B)})$,
+é ainda um funtor \emph{homológico}.
+\end{env}
+
+\begin{corollary}[7.3.9]\EGAAddedLabel{editorial.III.7.3.9}
+Suponhamos que $T_\bullet$ satisfaça as condições gerais de \textup{(\EGALink{III.7.3.7}{7.3.7})} e
+comute com os limites indutivos, e, além disso, que $A$ seja um anel íntegro e
+todos os $T_n(A)$ sejam $A$-módulos de apresentação finita. Então, para todo
+inteiro $N$, existe um $f\in A\setmin\{0\}$ tal que o funtor
+$T_p^{(A_f)}:\boldsymbol{Ab}_{A_f}\longrightarrow\boldsymbol{Ab}$
+seja exato para $p\leq N$.
+\end{corollary}
+
+\begin{proof}
+Por hipótese, $T_i$ é exato para $i\leq i_0$, portanto $T_i(A)$ é plano para
+esses valores de $i$. Em virtude de (\EGALink{III.7.3.7}{7.3.7}, $b)$), basta tomar $f$ tal que
+$T_p^{(A_f)}(A_f)=T_p(A_f)$
+seja um $A_f$-módulo \emph{livre} para $i_0<p\leq N$. Ora, tem-se
+$T_p(A_f)=(T_p(A))_f$, pois $T_p$ comuta com os limites indutivos (\EGALink{III.7.1.4}{7.1.4}). Se
+$x$ é o ponto genérico de $\operatorname{Spec}(A)$, $(T_p(A))_x$ é um
+espaço vetorial de dimensão finita sobre o corpo de frações de $A$. Como
+cada $T_p(A)$ é de apresentação finita, existe de fato um $f$ com a
+propriedade desejada (Bourbaki, \emph{Alg. comm.}, cap. II, \S 5,
+n\textsuperscript{o} 1, cor. da prop. 2).
+
+Note-se que, se há apenas um número \emph{finito} de índices $i$ tais que $T_i\ne0$,
+existe $f\in A\setmin\{0\}$ tal que \emph{todos} os $T_p^{(A_f)}$ sejam exatos.
+\end{proof}
+
+\begin{corollary}[7.3.10]\EGAAddedLabel{editorial.III.7.3.10}
+Suponhamos que $T_\bullet$ satisfaça as condições gerais de \textup{(\EGALink{III.7.3.7}{7.3.7})} e
+comute com os limites indutivos, que $A$ seja comutativo e noetheriano e os
+$T_n(A)$ sejam $A$-módulos de tipo finito. Então, para todo inteiro $N$, existe
+um aberto denso $U$ de $\operatorname{Spec}(A)$ tal que, para todo $p\leq N$,
+a função
+$x\leadsto\operatorname{rang}_{\mathbf{k}(x)}(T_p(\boldsymbol{k}(x)))$
+seja constante em $U$.
+\end{corollary}
+
+\begin{proof}
+Seja $\mathfrak p$ um ideal primo minimal de $A$; por hipótese, o anel
+$B=A/\mathfrak p$ é íntegro e $\operatorname{Spec}(B)$ identifica-se a uma
+componente irredutível do espaço topológico $\operatorname{Spec}(A)$. Vamos
+mostrar por indução em $p\leq N$ que existe
+$f_p\in B\setmin\{0\}$ tal que, se se põe $B'=B_{f_p}$, $T_i^{(B')}$ seja \emph{exato} e
+os $T_i(B')$ sejam $B'$-módulos \emph{de tipo finito} para $i\leq p$. A proposição é
+verdadeira para $p\leq i_0$ em virtude da hipótese, tomando $f_p=1$ (portanto
+$B'=B=A/\mathfrak p$), pois $T_p$ sendo então exato, $T_p(B)$ é isomorfo a
+$T_p(A)/T_p(\mathfrak p)$, portanto é um $A$-módulo (e \emph{a fortiori} um
+$B$-módulo) de tipo finito. Raciocinemos por indução em $p$; $f_p$ é a imagem
+canônica em $B$ de um elemento $g_p\in A$, e, se se põe $A'=A_{g_p}$, tem-se
+$B'=A'/\mathfrak p'$, onde $\mathfrak p'$ é um ideal primo minimal de $A'$,
+igual a $\mathfrak p_{g_p}$. Como se tem
+$T_i(A_{g_p})=(T_i(A))_{g_p}$,
+os $T_i(A')$ são $A'$-módulos de tipo finito, portanto o funtor
+$T_\bullet^{(A')}$ satisfaz as mesmas hipóteses que $T_\bullet$, mas
+substituindo $i_0$ por $p$. Pode-se, portanto, limitar-se ao caso em que $A'=A$, e em que $T_p$
+é exato; a sequência exata
+$0\longrightarrow\mathfrak p\longrightarrow A\longrightarrow A/\mathfrak p\longrightarrow0$
+dá então a sequência exata
+$T_{p+1}(A)\longrightarrow T_{p+1}(A/\mathfrak p)\xrightarrow{\partial}T_p(\mathfrak p)\longrightarrow T_p(A)$,
+e, como $T_p$ é exato, a última seta da direita é injetiva, portanto
+$T_{p+1}(A/\mathfrak p)$ é um quociente de $T_{p+1}(A)$ e é, por conseguinte, de
+tipo finito. Notemos agora que o raciocínio de (\EGALink{III.7.3.9}{7.3.9}) só utilizou o fato
+de que os $T_p(A)$ são de tipo finito para $p\leq N$; pode-se, portanto, aplicá-lo
+ao anel íntegro $B$, ao funtor $T_\bullet^{(B)}$ e a $N=p+1$, o que
+conclui o raciocínio por indução. Assim sendo, há um
+$f_N\in B\setmin\{0\}$ tal que $\operatorname{Spec}(B_{f_N})$ seja um aberto $V$
+denso em toda parte em $\operatorname{Spec}(B)$ que não encontre nenhuma outra
+componente irredutível de $\operatorname{Spec}(A)$. Se a proposição está
+\oldpage[III]{185}
+demonstrada para $B_{f_N}$, teremos um aberto $W$ denso em toda parte em $V$ no
+qual as funções do enunciado serão constantes, pois
+$A_x=(B_{f_N})_x$ para todo $x\in W$. Fazendo o mesmo raciocínio para
+toda componente irredutível de $\operatorname{Spec}(A)$, o corolário estará
+demonstrado. Pode-se, portanto, limitar-se ao caso em que $A$ é \emph{íntegro}; o raciocínio de
+(\EGALink{III.7.3.9}{7.3.9}) prova então a existência de um $f\in A\setmin\{0\}$ tal que os $T_p(A_f)$
+sejam $A_f$-módulos \emph{livres} de tipo finito para $p\leq N$, o que implica
+a conclusão de (\EGALink{III.7.3.10}{7.3.10}) em virtude de (\EGALink{III.7.3.4}{7.3.4}).
+\end{proof}
+
+\begin{proposition}[7.3.11]\EGAAddedLabel{editorial.III.7.3.11}
+Sejam $A$ um anel comutativo local, $k$ seu corpo residual, $T_\bullet$ um
+funtor homológico covariante de $\boldsymbol{Ab}_A$ em $\boldsymbol{Ab}$,
+que comuta com as somas diretas. Supõe-se que existe $i_0$ tal que $T_i$ seja
+exato para $i\leq i_0$, e que todos os $T_n(A)$ sejam $A$-módulos de
+apresentação finita. Então as condições equivalentes $a)$, $b)$, $c)$ de
+\textup{(\EGALink{III.7.3.7}{7.3.7})} implicam as duas seguintes, e são equivalentes a elas quando
+o anel é, além disso, reduzido:
+\begin{enumerate}
+  \item[d)] Para todo $x\in\operatorname{Spec}(A)$, tem-se
+    $\operatorname{rang}_{\mathbf{k}(x)}T_q(\boldsymbol{k}(x))=\operatorname{rang}_kT_q(k)$
+    para $q\leq p$.
+  \item[$d'$)] Para todo ponto genérico $x_j$ de uma componente irredutível
+    de $\operatorname{Spec}(A)$, tem-se
+    \[
+      \operatorname{rang}_{\mathbf{k}(x_j)}T_q(\boldsymbol{k}(x_j))
+      =
+      \operatorname{rang}_kT_q(k)
+      \quad\text{para }q\leq p.
+    \]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Como $T_q(A)$ é um $A$-módulo de apresentação finita, a condição $b)$ de
+(\EGALink{III.7.3.7}{7.3.7}) equivale a dizer que $T_q(A)$ é um $A$-módulo \emph{livre} para $q\leq p$
+(Bourbaki, \emph{Alg. comm.}, cap. II, \S 3, n\textsuperscript{o} 2, cor. 2
+da prop. 5); a condição $c)$ implica que
+$T_q(\boldsymbol{k}(x))=T_q(A)\otimes_A\boldsymbol{k}(x)$ para $q\leq p$,
+portanto as condições equivalentes de (\EGALink{III.7.3.7}{7.3.7}) implicam $d)$, e é trivial
+que $d)$ implica $d')$. Resta provar que $d')$ implica $a)$ quando $A$
+é \emph{reduzido}. Raciocinemos por indução em $q\leq p$, pois $T_q$ é exato
+para $q\leq i_0$. Suponhamos, portanto, $T_k$ exato para $k\leq q<p$ e mostremos que
+$T_{q+1}(A)$ é um $A$-módulo \emph{livre}. Em virtude da hipótese de indução,
+$T_{q+1}(A)\otimes_A M$ é isomorfo a $T_{q+1}(M)$ para todo $A$-módulo $M$,
+pela condição $c)$ de (\EGALink{III.7.3.7}{7.3.7}) e (\EGALink{III.7.3.3}{7.3.3}); aplicando essa propriedade a
+$M=\boldsymbol{k}(x_j)$ e $M=k$, obtém-se, em virtude da hipótese $d')$, que
+\[
+  \operatorname{rang}_{\mathbf{k}(x_j)}
+  \bigl(T_{q+1}(A)\otimes_A\boldsymbol{k}(x_j)\bigr)
+  =
+  \operatorname{rang}_kT_{q+1}(k)
+\]
+para todo $i$; mas isso implica que $T_{q+1}(A)$ é livre (Bourbaki,
+\emph{Alg. comm.}, cap. II, \S 3, n\textsuperscript{o} 2, prop. 7), o que
+conclui a demonstração.
+\end{proof}
+
+Os resultados precedentes serão consideravelmente melhorados para os funtores
+homológicos de tipo particular que vamos estudar em (\EGALink{III.7.4}{7.4}); obter-se-ão,
+com efeito, critérios de exatidão que fazem intervir apenas \emph{um único}
+dos $T_p$.
+
+
+\subsection{\texorpdfstring{Critérios de exatidão para os funtores
+$H_\bullet(P_\bullet\otimes_A M)$.}{Critérios de exatidão para os funtores H(PA M).}}
+\label{subsection:III.7.4.fr}
+
+\begin{env}[7.4.1]\EGAAddedLabel{editorial.III.7.4.1}
+Sejam $A$ um anel (não necessariamente comutativo), $P_\bullet$ um complexo
+de $A$-módulos à direita \emph{planos}. Como o funtor
+$M\leadsto P_k\otimes_A M$ é então exato em $\boldsymbol{Ab}_A$ para todo $k$,
+o $\partial$-funtor
+\[
+  T_\bullet(M)=H_\bullet(P_\bullet\otimes_A M)
+  \tag{7.4.1.1}\label{III.7.4.1.1.fr}
+\]
+\oldpage[III]{186}
+é um \emph{funtor homológico} de $\boldsymbol{Ab}_A$ em $\boldsymbol{Ab}$,
+evidentemente $A$-linear quando $A$ é comutativo (\EGALink{III.7.1.2}{7.1.2}), e que comuta com os
+limites indutivos.
+
+Se $A$ é comutativo, então, para toda $A$-álgebra $B$, o funtor
+homológico $T_\bullet^{(B)}$ (\EGALink{III.7.3.8}{7.3.8}) é dado, por definição, por
+\[
+  T_\bullet^{(B)}(N)
+  =
+  H_\bullet(P_\bullet\otimes_A N_{[\rho]})
+  \tag{7.4.1.2}\label{III.7.4.1.2.fr}
+\]
+onde $\rho:A\to B$ é o homomorfismo que define a estrutura de álgebra de
+$B$; como se pode também escrever
+$P_\bullet\otimes_A N_{[\rho]}=P_\bullet\otimes_A(B\otimes_B N)_{[\rho]}=(P_\bullet\otimes_A B)\otimes_B N$,
+vê-se que se tem
+\[
+  T_\bullet^{(B)}(N)=H_\bullet(P'_\bullet\otimes_B N)
+  \tag{7.4.1.3}\label{III.7.4.1.3.fr}
+\]
+para todo $B$-módulo $N$, $P'_\bullet$ sendo o complexo
+$P_\bullet\otimes_A B$ de $B$-módulos \emph{planos} (\textbf{0}\textsubscript{I}, \EGALink{0.6.2.1}{6.2.1}).
+\end{env}
+
+\begin{proposition}[7.4.2]\EGAAddedLabel{editorial.III.7.4.2}
+Sob as condições gerais de \textup{(\EGALink{III.7.4.1}{7.4.1})}, e para um inteiro $p\in\mathbf Z$
+dado, as seguintes propriedades são equivalentes:
+\begin{enumerate}
+  \item[a)] $T_p$ é exato à esquerda \textup{(ou, o que dá no mesmo,} $T_{p+1}$
+    é exato à direita).
+  \item[b)] $Z'_p(P_\bullet)=\operatorname{Coker}(P_{p+1}\longrightarrow P_p)$
+    é um $A$-módulo à direita plano.
+  \item[c)] Existe um complexo $P'_\bullet$ de $A$-módulos à direita planos
+    tal que a diferencial
+    \[
+      d_{p+1}:P'_{p+1}\longrightarrow P'_p
+    \]
+    seja nula, e um isomorfismo de funtores homológicos de
+    $H_\bullet(P_\bullet\otimes_A M)$ sobre
+    $H_\bullet(P'_\bullet\otimes_A M)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Por definição, tem-se uma sequência exata funtorial em $M$
+\[
+  0\longrightarrow T_p(M)
+  \longrightarrow Z'_p(P_\bullet\otimes M)
+  \longrightarrow P_{p-1}\otimes M
+\]
+onde
+$Z'_p(P_\bullet\otimes M)=\operatorname{Coker}(P_{p+1}\otimes M\longrightarrow P_p\otimes M)=Z'_p(P_\bullet)\otimes M$
+em virtude da exatidão à direita do produto tensorial. Para todo homomorfismo
+$f:M\to N$, tem-se, portanto, um diagrama comutativo
+\[
+\xymatrix@C=30pt@R=38pt{
+  0\ar[r]
+  &T_p(M)\ar[r]\ar[d]_u
+  &Z'_p(P_\bullet)\otimes M\ar[r]\ar[d]_v
+  &P_{p-1}\otimes M\ar[d]_w
+  \\
+  0\ar[r]
+  &T_p(N)\ar[r]
+  &Z'_p(P_\bullet)\otimes N\ar[r]
+  &P_{p-1}\otimes N
+}
+\tag{7.4.2.1}\label{III.7.4.2.1.fr}
+\]
+cujas linhas são exatas. Se $f$ é um monomorfismo, o mesmo vale
+para $w$, pois $P_{p-1}$ é plano; se $T_p$ é exato à esquerda, $u$ é ele
+também um monomorfismo; conclui-se daí que $v$ é um monomorfismo, o que
+implica que $Z'_p(P_\bullet)$ é plano. Reciprocamente, se assim é, $v$
+é um monomorfismo para todo monomorfismo $f:M\to N$, portanto o diagrama
+(\EGALink{III.7.4.2.1}{7.4.2.1}) mostra que $u$ é um monomorfismo e, por conseguinte, $T_p$ (que já é
+semiexato) é exato à esquerda. Assim, $a)$ e $b)$ são equivalentes. É
+imediato que $c)$ implica $a)$, pois, se
+$d_{p+1}:P_{p+1}\to P_p$ é nula, e
+$0\to M'\to M\to M''\to0$ é uma sequência exata de $A$-módulos, o operador
+bordo na sequência exata
+\[
+  H_{p+1}(P_\bullet\otimes M'')
+  \xrightarrow{\partial}H_p(P_\bullet\otimes M')
+  \longrightarrow H_p(P_\bullet\otimes M)
+\]
+\oldpage[III]{187}
+é nulo por definição (M, IV, 1), portanto $T_p$ é exato à esquerda. Mostremos,
+reciprocamente, que $b)$ implica $c)$. Se
+$Z_{p+1}(P_\bullet)=\operatorname{Ker}(P_{p+1}\longrightarrow P_p)$,
+tem-se uma sequência exata
+\[
+  0\longrightarrow Z_{p+1}(P_\bullet)\longrightarrow P_{p+1}
+  \longrightarrow Z'_p(P_\bullet)\longrightarrow0
+\]
+na qual $P_{p+1}$ e $Z'_p(P_\bullet)$ são planos, portanto
+$Z_{p+1}(P_\bullet)$ é plano ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.1.2}{6.1.2}). Toma-se
+\[
+  P'_i=P_i\quad\text{para }i\ne p\text{ e }i\ne p+1,
+  \qquad
+  P'_p=Z'_p(P_\bullet)
+  \qquad\text{e}\qquad
+  P'_{p+1}=Z_{p+1}(P_\bullet);
+\]
+como diferencial $d'_i:P'_i\to P'_{i-1}$, toma-se a do complexo
+$P_\bullet$ para $i\ne p$ e $i\ne p+1$, $0$ para $i=p+1$ e, para $i=p$,
+o homomorfismo $Z'_p(P_\bullet)\to P_{p-1}$ deduzido de $d_p$ por passagem ao
+quociente. Como os $P_i$ são planos, tem-se
+\[
+  Z'_i(P_\bullet\otimes M)=Z'_i(P_\bullet)\otimes M,
+  \qquad
+  Z_i(P_\bullet\otimes M)=Z_i(P_\bullet)\otimes M
+  \quad\text{e}\quad
+  B_i(P_\bullet\otimes M)=B_i(P_\bullet)\otimes M
+\]
+(pondo $B_i(P_\bullet)=\operatorname{Im}(P_{i+1}\to P_i)$); concluem-se daí,
+imediatamente, para todo $M$, isomorfismos funtoriais
+$H_i(P_\bullet\otimes M)\xrightarrow{\sim}H_i(P'_\bullet\otimes M)$
+para todo $i$, e a verificação do fato de que se trata de um isomorfismo de
+$\partial$-funtores decorre sem dificuldade da definição de $\partial$
+(M, IV, 1).
+\end{proof}
+
+Observe-se que as condições de (\EGALink{III.7.4.2}{7.4.2}) implicam também que
+$B_p(P_\bullet)$ é \emph{plano}, pois se tem uma sequência exata
+$0\longrightarrow B_p(P_\bullet)\longrightarrow P_p
+\longrightarrow Z'_p(P_\bullet)\longrightarrow0$,
+na qual $P_p$ e $Z'_p(P_\bullet)$ são planos ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.1.2}{6.1.2}).
+
+\begin{corollary}[7.4.3]\EGAAddedLabel{editorial.III.7.4.3}
+Suponhamos que $A$ seja um anel noetheriano regular de dimensão $1$
+\textup{(em outras palavras, um \emph{produto de anéis de Dedekind}
+($\mathbf{0}_{\mathrm{IV}}$, \EGALink{0.17.1.3}{17.1.3} e \EGALink{0.17.3.7}{17.3.7}), por exemplo, um anel \emph{principal})}. Então,
+para que $T_p$ seja exato à esquerda, é necessário e suficiente que $T_p(A)$ seja um
+$A$-módulo plano. Para que $T_p$ seja exato, é necessário e suficiente que $T_p(A)$
+e $T_{p-1}(A)$ sejam $A$-módulos planos.
+\end{corollary}
+
+\begin{proof}
+Recordemos que, para um módulo $M$ sobre um anel de Dedekind, dá no mesmo
+dizer que $M$ é \emph{plano} ou que é \emph{sem torção} ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.3.3}{6.3.3} e
+\EGALink{0.6.3.4}{6.3.4}); sob as hipóteses de (\EGALink{III.7.4.3}{7.4.3}), todo submódulo de um $A$-módulo plano
+é, portanto, plano.
+
+A segunda afirmação de (\EGALink{III.7.4.3}{7.4.3}) resulta da primeira, pois dizer que $T_p$
+é exato significa que $T_p$ e $T_{p-1}$ são exatos à esquerda. Para demonstrar
+a primeira afirmação, notemos que se tem uma sequência exata
+\[
+  0\longrightarrow H_p(P_\bullet)\longrightarrow Z'_p(P_\bullet)
+  \longrightarrow B_{p-1}(P_\bullet)\longrightarrow0
+\]
+na qual $B_{p-1}(P_\bullet)$ é um $A$-módulo \emph{plano}, enquanto
+submódulo do $A$-módulo plano $P_{p-1}$. É, portanto, equivalente dizer que
+$H_p(P_\bullet)$ é plano ou que $Z'_p(P_\bullet)$ é plano
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.1.2}{6.1.2}).
+\end{proof}
+
+As aplicações mais importantes de (\EGALink{III.7.4.2}{7.4.2}) são as seguintes:
+
+\begin{proposition}[7.4.4]\EGAAddedLabel{editorial.III.7.4.4}
+Sejam $A$ um anel noetheriano, $P_\bullet$ um complexo de $A$-módulos planos:
+supõe-se, ou que os $P_i$ são de tipo finito, ou que os
+$H_i(P_\bullet)$ são $A$-módulos de tipo finito e que existe $i_0$ tal
+que $H_i(P_\bullet)=0$ para $i<i_0$. Seja $T$ o funtor homológico definido
+por \textup{(\EGALink{III.7.4.1.1}{7.4.1.1})}. Então o conjunto $U$ dos
+$y\in\operatorname{Spec}(A)$ tais que $(T_p)_y$ \textup{(\EGALink{III.7.1.4}{7.1.4})} seja exato à direita
+\textup{(resp. \emph{exato à esquerda, exato})} é aberto em $\operatorname{Spec}(A)$.
+\end{proposition}
+
+\begin{proof}
+Na segunda hipótese sobre $P_\bullet$, pode-se substituir $P_\bullet$ por
+um complexo $P'_\bullet$ de
+\oldpage[III]{188}
+$A$-módulos livres de tipo finito para o qual o funtor
+$H_\bullet(P'_\bullet\otimes_A M)$ é isomorfo (enquanto
+$\partial$-funtor) a $T_\bullet(M)$ (\textbf{0}, \EGALink{0.11.9.3}{11.9.3}). Pode-se, portanto, sempre
+reduzir-se à primeira hipótese, e, nesse caso, os $Z'_i(P_\bullet)$ são de
+tipo finito; além disso, pode-se limitar-se a demonstrar as afirmações relativas à
+exatidão à esquerda (cf. (\EGALink{III.7.4.2}{7.4.2}, $a)$)). Assim sendo, seja $x\in U$; como o
+funtor $M\leadsto M_x$ é exato, tem-se
+$(Z'_p(P_\bullet))_x=Z'_p((P_\bullet)_x)$,
+e (levando em conta (\EGALink{III.7.4.1.3}{7.4.1.3})) a hipótese implica, em virtude de
+(\EGALink{III.7.4.2}{7.4.2}, $b)$), que $(Z'_p(P_\bullet))_x$ é um $A_x$-módulo plano, portanto \emph{livre},
+pois é de tipo finito e $A_x$ é um anel local noetheriano
+(Bourbaki, \emph{Alg. comm.}, cap. II, \S 3, n\textsuperscript{o} 2, cor. 2
+da prop. 5). Conclui-se daí que há um $f\in A$ tal que
+$(Z'_p(P_\bullet))_f$ seja livre sobre $A_f$ (Bourbaki, \emph{Alg. comm.},
+cap. II, \S 5, n\textsuperscript{o} 1, cor. da prop. 2), e \emph{a
+fortiori} $(Z'_p(P_\bullet))_y$ é livre sobre $A_y$ para todo $y\in D(f)$, o
+que conclui a demonstração em virtude de (\EGALink{III.7.4.2}{7.4.2}, $b)$).
+\end{proof}
+
+\begin{corollary}[7.4.5]\EGAAddedLabel{editorial.III.7.4.5}
+Sob as hipóteses de \textup{(\EGALink{III.7.4.4}{7.4.4})}, suponhamos, além disso, que $A$ seja íntegro. Então
+o conjunto $U$ dos $x\in\operatorname{Spec}(A)$ tais que $(T_p)_x$ seja exato
+é aberto não vazio.
+\end{corollary}
+
+\begin{proof}
+Basta, com efeito, provar que $(T_p)_x$ é exato para o ponto \emph{genérico}
+$x$ de $\operatorname{Spec}(A)$, o que é imediato, pois $A_x$ é um
+corpo, portanto todo funtor aditivo sobre $\boldsymbol{Ab}_{A_x}$ é exato.
+\end{proof}
+
+\begin{proposition}[7.4.6]\EGAAddedLabel{editorial.III.7.4.6}
+Sob as hipóteses gerais de \textup{(\EGALink{III.7.4.4}{7.4.4})}, as condições $a)$, $b)$ e $c)$ \textup{de
+(\EGALink{III.7.4.2}{7.4.2})} são também equivalentes a:
+\begin{enumerate}
+  \item[d)] Existe um $A$-módulo $Q$ e um isomorfismo funtorial
+    \[
+      T_p(M)\xrightarrow{\sim}\operatorname{Hom}_A(Q,M).
+      \tag{7.4.6.1}\label{III.7.4.6.1.fr}
+    \]
+    Além disso, o $A$-módulo $Q$ é determinado, a menos de um único isomorfismo, por
+    essa propriedade, e é de tipo finito.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A unicidade de $Q$ é um caso particular da unicidade de um objeto representante
+de um funtor representável (\textbf{0}, \EGALink{0.8.1.5}{8.1.5}). É claro que o segundo membro de
+(\EGALink{III.7.4.6.1}{7.4.6.1}) é exato à esquerda. Reciprocamente, para demonstrar a existência de $Q$,
+quando $T_p$ é exato à esquerda, pode-se primeiro, como em (\EGALink{III.7.4.4}{7.4.4}),
+reduzir-se ao caso em que os $P_i$ são planos e de tipo finito, portanto (pois $A$ é
+noetheriano) \emph{projetivos} de tipo finito (Bourbaki, \emph{Alg. comm.}, cap. II,
+\S 5, n\textsuperscript{o} 2, cor. do teorema 1). O \emph{dual} $\check P_i$ de $P_i$
+é então também um $A$-módulo projetivo de tipo finito, $P_i$ é canonicamente
+isomorfo ao dual de $\check P_i$, e o homomorfismo canônico
+$P_i\otimes_A M\longrightarrow\operatorname{Hom}_A(\check P_i,M)$
+é bijetivo (Bourbaki, \emph{Alg.}, cap. II, 3\textsuperscript{a} ed.,
+\S 4, n\textsuperscript{o} 2, prop. 2). Sabe-se, por outro lado (\EGALink{III.7.4.2}{7.4.2}, $c)$),
+que se pode supor que $d_{p+1}:P_{p+1}\to P_p$ é nula, portanto que se tem uma
+sequência exata
+\[
+  0\longrightarrow T_p(M)\xrightarrow{u}P_p\otimes M
+  \xrightarrow{v}P_{p-1}\otimes M
+\]
+onde $v=d_p\otimes1$. Ponhamos então $Q'=\operatorname{Ker}(d_p)$, de modo que se
+tem a sequência exata
+$0\longrightarrow Q'\xrightarrow{w}P_p\xrightarrow{d_p}P_{p-1}$,
+donde, por transposição, a sequência exata
+$\check P_{p-1}\xrightarrow{{}^t d_p}\check P_p
+\xrightarrow{{}^t w}\check Q'\longrightarrow0$.
+Vamos ver que
+$Q=\check Q'=\operatorname{Coker}({}^t d_p)$
+responde à questão. Com efeito, tem-se a sequência exata
+\[
+  0\longrightarrow\operatorname{Hom}(Q,M)
+  \longrightarrow\operatorname{Hom}(\check P_p,M)
+  \xrightarrow{v'}\operatorname{Hom}(\check P_{p-1},M)
+\]
+\oldpage[III]{189}
+onde $v'=\operatorname{Hom}({}^t d_p,1)$; quando se identifica canonicamente
+$P_i\otimes M$ a $\operatorname{Hom}(\check P_i,M)$, $v'$ identifica-se, portanto, a
+$v=d_p\otimes1$, e tem-se, por conseguinte, o isomorfismo funtorial
+$T_p(M)\xrightarrow{\sim}\operatorname{Hom}_A(Q,M)$
+procurado. Além disso, $Q$, sendo um quociente de $\check P_p$, é de tipo finito.
+\end{proof}
+
+\begin{proposition}[7.4.7]\EGAAddedLabel{editorial.III.7.4.7}
+Suponhamos satisfeitas as condições gerais de \textup{(\EGALink{III.7.4.4}{7.4.4})}. Então, para todo
+$A$-módulo $M$ de tipo finito:
+\begin{enumerate}
+  \item[\textup{(i)}] Os $T_i(M)$ são $A$-módulos de tipo finito.
+  \item[\textup{(ii)}] Para todo ideal $\mathfrak m$ de $A$, o homomorfismo canônico
+    \[
+      (T_i(M))^{\widehat{\,}}
+      \longrightarrow
+      \varprojlim_n T_i\bigl(M\otimes_A(A/\mathfrak m^{n+1})\bigr)
+      \tag{7.4.7.1}\label{III.7.4.7.1.fr}
+    \]
+    (onde o primeiro membro é o completamento separado de $T_i(M)$ para a topologia
+    $\mathfrak m$-pré-ádica) é bijetivo.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Como em (\EGALink{III.7.4.4}{7.4.4}), reduz-se primeiro ao caso em que os $P_i$ são de tipo finito;
+$A$ sendo noetheriano, os submódulos dos $P_i\otimes_A M$ são de tipo finito,
+donde trivialmente a afirmação (i). Quanto à afirmação (ii), ela resulta, mais
+geralmente, do seguinte lema:
+\end{proof}
+
+\begin{lemma}[7.4.7.2]\EGAAddedLabel{editorial.III.7.4.7.2}
+Sejam $A$ um anel noetheriano, $u:E\to F$ um homomorfismo de $A$-módulos de
+tipo finito. Para todo $A$-módulo $M$ de tipo finito, ponhamos
+$K(M)=\operatorname{Ker}(u\otimes1_M)$,
+$C(M)=\operatorname{Coker}(u\otimes1_M)$;
+então os homomorfismos canônicos
+\[
+  (K(M))^{\widehat{\,}}\longrightarrow\varprojlim_n K(M_n),
+  \qquad
+  (C(M))^{\widehat{\,}}\longrightarrow\varprojlim_n C(M_n)
+  \tag{7.4.7.3}\label{III.7.4.7.3.fr}
+\]
+(onde se pôs
+$M_n=M\otimes_A(A/\mathfrak m^{n+1})=M/\mathfrak m^{n+1}M$) são bijetivos
+para todo ideal $\mathfrak m$ de $A$.
+\end{lemma}
+
+\begin{proof}
+Como $E\otimes M$ e $F\otimes M$ são de tipo finito, e o funtor
+$M\leadsto\widehat M$ é \emph{exato} na categoria dos $A$-módulos de tipo finito
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.3}{7.3.3}), $(K(M))^{\widehat{\,}}$ e $(C(M))^{\widehat{\,}}$ são,
+respectivamente, o núcleo e o conúcleo de
+$(u\otimes1)^{\widehat{\,}}:(E\otimes M)^{\widehat{\,}}\longrightarrow(F\otimes M)^{\widehat{\,}}$.
+A exatidão à esquerda do funtor $\varprojlim$ mostra, portanto, que
+$(K(M))^{\widehat{\,}}=\varprojlim K(M_n)$; por outro lado, a exatidão à direita do
+produto tensorial prova que
+$C(M_n)=C(M)\otimes_A(A/\mathfrak m^{n+1})$, portanto
+$(C(M))^{\widehat{\,}}=\varprojlim C(M_n)$ por definição.
+\end{proof}
+
+\begin{remark}[7.4.8]\EGAAddedLabel{editorial.III.7.4.8}
+Levando em conta (\EGALink{III.6.10.5}{6.10.5}) e (\EGALink{III.6.10.6}{6.10.6}), vê-se que, mediante uma hipótese de
+planicidade suplementar, (\EGALink{III.7.4.7}{7.4.7}) restitui o fato de que (\EGALink{III.4.1.7.1}{4.1.7.1}) é um
+isomorfismo, isto é, o essencial do «primeiro teorema de comparação»
+para os morfismos próprios; além disso, o enunciado já não se aplica apenas
+a um $\mathscr O_X$-Módulo coerente, mas a um \emph{complexo} de tais Módulos. Seria
+interessante obter um enunciado que compreenda ao mesmo tempo (\EGALink{III.7.4.7}{7.4.7}) e
+(\EGALink{III.4.1.7.1}{4.1.7.1}) como casos particulares. Note-se que, quando os $P_i$ são de tipo
+finito, a demonstração de (\EGALink{III.7.4.7}{7.4.7}) não utiliza o fato de que são módulos
+planos; caberia examinar se a conclusão de (\EGALink{III.7.4.7}{7.4.7}) ainda é
+válida quando os $P_i$ não são supostos planos nem de tipo finito, mas os
+$H_i(P_\bullet)$ são supostos de tipo finito para todo $i$ e nulos para
+$i<i_0$. É então possível substituir $P_\bullet$ por um complexo
+$P'_\bullet$ de $A$-módulos de tipo finito tal que os funtores
+$H_\bullet(P_\bullet\otimes M)$ e $H_\bullet(P'_\bullet\otimes M)$ (que já não
+são homológicos) sejam ainda isomorfos?
+\end{remark}
+
+\oldpage[III]{190}
+
+\subsection{Caso dos anéis locais noetherianos.}
+\label{subsection:III.7.5.fr}
+
+\begin{env}[7.5.1]\EGAAddedLabel{editorial.III.7.5.1}
+Sejam $A$ um anel local noetheriano, $\mathfrak m$ seu ideal maximal, e, para
+todo $A$-módulo $M$, designemos por $\widehat M$ seu completamento separado para a
+topologia $\mathfrak m$-pré-ádica, isomorfo a
+$\varprojlim\bigl(M\otimes_A(A/\mathfrak m^{n+1})\bigr)=\varprojlim\bigl(M/\mathfrak m^{n+1}M\bigr)$.
+Seja $T$ um funtor covariante aditivo de $\boldsymbol{Ab}_A$ em $\boldsymbol{Ab}$;
+os homomorfismos canônicos (\EGALink{III.7.2.3.1}{7.2.3.1})
+\[
+  T(M)\otimes_A(A/\mathfrak m^{n+1})
+  \longrightarrow
+  T\bigl(M\otimes_A(A/\mathfrak m^{n+1})\bigr)
+\]
+formam evidentemente um sistema projetivo de $A$-homomorfismos, que dão, portanto,
+no limite, um $\widehat A$-homomorfismo funtorial em $M$
+\[
+  (T(M))^{\widehat{\,}}
+  \longrightarrow
+  \varprojlim_n T(M_n)
+  \tag{7.5.1.1}\label{III.7.5.1.1.fr}
+\]
+onde se pôs
+$M_n=M\otimes_A(A/\mathfrak m^{n+1})$, $A_n=A/\mathfrak m^{n+1}$.
+\end{env}
+
+\begin{proposition}[7.5.2]\EGAAddedLabel{editorial.III.7.5.2}
+Sejam $A$ um anel local noetheriano de ideal maximal $\mathfrak m$,
+$k=A/\mathfrak m$ seu corpo residual, $T$ um funtor covariante aditivo de
+$\mathbf{Ab}_A$ em $\mathbf{Ab}$, semiexato e que comuta com os limites
+indutivos. Supõe-se, além disso, que, para todo $A$-módulo de tipo finito $M$,
+$T(M)$ é um $A$-módulo de tipo finito e que o homomorfismo canônico
+\textup{(\EGALink{III.7.5.1.1}{7.5.1.1})} é um isomorfismo. Sob essas condições, as seguintes propriedades
+são equivalentes:
+\begin{enumerate}
+  \item[a)] $T$ é exato à direita.
+  \item[b)] Para todo $n$, o funtor $N\leadsto T(N)$ é exato à direita na
+    categoria dos $A_n$-módulos de tipo finito \textup{(o que equivale a dizer que $T$
+    é exato à direita na categoria dos $A$-módulos \emph{de comprimento finito})}.
+  \item[c)] O homomorfismo canônico
+    $T(\varepsilon):T(A)\longrightarrow T(k)$
+    é sobrejetivo.
+  \item[d)] Para todo $n$ suficientemente grande, o homomorfismo canônico
+    $T(A_n)\longrightarrow T(k)$
+    é sobrejetivo.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+É claro que \emph{a)} implica \emph{b)}. Mostremos que \emph{b)} implica \emph{a)}, isto é, que,
+se $u:M\to N$ é um epimorfismo de $A$-módulos, $T(u)$ é um epimorfismo.
+Como $T$ comuta com os limites indutivos e o funtor $\varinjlim$ é
+exato na categoria dos módulos (para conjuntos de índices filtrantes),
+pode-se limitar-se ao caso em que $M$ e $N$ são de tipo finito. Como $T(M)$ e
+$T(N)$ são então de tipo finito, e $A$ é um anel local noetheriano,
+basta mostrar que
+$(T(u))^{\widehat{\,}}:(T(M))^{\widehat{\,}}\longrightarrow(T(N))^{\widehat{\,}}$
+é sobrejetivo ($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.5}{7.3.5} e $\mathbf{0}_{\mathrm I}$, \EGALink{0.6.4.1}{6.4.1}). Por hipótese,
+$(T(M))^{\widehat{\,}}$ e $(T(N))^{\widehat{\,}}$ são, respectivamente, $\varprojlim T(M_n)$
+e $\varprojlim T(N_n)$, portanto $(T(u))^{\widehat{\,}}$ é limite do sistema projetivo
+de homomorfismos
+$T(u\otimes1_{A_n}):T(M_n)\longrightarrow T(N_n)$.
+Ora, \emph{b)} significa que esses homomorfismos são \emph{sobrejetivos}; além disso, $T(M_n)$ é
+um $A_n$-módulo de tipo finito, e $A_n$ é um anel \emph{artiniano} por hipótese;
+conclui-se daí que $(T(u))^{\widehat{\,}}$ é sobrejetivo (\textbf{0}, \EGALink{0.13.1.2}{13.1.2} e
+\EGALink{0.13.2.2}{13.2.2}). É claro que \emph{a)} implica \emph{c)}, e, como $T(\varepsilon)$ se fatora
+em
+$T(A)\longrightarrow T(A_n)\longrightarrow T(k)$,
+\emph{c)} implica \emph{d)}; finalmente, resulta de (\EGALink{III.7.2.7}{7.2.7}) que \emph{b)} e \emph{d)} são equivalentes,
+pois $T$ é semiexato em $\boldsymbol{Ab}_{A_n}$, o que conclui a
+demonstração.
+\end{proof}
+
+\begin{corollary}[7.5.3]\EGAAddedLabel{editorial.III.7.5.3}
+Sob as hipóteses gerais de \textup{(\EGALink{III.7.5.2}{7.5.2})}, se $T(k)=0$, então $T(M)=0$ para todo
+$A$-módulo $M$.
+\end{corollary}
+
+\begin{proof}
+\oldpage[III]{191}
+Como $k$ é o único $A$-módulo simples, deduz-se de (\EGALink{III.7.3.5.4}{7.3.5.4}) que $T(E)=0$
+para todo $A$-módulo de comprimento finito $E$. Se agora $M$ é de tipo finito,
+$(T(M))^{\widehat{\,}}$ é isomorfo a $\varprojlim T(M_n)$, e, como os $M_n$ são
+de comprimento finito, tem-se $(T(M))^{\widehat{\,}}=0$; como $T(M)$ é de tipo finito por
+hipótese, ele é isomorfo a um submódulo de $(T(M))^{\widehat{\,}}$
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.7.3.5}{7.3.5}), portanto tem-se $T(M)=0$. Finalmente, para um $A$-módulo $M$
+qualquer, $T(M)$ é limite indutivo dos $T(N_\alpha)$ para os submódulos
+de tipo finito $N_\alpha$ de $M$, o que conclui a demonstração.
+\end{proof}
+
+\begin{proposition}[7.5.4]\EGAAddedLabel{editorial.III.7.5.4}
+Sejam $A$ um anel local noetheriano de ideal maximal $\mathfrak m$,
+$k=A/\mathfrak m$ seu corpo residual, $T_\bullet$ um funtor homológico de
+$\mathbf{Ab}_A$ em $\mathbf{Ab}$, que comuta com os limites indutivos. Supõe-se,
+além disso, que, para todo $i$ e todo $A$-módulo $M$ de tipo finito, $T_i(M)$ é de
+tipo finito e o homomorfismo canônico
+$(T_i(M))^{\widehat{\,}}\longrightarrow\varprojlim T_i(M_n)$
+é bijetivo. Para um inteiro $p$ dado, as seguintes condições são então
+equivalentes:
+\begin{enumerate}
+  \item[a)] $T_p$ é exato.
+  \item[b)] $T_p$ é exato à direita, e $T_p(A)$ é um $A$-módulo livre.
+  \item[c)] Os homomorfismos canônicos
+    $T_{p+1}(A)\longrightarrow T_{p+1}(k)$ e $T_p(A)\longrightarrow T_p(k)$
+    são sobrejetivos.
+  \item[d)] Para todo $n$, os homomorfismos canônicos
+    $T_{p+1}(A_n)\longrightarrow T_{p+1}(k)$ e $T_p(A_n)\longrightarrow T_p(k)$
+    são sobrejetivos.
+  \item[e)] Para todo $n$, o funtor $N\leadsto T_p(N)$ é exato na
+    categoria dos $A_n$-módulos de tipo finito.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Sabe-se (\EGALink{III.7.3.3}{7.3.3}) que \emph{a)} equivale a dizer que $T_{p+1}$ e $T_p$ são exatos à
+direita; como $T_\bullet$ é um funtor homológico na categoria
+$\boldsymbol{Ab}_{A_n}$, o mesmo raciocínio que em (\EGALink{III.7.3.1}{7.3.1}) mostra que \emph{e)}
+equivale a dizer que $T_p$ e $T_{p+1}$ são exatos à direita na categoria
+dos $A_n$-módulos de tipo finito. Deduz-se, portanto, de (\EGALink{III.7.5.2}{7.5.2}) que \emph{a)} e \emph{e)} são
+equivalentes; a equivalência de \emph{a)}, \emph{c)} e \emph{d)} resulta também de (\EGALink{III.7.5.2}{7.5.2}). Finalmente,
+sabe-se que todo $A$-módulo plano de tipo finito é \emph{livre} (Bourbaki,
+\emph{Alg. comm.}, cap. II, \S 3, n\textsuperscript{o} 2, cor. 2 da prop.
+5); a equivalência de \emph{a)} e \emph{b)} resulta então de (\EGALink{III.7.3.1}{7.3.1}) e (\EGALink{III.7.3.3}{7.3.3}).
+\end{proof}
+
+\begin{corollary}[7.5.5]\EGAAddedLabel{editorial.III.7.5.5}
+Suponhamos satisfeitas as condições gerais de \textup{(\EGALink{III.7.5.4}{7.5.4})}.
+\begin{enumerate}
+  \item[\textup{(i)}] Se $T_p(k)=0$, tem-se $T_p=0$, $T_{p+1}$ é exato à direita e
+    $T_{p-1}$ é exato à esquerda.
+  \item[\textup{(ii)}] Se $T_{p-1}(k)=T_{p+1}(k)=0$, $T_p$ é exato,
+    o homomorfismo canônico
+    \[
+      T_p(A)\otimes_A M\longrightarrow T_p(M)
+    \]
+    é bijetivo e $T_p(A)$ é um $A$-módulo livre.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(i) decorre imediatamente de (\EGALink{III.7.5.3}{7.5.3}), pois $T_p$ é semiexato, a última
+afirmação resultando da definição de um funtor homológico. Concluem-se
+imediatamente de (i) as duas primeiras afirmações de (ii), levando em conta (\EGALink{III.7.3.3}{7.3.3});
+o fato de $T_p(A)$ ser livre resulta de (\EGALink{III.7.5.4}{7.5.4}).
+\end{proof}
+
+\begin{corollary}[7.5.6]\EGAAddedLabel{editorial.III.7.5.6}
+Suponhamos satisfeitas as hipóteses gerais de \textup{(\EGALink{III.7.5.4}{7.5.4})}, e suponhamos, além disso,
+que $A$ seja um anel de valoração discreta.
+\begin{enumerate}
+  \item[\textup{(i)}] Para que $T_p$ seja exato à direita, é necessário e suficiente que
+    $T_{p-1}(A)$ seja um $A$-módulo livre.
+  \item[\textup{(ii)}] Para que $T_p$ seja exato, é necessário e suficiente que $T_p(A)$ e
+    $T_{p-1}(A)$ sejam $A$-módulos livres.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\oldpage[III]{192}
+É claro que (i) implica (ii) (cf. (\EGALink{III.7.3.3}{7.3.3})). Para provar (i), observemos
+que, se $f$ é um gerador do ideal maximal de $A$ («uniformizante» de
+$A$), para que um $A$-módulo de tipo finito $M$ seja livre (ou plano, o que dá
+no mesmo), é necessário e suficiente que a homotetia $h_f:x\to fx$ de $M$ seja
+injetiva, pois isso equivale aqui a dizer que $M$ é sem torção
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.3.4}{6.3.4}). Consideremos então a sequência exata
+$0\longrightarrow A\xrightarrow{h_f}A\longrightarrow k\longrightarrow0$,
+que fornece a sequência exata de homologia
+\[
+  T_p(A)
+  \longrightarrow T_p(k)
+  \longrightarrow T_{p-1}(A)
+  \xrightarrow{h_f}T_{p-1}(A)
+\]
+
+Vê-se que $T_{p-1}(A)$ é livre se e somente se
+$T_p(A)\to T_p(k)$ é sobrejetivo; a conclusão resulta então de (\EGALink{III.7.5.2}{7.5.2}).
+\end{proof}
+
+\begin{remark}[7.5.7]\EGAAddedLabel{editorial.III.7.5.7}
+Note-se que, em virtude de (\EGALink{III.7.4.7}{7.4.7}), as hipóteses gerais de (\EGALink{III.7.4.4}{7.4.4})
+implicam que o funtor homológico $T_\bullet$ definido por (\EGALink{III.7.4.1.1}{7.4.1.1})
+satisfaz as hipóteses gerais de (\EGALink{III.7.5.4}{7.5.4}). Nesse caso, (\EGALink{III.7.5.6}{7.5.6}) está, portanto,
+contido em (\EGALink{III.7.4.3}{7.4.3}).
+\end{remark}
+
+
+\subsection{Descida das propriedades de exatidão. Teorema de semicontinuidade
+e critério de exatidão de Grauert.}
+\label{subsection:III.7.6.fr}
+
+\begin{proposition}[7.6.1]\EGAAddedLabel{editorial.III.7.6.1}
+Sob as condições de \textup{(\EGALink{III.7.4.1}{7.4.1})}, seja $B$ uma $A$-álgebra comutativa. Se $T_p$
+é exato à direita \textup{(resp.} exato à esquerda, exato), o mesmo vale para
+$T_p^{(B)}$; a recíproca é verdadeira quando $B$ é um $A$-módulo fielmente
+plano.
+\end{proposition}
+
+\begin{proof}
+A primeira afirmação é um caso particular de uma afirmação trivial de
+(\EGALink{III.7.1.3}{7.1.3}). Reciprocamente, suponhamos primeiro que $B$ seja um $A$-módulo \emph{plano}. Tem-se
+então, para todo $A$-módulo $M$,
+$H_\bullet(P_\bullet\otimes_A(M\otimes_A B))=(H_\bullet(P_\bullet\otimes_A M))\otimes_A B$,
+o que se escreve também, para todo $p$,
+\[
+  T_p(M)\otimes_A B
+  =
+  T_p^{(B)}(M_{(B)})
+  \tag{7.6.1.1}\label{III.7.6.1.1.fr}
+\]
+a menos de um isomorfismo canônico. Suponhamos $T_p^{(B)}$ exato à direita (resp.
+exato à esquerda, exato); como $M\leadsto M_{(B)}$ é um funtor exato, o
+primeiro membro de (\EGALink{III.7.6.1.1}{7.6.1.1}) é um funtor exato à direita (resp. exato à
+esquerda, exato) em $M$; se agora $B$ é fielmente plano sobre $A$, deduz-se
+daí que $T_p$ tem a mesma propriedade de exatidão ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.4.1}{6.4.1}).
+\end{proof}
+
+\begin{proposition}[7.6.2]\EGAAddedLabel{editorial.III.7.6.2}
+Sob as condições de \textup{(\EGALink{III.7.4.1}{7.4.1})}, supõe-se, além disso, que $A$ seja um anel
+noetheriano reduzido e que os $P_i$ sejam $A$-módulos de tipo finito. Para que
+$T_p$ seja exato à direita \textup{(resp.} exato à esquerda, exato), é necessário e suficiente
+que, para toda $A$-álgebra $B$ que é um anel de valoração discreta,
+$T_p^{(B)}$ o seja.
+\end{proposition}
+
+\begin{proof}
+Em virtude de (\EGALink{III.7.3.1}{7.3.1}) e (\EGALink{III.7.3.3}{7.3.3}), pode-se limitar-se a considerar a exatidão à
+direita, e naturalmente só há que provar a suficiência da condição
+(\EGALink{III.7.6.1}{7.6.1}). Em virtude de (\EGALink{III.7.4.2}{7.4.2}), basta mostrar que
+$Z'_{p-1}(P_\bullet)$ é um $A$-módulo plano; como $P_{p-1}$ é de tipo finito,
+$Z'_{p-1}(P_\bullet)$ é também de tipo finito; o critério ($\mathbf{0}$, \EGALink{0.10.2.8}{10.2.8}) mostra
+que basta então que $Z'_{p-1}(P_\bullet)\otimes_A B$ seja um $B$-módulo plano
+para toda $A$-álgebra $B$ que é um anel de valoração discreta. Ora, como
+$P_\bullet$ é um complexo de $A$-módulos planos, tem-se
+\[
+  Z'_{p-1}(P_\bullet)\otimes_A B
+  =
+  Z'_{p-1}(P_\bullet\otimes_A B);
+\]
+\oldpage[III]{193}
+$P_\bullet\otimes_A B$ é um complexo de $B$-módulos planos
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.2.1}{6.2.1}), e, para todo $B$-módulo $N$, tem-se
+$H_\bullet(P_\bullet\otimes_A N)=H_\bullet((P_\bullet\otimes_A B)\otimes_B N)$,
+portanto $T_p^{(B)}(N)=H_p((P_\bullet\otimes_A B)\otimes_B N)$;
+aplicando (\EGALink{III.7.4.2}{7.4.2}) a $T_p^{(B)}$, vê-se que a hipótese de que $T_p^{(B)}$ é
+exato à direita é equivalente ao fato de que $Z'_{p-1}(P_\bullet\otimes_A B)$ é
+um $B$-módulo plano.
+
+O critério precedente leva a estudar mais de perto o caso dos anéis de
+valoração discreta:
+\end{proof}
+
+\begin{proposition}[7.6.3]\EGAAddedLabel{editorial.III.7.6.3}
+Sob as condições de \textup{(\EGALink{III.7.4.1}{7.4.1})}, suponhamos que $A$ seja um anel noetheriano
+regular de dimensão 1 (em outras palavras, que $A$ é noetheriano e que, para todo
+$x\in\operatorname{Spec}(A)$, $A_x$ é um corpo ou um anel de valoração
+discreta). Então, para todo inteiro $p$ e todo $A$-módulo $M$, tem-se uma sequência
+exata canônica funtorial em $M$
+\[
+  0
+  \longrightarrow T_p(A)\otimes_A M
+  \xrightarrow{t_M}T_p(M)
+  \longrightarrow \operatorname{Tor}_1^A\bigl(T_{p-1}(A),M\bigr)
+  \longrightarrow0.
+  \tag{7.6.3.1}\label{III.7.6.3.1.fr}
+\]
+\end{proposition}
+
+\begin{proof}
+No que segue, suprimiremos, para simplificar, a menção do complexo
+$P_\bullet$ nas notações homológicas usuais $H_p(P_\bullet)$,
+$B_p(P_\bullet)$, $Z_p(P_\bullet)$ e $Z'_p(P_\bullet)$. Têm-se as três sequências
+exatas
+\begin{gather*}
+  0\longrightarrow H_p\longrightarrow Z'_p\longrightarrow B_{p-1}
+  \longrightarrow0\\
+  0\longrightarrow B_{p-1}\longrightarrow Z_{p-1}\longrightarrow H_{p-1}
+  \longrightarrow0\\
+  0\longrightarrow Z_{p-1}\longrightarrow P_{p-1}\longrightarrow B_{p-2}
+  \longrightarrow0
+\end{gather*}
+
+Como $P_{p-1}$ e $P_{p-2}$ são planos, o mesmo vale para seus
+\emph{submódulos} respectivos $B_{p-1}$, $Z_{p-1}$ e $B_{p-2}$, pois há
+identidade entre $A_x$-módulos planos e $A_x$-módulos sem torção (para todo
+$x\in\operatorname{Spec}(A)$); por tensorização com $M$, têm-se, portanto, as sequências
+exatas
+\[
+  0=\operatorname{Tor}_1^A(B_{p-1},M)
+  \longrightarrow H_p\otimes M
+  \longrightarrow Z'_p\otimes M
+  \xrightarrow{u}B_{p-1}\otimes M
+  \longrightarrow0
+  \tag{7.6.3.2}\label{III.7.6.3.2.fr}
+\]
+\[
+  0=\operatorname{Tor}_1^A(Z_{p-1},M)
+  \longrightarrow\operatorname{Tor}_1^A(H_{p-1},M)
+  \longrightarrow B_{p-1}\otimes M
+  \xrightarrow{v}Z_{p-1}\otimes M
+  \tag{7.6.3.3}\label{III.7.6.3.3.fr}
+\]
+\[
+  0=\operatorname{Tor}_1^A(B_{p-2},M)
+  \longrightarrow Z_{p-1}\otimes M
+  \xrightarrow{w}P_{p-1}\otimes M.
+  \tag{7.6.3.4}\label{III.7.6.3.4.fr}
+\]
+
+Por definição,
+$T_p(M)=\operatorname{Ker}(d_p\otimes1)/\operatorname{Im}(d_{p+1}\otimes1)$;
+ele é, portanto, o núcleo do homomorfismo
+$(P_p\otimes M)/\operatorname{Im}(d_{p+1}\otimes1)\longrightarrow P_{p-1}\otimes M$
+obtido a partir de $d_p\otimes1$ por passagem ao quociente, homomorfismo que
+se escreve também $Z'_p\otimes M\to P_{p-1}\otimes M$ por definição de
+$Z'_p=P_p/B_p$; ora, esse homomorfismo pode ser considerado como o composto
+\[
+  Z'_p\otimes M
+  \xrightarrow{u}B_{p-1}\otimes M
+  \xrightarrow{v}Z_{p-1}\otimes M
+  \xrightarrow{w}P_{p-1}\otimes M.
+\]
+
+Como $w$ é injetivo por (\EGALink{III.7.6.3.4}{7.6.3.4}), tem-se uma sequência exata
+\[
+  0\longrightarrow\operatorname{Ker}u
+  \longrightarrow T_p(M)
+  \longrightarrow\operatorname{Ker}v
+  \longrightarrow0,
+\]
+que não é senão (\EGALink{III.7.6.3.1}{7.6.3.1}), levando em conta (\EGALink{III.7.6.3.2}{7.6.3.2}) e (\EGALink{III.7.6.3.3}{7.6.3.3}) e o fato
+de que $H_p=T_p(A)$ por definição.
+\end{proof}
+
+\begin{remarks}[7.6.4]\EGAAddedLabel{editorial.III.7.6.4}
+\begin{enumerate}
+  \item[(i)] $H_\bullet(P_\bullet\otimes_A M)$ é a homologia do bicomplexo
+    $P_\bullet\otimes_A M$, onde $M$ é considerado como um complexo reduzido a seu
+    termo de grau 0; ela é, por conseguinte (\EGALink{III.6.3.6}{6.3.6} e \EGALink{III.6.3.2}{6.3.2}), o termo limite da
+    sequência espectral regular cujo termo $E_2$ é
+    \[
+      E^2_{pq}
+      =
+      \operatorname{Tor}_p^A\bigl(H_q(P_\bullet),M\bigr)
+      =
+      \operatorname{Tor}_p^A\bigl(T_q(A),M\bigr).
+    \]
+    \oldpage[III]{194}
+
+    Ora, a hipótese sobre o anel $A$ implica que
+    $\operatorname{Tor}_p^A(E,F)=0$ para $p\geq2$ e para $A$-módulos
+    quaisquer ($\mathbf{0}_{\mathrm{IV}}$, \EGALink{0.17.2.2}{17.2.2}); sabe-se (M, XV) que isso implica
+    a exatidão da sequência
+    \[
+      0\longrightarrow E^2_{0,q}
+      \longrightarrow H_q(P_\bullet\otimes_A M)
+      \longrightarrow E^2_{1,q-1}
+      \longrightarrow0
+    \]
+    que não é senão (\EGALink{III.7.6.3.1}{7.6.3.1}).
+  \item[(ii)] Levando em conta (\EGALink{III.7.3.1}{7.3.1}), a sequência exata (\EGALink{III.7.6.3.1}{7.6.3.1}) restitui como
+    caso particular o resultado de (\EGALink{III.7.4.3}{7.4.3}).
+\end{enumerate}
+\end{remarks}
+
+\begin{corollary}[7.6.5]\EGAAddedLabel{editorial.III.7.6.5}
+Sob as condições de \textup{(\EGALink{III.7.4.1}{7.4.1})}, suponhamos que $A$ seja um anel de valoração
+discreta, de corpo de frações $K$, de corpo residual $k$, e que os $T_i(A)$
+sejam $A$-módulos de tipo finito. Tem-se então
+\[
+  \operatorname{rang}_k T_p(k)
+  \geq
+  \operatorname{rang}_k\bigl(T_p(A)\otimes_A k\bigr)
+  \geq
+  \operatorname{rang}_A T_p(A)
+  =
+  \operatorname{rang}_K T_p(K).
+  \tag{7.6.5.1}\label{III.7.6.5.1.fr}
+\]
+
+Além disso, para que os termos extremos dessa desigualdade sejam iguais, é necessário
+e suficiente que $T_p$ seja exato, ou ainda que $T_p(A)$ e $T_{p-1}(A)$ sejam
+$A$-módulos livres.
+\end{corollary}
+
+\begin{proof}
+Façamos, com efeito, $M=k$ na sequência exata (\EGALink{III.7.6.3.1}{7.6.3.1}); vem, pois
+se trata de espaços vetoriais sobre $k$,
+\[
+  \operatorname{rang}_k T_p(k)
+  =
+  \operatorname{rang}_k\bigl(T_p(A)\otimes_A k\bigr)
+  +
+  \operatorname{rang}_k\bigl(\operatorname{Tor}_1^A(T_{p-1}(A),k)\bigr).
+\]
+
+Por outro lado, como $T_p(A)$ é um módulo de tipo finito sobre o anel local
+íntegro $A$, tem-se (Bourbaki, \emph{Alg. comm.}, cap. II, \S 3,
+n\textsuperscript{o} 2, cor. 1 da prop. 4)
+\[
+  \operatorname{rang}_k\bigl(T_p(A)\otimes_A k\bigr)
+  \geq
+  \operatorname{rang}_A T_p(A)
+  =
+  \operatorname{rang}_K\bigl(T_p(A)\otimes_A K\bigr)
+  \tag{7.6.5.2}\label{III.7.6.5.2.fr}
+\]
+e, além disso, os dois membros de (\EGALink{III.7.6.5.2}{7.6.5.2}) são iguais se e somente se $T_p(A)$
+é um $A$-módulo livre (\emph{loc. cit.}, prop. 7). Note-se, aliás, que,
+pois $K$ é um $A$-módulo plano, tem-se por definição
+$T_p(A)\otimes_A K=H_p(P_\bullet)\otimes_A K=H_p(P_\bullet\otimes_A K)=T_p(K)$.
+Tem-se, portanto, de fato, a desigualdade (\EGALink{III.7.6.5.1}{7.6.5.1}), e vê-se, além disso, que a igualdade só é
+possível se: 1\textsuperscript{o} $T_p(A)$ é livre;
+2\textsuperscript{o} $\operatorname{Tor}_1^A(T_{p-1}(A),k)=0$, condição que
+equivale, como se sabe ($\mathbf{0}$, \EGALink{0.10.1.3}{10.1.3}), ao fato de que $T_{p-1}(A)$ é um
+$A$-módulo livre. Finalmente, como os $T_i(A)$ são $A$-módulos de tipo finito,
+dá no mesmo dizer que são planos ou livres (Bourbaki,
+\emph{Alg. comm.}, cap. II, \S 3, n\textsuperscript{o} 2, cor. 2 da prop.
+5), e conclui-se por (\EGALink{III.7.4.3}{7.4.3}).
+\end{proof}
+
+\begin{env}[7.6.6]\EGAAddedLabel{editorial.III.7.6.6}
+As hipóteses sendo ainda as de (\EGALink{III.7.4.1}{7.4.1}), poremos, para todo
+$x\in\operatorname{Spec}(A)$,
+\[
+  d_p(x)=d_p^T(x)=\operatorname{rang}_{\mathbf{k}(x)}T_p(\boldsymbol{k}(x)).
+  \tag{7.6.6.1}\label{III.7.6.6.1.fr}
+\]
+\end{env}
+
+\begin{lemma}[7.6.7]\EGAAddedLabel{editorial.III.7.6.7}
+Seja $\varphi:A\to A'$ um homomorfismo de anéis, e seja
+\[
+  f={}^a\!\varphi:
+  \operatorname{Spec}(A')\longrightarrow\operatorname{Spec}(A)
+\]
+a aplicação correspondente \textup{(\textbf{I}, \EGALink{I.1.2.1}{1.2.1})}. Se se põe
+$T'_\bullet=T_\bullet^{(A')}$ \textup{(\EGALink{III.7.1.3}{7.1.3})}, tem-se
+\[
+  d_p^{T'}=d_p^T\circ f.
+  \tag{7.6.7.1}\label{III.7.6.7.1.fr}
+\]
+\end{lemma}
+
+\begin{proof}
+\oldpage[III]{195}
+Com efeito, para todo $x'\in\operatorname{Spec}(A')$, tem-se, pondo
+$x=f(x')$,
+\[
+  H_\bullet(P_\bullet\otimes_A\boldsymbol{k}(x'))
+  =
+  H_\bullet\bigl((P_\bullet\otimes_A\boldsymbol{k}(x))
+    \otimes_{\mathbf{k}(x)}\boldsymbol{k}(x')\bigr)
+  =
+  H_\bullet(P_\bullet\otimes_A\boldsymbol{k}(x))
+    \otimes_{\mathbf{k}(x)}\boldsymbol{k}(x'),
+\]
+pois $\boldsymbol{k}(x')$ é plano sobre $\boldsymbol{k}(x)$, donde a relação (\EGALink{III.7.6.7.1}{7.6.7.1}).
+\end{proof}
+
+\begin{lemma}[7.6.8]\EGAAddedLabel{editorial.III.7.6.8}
+Se o anel $A$ é noetheriano e o complexo $P_\bullet$ formado de $A$-módulos
+de tipo finito, a função $x\leadsto d_p^T(x)$ em $\operatorname{Spec}(A)$ é
+construtível.
+\end{lemma}
+
+\begin{proof}
+É preciso provar que, para toda parte fechada irredutível $Y$ de
+$X=\operatorname{Spec}(A)$, existe um aberto não vazio $U$ de $Y$ no qual
+$d_p$ é constante ($\mathbf{0}$, \EGALink{0.9.2.2}{9.2.2}); como
+$Y=\operatorname{Spec}(A/\mathfrak a)$, onde $\mathfrak a$ é um ideal de $A$ tal
+que $A/\mathfrak a$ seja reduzido, pode-se, em virtude de (\EGALink{III.7.6.7}{7.6.7}), limitar-se ao caso
+em que $Y=X$ e em que $A$ é um anel noetheriano \emph{íntegro}; mas então a afirmação
+resulta de (\EGALink{III.7.4.5}{7.4.5}).
+\end{proof}
+
+\begin{theorem}[7.6.9]\EGAAddedLabel{editorial.III.7.6.9}
+Sejam $A$ um anel noetheriano, $P_\bullet$ um complexo de $A$-módulos planos de
+tipo finito, $T_\bullet(M)=H_\bullet(P_\bullet\otimes_A M)$ o funtor homológico
+definido por $P_\bullet$; para todo $x\in\operatorname{Spec}(A)$, seja
+$d_p(x)=\operatorname{rang}_{\mathbf{k}(x)}T_p(\boldsymbol{k}(x))$.
+Então:
+\begin{enumerate}
+  \item[\textup{(i)}] A função $d_p$ é construtível e semicontínua
+    superiormente em $\operatorname{Spec}(A)$.
+  \item[\textup{(ii)}] Se $T_p$ é exato, $d_p$ é contínua (portanto localmente constante)
+    em $\operatorname{Spec}(A)$; a recíproca é verdadeira quando o anel $A$
+    é reduzido.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\begin{enumerate}
+  \item[(i)] A primeira afirmação foi demonstrada em (\EGALink{III.7.6.8}{7.6.8}). Para provar
+    a segunda, basta, portanto ($\mathbf{0}$, \EGALink{0.9.2.4}{9.2.4}), mostrar que, se $x'\ne x$ é uma
+    generalização de $x$ em $\operatorname{Spec}(A)$, tem-se
+    $d_p(x')\leq d_p(x)$. Ora, existe então um anel de valoração discreta
+    $B$ e um morfismo
+    $f:\operatorname{Spec}(B)\longrightarrow\operatorname{Spec}(A)$
+    tais que, se $a$ denota o ponto fechado de $\operatorname{Spec}(B)$ e $b$
+    seu ponto genérico, se tenha $f(a)=x$ e $f(b)=x'$ (\textbf{II}, \EGALink{II.7.1.9}{7.1.9}). Em virtude
+    da fórmula (\EGALink{III.7.6.7.1}{7.6.7.1}), vê-se que se fica reduzido a demonstrar a desigualdade
+    $d_p(a)\geq d_p(b)$ em $\operatorname{Spec}(B)$; mas isso não é senão
+    a desigualdade (\EGALink{III.7.6.5.1}{7.6.5.1})\footnote{O princípio da demonstração de (i) por
+    redução ao caso de um anel de valoração discreta nos foi comunicado
+    oralmente por Hironaka.}.
+  \item[(ii)] A primeira afirmação já foi demonstrada (\EGALink{III.7.3.4}{7.3.4}). Para demonstrar
+    a recíproca, utilizemos o critério de valoração (\EGALink{III.7.6.2}{7.6.2}); levando em conta a
+    fórmula (\EGALink{III.7.6.7.1}{7.6.7.1}), fica-se, portanto, reduzido ao caso em que $A$ é um anel de
+    valoração discreta; mas, como $\operatorname{Spec}(A)$ comporta então
+    apenas dois pontos, a hipótese de que $d_p$ é constante implica de fato que $T_p$
+    é exato, em virtude de (\EGALink{III.7.6.5}{7.6.5}).
+\end{enumerate}
+\end{proof}
+
+\begin{corollary}[7.6.10]\EGAAddedLabel{editorial.III.7.6.10}
+Sejam $A$ um anel noetheriano, $\mathfrak p_i$ $(1\leq i\leq r)$ seus ideais
+primos minimais, $k_i$ o corpo residual de $A_{\mathfrak p_i}$
+$(1\leq i\leq r)$.
+\begin{enumerate}
+  \item[\textup{(i)}] Para todo $x\in\operatorname{Spec}(A)$, existe um índice $i$
+    tal que
+    \[
+      d_p(x)\geq\operatorname{rang}_{k_i}T_p(k_i).
+      \tag{7.6.10.1}\label{III.7.6.10.1.fr}
+    \]
+\end{enumerate}
+
+Em particular, se $A$ é íntegro e $K$ é seu corpo de frações, tem-se
+\[
+  d_p(x)\geq\operatorname{rang}_K T_p(K)
+  \tag{7.6.10.2}\label{III.7.6.10.2.fr}
+\]
+para todo $x\in\operatorname{Spec}(A)$.
+\oldpage[III]{196}
+\begin{enumerate}
+  \item[\textup{(ii)}] Suponhamos, além disso, que $A$ seja local e reduzido, e seja $k$ seu
+    corpo residual. Então, para que $T_p$ seja exato, é necessário e suficiente que
+    se tenha
+    \[
+      \operatorname{rang}_k T_p(k)
+      =
+      \operatorname{rang}_{k_i}T_p(k_i)
+      \qquad\text{para }1\leq i\leq r.
+      \tag{7.6.10.3}\label{III.7.6.10.3.fr}
+    \]
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(i) é imediato, pois toda vizinhança de $x$ contém um dos $\mathfrak p_i$,
+e basta aplicar a definição da semicontinuidade. Por outro lado, se
+$A$ é local, a única vizinhança em $\operatorname{Spec}(A)$ do ideal
+maximal $\mathfrak m$ é $\operatorname{Spec}(A)$ inteiro, portanto tem-se
+$d_p(x)\leq\operatorname{rang}_k T_p(k)$
+para todo $x\in\operatorname{Spec}(A)$; essa relação, juntamente com (i), mostra que
+a condição (\EGALink{III.7.6.10.3}{7.6.10.3}) implica que $d_p(x)$ é constante em
+$\operatorname{Spec}(A)$ e, por conseguinte, que $T_p$ é exato em virtude de
+(\EGALink{III.7.6.9}{7.6.9}, (ii)); a recíproca é evidente em virtude de (\EGALink{III.7.6.9}{7.6.9}, (ii)).
+\end{proof}
+
+\begin{remark}[7.6.11]\EGAAddedLabel{editorial.III.7.6.11}
+Pode-se perguntar se a afirmação de (\EGALink{III.7.6.9}{7.6.9}, (i)) não pode ser reforçada pela
+desigualdade
+\[
+  \operatorname{rang}_{\mathbf{k}(x)}T_p(\boldsymbol{k}(x))
+  \geq
+  \operatorname{rang}_{\mathbf{k}(x)}
+    \bigl(T_p(A)\otimes_A\boldsymbol{k}(x)\bigr)
+  \tag{7.6.11.1}\label{III.7.6.11.1.fr}
+\]
+para todo $x\in\operatorname{Spec}(A)$, que efetivamente vale quando $A$
+é um anel de valoração discreta e $x$ seu ideal maximal (\EGALink{III.7.6.5}{7.6.5}).
+Limitemo-nos ao caso em que $A$ é um anel \emph{local} noetheriano, de ideal maximal
+$\mathfrak m$ e de corpo residual $k$. Então as seguintes condições são
+\emph{equivalentes}:
+\begin{enumerate}
+  \item[\emph{a)}] Para \emph{todo} complexo $P_\bullet$ de $A$-módulos planos de tipo finito,
+    tem-se
+    \[
+      \operatorname{rang}_k(T_p(k))
+      \geq
+      \operatorname{rang}_k\bigl(T_p(A)\otimes_A k\bigr)
+      \quad\text{para todo inteiro }p.
+      \tag{7.6.11.2}\label{III.7.6.11.2.fr}
+    \]
+  \item[\emph{b)}] Para todo $A$-módulo $M$ de tipo finito, tem-se
+    \[
+      \operatorname{rang}_k(M\otimes_A k)
+      \geq
+      \operatorname{rang}_k(\check M\otimes_A k).
+      \tag{7.6.11.3}\label{III.7.6.11.3.fr}
+    \]
+  \item[\emph{c)}] Para todo $A$-módulo $N$ de tipo finito, tem-se
+    \[
+      \operatorname{rang}_k\bigl(\operatorname{Tor}_1^A(N,k)\bigr)
+      \geq
+      \operatorname{rang}_k\bigl(\operatorname{Tor}_2^A(N,k)\bigr).
+      \tag{7.6.11.4}\label{III.7.6.11.4.fr}
+    \]
+\end{enumerate}
+
+Note-se que dá no mesmo, por deslocamento (M, V, 7.2), dizer que se tem,
+para todo $i\geq1$,
+\[
+  \operatorname{rang}_k\bigl(\operatorname{Tor}_i^A(N,k)\bigr)
+  \geq
+  \operatorname{rang}_k\bigl(\operatorname{Tor}_{i+1}^A(N,k)\bigr).
+  \tag{7.6.11.5}\label{III.7.6.11.5.fr}
+\]
+
+Demos rapidamente algumas indicações sobre a demonstração. Para ver que \emph{a)}
+implica \emph{b)}, considera-se uma sequência exata
+$L_1\xrightarrow{d}L_0\longrightarrow M\longrightarrow0$
+onde $L_0$ e $L_1$ são livres de tipo finito, e aplica-se \emph{a)} ao complexo
+$P_1\xrightarrow{{}^t d}P_0$ com $P_0=\check L_1$, $P_1=\check L_0$,
+os outros termos sendo nulos; tem-se então $T_1(A)=\check M$ e
+$T_1(k)=\operatorname{Hom}_A(M,k)=\operatorname{Hom}_k(M/\mathfrak mM,k)$,
+em outras palavras, $T_1(k)$ é o dual do espaço vetorial $M\otimes_A k$ e tem,
+portanto, o mesmo posto que este último. Para provar que \emph{b)} implica \emph{c)}, estabeleceremos
+primeiro o seguinte lema:
+
+\begin{lemma}[7.6.11.6]\EGAAddedLabel{editorial.III.7.6.11.6}
+Dado um complexo
+$\ldots\longrightarrow0\longrightarrow P_1\xrightarrow{d}P_0\longrightarrow0\longrightarrow\ldots$
+de $A$-módulos planos, tem-se uma sequência exata
+\[
+  0\longrightarrow\operatorname{Tor}_2^A(Z'_0,k)
+  \longrightarrow T_1(A)\otimes_A k
+  \longrightarrow T_1(k)
+  \longrightarrow\operatorname{Tor}_1^A(Z'_0,k)
+  \longrightarrow0.
+  \tag{7.6.11.7}\label{III.7.6.11.7.fr}
+\]
+\end{lemma}
+
+\begin{proof}
+\oldpage[III]{197}
+Com efeito, partindo da sequência exata
+$0\to Z_1\to P_1\to B_0\to0$, tira-se dela a sequência exata
+$0\longrightarrow\operatorname{Tor}_1^A(B_0,k)\longrightarrow Z_1\otimes k\longrightarrow P_1\otimes k\xrightarrow{u}B_0\otimes k\longrightarrow0$.
+Da sequência exata $0\to B_0\to Z_0\to Z'_0\to0$, tira-se, pois $Z_0=P_0$
+é plano,
+$\operatorname{Tor}_1^A(B_0,k)=\operatorname{Tor}_2^A(Z'_0,k)$; por definição,
+tem-se $Z_1=T_1(A)$; finalmente, tem-se $T_1(k)=\operatorname{Ker}(d\otimes1)$, e
+$d\otimes1$ se fatora em
+$P_1\otimes k\xrightarrow{u}B_0\otimes k\xrightarrow{v}Z_0\otimes k=P_0\otimes k$;
+tem-se $T_1(k)=u^{-1}(R)$, onde $R=\operatorname{Ker}v$, e, como $u$ é
+sobrejetivo, $R=u(T_1(k))$; finalmente,
+$R=\operatorname{Tor}_1^A(Z'_0,k)$ por definição de $v$, o que conclui
+o estabelecimento da sequência exata (\EGALink{III.7.6.11.7}{7.6.11.7}).
+\end{proof}
+
+Para deduzir então \emph{c)} de \emph{b)}, considera-se uma sequência exata
+$L_1\xrightarrow{d}L_0\longrightarrow N\longrightarrow0$,
+onde $L_0$ e $L_1$ são módulos livres de tipo finito; consideremos o funtor
+$T$ associado ao complexo formado de $L_1$ e $L_0$; como $L_0$ e $L_1$ são
+livres, eles se identificam a seus biduais; portanto, se
+$M=\operatorname{Coker}({}^t d)$, $T_1(A)=\operatorname{Ker}(d)=\check M$;
+por outro lado, $M\otimes_A k=\operatorname{Coker}({}^t d\otimes1_k)$ tem o mesmo posto
+sobre $k$ que $\operatorname{Ker}(d\otimes1_k)$. A hipótese \emph{b)} implica, por conseguinte,
+que
+\[
+  \operatorname{rang}_k\bigl(T_1(A)\otimes_A k\bigr)
+  \leq
+  \operatorname{rang}_k\bigl(T_1(k)\bigr);
+\]
+como $Z'_0=N$, a desigualdade (\EGALink{III.7.6.11.4}{7.6.11.4}) resulta, portanto, da sequência exata
+(\EGALink{III.7.6.11.7}{7.6.11.7}).
+Finalmente, para provar que \emph{c)} implica \emph{a)}, apliquemos (\EGALink{III.7.6.11.6}{7.6.11.6}), substituindo
+$P_0$ e $P_1$ por $P_p$ e $P_{p-1}$; a hipótese \emph{c)} aplicada ao módulo
+$Z'_p$ dá $\operatorname{rang}_kR\geq\operatorname{rang}_kS$, onde
+$R=\operatorname{Ker}(P_p\otimes k\longrightarrow P_{p-1}\otimes k)$ e $S=Z_p\otimes k$.
+Ora, se se fatora $d_{p+1}:P_{p+1}\to P_p$ em
+$P_{p+1}\xrightarrow{v}Z_p\xrightarrow{j}P_p$,
+tem-se
+$\operatorname{Im}(d_{p+1}\otimes1)=(j\otimes1)\bigl(\operatorname{Im}(v\otimes1)\bigr)$.
+Como
+\[
+  T_p(A)\otimes_A k
+  =(Z_p/B_p)\otimes_A k
+  =(Z_p\otimes k)/\operatorname{Im}(v\otimes1),
+\]
+e
+$T_p(k)=R/\operatorname{Im}(d_{p+1}\otimes1)$,
+conclui-se daí, de fato, a desigualdade (\EGALink{III.7.6.11.2}{7.6.11.2}).
+
+Assim sendo, suponhamos que o anel local $A$ seja \emph{regular} de dimensão $n$;
+sabe-se então [17] que o $A$-módulo
+$\operatorname{Tor}_i^A(k,k)$ é isomorfo à potência exterior
+$\bigwedge\nolimits^i(\mathfrak m/\mathfrak m^2)$;
+vê-se, portanto, que a condição (\EGALink{III.7.6.11.4}{7.6.11.4}) não é satisfeita para $N=k$, desde que
+$n\geq4$.
+Em contrapartida, se o anel local íntegro $A$ é tal que todo $A$-módulo \emph{reflexivo}
+de tipo finito seja \emph{livre} (o que ocorre quando $A$ é um anel regular
+de dimensão 2), a condição (\EGALink{III.7.6.11.3}{7.6.11.3}) é satisfeita: com efeito, sabe-se que o
+dual $\check M$ de um $A$-módulo $M$ de tipo finito é reflexivo, portanto livre, e,
+por conseguinte,
+$\operatorname{rang}_k(\check M\otimes_A k)=\operatorname{rang}_K(\check M)=\operatorname{rang}_K(M)$
+($K$ corpo de frações de $A$); por outro lado, sabe-se que toda base sobre $k$
+de $M\otimes_A k$ é formada de imagens de um sistema de geradores de $M$
+(Bourbaki, \emph{Alg. comm.}, cap. II, \S 3, n\textsuperscript{o} 2, cor. 2 da
+prop. 4), portanto
+$\operatorname{rang}_K(M)\leq\operatorname{rang}_k(M\otimes_A k)$, o que
+prova nossa afirmação.
+\end{remark}
+
+
+\subsection{Aplicação aos morfismos próprios: I. A propriedade de troca.}
+\label{subsection:III.7.7.fr}
+
+Os três números que seguem são, no essencial, traduções, na
+linguagem dos morfismos de pré-esquemas, dos resultados dos números precedentes.
+
+\begin{env}[7.7.1]\EGAAddedLabel{editorial.III.7.7.1}
+Seja $f:X\to Y$ um morfismo quase-compacto e separado de pré-esquemas, e seja
+$\mathscr P_\bullet$ um complexo de $\mathscr O_X$-Módulos quase-coerentes, cujo
+operador de derivação é de grau $-1$; suponhamos, além disso, que os
+$\mathscr O_X$-Módulos $\mathscr P_i$ são $Y$-\emph{planos} ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.7.1}{6.7.1}).
+\oldpage[III]{198}
+Vamos considerar o $\partial$-funtor
+$\mathscr M\leadsto\mathscr T_\bullet(\mathscr M)$ (também denotado por
+$\mathscr T_\bullet(\mathscr P_\bullet,\mathscr M)$) na categoria dos
+$\mathscr O_Y$-Módulos quase-coerentes, com valores na categoria dos
+$\mathscr O_Y$-Módulos quase-coerentes (em virtude de (\EGALink{III.6.2.3}{6.2.3})), definido por
+\[
+  \mathscr T_n(\mathscr P_\bullet,\mathscr M)
+  =\mathscr T_n(\mathscr M)
+  =\mathscr H^{-n}
+    \bigl(f,\mathscr P^\bullet\otimes_{\mathscr O_Y}\mathscr M\bigr)
+  \qquad\text{para }n\in\mathbf Z,
+  \tag{7.7.1.1}\label{III.7.7.1.1.fr}
+\]
+onde $\mathscr P^\bullet$ é o complexo cujo termo de grau $j$ é
+$\mathscr P_{-j}$, o operador de derivação sendo, portanto, então de grau $+1$. O funtor
+$\mathscr T_\bullet$ assim definido é um \emph{funtor homológico} em
+$\mathscr M$ (\EGALink{III.6.2.6}{6.2.6}).
+\end{env}
+
+\begin{env}[7.7.2]\EGAAddedLabel{editorial.III.7.7.2}
+Seja $g:Y'\to Y$ um morfismo, e ponhamos
+$X'=X_{(Y')}=X\times_Y Y'$ e $f'=f_{(Y')}:X'\longrightarrow Y'$,
+que é um morfismo quase-compacto e separado; seja, por outro lado,
+$\mathscr P'_\bullet=\mathscr P_\bullet\otimes_{\mathscr O_Y}\mathscr O_{Y'}$;
+ele é um complexo de $\mathscr O_{X'}$-Módulos quase-coerentes que são
+$Y'$-\emph{planos} em virtude de (\textbf{I}, \EGALink{I.9.1.12}{9.1.12}) e ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.2.1}{6.2.1}). Poremos
+(com as mesmas convenções sobre os graus)
+\[
+  \mathscr T^{Y'}_\bullet(\mathscr M')
+  =\mathscr H^\bullet
+    \bigl(f',\mathscr P'^\bullet\otimes_{\mathscr O_{Y'}}\mathscr M'\bigr)
+  =\mathscr H^\bullet
+    \bigl(f',\mathscr P^\bullet\otimes_{\mathscr O_Y}\mathscr M'\bigr)
+  \tag{7.7.2.1}\label{III.7.7.2.1.fr}
+\]
+que é um funtor homológico no $\mathscr O_{Y'}$-Módulo quase-coerente
+$\mathscr M'$. Quando $Y'$ é um esquema afim de anel $A'$, escrever-se-á
+$\mathscr T^{A'}_\bullet$ em vez de $\mathscr T^{Y'}_\bullet$; para todo
+$A'$-módulo $M'$, tem-se então
+$\mathscr T^{A'}_\bullet(\widetilde{M}')=\bigl(\Gamma(Y',\mathscr T^{Y'}_\bullet(\widetilde{M}'))\bigr)^\sim$;
+põe-se
+$T^{A'}_\bullet(M')=\Gamma(Y',\mathscr T^{Y'}_\bullet(\widetilde{M}'))$,
+que é um funtor homológico de $A'$-módulos, com valores na categoria dos
+$A'$-módulos.
+Observe-se que, se $Y=\operatorname{Spec}(A)$ é também afim, o funtor de
+$A'$-módulos $T^{A'}_\bullet$ coincide com o funtor obtido por extensão dos
+escalares de $A$ a $A'$ a partir do funtor homológico de $A$-módulos
+$T^A_\bullet$ (\EGALink{III.7.1.3}{7.1.3}): com efeito, seja $g:Y'\to Y$ o morfismo correspondente ao
+homomorfismo de anéis $A\to A'$, e seja $g':X'\to X$ o morfismo
+correspondente, que é afim (\textbf{II}, \EGALink{II.1.6.2}{1.6.2}); se $\mathfrak U$ é uma cobertura
+aberta afim de $X$, $\mathfrak U'=g'^{-1}(\mathfrak U)$ é uma cobertura
+aberta afim de $X'$; em virtude de (\EGALink{III.6.2.2}{6.2.2}), tudo se reduz a ver que
+$C^\bullet\bigl(\mathfrak U,\mathscr P_\bullet\otimes_{\mathscr O_Y}g_*(\mathscr M')\bigr)=C^\bullet\bigl(\mathfrak U',\mathscr P_\bullet\otimes_{\mathscr O_Y}\mathscr M'\bigr)$,
+e, finalmente, que, para todo aberto afim $U$ de $X$, pondo
+$U'=g'^{-1}(U)$, tem-se
+$\Gamma\bigl(U,\mathscr P_\bullet\otimes_{\mathscr O_Y}g_*(\mathscr M')\bigr)=\Gamma\bigl(U',\mathscr P_\bullet\otimes_{\mathscr O_Y}\mathscr M'\bigr)$,
+o que é trivial (\textbf{I}, \EGALink{I.1.3}{1.3} e \EGALink{I.3.2}{3.2}).
+
+Em particular, se $U$ é um aberto de $Y$, tem-se, para todo
+$\mathscr O_Y$-Módulo quase-coerente $\mathscr M$,
+\[
+  \mathscr T^U_\bullet(\mathscr M|U)
+  =\bigl(\mathscr T_\bullet(\mathscr M)\bigr)|U.
+  \tag{7.7.2.2}\label{III.7.7.2.2.fr}
+\]
+\end{env}
+
+\begin{env}[7.7.3]\EGAAddedLabel{editorial.III.7.7.3}
+Para todo $\mathscr O_Y$-Módulo quase-coerente $\mathscr M$, tem-se um
+homomorfismo canônico, funtorial em $\mathscr M$:
+\[
+  \mathscr T_p(\mathscr O_Y)\otimes_{\mathscr O_Y}\mathscr M
+  \longrightarrow
+  \mathscr T_p(\mathscr M).
+  \tag{7.7.3.1}\label{III.7.7.3.1.fr}
+\]
+
+Com efeito, se $Y$ é afim, esse homomorfismo foi definido em (\EGALink{III.7.2.2}{7.2.2}); essa
+definição estende-se sem dificuldade ao caso geral, observando que, se $U$, $V$ são
+dois abertos afins de $Y$ tais que $V\subset U$, o diagrama
+\oldpage[III]{199}
+\[
+\xymatrix@C=18pt@R=32pt{
+  {\begin{gathered}
+    \bigl(\mathscr T_p(\mathscr O_Y)
+      \otimes_{\mathscr O_Y}\mathscr M\bigr)|U\\
+    =\mathscr T^U_p(\mathscr O_Y|U)
+      \otimes_{\mathscr O_Y|U}(\mathscr M|U)
+  \end{gathered}}
+  \ar[r]\ar[d]
+  &
+  {\begin{gathered}
+    \mathscr T^U_p(\mathscr M|U)\\
+    =\bigl(\mathscr T_p(\mathscr M)\bigr)|U
+  \end{gathered}}
+  \ar[d]
+  \\
+  {\begin{gathered}
+    \bigl(\mathscr T_p(\mathscr O_Y)
+      \otimes_{\mathscr O_Y}\mathscr M\bigr)|V\\
+    =\mathscr T^V_p(\mathscr O_Y|V)
+      \otimes_{\mathscr O_Y|V}(\mathscr M|V)
+  \end{gathered}}
+  \ar[r]
+  &
+  {\begin{gathered}
+    \mathscr T^V_p(\mathscr M|V)\\
+    =\bigl(\mathscr T_p(\mathscr M)\bigr)|V
+  \end{gathered}}
+}
+\]
+é comutativo por (\EGALink{III.7.2.3.3}{7.2.3.3}).
+
+Para todo morfismo $g:Y'\to Y$, tem-se um homomorfismo canônico
+\[
+  \mathscr T_p(\mathscr O_Y)\otimes_{\mathscr O_Y}\mathscr O_{Y'}
+  \longrightarrow
+  \mathscr T^{Y'}_p(\mathscr O_{Y'})
+  \tag{7.7.3.2}\label{III.7.7.3.2.fr}
+\]
+que não é senão o caso particular de (6.7.11.2) (para os termos limites)
+no caso em que $S=Y$, $v_1=f$, $v_2=1_Y$, $\mathscr P^{(2)}_\bullet$ é reduzido ao
+único termo $\mathscr M$ de grau 0.
+
+Quando $Y=\operatorname{Spec}(A)$, $Y'=\operatorname{Spec}(A')$ são afins,
+(\EGALink{III.7.7.3.2}{7.7.3.2}) não é senão o homomorfismo de feixes correspondente ao
+homomorfismo canônico de $A'$-módulos definido em (\EGALink{III.7.2.2}{7.2.2})
+\[
+  T^A_p(A)\otimes_A A'
+  \longrightarrow
+  T^{A'}_p(A')=T^A_p(A')
+\]
+como resulta facilmente de (\EGALink{III.6.7.11}{6.7.11}) (pois, no caso considerado, pode-se tomar
+$\mathfrak U'^{(i)}=u_i^{-1}(\mathfrak U^{(i)})$ em (\EGALink{III.6.7.11}{6.7.11})).
+\end{env}
+
+\begin{env}[7.7.4]\EGAAddedLabel{editorial.III.7.7.4}
+Quando $f$ é um morfismo \emph{próprio}, $Y=\operatorname{Spec}(A)$ um esquema
+afim noetheriano e $\mathscr P_\bullet$ um complexo de
+$\mathscr O_X$-Módulos coerentes e $Y$-planos \emph{limitado inferiormente}, viu-se
+(\EGALink{III.6.10.5}{6.10.5}) que se pode escrever, a menos de um isomorfismo,
+$\mathscr T_p(\mathscr M)=\mathscr H_p\bigl(\mathscr L_\bullet\otimes_{\mathscr O_Y}\mathscr M\bigr)$,
+com $\mathscr L_\bullet=\widetilde{L}_\bullet$,
+onde $L_\bullet$ é um complexo de $A$-módulos \emph{livres de tipo finito limitado
+inferiormente}; o funtor $\mathscr T_\bullet$ é, portanto, do tipo que foi
+estudado em detalhe em (\EGALink{III.7.4}{7.4}) e (\EGALink{III.7.6}{7.6}). Vamos traduzir os resultados desse
+estudo:
+\end{env}
+
+\begin{theorem}[7.7.5]\EGAAddedLabel{editorial.III.7.7.5}
+Sejam $Y$ um pré-esquema localmente noetheriano, $(U_\alpha)$ uma cobertura de
+$Y$ formada de abertos afins, $f:X\to Y$ um morfismo próprio,
+$\mathscr P_\bullet$ um complexo de $\mathscr O_X$-Módulos coerentes e $Y$-planos
+limitado inferiormente. O funtor homológico $\mathscr T_\bullet(\mathscr M)$
+definido por (\EGALink{III.7.7.1.1}{7.7.1.1}) possui então as seguintes propriedades:
+
+\medskip
+\noindent
+\textnormal{I) (A propriedade de semicontinuidade)}\footnote{Um caso particular desse
+teorema já se encontra na nota [3] de Chow-Igusa. A propriedade de
+semicontinuidade foi descoberta, no âmbito dos espaços analíticos (e sob
+hipóteses bastante particulares), por Kodaira-Spencer (On the variations of
+almost-complex structures, \emph{Algebraic Geometry and Topology, A Symposium in
+honor of S. Lefschetz}, Princeton Series n\textsuperscript{o} 12, p. 139-150,
+Princeton, 1957), e a versão geral foi demonstrada por Grauert [5].}.
+A função
+\[
+  y\leadsto
+  d_p(y)
+  =
+  \operatorname{rang}_{\mathbf{k}(y)}
+    T_p^{\mathbf{k}(y)}(\boldsymbol{k}(y))
+  \tag{7.7.5.1}\label{III.7.7.5.1.fr}
+\]
+é semicontínua superiormente.
+
+\oldpage[III]{200}
+\medskip
+\noindent
+\textnormal{II) (A propriedade de troca).}
+Para um inteiro $p$ dado, as seguintes condições são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $\mathscr T_p$ é exato à direita.
+
+  \item[\textup{a$'$)}] $\mathscr T_p(\mathscr M)$ é isomorfo a um funtor da forma
+    $\mathscr N\otimes_{\mathscr O_Y}\mathscr M$ ($\mathscr N$ sendo necessariamente
+    isomorfo a $\mathscr T_p(\mathscr O_Y)=\mathscr H^{-p}(f,\mathscr P^\bullet)$).
+
+  \item[\textup{a$''$)}] O homomorfismo canônico funtorial (\EGALink{III.7.7.3.1}{7.7.3.1}) é um
+    isomorfismo.
+
+  \item[\textup{b)}] $\mathscr T_{p-1}$ é exato à esquerda.
+
+  \item[\textup{b$'$)}] Existe um $\mathscr O_Y$-Módulo $\mathscr Q$ (necessariamente
+    coerente, e determinado a menos de um único isomorfismo) e um isomorfismo de
+    funtores
+    \[
+      \mathscr T_{p-1}(\mathscr M)
+      \xrightarrow{\sim}
+      \mathscr{H}\!om_{\mathscr O_Y}(\mathscr Q,\mathscr M).
+      \tag{7.7.5.2}\label{III.7.7.5.2.fr}
+    \]
+
+  \item[\textup{c)}] Denotando por $A_\alpha$ o anel do aberto afim $U_\alpha$,
+    para todo índice $\alpha$ o funtor de $A_\alpha$-módulos
+    $T_p^{A_\alpha}$ é exato à direita.
+
+  \item[\textup{d)}] Para todo morfismo $g:Y'\to Y$, o homomorfismo canônico
+    \[
+      \mathscr T_p(\mathscr O_Y)
+      \otimes_{\mathscr O_Y}\mathscr O_{Y'}
+      \longrightarrow
+      \mathscr T_p^{Y'}(\mathscr O_{Y'})
+      \tag{7.7.5.3}\label{III.7.7.5.3.fr}
+    \]
+    é um isomorfismo.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+A propriedade de semicontinuidade é local em $Y$ e resulta, portanto, da
+observação (\EGALink{III.7.7.4}{7.7.4}) e de (\EGALink{III.7.6.9}{7.6.9}). É claro que \emph{a$''$)} implica \emph{a$'$)} e que
+\emph{a$'$)} implica \emph{a)}. A equivalência de \emph{a)}, \emph{a$''$)}, \emph{b)} e \emph{b$'$)} foi demonstrada
+em (\EGALink{III.7.3.1}{7.3.1}) e (\EGALink{III.7.4.6}{7.4.6}), levando em conta a observação (\EGALink{III.7.7.4}{7.7.4}), quando $Y$ é
+\emph{afim}. Para passar ao caso geral, provemos primeiro que \emph{a)} é equivalente a \emph{c)},
+o que provará o caráter \emph{local} em $Y$ da propriedade \emph{a)}; a demonstração
+aplicar-se-á igualmente para provar o caráter local de \emph{a$''$)} e \emph{b)}. Como é
+claro que \emph{c)} implica \emph{a)}, tudo se reduz a provar a recíproca. Basta,
+evidentemente, mostrar que, para todo aberto afim $U$ de $Y$ e toda sequência
+exata
+$0\longrightarrow\mathscr F'\longrightarrow\mathscr F\longrightarrow\mathscr F''\longrightarrow0$
+de $(\mathscr O_Y|U)$-Módulos quase-coerentes, existe uma sequência exata
+$0\longrightarrow\mathscr G'\longrightarrow\mathscr G\longrightarrow\mathscr G''\longrightarrow0$
+de $\mathscr O_Y$-Módulos quase-coerentes tal que
+$\mathscr F'=\mathscr G'|U$, $\mathscr F=\mathscr G|U$, $\mathscr F''=\mathscr G''|U$;
+ora, isso resulta imediatamente da hipótese de que $Y$ é localmente noetheriano, e
+de (\textbf{I}, \EGALink{I.9.4.2}{9.4.2}): estende-se, com efeito, $\mathscr F$ a um $\mathscr O_Y$-Módulo
+quase-coerente $\mathscr G$, $\mathscr F'$ a um sub-$\mathscr O_Y$-Módulo
+$\mathscr G'$ de $\mathscr G$, e basta tomar
+$\mathscr G''=\mathscr G/\mathscr G'$.
+
+Para demonstrar a equivalência de \emph{b)} e \emph{b$'$)} no caso geral, observemos que,
+quando $Y$ é afim, sabe-se que $\mathscr Q$ é determinado a menos de um único
+isomorfismo; se então $U$ é um aberto afim do esquema afim $Y$, deduz-se
+daí que existe um isomorfismo funtorial
+$\mathscr T_{p-1}^{U}(\mathscr M|U)\xrightarrow{\sim}\mathscr{H}\!om_{\mathscr O_Y|U}(\mathscr Q|U,\mathscr M|U)$.
+No caso geral, para todo aberto afim $U$ de $Y$, há um
+$(\mathscr O_Y|U)$-Módulo coerente $\mathscr Q_U$ e um isomorfismo funtorial
+$\mathscr T_{p-1}^{U}(\mathscr M|U)\to\mathscr{H}\!om_{\mathscr O_Y|U}(\mathscr Q_U,\mathscr M|U)$;
+a observação precedente mostra que, se $V$ é um aberto afim contido em $U$,
+tem-se $\mathscr Q_U|V=\mathscr Q_V$; donde a existência e a unicidade do
+$\mathscr O_Y$-Módulo $\mathscr Q$ que satisfaz (\EGALink{III.7.7.5.2}{7.7.5.2}).
+
+Resta, finalmente, mostrar a equivalência de \emph{a)} e \emph{d)}; é claro que \emph{d)} é de
+caráter local em $Y$, e viu-se acima que o mesmo vale para \emph{a)}; além
+disso, \emph{d)} é também local em $Y'$. Ora, quando $Y=\operatorname{Spec}(A)$,
+$Y'=\operatorname{Spec}(A')$, viu-se que $T_\bullet^{A'}$ é o funtor obtido
+\oldpage[III]{201}
+a partir de $T_\bullet^A$ por extensão dos escalares a $A'$, e é claro
+então que \emph{a$'$)} implica que (\EGALink{III.7.7.5.3}{7.7.5.3}) é um isomorfismo. Reciprocamente, suponhamos
+ainda $Y=\operatorname{Spec}(A)$ afim e seja $A'$ a $A$-álgebra
+$A\oplus M$, onde $M$ é um $A$-módulo qualquer, a multiplicação em $A'$
+sendo dada por
+$(a_1,m_1)(a_2,m_2)=(a_1a_2,a_1m_2+a_2m_1)$;
+então
+\[
+  T_p^{A'}(A')
+  =
+  T_p(A\oplus M)
+  =
+  T_p(A)\oplus T_p(M),
+\]
+e a hipótese de que (\EGALink{III.7.7.5.3}{7.7.5.3}) seja bijetivo implica que o mesmo vale para
+a aplicação canônica
+$T_p(A)\otimes_A M\longrightarrow T_p(M)$,
+em outras palavras, \emph{d)} implica \emph{a$''$)}, o que conclui a demonstração.
+\end{proof}
+
+\begin{theorem}[7.7.6]\EGAAddedLabel{editorial.III.7.7.6}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo próprio,
+$\mathscr F$ um $\mathscr O_X$-Módulo coerente e $Y$-plano. Existe então um
+$\mathscr O_Y$-Módulo coerente $\mathscr Q$ (determinado a menos de um único isomorfismo)
+e um isomorfismo de funtores no $\mathscr O_Y$-Módulo quase-coerente
+$\mathscr M$:
+\[
+  f_*(\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+  \xrightarrow{\sim}
+  \mathscr{H}\!om_{\mathscr O_Y}(\mathscr Q,\mathscr M)
+  \tag{7.7.6.1}\label{III.7.7.6.1.fr}
+\]
+\textup{(donde um isomorfismo de funtores}
+\[
+  \Gamma(X,\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+  \xrightarrow{\sim}
+  \operatorname{Hom}_{\mathscr O_Y}(\mathscr Q,\mathscr M).)
+  \tag{7.7.6.2}\label{III.7.7.6.2.fr}
+\]
+\end{theorem}
+
+\begin{proof}
+Com efeito, como $\mathscr M\leadsto\mathscr F\otimes_{\mathscr O_Y}\mathscr M$ é
+exato (\textbf{0}\textsubscript{I}, \EGALink{0.6.7.4}{6.7.4}) e $f_*$ exato à esquerda, o funtor
+$\mathscr M\leadsto f_*(\mathscr F\otimes_{\mathscr O_Y}\mathscr M)$ é exato à
+esquerda. Basta então aplicar a equivalência de (\EGALink{III.7.7.5}{7.7.5}, \emph{b)}) e (\EGALink{III.7.7.5}{7.7.5},
+\emph{b$'$)}) para $p=1$.
+\end{proof}
+
+\begin{corollary}[7.7.7]\EGAAddedLabel{editorial.III.7.7.7}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo próprio,
+$\mathscr F$, $\mathscr F'$ dois $\mathscr O_X$-Módulos coerentes e $Y$-planos,
+$u:\mathscr F\to\mathscr F'$ um homomorfismo. Consideremos os dois funtores no
+$\mathscr O_Y$-Módulo quase-coerente $\mathscr M$:
+\begin{align*}
+  \mathscr T(\mathscr M)
+  &=
+  \operatorname{Ker}
+  \bigl(
+    f_*(\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+    \longrightarrow
+    f_*(\mathscr F'\otimes_{\mathscr O_Y}\mathscr M)
+  \bigr)\\
+  T(\mathscr M)
+  &=
+  \Gamma(Y,\mathscr T(\mathscr M))\\
+  &=
+  \operatorname{Ker}
+  \bigl(
+    \Gamma(X,\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+    \longrightarrow
+    \Gamma(X,\mathscr F'\otimes_{\mathscr O_Y}\mathscr M)
+  \bigr).
+\end{align*}
+
+Então existe um $\mathscr O_Y$-Módulo coerente $\mathscr R$ (determinado a menos de
+um único isomorfismo) e isomorfismos de funtores
+\[
+  \mathscr T(\mathscr M)
+  \xrightarrow{\sim}
+  \mathscr{H}\!om_{\mathscr O_Y}(\mathscr R,\mathscr M)
+  \tag{7.7.7.1}\label{III.7.7.7.1.fr}
+\]
+\[
+  T(\mathscr M)
+  \xrightarrow{\sim}
+  \operatorname{Hom}_{\mathscr O_Y}(\mathscr R,\mathscr M).
+  \tag{7.7.7.2}\label{III.7.7.7.2.fr}
+\]
+\end{corollary}
+
+\begin{proof}
+Pode-se limitar-se a demonstrar (\EGALink{III.7.7.7.2}{7.7.7.2}); isso provará, com efeito, (\EGALink{III.7.7.7.1}{7.7.7.1})
+no caso em que $Y$ é afim, e passar-se-á daí ao caso geral raciocinando
+como na demonstração da equivalência de (\EGALink{III.7.7.5}{7.7.5}, \emph{b)} e \emph{b$'$)}), graças à
+unicidade, a menos de um único isomorfismo, de um representante de um funtor
+representável (\textbf{0}, \EGALink{0.8.1.8}{8.1.8}). Resulta de (\EGALink{III.7.7.6}{7.7.6}) que existem dois
+$\mathscr O_Y$-Módulos coerentes $\mathscr Q$, $\mathscr Q'$ que definem
+isomorfismos funtoriais
+\[
+  \Gamma(X,\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+  \xrightarrow{\sim}
+  \operatorname{Hom}_{\mathscr O_Y}(\mathscr Q,\mathscr M),
+  \qquad
+  \Gamma(X,\mathscr F'\otimes_{\mathscr O_Y}\mathscr M)
+  \xrightarrow{\sim}
+  \operatorname{Hom}_{\mathscr O_Y}(\mathscr Q',\mathscr M).
+\]
+
+Ora, $u:\mathscr F\to\mathscr F'$ define canonicamente um morfismo de funtores
+\[
+  \Gamma(X,\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+  \longrightarrow
+  \Gamma(X,\mathscr F'\otimes_{\mathscr O_Y}\mathscr M);
+\]
+\oldpage[III]{202}
+a este último corresponde um único homomorfismo
+$v:\mathscr Q'\to\mathscr Q$ de $\mathscr O_Y$-Módulos tal que o diagrama
+\[
+\xymatrix@C=42pt@R=28pt{
+  \Gamma(X,\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+    \ar[r]\ar[d]_-{\wr}
+  &
+  \Gamma(X,\mathscr F'\otimes_{\mathscr O_Y}\mathscr M)
+    \ar[d]_-{\wr}
+  \\
+  \operatorname{Hom}_{\mathscr O_Y}(\mathscr Q,\mathscr M)
+    \ar[r]
+  &
+  \operatorname{Hom}_{\mathscr O_Y}(\mathscr Q',\mathscr M)
+}
+\]
+seja comutativo (\textbf{0}, \EGALink{0.8.1.4}{8.1.4}). Como o funtor contravariante
+$\mathscr N\leadsto\operatorname{Hom}_{\mathscr O_Y}(\mathscr N,\mathscr M)$ é
+exato à esquerda na categoria dos $\mathscr O_Y$-Módulos, basta tomar
+$\mathscr R=\operatorname{Coker}(v)$ para obter o isomorfismo (\EGALink{III.7.7.7.2}{7.7.7.2})
+procurado.
+\end{proof}
+
+\begin{corollary}[7.7.8]\EGAAddedLabel{editorial.III.7.7.8}
+Sob as hipóteses de \textup{(\EGALink{III.7.7.6}{7.7.6})} relativas a $X$, $Y$ e $f$, sejam $\mathscr F$,
+$\mathscr G$ dois $\mathscr O_X$-Módulos coerentes que satisfazem as seguintes
+condições: \textup{(i)} $\mathscr F$ é $Y$-plano; \textup{(ii)} $\mathscr G$ é isomorfo ao
+conúcleo de um homomorfismo de $\mathscr O_X$-Módulos localmente livres de tipo
+finito $\mathscr E_1\to\mathscr E_0$. Consideremos os dois funtores no
+$\mathscr O_Y$-Módulo quase-coerente $\mathscr M$:
+\begin{align*}
+  \mathscr T(\mathscr M)
+  &=
+  f_*
+  \bigl(
+    \mathscr{H}\!om_{\mathscr O_X}
+      (\mathscr G,\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+  \bigr)\\
+  T(\mathscr M)
+  &=
+  \Gamma(Y,\mathscr T(\mathscr M))
+  =
+  \operatorname{Hom}_{\mathscr O_X}
+    (\mathscr G,\mathscr F\otimes_{\mathscr O_Y}\mathscr M).
+\end{align*}
+
+Então existe um $\mathscr O_Y$-Módulo coerente $\mathscr N$ (determinado a menos de
+um único isomorfismo) e isomorfismos de funtores
+\[
+  \mathscr T(\mathscr M)
+  \xrightarrow{\sim}
+  \mathscr{H}\!om_{\mathscr O_Y}(\mathscr N,\mathscr M)
+  \tag{7.7.8.1}\label{III.7.7.8.1.fr}
+\]
+\[
+  T(\mathscr M)
+  \xrightarrow{\sim}
+  \operatorname{Hom}_{\mathscr O_Y}(\mathscr N,\mathscr M).
+  \tag{7.7.8.2}\label{III.7.7.8.2.fr}
+\]
+\end{corollary}
+
+\begin{proof}
+Em virtude do isomorfismo funtorial ($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.4.2.1}{5.4.2.1}), têm-se
+isomorfismos funtoriais em $\mathscr M$
+\begin{align*}
+  \mathscr{H}\!om_{\mathscr O_X}
+    (\mathscr E_i,\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+  &\xrightarrow{\sim}
+  \check{\mathscr E}_i
+    \otimes_{\mathscr O_X}
+    (\mathscr F\otimes_{\mathscr O_Y}\mathscr M)\\
+  &\xrightarrow{\sim}
+  (\check{\mathscr E}_i\otimes_{\mathscr O_X}\mathscr F)
+    \otimes_{\mathscr O_Y}\mathscr M\\
+  &\xrightarrow{\sim}
+  \mathscr{H}\!om_{\mathscr O_X}(\mathscr E_i,\mathscr F)
+    \otimes_{\mathscr O_Y}\mathscr M
+\end{align*}
+para $i=0,1$. Ponhamos
+$\mathscr F_i=\mathscr{H}\!om_{\mathscr O_X}(\mathscr E_i,\mathscr F)$ para
+$i=0,1$; eles são $\mathscr O_X$-Módulos coerentes ($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.3.5}{5.3.5})
+e $Y$-planos ($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.4.2}{5.4.2}); seja
+$u=\mathscr{H}\!om(v,1_{\mathscr F}):\mathscr F_0\to\mathscr F_1$. Em virtude
+da exatidão à esquerda do funtor
+$\mathscr H\leadsto\mathscr{H}\!om_{\mathscr O_X}
+(\mathscr H,\mathscr F\otimes_{\mathscr O_Y}\mathscr M)$, têm-se isomorfismos
+funtoriais em $\mathscr M$
+\begin{align*}
+  \mathscr{H}\!om_{\mathscr O_X}
+    (\mathscr G,\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+  &\xrightarrow{\sim}
+  \operatorname{Ker}
+  \bigl(
+    \mathscr{H}\!om_{\mathscr O_X}
+      (\mathscr E_0,\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+    \longrightarrow
+    \mathscr{H}\!om_{\mathscr O_X}
+      (\mathscr E_1,\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+  \bigr)\\
+  &\xrightarrow{\sim}
+  \operatorname{Ker}
+  \bigl(
+    \mathscr F_0\otimes_{\mathscr O_Y}\mathscr M
+    \longrightarrow
+    \mathscr F_1\otimes_{\mathscr O_Y}\mathscr M
+  \bigr)
+\end{align*}
+
+Pois $f_*$ é exato à esquerda, deduz-se daí um isomorfismo funtorial
+\[
+  f_*
+  \bigl(
+    \mathscr{H}\!om_{\mathscr O_X}
+      (\mathscr G,\mathscr F\otimes_{\mathscr O_Y}\mathscr M)
+  \bigr)
+  \xrightarrow{\sim}
+  \operatorname{Ker}
+  \bigl(
+    f_*(\mathscr F_0\otimes_{\mathscr O_Y}\mathscr M)
+    \longrightarrow
+    f_*(\mathscr F_1\otimes_{\mathscr O_Y}\mathscr M)
+  \bigr)
+\]
+e basta então aplicar (\EGALink{III.7.7.7}{7.7.7}).
+\end{proof}
+
+\oldpage[III]{203}
+\begin{remarks}[7.7.9]\EGAAddedLabel{editorial.III.7.7.9}
+\textnormal{(i)} Em (\EGALink{III.7.7.6}{7.7.6}), (\EGALink{III.7.7.7}{7.7.7}), (\EGALink{III.7.7.8}{7.7.8}), a formação dos
+$\mathscr O_Y$-Módulos $\mathscr Q$, $\mathscr R$, $\mathscr N$ \emph{comuta com as
+mudanças de base}. Por exemplo (conservando as notações de (\EGALink{III.7.7.2}{7.7.2})), no
+caso (\EGALink{III.7.7.6}{7.7.6}), tem-se, para todo $\mathscr O_{Y'}$-Módulo quase-coerente
+$\mathscr M'$, o isomorfismo
+\[
+  f'_*(\mathscr F\otimes_{\mathscr O_Y}\mathscr M')
+  \xrightarrow{\sim}
+  \mathscr{H}\!om_{\mathscr O_{Y'}}(g^*(\mathscr Q),\mathscr M')
+\]
+pois, em virtude da observação feita em (\EGALink{III.7.7.2}{7.7.2}), tudo se reduz a ver que se tem
+\[
+  \operatorname{Hom}_{\mathscr O_Y}(\mathscr Q,g_*(\mathscr M'))
+  =
+  \operatorname{Hom}_{\mathscr O_{Y'}}(g^*(\mathscr Q),\mathscr M')
+\]
+o que não é senão ($\mathbf{0}_{\mathrm I}$, \EGALink{0.4.4.3.1}{4.4.3.1}). Do mesmo modo, quando, em (\EGALink{III.7.7.7}{7.7.7}),
+se substituem $Y$, $f$, $\mathscr M$, $\mathscr F$, $\mathscr F'$ por $Y'$, $f'$,
+$\mathscr M'$, $\mathscr F\otimes_{\mathscr O_X}\mathscr O_{X'}$,
+$\mathscr F'\otimes_{\mathscr O_X}\mathscr O_{X'}$, é preciso substituir
+$\mathscr R$ por $g^*(\mathscr R)$. Finalmente, em (\EGALink{III.7.7.8}{7.7.8}), quando se substituem $X$,
+$Y$, $f$, $\mathscr M$, $\mathscr F$ por $X'$, $Y'$, $f'$, $\mathscr M'$,
+$\mathscr F\otimes_{\mathscr O_X}\mathscr O_{X'}$, e $\mathscr G$ por
+$\mathscr G'=\mathscr G\otimes_{\mathscr O_Y}\mathscr O_{X'}$, é preciso substituir
+$\mathscr N$ por $g^*(\mathscr N)$: isso resulta do fato de que se tem ainda uma
+sequência exata
+$\mathscr E'_1\longrightarrow\mathscr E'_0\longrightarrow\mathscr G'\longrightarrow0$ com
+$\mathscr E'_i=\mathscr E_i\otimes_{\mathscr O_Y}\mathscr O_{X'}$
+e de que
+$  \check{\mathscr E}'_i
+  \otimes_{\mathscr O_{X'}}
+  (\mathscr F\otimes_{\mathscr O_Y}\mathscr M')
+  =
+  \check{\mathscr E}_i
+  \otimes_{\mathscr O_X}
+  (\mathscr F\otimes_{\mathscr O_Y}\mathscr M')$ ($i=0,1$).
+
+\medskip
+\textnormal{(ii)} A condição (ii) do enunciado de (\EGALink{III.7.7.8}{7.7.8}) relativa a
+$\mathscr G$ é sempre satisfeita para um $\mathscr O_X$-Módulo coerente
+$\mathscr G$ qualquer quando existe um $\mathscr O_X$-Módulo invertível
+$Y$-\emph{amplo}, por exemplo, quando $Y$ é afim e $f:X\to Y$ é um morfismo
+\emph{projetivo}. Basta então notar (levando em conta (\textbf{II}, \EGALink{II.5.5.1}{5.5.1})) que existe um
+$\mathscr O_X$-Módulo localmente livre de tipo finito $\mathscr E_0$ tal que
+$\mathscr G$ seja isomorfo a um quociente de $\mathscr E_0$ (\textbf{II}, \EGALink{II.2.7.10}{2.7.10}); como
+$\mathscr E_0$ e $\mathscr G$ são coerentes, o mesmo vale para o núcleo
+$\mathscr G_1$ de $\mathscr E_0\to\mathscr G$, e, aplicando o mesmo resultado
+a $\mathscr G_1$, obtém-se de fato uma sequência exata
+$\mathscr E_1\to\mathscr E_0\to\mathscr G\to0$ onde $\mathscr E_0$ e
+$\mathscr E_1$ são localmente livres de tipo finito.
+
+\medskip
+\textnormal{(iii)} Provaremos no cap. V que, em (\EGALink{III.7.7.8}{7.7.8}), a hipótese
+restritiva (ii) é \emph{supérflua}.
+\end{remarks}
+
+\begin{proposition}[7.7.10]\EGAAddedLabel{editorial.III.7.7.10}
+\textnormal{(critérios locais para a propriedade de troca).} Sob as condições
+gerais de \textup{(\EGALink{III.7.7.5}{7.7.5})}, sejam $y$ um ponto de $Y$, $p$ um inteiro. As seguintes
+propriedades são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] O funtor $T_p^{\mathscr O_y}$ é exato à direita.
+
+  \item[\textup{b)}] O homomorfismo canônico
+    $      T_p^{\mathscr O_y}(\mathscr O_y)
+      \longrightarrow
+      T_p^{\mathscr O_y}(\boldsymbol{k}(y))$
+    é sobrejetivo.
+
+  \item[\textup{c)}] Para todo inteiro $n$, o homomorfismo canônico
+    $      T_p^{\mathscr O_y}
+      (\mathscr O_y/\mathfrak m_y^{n+1})
+      \longrightarrow
+      T_p^{\mathscr O_y}(\boldsymbol{k}(y))$
+    é sobrejetivo.
+\end{enumerate}
+
+Além disso, o conjunto dos $y\in Y$ que satisfazem essas condições é o maior
+conjunto aberto $U$ de $Y$ tal que $\mathscr T_p^U$ seja exato à direita.
+\end{proposition}
+
+\begin{proof}
+Levando em conta (\EGALink{III.7.7.4}{7.7.4}), a equivalência de \emph{a)}, \emph{b)} e \emph{c)} resulta de (\EGALink{III.7.4.7}{7.4.7}) e
+(\EGALink{III.7.5.2}{7.5.2}). O fato de que o conjunto $U$ onde $T_p^{\mathscr O_y}$ é exato à direita
+é aberto é também consequência de (\EGALink{III.7.4.4}{7.4.4}), e, reciprocamente, se
+$\mathscr T_p^V$ é exato à direita, o mesmo vale para
+$T_p^{\mathscr O_y}$ para todo $y\in V$, pela condição \emph{c)} de (\EGALink{III.7.7.5}{7.7.5}) e
+(\EGALink{III.7.6.1}{7.6.1}).
+\end{proof}
+
+\begin{corollary}[7.7.11]\EGAAddedLabel{editorial.III.7.7.11}
+Se $\mathscr T_p$ é exato à direita \textup{(resp.} à esquerda\textup{)}, então, para todo morfismo
+$g:Y'\to Y$, $\mathscr T_p^{Y'}$ é exato à direita \textup{(resp.} à esquerda\textup{)}. A
+recíproca é verdadeira quando o morfismo $g$ é fielmente plano.
+\end{corollary}
+
+\oldpage[III]{204}
+\begin{proof}
+A primeira afirmação é consequência imediata de (\EGALink{III.7.6.1}{7.6.1}) e do fato de que a
+questão é local em $Y$ e $Y'$, por (\EGALink{III.7.7.5}{7.7.5}, \emph{c)} e \emph{b)}). Para demonstrar
+a segunda afirmação, basta ver que, para todo $y\in Y$,
+$T_p^{\mathscr O_y}$ é exato à direita (resp. à esquerda), em virtude de (\EGALink{III.7.7.10}{7.7.10}).
+Mas, por hipótese, existe $y'\in Y'$ tal que $g(y')=y$, e
+$\mathscr O_{y'}$ é um $\mathscr O_y$-módulo fielmente plano; a conclusão
+resulta então da hipótese e de (\EGALink{III.7.6.1}{7.6.1}).
+\end{proof}
+
+\begin{remarks}[7.7.12]\EGAAddedLabel{editorial.III.7.7.12}
+\textnormal{(i)} Sob as hipóteses de (\EGALink{III.7.7.4}{7.7.4}), suponhamos, além disso, que
+$\mathscr P_\bullet$ seja um complexo \emph{finito}; então resulta de (\EGALink{III.7.7.1}{7.7.1})
+(pois se pode tomar para $\mathfrak U$ uma cobertura aberta afim
+\emph{finita} de $X$) que o bicomplexo
+$C^\bullet(\mathfrak U,\mathscr P^\bullet\otimes_{\mathscr O_Y}\mathscr M)$ é
+também \emph{finito}, e, de maneira precisa, que existe um conjunto finito $E$ de pares,
+\emph{independente de $\mathscr M$}, tal que
+$C^h(\mathfrak U,\mathscr P^k\otimes_{\mathscr O_Y}\mathscr M)=0$ para todos os pares $(h,k)\notin E$.
+Conclui-se daí que existe $i_1$ tal que, para $i\geq i_1$, se tenha
+$\mathscr T_i(\mathscr M)=0$ para \emph{todo} $\mathscr O_Y$-Módulo
+quase-coerente $\mathscr M$. Em particular, $\mathscr T_i$ é trivialmente um
+funtor exato em $\mathscr M$ para esses valores de $i$, e, por conseguinte (\EGALink{III.7.4.1}{7.4.1}),
+$Z'_i(L_\bullet)$ é um $A$-módulo \emph{plano} de tipo finito (portanto
+\emph{projetivo} de tipo finito, pois $A$ é noetheriano) para esses valores de
+$i$. Consideremos então o complexo $(L'_\bullet)$ de $A$-módulos tal que
+$L'_i=L_i$ para $i<i_1$, $L'_{i_1}=Z'_{i_1}(L_\bullet)$ e $L'_i=0$ para
+$i>i_1$, e seja $\mathscr L'_\bullet=\widetilde{L}'_\bullet$. É claro que
+$  \mathscr H_i(\mathscr L'_\bullet\otimes_{\mathscr O_Y}\mathscr M)
+  =
+  \mathscr H_i(\mathscr L_\bullet\otimes_{\mathscr O_Y}\mathscr M)$
+para $i<i_1-1$ e também para $i\geq i_1$ (os dois membros sendo então nulos);
+finalmente, como
+$\operatorname{Im}(Z'_{i_1}\otimes_A M)=\operatorname{Im}(L_{i_1}\otimes_A M)$
+por definição, tem-se também
+$\mathscr H_i(\mathscr L'_\bullet\otimes_{\mathscr O_Y}\mathscr M)
+=\mathscr H_i(\mathscr L_\bullet\otimes_{\mathscr O_Y}\mathscr M)$ para
+$i=i_1-1$. Vê-se, portanto, que se pode supor, em (\EGALink{III.7.7.4}{7.7.4}), que
+$\mathscr L_\bullet$ é também um complexo \emph{finito}, desde que se exija
+apenas que os $\mathscr L_i$ sejam $\mathscr O_Y$-Módulos
+\emph{localmente livres} (associados a $A$-módulos projetivos de tipo finito).
+
+Esse raciocínio aplica-se, em particular, ao caso em que $\mathscr P_\bullet$ é
+reduzido a \emph{um único} termo $\mathscr F\ne0$, de grau 0 (caso em que
+$\mathscr T_n(\mathscr M)=\mathrm R^{-n}f_*
+(\mathscr F\otimes_{\mathscr O_Y}\mathscr M)$); pode-se então supor que os
+$\mathscr L_i$ são nulos para $i>0$; utilizar-se-á, de preferência, nesse caso, as
+notações cohomológicas, escrevendo, portanto, $\mathscr T^{-p}$ em vez de
+$\mathscr T_p$.
+
+\medskip
+\textnormal{(ii)} Quando, no enunciado de (\EGALink{III.7.7.5}{7.7.5}), já não se supõe que os
+$\mathscr P_i$ são $Y$-planos, as conclusões permanecem válidas, desde que se
+ponha desta vez
+\[
+  \mathscr T_p(\mathscr M)
+  =
+  \boldsymbol{\mathscr{T}\!or}^Y_p
+    (f,1_Y;\mathscr P_\bullet,\mathscr M).
+  \tag{7.7.12.1}\label{III.7.7.12.1.fr}
+\]
+Com efeito, $\boldsymbol{\mathscr{T}\!or}^Y_n(f,1_Y;\mathscr P_\bullet,\mathscr O_Y)$ é
+então um $\mathscr O_Y$-Módulo \emph{coerente} em virtude de (\EGALink{III.6.7.9}{6.7.9}). A
+demonstração de (\EGALink{III.6.10.5}{6.10.5}) aplica-se sem alteração, levando em conta (\EGALink{III.6.10.1}{6.10.1}),
+e mostra ainda que, quando $Y=\operatorname{Spec}(A)$ é afim, se tem
+$\mathscr T_p(\mathscr M)=\mathscr H_p(\mathscr L_\bullet\otimes_{\mathscr O_Y}\mathscr M)$,
+com $\mathscr L_\bullet=\widetilde{L}_\bullet$,
+onde $L_\bullet$ é um complexo de $A$-módulos livres de tipo finito; isso prova
+nossa afirmação.
+\end{remarks}
+
+
+\subsection{Aplicação aos morfismos próprios: II. Critérios de planicidade
+cohomológica.}
+\label{subsection:III.7.8.fr}
+
+\begin{definition}[7.8.1]\EGAAddedLabel{editorial.III.7.8.1}
+Sejam $X$, $Y$ dois pré-esquemas, $f:X\to Y$ um morfismo quase-compacto e
+separado, $\mathscr P_\bullet$ um complexo de $\mathscr O_X$-Módulos
+quase-coerentes e $Y$-planos, $\mathscr T_\bullet$ o funtor homológico de
+$\mathscr O_Y$-Módulos quase-coerentes definido por \textup{(\EGALink{III.7.7.1.1}{7.7.1.1})}, $y$ um ponto de $Y$.
+Diz-se que $\mathscr P_\bullet$ é
+\oldpage[III]{205}
+homologicamente plano sobre $Y$ no ponto $y$, em dimensão $p$ \textup{(ou}
+cohomologicamente plano sobre $Y$ no ponto $y$, em dimensão $\setmin p$), se
+existe uma vizinhança aberta $U$ de $y$ em $Y$ tal que
+$\mathscr T_p^U=\mathscr T_U^{-p}$ seja exato. Diz-se que $\mathscr P_\bullet$ é
+homologicamente plano em dimensão $p$ sobre $Y$ \textup{(ou}
+cohomologicamente plano em dimensão $\setmin p$ sobre $Y$) se é
+homologicamente plano sobre $Y$ em todo ponto $y\in Y$, em dimensão $p$.
+
+\upshape Quando $\mathscr P_\bullet$ é homologicamente plano sobre $Y$ (resp. sobre $Y$ no
+ponto $y$) para \emph{toda dimensão $p$}, diz-se simplesmente que
+$\mathscr P_\bullet$ é \emph{homologicamente plano sobre $Y$} (resp. sobre $Y$ no
+ponto $y$) ou \emph{cohomologicamente plano sobre $Y$} (resp. sobre $Y$ no ponto
+$y$).
+\end{definition}
+
+\begin{env}[7.8.2]\EGAAddedLabel{editorial.III.7.8.2}
+Por definição, a noção de planicidade homológica sobre $Y$ é \emph{local} em
+$Y$. Se $Y$ é localmente noetheriano, ou um \emph{esquema}, para que
+$\mathscr P_\bullet$ seja homologicamente plano sobre $Y$ em dimensão $p$, é necessário
+e suficiente que o funtor $\mathscr T_p$ seja \emph{exato}: a demonstração
+foi feita no caso em que $Y$ é localmente noetheriano no decorrer da
+demonstração de (\EGALink{III.7.7.5}{7.7.5}); o raciocínio é o mesmo (baseado em (\textbf{I}, \EGALink{I.9.4.2}{9.4.2})
+aplicado a um aberto afim em um esquema quase-compacto) quando $Y$ é um
+esquema.
+\end{env}
+
+\begin{proposition}[7.8.3]\EGAAddedLabel{editorial.III.7.8.3}
+As notações e hipóteses sendo as de \textup{(\EGALink{III.7.8.1}{7.8.1})}, as seguintes condições
+são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $\mathscr P_\bullet$ é homologicamente plano sobre $Y$ no ponto $y$
+    em dimensão $p$.
+  \item[\textup{b)}] Existe uma vizinhança aberta $U$ de $y$ em $Y$ tal que
+    $\mathscr T_p^U$ e $\mathscr T_{p+1}^U$ sejam exatos à direita.
+  \item[\textup{c)}] Existe uma vizinhança aberta $U$ de $y$ em $Y$ tal que
+    $\mathscr T_p^U$ e $\mathscr T_{p-1}^U$ sejam exatos à esquerda.
+  \item[\textup{d)}] Existe uma vizinhança aberta $U$ de $y$ em $Y$ tal que
+    $\mathscr T_{p+1}^U$ é exato à direita e $\mathscr T_{p-1}^U$ exato à
+    esquerda.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Levando em conta a interpretação de $\mathscr T_p$ quando $Y$ é afim, isso
+é apenas uma tradução de uma parte de (\EGALink{III.7.3.3}{7.3.3}).
+\end{proof}
+
+\begin{proposition}[7.8.4]\EGAAddedLabel{editorial.III.7.8.4}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo próprio,
+$\mathscr P_\bullet$ um complexo de $\mathscr O_X$-Módulos coerentes e $Y$-planos
+limitado inferiormente, $\mathscr T_\bullet$ o funtor definido por \textup{(\EGALink{III.7.7.1.1}{7.7.1.1})}.
+Para todo $y\in Y$, as seguintes condições são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $\mathscr P_\bullet$ é homologicamente plano sobre $Y$ em $y$ em
+    dimensão $p$.
+  \item[\textup{b)}] O funtor $T_p^{\mathscr O_y}$ é exato.
+  \item[\textup{c)}] Existe um inteiro $n_0$ tal que, para $n\geq n_0$, se tenha
+    \[
+      \operatorname{long}T_p^{\mathscr O_y}
+        (\mathscr O_y/\mathfrak m_y^{n+1})
+      =
+      \operatorname{long}T_p^{\mathscr O_y}(\boldsymbol{k}(y))
+      .
+      \operatorname{long}\mathscr O_y/\mathfrak m_y^{n+1}
+      \tag{7.8.4.1}\label{III.7.8.4.1.fr}
+    \]
+    (onde se trata de comprimentos de $\mathscr O_y$-módulos).
+  \item[\textup{d)}] Há uma vizinhança aberta $U$ de $y$ tal que
+    $(\mathcal H^{-p}(f,\mathscr P^\bullet))|U$ seja isomorfo a um
+    $(\mathscr O_Y|U)$-Módulo da forma $(\mathscr O_Y|U)^m$ e que, para todo
+    $(\mathscr O_Y|U)$-Módulo quase-coerente $\mathscr M$, o homomorfismo
+    canônico
+    \[
+      ((\mathcal H^{-p}(f,\mathscr P^\bullet))|U)
+      \otimes_{\mathscr O_Y|U}\mathscr M
+      \longrightarrow
+      \mathcal H^{-p}
+      \bigl(
+        f,(\mathscr P^\bullet|U)
+          \otimes_{\mathscr O_Y|U}\mathscr M
+      \bigr)
+      \tag{7.8.4.2}\label{III.7.8.4.2.fr}
+    \]
+    seja bijetivo.
+\end{enumerate}
+
+Quando essas condições são satisfeitas, tem-se, além disso, a seguinte propriedade:
+\begin{enumerate}
+  \item[\textup{e)}] Existe uma vizinhança de $y$ na qual a função
+    $z\leadsto d_p(z)$ \textup{(definida em (\EGALink{III.7.7.5.1}{7.7.5.1}))} é constante.
+\end{enumerate}
+
+Além disso, se $Y$ é \textup{reduzido} no ponto $y$ \textup{($\mathbf{0}_{\mathrm I}$, \EGALink{0.4.1.4}{4.1.4})}, e) é
+equivalente às outras condições.
+\end{proposition}
+
+\oldpage[III]{206}
+\begin{proof}
+Com efeito, a condição \emph{b)} equivale a dizer que $T_p^{\mathscr O_y}$ e
+$T_{p+1}^{\mathscr O_y}$ são exatos à direita (\EGALink{III.7.3.3}{7.3.3}). A equivalência de \emph{a)} e \emph{b)}
+resulta então de (\EGALink{III.7.7.10}{7.7.10}) e (\EGALink{III.7.8.3}{7.8.3}). Como
+$\mathscr O_y/\mathfrak m_y^{n+1}$ é artiniano, e
+$T_p^{\mathscr O_y}(\mathscr O_y/\mathfrak m_y^{n+1})$ e
+$T_p^{\mathscr O_y}(\boldsymbol{k}(y))$ são
+$(\mathscr O_y/\mathfrak m_y^{n+1})$-módulos de tipo finito (\EGALink{III.7.7.4}{7.7.4}), portanto de
+comprimento finito, a equivalência de \emph{b)} e \emph{c)} resulta ainda de (\EGALink{III.7.7.10}{7.7.10}) e de
+(\EGALink{III.7.3.5.7}{7.3.5.7}). O fato de que \emph{a)} implica \emph{e)}, e é equivalente a ela quando
+$\mathscr O_y$ é reduzido, é consequência de (\EGALink{III.7.6.9}{7.6.9}). Finalmente, \emph{a)} implica que
+(\EGALink{III.7.8.4.2}{7.8.4.2}) é bijetivo em virtude da definição (\EGALink{III.7.8.1}{7.8.1}) e de (\EGALink{III.7.7.5}{7.7.5}); por outro
+lado, \emph{a)} implica que $(\mathcal H^{-p}(f,\mathscr P^\bullet))_y$ é um
+$\mathscr O_y$-módulo plano (\EGALink{III.7.3.3}{7.3.3}, \emph{f)}), portanto livre (\textbf{0}, \EGALink{0.10.1.3}{10.1.3}),
+pois se trata de um $\mathscr O_y$-módulo de tipo finito em virtude de (\EGALink{III.7.7.4}{7.7.4});
+pois $\mathcal H^{-p}(f,\mathscr P^\bullet)$ é um $\mathscr O_Y$-Módulo
+coerente (\EGALink{III.7.7.4}{7.7.4}), ele é localmente livre em uma vizinhança de $y$
+($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.2.7}{5.2.7}). Reciprocamente, é claro que \emph{d)} implica \emph{a)} por
+definição do funtor $\mathscr T_p^U$ (\EGALink{III.7.7.2.2}{7.7.2.2}).
+\end{proof}
+
+\begin{proposition}[7.8.5]\EGAAddedLabel{editorial.III.7.8.5}
+Sob as hipóteses de \textup{(\EGALink{III.7.8.4}{7.8.4})}, as seguintes condições são equivalentes:
+\begin{enumerate}
+  \item[\textup{a)}] $\mathscr P_\bullet$ é homologicamente plano sobre $Y$ em toda
+    dimensão $i\leq p$.
+  \item[\textup{b)}] Para $i\leq p+1$, os funtores $\mathscr T_i$ são exatos à direita.
+  \item[\textup{c)}] Para $i\geq\setmin p$, os $\mathscr O_Y$-Módulos
+    $\mathcal H^i(f,\mathscr P^\bullet)$ são localmente livres.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A equivalência de \emph{a)} e \emph{b)} é trivial (\EGALink{III.7.8.3}{7.8.3}), e \emph{a)} implica \emph{c)} em virtude de
+(\EGALink{III.7.8.4}{7.8.4}). Reciprocamente, suponhamos \emph{c)} satisfeita; notemos, por outro lado, que se tem
+$\mathscr L_i=0$ para $i\leq i_0$ (\EGALink{III.7.7.4}{7.7.4}), portanto também $\mathscr T_i=0$ para
+$i\leq i_0$. Todo ponto $y\in Y$ tem, portanto, uma vizinhança afim
+$U=\operatorname{Spec}(A)$ tal que $T_i^A(A)$ seja um $A$-módulo livre para
+$i\leq p$; em virtude de (\EGALink{III.7.3.7}{7.3.7}), conclui-se daí que
+$\mathscr T_i^U=T_i^A$ é exato para $i\leq p$.
+\end{proof}
+
+Vamos aplicar sobretudo os critérios de planicidade cohomológica ao caso em que
+o complexo $\mathscr P_\bullet$ é reduzido a \emph{um único}
+$\mathscr O_X$-Módulo coerente $\mathscr F$ \emph{plano} sobre $Y$, tomado igual a
+$\mathscr P_0$; recordemos que se tem então
+$\mathscr T_p(\mathscr M)=\mathrm R^{-p}f_*
+(\mathscr F\otimes_{\mathscr O_Y}\mathscr M)$.
+
+\begin{proposition}[7.8.6]\EGAAddedLabel{editorial.III.7.8.6}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo próprio
+e plano, $y$ um ponto de $Y$; designemos por $X_y$ a fibra
+$f^{-1}(y)=X\otimes_Y\boldsymbol{k}(y)$. Suponhamos que
+$\Gamma(X_y,\mathscr O_{X_y})=R$ seja uma $\boldsymbol{k}(y)$-álgebra separável
+\textup{(Bourbaki, \emph{Alg.}, cap. VIII, § 7, n\textsuperscript{o} 5)}, em outras palavras,
+composta de um número finito de extensões separáveis de grau finito de $\boldsymbol{k}(y)$.
+Então $\mathscr O_X$ é cohomologicamente plano sobre $Y$ no ponto $y$ em
+dimensão 0.
+\end{proposition}
+
+\begin{proof}
+Em virtude de (\EGALink{III.7.8.4}{7.8.4}), pode-se limitar-se ao caso em que $Y$ é o espectro do anel
+local $A=\mathscr O_y$; a hipótese de que $f$ é plano implica
+$\mathscr T_{-1}=0$, portanto já se vê que $T_0^A$ é exato à esquerda, e tudo
+se reduz a ver que ele é exato à direita; em virtude de (\EGALink{III.7.7.10}{7.7.10} \emph{c)}), fica-se até
+reduzido ao caso em que $A=\mathscr O_y$ é \emph{artiniano}. Seja $k'$ uma extensão
+finita de $\boldsymbol{k}(y)$ que seja um corpo neutralizante de $R$, de modo que
+$R\otimes_{\mathbf{k}(y)}k'$ seja produto direto de um número finito de corpos
+isomorfos a $k'$. Sabe-se que existe um homomorfismo local de $A$ em um
+anel local $A'$, que faz de $A'$ uma $A$-álgebra \emph{livre} finita sobre $A$,
+e tal que o corpo residual de $A'$ seja isomorfo a $k'$ (\textbf{0},
+\EGALink{0.10.3.2}{10.3.2}). Em virtude de (\EGALink{III.7.6.1}{7.6.1}), fica-se reduzido a provar que $T_0^{A'}$ é exato
+à direita, em outras palavras, pode-se supor que $R$ é produto direto de $m$
+corpos isomorfos a $\boldsymbol{k}(y)$. Notemos agora o seguinte lema
+elementar:
+
+\begin{lemma}[7.8.6.1]\EGAAddedLabel{editorial.III.7.8.6.1}
+Seja $Z$ um espaço anelado em anéis locais; para que $Z$ seja conexo,
+\oldpage[III]{207}
+é necessário e suficiente que o anel $\Gamma(Z,\mathscr O_Z)$ não seja um produto
+de dois anéis não reduzidos a 0.
+\end{lemma}
+
+\begin{proof}
+É claro, com efeito, que, se $Z$ é reunião de dois abertos não vazios disjuntos,
+$\Gamma(Z,\mathscr O_Z)$ é isomorfo ao produto dos dois anéis
+$\Gamma(Z_1,\mathscr O_Z)$ e $\Gamma(Z_2,\mathscr O_Z)$ não reduzidos a 0.
+Reciprocamente, dizer que $\Gamma(Z,\mathscr O_Z)$ é um tal produto equivale a
+dizer que há em $\Gamma(Z,\mathscr O_Z)$ um idempotente $s$ distinto de 0 e
+de 1; para todo $z\in Z$, $s_z$ é então um idempotente em $\mathscr O_z$,
+portanto igual a 0 ou 1. Mas é claro que o conjunto dos $z$ tais que $s_z=0$
+é aberto; por outro lado, se $s_z=1$, tem-se por definição $s(z)\ne0$, portanto
+o conjunto dos $z$ onde $s_z=1$ é também aberto ($\mathbf{0}_{\mathrm I}$, \EGALink{0.5.5.2}{5.5.2}); donde
+a conclusão.
+\end{proof}
+
+Resulta desse lema que $X_y$ tem exatamente $m$ componentes conexas $X'_i$
+e que $\Gamma(X'_i,\mathscr O_{X'_i})=\boldsymbol{k}(y)$ para todo $i$. Como $A$ foi
+suposto local e artiniano, seu espectro é reduzido a um ponto, portanto $X$ e $X_y$
+têm o mesmo espaço subjacente; $X$ tem, portanto, $m$ componentes conexas $X_i$ tais
+que $X'_i=X_i\otimes_Y\boldsymbol{k}(y)$. Fica-se assim, finalmente, reduzido ao caso em que
+$R=\boldsymbol{k}(y)$; em virtude de (\EGALink{III.7.7.10}{7.7.10}, \emph{b)}), fica-se reduzido a provar que
+o homomorfismo canônico
+$\Gamma(X,\mathscr O_X)\to\Gamma(X_y,\mathscr O_{X_y})$
+é sobrejetivo; mas isso é trivial, pois o composto
+\[
+  \Gamma(Y,\mathscr O_Y)=A
+  \longrightarrow
+  \Gamma(X,\mathscr O_X)
+  \longrightarrow
+  \Gamma(X_y,\mathscr O_{X_y})=\boldsymbol{k}(y)
+\]
+já é sobrejetivo.
+\end{proof}
+
+\begin{corollary}[7.8.7]\EGAAddedLabel{editorial.III.7.8.7}
+Sob as hipóteses de \textup{(\EGALink{III.7.8.6}{7.8.6})}, existe uma vizinhança aberta $U$ de $y$ tal
+que:
+\begin{enumerate}
+  \item[\textup{(i)}] $f_*(\mathscr O_X)|U$ seja isomorfo a um
+    $(\mathscr O_Y|U)$-Módulo da forma $(\mathscr O_Y|U)^m$.
+  \item[\textup{(ii)}] Para todo $z\in U$, o homomorfismo canônico
+    \[
+      (f_*(\mathscr O_X))_z
+      \otimes_{\mathscr O_z}\boldsymbol{k}(z)
+      \longrightarrow
+      \Gamma(X_z,\mathscr O_{X_z})
+    \]
+    seja bijetivo.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(i) resulta de (\EGALink{III.7.8.6}{7.8.6}) e (\EGALink{III.7.8.4}{7.8.4}).
+
+(ii) resulta do fato de que $\mathscr T_0^U$ é exato (para $U$ convenientemente
+escolhido), e de (\EGALink{III.7.7.5.3}{7.7.5.3}).
+\end{proof}
+
+\begin{corollary}[7.8.8]\EGAAddedLabel{editorial.III.7.8.8}
+Suponhamos satisfeitas as condições de \textup{(\EGALink{III.7.8.6}{7.8.6})} e, além disso, que
+$\Gamma(X_y,\mathscr O_{X_y})=\boldsymbol{k}(y)$. Então existe uma vizinhança aberta
+$U$ de $y$ tal que o homomorfismo canônico
+$\mathscr O_Y|U\to f_*(\mathscr O_X)|U$ seja bijetivo.
+\end{corollary}
+
+\begin{proof}
+Com efeito, resulta de (\EGALink{III.7.8.7}{7.8.7}, (ii)) que o inteiro $m$ que figura em (\EGALink{III.7.8.7}{7.8.7},
+(i)) é necessariamente igual a 1.
+\end{proof}
+
+\begin{corollary}[7.8.9]\EGAAddedLabel{editorial.III.7.8.9}
+Sob as hipóteses de \textup{(\EGALink{III.7.8.6}{7.8.6})}, existe uma vizinhança aberta $U$ de $y$, um
+$\mathscr O_U$-Módulo coerente $\mathscr Q$ (determinado a menos de um único
+isomorfismo) e um isomorfismo de funtores no $\mathscr O_U$-Módulo quase-coerente
+$\mathscr M$:
+\[
+  \mathrm R^1f_*(f^*(\mathscr M))
+  \xrightarrow{\sim}
+  \mathscr{H}\!om_{\mathscr O_U}(\mathscr Q,\mathscr M).
+  \tag{7.8.9.1}\label{III.7.8.9.1.fr}
+\]
+\end{corollary}
+
+\begin{proof}
+Com efeito, a hipótese implica que $\mathscr T_0^U$ é exato para um $U$
+conveniente; basta, portanto, aplicar a equivalência de (\EGALink{III.7.7.5}{7.7.5}, \emph{a)}) e
+(\EGALink{III.7.7.5}{7.7.5}, \emph{b$'$)}) ao caso $p=0$ e tomando para $\mathscr P_\bullet$ o complexo
+reduzido a seu termo de grau 0 igual a $\mathscr O_X$.
+\end{proof}
+
+\begin{remarks}[7.8.10]\EGAAddedLabel{editorial.III.7.8.10}
+\textnormal{(i)} Sob as condições de (\EGALink{III.7.8.6}{7.8.6}), consideremos a fatoração de
+Stein de $f$ (\EGALink{III.4.3.3}{4.3.3})
+\[
+\xymatrix{
+  X \ar[r]^{f'} & Y' \ar[r]^{g} & Y
+}
+\]
+\oldpage[III]{208}
+com $Y'=\operatorname{Spec}(f_*(\mathscr O_X))$; o morfismo finito $g$ é então
+tal que $g_*(\mathscr O_{Y'})=f_*(\mathscr O_X)$ seja localmente livre na
+vizinhança de $y$, e sua fibra em $y$ é o espectro de uma álgebra separável sobre
+$\boldsymbol{k}(y)$ (\textbf{II}, \EGALink{II.1.5.1}{1.5.1}). Deduziremos daí, no cap. IV, que há uma vizinhança
+aberta $U$ de $y$ em $Y$ tal que, para a restrição $g^{-1}(U)\to U$ de $g$,
+\emph{toda} fibra $g^{-1}(z)$ (onde $z\in U$) seja espectro de uma álgebra separável
+sobre $\boldsymbol{k}(z)$ (é o que chamaremos um \emph{recobrimento étale} de
+$U$); resultará então de (\EGALink{III.7.8.7}{7.8.7}, (ii)) que a hipótese feita sobre o ponto
+$y$ em (\EGALink{III.7.8.6}{7.8.6}) é satisfeita também em todos os pontos de uma vizinhança de $y$.
+
+\medskip
+\textnormal{(ii)} Veremos no cap. V que, mesmo se $X$ é projetivo sobre $Y$
+(e mesmo se é, além disso, «simples» sobre $Y$, propriedade que será definida no
+cap. IV), o $\mathscr O_U$-Módulo $\mathscr Q$ de (\EGALink{III.7.8.9}{7.8.9}) não é
+necessariamente localmente livre; em outros termos, $\mathscr O_X$ (sob essas
+condições) não é necessariamente cohomologicamente plano em \emph{dimensão
+1} sobre $Y$ no ponto $y$. No cap. V, interpretaremos $\mathscr Q$ como o
+feixe das 1-diferenciais do esquema de Picard de $X$ em relação a $Y$ ao
+longo da seção unidade.\NotaEdicao{No item~(ii), a Lista~3 substitui ``simples'' por ``suave'', em referência ao morfismo sobre $Y$ que será definido no capítulo~IV. Ver \EGALink{errata3-B04}{Lista~3, B, 4}.}
+\end{remarks}
+
+
+\subsection{Aplicação aos morfismos próprios: III. Invariância da
+característica de Euler-Poincaré e do polinômio de Hilbert.}
+\label{subsection:III.7.9.fr}
+\label{III.7.9.fr}
+
+\begin{env}[7.9.1]
+\label{III.7.9.1.fr}
+Sejam $A$ um anel, $M$ um $A$-módulo projetivo de tipo finito; recordemos
+(Bourbaki, \emph{Alg. comm.}, cap. II, \S~5, n\textsuperscript{o}~2) que
+dá no mesmo dizer que o $\mathscr O_X$-Módulo associado $\widetilde M$ em
+$X=\operatorname{Spec}(A)$ é \emph{localmente livre de tipo finito}. Para todo
+$\mathfrak p\in\operatorname{Spec}(A)$, chama-se \emph{posto de $M$ em
+$\mathfrak p$} e denota-se por $\operatorname{rang}_{\mathfrak p}(M)$ o posto do
+$A_{\mathfrak p}$-módulo livre $M_{\mathfrak p}$ (ou ainda o posto em
+$\mathfrak p$ do $\mathscr O_X$-Módulo localmente livre $\widetilde M$). Tem-se,
+portanto,
+\[
+  \operatorname{rang}_{\mathfrak p}M
+  =\operatorname{rang}_{\mathfrak p}(M_{\mathfrak p})
+  =\operatorname{rang}_{\mathbf{k}(\mathfrak p)}
+  \bigl(M\otimes_A\boldsymbol{k}(\mathfrak p)\bigr).
+  \tag{7.9.1.1}\label{III.7.9.1.1.fr}
+\]
+\end{env}
+
+\begin{proposition}[7.9.2]
+\label{III.7.9.2.fr}
+Seja $P_\bullet$ um complexo finito de $A$-módulos projetivos de tipo finito, e,
+para todo $A$-módulo $M$, seja
+$T_\bullet(M)=H_\bullet(P_\bullet\otimes_A M)$. Então, para todo
+$\mathfrak p\in\operatorname{Spec}(A)$, tem-se
+\[
+  \sum_i(\setmin 1)^i\operatorname{rang}_{\mathbf{k}(\mathfrak p)}
+  T_i\bigl(\boldsymbol{k}(\mathfrak p)\bigr)
+  =\sum_i(\setmin 1)^i\operatorname{rang}_{\mathfrak p}(P_i).
+  \tag{7.9.2.1}\label{III.7.9.2.1.fr}
+\]
+\end{proposition}
+
+\begin{proof}
+Com efeito, tem-se por definição
+$T_i(\boldsymbol{k}(\mathfrak p))=H_i(P_\bullet\otimes_A\boldsymbol{k}(\mathfrak p))$ e,
+levando em conta (\EGALink{III.7.9.1.1}{7.9.1.1}), a fórmula (\EGALink{III.7.9.2.1}{7.9.2.1}) não é senão a invariância da
+característica de Euler-Poincaré de um complexo finito de espaços vetoriais de
+dimensão finita por passagem à homologia (\textbf{0}, \EGALink{0.11.10.2}{11.10.2}).
+\end{proof}
+
+\begin{corollary}[7.9.3]
+\label{III.7.9.3.fr}
+A função
+\[
+  \mathfrak p\leadsto
+  \sum_i(-1)^i\operatorname{rang}_{\mathbf{k}(\mathfrak p)}
+  T_i\bigl(\boldsymbol{k}(\mathfrak p)\bigr)
+\]
+é localmente constante em $\operatorname{Spec}(A)$.
+\end{corollary}
+
+\begin{theorem}[7.9.4]
+\label{III.7.9.4.fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo próprio,
+$\mathscr P_\bullet$ um complexo finito de $\mathscr O_X$-Módulos coerentes e
+$Y$-planos. Se se põe
+$\mathscr T_\bullet(\mathscr M)
+  =\mathscr H^{-\bullet}
+  \bigl(f,\mathscr P^\bullet\otimes_{\mathscr O_Y}\mathscr M\bigr)$ \textup{(cf. (\EGALink{III.7.7.1.1}{7.7.1.1}))}
+a função
+\oldpage[III]{209}
+\[
+  y\leadsto
+  \sum_i(\setmin 1)^i\operatorname{rang}_{\mathbf{k}(y)}
+  T_i\bigl(\boldsymbol{k}(y)\bigr)
+  \tag{7.9.4.1}\label{III.7.9.4.1.fr}
+\]
+é localmente constante em $Y$.
+\end{theorem}
+
+\begin{proof}
+Pode-se limitar-se ao caso em que $Y=\operatorname{Spec}(A)$ é afim de anel $A$
+noetheriano. Como o complexo $\mathscr P_\bullet$ é finito, sabe-se (\EGALink{III.7.7.12}{7.7.12},
+(i)) que se tem
+$\mathscr T_p(\mathscr M)=\mathscr H_p(\mathscr L_\bullet\otimes_{\mathscr O_Y}\mathscr M)$, onde
+$\mathscr L_\bullet=\widetilde{L}_\bullet$,
+$L_\bullet$ sendo um complexo \emph{finito} de $A$-módulos projetivos de tipo
+finito. O teorema resulta então de (\EGALink{III.7.9.3}{7.9.3}).
+\end{proof}
+
+\begin{env}[7.9.5]
+\label{III.7.9.5.fr}
+Sob as condições de (\EGALink{III.7.9.4}{7.9.4}), a função (\EGALink{III.7.9.4.1}{7.9.4.1}) é \emph{constante}
+quando $Y$ é \emph{conexo}. Quando $Y$ é conexo e não vazio, designa-se
+o único valor (inteiro) de (\EGALink{III.7.9.4.1}{7.9.4.1}) por $\operatorname{EP}(f,\mathscr P_\bullet)$ ou $\operatorname{EP}(Y,\mathscr P_\bullet)$, ou simplesmente
+$\operatorname{EP}(\mathscr P_\bullet)$,
+se disso não pode resultar confusão, e diz-se que esse inteiro é a
+\emph{característica de Euler-Poincaré} de $\mathscr P_\bullet$ relativamente a
+$f$ (ou a $Y$). No caso geral, denotar-se-á também por $\operatorname{EP}(f,\mathscr P_\bullet;y)$ ou $\operatorname{EP}(Y,\mathscr P_\bullet;y)$ ou
+$\operatorname{EP}(\mathscr P_\bullet;y)$
+o segundo membro de (\EGALink{III.7.9.4.1}{7.9.4.1}).
+\end{env}
+
+\begin{env}[7.9.6]
+\label{III.7.9.6.fr}
+Sob as hipóteses de (\EGALink{III.7.9.4}{7.9.4}) relativamente a $X$, $Y$ e $f$, seja
+\[
+  0\longrightarrow\mathscr P'_\bullet
+  \xrightarrow{u}\mathscr P_\bullet
+  \xrightarrow{v}\mathscr P''_\bullet
+  \longrightarrow0
+\]
+uma sequência exata de complexos finitos de $\mathscr O_X$-Módulos coerentes e
+$Y$-planos, os homomorfismos $u$ e $v$ sendo de graus \emph{pares} $2d$,
+$2d'$, respectivamente. Como $\mathscr T_\bullet$ é um funtor homológico
+(\EGALink{III.7.7.1}{7.7.1}), tem-se uma sequência exata de homologia
+\[
+  \longrightarrow
+  \mathscr T_i(\mathscr P'_\bullet,\boldsymbol{k}(y))
+  \longrightarrow
+  \mathscr T_{i+2d}(\mathscr P_\bullet,\boldsymbol{k}(y))
+  \longrightarrow
+  \mathscr T_{i+2d+2d'}(\mathscr P''_\bullet,\boldsymbol{k}(y))
+  \longrightarrow
+  \mathscr T_{i-1}(\mathscr P'_\bullet,\boldsymbol{k}(y))
+  \longrightarrow\ldots
+\]
+que tem, aliás, apenas um número finito de termos. Escrevendo que a
+característica de Euler-Poincaré desse complexo é nula (\textbf{0},
+\EGALink{0.11.10.1}{11.10.1}), vem imediatamente
+\[
+  \operatorname{EP}(\mathscr P_\bullet;y)
+  =\operatorname{EP}(\mathscr P'_\bullet;y)
+  +\operatorname{EP}(\mathscr P''_\bullet;y)
+  \tag{7.9.6.1}\label{III.7.9.6.1.fr}
+\]
+para todo $y\in Y$. Ora, se, por exemplo, $\mathscr P_\bullet=(\mathscr P_i)$ com
+$\mathscr P_i=0$ para $i<0$, tem-se a sequência exata de complexos
+\[
+\xymatrix@C=2.4em{
+  \ldots \ar[r] & 0 \ar[r]\ar[d] & 0 \ar[r]\ar[d]
+    & 0 \ar[r]\ar[d] & 0 \ar[r]\ar[d] & \ldots \\
+  \ldots \ar[r] & 0 \ar[r]\ar[d] & 0 \ar[r]\ar[d]
+    & \mathscr P_1 \ar[r]\ar[d] & \mathscr P_2 \ar[r]\ar[d] & \ldots \\
+  \ldots \ar[r] & 0 \ar[r]\ar[d] & \mathscr P_0 \ar[r]\ar[d]
+    & \mathscr P_1 \ar[r]\ar[d] & \mathscr P_2 \ar[r]\ar[d] & \ldots \\
+  \ldots \ar[r] & 0 \ar[r]\ar[d] & \mathscr P_0 \ar[r]\ar[d]
+    & 0 \ar[r]\ar[d] & 0 \ar[r]\ar[d] & \ldots \\
+  \ldots \ar[r] & 0 \ar[r] & 0 \ar[r]
+    & 0 \ar[r] & 0 \ar[r] & \ldots
+}
+\]
+as setas verticais não nulas sendo os automorfismos identidade; pode-se
+aplicar (\EGALink{III.7.9.6.1}{7.9.6.1}) a essa sequência exata, donde, por indução no comprimento de
+$\mathscr P_\bullet$, a fórmula
+\[
+  \operatorname{EP}(\mathscr P_\bullet;y)
+  =\sum(\setmin 1)^i\operatorname{EP}(\mathscr P_i;y)
+  \tag{7.9.6.2}\label{III.7.9.6.2.fr}
+\]
+\oldpage[III]{210}
+onde, para todo $\mathscr O_X$-Módulo coerente $\mathscr F$, plano sobre $Y$,
+se designa por $\operatorname{EP}(\mathscr F;y)$ (ou
+$\operatorname{EP}(f,\mathscr F;y)$ ou $\operatorname{EP}(Y,\mathscr F;y)$) a
+função $\operatorname{EP}(\mathscr Q_\bullet;y)$ correspondente ao complexo
+$\mathscr Q_\bullet$ cujo único termo $\ne0$ é de grau $0$ e igual a
+$\mathscr F$. Vê-se, portanto, que se pode reduzir ao estudo das características
+de Euler-Poincaré de complexos reduzidos a um único termo.
+\end{env}
+
+\begin{proposition}[7.9.7]
+\label{III.7.9.7.fr}
+Sob as hipóteses de \textup{(\EGALink{III.7.9.4}{7.9.4})}, sejam $Y'$ um pré-esquema localmente noetheriano,
+$g:Y'\to Y$ um morfismo, $X'=X\times_Y Y'$, $f'=f_{(Y')}:X'\to Y'$,
+$\mathscr P'_\bullet$ o complexo finito
+$\mathscr P_\bullet\otimes_{\mathscr O_Y}\mathscr O_{Y'}$
+de $\mathscr O_{X'}$-Módulos; $\mathscr P'_\bullet$ é formado de
+$\mathscr O_{X'}$-Módulos coerentes e $Y'$-planos, e, para todo $y'\in Y'$, tem-se
+\[
+  \operatorname{EP}(\mathscr P'_\bullet;y')
+  =\operatorname{EP}(\mathscr P_\bullet;g(y')).
+  \tag{7.9.7.1}\label{III.7.9.7.1.fr}
+\]
+\end{proposition}
+
+\begin{proof}
+Os $\mathscr O_{X'}$-Módulos $\mathscr P'_i$, sendo imagens inversas dos
+$\mathscr P_i$ pela projeção $X'\to X$, são coerentes, são $Y'$-planos em
+virtude de ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.2.1}{6.2.1}) e (I, \EGALink{III.1.4.15.5}{4.14.5}), a questão sendo local em
+$X$, $Y$ e $Y'$; finalmente, sabe-se que $f'$ é próprio (\textbf{II}, \EGALink{II.5.4.2}{5.4.2}), portanto o
+primeiro membro de (\EGALink{III.7.9.7.1}{7.9.7.1}) está definido. A fórmula (\EGALink{III.7.9.7.1}{7.9.7.1}) resulta então de
+(6.10.4.2), (\EGALink{III.7.7.2}{7.7.2}) e do lema (\EGALink{III.7.6.7}{7.6.7}), reduzindo-se, como sempre se pode
+fazer, ao caso em que $Y$ e $Y'$ são afins.
+\end{proof}
+
+\begin{proposition}[7.9.8]
+\label{III.7.9.8.fr}
+Suponhamos satisfeitas as hipóteses de \textup{(\EGALink{III.7.9.4}{7.9.4})} e, além disso, que existe um inteiro
+$i_0$ tal que $T_i(\boldsymbol{k}(y))=0$ para $i\ne i_0$ e todo $y\in Y$.
+Então $\mathscr T_{i_0}(\mathscr O_Y)=\mathscr H^{-i_0}(f,\mathscr P_\bullet)$
+é um $\mathscr O_Y$-Módulo localmente livre, cujo posto em $y\in Y$ é igual
+a $(\setmin 1)^{i_0}\operatorname{EP}(f,\mathscr P_\bullet;y)$.
+\end{proposition}
+
+\begin{proof}
+Observemos primeiro que as hipóteses de (\EGALink{III.7.4.4}{7.4.4}) são satisfeitas pelos
+$T_j^{\mathscr O_y}$, portanto (\EGALink{III.7.4.7}{7.4.7}) lhes é aplicável, e a hipótese
+implica que $T_i^{\mathscr O_y}$ é \emph{nulo} para $i\ne i_0$ em
+virtude de (\EGALink{III.7.5.3}{7.5.3}); em razão de (\EGALink{III.7.3.3}{7.3.3}), $\mathscr T_{i_0}$ é, portanto, também exato
+e, por conseguinte (\EGALink{III.7.8.4}{7.8.4}), $\mathscr H^{-i_0}(f,\mathscr P_\bullet)$ é localmente
+livre e seu posto em um ponto $y\in Y$ é
+\[
+  \operatorname{rang}_{\mathbf{k}(y)}
+  T_{i_0}(\boldsymbol{k}(y))
+  =(\setmin 1)^{i_0}\operatorname{EP}(f,\mathscr P_\bullet;y)
+\]
+por definição, pois $T_i(\boldsymbol{k}(y))=0$ para $i\ne i_0$.
+\end{proof}
+
+\begin{corollary}[7.9.9]
+\label{III.7.9.9.fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo próprio,
+$\mathscr F$ um $\mathscr O_X$-Módulo coerente e $Y$-plano; supõe-se que
+existe um inteiro $i_0$ tal que
+$H^i\bigl(f^{-1}(y),\mathscr F\otimes_{\mathscr O_Y}\boldsymbol{k}(y)\bigr)=0$ para todo $i\ne i_0$ e todo $y\in Y$.
+Então $\mathrm R^{i_0}f_*(\mathscr F)$ é um $\mathscr O_Y$-Módulo localmente
+livre, cujo posto em $y$ é igual a
+$(\setmin 1)^{i_0}\operatorname{EP}(f,\mathscr F;y)$.
+\end{corollary}
+
+Em particular:
+
+\begin{corollary}[7.9.10]
+\label{III.7.9.10.fr}
+Sob as condições preliminares de \textup{(\EGALink{III.7.9.9}{7.9.9})} para $X$, $Y$ e $\mathscr F$,
+suponhamos que se tenha $\mathrm R^if_*(\mathscr F)=0$ para todo $i>0$. Então
+$f_*(\mathscr F)$ é um $\mathscr O_Y$-Módulo localmente livre, cujo posto em
+$y$ é igual a $\operatorname{EP}(f,\mathscr F;y)$.
+\end{corollary}
+
+\begin{proof}
+Bastará, em virtude de (\EGALink{III.7.9.9}{7.9.9}), provar o seguinte lema:
+\end{proof}
+
+\begin{lemma}[7.9.10.1]
+\label{III.7.9.10.1.fr}
+Sob as hipóteses de \textup{(\EGALink{III.7.9.10}{7.9.10})}, tem-se $H^i\bigl(f^{-1}(y),\mathscr F\otimes_{\mathscr O_Y}\boldsymbol{k}(y)\bigr)=0$
+para todo $i>0$ e todo $y\in Y$.
+\end{lemma}
+
+\begin{proof}
+Com efeito, pode-se limitar-se ao caso em que $Y=\operatorname{Spec}(A)$ é afim.
+Com as notações de (\EGALink{III.7.9.4}{7.9.4}), e $\mathscr P_\bullet$ sendo reduzido a seu termo
+de grau $0$ igual a $\mathscr F$, tem-se, com efeito,
+$\mathscr T_p(\mathscr O_Y)=0$ para $p<0$ por hipótese; conclui-se de (\EGALink{III.7.3.7}{7.3.7})
+que $\mathscr T_p$ é exato para $p<0$, e o lema resulta então da
+equivalência de (\EGALink{III.7.7.5}{7.7.5}, \emph{a)}) e (\EGALink{III.7.7.5}{7.7.5}, \emph{d)}).
+\end{proof}
+
+\oldpage[III]{211}
+\begin{proposition}[7.9.11]
+\label{III.7.9.11.fr}
+As hipóteses sendo as de \textup{(\EGALink{III.7.9.4}{7.9.4})}, seja $\mathscr L$ um
+$\mathscr O_X$-Módulo invertível muito amplo relativamente a $Y$, e ponhamos
+$\mathscr P_\bullet(n)=\mathscr P_\bullet\otimes_{\mathscr O_X}
+\mathscr L^{\otimes n}$ para todo $n\in\mathbf Z$. Então, para todo $y\in Y$,
+a função
+\[
+  n\leadsto\operatorname{EP}(f,\mathscr P_\bullet(n);y)
+  \tag{7.9.11.1}\label{III.7.9.11.1.fr}
+\]
+é um polinômio com coeficientes em $\mathbf Q$, que é o mesmo para todos os
+pontos de uma mesma componente conexa de $Y$.\NotaEdicao{Na remissão indicada pela Lista~3, leia-se capítulo~VI em lugar de capítulo~V. Ver \EGALink{errata3-A16}{Lista~3, A, III 7.9.11}.}
+\end{proposition}
+
+\begin{proof}
+É claro que $\mathscr P_\bullet(n)$ é um complexo de
+$\mathscr O_X$-Módulos $Y$-\emph{planos}. Em virtude de (\EGALink{III.7.9.6.2}{7.9.6.2}), pode-se limitar-se ao caso
+em que $\mathscr P_\bullet$ é reduzido a um único termo $\mathscr F\ne0$ de grau 0;
+além disso, como se trata de questões locais em $Y$, pode-se supor $Y$
+afim e $f$ projetivo (\textbf{II}, \EGALink{II.5.5.3}{5.5.3}); ponhamos $X_y=f^{-1}(y)$, e seja
+$\mathscr L_y=\mathscr L\otimes_{\mathscr O_Y}\boldsymbol{k}(y)$, que é um
+$\mathscr O_{X_y}$-Módulo muito amplo (\textbf{II}, \EGALink{II.4.4.10}{4.4.10}); em virtude de (\EGALink{III.7.7.2}{7.7.2}), tem-se,
+para o funtor $\mathscr T_\bullet$ relativo ao complexo
+$\mathscr P_\bullet(n)$, $T_i(\boldsymbol{k}(y))=H^{-i}(X_y,\mathscr F_y\otimes\mathscr L_y^{\otimes n})$
+(onde $\mathscr F_y=\mathscr F\otimes_{\mathscr O_y}\boldsymbol{k}(y)$);
+donde resulta que $\operatorname{EP}(f,\mathscr F(n);y)$ não é senão a
+característica de Euler-Poincaré $\chi_{\mathbf{k}(y)}(\mathscr F_y(n))$ definida em
+(\EGALink{III.2.5.1}{2.5.1}); o fato de que (\EGALink{III.7.9.11.1}{7.9.11.1}) é um polinômio resulta então de (\EGALink{III.2.5.3}{2.5.3});
+além disso, para cada $n$, seu valor é constante em uma componente conexa de
+$Y$ (\EGALink{III.7.9.4}{7.9.4}), o que conclui a demonstração.
+\end{proof}
+
+Designaremos por $\operatorname{PH}(f,\mathscr P_\bullet;y)$ ou
+$\operatorname{PH}(\mathscr P_\bullet;y)$ o polinômio (\EGALink{III.7.9.11.1}{7.9.11.1}), com coeficientes
+racionais, e diremos que ele é o \emph{polinômio de Hilbert} em $y$
+relativo a $\mathscr P_\bullet$, $f$ e $\mathscr L$ (ou simplesmente o
+\emph{polinômio de Hilbert em $y$ de $\mathscr P_\bullet$}, ou \emph{de} $f$, se disso não
+resulta confusão); quando $Y$ é conexo não vazio, suprime-se a
+menção de $y$ na notação e na terminologia. O invariante assim obtido
+desempenhará um papel essencial no cap. V, na teoria de «moduli» dos
+feixes coerentes quocientes de um feixe coerente dado.
+
+\begin{env}[7.9.12]
+\label{III.7.9.12.fr}
+Com as notações de (\EGALink{III.7.9.6}{7.9.6}) e (\EGALink{III.7.9.11}{7.9.11}), tem-se
+\[
+  \operatorname{PH}(\mathscr P_\bullet;y)
+  =\operatorname{PH}(\mathscr P'_\bullet;y)
+  +\operatorname{PH}(\mathscr P''_\bullet;y)
+  \tag{7.9.12.1}\label{III.7.9.12.1.fr}
+\]
+e, em particular,
+\[
+  \operatorname{PH}(\mathscr P_\bullet;y)
+  =\sum_i(\setmin 1)^i\operatorname{PH}(\mathscr P_i;y) ;
+  \tag{7.9.12.2}\label{III.7.9.12.2.fr}
+\]
+isso resulta trivialmente de (\EGALink{III.7.9.6.1}{7.9.6.1}) e (\EGALink{III.7.9.6.2}{7.9.6.2}). Do mesmo modo, com as notações
+e hipóteses de (\EGALink{III.7.9.7}{7.9.7}), tem-se
+\[
+  \operatorname{PH}(\mathscr P'_\bullet;y')
+  =\operatorname{PH}(\mathscr P_\bullet;g(y')).
+  \tag{7.9.12.3}\label{III.7.9.12.3.fr}
+\]
+\end{env}
+
+A fórmula (\EGALink{III.7.9.12.2}{7.9.12.2}) reduz o estudo dos polinômios de Hilbert de um complexo ao
+dos polinômios de Hilbert de um único $\mathscr O_X$-Módulo $Y$-plano. Estes
+últimos admitem uma interpretação notável independente de considerações
+homológicas:
+
+\begin{corollary}[7.9.13]
+\label{III.7.9.13.fr}
+Sejam $Y$ um pré-esquema noetheriano, $f:X\to Y$ um morfismo próprio,
+$\mathscr L$ um $\mathscr O_X$-Módulo invertível muito amplo relativamente a $Y$,
+$\mathscr F$ um $\mathscr O_X$-Módulo coerente e $Y$-plano. Existe um inteiro
+$n_0$ tal que, para $n\geq n_0$, $f_*(\mathscr F(n))$ seja um
+$\mathscr O_Y$-Módulo localmente livre, de posto em $y\in Y$ igual a
+$\operatorname{PH}(f,\mathscr F;y)(n)$.
+\end{corollary}
+
+\begin{proof}
+Como o morfismo $f$ é projetivo (\textbf{II}, \EGALink{II.5.5.3}{5.5.3}), existe $n_0$ tal que, para
+$n\geq n_0$,
+\oldpage[III]{212}
+se tenha $\mathrm R^if_*(\mathscr F(n))=0$ para todo $i>0$ (\EGALink{III.2.2.1}{2.2.1}); a conclusão
+resulta, portanto, de (\EGALink{III.7.9.10}{7.9.10}).
+\end{proof}
+
+O seguinte critério de planicidade será importante na teoria de «moduli»
+dos feixes coerentes do cap. V:
+
+\begin{proposition}[7.9.14]
+\label{III.7.9.14.fr}
+Sejam $Y$ um pré-esquema noetheriano, $f:X\to Y$ um morfismo projetivo,
+$\mathscr L$ um $\mathscr O_X$-Módulo invertível amplo relativamente a $f$, e ponhamos
+$\mathscr F(n)=\mathscr F\otimes\mathscr L^{\otimes n}$ para todo
+$\mathscr O_X$-Módulo $\mathscr F$ e todo $n\in\mathbf Z$. Para que um
+$\mathscr O_X$-Módulo coerente $\mathscr F$ seja $Y$-plano, é necessário e suficiente
+que exista um inteiro $n_0$ tal que, para todo $n\geq n_0$,
+$f_*(\mathscr F(n))$ seja um $\mathscr O_Y$-Módulo localmente livre.
+\end{proposition}
+
+\begin{proof}
+A necessidade da condição demonstra-se como em (\EGALink{III.7.9.13}{7.9.13}) (o resultado de
+(\EGALink{III.2.2.1}{2.2.1}) aplicando-se a um feixe amplo $\mathscr L$, pois $f$ é
+projetivo). Para demonstrar a recíproca, pode-se limitar-se ao caso em que $Y$ é
+afim de anel $A$; em virtude da hipótese e de (\EGALink{III.2.2.2}{2.2.2}, (i)), os
+$A$-módulos $\Gamma(X,\mathscr F(n))$ são de tipo finito e projetivos (Bourbaki,
+\emph{Alg. comm.}, cap. II, \S~5, n\textsuperscript{o}~2, teorema 1). Seja $S$
+o anel graduado $\bigoplus_{n\geq0}\Gamma(X,\mathscr L^{\otimes n})$;
+sabe-se que $X$ se identifica canonicamente a $\operatorname{Proj}(S)$ (\textbf{II},
+\EGALink{II.4.5.2}{4.5.2}, \emph{(b)} e \EGALink{II.5.4.4}{5.4.4}). Seja
+$M=\bigoplus_{n\geq n_0}\Gamma(X,\mathscr F(n))$;
+substituindo, se necessário, $\mathscr L$ por uma potência $\mathscr L^{\otimes d}$,
+pode-se supor que $S$ é gerado por um número finito de elementos de grau 1
+(\EGALink{III.2.3.5.1}{2.3.5.1}), e resulta então de (\textbf{II}, \EGALink{II.2.7.5}{2.7.5} e \EGALink{II.2.7.2}{2.7.2}) que $\mathscr F$
+se identifica a $\mathscr P\!roj_0(M)$. Para todo elemento homogêneo $g\in S$ de
+grau $>0$, tem-se, portanto, $\Gamma(X_g,\mathscr F)=M_{(g)}$; ora, $M$, soma direta
+de $A$-módulos projetivos, é um $A$-módulo plano, portanto o mesmo vale para
+$M_g$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.3.2}{6.3.2}) e, por conseguinte, também para $M_{(g)}$, que é um
+fator direto de $M_g$ ($\mathbf{0}_{\mathrm I}$, \EGALink{0.6.1.2}{6.1.2}). Conclui-se daí (I, \EGALink{III.1.4.15.5}{4.14.5}) que
+$\mathscr F$ é $Y$-plano em todo ponto de $X_g$, e, como os $X_g$ cobrem
+$X$, a proposição está demonstrada.
+\end{proof}
+
+\bigskip
+\noindent\emph{(Continua.)}
+
+\clearpage
+\oldpage[III]{213}
+

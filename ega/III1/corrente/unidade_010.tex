@@ -1,0 +1,694 @@
+\section{O teorema de finitude para os morfismos próprios}
+\label{section:III.3-fr}
+
+\subsection{O lema de dévissage}
+\label{subsection:III.3.1-fr}
+
+\begin{definition}[3.1.1]
+\label{III.3.1.1-fr}
+Seja $\boldsymbol{K}$ uma categoria abeliana. Diz-se que um subconjunto $\boldsymbol{K}'$ do
+conjunto dos objetos de $\boldsymbol{K}$ é exato se $0\in\boldsymbol{K}'$ e se, para toda
+sequência exata
+$0\to A'\to A\to A''\to0$
+em $\boldsymbol{K}$ tal que dois dos objetos $A$, $A'$, $A''$ estão em $\boldsymbol{K}'$, então o
+terceiro também está em $\boldsymbol{K}'$.
+\end{definition}
+
+\begin{theorem}[3.1.2]
+\label{III.3.1.2-fr}
+Seja $X$ um pré-esquema noetheriano; designa-se por $\boldsymbol{K}$ a categoria abeliana
+dos $\mathcal O_X$-Módulos coerentes. Sejam $\boldsymbol{K}'$ um subconjunto exato de
+$\boldsymbol{K}$, $X'$ um subconjunto fechado do espaço subjacente a $X$. Supõe-se que,
+para todo subconjunto fechado irredutível $Y$ de $X'$, de ponto genérico $y$,
+existe um $\mathcal O_X$-Módulo $\mathcal G\in\boldsymbol{K}'$ de suporte $Y$ tal que $\mathcal G_y$ seja
+um $\boldsymbol{k}(y)$-espaço vetorial de dimensão $1$. Então todo $\mathcal O_X$-Módulo
+coerente de suporte contido em $X'$ pertence a $\boldsymbol{K}'$ (e, em particular,
+se $X'=X$, tem-se $\boldsymbol{K}'=\boldsymbol{K}$).
+
+\NotaEdicao{A lista~2A explicita, no caso b da demonstração, que o feixe escolhido deve satisfazer $\mathcal G\in\boldsymbol K'$. Essa escolha é permitida pela hipótese do teorema, aplicada ao fechado irredutível $Y$; a referência à hipótese não dispensa essa pertença nas aplicações subsequentes da exatidão de $\boldsymbol K'$. \EGALink{errata:L2A:46}{Ver a entrada da lista.}}
+\end{theorem}
+
+\begin{proof}
+Consideremos a seguinte propriedade $\boldsymbol{P}(Y)$ de um subconjunto fechado $Y$ de $X'$:
+todo $\mathcal O_X$-Módulo coerente de suporte contido em $Y$ pertence a
+$\boldsymbol{K}'$. Em virtude do princípio de indução noetheriana (\textbf{0}\textsubscript{I},
+\EGALink{0.2.2.2}{2.2.2}), vê-se que se fica reduzido a demonstrar que \emph{se $Y$ é um subconjunto
+fechado de $X'$ tal que a propriedade $\boldsymbol{P}(Y')$ é verdadeira para todo subconjunto
+fechado $Y'$ de $Y$, distinto de $Y$, então $\boldsymbol{P}(Y)$ é verdadeira}.
+
+Seja, pois, $\mathcal F\in\boldsymbol{K}$ com suporte contido em $Y$, e provemos que
+$\mathcal F\in\boldsymbol{K}'$. Designemos ainda por $Y$ o subpré-esquema fechado reduzido de
+$X$ com $Y$ como espaço subjacente (\textbf{I}, \EGALink{I.5.2.1}{5.2.1}); é definido por um Ideal
+coerente $\mathcal J$ de $\mathcal O_X$. Sabe-se (\textbf{I}, \EGALink{I.9.3.4}{9.3.4}) que existe um
+inteiro $n>0$ tal que $\mathcal J^n\mathcal F=0$; para $1\leq k\leq n$, tem-se,
+portanto, uma sequência exata
+\[
+0\longrightarrow
+\mathcal J^{k-1}\mathcal F/\mathcal J^k\mathcal F
+\longrightarrow \mathcal F/\mathcal J^k\mathcal F
+\longrightarrow \mathcal F/\mathcal J^{k-1}\mathcal F
+\longrightarrow0
+\]
+de $\mathcal O_X$-Módulos coerentes (\textbf{0}\textsubscript{I}, \EGALink{0.5.3.6}{5.3.6} e \EGALink{0.5.3.3}{5.3.3});
+como $\boldsymbol{K}'$ é exato, vê-se, por indução em $k$, que basta mostrar
+que cada um dos
+$\mathcal F_k=\mathcal J^{k-1}\mathcal F/\mathcal J^k\mathcal F$ está em
+$\boldsymbol{K}'$. Fica-se, portanto, reduzido a provar que $\mathcal F\in\boldsymbol{K}'$ sob a hipótese
+suplementar de que $\mathcal J\mathcal F=0$; equivale a dizer que
+$\mathcal F=j_*(j^*(\mathcal F))$, em que $j$ é a injeção canônica
+$Y\to X$. Distingamos agora dois casos:
+\begin{enumerate}
+\item[\textit{a)}] $Y$ é \emph{redutível}. Sejam $Y=Y'\cup Y''$, sendo $Y'$ e $Y''$
+subconjuntos fechados de $Y$, distintos de $Y$; sejam ainda $Y'$,
+$Y''$ os subpré-esquemas fechados reduzidos de $X$ com espaços
+subjacentes $Y'$, $Y''$, respectivamente, que são definidos, respectivamente, pelos
+Ideais coerentes $\mathcal J'$, $\mathcal J''$ de $\mathcal O_X$. Ponhamos
+$\mathcal F'=\mathcal F\otimes_{\mathcal O_X}
+(\mathcal O_X/\mathcal J')$,
+$\mathcal F''=\mathcal F\otimes_{\mathcal O_X}
+(\mathcal O_X/\mathcal J'')$.
+Os homomorfismos canônicos $\mathcal F\to\mathcal F'$,
+$\mathcal F\to\mathcal F''$ definem, portanto, um homomorfismo
+$u:\mathcal F\to\mathcal F'\oplus\mathcal F''$. Mostremos que, para todo
+$z\notin Y'\cap Y''$, o homomorfismo
+$u_z:\mathcal F_z\to\mathcal F'_z\oplus\mathcal F''_z$ é \emph{bijetivo}.
+Com efeito, tem-se $\mathcal J'\cap\mathcal J''=\mathcal J$, pois a questão é
+local e
+\oldpage[III]{116}
+a igualdade precedente resulta de (\textbf{I}, \EGALink{I.5.2.1}{5.2.1} e \EGALink{I.1.1.5}{1.1.5}); se $z\notin Y''$, tem-se,
+portanto, $\mathcal J'_z=\mathcal J_z$, daí $\mathcal F'_z=\mathcal F_z$ e
+$\mathcal F''_z=0$, o que estabelece nossa afirmação nesse caso; raciocina-se
+da mesma maneira se $z\notin Y'$. Por conseguinte, o núcleo e o conúcleo de $u$, que estão
+em $\boldsymbol{K}$ (\textbf{0}\textsubscript{I}, \EGALink{0.5.3.4}{5.3.4}), têm seus suportes em $Y'\cap Y''$,
+e estão, portanto, em $\boldsymbol{K}'$ por hipótese; pela mesma razão, $\mathcal F'$ e
+$\mathcal F''$ estão em $\boldsymbol{K}'$, logo também $\mathcal F'\oplus\mathcal F''$,
+pois $\boldsymbol{K}'$ é exato. A conclusão resulta então da consideração das
+duas sequências exatas
+\[
+0\longrightarrow\operatorname{Im}u\longrightarrow
+\mathcal F'\oplus\mathcal F''\longrightarrow
+\operatorname{Coker}u\longrightarrow0
+\]
+\[
+0\longrightarrow\operatorname{Ker}u\longrightarrow\mathcal F
+\longrightarrow\operatorname{Im}u\longrightarrow0
+\]
+e da hipótese de que $\boldsymbol{K}'$ é exato.
+
+\item[\textit{b)}] $Y$ é irredutível, e, por conseguinte, o subpré-esquema $Y$ de $X$ é
+\emph{íntegro}. Se $y$ é seu ponto genérico, tem-se
+$(\mathcal O_Y)_y=\boldsymbol{k}(y)$, e, como $j^*(\mathcal F)$ é um
+$\mathcal O_Y$-Módulo coerente, $\mathcal F_y=(j^*(\mathcal F))_y$ é um
+$\boldsymbol{k}(y)$-espaço vetorial de dimensão finita $m$. Por hipótese, há um
+$\mathcal O_X$-Módulo coerente $\mathcal G$ (necessariamente de suporte $Y$)
+tal que $\mathcal G_y$ seja um $\boldsymbol{k}(y)$-espaço vetorial de dimensão $1$. Por
+conseguinte, há um $\boldsymbol{k}(y)$-isomorfismo
+$(\mathcal G_y)^m\xrightarrow{\sim}\mathcal F_y$, que também é um
+$\mathcal O_Y$-isomorfismo, e, como $\mathcal G^m$ e $\mathcal F$ são
+coerentes, existe uma vizinhança aberta $W$ de $y$ em $X$ e um
+isomorfismo $\mathcal G^m|W\xrightarrow{\sim}\mathcal F|W$
+(\textbf{0}\textsubscript{I}, \EGALink{0.5.2.7}{5.2.7}). Seja $\mathcal H$ o grafo desse isomorfismo,
+que é um sub-$(\mathcal O_X|W)$-Módulo coerente de
+$(\mathcal G^m\oplus\mathcal F)|W$, canonicamente isomorfo a
+$\mathcal G^m|W$ e a $\mathcal F|W$; existe, portanto, um sub-$\mathcal O_X$-%
+Módulo coerente $\mathcal H_0$ de $\mathcal G^m\oplus\mathcal F$ que induz
+$\mathcal H$ em $W$ e $0$ em $X\setmin Y$, pois $\mathcal G^m$ e
+$\mathcal F$ têm suporte $Y$ (\textbf{I}, \EGALink{I.9.4.7}{9.4.7}). As restrições
+$v:\mathcal H_0\to\mathcal G^m$ e $w:\mathcal H_0\to\mathcal F$ das
+projeções canônicas de $\mathcal G^m\oplus\mathcal F$ são então
+homomorfismos de $\mathcal O_X$-Módulos coerentes que, em $W$ e em
+$X\setmin Y$, se reduzem a isomorfismos; em outras palavras, os núcleos e
+conúcleos de $v$ e $w$ têm seu suporte no conjunto fechado
+$Y\setmin(Y\cap W)$, distinto de $Y$. Pertencem, portanto, a $\boldsymbol{K}'$; por outro
+lado, tem-se $\mathcal G^m\in\boldsymbol{K}'$, pois $\mathcal G\in\boldsymbol{K}'$ e $\boldsymbol{K}'$ é
+exato. Conclui-se sucessivamente, pela exatidão de $\boldsymbol{K}'$, que
+$\mathcal H_0\in\boldsymbol{K}'$ e depois que $\mathcal F\in\boldsymbol{K}'$. C.Q.D.
+\end{enumerate}
+\end{proof}
+
+\begin{corollary}[3.1.3]
+\label{III.3.1.3-fr}
+Suponhamos que o subconjunto exato $\boldsymbol{K}'$ de $\boldsymbol{K}$ tenha, além disso, a propriedade
+de que todo fator direto coerente de um $\mathcal O_X$-Módulo coerente
+$\mathcal M\in\boldsymbol{K}'$ ainda pertença a $\boldsymbol{K}'$. Nessas condições, a
+conclusão de (\hyperref[III.3.1.2-fr]{3.1.2}) ainda subsiste quando a
+condição «$\mathcal G_y$ é um $\boldsymbol{k}(y)$-espaço vetorial de dimensão $1$»
+é substituída por $\mathcal G_y\neq0$ (o que equivale a
+$\operatorname{Supp}(\mathcal G)=Y$).
+\end{corollary}
+
+\begin{proof}
+Com efeito, o raciocínio de (\hyperref[III.3.1.2-fr]{3.1.2}) só deve ser
+modificado no caso \textit{b)}; desta vez, $\mathcal G_y$ é um $\boldsymbol{k}(y)$-espaço
+vetorial de dimensão $q>0$, e tem-se, por conseguinte, um $\mathcal O_Y$-%
+isomorfismo $(\mathcal G_y)^m\xrightarrow{\sim}(\mathcal F_y)^q$; o fim
+do raciocínio de (\hyperref[III.3.1.2-fr]{3.1.2}) prova então que
+$\mathcal F^q\in\boldsymbol{K}'$, e a hipótese adicional sobre $\boldsymbol{K}'$ implica que
+$\mathcal F\in\boldsymbol{K}'$.
+\end{proof}
+
+\subsection{O teorema de finitude: caso dos esquemas usuais}
+\label{subsection:III.3.2-fr}
+
+\begin{theorem}[3.2.1]
+\label{III.3.2.1-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo
+próprio. Para todo $\mathcal O_X$-Módulo coerente $\mathcal F$, os
+$\mathcal O_Y$-Módulos $R^qf_*(\mathcal F)$ são coerentes para $q\geq0$.
+\end{theorem}
+
+\begin{proof}
+Sendo a questão local em $Y$, pode-se supor $Y$ noetheriano, logo $X$
+noetheriano (\textbf{I}, \EGALink{I.6.3.7}{6.3.7}). Os $\mathcal O_X$-Módulos coerentes $\mathcal F$ para
+os quais a conclusão do teorema (\hyperref[III.3.2.1-fr]{3.2.1}) é verdadeira
+formam um subconjunto \emph{exato} $\boldsymbol{K}'$ da categoria $\boldsymbol{K}$ dos
+$\mathcal O_X$-Módulos coerentes.
+\oldpage[III]{117}
+Com efeito, seja
+$0\to\mathcal F'\to\mathcal F\to\mathcal F''\to0$ uma sequência exata de
+$\mathcal O_X$-Módulos coerentes; suponhamos, por exemplo, que $\mathcal F'$
+e $\mathcal F''$ pertencem a $\boldsymbol{K}'$; tem-se a sequência exata de cohomologia
+\[
+R^{q-1}f_*(\mathcal F'')\xrightarrow{\partial}R^qf_*(\mathcal F')
+\longrightarrow R^qf_*(\mathcal F)\longrightarrow R^qf_*(\mathcal F'')
+\xrightarrow{\partial}R^{q+1}f_*(\mathcal F')
+\]
+na qual, por hipótese, os quatro termos extremos são coerentes; o
+mesmo vale, portanto, para o termo do meio $R^qf_*(\mathcal F)$ por
+(\textbf{0}\textsubscript{I}, \EGALink{0.5.3.4}{5.3.4} e \EGALink{0.5.3.3}{5.3.3}). Mostra-se da mesma maneira que,
+quando $\mathcal F$ e $\mathcal F'$ (resp. $\mathcal F$ e
+$\mathcal F''$) estão em $\boldsymbol{K}'$, o mesmo vale para $\mathcal F''$ (resp.
+$\mathcal F'$). Ademais, todo \emph{fator direto} coerente $\mathcal F'$
+de um $\mathcal O_X$-Módulo $\mathcal F\in\boldsymbol{K}'$ também pertence a $\boldsymbol{K}'$: com
+efeito, $R^qf_*(\mathcal F')$ é então fator direto de
+$R^qf_*(\mathcal F)$ (G, II, 4.4.4), logo é de tipo finito, e, como é
+quase-coerente (\hyperref[III.1.4.10-fr]{1.4.10}), é coerente, sendo $Y$
+noetheriano. Em virtude de (\hyperref[III.3.1.3-fr]{3.1.3}), fica-se
+reduzido a provar que, quando $X$ é \emph{irredutível} de ponto genérico
+$x$, existe \emph{um} $\mathcal O_X$-Módulo coerente $\mathcal F$ pertencente a
+$\boldsymbol{K}'$, tal que $\mathcal F_x\neq0$: com efeito, se esse ponto é estabelecido,
+poder-se-á aplicá-lo a todo subpré-esquema fechado irredutível $Y$ de $X$, pois,
+se $j:Y\to X$ é a injeção canônica, $f\circ j$ é próprio (\textbf{II}, \EGALink{II.5.4.2}{5.4.2}),
+e, se $\mathcal G$ é um $\mathcal O_Y$-Módulo coerente de suporte $Y$,
+$j_*(\mathcal G)$ é um $\mathcal O_X$-Módulo coerente tal que
+\[
+R^q(f\circ j)_*(\mathcal G)=R^qf_*(j_*(\mathcal G))
+\]
+(G, II, 4.9.1), logo se está de fato nas condições de aplicação de
+(\hyperref[III.3.1.3-fr]{3.1.3}).
+
+Ora, em virtude do lema de Chow (\textbf{II}, \EGALink{II.5.6.2}{5.6.2}), existe um pré-esquema
+irredutível $X'$ e um morfismo \emph{projetivo} e sobrejetivo
+$g:X'\to X$ tal que $f\circ g:X'\to Y$ seja \emph{projetivo}. Existe um
+$\mathcal O_{X'}$-Módulo $\mathcal L$ amplo relativamente a $g$ (\textbf{II}, \EGALink{II.5.3.1}{5.3.1});
+apliquemos o teorema fundamental dos morfismos projetivos
+(\hyperref[III.2.2.1-fr]{2.2.1}) a $g:X'\to X$ e a $\mathcal L$:
+existe, portanto, um inteiro $n$ tal que
+$\mathcal F=g_*(\mathcal O_{X'}(n))$ seja um $\mathcal O_X$-Módulo coerente
+e $R^qg_*(\mathcal O_{X'}(n))=0$ para todo $q>0$; além disso, como
+\[
+g^*(g_*(\mathcal O_{X'}(n)))\longrightarrow\mathcal O_{X'}(n)
+\]
+é sobrejetivo para $n$ suficientemente grande (\hyperref[III.2.2.1-fr]{2.2.1}),
+vê-se que se pode supor que, no ponto genérico $x$ de $X$, se tem
+$\mathcal F_x\neq0$ (\textbf{II}, \EGALink{II.3.4.7}{3.4.7}). Por outro lado, como $f\circ g$ é
+projetivo e $Y$ noetheriano, os
+$R^p(f\circ g)_*(\mathcal O_{X'}(n))$ são \emph{coerentes}
+(\hyperref[III.2.2.1-fr]{2.2.1}). Sendo assim,
+$R^*(f\circ g)_*(\mathcal O_{X'}(n))$ é o termo limite de uma sequência
+espectral de Leray, cujo termo $E_2$ é dado por
+\[
+E_2^{pq}=R^pf_*(R^qg_*(\mathcal O_{X'}(n)))~;
+\]
+o que precede mostra que essa sequência espectral é degenerada, e sabe-se
+então (\textbf{0}, \EGALink{0.11.1.6}{11.1.6}) que $E_2^{p0}=R^pf_*(\mathcal F)$ é isomorfo a
+$R^p(f\circ g)_*(\mathcal O_{X'}(n))$, o que conclui a demonstração.
+\end{proof}
+
+\begin{corollary}[3.2.2]
+\label{III.3.2.2-fr}
+Seja $Y$ um pré-esquema localmente noetheriano. Para todo morfismo próprio
+$f:X\to Y$, a imagem direta por $f$ de todo $\mathcal O_X$-Módulo coerente
+é um $\mathcal O_Y$-Módulo coerente.
+\end{corollary}
+
+\begin{corollary}[3.2.3]
+\label{III.3.2.3-fr}
+Sejam $A$ um anel noetheriano, $X$ um esquema próprio sobre $A$; para todo
+$\mathcal O_X$-Módulo coerente $\mathcal F$, os $H^p(X,\mathcal F)$ são
+$A$-módulos de tipo finito, e existe um inteiro $r>0$ tal que, para todo
+$\mathcal O_X$-Módulo coerente $\mathcal F$ e todo $p>r$,
+$H^p(X,\mathcal F)=0$.
+\end{corollary}
+
+\begin{proof}
+A segunda afirmação já foi demonstrada
+(\hyperref[III.1.4.12-fr]{1.4.12}); a primeira resulta do teorema de finitude
+(\hyperref[III.3.2.1-fr]{3.2.1}), levando-se em conta
+(\hyperref[III.1.4.11-fr]{1.4.11}).
+\end{proof}
+
+Em particular, se $X$ é um \emph{esquema algébrico próprio} sobre um corpo
+$k$, então, para todo $\mathcal O_X$-Módulo coerente $\mathcal F$, os
+$H^p(X,\mathcal F)$ são $k$-espaços vetoriais de \emph{dimensão
+finita}.
+
+\begin{corollary}[3.2.4]
+\label{III.3.2.4-fr}
+Sejam $Y$ um pré-esquema localmente noetheriano, $f:X\to Y$ um morfismo de
+tipo finito. Para todo $\mathcal O_X$-Módulo coerente $\mathcal F$ cujo
+suporte é próprio sobre $Y$ (\textbf{II}, \EGALink{II.5.4.10}{5.4.10}), os $\mathcal O_Y$-Módulos
+$R^qf_*(\mathcal F)$ são coerentes.
+\end{corollary}
+
+\oldpage[III]{118}
+\begin{proof}
+Sendo a questão local em $Y$, pode-se supor $Y$ noetheriano, e o
+mesmo vale, portanto, para $X$ (\textbf{I}, \EGALink{I.6.3.7}{6.3.7}). Por hipótese, todo subpré-esquema fechado
+$Z$ de $X$ cujo espaço subjacente é $\operatorname{Supp}(\mathcal F)$
+é próprio sobre $Y$, ou seja, se $j:Z\to X$ é a injeção canônica,
+$f\circ j:Z\to Y$ é próprio. Ora, pode-se supor $Z$ tal que
+$\mathcal F=j_*(\mathcal G)$, em que $\mathcal G=j^*(\mathcal F)$ é um
+$\mathcal O_Z$-Módulo coerente (\textbf{I}, \EGALink{I.9.3.5}{9.3.5}); como se tem
+$R^qf_*(\mathcal F)=R^q(f\circ j)_*(\mathcal G)$ por
+(\hyperref[III.1.3.4-fr]{1.3.4}), a conclusão resulta imediatamente de
+(\hyperref[III.3.2.1-fr]{3.2.1}).
+\end{proof}
+
+\subsection{Generalização do teorema de finitude (esquemas usuais)}
+\label{subsection:III.3.3-fr}
+
+\begin{proposition}[3.3.1]
+\label{III.3.3.1-fr}
+Sejam $Y$ um pré-esquema noetheriano, $\mathcal S$ uma
+$\mathcal O_Y$-Álgebra graduada de graus positivos, quase-coerente e de tipo
+finito, $Y'=\operatorname{Proj}(\mathcal S)$ e $g:Y'\to Y$ o morfismo
+estrutural. Sejam $f:X\to Y$ um morfismo próprio,
+$\mathcal S'=f^*(\mathcal S)$,
+$\mathcal M=\bigoplus_{k\in\mathbb Z}\mathcal M_k$ um $\mathcal S'$-Módulo
+graduado quase-coerente e de tipo finito. Então os
+\[
+R^pf_*(\mathcal M)=\bigoplus_{k\in\mathbb Z}R^pf_*(\mathcal M_k)
+\]
+são $\mathcal S$-Módulos graduados de tipo finito para todo $p$. Suponhamos,
+além disso, que $\mathcal S$ seja gerada por $\mathcal S_1$; então, para
+cada $p\in\mathbb Z$, existe um inteiro $k_p$ tal que, para todo
+$k\geq k_p$ e todo $r\geq0$, se tem
+\[
+R^pf_*(\mathcal M_{k+r})=\mathcal S_rR^pf_*(\mathcal M_k).
+\tag{3.3.1.1}\label{III.3.3.1.1-fr}
+\]
+\end{proposition}
+
+\begin{proof}
+A primeira afirmação é idêntica ao enunciado de
+(\hyperref[III.2.4.1-fr]{2.4.1}, (i)), no qual simplesmente se substituiu
+«morfismo projetivo» por «morfismo próprio». Ora, na demonstração
+de (\hyperref[III.2.4.1-fr]{2.4.1}, (i)), a hipótese sobre $f$ foi utilizada
+unicamente para mostrar (com as notações dessa demonstração) que
+$R^pf'_*(\widetilde{\mathcal M})$ é um $\mathcal O_{Y'}$-Módulo coerente.
+Com as hipóteses de (\hyperref[III.3.3.1-fr]{3.3.1}), $f'$ é próprio
+(\textbf{II}, \EGALink{II.5.4.2}{5.4.2}, (iii)), logo se pode retomar sem alteração toda a
+demonstração de (\hyperref[III.2.4.1-fr]{2.4.1}, (i)), graças ao teorema de
+finitude (\hyperref[III.3.2.1-fr]{3.2.1}).
+
+Quanto à segunda afirmação, basta observar que há uma
+cobertura aberta afim finita $(U_i)$ de $Y$ tal que as restrições a
+$U_i$ dos dois membros de
+(\hyperref[III.3.3.1.1-fr]{3.3.1.1}) sejam iguais para todo
+$k\geq k_{p,i}$ (\textbf{II}, \EGALink{II.2.1.6}{2.1.6}, (ii)); basta tomar como $k_p$ o
+maior dos $k_{p,i}$.
+\end{proof}
+
+\begin{corollary}[3.3.2]
+\label{III.3.3.2-fr}
+Sejam $A$ um anel noetheriano, $\mathfrak m$ um ideal de $A$, $X$ um
+$A$-esquema próprio, $\mathcal F$ um $\mathcal O_X$-Módulo coerente. Então,
+para todo $p\geq0$, a soma direta
+$\bigoplus_{k\geq0}H^p(X,\mathfrak m^k\mathcal F)$ é um módulo de tipo finito
+sobre o anel $S=\bigoplus_{k\geq0}\mathfrak m^k$; em particular, existe
+um inteiro $k_p\geq0$ tal que, para todo $k\geq k_p$ e todo $r\geq0$, se tem
+\[
+H^p(X,\mathfrak m^{k+r}\mathcal F)
+=\mathfrak m^rH^p(X,\mathfrak m^k\mathcal F).
+\tag{3.3.2.1}\label{III.3.3.2.1-fr}
+\]
+\end{corollary}
+
+\begin{proof}
+Basta aplicar (\hyperref[III.3.3.1-fr]{3.3.1}) com
+$Y=\operatorname{Spec}(A)$, $\mathcal S=\widetilde S$,
+$\mathcal M_k=\mathfrak m^k\mathcal F$, levando-se em conta
+(\hyperref[III.1.4.11-fr]{1.4.11}).
+\end{proof}
+
+Convém lembrar que a estrutura de $S$-módulo de
+$\bigoplus_{k\geq0}H^p(X,\mathfrak m^k\mathcal F)$ se obtém considerando-se,
+para todo $a\in\mathfrak m^r$, a aplicação
+\[
+H^p(X,\mathfrak m^k\mathcal F)
+\longrightarrow H^p(X,\mathfrak m^{k+r}\mathcal F)
+\]
+que provém, por passagem à cohomologia, da multiplicação
+$\mathfrak m^k\mathcal F\to\mathfrak m^{k+r}\mathcal F$ definida por $a$
+(\hyperref[III.2.4.1-fr]{2.4.1}).
+
+\oldpage[III]{119}
+\subsection{O teorema de finitude: caso dos esquemas formais}
+\label{subsection:III.3.4-fr}
+
+Os resultados desta seção (salvo a definição
+(\hyperref[III.3.4.1-fr]{3.4.1})) não serão utilizados no restante deste
+capítulo.\NotaEdicao{A Lista~3 manda suprimir a frase inicial segundo a qual os resultados desta seção, salvo a definição (\EGALink{III.3.4.1}{3.4.1}), não serão utilizados no restante do capítulo. A frase é conservada como parte do corpo adotado, com esta indicação da supressão prescrita. Ver \EGALink{errata3-B02}{Lista~3, B, 2}.}
+
+\begin{env}[3.4.1]
+\label{III.3.4.1-fr}
+Sejam $\mathfrak X$ e $\mathfrak S$ dois pré-esquemas formais localmente
+noetherianos (\textbf{I}, \EGALink{I.10.4.2}{10.4.2}), $f:\mathfrak X\to\mathfrak S$ um morfismo de
+pré-esquemas formais. Diremos que $f$ é um morfismo \emph{próprio} se
+verifica as condições seguintes:
+\begin{enumerate}
+\item[$1^\circ$] \emph{$f$ é um morfismo de tipo finito} (\textbf{I}, \EGALink{I.10.13.3}{10.13.3}).
+\item[$2^\circ$] \emph{Se $\mathcal K$ é um Ideal de definição de $\mathfrak S$
+e se se põe}
+$\mathcal J=f^*(\mathcal K)\mathcal O_{\mathfrak X}$,
+$X_0=(\mathfrak X,\mathcal O_{\mathfrak X}/\mathcal J)$,
+$S_0=(\mathfrak S,\mathcal O_{\mathfrak S}/\mathcal K)$, \emph{o morfismo}
+$f_0:X_0\to S_0$ \emph{deduzido de} $f$ (\textbf{I}, \EGALink{I.10.5.6}{10.5.6}) \emph{é próprio}.
+\end{enumerate}
+
+É imediato que essa definição não depende do Ideal de definição
+$\mathcal K$ de $\mathfrak S$ considerado; com efeito, se $\mathcal K'$ é um
+segundo Ideal de definição tal que $\mathcal K'\subset\mathcal K$, e se se
+põe $\mathcal J'=f^*(\mathcal K')\mathcal O_{\mathfrak X}$,
+$X'_0=(\mathfrak X,\mathcal O_{\mathfrak X}/\mathcal J')$,
+$S'_0=(\mathfrak S,\mathcal O_{\mathfrak S}/\mathcal K')$, o morfismo
+$f'_0:X'_0\to S'_0$ deduzido de $f$ é tal que o diagrama
+\[
+\xymatrix{
+X_0\ar[r]^{f_0}\ar[d]_i & S_0\ar[d]^j\\
+X'_0\ar[r]_{f'_0} & S'_0
+}
+\]
+é comutativo, sendo $i$ e $j$ imersões sobrejetivas; equivale, portanto,
+a dizer que $f_0$ ou $f'_0$ é próprio, em virtude de (\textbf{II}, \EGALink{II.5.4.5}{5.4.5}).
+
+Note-se que, para todo $n\geq0$, se se põe
+$X_n=(\mathfrak X,\mathcal O_{\mathfrak X}/\mathcal J^{n+1})$,
+$S_n=(\mathfrak S,\mathcal O_{\mathfrak S}/\mathcal K^{n+1})$, o morfismo
+$f_n:X_n\to S_n$ deduzido de $f$ (\textbf{I}, \EGALink{I.10.5.6}{10.5.6}) é próprio para todo $n$ desde que
+seja próprio para $n=0$ (\textbf{II}, \EGALink{II.5.4.6}{5.4.6}).
+
+Se $g:Y\to Z$ é um morfismo próprio de pré-esquemas usuais, localmente
+noetherianos, $Z'$ um subconjunto fechado de $Z$, $Y'$ um subconjunto fechado de $Y$
+tal que $g(Y')\subset Z'$, o prolongamento
+$\widehat g:Y_{/Y'}\to Z_{/Z'}$ de $g$ aos completamentos (\textbf{I}, \EGALink{I.10.9.1}{10.9.1}) é um
+morfismo próprio de pré-esquemas formais, como resulta da definição e
+de (\textbf{II}, \EGALink{II.5.4.5}{5.4.5}).
+
+Sejam $\mathfrak X$ e $\mathfrak S$ dois pré-esquemas formais localmente
+noetherianos, $f:\mathfrak X\to\mathfrak S$ um morfismo \emph{de tipo finito}
+(\textbf{I}, \EGALink{I.10.13.3}{10.13.3}); sendo as notações as mesmas que acima, diz-se que um
+subconjunto $Z$ do espaço subjacente a $\mathfrak X$ é \emph{próprio} sobre
+$\mathfrak S$ (ou próprio para $f$) se, considerado como subconjunto de $X_0$, $Z$
+é \emph{próprio sobre $S_0$} (\textbf{II}, \EGALink{II.5.4.10}{5.4.10}). Todas as propriedades dos subconjuntos
+próprios de pré-esquemas usuais enunciadas em (\textbf{II}, \EGALink{II.5.4.10}{5.4.10}) ainda são válidas
+para os subconjuntos próprios de pré-esquemas formais, como resulta imediatamente das
+definições.
+\end{env}
+
+\begin{theorem}[3.4.2]
+\label{III.3.4.2-fr}
+Sejam $\mathfrak X$, $\mathfrak Y$ dois pré-esquemas formais localmente
+noetherianos, $f:\mathfrak X\to\mathfrak Y$ um morfismo próprio. Para todo
+$\mathcal O_{\mathfrak X}$-Módulo coerente $\mathcal F$, os
+$\mathcal O_{\mathfrak Y}$-Módulos $R^qf_*(\mathcal F)$ são coerentes para
+todo $q\geq0$.
+\end{theorem}
+
+Sejam $\mathcal J$ um Ideal de definição de $\mathfrak Y$,
+$\mathcal K=f^*(\mathcal J)\mathcal O_{\mathfrak X}$, e consideremos os
+$\mathcal O_{\mathfrak X}$-Módulos
+\[
+\mathcal F_k=\mathcal F\otimes_{\mathcal O_{\mathfrak Y}}
+(\mathcal O_{\mathfrak Y}/\mathcal J^{k+1})
+=\mathcal F/\mathcal K^{k+1}\mathcal F\qquad(k\geq0)
+\tag{3.4.2.1}\label{III.3.4.2.1-fr}
+\]
+que formam evidentemente um \emph{sistema projetivo} de
+$\mathcal O_{\mathfrak X}$-Módulos topológicos, tal que
+
+\oldpage[III]{120}
+\[
+\mathcal F=\varprojlim_k\mathcal F_k
+\]
+(\textbf{I}, \EGALink{I.10.11.3}{10.11.3}). Por outro lado, resultará de
+(\hyperref[III.3.4.2-fr]{3.4.2}) que cada um dos $R^qf_*(\mathcal F)$, sendo
+coerente, é naturalmente munido de uma estrutura de
+$\mathcal O_{\mathfrak Y}$-Módulo topológico (\textbf{I}, \EGALink{I.10.11.6}{10.11.6}), e o mesmo vale
+para os $R^qf_*(\mathcal F_k)$. Aos homomorfismos canônicos
+$\mathcal F\to\mathcal F_k=\mathcal F/\mathcal K^{k+1}\mathcal F$
+correspondem canonicamente homomorfismos
+\[
+R^qf_*(\mathcal F)\longrightarrow R^qf_*(\mathcal F_k)
+\]
+que são necessariamente contínuos para as estruturas de
+$\mathcal O_{\mathfrak Y}$-Módulo topológico precedentes (\textbf{I}, \EGALink{I.10.11.6}{10.11.6}), e
+formam um sistema projetivo, dando no limite um homomorfismo canônico
+funtorial
+\[
+R^qf_*(\mathcal F)\longrightarrow\varprojlim_kR^qf_*(\mathcal F_k)
+\tag{3.4.2.2}\label{III.3.4.2.2-fr}
+\]
+que será um homomorfismo contínuo de $\mathcal O_{\mathfrak Y}$-Módulos
+topológicos. Vamos demonstrar ao mesmo tempo que
+(\hyperref[III.3.4.2-fr]{3.4.2}) o
+
+\begin{corollary}[3.4.3]
+\label{III.3.4.3-fr}
+Cada um dos homomorfismos (\hyperref[III.3.4.2.2-fr]{3.4.2.2}) é um
+isomorfismo topológico. Além disso, se $\mathfrak Y$ é noetheriano, o
+sistema projetivo
+$(R^qf_*(\mathcal F/\mathcal K^{k+1}\mathcal F))_{k\geq0}$ satisfaz a
+condição \textup{(ML)} (\textbf{0}, \EGALink{0.13.1.1}{13.1.1}).
+\end{corollary}
+
+Começaremos por estabelecer (\hyperref[III.3.4.2-fr]{3.4.2}) e
+(\hyperref[III.3.4.3-fr]{3.4.3}) quando $\mathfrak Y$ é um esquema afim
+formal noetheriano (\textbf{I}, \EGALink{I.10.4.1}{10.4.1}):
+
+\begin{corollary}[3.4.4]
+\label{III.3.4.4-fr}
+Sob as hipóteses de (\hyperref[III.3.4.2-fr]{3.4.2}), suponhamos, além disso,
+que $\mathfrak Y=\operatorname{Spf}(A)$, em que $A$ é um anel ádico
+noetheriano. Seja $\mathfrak J$ um ideal de definição de $A$, e ponhamos
+$\mathcal F_k=\mathcal F/\mathfrak J^{k+1}\mathcal F$ para $k\geq0$. Então
+os $H^n(\mathfrak X,\mathcal F)$ são $A$-módulos de tipo finito; o
+sistema projetivo $(H^n(\mathfrak X,\mathcal F_k))_{k\geq0}$ satisfaz a
+condição \textup{(ML)} para todo $n$; se se põe
+\[
+N_{n,k}=\operatorname{Ker}\bigl(H^n(\mathfrak X,\mathcal F)
+\longrightarrow H^n(\mathfrak X,\mathcal F_k)\bigr)
+\tag{3.4.4.1}\label{III.3.4.4.1-fr}
+\]
+(igual também a
+$\operatorname{Im}(H^n(\mathfrak X,\mathfrak J^{k+1}\mathcal F)
+\to H^n(\mathfrak X,\mathcal F))$ pela sequência exata de cohomologia), os
+$N_{n,k}$ definem em $H^n(\mathfrak X,\mathcal F)$ uma filtração
+$\mathfrak J$-boa (\textbf{0}, \EGALink{0.13.7.7}{13.7.7}); enfim, o homomorfismo canônico
+\[
+H^n(\mathfrak X,\mathcal F)
+\longrightarrow\varprojlim_kH^n(\mathfrak X,\mathcal F_k)
+\tag{3.4.4.2}\label{III.3.4.4.2-fr}
+\]
+é um isomorfismo topológico para todo $n$ (sendo o primeiro membro munido
+da topologia $\mathfrak J$-ádica, os $H^n(\mathfrak X,\mathcal F_k)$
+da topologia discreta).
+\end{corollary}
+
+Ponhamos
+\[
+S=\operatorname{gr}(A)=\bigoplus_{k\geq0}
+\mathfrak J^k/\mathfrak J^{k+1},\qquad
+\mathcal M=\operatorname{gr}(\mathcal F)=\bigoplus_{k\geq0}
+\mathfrak J^k\mathcal F/\mathfrak J^{k+1}\mathcal F.
+\tag{3.4.4.3}\label{III.3.4.4.3-fr}
+\]
+Sabe-se que $\mathfrak J^\Delta$ é um Ideal de definição de $\mathfrak Y$
+(\textbf{I}, \EGALink{I.10.3.1}{10.3.1}); sejam
+$\mathcal K=f^*(\mathfrak J^\Delta)\mathcal O_{\mathfrak X}$,
+$X_0=(\mathfrak X,\mathcal O_{\mathfrak X}/\mathcal K)$,
+$Y_0=(\mathfrak Y,\mathcal O_{\mathfrak Y}/\mathfrak J^\Delta)
+=\operatorname{Spec}(A_0)$ com $A_0=A/\mathfrak J$. É claro que os
+$\mathcal M_k=\mathfrak J^k\mathcal F/\mathfrak J^{k+1}\mathcal F$ são
+$\mathcal O_{X_0}$-Módulos coerentes (\textbf{I}, \EGALink{I.10.11.3}{10.11.3}). Consideremos, por outro lado, a
+$\mathcal O_{X_0}$-Álgebra graduada quase-coerente
+\[
+\mathcal S=\mathcal O_{X_0}\otimes_{A_0}S.
+\tag{3.4.4.4}\label{III.3.4.4.4-fr}
+\]
+A multiplicação define um homomorfismo sobrejetivo de Álgebras graduadas
+\[
+\mathcal S\longrightarrow
+\operatorname{gr}(\mathcal O_{\mathfrak X})
+=\bigoplus_{k\geq0}\mathcal K^k/\mathcal K^{k+1},
+\]
+pelo qual $\mathcal M$ é um $\mathcal S$-Módulo graduado.
+
+A hipótese de que $\mathcal F$ é um $\mathcal O_{\mathfrak X}$-Módulo de tipo
+finito implica primeiro que $\mathcal M$ é
+
+\oldpage[III]{121}
+um $\mathcal S$-Módulo graduado \emph{de tipo finito}. Com efeito, a questão é
+local em $\mathfrak X$, e pode-se, portanto, supor, para tratá-la, que
+$\mathfrak X=\operatorname{Spf}(B)$, em que $B$ é um anel ádico noetheriano,
+e $\mathcal F=N^\Delta$, em que $N$ é um $B$-módulo de tipo finito
+(\textbf{I}, \EGALink{I.10.10.5}{10.10.5}). Ponhamos $B_0=B/\mathfrak J B$ e $N_0=N/\mathfrak JN$.
+Então $X_0=\operatorname{Spec}(B_0)$, e os
+$\mathcal O_{X_0}$-Módulos quase-coerentes $\mathcal S$ e $\mathcal M$
+são, respectivamente, associados a
+\[
+S'=\bigoplus_{k\geq0}
+((\mathfrak J^k/\mathfrak J^{k+1})\otimes_{A_0}B_0)\quad\text{e}\quad
+M'=\bigoplus_{k\geq0}\mathfrak J^kN/\mathfrak J^{k+1}N.
+\]
+Para todo $k\geq0$, a multiplicação induz uma aplicação sobrejetiva
+\[
+(\mathfrak J^k/\mathfrak J^{k+1})\otimes_{A_0}N_0
+\longrightarrow\mathfrak J^kN/\mathfrak J^{k+1}N,
+\qquad \overline a\otimes\overline n\longmapsto\overline{an}.
+\]
+Essas aplicações definem um homomorfismo sobrejetivo de
+$S'$-módulos graduados $S'\otimes_{B_0}N_0\longrightarrow M'$.
+Como $N_0$ é um $B_0$-módulo de tipo finito, $M'$ é, portanto, um
+$S'$-módulo de tipo finito, daí nossa afirmação (\textbf{I}, \EGALink{I.1.3.13}{1.3.13}).
+
+Como o morfismo $f_0:X_0\to Y_0$ é \emph{próprio} por hipótese, pode-se
+aplicar (\hyperref[III.3.3.1-fr]{3.3.1}) a $\mathcal S$, $\mathcal M$ e ao
+morfismo $f_0$; levando-se em conta (\hyperref[III.1.4.11-fr]{1.4.11}),
+conclui-se que, para \emph{todo $n\geq0$},
+$\bigoplus_{k\geq0}H^n(X_0,\mathcal M_k)$ é um $S$-módulo graduado \emph{de
+tipo finito}. Isso prova que a condição $(\mathrm F_n)$ de (\textbf{0}, \EGALink{0.13.7.7}{13.7.7}) é
+verificada para \emph{todo $n\geq0$}, quando se considera o sistema projetivo
+estrito $(\mathcal F/\mathfrak J^k\mathcal F)_{k\geq0}$ de feixes de
+grupos abelianos em $X_0$, munidos, cada um, de sua estrutura natural de
+«$A$-módulo filtrado». Pode-se, portanto, aplicar (\textbf{0}, \EGALink{0.13.7.7}{13.7.7}), que prova que:
+\begin{enumerate}
+\item[$1^\circ$] O sistema projetivo
+$(H^n(\mathfrak X,\mathcal F_k))_{k\geq0}$ verifica a condição (ML).
+\item[$2^\circ$] Se
+$H'^{n}=\varprojlim_kH^n(\mathfrak X,\mathcal F_k)$, $H'^{n}$ é um
+$A$-módulo de tipo finito.
+\item[$3^\circ$] A filtração definida em $H'^{n}$ pelos núcleos dos
+homomorfismos canônicos $H'^{n}\to H^n(\mathfrak X,\mathcal F_k)$ é
+$\mathfrak J$-boa.
+\end{enumerate}
+
+Notemos, por outro lado, que, se se põe
+$X_k=(\mathfrak X,\mathcal O_{\mathfrak X}/\mathcal K^{k+1})$,
+$\mathcal F_k$ é um $\mathcal O_{X_k}$-Módulo coerente (\textbf{I}, \EGALink{I.10.11.3}{10.11.3}), e, se
+$U$ é um aberto afim em $X_0$, $U$ também é um aberto afim em
+cada um dos $X_k$ (\textbf{I}, \EGALink{I.5.1.9}{5.1.9}), logo $H^n(U,\mathcal F_k)=0$ para todo $n>0$ e
+todo $k$ (\hyperref[III.1.3.1-fr]{1.3.1}), e
+$H^0(U,\mathcal F_k)\to H^0(U,\mathcal F_h)$ é sobrejetivo para $h\leq k$
+(\textbf{I}, \EGALink{I.1.3.9}{1.3.9}). Está-se, portanto, nas condições de (\textbf{0}, \EGALink{0.13.3.2}{13.3.2}), e a aplicação
+de (\textbf{0}, \EGALink{0.13.3.1}{13.3.1}) prova que $H'^{n}$ se identifica canonicamente com
+$H^n(\mathfrak X,\varprojlim_k\mathcal F_k)=H^n(\mathfrak X,\mathcal F)$;
+isso conclui a prova de (\hyperref[III.3.4.4-fr]{3.4.4}).
+
+\begin{env}[3.4.5]
+\label{III.3.4.5-fr}
+Voltemos agora à demonstração de (\hyperref[III.3.4.2-fr]{3.4.2})
+e (\hyperref[III.3.4.3-fr]{3.4.3}). Provemos primeiro essas proposições no
+caso $\mathfrak Y=\operatorname{Spf}(A)$ considerado em
+(\hyperref[III.3.4.4-fr]{3.4.4}); para isso, para todo $g\in A$, apliquemos
+(\hyperref[III.3.4.4-fr]{3.4.4}) ao esquema formal afim noetheriano induzido
+no aberto $\mathfrak Y_g=\mathfrak D(g)$ de $\mathfrak Y$, que é igual a
+$\operatorname{Spf}(A_{\{g\}})$, e ao pré-esquema formal induzido por
+$\mathfrak X$ em $f^{-1}(\mathfrak Y_g)$; notemos que $\mathfrak Y_g$ também é
+um aberto afim no pré-esquema
+$Y_k=(\mathfrak Y,\mathcal O_{\mathfrak Y}/(\mathfrak J^\Delta)^{k+1})$,
+e, como $\mathcal F_k$ é um $\mathcal O_{X_k}$-Módulo coerente, tem-se
+\[
+H^n(f^{-1}(\mathfrak Y_g),\mathcal F_k)
+=\Gamma(\mathfrak Y_g,R^nf_*(\mathcal F_k))
+\]
+para todo $k\geq0$ em virtude de
+(\hyperref[III.1.4.11-fr]{1.4.11}). O homomorfismo canônico
+\[
+H^n(f^{-1}(\mathfrak Y_g),\mathcal F)
+\longrightarrow\varprojlim_k\Gamma(\mathfrak Y_g,R^nf_*(\mathcal F_k))
+\]
+é um isomorfismo; mas tem-se (\textbf{0}\textsubscript{I}, \EGALink{0.3.2.6}{3.2.6})
+\[
+\varprojlim_k\Gamma(\mathfrak Y_g,R^nf_*(\mathcal F_k))
+=\Gamma(\mathfrak Y_g,\varprojlim_kR^nf_*(\mathcal F_k))
+\]
+\oldpage[III]{122}
+e, como o feixe $R^nf_*(\mathcal F)$ é associado ao pré-feixe
+$\mathfrak Y_g\leadsto H^n(f^{-1}(\mathfrak Y_g),\mathcal F)$ nos
+$\mathfrak Y_g$ (\textbf{0}\textsubscript{I}, \EGALink{0.3.2.1}{3.2.1}), mostrou-se de fato que
+o homomorfismo (\hyperref[III.3.4.2.2-fr]{3.4.2.2}) é \emph{bijetivo}. Provemos,
+em seguida, que $R^nf_*(\mathcal F)$ é um $\mathcal O_{\mathfrak Y}$-Módulo
+coerente e, mais precisamente, que se tem
+\[
+R^nf_*(\mathcal F)=(H^n(\mathfrak X,\mathcal F))^\Delta.
+\tag{3.4.5.1}\label{III.3.4.5.1-fr}
+\]
+
+Com as notações precedentes, tem-se, pois $\mathcal F_k$ é um
+$\mathcal O_{X_k}$-Módulo coerente (\hyperref[III.1.4.13-fr]{1.4.13}),
+\[
+\Gamma(\mathfrak Y_g,R^nf_*(\mathcal F_k))
+=(\Gamma(\mathfrak Y,R^nf_*(\mathcal F_k)))_g
+=(H^n(\mathfrak X,\mathcal F_k))_g.
+\]
+
+Ora, os $H^n(\mathfrak X,\mathcal F_k)$ formam um sistema projetivo
+que verifica (ML), e seu limite projetivo $H^n(\mathfrak X,\mathcal F)$ é
+um $A$-módulo de tipo finito. Conclui-se (\textbf{0}, \EGALink{0.13.7.8}{13.7.8}) que se tem
+\[
+\varprojlim_k((H^n(\mathfrak X,\mathcal F_k))_g)
+=H^n(\mathfrak X,\mathcal F)\otimes_AA_{\{g\}}
+=\Gamma(\mathfrak Y_g,(H^n(\mathfrak X,\mathcal F))^\Delta)
+\]
+levando-se em conta (\textbf{I}, \EGALink{I.10.10.8}{10.10.8}) aplicado a $A$ e $A_{\{g\}}$; isso demonstra
+(\hyperref[III.3.4.5.1-fr]{3.4.5.1}), pois
+$\Gamma(\mathfrak Y_g,R^nf_*(\mathcal F))
+=\varprojlim_k\Gamma(\mathfrak Y_g,R^nf_*(\mathcal F_k))$.
+
+Como (\hyperref[III.3.4.2.2-fr]{3.4.2.2}) é então um isomorfismo de
+$\mathcal O_{\mathfrak Y}$-Módulos coerentes, é necessariamente um
+isomorfismo \emph{topológico} (\textbf{I}, \EGALink{I.10.11.6}{10.11.6}). Enfim, resulta das relações
+$R^nf_*(\mathcal F_k)=(H^n(\mathfrak X,\mathcal F_k))^\Delta$ que o sistema
+projetivo $(R^nf_*(\mathcal F_k))_{k\geq0}$ verifica (ML) (\textbf{I}, \EGALink{I.10.10.2}{10.10.2}).
+
+Uma vez demonstrados (\hyperref[III.3.4.2-fr]{3.4.2}) e
+(\hyperref[III.3.4.3-fr]{3.4.3}) no caso em que o pré-esquema formal
+$\mathfrak Y$ é afim noetheriano, é imediato passar daí ao caso
+geral para (\hyperref[III.3.4.2-fr]{3.4.2}) e a primeira afirmação de
+(\hyperref[III.3.4.3-fr]{3.4.3}), que são locais em $\mathfrak Y$. Quanto à
+segunda afirmação de (\hyperref[III.3.4.3-fr]{3.4.3}), basta,
+sendo $\mathfrak Y$ noetheriano, cobri-lo por um número finito de abertos
+afins noetherianos $U_i$ e observar que as restrições do sistema
+projetivo $(R^qf_*(\mathcal F_k))$ a cada um dos $U_i$ verificam (ML).
+\end{env}
+
+Demonstramos, além disso, ao longo do caminho:
+
+\begin{corollary}[3.4.6]
+\label{III.3.4.6-fr}
+Sob as hipóteses de \textup{(\hyperref[III.3.4.4-fr]{3.4.4})}, o homomorfismo
+canônico
+\[
+H^q(\mathfrak X,\mathcal F)
+\longrightarrow\Gamma(\mathfrak Y,R^qf_*(\mathcal F))
+\tag{3.4.6.1}\label{III.3.4.6.1-fr}
+\]
+é bijetivo.
+\end{corollary}
+
+
+%
+
+%
