@@ -68,7 +68,9 @@ Todas as edições de EGA, FGA e SGA deste projeto estão listadas em
 
 ### FGA
 
-Edição de 24 de outubro de 2026; cada leitor tem o LaTeX direto e o pacote completo de fontes editáveis.
+Revisão de 2 de dezembro de 2026, comparada página a página com o francês corrigido e com os escaneamentos, com um apêndice das 348 correções do impresso: [edição corrigida, PDF](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-12-02-fga/FGA_PTBR_CORRIGIDA_2026-12-02.pdf) (169 páginas) · [edição conforme o impresso, PDF](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-12-02-fga/FGA_PTBR_CONFORME_IMPRESSO_2026-12-02.pdf) (147 páginas) · [fontes LaTeX](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-12-02-fga/FGA_PTBR_fontes_2026-12-02.zip) · [registros](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-12-02-fga/FGA_PTBR_VI_records_2026-12-02.zip) ([notas](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/tag/v2026-12-02-fga)).
+
+Edição anterior, de 24 de outubro de 2026; cada leitor tem o LaTeX direto e o pacote completo de fontes editáveis.
 
 | Volume | Edição corrigida | Edição diplomática |
 |---|---|---|
