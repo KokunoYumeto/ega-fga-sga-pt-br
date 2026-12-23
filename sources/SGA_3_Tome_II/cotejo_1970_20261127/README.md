@@ -41,7 +41,7 @@ externa substituiu o impresso.
 
 | Registro | Conteúdo |
 |---|---|
-| CORRECTIONS.tsv | 422 operações, com arquivo, página impressa, linha anterior à operação, texto anterior e novo, espécie, evidência e segunda leitura. |
+| CORRECTIONS.tsv | 422 operações, com arquivo, página impressa, linha anterior à operação, texto anterior e novo, espécie, evidência e segunda leitura. Onde o texto anterior era da reedição, a tabela dá só o número de palavras (veja «Retirada de 23 de dezembro de 2026»). |
 | CHECK_RECORD.md | Totais por espécie, catálogo de retiradas e uma seção para cada uma das 76 páginas. |
 | CHECK_EVENTS.tsv | 156 eventos para 110 enunciados numerados distintos. |
 | PDF_CHECK.md | Compilação, contagem de caixas, inspeção visual e limites da composição. |
@@ -54,8 +54,7 @@ externa substituiu o impresso.
 As 422 operações não representam 422 divergências independentes: incluem
 estrutura, composição e emendas posteriores. Os IDs C0001 etc. correspondem
 à posição da linha de dados, sem contar o cabeçalho. A coluna line indica
-a linha imediatamente anterior à operação; old e new permitem reproduzir
-a sequência.
+a linha imediatamente anterior à operação.
 
 Todos os eventos matemáticos são classificados como
 **carried as background without fault found**. Eventos repetidos para o
@@ -134,20 +133,13 @@ as segundas leituras, IDs, rótulos, integridade do TeX, correspondência
 entre fontes e PDFs, igualdade textual dos PDFs e avisos dos logs.
 Não lê o escaneamento nem realiza inspeção visual.
 
-Para reproduzir o histórico em memória a partir do anexo original:
+### Retirada de 23 de dezembro de 2026
 
-    python scripts/replay_corrections.py --original-zip ANEXO.zip --write-report
-
-O programa aplica old/new em memória, confere as linhas históricas e compara
-os 27 arquivos resultantes com a árvore entregue; também confere o aviso de
-direitos. O anexo original é necessário apenas para essa auditoria, não para
-compilar a edição.
-
-Os programas page_*.py, final_text_review*.py, finalize_sources.py e os
-demais programas de alteração documentam operações já aplicadas.
-**Não devem ser reaplicados à árvore final.** Há operações provisórias
-posteriormente emendadas; o estado definitivo é sources/, conferido pelo
-replay completo de CORRECTIONS.tsv.
+As notas e os acréscimos da reedição de Philippe Gille e Patrick Polo, que o cotejo havia tirado do texto,
+continuavam citados na coluna `old` de CORRECTIONS.tsv e nos programas que fizeram as mudanças. Foram retirados
+também daí: em 92 linhas da tabela, uma marca com o número de palavras está no lugar do texto, e os programas
+`page_*.py`, `final_text_review*.py`, `finalize_sources.py`, `repair_inline_math.py` e `replay_corrections.py` já não
+estão na pasta. O histórico do Git conserva as versões anteriores. O estado definitivo é o de `sources/`.
 
 scripts/package.py oferece --checkpoint NN, --final e --dry-run.
 O manifesto recebido pode ser indicado por --manifest, e a saída por

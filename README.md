@@ -18,14 +18,17 @@ Em 28 de novembro de 2026, GPT-6 Astra (OpenAI, modo ChatGPT Pro) traduziu a seg
 
 Em 29 de novembro de 2026, GPT-6 Astra (OpenAI, modo ChatGPT Pro) reuniu EGA numa só edição: composição, terminologia e forma de nota comuns a todas as partes, as notas matemáticas da edição francesa traduzidas e completadas, as três listas de erratas cotejadas, os leitores cumulativos e as fontes em `ega/`. Claude Opus 5.5 (Anthropic, esforço max) retirou da camada diplomática as notas da edição, que são escritas por IA, recompilou os nove leitores diplomáticos, verificou a edição e a publicou.
 
+Em 22 e 23 de dezembro de 2026, Claude Opus 5.6 (Anthropic, esforço max) comparou a tradução inteira de SGA 4½ com o francês verificado, parágrafo por parágrafo, mudou-a em 476 lugares, traduziu as passagens que faltavam, tomou as fórmulas do francês verificado e compôs de novo os três livros, com glossário e aparato ([lista das mudanças](sources/SGA_4half/MUDANCAS_DA_TRADUCAO_20261223.tsv)).
+
 Textos de referência: para EGA II, a tradução inglesa humana do projeto ryankeleti/ega; para FGA, a tradução inglesa
 de Tim Hosgood; para SGA 3, a impressão de 1970 (a tradução foi feita inicialmente a partir dos rascunhos da reedição
-de Philippe Gille e Patrick Polo); para SGA 4½, a edição francesa impressa de 1977, com a edição espanhola como
-testemunho de tradução (veja «Fontes e créditos»).
+de Philippe Gille e Patrick Polo); para SGA 4½, a edição francesa impressa de 1977 e o
+francês verificado de [sga-fr](https://github.com/KokunoYumeto/sga-fr), com a edição espanhola como testemunho de
+tradução (veja «Fontes e créditos»).
 
 Várias obras têm duas edições separadas: a edição corrigida (ou atual), com as correções registradas, e a edição
 diplomática, que segue o texto impresso; em EGA, a edição diplomática não traz notas da edição. Os leitores de EGA III, primeira parte, foram compilados de forma reproduzível e
-inspecionados página por página; os de SGA 4½ foram reproduzidos byte a byte.
+inspecionados página por página.
 
 ## Estado
 
@@ -56,6 +59,8 @@ FGA: [fga-fr](https://github.com/KokunoYumeto/fga-fr) (francês, transcrição c
 
 SGA:
 
+- Francês: [sga-fr](https://github.com/KokunoYumeto/sga-fr): SGA 4, SGA 4½, SGA 5, SGA 6 e SGA 7; para SGA 1, 2 e 3, veja ali
+  onde se encontra o texto francês.
 - Inglês: [sga-en](https://github.com/KokunoYumeto/sga-en): completa (SGA 1–7 e SGA 4½); de SGA 6, só a última parte
   foi conferida integralmente com o texto francês.
 - Espanhol: [sga-es](https://github.com/KokunoYumeto/sga-es): completa (SGA 1–7 e SGA 4½, treze livros).
@@ -102,9 +107,12 @@ cumulativo de cada camada.
 
 ### SGA
 
-- SGA 4½ (*Cohomologie étale*), completo, edição atual e edição diplomática:
-  [publicação de 23 de setembro de 2026](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/tag/v2026-09-23-preview.3)
-  ([PDF da edição atual](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-09-23-preview.3/01_SGA4half_PTBR_Atual.pdf)).
+- SGA 4½ (*Cohomologie étale*), completo, versão de 23 de dezembro de 2026
+  ([notas](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/tag/v2026-12-23-sga4half)):
+  [texto de leitura](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-12-23-sga4half/SGA4half_PTBR_texto_de_leitura.pdf) (209 páginas) ·
+  [texto como no impresso](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-12-23-sga4half/SGA4half_PTBR_diplomatico.pdf) (209 páginas) ·
+  [texto corrigido com aparato](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-12-23-sga4half/SGA4half_PTBR_corrigido_aparato.pdf) (233 páginas) ·
+  [fontes LaTeX](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases/download/v2026-12-23-sga4half/SGA4half_PTBR_fontes.zip) · [fonte no repositório](sources/SGA_4half).
 - SGA 3, tomo II, exposições VIII (grupos diagonalizáveis) e IX (grupos de tipo multiplicativo), no texto da
   impressão de 1970, cotejado frase por frase com ela (27 de novembro de 2026), com a matéria preliminar e o índice de
   notações do tomo:
@@ -134,7 +142,9 @@ As versões anteriores estão nas [publicações do GitHub](https://github.com/K
   esta edição segue o texto dessa impressão. A tradução foi feita inicialmente, em 2026, a partir dos rascunhos da
   reedição de Philippe Gille e Patrick Polo, e foi trazida ao texto de 1970 em novembro de 2026; nada da reedição
   permanece. O aviso de direitos da impressão de 1970 está traduzido, seguido do aviso de direitos desta edição.
-- SGA 4½: Pierre Deligne, *Cohomologie étale* (1977).
+- SGA 4½: Pierre Deligne, *Cohomologie étale* (Lecture Notes in Mathematics 569, 1977), com a colaboração de
+  J.-F. Boutot, A. Grothendieck, L. Illusie e J.-L. Verdier; a composição LaTeX do texto francês do qual se traduziu é de
+  Daniel Miller ([cópia que resta](https://github.com/NomiL/sga4.5)).
 - SGA 5: dirigido por Alexander Grothendieck, com a colaboração de Ion Bucur, Charles Houzel, Luc Illusie,
   Jean-Pierre Jouanolou e Jean-Pierre Serre; editado por Luc Illusie.
 - As traduções para o português não são atribuídas aos tradutores citados.
