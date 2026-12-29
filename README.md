@@ -42,8 +42,7 @@ EGA:
 - Francês: [ega-fr](https://github.com/KokunoYumeto/ega-fr): transcrição completa do texto impresso, em edição
   diplomática e edição corrigida.
 - Inglês: [ega-en](https://github.com/KokunoYumeto/ega-en): tradução completa (introdução, capítulos 0–IV).
-- Espanhol: [ega-fga-es](https://github.com/KokunoYumeto/ega-fga-es): EGA II, EGA III e EGA IV, partes 3 e 4; da
-  parte 1 de EGA IV, só o capítulo 0.
+- Espanhol: [ega-fga-es](https://github.com/KokunoYumeto/ega-fga-es): tradução completa (introdução, capítulos 0–IV).
 - Vietnamita: [ega-fga-sga-vi](https://github.com/KokunoYumeto/ega-fga-sga-vi): EGA II, EGA III, primeira parte, e o
   capítulo I de EGA I; outras partes só em seções isoladas.
 - Coreano: [ega-ko](https://github.com/KokunoYumeto/ega-ko): EGA I–III; da parte 1 de EGA IV, o capítulo 0,
