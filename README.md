@@ -126,6 +126,16 @@ cumulativo de cada camada.
 
 As versões anteriores estão nas [publicações do GitHub](https://github.com/KokunoYumeto/ega-fga-sga-pt-br/releases).
 
+## Glossário
+
+Os termos desta tradução estão reunidos em glossários, que qualquer pessoa pode aproveitar em outras traduções:
+
+- [as decisões terminológicas, francês–português](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/lists/ega-fga-sga_french-portuguese-brazil.tsv) (OpenAI Codex, GPT-5.6 Sol, reasoning effort ultra, 2026-08 – 2026-09)
+- [as palavras de EGA tal como foram usadas](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/lists/ega_french-portuguese-brazil_as-used.tsv) (GPT-6 Astra (ChatGPT Pro mode), 2026-11-29)
+- [o vocabulário fundamental, com as fontes](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/lists/ega-sga_core-vocabulary_french-portuguese-brazil.tsv) (Claude Fable 5.2, effort max, Claude Opus 5.5, effort medium, 2026-11-19)
+
+Todos os nossos glossários juntos: [procurar uma palavra](https://kokunoyumeto.github.io/mathematical-glossaries/) · [todas as listas com palavras portuguesas](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/languages/portuguese-brazil.md) · [a coleção completa](https://github.com/KokunoYumeto/mathematical-glossaries).
+
 ## Fontes e créditos
 
 - EGA: Alexander Grothendieck, com a colaboração de Jean Dieudonné, *Éléments de géométrie algébrique*,
